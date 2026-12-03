@@ -265,7 +265,25 @@ def public_mode(node, key):
 def display_name(value):
     return " ".join(value.replace("/", " ").split())
 
-def build_data(roots, public=False):
+def build_data(roots, public=False, bookmarks=None):
+    if bookmarks is not None:
+        if not isinstance(bookmarks, dict) or set(bookmarks) != {"people", "redirects"}:
+            raise ValueError("invalid public bookmark table")
+        stable, redirects = bookmarks["people"], bookmarks["redirects"]
+        if not isinstance(stable, dict) or not isinstance(redirects, dict):
+            raise ValueError("invalid public bookmark entries")
+        expected = {r.xref for r in roots if r.tag == "INDI"}
+        if set(stable) != expected:
+            raise ValueError("public bookmark table must cover exactly the published individuals")
+        ids = list(stable.values()) + list(redirects)
+        if any(not isinstance(i, str) or not re.fullmatch(r"p(?:0|[1-9][0-9]*)", i)
+               or i == "p54" for i in ids) or len(set(ids)) != len(ids):
+            raise ValueError("invalid, reserved, or duplicate public bookmark")
+        if any(not isinstance(i, str) or i not in stable.values() or i == "p0"
+               for i in redirects.values()):
+            raise ValueError("bookmark redirects must point directly to a non-owner card")
+    else:
+        stable, redirects = {}, {}
     people = {}
     families = {}
     aliases = {}
@@ -276,14 +294,22 @@ def build_data(roots, public=False):
             raise ValueError(f"missing identifier on {record.tag} record")
         # No internal database IDs in the generated snapshot.
         key = f"p{len(people) + 1}" if record.tag == "INDI" else f"f{len(families) + 1}"
-        if record.tag == "INDI" and record.xref == OWNER_XREF and record.get("_PUBLIC_MODE") == "OWNER":
-            key = "p0"
+        if record.tag == "INDI":
+            owner = record.xref == OWNER_XREF and record.get("_PUBLIC_MODE") == "OWNER"
+            if stable:
+                key = stable[record.xref]
+                if (key == "p0") != owner:
+                    raise ValueError("p0 is reserved for the owner")
+            elif owner:
+                key = "p0"
         aliases[record.xref] = key
         (people if record.tag == "INDI" else families)[record.xref] = record
     if not people:
         raise ValueError("no individual records found")
 
     tree = {"people": {}, "families": {}}
+    if redirects:
+        tree["redirects"] = redirects
     for ref, node in people.items():
         key = aliases[ref]
         born, died = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT"))
@@ -419,7 +445,9 @@ def render_page(tree, output_path, page):
 
 
 def render(input_path, output_path, public=False, demo=False, site=False):
-    tree = build_data(parse(input_path.read_text(encoding="utf-8-sig")), public=public)
+    bookmark_path = input_path.with_name(f"{input_path.stem}-ids.json")
+    bookmarks = json.loads(bookmark_path.read_text(encoding="utf-8")) if public and bookmark_path.is_file() else None
+    tree = build_data(parse(input_path.read_text(encoding="utf-8-sig")), public=public, bookmarks=bookmarks)
     tree["mode"] = "demo" if demo else "public" if public else "local"
     if site:
         if output_path.name != "index.html":

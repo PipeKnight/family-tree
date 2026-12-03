@@ -200,6 +200,27 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
 
+    def test_public_bookmarks_preserve_existing_ids_and_validate_redirects(self):
+        records = renderer.parse(self.owner_fixture())
+        ids = {person.xref: "p0" if person.xref == renderer.OWNER_XREF else f"p{i + 60}"
+               for i, person in enumerate(records) if person.tag == "INDI"}
+        survivor = next(value for value in ids.values() if value != "p0")
+        bookmarks = {"people": ids, "redirects": {"p10": survivor}}
+        tree = renderer.build_data(records, public=True, bookmarks=bookmarks)
+        self.assertEqual(tree["home"], "p0")
+        self.assertIn(survivor, tree["people"])
+        self.assertNotIn("p10", tree["people"])
+        self.assertEqual(tree["redirects"], {"p10": survivor})
+        for invalid in (
+            {"people": {}, "redirects": {}},
+            {"people": ids, "redirects": {"p10": "p0"}},
+            {"people": ids, "redirects": {"p54": survivor}},
+            {"people": ids, "redirects": {survivor: survivor}},
+            {"people": ids, "redirects": {"p10": "p1024"}},
+        ):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                renderer.build_data(records, public=True, bookmarks=invalid)
+
     def owner_fixture(self):
         registration = ("0 @I52@ INDI\n1 NAME Лев /Вымышленный/\n2 GIVN Лев\n2 SURN Вымышленный\n"
                         "2 ROMN Lev /Vymyshlenny/\n3 TYPE Cyrillic transliteration\n"
@@ -478,6 +499,20 @@ for (const cw of [390,1280]){
   vm.runInContext(scripts[1][1],context);
   const home=data.home??Object.keys(data.people).find(i=>data.people[i].masked&&data.people[i].asChild.length&&!data.people[i].asParent.length);
   const profile=get("profile"), active=()=>profile.children.map(c=>c.dataset.person);
+  const oldURL=new URL(route,"https://demo.invalid");
+  const redirect=data.redirects?.[oldURL.hash.slice(1)];
+  if(redirect){
+    assert.equal(location.hash,"#"+redirect);
+    assert.equal(location.pathname,oldURL.pathname);
+    assert.equal(location.search,oldURL.search);
+    if(data.page==="list"){
+      assert(active().includes(redirect));
+      assert.equal(profile.children[0].querySelector("h2").textContent,data.people[redirect].name);
+    }else{
+      assert.equal(get("detail-content").querySelector("h3").textContent,data.people[redirect].name);
+    }
+    continue;
+  }
   if(data.page==="list"){
     const original=new URL(route,"https://demo.invalid");
     const q=original.searchParams.get("q");
@@ -633,6 +668,16 @@ for (const cw of [390,1280]){
             renderer.render(ROOT / "data/public.ged", out, public=True)
             subprocess.run(["node", "-e", js, str(out)], check=True)
             renderer.render(ROOT / "data/public.ged", out, public=True, site=True)
+            for legacy in renderer.build_data(
+                renderer.parse((ROOT / "data/public.ged").read_text(encoding="utf-8")),
+                public=True,
+                bookmarks=json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8")),
+            ).get("redirects", ()):
+                for route in ("", "tree/", "list/"):
+                    path = out.parent / route / "index.html"
+                    with self.subTest(route=route, legacy=legacy):
+                        subprocess.run(["node", "-e", js, str(path),
+                                        f"/family-tree/{route}#{legacy}"], check=True)
             for path, route in (
                 (out, "/family-tree/#p54"),
                 (out.parent / "tree/index.html", "/family-tree/tree/#p0"),

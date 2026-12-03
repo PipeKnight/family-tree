@@ -11,12 +11,13 @@
 
 ## Research tracking
 
-- Keep the Russian [source index](SOURCES.ru.md) current. Distinguish the original record, an index or transcription, and an unverified catalogue lead. List the exact facts and people supported, and state what remains unproven. Keep private correspondence and identifying details of living people out of the public index.
+- Keep the Russian [source index](SOURCES.ru.md) current. Distinguish the original record, an index or transcription, and an unverified catalogue lead. Index every relevant public source used or mentioned, including incidental mentions, alternate editions, and secondary leads. List the exact facts and people supported, state what remains unproven, and group links by source type without treating mirrors as corroboration. Keep private correspondence and identifying details of living people out of the public index.
 - Track outgoing research as one Russian draft per file in [the request queue](requests/README.ru.md). Record the recipient, archive references, purpose, and current status. Use placeholders for the applicant and private attachments. A draft is not permission to send; mark requests as sent only after verification.
 
 ## GEDCOM, publication, and viewer
 
 - Keep names in the original Cyrillic, using GEDCOM 5.5.1 `NAME.ROMN` for Latin transliteration and `GIVN`/`SURN` where known. Prefer a documented Latin spelling when available; retain useful variants for search. Do not invent patronymics or surnames. Keep stable IDs.
+- Keep public card URLs stable via `data/public-ids.json`. Assign new people unused IDs; do not recycle existing, redirected, or reserved ones. If records are merged, redirect retired URLs to the surviving card. Only the owner uses `p0`, and `p54` stays unused.
 - The graph is one pannable, zoomable board. Show all public people and their recorded connections at once, with unrelated or unlinked groups clearly separate. Selecting a person opens their card and moves the camera to them; it must never hide other branches, change the layout, or filter by generation. Keep the list view, search, and visually distinct hypotheses.
 - `data/public.ged` is the source for the public site, not the full working tree. Keep the English README primary, link its Russian version, and maintain the permanent GitHub Pages link. Regenerate the plain-text `PEOPLE.md` and the site's crawlable name index from the public data; exclude masked entries. Verify the change and its data diff before publishing.
 - After changing the public GEDCOM, run `python3 scripts/name_index.py data/public.ged > PEOPLE.md`, `python3 scripts/render.py --public data/public.ged dist/index.html`, and `python3 -m unittest discover -s tests -v`.

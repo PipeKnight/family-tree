@@ -775,7 +775,12 @@ function selectPerson(id,updateHash,reveal=true) {
 }
 function applyRoute(){
   const p=params(), list=model.page==="list" || (!site&&(p.get("view")==="list" || p.has("q")));
-  const target=hashId();
+  let target=hashId();
+  const redirects=model.redirects || {};
+  if(Object.hasOwn(redirects,target)){
+    target=redirects[target];
+    history.replaceState(null,"",(location.search||"")+"#"+target);
+  }
   // Unknown bookmarks show the whole board, without selecting the owner
   // or rewriting the URL to a different person.
   selected=Object.hasOwn(people,target)?target:!target&&!list?homePerson:null;

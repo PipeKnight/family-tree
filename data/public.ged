@@ -143,71 +143,6 @@
 1 _STATUS HYPOTHESIS
 1 SOUR @S13@
 1 FAMS @F26@
-0 @H14@ INDI
-1 NAME Павел Осипович /Масленников/
-2 GIVN Павел Осипович
-2 SURN Масленников
-2 ROMN Pavel Osipovich /Maslennikov/
-3 TYPE Cyrillic transliteration
-3 GIVN Pavel Osipovich
-3 SURN Maslennikov
-1 _PUBLIC Y
-1 SEX M
-1 _STATUS HYPOTHESIS
-1 SOUR @S15@
-1 BIRT
-2 DATE 1870
-1 RESI
-2 DATE 1930
-2 PLAC Верхний Тагил
-1 FAMS @F27@
-1 _IDENTITY ARCHIVE_CANDIDATE
-0 @H15@ INDI
-1 NAME Арина Ларионовна /Масленникова/
-2 GIVN Арина Ларионовна
-2 SURN Масленникова
-2 ROMN Arina Larionovna /Maslennikova/
-3 TYPE Cyrillic transliteration
-3 GIVN Arina Larionovna
-3 SURN Maslennikova
-1 NAME Ирина Ларионовна /Масленникова/
-2 TYPE aka
-2 GIVN Ирина Ларионовна
-2 SURN Масленникова
-2 ROMN Irina Larionovna /Maslennikova/
-3 TYPE Cyrillic transliteration
-3 GIVN Irina Larionovna
-3 SURN Maslennikova
-1 _PUBLIC Y
-1 SEX F
-1 _STATUS HYPOTHESIS
-1 SOUR @S15@
-1 BIRT
-2 DATE ABT 1874
-1 RESI
-2 DATE 1930
-2 PLAC Верхний Тагил
-1 FAMS @F27@
-1 _IDENTITY ARCHIVE_CANDIDATE
-0 @H16@ INDI
-1 NAME Валентин Павлович /Масленников/
-2 GIVN Валентин Павлович
-2 SURN Масленников
-2 ROMN Valentin Pavlovich /Maslennikov/
-3 TYPE Cyrillic transliteration
-3 GIVN Valentin Pavlovich
-3 SURN Maslennikov
-1 _PUBLIC Y
-1 SEX M
-1 _STATUS HYPOTHESIS
-1 SOUR @S15@
-1 BIRT
-2 DATE ABT 1914
-1 RESI
-2 DATE 1930
-2 PLAC Верхний Тагил
-1 FAMC @F27@
-1 _IDENTITY ARCHIVE_CANDIDATE
 0 @H17@ INDI
 1 NAME Мария Павловна /Масленникова/
 2 GIVN Мария Павловна
@@ -401,13 +336,28 @@
 3 GIVN Arina Larionovna
 3 SURN Maslennikova
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX F
-1 _STATUS UNVERIFIED
 1 FAMS @F08@
 1 SOUR @S30@
-1 FAMS @F48@
-1 _IDENTITY FAMILY_CANDIDATE
+1 FAMS @F27@
+1 _STATUS CONFIRMED
+1 SOUR @S15@
+1 BIRT
+2 DATE ABT 1874
+2 SOUR @S15@
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+2 SOUR @S15@
+1 NAME Ирина Ларионовна /Масленникова/
+2 TYPE aka
+2 GIVN Ирина Ларионовна
+2 SURN Масленникова
+2 ROMN Irina Larionovna /Maslennikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Larionovna
+3 SURN Maslennikova
+2 SOUR @S15@
 0 @I19@ INDI
 1 NAME Павел Осипович /Масленников/
 2 GIVN Павел Осипович
@@ -417,14 +367,20 @@
 3 GIVN Pavel Osipovich
 3 SURN Maslennikov
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX M
-1 _STATUS UNVERIFIED
 1 FAMS @F08@
 1 SOUR @S30@
 1 FAMC @F36@
-1 FAMS @F48@
-1 _IDENTITY FAMILY_CANDIDATE
+1 FAMS @F27@
+1 _STATUS CONFIRMED
+1 SOUR @S15@
+1 BIRT
+2 DATE 1870
+2 SOUR @S15@
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+2 SOUR @S15@
 0 @I20@ INDI
 1 NAME Евдокия /Ефремова/
 2 GIVN Евдокия
@@ -563,13 +519,19 @@
 3 GIVN Valentin Pavlovich
 3 SURN Maslennikov
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 FAMS @F13@
 1 FAMC @F47@
-1 FAMC @F48@
+1 FAMC @F27@
 1 _STATUS CONFIRMED
-1 _IDENTITY FAMILY_CANDIDATE
+1 SOUR @S15@
+1 BIRT
+2 DATE ABT 1914
+2 SOUR @S15@
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+2 SOUR @S15@
 0 @I31@ INDI
 1 NAME Иван Павлович /Масленников/
 2 GIVN Иван Павлович
@@ -1038,12 +1000,13 @@
 1 NOTE ГААОСО ф. Р-1, оп. 2, д. 16769 (15644), л. 29.
 0 @F27@ FAM
 1 _STATUS CONFIRMED
-1 HUSB @H14@
-1 WIFE @H15@
-1 CHIL @H16@
+1 HUSB @I19@
+1 WIFE @I18@
+1 CHIL @I30@
 1 CHIL @H17@
 1 CHIL @H18@
 1 SOUR @S15@
+1 NOTE Состав семьи по архивной карточке 1930 г.; Ивана в списке нет.
 0 @S16@ SOUR
 1 TITL Семейные сведения, подтверждённые владельцем древа; карточки Genotek
 1 NOTE Имя и родственная связь сверены по семейному древу.
@@ -1868,11 +1831,6 @@
 1 CHIL @H17@
 1 CHIL @I91@
 1 NOTE Список сестёр и братьев из семейного рассказа. Родительская пара не задана — её подтверждает только поимённый документ.
-0 @F48@ FAM
-1 HUSB @I19@
-1 WIFE @I18@
-1 CHIL @I30@
-1 _STATUS CONFIRMED
 0 @I53@ INDI
 1 NAME Н***я В***а /А***а/
 1 _PUBLIC Y
