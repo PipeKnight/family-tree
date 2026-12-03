@@ -32,7 +32,7 @@ def names_index(path):
         "| Русское имя | Latin transliteration | Фамилия, имя, отчество |",
         "| --- | --- | --- |",
     ]
-    for row in sorted(names, key=lambda a: a[0].casefold()):
+    for row in sorted(names, key=lambda row: (tuple(cell.casefold() for cell in row), row)):
         lines.append("| " + " | ".join(x.replace("|", r"\|") for x in row) + " |")
     return "\n".join(lines) + "\n"
 

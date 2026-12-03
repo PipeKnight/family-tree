@@ -61,6 +61,17 @@ class RendererTests(unittest.TestCase):
         edited = self.example.replace("1 _PUBLIC Y\n", "", 1)
         self.assertEqual(len(self.build(edited, public=False)["people"]), 6)
 
+    def test_public_name_index_matches_checked_in_file_across_hash_seeds(self):
+        import os
+        root = SCRIPT.parent.parent
+        for seed in ("0", "1", "25", "338"):
+            with self.subTest(hash_seed=seed):
+                output = subprocess.run(
+                    [sys.executable, root / "scripts" / "name_index.py", root / "data" / "public.ged"],
+                    check=True, capture_output=True, env={**os.environ, "PYTHONHASHSEED": seed},
+                ).stdout
+                self.assertEqual(output, (root / "PEOPLE.md").read_bytes())
+
     def test_bad_family_link_and_malformed_file_rejected(self):
         for changed in (
             self.example.replace("1 CHIL @DEMO3@", "1 CHIL @UNKNOWN@"),
