@@ -36,7 +36,7 @@ h3{margin:1rem 0 .25rem;font-size:1.06rem}
 .directory{max-width:1200px;margin:0 auto 2rem;padding:1rem clamp(.75rem,2.4vw,1.3rem)}
 .directory ul{columns:3 15rem;padding-left:1.35rem}.directory li{break-inside:avoid;padding:.15rem 0;overflow-wrap:anywhere}
 .directory a{color:var(--accent)}
-.site-footer{max-width:1200px;margin:1.75rem auto 0;padding:1rem clamp(.75rem,2.4vw,1.3rem) 2rem;border-top:1px solid var(--line);font-size:.875rem;color:var(--muted)}
+.site-footer{max-width:1200px;margin:1.75rem auto 0;padding:1rem clamp(.75rem,2.4vw,1.3rem) 2rem;border-top:1px solid var(--line);font-size:.875rem;color:var(--muted);display:flex;flex-wrap:wrap;column-gap:1.35rem;row-gap:.65rem}
 .site-footer a{color:var(--accent);text-underline-offset:.18em}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:700px){main{grid-template-columns:1fr}#results{max-height:10rem}.person-name{line-height:1.13}}
@@ -62,13 +62,15 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .chip{display:grid;place-items:center;position:relative;width:52px;height:53px;flex-shrink:0;border-radius:16px;background:#dfe9e5;color:#2e544a;border:1px solid #aebfb7;font:680 22px/1 system-ui,sans-serif;letter-spacing:-.05em;box-shadow:0 2px 3px #16283f10}
 .sex-M .chip{background:#dcecff;color:#315d93;border-color:#acc8e9}.sex-F .chip{background:#f9e1eb;color:#934d70;border-color:#e4bbce}
 .node:hover .chip{box-shadow:0 0 0 3px #9fb5bd75}.node.is-focus .chip{outline:2.5px solid #24665e;outline-offset:3px}
-.n-name{font-weight:650;font-size:13px;margin-top:8px;line-height:1.25;overflow-wrap:anywhere;max-width:100%}.n-role{font-size:11px;line-height:1.25;color:#536671;margin-top:3px;max-width:100%}
+.n-name{font-weight:650;font-size:13px;margin-top:8px;line-height:1.25;overflow-wrap:anywhere;max-width:100%}.node-date{font-size:11px;line-height:1.25;color:#435760;margin-top:2px;max-width:100%;overflow-wrap:anywhere}
+.summary-date,.identity-hint,.maiden-name{display:block;color:var(--muted);font-size:.84rem;margin-top:.14rem}
+.identity-hint,.maiden-name{overflow-wrap:anywhere}
 .node .question{font:800 11px/1 system-ui;position:absolute;bottom:-4px;right:-5px;background:#fff2db;color:#7a4316;border:1px solid #d5ab7d;border-radius:50%;padding:3px 4px}
 .graph-foot{padding:.55rem .9rem;display:flex;align-items:center;justify-content:space-between;gap:.35rem 1rem;flex-wrap:wrap}.graph-foot p,.line-key{font-size:.78rem;color:var(--muted);margin:0}.sample{width:24px;border-top:2px solid #448074}.sample.hyp{border-top:2px dashed #9b724e}.sample.unv{border-color:#8799a6}
 @media(max-width:680px){#stage{height:clamp(26rem,61vh,34rem)}.graph-head{display:block}.graph-tools{margin-top:.55rem}.toolbar button,.graph-tools button,.graph-tools select{min-height:44px}.graph-tools{gap:.3rem}.graph-tools select{max-width:11rem}.graph-foot{display:block}.line-key{margin-bottom:.2rem}#finder .fields{grid-template-columns:1fr}}
 #stage-shell{position:relative}
 .n-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.n-role{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.node-date{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
 #stage{scrollbar-width:none;touch-action:pan-x pan-y}
 #stage::-webkit-scrollbar{display:none}
 #regions{position:absolute;inset:0;pointer-events:none}
@@ -142,7 +144,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 </section>
 </main>
 __PUBLIC_NAME_INDEX__
-<footer class="site-footer"><a href="https://github.com/PipeKnight/family-tree">Исходный репозиторий на GitHub</a></footer>
+<footer class="site-footer"><a href="https://github.com/PipeKnight/family-tree">Исходный репозиторий на GitHub</a><a href="https://pipeknight.github.io/contacts/">Связаться со мной</a></footer>
 <script type="application/json" id="tree-data">__GEDCOM_DATA__</script>
 <script>
 "use strict";
@@ -166,13 +168,16 @@ const russianMonths = {
   JUL:["июль","июля","июлем"], AUG:["август","августа","августом"], SEP:["сентябрь","сентября","сентябрём"],
   OCT:["октябрь","октября","октябрём"], NOV:["ноябрь","ноября","ноябрём"], DEC:["декабрь","декабря","декабрём"]
 };
-function datePart(value,monthCase=0) {
+function dateParts(value) {
   // Format the reported date, not a calendar conversion. Leave unsupported
   // calendars and unparsed phrases intact instead of guessing at precision.
   const m = /^(?:(@#D(?:GREGORIAN|JULIAN)@|GREGORIAN|JULIAN) )?(?:(?:(0?[1-9]|[12][0-9]|3[01]) )?([A-Z]{3}) )?([0-9]{1,4}(?:\/[0-9]{1,4})?)(?: (BCE)| ?(B\.C\.))?$/.exec(value);
+  return m && (!m[3] || Object.hasOwn(russianMonths,m[3])) ? m : null;
+}
+function datePart(value,monthCase=0) {
+  const m = dateParts(value);
   if (!m) return "";
   const [,calendar,day,month,year,bce,bc] = m;
-  if (month && !Object.hasOwn(russianMonths,month)) return "";
   return [day && String(Number(day)),month && russianMonths[month][day ? 1 : monthCase],year,
           (bce || bc) && "до н. э.",calendar?.includes("JULIAN") && "(ст. ст.)"].filter(Boolean).join(" ");
 }
@@ -197,8 +202,89 @@ function readableDate(raw) {
   }
   return datePart(value) || raw;
 }
-const lifetime = p => [readableDate(p.birth.date), readableDate(p.death.date)].filter(Boolean).join(" · ");
-const eventDetails = event => [readableDate(event.date),event.place].filter(Boolean).join(" · ");
+const dateMonthNumber = Object.fromEntries(
+  Object.keys(russianMonths).map((month,index)=>[month,String(index+1).padStart(2,"0")])
+);
+function compactDate(raw) {
+  const value = raw.trim().replace(/\s+/g," ");
+  function numeric(part) {
+    const m = dateParts(part);
+    if (!m) return "";
+    const [,calendar,day,month,year,bce,bc] = m;
+    const date = [day && day.padStart(2,"0"),month && dateMonthNumber[month],year]
+      .filter(Boolean).join(".");
+    return date + ((bce || bc) ? " до н. э." : "")
+      + (calendar?.includes("JULIAN") ? " ст. ст." : "");
+  }
+  const limits = /^(BET|FROM) (.+?) (AND|TO) (.+)$/.exec(value);
+  if (limits && (limits[1] === "BET") === (limits[3] === "AND")) {
+    const first = numeric(limits[2]), last = numeric(limits[4]);
+    if (first && last) return first+"…"+last;
+  }
+  const modifier = /^(ABT|CAL|EST|BEF|AFT|FROM|TO) (.+)$/.exec(value);
+  if (modifier) {
+    const date = numeric(modifier[2]);
+    const prefixes = {ABT:"ок. ",CAL:"ок. ",EST:"ок. ",BEF:"до ",AFT:"после ",FROM:"с ",TO:"по "};
+    if (date) return prefixes[modifier[1]]+date;
+  }
+  const interpreted = /^INT (.+?) \(.+\)$/.exec(value);
+  if (interpreted && numeric(interpreted[1])) return "ок. "+numeric(interpreted[1]);
+  return numeric(value) || "н/д";
+}
+function boardLifeSpan(person) {
+  if (person.masked) return "";
+  return compactDate(person.birth.date)+" - "+compactDate(person.death.date);
+}
+function lifeEvents(person) {
+  if (person.masked) return [];
+  return [["Рождение",person.birth],["Смерть",person.death]].map(([label,event])=>({
+    label,date:readableDate(event.date),place:event.place
+  }));
+}
+function evidenceHint(person) {
+  if (person.masked) return "";
+  return [typeof person.identityHint==="string"?person.identityHint.trim():"",
+          person.nameEvidence==="hypothesis"?"Отчество указано предположительно":""].filter(Boolean).join(" · ");
+}
+function appendEvidenceHint(host,person,tag) {
+  const hint=evidenceHint(person);
+  if (hint) host.append(create(tag,hint,"identity-hint"));
+}
+function maidenNames(person) {
+  if (person.masked || !Array.isArray(person.maidenNames)) return [];
+  const names=new Map();
+  for (const raw of person.maidenNames) {
+    if (typeof raw==="string" && raw.trim() && !names.has(normalize(raw))) names.set(normalize(raw),raw.trim());
+  }
+  return [...names.values()];
+}
+function appendMaidenName(host,person,tag) {
+  const names=maidenNames(person);
+  if (names.length) host.append(create(tag,"Девичье имя: "+names.join(" · "),"maiden-name"));
+}
+function appendNameVariants(host,person) {
+  if (person.masked) return;
+  appendMaidenName(host,person,"p");
+  const maidenKeys=new Set(maidenNames(person).map(normalize));
+  const other=person.aliases.filter(name=>!maidenKeys.has(normalize(name)));
+  if (other.length) host.append(create("p","Другие имена: "+other.join(", "),"muted"));
+  if (person.romanized.length) host.append(create("p","Латиницей: "+person.romanized.join(", "),"muted"));
+}
+function dateRows(host,person,tag,style) {
+  const dates = lifeEvents(person).filter(event=>event.date).map(({label,date})=>label+": "+date);
+  for (const date of dates) {
+    const row=create(tag,date,style);
+    row.setAttribute("title",date);
+    host.append(row);
+  }
+  return dates;
+}
+function eventRows(host,person) {
+  for (const {label,date,place} of lifeEvents(person)) {
+    const details=[date,place].filter(Boolean).join(" · ");
+    if (details) host.append(create("p",label+": "+details));
+  }
+}
 const ids = Object.keys(people).sort((a,b) => compare(name(a),name(b)));
 const groupByPerson = new Map(), groups = [];
 for (const id of ids) {
@@ -246,9 +332,9 @@ function personButton(id) {
   button.type = "button";
   button.append(create("strong",person.name));
   if (person.status === "hypothesis" && !person.name.includes("?")) button.append(create("span"," ?"));
-  if (lifetime(person)) {
-    button.append(create("br"),create("small",lifetime(person),"muted"));
-  }
+  appendEvidenceHint(button,person,"small");
+  appendMaidenName(button,person,"small");
+  dateRows(button,person,"small","summary-date");
   button.addEventListener("click",()=>selectPerson(id,true));
   return button;
 }
@@ -257,7 +343,8 @@ function listResults() {
   const branch = el("branch").value;
   const visible = ids.filter(id => {
     const person = people[id];
-    const hay = normalize([person.name,...person.aliases,...person.romanized,person.birth.date,person.death.date,lifetime(person)].join(" "));
+    const dates=person.masked?[]:[person.birth.date,person.death.date,...lifeEvents(person).map(event=>event.date)];
+    const hay = normalize([person.name,...person.aliases,...maidenNames(person),...person.romanized,...dates].join(" "));
     return (!branch || String(groupByPerson.get(id)) === branch) && tokens.every(term => hay.includes(term));
   });
   const result = el("results");
@@ -352,11 +439,9 @@ function fullProfile(id) {
   const heading = create("h2",p.name,"person-name"); heading.tabIndex = -1;
   section.append(heading);
   if (!p.masked) section.append(badge(p.status));
-  if (p.aliases.length) section.append(create("p","Другие имена: " + p.aliases.join(", "),"muted"));
-  if (p.romanized.length) section.append(create("p","Латиницей: " + p.romanized.join(", "),"muted"));
-  for (const [label,event] of [["Рождение",p.birth],["Смерть",p.death]]) {
-    if (event.date || event.place) section.append(create("p",label + ": " + eventDetails(event)));
-  }
+  appendEvidenceHint(section,p,"p");
+  appendNameVariants(section,p);
+  eventRows(section,p);
   const onTree=create("a","Показать на древе","profile-tree-link");
   onTree.setAttribute("href",viewURL("tree",id));
   if(!site)onTree.addEventListener("click",ev=>{
@@ -370,7 +455,8 @@ function fullProfile(id) {
 // Lay out the entire GEDCOM once. Selecting a person later only changes the
 // camera and their highlight. A disconnected record gets its own board area.
 function familyBoard() {
-  const GAP=184, ROW=194, PAD=44, TOP=65, HALF=26;
+  // Leave room under two date lines, each of which can wrap.
+  const GAP=184, ROW=240, PAD=44, TOP=65, HALF=26, BELOW_CARD=160;
   const keys=Object.keys(people), fids=Object.keys(families);
   const familyMembers=f=>[...new Set([...f.partners,...f.children])];
   const cmp=(a,b)=>a.localeCompare(b,"en",{numeric:true});
@@ -467,7 +553,7 @@ function familyBoard() {
         positions(row);
       }
     }
-    return {fids,rows,w:Math.max(...rows.filter(Boolean).map(rowCount))*GAP+2*PAD,h:TOP+(rows.length-1)*ROW+149,localX};
+    return {fids,rows,w:Math.max(...rows.filter(Boolean).map(rowCount))*GAP+2*PAD,h:TOP+(rows.length-1)*ROW+189,localX};
   }
   function place(tile, x, y, isMain) {
     const label=isMain?"Основное древо":tile.fids.length?"Отдельная семейная группа":"Отдельная запись";
@@ -498,7 +584,7 @@ function familyBoard() {
         // Longer unions collect the partners on a dedicated lane below the
         // labels. They never cross an unrelated avatar or claim a second union.
         const sx=ps.map(p=>p.x+85);
-        const rail=ps[0].y+116+spread;
+        const rail=ps[0].y+BELOW_CARD+spread;
         junction={x:ps.find(p=>p.id===f.partners[0]).x+85,y:rail};
         for(const p of ps)paths.push(`M${p.x+27},${p.y+HALF} H${p.x+85} V${rail}`);
         if(sx.length>1)paths.push(`M${Math.min(...sx)},${rail} H${Math.max(...sx)}`);
@@ -509,7 +595,7 @@ function familyBoard() {
       if(junction)for(const c of cs){
         const slot=ports.get(c.id), px=c.x+(slot.indexOf(fid)-(slot.length-1)/2)*10;
         const end=c.y-6;
-        const sourceY=ps.length?ps[0].y+116+spread:junction.y;
+        const sourceY=ps.length?ps[0].y+BELOW_CARD+spread:junction.y;
         const childRail=c.y-21-spread;
         // A trunk in a card gutter can cross intermediate generations without
         // crossing a name or avatar. Same-row/ancestral cycles route at edge.
@@ -602,9 +688,15 @@ function graph() {
     const chip=create("span",letters,"chip");chip.setAttribute("aria-hidden","true");
     if(p.status==="hypothesis")chip.append(create("span","?","question"));
     b.append(chip,create("span",p.name,"n-name"));
-    if(!p.masked && lifetime(p))b.append(create("span",lifetime(p),"n-role"));
+    const dates=lifeEvents(p).filter(event=>event.date).map(({label,date})=>label+": "+date);
+    const lifespan=boardLifeSpan(p);
+    if(lifespan){
+      const row=create("span",lifespan,"node-date");
+      row.setAttribute("title",dates.join(" · ") || lifespan);
+      b.append(row);
+    }
     b.setAttribute("aria-controls","graph-details");b.setAttribute("aria-expanded","false");
-    b.setAttribute("aria-label",p.name+(p.status==="hypothesis"?", гипотеза":"")+". Открыть сведения");
+    b.setAttribute("aria-label",[p.name+(p.status==="hypothesis"?", гипотеза":""),evidenceHint(p),...dates,"Открыть сведения"].filter(Boolean).join(". "));
     b.addEventListener("click",()=>selectPerson(v.id,true));
     buttons.set(v.id,b);cards.append(b);
   }
@@ -622,11 +714,9 @@ function boardSelection() {
   const heading=create("h3",p.name);heading.tabIndex=-1;content.append(heading);
   if(!p.masked){
     content.append(badge(p.status));
-    for(const [label,event] of [["Рождение",p.birth],["Смерть",p.death]]){
-      if(event.date||event.place)content.append(create("p",label+": "+eventDetails(event)));
-    }
-    if(p.aliases.length)content.append(create("p",p.aliases.join(", "),"muted"));
-    if(p.romanized.length)content.append(create("p",p.romanized.join(", "),"muted"));
+    appendEvidenceHint(content,p,"p");
+    eventRows(content,p);
+    appendNameVariants(content,p);
   }
   if(!diagram.regions[diagram.position.get(selected).region].isMain)content.append(create("p","Связь с основным древом не установлена.","muted"));
   content.append(kinList(selected));
@@ -727,7 +817,12 @@ function selectPerson(id,updateHash,reveal=true) {
 }
 function applyRoute(){
   const p=params(), list=model.page==="list" || (!site&&(p.get("view")==="list" || p.has("q")));
-  const target=hashId();
+  let target=hashId();
+  const redirects=model.redirects || {};
+  if(Object.hasOwn(redirects,target)){
+    target=redirects[target];
+    history.replaceState(null,"",(location.search||"")+"#"+target);
+  }
   // Unknown bookmarks show the whole board, without selecting the owner
   // or rewriting the URL to a different person.
   selected=Object.hasOwn(people,target)?target:!target&&!list?homePerson:null;
