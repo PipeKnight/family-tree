@@ -118,6 +118,8 @@ ADDRESS_WORD = re.compile(
 
 def vetted_grandparent_event(event, key):
     """Allow only fixed dates and locality-level places, with no free text."""
+    if event.tag == "DEAT" and event.value == "Y" and not event.children:
+        return None  # Death is recorded, but no date or place was supplied.
     if event.value not in {"", "Y"} or not event.children or len(event.children) > 2:
         raise ValueError(f"{key}: invalid GRANDPARENT event")
     seen = set()
@@ -314,6 +316,9 @@ def build_data(roots, public=False, bookmarks=None):
         key = aliases[ref]
         born, died = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT"))
         mode = public_mode(node, key) if public else node.get("_PUBLIC_MODE") or "DATED"
+        death_recorded = mode != "MASKED" and (
+            node.first("DEAT").value.strip().upper() == "Y" or bool(died["date"] or died["place"])
+        )
         if public and mode == "DATED":
             for tag in ("BIRT", "DEAT"):
                 if len(node.all(tag)) > 1 or len(node.first(tag).all("DATE")) > 1:
@@ -354,6 +359,11 @@ def build_data(roots, public=False, bookmarks=None):
             "asChild": [],
             "asParent": [],
         }
+        if death_recorded:
+            tree["people"][key]["deathRecorded"] = True
+        elif mode != "MASKED" and (ref == OWNER_XREF or ref in GRANDPARENT_XREFS):
+            # This display default is not evidence that someone is alive.
+            tree["people"][key]["omitDeathPlaceholder"] = True
         if mode == "OWNER" and ref == OWNER_XREF:
             tree["home"] = key
 
