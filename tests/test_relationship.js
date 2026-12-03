@@ -79,3 +79,50 @@ test("distinct marriage routes that happen to branch at the same offset are not 
   const gs=routes("a","sister").groups;assert.equal(gs.length,2);
   assert(gs.every(g=>g.paths.length===1));
 });
+
+test("a tentative parentless sibling shortcut does not duplicate a confirmed chain",()=>{
+  const {family,routes}=fixture({a:"M",b:"F",brother:"M",sister:"F",parent:"M",peer:"F"});
+  family(["brother"],["a"]);family(["sister"],["b"]);family(["parent"],["brother","sister"]);
+  family([],["brother","sister","peer"],"hypothesis");
+  for(const [x,y] of [["a","b"],["b","a"]]){
+    const gs=routes(x,y).groups;
+    assert.deepEqual(gs.map(g=>g.confirmed),[true]);
+    assert(gs[0].paths[0].some(e=>e.to==="parent"));
+  }
+});
+
+test("a genuinely different, longer tentative ancestry stays available",()=>{
+  const {family,routes}=fixture({a:"M",b:"F",brother:"M",sister:"F",shared:"F",w:"M",x:"F",y:"M"});
+  family(["shared"],["a","b"]);
+  family(["brother"],["a"]);family(["sister"],["b"]);
+  family(["w"],["brother"],"hypothesis");family(["x"],["sister"]);family(["y"],["w","x"]);
+  const gs=routes("a","b").groups;
+  assert.deepEqual(gs.map(g=>g.confirmed),[true,false]);
+  assert.deepEqual(gs[1].paths[0].map(e=>e.to),["brother","w","y","x","sister","b"]);
+});
+
+test("public owner and p91 have one confirmed relation and no duplicate hypothesis",()=>{
+  // Exercise the current published GEDCOM through the real renderer and stable public IDs.
+  const path=require("node:path"), {execFileSync}=require("node:child_process");
+  const cwd=path.resolve(__dirname,"..");
+  const model=JSON.parse(execFileSync(process.env.PYTHON||"python3",["-B","-c",
+    'from pathlib import Path; import json; from scripts.render import build_data, parse; '+
+    'p=Path("data/public.ged"); b=json.loads(p.with_name("public-ids.json").read_text(encoding="utf-8")); '+
+    'print(json.dumps(build_data(parse(p.read_text(encoding="utf-8-sig")),public=True,bookmarks=b)))'],
+    {cwd,encoding:"utf8"}));
+  assert.equal(model.people.p91.masked,true);
+  const adj=graph(model.people,model.families);
+  for(const [x,y] of [["p0","p91"],["p91","p0"]]){
+    const gs=find(adj,x,y).groups;
+    assert(gs.some(g=>g.confirmed));
+    assert(!gs.some(g=>g.paths.some(p=>p.some(e=>e.kind==="sib"&&e.status!=="confirmed"))));
+    assert.equal(gs.filter(g=>!g.confirmed).length,0);
+  }
+});
+
+test("sibling paths across two distinct incomplete households are not erased",()=>{
+  const {family,routes}=fixture({a:"M",b:"F",bridge:"F"});
+  family([],["a","bridge"],"hypothesis");family([],["bridge","b"],"hypothesis");
+  const gs=routes("a","b").groups;assert.deepEqual(gs.map(g=>g.confirmed),[false]);
+  assert.deepEqual(gs[0].paths[0].map(e=>e.to),["bridge","b"]);
+});
