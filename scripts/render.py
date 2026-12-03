@@ -9,7 +9,8 @@ import sys
 
 LINE = re.compile(r"(\d+) (?:(@[^@\s]+@) )?([A-Za-z0-9_]+)(?: (.*))?")
 TEMPLATE = Path(__file__).with_name("tree.html")
-HISTORICAL_BIRTH = 1900
+HISTORICAL_BIRTH = 1921
+HISTORICAL_ESTIMATED_BIRTH = 1918
 # Intentionally conservative: a recent death, even when genuine, is not
 # needed for this historical-only public prototype.
 HISTORICAL_DEATH = 1975
@@ -114,7 +115,13 @@ def build_data(roots, public=False):
             if died["date"]:
                 eligible = historical_date(died["date"], HISTORICAL_DEATH)
             else:
-                eligible = historical_date(born["date"], HISTORICAL_BIRTH)
+                birth_date = born["date"]
+                # Conservative, fixed cutoffs for manually reviewed historical records.
+                # Approximate four-digit census estimates get a wider margin.
+                eligible = historical_date(birth_date, HISTORICAL_BIRTH) or (
+                    birth_date.startswith("ABT ")
+                    and historical_date(birth_date[4:], HISTORICAL_ESTIMATED_BIRTH)
+                )
             if not eligible:
                 raise ValueError(f"{key}: public rendering requires a historical birth/death date")
         names = [" ".join(n.value.replace("/", " ").split()) for n in node.all("NAME") if n.value.strip()]

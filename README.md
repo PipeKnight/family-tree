@@ -1,33 +1,22 @@
-# Семейное древо
+# Family Tree
 
-GEDCOM 5.5.1 как источник данных, интерактивный HTML как результат сборки.
-На старте в репозитории только вымышленное дерево: полная семейная копия
-хранится отдельно и никогда не должна попадать в историю публичного Git.
+[Русская версия](README.ru.md) · **[Open the latest interactive tree](https://pipeknight.github.io/family-tree/)** · [Download the public GEDCOM](data/public.ged)
 
-## Посмотреть дерево
+This repository tracks a public, historical subset of the family tree in GEDCOM 5.5.1. GitHub Actions rebuilds and publishes the standalone HTML from the main branch. For an offline copy, download the `family-tree-html` artifact from the [latest successful build](https://github.com/PipeKnight/family-tree/actions/workflows/render-tree.yml) and open `index.html`.
 
-В **Actions → Render family tree** открой последний успешный запуск и скачай
-артефакт с HTML. Распакуй его и открой `index.html`. Это отдельный файл,
-который работает без подключения к интернету.
+## Reading the tree
 
-Локальная сборка (Python 3, без сторонних библиотек):
+A historical record may identify someone without establishing how they connect to the rest of the tree. A question mark flags a hypothesis. Confirmed family relationships within a historical record do not confirm a connection to another branch.
+
+## Build locally
+
+Requires Python 3; no third-party packages.
 
 ```sh
-python3 scripts/render.py data/example.ged dist/index.html
+python3 scripts/render.py --public data/public.ged dist/index.html
 python3 -m unittest discover -s tests -v
 ```
 
-## Обновить данные
+## Updating the public tree
 
-1. Править полное древо только в закрытой копии. Сохранять стабильные ID GEDCOM.
-2. Для публикации отдельно подготовить и вручную проверить `data/public.ged`.
-   Включать только одобренные исторические сведения, без живых людей, семейных
-   заметок, адресов, контактов и фотографий. Каждый человек в публичной копии
-   требует явной маркировки `1 _PUBLIC Y`. CI не заменяет ручную проверку:
-   после коммита исходный GEDCOM уже виден в истории, даже если сборка упала.
-3. Открывать PR с небольшими, понятными изменениями. Ссылку на первоисточник,
-   архивный шифр и статус проверки сохранять там, где их можно публиковать.
-   Неподтверждённое родство помечать `?`, не объединять тёзок по одному имени.
-
-Сборка использует проверенный `data/public.ged`, когда он добавлен, иначе
-синтетический `data/example.ged`.
+Keep the full working GEDCOM outside this public repository. Commit only the reviewed historical export at `data/public.ged`. Do not include living or potentially living people, private notes, photographs, addresses, or contact details. Use stable GEDCOM IDs and cite publishable archival sources. The public renderer requires an explicit `1 _PUBLIC Y` marker on every individual, but CI is not a substitute for review: a rejected commit is still visible in Git history.

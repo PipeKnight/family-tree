@@ -48,6 +48,14 @@ class RendererTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     self.build(changed)
 
+    def test_historical_birth_cutoffs(self):
+        for value in ("1921", "ABT 1918"):
+            with self.subTest(value=value):
+                self.build(self.example.replace("12 MAR 1848", value, 1))
+        for value in ("1922", "ABT 1919", "AFT 1890"):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                self.build(self.example.replace("12 MAR 1848", value, 1))
+
     def test_local_render_does_not_require_public_marker(self):
         edited = self.example.replace("1 _PUBLIC Y\n", "", 1)
         self.assertEqual(len(self.build(edited, public=False)["people"]), 6)

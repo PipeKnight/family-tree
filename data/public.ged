@@ -1,0 +1,194 @@
+0 HEAD
+1 SOUR FAMILY-TREE-PUBLIC
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @S2@ SOUR
+1 TITL Открытый список: Иван Иванович Лупашин, 1886
+1 NOTE https://ru.openlist.wiki/Лупашин_Иван_Иванович_(1886)
+0 @S3@ SOUR
+1 TITL Открытый список: Антон Иванович Лупашин, 1875
+1 NOTE https://ru.openlist.wiki/Лупашин_Антон_Иванович_(1875)
+0 @S4@ SOUR
+1 TITL Открытый список: Фёдор Сергеевич Лупашин, 1894
+1 NOTE https://ru.openlist.wiki/Лупашин_Федор_Сергеевич_(1894)
+0 @S5@ SOUR
+1 TITL Открытый список: Матрёна Андреевна Лупашина, 1893
+1 NOTE https://ru.openlist.wiki/Лупашина_Матрена_Андреевна_(1893)
+0 @S6@ SOUR
+1 TITL Открытый список: Александра Фёдоровна Лупашина, 1921
+1 NOTE https://ru.openlist.wiki/Лупашина_Александра_Федоровна_(1921)
+0 @S7@ SOUR
+1 TITL Книга памяти Никольского района, с. 143–144
+1 NOTE https://km-penza.ru/wp-content/uploads/2022/05/Книга-Памяти-Никольского-района.pdf#page=143
+0 @H01@ INDI
+1 NAME Иван Иванович /Лупашин/
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE 1886
+2 PLAC Чернозерье, Пензенская область
+1 SOUR @S2@
+0 @H02@ INDI
+1 NAME Антон Иванович /Лупашин/
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE 1875
+2 PLAC Базарная Кеньша, Пензенская область
+1 SOUR @S3@
+0 @H03@ INDI
+1 NAME Фёдор Сергеевич /Лупашин/
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE 1894
+2 PLAC Чернозерье, Пензенская область
+1 SOUR @S4@
+0 @H04@ INDI
+1 NAME Матрёна Андреевна /Лупашина/
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE 1893
+2 PLAC Чернозерье, Пензенская область
+1 SOUR @S5@
+0 @H05@ INDI
+1 NAME Александра Фёдоровна /Лупашина/
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE 1921
+2 PLAC Чернозерье, Пензенская область
+1 SOUR @S6@
+0 @H06@ INDI
+1 NAME Егор Осипович /Лупашин/
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE 1902
+2 PLAC Базарная Кеньша, Пензенская область
+1 SOUR @S7@
+0 @H07@ INDI
+1 NAME Иван Сафронович /Лупашин/
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE 1900
+2 PLAC Базарная Кеньша, Пензенская область
+1 SOUR @S7@
+0 @S11@ SOUR
+1 TITL ЦАМО: донесение, уточняющее потери, строка 22
+1 NOTE Ф. 58, оп. 18004, д. 776; ОБД Мемориал, ID 58895940.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=58895940
+0 @H10@ INDI
+1 NAME Пётр Константинович /Ломанов/
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 BIRT
+2 DATE 1907
+2 PLAC Лукьяново, Малоярославецкий район, Калужская область
+1 SOUR @S11@
+0 @S13@ SOUR
+1 TITL ЦАМО: донесение, уточняющее потери, строка 32
+1 NOTE Ф. 58, оп. 18004, д. 211; ОБД Мемориал, ID 57418659.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=57418659
+0 @S14@ SOUR
+1 TITL ОБД Мемориал: дополнительные карточки Сергея Ефимовича
+1 NOTE Ф. 58, оп. 18004, д. 474: https://obd-memorial.ru/html/info.htm?id=57845084
+1 NOTE Головинский ОВК: https://obd-memorial.ru/html/info.htm?id=87356681
+1 NOTE Измайловский ОВК: https://obd-memorial.ru/html/info.htm?id=87109708
+0 @H12@ INDI
+1 NAME Сергей Ефимович /Ломанов/
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE 1900
+2 PLAC Лукьяново, Малоярославецкий район, Калужская область
+1 SOUR @S13@
+1 SOUR @S14@
+0 @S15@ SOUR
+1 TITL ГАСО: Раскулаченные. Свердловская область, карточка Павла Осиповича Масленникова
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/15466/
+1 NOTE ГАСО ф. Р-88, оп. 21, д. 55, л. 75.
+1 NOTE ГААОСО ф. Р-1, оп. 2, д. 16769 (15644), л. 29.
+0 @H14@ INDI
+1 NAME Павел Осипович /Масленников/
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE 1870
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+1 SOUR @S15@
+1 FAMS @F27@
+0 @H15@ INDI
+1 NAME Арина Ларионовна /Масленникова/
+1 NAME Ирина Ларионовна /Масленникова/
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE ABT 1874
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+1 SOUR @S15@
+1 FAMS @F27@
+0 @H16@ INDI
+1 NAME Валентин Павлович /Масленников/
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE ABT 1914
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+1 SOUR @S15@
+1 FAMC @F27@
+0 @H17@ INDI
+1 NAME Мария Павловна /Масленникова/
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE ABT 1916
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+1 SOUR @S15@
+1 FAMC @F27@
+0 @H18@ INDI
+1 NAME Анна Павловна /Масленникова/
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE ABT 1918
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+1 SOUR @S15@
+1 FAMC @F27@
+0 @F27@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @H14@
+1 WIFE @H15@
+1 CHIL @H16@
+1 CHIL @H17@
+1 CHIL @H18@
+1 SOUR @S15@
+0 TRLR
