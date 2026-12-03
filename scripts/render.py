@@ -93,7 +93,6 @@ GRANDPARENT_BIRTH_CUTOFF = 1950
 # This is individual consent, not a way to make other living records public.
 OWNER_XREF = "@I52@"
 OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
-OWNER_LEGACY_ANCHOR = "p54"
 PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@H09@", "@I93@", "@I94@"}
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 VETTED_DATE = re.compile(r"(?:(?:([0-9]{1,2}) )?(" + "|".join(MONTHS) + r") )?([0-9]{4})")
@@ -251,8 +250,6 @@ def build_data(roots, public=False):
     people = {}
     families = {}
     aliases = {}
-    owner_shown = any(r.tag == "INDI" and r.xref == OWNER_XREF
-                      and r.get("_PUBLIC_MODE") == "OWNER" for r in roots)
     for record in roots:
         if record.tag not in {"INDI", "FAM"}:
             continue
@@ -260,21 +257,14 @@ def build_data(roots, public=False):
             raise ValueError(f"missing identifier on {record.tag} record")
         # No internal database IDs in the generated snapshot.
         key = f"p{len(people) + 1}" if record.tag == "INDI" else f"f{len(families) + 1}"
-        if owner_shown and record.tag == "INDI":
-            if record.xref == OWNER_XREF:
-                key = "p0"
-            elif key == OWNER_LEGACY_ANCHOR:
-                # The old bookmark stays reserved even if later edits put a
-                # different person at this position in the GEDCOM.
-                key += "-record"
+        if record.tag == "INDI" and record.xref == OWNER_XREF and record.get("_PUBLIC_MODE") == "OWNER":
+            key = "p0"
         aliases[record.xref] = key
         (people if record.tag == "INDI" else families)[record.xref] = record
     if not people:
         raise ValueError("no individual records found")
 
     tree = {"people": {}, "families": {}}
-    if owner_shown:
-        tree["legacyAnchors"] = {OWNER_LEGACY_ANCHOR: "p0"}
     for ref, node in people.items():
         key = aliases[ref]
         born, died = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT"))

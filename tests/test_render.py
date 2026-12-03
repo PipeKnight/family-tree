@@ -215,7 +215,7 @@ class RendererTests(unittest.TestCase):
         fixture = self.owner_fixture()
         tree = self.build(fixture)
         self.assertEqual(tree["home"], "p0")
-        self.assertEqual(tree["legacyAnchors"], {"p54": "p0"})
+        self.assertNotIn("legacyAnchors", tree)
         owner = tree["people"][tree["home"]]
         self.assertEqual(owner["name"], "Лев Вымышленный")
         self.assertEqual(owner["birth"], {"date": "7 JUL 1999", "place": "Москва"})
@@ -463,7 +463,6 @@ for (const cw of [390,1280]){
   if(data.page==="list"){
     const original=new URL(route,"https://demo.invalid");
     const q=original.searchParams.get("q");
-    const legacy=original.hash==="#p54";
     assert(get("tree-panel").hidden&&!get("finder").hidden);
     assert.equal(get("results").children.length,0);
     assert.equal(get("tree-mode").getAttribute("href"),"../tree/#p0");
@@ -476,10 +475,9 @@ for (const cw of [390,1280]){
       get("query").value="zz-no-results-zz";get("query").emit("input");
       assert.deepEqual(active(),[]);assert(get("list-panel").hidden);assert(get("name-index").hidden);
       assert.equal(location.searchParams.get("q"),"zz-no-results-zz");
-    }else if(legacy){
-      assert.equal(location.hash,"#p0");assert.deepEqual(active(),[home]);
     }else{
       assert.deepEqual(active(),[]);assert(get("list-panel").hidden);assert(!get("name-index").hidden);
+      assert.equal(location.hash,original.hash);
     }
     get("query").value="";get("query").emit("input");
     assert.deepEqual(active(),[]);assert(!get("name-index").hidden);assert(!location.search);
@@ -495,7 +493,15 @@ for (const cw of [390,1280]){
     assert.equal(get("people").children,cards);assert.equal(get("wires").children,edges);
     assert.deepEqual(coords(),snapshot);assert(relatives(mum).every(p=>byPerson(p)));
   }
-  assert.equal(cards.length,Object.keys(data.people).length);assert.equal(location.hash,"#"+home);
+  assert.equal(cards.length,Object.keys(data.people).length);
+  const oldBookmark=new URL(route,"https://demo.invalid").hash==="#p54";
+  assert.equal(location.hash,oldBookmark?"#p54":"#"+home);
+  if(oldBookmark){
+    assert(!cards.some(card=>card.getAttribute("aria-current")==="true"));
+    assert(get("graph-details").hidden);
+    click("home");assert.equal(location.hash,"#p0");
+    assert.equal(byPerson(home).getAttribute("aria-current"),"true");fixed();
+  }
   assert(get("list-panel").hidden&&!get("tree-panel").hidden&&get("graph-details").hidden);
   assert(byPerson(grandmother));
   if(data.page!=="standalone"){
@@ -581,6 +587,7 @@ for (const cw of [390,1280]){
             for path, route in (
                 (out, "/family-tree/#p54"),
                 (out.parent / "tree/index.html", "/family-tree/tree/#p0"),
+                (out.parent / "tree/index.html", "/family-tree/tree/#p54"),
                 (out.parent / "list/index.html", "/family-tree/list/"),
                 (out.parent / "list/index.html", "/family-tree/list/?q=Антон"),
                 (out.parent / "list/index.html", "/family-tree/list/#p54"),

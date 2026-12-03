@@ -221,11 +221,7 @@ for (const id of ids) {
 el("subtitle").textContent = model.mode === "demo"
   ? "Демонстрация на вымышленных данных. Выберите человека, чтобы перейти по связям."
   : "Выберите человека, чтобы перейти по связям. Знак «?» отмечает гипотезу.";
-const rawHashId = () => location.hash.slice(1);
-const hashId = () => {
-  const raw = rawHashId(), legacy = model.legacyAnchors || {};
-  return Object.hasOwn(legacy,raw) ? legacy[raw] : raw;
-};
+const hashId = () => location.hash.slice(1);
 const openNormally = e => !(e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button>0);
 const site = model.page && model.page !== "standalone";
 const params = () => new URLSearchParams(location.search || "");
@@ -240,7 +236,7 @@ function viewURL(view,id="",query="",branch=""){
 const leaves = ids.filter(id=>people[id].masked && people[id].asChild.length && !people[id].asParent.length);
 const broadest = groups.reduce((a,b)=>a.length>=b.length?a:b);
 const homePerson = Object.hasOwn(people,model.home) ? model.home : leaves.length === 1 ? leaves[0] : broadest.reduce((a,b)=>Number(people[b].asChild.length>0)+Number(people[b].asParent.length>0)>Number(people[a].asChild.length>0)+Number(people[a].asParent.length>0)?b:a);
-let selected = Object.hasOwn(people,hashId()) ? hashId() : homePerson;
+let selected = null;
 let mode = "tree";
 
 
@@ -617,7 +613,9 @@ function graph() {
 }
 function boardSelection() {
   if(activeCard){activeCard.classList.remove("is-focus");activeCard.removeAttribute("aria-current");activeCard.setAttribute("aria-expanded","false");}
-  activeCard=buttons.get(selected);activeCard.classList.add("is-focus");activeCard.setAttribute("aria-current","true");activeCard.setAttribute("aria-expanded",String(showDetail));
+  activeCard=buttons.get(selected);
+  if(!activeCard){detail.hidden=true;return;}
+  activeCard.classList.add("is-focus");activeCard.setAttribute("aria-current","true");activeCard.setAttribute("aria-expanded",String(showDetail));
   detail.hidden=!showDetail;
   if(!showDetail)return;
   const p=people[selected], content=document.createDocumentFragment();
@@ -649,14 +647,16 @@ function setMode(m){
       zoom=Math.min(1,Math.max(.82,stage.clientHeight*.82/424));
       el("scale").textContent=Math.round(100*zoom)+"%";
     }
-    boardSelection();sizeWorld();focusCamera(selected,!showDetail);
+    boardSelection();sizeWorld();
+    if(selected)focusCamera(selected,!showDetail);
+    else fitBoard();
     const directory=el("name-index");
     if(directory)directory.hidden=false;
   }
   listResults();
 }
 function navLinks(){
-  const treeTarget=mode==="tree" ? selected : (!params().has("q") && !params().has("branch") && Object.hasOwn(people,hashId()) ? hashId() : homePerson);
+  const treeTarget=mode==="tree" ? selected || homePerson : (!params().has("q") && !params().has("branch") && Object.hasOwn(people,hashId()) ? hashId() : homePerson);
   el("tree-mode").setAttribute("href",viewURL("tree",treeTarget));
   el("list-mode").setAttribute("href",viewURL("list"));
 }
@@ -677,10 +677,13 @@ el("home").onclick=()=>{
   selectPerson(homePerson,true,false);focusCamera(homePerson,true);stage.focus({preventScroll:true});
 };
 el("smaller").onclick=()=>magnify(zoom/1.22);el("larger").onclick=()=>magnify(zoom*1.22);
-el("fit").onclick=()=>{
-  if(showDetail){showDetail=false;boardSelection();}
+function fitBoard(){
   magnify(Math.min(1.3,(stage.clientWidth-16)/diagram.w,(stage.clientHeight-16)/diagram.h));
   stage.scrollTo(diagram.w*zoom/2,diagram.h*zoom/2);
+}
+el("fit").onclick=()=>{
+  if(showDetail){showDetail=false;boardSelection();}
+  fitBoard();
 };
 let drag=null;
 stage.addEventListener("pointerdown",e=>{
@@ -708,7 +711,7 @@ function selectPerson(id,updateHash,reveal=true) {
   selected=id;
   showDetail=reveal;
   if (mode === "tree") {
-    if (updateHash && rawHashId() !== id) history.pushState(null,"","#" + id);
+    if (updateHash && hashId() !== id) history.pushState(null,"","#" + id);
     listResults();navLinks();
     if(updateHash)finder(false);
     boardSelection();focusCamera(selected);
@@ -725,14 +728,16 @@ function selectPerson(id,updateHash,reveal=true) {
 function applyRoute(){
   const p=params(), list=model.page==="list" || (!site&&(p.get("view")==="list" || p.has("q")));
   const target=hashId();
-  selected=Object.hasOwn(people,target)?target:homePerson;
-  if((target!==rawHashId()&&Object.hasOwn(people,target))||(!list&&!rawHashId())){
-    history.replaceState(null,"",(location.search||"")+"#"+selected);
+  // Unknown bookmarks show the whole board, without selecting the owner
+  // or rewriting the URL to a different person.
+  selected=Object.hasOwn(people,target)?target:!target&&!list?homePerson:null;
+  if(!list&&!target){
+    history.replaceState(null,"",(location.search||"")+"#"+homePerson);
   }
   el("query").value=list?(p.get("q")||""):"";
   const branch=p.get("branch");
   el("branch").value=list&&groups.some((_,i)=>String(i)===branch)?branch:"";
-  showDetail=selected!==homePerson;
+  showDetail=Boolean(selected&&selected!==homePerson);
   setMode(list?"list":"tree");navLinks();
 }
 function changedFilters(){
