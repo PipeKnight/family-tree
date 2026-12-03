@@ -1218,11 +1218,11 @@
 3 GIVN Matvei Savelev
 3 SURN Maslenikov
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 1735
+2 DATE ABT 1738
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMC @F32@
 1 FAMS @F33@
@@ -1234,6 +1234,7 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Matvei Savelevich
 3 SURN Maslenikov
+1 SOUR @S67@
 0 @I60@ INDI
 1 NAME Анастасия Стефанова /Масленикова/
 2 GIVN Анастасия Стефанова
@@ -1243,11 +1244,11 @@
 3 GIVN Anastasiya Stefanova
 3 SURN Maslenikova
 1 SEX F
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 1742
+2 DATE ABT 1745
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMS @F33@
 1 NAME Анастасия Стефановна /Масленикова/
@@ -1258,6 +1259,7 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Anastasiya Stefanovna
 3 SURN Maslenikova
+1 SOUR @S67@
 0 @I61@ INDI
 1 NAME Ефим Матвеев /Маслеников/
 2 GIVN Ефим Матвеев
@@ -1284,6 +1286,7 @@
 3 SURN Maslenikov
 1 SOUR @S58@
 1 FAMC @F74@
+1 SOUR @S67@
 0 @I62@ INDI
 1 NAME Марина Тимофеева /Масленикова/
 2 GIVN Марина Тимофеева
@@ -1722,11 +1725,20 @@
 1 HUSB @I58@
 1 CHIL @I59@
 0 @F33@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 HUSB @I59@
 1 WIFE @I60@
 1 CHIL @I61@
+1 SOUR @S67@
+1 MARR Y
+2 SOUR @S67@
+1 CHIL @I139@
+1 CHIL @I140@
+1 CHIL @I141@
+1 CHIL @I142@
+1 CHIL @I143@
+1 CHIL @I144@
 0 @F34@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S30@
@@ -2793,6 +2805,7 @@
 2 SOUR @S66@
 1 FAMS @F73@
 1 FAMC @F74@
+1 _IDENTITY RECORD_1827
 0 @I137@ INDI
 1 NAME Евдокия Михеева
 2 GIVN Евдокия Михеева
@@ -2840,4 +2853,111 @@
 1 SOUR @S58@
 1 SOUR @S66@
 1 NOTE Гипотеза о братстве двух Матвеевых Маслениковых Верхнего Тагила. Фамилия, имя отца, завод и поколения совпадают. Имена общего отца и матери документом не установлены.
+1 SOUR @S67@
+1 NOTE В 1791 г. найдены братья Ефим и Степан. Степана из 1827 г. вероятно можно с ним отождествить, но расчётные годы рождения отличаются на четыре года. Тождество не устанавливаем автоматически.
+0 @S67@ SOUR
+1 TITL ГАСО: исповедная ведомость Верхне-Тагильского завода, 1791, двор № 45
+1 NOTE Ф. 6, оп. 3, д. 2, левая страница разворота напротив л. 61; УР-39. https://metriki.gaso-ural.ru/show/images/411812/
+1 NOTE Матвей Савельев Маслеников 53, жена Настасья Степанова 46; их дети: Ефим 23, Иов 19, Степан 13, Евдокия 30 (цифра исправлена писцом), Прасковья 22, Марина 15 и Васса 9.
+1 NOTE Двор № 46 принадлежит другой семье; Матвей Осипов оттуда не тождествен Матвею Савельеву. Степана 1791 г. пока не сливаем с человеком того же имени из 1827 г., которому указали 45 лет.
+0 @I139@ INDI
+1 NAME Степан Матвеев /Маслеников/
+2 GIVN Степан Матвеев
+2 SURN Маслеников
+2 ROMN Stepan Matveev /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Matveev
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S67@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1778
+2 SOUR @S67@
+1 FAMC @F33@
+1 ASSO @I136@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+1 _IDENTITY RECORD_1791
+0 @I140@ INDI
+1 NAME Иов Матвеев /Маслеников/
+2 GIVN Иов Матвеев
+2 SURN Маслеников
+2 ROMN Iov Matveev /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Iov Matveev
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S67@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1772
+2 SOUR @S67@
+1 FAMC @F33@
+0 @I141@ INDI
+1 NAME Евдокия Матвеева /Масленикова/
+2 GIVN Евдокия Матвеева
+2 SURN Масленикова
+2 ROMN Evdokiya Matveeva /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Matveeva
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S67@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1761
+2 SOUR @S67@
+1 FAMC @F33@
+0 @I142@ INDI
+1 NAME Прасковья Матвеева /Масленикова/
+2 GIVN Прасковья Матвеева
+2 SURN Масленикова
+2 ROMN Praskovya Matveeva /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Matveeva
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S67@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1769
+2 SOUR @S67@
+1 FAMC @F33@
+0 @I143@ INDI
+1 NAME Марина Матвеева /Масленикова/
+2 GIVN Марина Матвеева
+2 SURN Масленикова
+2 ROMN Marina Matveeva /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marina Matveeva
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S67@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1776
+2 SOUR @S67@
+1 FAMC @F33@
+0 @I144@ INDI
+1 NAME Васса Матвеева /Масленикова/
+2 GIVN Васса Матвеева
+2 SURN Масленикова
+2 ROMN Vassa Matveeva /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa Matveeva
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S67@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S67@
+1 FAMC @F33@
 0 TRLR
