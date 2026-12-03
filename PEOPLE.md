@@ -56,8 +56,10 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Иван Сафронович Лупашин | Ivan Safronovich Lupashin | Лупашин Иван Сафронович |
 | Иван Фёдоров Меринов | Ivan Fyodorov Merinov | Меринов Иван Фёдоров |
 | Ирина Ларионовна Масленникова | Irina Larionovna Maslennikova | Масленникова Ирина Ларионовна |
+| Ирина Сергеевна Лупашина | Irina Sergeevna Lupashina | Лупашина Ирина Сергеевна |
 | Клавдия Глинских | Klavdiya Glinskikh |  |
 | Константин Осипов Масленников | Konstantin Osipov Maslennikov | Масленников Константин Осипов |
+| Лидия Филипповна Фалькова | Lidiya Filippovna Falkova | Фалькова Лидия Филипповна |
 | Людмила Масленникова | Lyudmila Maslennikova |  |
 | Макар Иванович Лупашин | Makar Ivanovich Lupashin | Лупашин Макар Иванович |
 | Максим Федотов Масленников | Maksim Fedotov Maslennikov | Масленников Максим Федотов |

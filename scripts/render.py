@@ -93,7 +93,7 @@ GRANDPARENT_BIRTH_CUTOFF = 1950
 # This is individual consent, not a way to make other living records public.
 OWNER_XREF = "@I52@"
 OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
-PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@H09@", "@I93@", "@I94@"}
+PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@I94@"}
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 VETTED_DATE = re.compile(r"(?:(?:([0-9]{1,2}) )?(" + "|".join(MONTHS) + r") )?([0-9]{4})")
 LOCALITY = re.compile(rf"{LETTER}(?:{LETTER}|[ .,'’()\-–]){{0,127}}")

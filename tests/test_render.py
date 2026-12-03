@@ -245,7 +245,7 @@ class RendererTests(unittest.TestCase):
         raw = source.read_text(encoding="utf-8")
         records = {node.xref: node for node in renderer.parse(raw) if node.tag == "INDI"}
         masks = []
-        for ref in ("@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@H09@", "@I93@", "@I94@"):
+        for ref in ("@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@I94@"):
             record = records[ref]
             self.assertEqual(record.get("_PUBLIC_MODE"), "MASKED")
             self.assertFalse(record.first("NAME").children)

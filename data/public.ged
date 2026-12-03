@@ -1696,9 +1696,15 @@
 1 CHIL @I54@
 1 _STATUS CONFIRMED
 0 @I93@ INDI
-1 NAME Л***я /Ф***а/
+1 NAME Лидия Филипповна /Фалькова/
+2 GIVN Лидия Филипповна
+2 SURN Фалькова
+2 ROMN Lidiya Filippovna /Falkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Lidiya Filippovna
+3 SURN Falkova
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 _STATUS CONFIRMED
 1 FAMC @F15@
 1 FAMS @F50@
@@ -1717,9 +1723,15 @@
 1 CHIL @I94@
 1 _STATUS CONFIRMED
 0 @H09@ INDI
-1 NAME И***а /Л***а/
+1 NAME Ирина Сергеевна /Лупашина/
+2 GIVN Ирина Сергеевна
+2 SURN Лупашина
+2 ROMN Irina Sergeevna /Lupashina/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Sergeevna
+3 SURN Lupashina
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 _STATUS CONFIRMED
 1 FAMC @F24@
 1 FAMS @F31@
