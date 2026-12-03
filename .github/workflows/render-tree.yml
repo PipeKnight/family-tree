@@ -29,25 +29,29 @@ jobs:
             exit 1
           fi
           if [[ -f data/public.ged ]]; then
-            python3 scripts/render.py --public data/public.ged dist/index.html
+            python3 scripts/render.py --public --site data/public.ged dist/index.html
+            python3 scripts/render.py --public data/public.ged dist/offline/index.html
             python3 scripts/name_index.py data/public.ged > "$RUNNER_TEMP/family-tree-people.md"
             diff -u PEOPLE.md "$RUNNER_TEMP/family-tree-people.md"
           else
-            python3 scripts/render.py --demo data/example.ged dist/index.html
+            python3 scripts/render.py --demo --site data/example.ged dist/index.html
+            python3 scripts/render.py --demo data/example.ged dist/offline/index.html
           fi
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: family-tree-html
-          path: dist/index.html
+          path: dist/offline/index.html
           if-no-files-found: error
           retention-days: 30
-      - name: Stage only the rendered HTML for Pages
+      - name: Stage only the rendered routes for Pages
         if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
         id: stage
         shell: bash
         run: |
           site_dir="$(mktemp -d "$RUNNER_TEMP/tree-pages.XXXXXXXX")"
           install -m 0644 dist/index.html "$site_dir/index.html"
+          install -D -m 0644 dist/tree/index.html "$site_dir/tree/index.html"
+          install -D -m 0644 dist/list/index.html "$site_dir/list/index.html"
           printf 'path=%s\n' "$site_dir" >> "$GITHUB_OUTPUT"
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')

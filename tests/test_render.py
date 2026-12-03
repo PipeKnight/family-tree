@@ -200,6 +200,100 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
 
+    def test_public_bookmarks_preserve_existing_ids_and_validate_redirects(self):
+        records = renderer.parse(self.owner_fixture())
+        ids = {person.xref: "p0" if person.xref == renderer.OWNER_XREF else f"p{i + 60}"
+               for i, person in enumerate(records) if person.tag == "INDI"}
+        survivor = next(value for value in ids.values() if value != "p0")
+        bookmarks = {"people": ids, "redirects": {"p10": survivor}}
+        tree = renderer.build_data(records, public=True, bookmarks=bookmarks)
+        self.assertEqual(tree["home"], "p0")
+        self.assertIn(survivor, tree["people"])
+        self.assertNotIn("p10", tree["people"])
+        self.assertEqual(tree["redirects"], {"p10": survivor})
+        for invalid in (
+            {"people": {}, "redirects": {}},
+            {"people": ids, "redirects": {"p10": "p0"}},
+            {"people": ids, "redirects": {"p54": survivor}},
+            {"people": ids, "redirects": {survivor: survivor}},
+            {"people": ids, "redirects": {"p10": "p1024"}},
+        ):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                renderer.build_data(records, public=True, bookmarks=invalid)
+
+    def owner_fixture(self):
+        registration = ("0 @I52@ INDI\n1 NAME Лев /Вымышленный/\n2 GIVN Лев\n2 SURN Вымышленный\n"
+                        "2 ROMN Lev /Vymyshlenny/\n3 TYPE Cyrillic transliteration\n"
+                        "3 GIVN Lev\n3 SURN Vymyshlenny\n1 SEX M\n1 BIRT\n"
+                        "2 DATE 7 JUL 1999\n2 PLAC Москва\n1 FAMC @FD@\n"
+                        "1 _STATUS CONFIRMED\n1 _PUBLIC Y\n1 _PUBLIC_MODE OWNER\n"
+                        "0 @DM@ INDI\n1 NAME А***а /П***а/\n1 _PUBLIC Y\n1 _PUBLIC_MODE MASKED\n1 FAMS @FD@\n"
+                        "0 @DF@ INDI\n1 NAME Я***в /П***в/\n1 _PUBLIC Y\n1 _PUBLIC_MODE MASKED\n1 FAMS @FD@\n"
+                        "0 @FD@ FAM\n1 HUSB @DF@\n1 WIFE @DM@\n1 CHIL @I52@\n")
+        return self.example.replace("0 TRLR\n", registration + "0 TRLR\n")
+
+    def test_owner_is_public_home_and_only_explicitly_vetted_fields_are_allowed(self):
+        fixture = self.owner_fixture()
+        tree = self.build(fixture)
+        self.assertEqual(tree["home"], "p0")
+        self.assertNotIn("legacyAnchors", tree)
+        owner = tree["people"][tree["home"]]
+        self.assertEqual(owner["name"], "Лев Вымышленный")
+        self.assertEqual(owner["birth"], {"date": "7 JUL 1999", "place": "Москва"})
+        self.assertFalse(owner["masked"])
+        self.assertEqual(owner["asChild"], ["f3"])
+        self.assertEqual(tree["families"]["f3"]["children"], [tree["home"]])
+        self.assertTrue(all(tree["people"][p]["masked"] for p in tree["families"]["f3"]["partners"]))
+        for changed in (
+            fixture.replace("@I52@", "@DEMO_UNAPPROVED@"),
+            fixture.replace("7 JUL 1999", "6 JUL 1999"),
+            fixture.replace("2 PLAC Москва", "2 PLAC Московская область"),
+            fixture.replace("2 PLAC Москва", "2 PLAC Москва\n3 NOTE private"),
+            fixture.replace("2 PLAC Москва", "2 PLAC Москва\n2 DATE 7 JUL 1999"),
+            fixture.replace("1 SEX M\n1 BIRT\n2 DATE 7", "1 SEX M\n1 NOTE private\n1 BIRT\n2 DATE 7"),
+            fixture.replace("1 FAMC @FD@", "1 FAMC @FD@\n1 SOUR @S1@"),
+            fixture.replace("1 _PUBLIC_MODE OWNER", "1 _PUBLIC_MODE OWNER\n1 FAMS @DF1@"),
+            fixture.replace("1 NAME Лев /Вымышленный/", "1 NAME Лев /Дубль/\n1 NAME Лев /Вымышленный/"),
+            fixture.replace("1 CHIL @I52@", "1 CHIL @DEMO6@"),
+            fixture.replace("1 WIFE @DM@", "1 WIFE @DEMO6@\n1 WIFE @DM@"),
+            fixture.replace("0 @DF1@ FAM\n", "0 @DF1@ FAM\n1 CHIL @I52@\n"),
+        ):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(changed)
+
+    def test_patronymic_keeps_each_component_masked(self):
+        self.assertIsNotNone(renderer.MASKED_NAME.fullmatch("В***р В***ч /Л***н/"))
+        self.assertIsNone(renderer.MASKED_NAME.fullmatch("В***р Владимирович /Л***н/"))
+        self.assertIsNone(renderer.MASKED_NAME.fullmatch("В***р В***ч /Лупашин/"))
+
+    def test_owner_immediate_family_stays_masked_and_out_of_name_indexes(self):
+        source = ROOT / "data/public.ged"
+        raw = source.read_text(encoding="utf-8")
+        records = {node.xref: node for node in renderer.parse(raw) if node.tag == "INDI"}
+        masks = []
+        for ref in ("@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@I94@"):
+            record = records[ref]
+            self.assertEqual(record.get("_PUBLIC_MODE"), "MASKED")
+            self.assertFalse(record.first("NAME").children)
+            self.assertTrue({c.tag for c in record.children} <= {"NAME", "_PUBLIC", "_PUBLIC_MODE", "FAMC", "FAMS", "_STATUS"})
+            masks.append(renderer.display_name(record.get("NAME")))
+            with self.subTest(ref=ref), self.assertRaisesRegex(ValueError, "must stay masked"):
+                self.build(self.example.replace("@DEMO6@",ref).replace(
+                    "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875",
+                    "1 NAME Зоя /Примерова/\n1 _PUBLIC_MODE NAMEONLY",
+                ))
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp, "index.html")
+            renderer.render(source, output, public=True)
+            result = output.read_text(encoding="utf-8")
+        directory = re.search(r'<nav [^>]+id="name-index"[^>]*>.*?</nav>', result)
+        self.assertIsNotNone(directory)
+        persistent_index = (ROOT / "PEOPLE.md").read_text(encoding="utf-8")
+        for mask in masks:
+            self.assertIn(mask, result)
+            self.assertNotIn(mask, directory[0])
+            self.assertNotIn(mask, persistent_index)
+
     def test_plain_public_index_excludes_masks_and_escapes_legacy_names(self):
         source_text = self.example.replace("1 NAME Варвара /Вымышленная/",
                                            "1 NAME Варвара & <пример> /Вымышленная/\n2 ROMN Varvara /Vymyshlennaya/")
@@ -233,6 +327,11 @@ class RendererTests(unittest.TestCase):
                 self.assertIn("6 individuals and 2 family records", run.stdout)
             self.assertEqual(first.read_bytes(), second.read_bytes())
             self.assertNotRegex(first.read_text(encoding="utf-8"), r'<(?:script|link) [^>]*(?:src|href)=')
+            generated = first.read_text(encoding="utf-8")
+            self.assertRegex(generated,
+                             r'<footer[^>]*><a href="https://github\.com/PipeKnight/family-tree">')
+            self.assertRegex(generated,
+                             r'<footer[^>]*>.*<a href="https://pipeknight\.github\.io/contacts/">Связаться со мной</a></footer>')
 
     def test_graph_uses_recorded_sex_only_and_masks_have_no_sex(self):
         tree = self.build((ROOT / "data/public.ged").read_text())
@@ -283,7 +382,7 @@ function checkedBoard(){
   return d;
 }
 regroup();
-homePerson=Object.keys(people).find(i=>people[i].masked&&people[i].asChild.length&&!people[i].asParent.length);
+homePerson=MODEL.home??Object.keys(people).find(i=>people[i].masked&&people[i].asChild.length&&!people[i].asParent.length);
 const d=checkedBoard();
 const parents=id=>people[id].asChild.flatMap(f=>families[f].partners);
 const pp=parents(homePerson), gp=pp.flatMap(parents);
@@ -332,6 +431,48 @@ assert.deepEqual([...kinFor("p").partners.get("r").qualifiers],["Жена"]);
 """
         subprocess.run(["node", "-e", script.replace("FUNCTION", kin)], check=True)
 
+    @unittest.skipUnless(shutil.which("node"), "Node optional for Russian date formatting")
+    def test_russian_dates_keep_gedcom_precision_and_uncertainty(self):
+        template = renderer.TEMPLATE.read_text()
+        localized = template[template.index("const russianMonths"):template.index("const ids =")]
+        js = r"""
+const assert = require("node:assert/strict");
+FUNCTIONS
+for(const [raw,expected] of [
+  ["23 DEC 1935","23 декабря 1935"],["07 JUL 1999","7 июля 1999"],
+  ["NOV 1841","ноябрь 1841"],["1898","1898"],["ABT 1874","около 1874"],
+  ["CAL OCT 1874","расчётная дата: октябрь 1874"],["EST 1874","ориентировочно 1874"],
+  ["BEF 1851","до 1851"],["AFT JAN 1851","после января 1851"],
+  ["BET MAR 1851 AND 1860","между мартом 1851 и 1860"],
+  ["FROM 1851 TO 3 AUG 1860","с 1851 по 3 августа 1860"],
+  ["FROM 1851","с 1851"],["TO 1860","по 1860"],
+  ["@#DJULIAN@ 1 DEC 1699/00","1 декабря 1699/00 (ст. ст.)"],
+  ["BET @#DJULIAN@ 3 NOV 1851 AND 1860","между 3 ноября 1851 (ст. ст.) и 1860"],
+  ["JULIAN 1200","1200 (ст. ст.)"],["@#DGREGORIAN@ 10 MAR 1850","10 марта 1850"],
+  ["27 MAY 0200 BCE","27 мая 0200 до н. э."],
+  ["@#DGREGORIAN@ 80B.C.","80 до н. э."],
+  ["INT 1900 (косвенные данные)","предположительно 1900 (косвенные данные)"],
+  ["@#DHEBREW@ 3 CSH 5660","@#DHEBREW@ 3 CSH 5660"],
+  ["(после пожара)","(после пожара)"],["",""]
+]) assert.equal(readableDate(raw),expected,raw);
+for(const [birth,death,expected] of [
+  ["1706","1785","1706 - 1785"],
+  ["ABT 1874","1930","ок. 1874 - 1930"],
+  ["","1785","н/д - 1785"],
+  ["1742","","1742 - н/д"],
+  ["","","н/д - н/д"],
+  ["7 JUL 1999","2 DEC 2037","07.07.1999 - 02.12.2037"],
+  ["NOV 1841","ABT 1875","11.1841 - ок. 1875"],
+  ["ABT 20 JAN 1805","","ок. 20.01.1805 - н/д"],
+  ["BEF 1851","BET 1852 AND 1860","до 1851 - 1852…1860"]
+]){
+  const person={masked:false,birth:{date:birth},death:{date:death}};
+  assert.equal(boardLifeSpan(person),expected);
+  assert.equal(boardLifeSpan({...person,masked:true}),"");
+}
+"""
+        subprocess.run(["node", "-e", js.replace("FUNCTIONS", localized)], check=True)
+
     @unittest.skipUnless(shutil.which("node"), "Node optional for HTML navigation checks")
     def test_board_person_click_search_back_and_list_never_replace_board(self):
         # Run the built public page script and its event handlers unchanged.
@@ -340,6 +481,16 @@ assert.deepEqual([...kinFor("p").partners.get("r").qualifiers],["Жена"]);
 const fs=require("node:fs"), vm=require("node:vm"), assert=require("node:assert/strict");
 const html=fs.readFileSync(process.argv[1],"utf-8");
 const scripts=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)];
+const data=JSON.parse(scripts[0][1]), route=process.argv[2]||"/family-tree/";
+const datedId=Object.keys(data.people).find(i=>!data.people[i].masked&&data.people[i].birth.date&&data.people[i].death.date);
+const hintExample="Архивная запись <проверить>", maidenExample="Тестовая Девичья";
+if(data.page==="standalone" && datedId){
+  // Exercise optional metadata before or without the archival supplement.
+  data.people[datedId].identityHint=hintExample;
+  data.people[datedId].nameEvidence="hypothesis";
+  data.people[datedId].maidenNames=[maidenExample,maidenExample.toLowerCase(),""];
+  data.people[datedId].aliases.push(maidenExample);
+}
 for (const cw of [390,1280]){
   const byid=new Map(), listeners={};
   class N {
@@ -352,14 +503,54 @@ for (const cw of [390,1280]){
     focus(){}scrollTo(x,y){this.scrollLeft=x;this.scrollTop=y}
   }
   for(const m of html.matchAll(/\bid="([^"]+)"/g))byid.set(m[1],new N("x"));
-  const get=id=>byid.get(id), click=id=>get(id).emit("click");
-  get("tree-data").textContent=scripts[0][1];get("stage").clientWidth=cw;get("stage").clientHeight=510;
-  const location={hash:""}, history={pushState(a,b,v){location.hash=v},replaceState(a,b,v){location.hash=v}};
+  const get=id=>byid.get(id), click=id=>get(id).emit("click",{preventDefault(){}});
+  get("tree-data").textContent=JSON.stringify(data);get("stage").clientWidth=cw;get("stage").clientHeight=510;
+  const location=new URL(route,"https://demo.invalid");
+  const change=v=>{location.href=new URL(v,location)};
+  const history={pushState(a,b,v){change(v)},replaceState(a,b,v){change(v)}};
   const document={getElementById:get,createElement:n=>new N(n),createElementNS:(ns,n)=>new N(n),createDocumentFragment:()=>new N("frag")};
   const window={addEventListener(k,f){listeners[k]=f}};
-  vm.runInNewContext(scripts[1][1],{document,window,history,location,console});
-  const data=JSON.parse(scripts[0][1]);
-  const home=Object.keys(data.people).find(i=>data.people[i].masked&&data.people[i].asChild.length&&!data.people[i].asParent.length);
+  const context=vm.createContext({document,window,history,location,console,URLSearchParams});
+  vm.runInContext(scripts[1][1],context);
+  const home=data.home??Object.keys(data.people).find(i=>data.people[i].masked&&data.people[i].asChild.length&&!data.people[i].asParent.length);
+  const profile=get("profile"), active=()=>profile.children.map(c=>c.dataset.person);
+  const oldURL=new URL(route,"https://demo.invalid");
+  const redirect=data.redirects?.[oldURL.hash.slice(1)];
+  if(redirect){
+    assert.equal(location.hash,"#"+redirect);
+    assert.equal(location.pathname,oldURL.pathname);
+    assert.equal(location.search,oldURL.search);
+    if(data.page==="list"){
+      assert(active().includes(redirect));
+      assert.equal(profile.children[0].querySelector("h2").textContent,data.people[redirect].name);
+    }else{
+      assert.equal(get("detail-content").querySelector("h3").textContent,data.people[redirect].name);
+    }
+    continue;
+  }
+  if(data.page==="list"){
+    const original=new URL(route,"https://demo.invalid");
+    const q=original.searchParams.get("q");
+    assert(get("tree-panel").hidden&&!get("finder").hidden);
+    assert.equal(get("results").children.length,0);
+    assert.equal(get("tree-mode").getAttribute("href"),"../tree/#p0");
+    if(q){
+      assert.equal(get("query").value,q);
+      assert(active().length>0&&!active().includes(home));
+      assert(profile.children.every(c=>c.tagName==="article"&&c.querySelector("h2")&&c.children.some(k=>k.className==="kin-list")));
+      assert(profile.children.every(c=>c.querySelector("h2").textContent.toLowerCase().includes(q.toLowerCase())));
+      assert(get("name-index").hidden);
+      get("query").value="zz-no-results-zz";get("query").emit("input");
+      assert.deepEqual(active(),[]);assert(get("list-panel").hidden);assert(get("name-index").hidden);
+      assert.equal(location.searchParams.get("q"),"zz-no-results-zz");
+    }else{
+      assert.deepEqual(active(),[]);assert(get("list-panel").hidden);assert(!get("name-index").hidden);
+      assert.equal(location.hash,original.hash);
+    }
+    get("query").value="";get("query").emit("input");
+    assert.deepEqual(active(),[]);assert(!get("name-index").hidden);assert(!location.search);
+    continue;
+  }
   const relatives=id=>data.people[id].asChild.flatMap(f=>data.families[f].partners);
   const [mum,dad]=relatives(home), grandparents=relatives(dad);
   const grandmother=grandparents.find(id=>data.people[id].sex==="F");
@@ -370,9 +561,89 @@ for (const cw of [390,1280]){
     assert.equal(get("people").children,cards);assert.equal(get("wires").children,edges);
     assert.deepEqual(coords(),snapshot);assert(relatives(mum).every(p=>byPerson(p)));
   }
-  assert.equal(cards.length,Object.keys(data.people).length);assert.equal(location.hash,"#"+home);
+  assert.equal(cards.length,Object.keys(data.people).length);
+  const oldBookmark=new URL(route,"https://demo.invalid").hash==="#p54";
+  assert.equal(location.hash,oldBookmark?"#p54":"#"+home);
+  if(oldBookmark){
+    assert(!cards.some(card=>card.getAttribute("aria-current")==="true"));
+    assert(get("graph-details").hidden);
+    click("home");assert.equal(location.hash,"#p0");
+    assert.equal(byPerson(home).getAttribute("aria-current"),"true");fixed();
+  }
   assert(get("list-panel").hidden&&!get("tree-panel").hidden&&get("graph-details").hidden);
   assert(byPerson(grandmother));
+  if(data.page!=="standalone"){
+    const path=(data.page==="landing"?"":"../");
+    assert.equal(get("tree-mode").getAttribute("href"),path+"tree/#p0");
+    assert.equal(get("list-mode").getAttribute("href"),path+"list/");
+    continue;
+  }
+  if(data.home){
+    const owner=data.people[data.home];
+    assert(!owner.masked);
+    assert(relatives(home).every(id=>data.people[id].masked));
+    const siblings=owner.asChild.flatMap(f=>data.families[f].children).filter(id=>id!==home);
+    assert.equal(siblings.length,1);
+    const [sibling]=siblings;
+    for (const id of [...relatives(home),sibling]){
+      const p=data.people[id];
+      assert(p.masked);assert.equal(p.sex,"");assert.deepEqual(p.aliases,[]);assert.deepEqual(p.romanized,[]);
+      assert.deepEqual(p.birth,{date:"",place:""});assert.deepEqual(p.death,{date:"",place:""});
+    }
+    assert.deepEqual(byPerson(home).children.filter(n=>n.className==="node-date")
+      .map(n=>n.textContent),["07.07.1999 - н/д"]);
+    for(const id of [...relatives(home),sibling])
+      assert(!byPerson(id).children.some(n=>n.className==="node-date"));
+    byPerson(home).emit("click");
+    assert(get("detail-content").children.some(n=>n.textContent==="Рождение: 7 июля 1999 · Москва"));
+    const siblingLink=findKin(get("detail-content"),"siblings",sibling);
+    assert(siblingLink);siblingLink.emit("click",{preventDefault(){}});
+    assert.equal(location.hash,"#"+sibling);
+    assert.equal(get("detail-content").querySelector("h3").textContent,data.people[sibling].name);
+    assert(!get("detail-content").children.some(n=>/^(Рождение|Смерть):/.test(n.textContent||"")));
+    byPerson(home).emit("click");
+    click("show-profile");
+    assert(profile.children[0].children[0].children.some(n=>n.textContent==="Рождение: 7 июля 1999 · Москва"));
+    get("query").value="июля 1999";get("query").emit("input");
+    assert(profile.children.some(c=>c.querySelector("h2").textContent===owner.name));
+    get("query").value="";get("query").emit("input");
+    click("tree-mode");click("home");
+  }
+  assert(datedId,"public data should have at least one recorded birth and death date");
+  const dated=data.people[datedId], dNode=byPerson(datedId);
+  const localDate=value=>vm.runInContext("readableDate("+JSON.stringify(value)+")",context);
+  const birthLabel="Рождение: "+localDate(dated.birth.date), deathLabel="Смерть: "+localDate(dated.death.date);
+  const dateLabels=n=>n.children.filter(c=>c.className==="node-date"||c.className==="summary-date").map(c=>c.textContent);
+  const lifespan=vm.runInContext("boardLifeSpan("+JSON.stringify(dated)+")",context);
+  assert.deepEqual(dateLabels(dNode),[lifespan]);
+  assert(!dateLabels(dNode)[0].includes("Рождение:"));
+  assert(!dateLabels(dNode)[0].includes("Смерть:"));
+  const bothUnknown=Object.keys(data.people).find(id=>!data.people[id].masked
+    && !data.people[id].birth.date && !data.people[id].death.date);
+  assert(bothUnknown);
+  assert.deepEqual(dateLabels(byPerson(bothUnknown)),["н/д - н/д"]);
+  assert(dNode.getAttribute("aria-label").includes(deathLabel));
+  click("search-toggle");
+  get("query").value=localDate(dated.death.date);get("query").emit("input");
+  const summary=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===dated.name&&dateLabels(b).includes(deathLabel));
+  assert(summary);assert.deepEqual(dateLabels(summary),[birthLabel,deathLabel]);
+  const maidenLabel="Девичье имя: "+maidenExample;
+  assert(summary.children.some(n=>n.className==="maiden-name"&&n.textContent===maidenLabel));
+  get("query").value=maidenExample;get("query").emit("input");
+  const maidenHit=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===dated.name);
+  assert(maidenHit);
+  const hint=hintExample+" · Отчество указано предположительно";
+  assert(maidenHit.children.some(n=>n.className==="identity-hint"&&n.textContent===hint));
+  maidenHit.emit("click");
+  assert(get("detail-content").children.some(n=>n.textContent?.startsWith(deathLabel)));
+  assert(get("detail-content").children.some(n=>n.className==="identity-hint"&&n.textContent===hint));
+  click("show-profile");
+  const details=profile.children[0].children[0].children;
+  assert(details.some(n=>n.textContent?.startsWith(deathLabel)));
+  assert(details.some(n=>n.className==="identity-hint"&&n.textContent===hint));
+  assert(details.some(n=>n.className==="maiden-name"&&n.textContent===maidenLabel));
+  assert(!details.some(n=>n.textContent?.startsWith("Другие имена:")&&n.textContent.includes(maidenExample)));
+  click("tree-mode");click("home");fixed();
   click("larger");const scale=get("scale").textContent;
   byPerson(grandmother).emit("click");
   assert.equal(location.hash,"#"+grandmother);assert.equal(get("scale").textContent,scale);
@@ -381,7 +652,7 @@ for (const cw of [390,1280]){
     const secs=host.children.find(n=>n.className==="kin-list").children;
     assert.deepEqual(secs.map(n=>n.dataset.kin).sort(),["children","parents","partners","siblings"]);
     const sec=secs.find(n=>n.dataset.kin===key), ul=sec.querySelector("ul");
-    return ul?.children.map(n=>n.querySelector("a")).find(n=>n.getAttribute("href")==="#"+id);
+    return ul?.children.map(n=>n.querySelector("a")).find(n=>n.getAttribute("href").endsWith("#"+id));
   }
   const go=a=>{assert(a);a.emit("click",{preventDefault(){}});};
   const h3=()=>get("detail-content").querySelector("h3").textContent;
@@ -393,7 +664,7 @@ for (const cw of [390,1280]){
   const otherGp=grandparents.find(g=>g!==grandmother);
   go(findKin(get("detail-content"),"partners",otherGp));
   assert.equal(h3(),data.people[otherGp].name);fixed();
-  click("list-mode");go(findKin(get("families"),"children",dad));
+  click("show-profile");go(findKin(profile.children[0],"children",dad));
   assert.equal(get("profile").querySelector("h2").textContent,data.people[dad].name);
   assert(!get("list-panel").hidden&&get("tree-panel").hidden);click("tree-mode");
   assert.equal(h3(),data.people[dad].name);assert.equal(get("scale").textContent,scale);fixed();
@@ -410,7 +681,7 @@ for (const cw of [390,1280]){
   assert.equal(location.hash,"#"+island);assert.equal(get("scale").textContent,scale);fixed();
   click("fit");assert.notEqual(scale,get("scale").textContent);fixed();
   click("home");assert.equal(location.hash,"#"+home);assert(get("graph-details").hidden);fixed();
-  click("list-mode");assert(!get("list-panel").hidden&&get("tree-panel").hidden);
+  click("list-mode");assert(get("list-panel").hidden&&get("tree-panel").hidden);assert.deepEqual(active(),[]);
   click("tree-mode");assert(get("list-panel").hidden&&!get("tree-panel").hidden);fixed();
 }
 """
@@ -418,6 +689,27 @@ for (const cw of [390,1280]){
             out = Path(tmp, "index.html")
             renderer.render(ROOT / "data/public.ged", out, public=True)
             subprocess.run(["node", "-e", js, str(out)], check=True)
+            renderer.render(ROOT / "data/public.ged", out, public=True, site=True)
+            for legacy in renderer.build_data(
+                renderer.parse((ROOT / "data/public.ged").read_text(encoding="utf-8")),
+                public=True,
+                bookmarks=json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8")),
+            ).get("redirects", ()):
+                for route in ("", "tree/", "list/"):
+                    path = out.parent / route / "index.html"
+                    with self.subTest(route=route, legacy=legacy):
+                        subprocess.run(["node", "-e", js, str(path),
+                                        f"/family-tree/{route}#{legacy}"], check=True)
+            for path, route in (
+                (out, "/family-tree/#p54"),
+                (out.parent / "tree/index.html", "/family-tree/tree/#p0"),
+                (out.parent / "tree/index.html", "/family-tree/tree/#p54"),
+                (out.parent / "list/index.html", "/family-tree/list/"),
+                (out.parent / "list/index.html", "/family-tree/list/?q=Антон"),
+                (out.parent / "list/index.html", "/family-tree/list/#p54"),
+            ):
+                with self.subTest(path=path, route=route):
+                    subprocess.run(["node", "-e", js, str(path), route], check=True)
 
 
 if __name__ == "__main__":
