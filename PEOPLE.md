@@ -9,6 +9,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Русское имя | Latin transliteration | Фамилия, имя, отчество |
 | --- | --- | --- |
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
+| Александра | Alexandra |  |
 | Александра Антоновна Лупашина | Aleksandra Antonovna Lupashina | Лупашина Александра Антоновна |
 | Александра Ивановна Масленникова | Aleksandra Ivanovna Maslennikova | Масленникова Александра Ивановна |
 | Александра Ивановна Меринова | Aleksandra Ivanovna Merinova | Меринова Александра Ивановна |
@@ -31,6 +32,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Арина Ларионовна Масленникова | Arina Larionovna Maslennikova | Масленникова Арина Ларионовна |
 | Арина Хохлова | Arina Khokhlova |  |
 | Афанасья Максимовна Клюкина | Afanasya Maksimovna Klyukina | Клюкина Афанасья Максимовна |
+| Борис | Boris |  |
+| Валентин | Valentin |  |
 | Валентин Васильевич Лупашин | Valentin Vasilevich Lupashin | Лупашин Валентин Васильевич |
 | Валентин Павлович Масленников | Valentin Pavlovich Maslennikov | Масленников Валентин Павлович |
 | Валентина Ивановна Лупашина | Valentina Ivanovna Lupashina | Лупашина Валентина Ивановна |
@@ -70,6 +73,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Ирина Сергеевна Лупашина | Irina Sergeevna Lupashina | Лупашина Ирина Сергеевна |
 | Клавдия Николаевна Глинских | Klavdiya Nikolaevna Glinskikh | Глинских Клавдия Николаевна |
 | Константин Осипов Масленников | Konstantin Osipov Maslennikov | Масленников Константин Осипов |
+| Леонид | Leonid |  |
 | Лидия Филипповна Отставнова | Lidiya Filippovna Otstavnova | Отставнова Лидия Филипповна |
 | Лидия Филипповна Фалькова | Lidiya Filippovna Falkova | Фалькова Лидия Филипповна |
 | Людмила Федоровна Масленникова | Lyudmila Fedorovna Maslennikova | Масленникова Людмила Федоровна |
@@ -91,6 +95,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Матрена Андреевна Лупашина | Matrena Andreevna Lupashina | Лупашина Матрена Андреевна |
 | Матрёна Андреевна Лупашина | Matryona Andreevna Lupashina | Лупашина Матрёна Андреевна |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
+| Нина | Nina |  |
 | Олимпиада Максимовна | Olimpiada Maksimovna |  |
 | Ольга Павловна | Olga Pavlovna |  |
 | Осип Ефимов Маслеников | Osip Efimov Maslenikov | Маслеников Осип Ефимов |

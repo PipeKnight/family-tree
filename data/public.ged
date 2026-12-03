@@ -112,6 +112,7 @@
 1 SOUR @S11@
 1 FAMS @F16@
 1 SOUR @S18@
+1 FAMS @F57@
 0 @H12@ INDI
 1 NAME Сергей Ефимович /Ломанов/
 2 GIVN Сергей Ефимович
@@ -863,6 +864,66 @@
 2 DATE 7 JUL 1999
 2 PLAC Москва
 1 FAMC @F23@
+0 @I105@ INDI
+1 NAME Валентин
+2 GIVN Валентин
+2 ROMN Valentin
+3 TYPE Cyrillic transliteration
+3 GIVN Valentin
+1 SEX M
+1 _STATUS CONFIRMED
+1 FAMC @F57@
+1 SOUR @S51@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+0 @I106@ INDI
+1 NAME Нина
+2 GIVN Нина
+2 ROMN Nina
+3 TYPE Cyrillic transliteration
+3 GIVN Nina
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F57@
+1 SOUR @S51@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+0 @I107@ INDI
+1 NAME Леонид
+2 GIVN Леонид
+2 ROMN Leonid
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid
+1 SEX M
+1 _STATUS CONFIRMED
+1 FAMC @F57@
+1 SOUR @S51@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+0 @I108@ INDI
+1 NAME Борис
+2 GIVN Борис
+2 ROMN Boris
+3 TYPE Cyrillic transliteration
+3 GIVN Boris
+1 SEX M
+1 _STATUS CONFIRMED
+1 FAMC @F57@
+1 SOUR @S51@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+0 @I109@ INDI
+1 NAME Александра
+2 GIVN Александра
+2 ROMN Alexandra
+3 TYPE Cyrillic transliteration
+3 GIVN Alexandra
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F57@
+1 SOUR @S51@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
 0 @F02@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I03@
@@ -2001,4 +2062,17 @@
 1 TITL ГАСО: запись о рождении Иоанна Меринова, 1873
 1 NOTE УР-23. Ф. 6, оп. 1, д. 259, л. 136 об., ч. I, № 20.
 1 NOTE https://metriki.gaso-ural.ru/show/images/224138/
+0 @F57@ FAM
+1 WIFE @H11@
+1 _STATUS CONFIRMED
+1 SOUR @S51@
+1 CHIL @I105@
+1 CHIL @I106@
+1 CHIL @I107@
+1 CHIL @I108@
+1 CHIL @I109@
+0 @S51@ SOUR
+1 TITL Семейное свидетельство о детях Марии Григорьевны, 3 декабря 2026 года
+1 NOTE Семья назвала шестерых детей Марии Григорьевны: Валентин, Нина, Леонид, Галина, Борис и Александра.
+1 NOTE Свидетельство устанавливает материнскую связь. Отец пятерых добавленных детей, их отчества, фамилии, даты и места пока не установлены.
 0 TRLR
