@@ -90,6 +90,19 @@ MASKED_NAME = re.compile(rf"{LETTER}\*\*\*{LETTER}(?: {LETTER}\*\*\*{LETTER})? /
 XREF = re.compile(r"@[^@\s]+@")
 GRANDPARENT_XREFS = {"@I44@", "@I45@", "@I46@", "@I47@"}
 GRANDPARENT_BIRTH_CUTOFF = 1950
+APPROVED_ADDITIONAL_BIRTHS = {
+    "@H09@": {"DATE": "19 APR 1939", "PLAC": "Ленинград"},
+    "@I93@": {"DATE": "23 SEP 1953", "PLAC": "Никольск, Пензенская область"},
+}
+IDENTITY_HINTS = {
+    "FAMILY_CANDIDATE": "Семейное древо · возможный дубль",
+    "ARCHIVE_CANDIDATE": "Архивная запись · возможный дубль",
+    "EARLIER_SAME_NAME": "Старшее поколение · рабочая схема",
+    "LATER_SAME_NAME": "Младшее поколение · рабочая схема",
+    "RECORD_1736": "Другая запись · 1736",
+    "RECORD_1841": "Другая запись · 1841",
+}
+
 # This is individual consent, not a way to make other living records public.
 OWNER_XREF = "@I52@"
 OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
@@ -206,16 +219,16 @@ def public_mode(node, key):
         return mode
     allowed = {"NAME", "FAMC", "FAMS", "_PUBLIC", "_PUBLIC_MODE", "_STATUS"}
     if mode in {"NAMEONLY", "GRANDPARENT"}:
-        allowed |= {"SEX", "SOUR"}
+        allowed |= {"SEX", "SOUR", "_IDENTITY", "_NAME_EVIDENCE"}
     if mode == "GRANDPARENT":
-        if node.xref not in GRANDPARENT_XREFS:
+        if node.xref not in GRANDPARENT_XREFS and node.xref not in APPROVED_ADDITIONAL_BIRTHS:
             raise ValueError(f"{key}: GRANDPARENT mode is not approved for this record")
         allowed |= {"BIRT", "DEAT"}
         if any(len(node.all(tag)) > 1 for tag in ("BIRT", "DEAT", "SEX", "_STATUS")):
             raise ValueError(f"{key}: duplicate GRANDPARENT field")
     names = node.all("NAME")
     mask_or_name = MASKED_NAME if mode == "MASKED" else PLAIN_NAME
-    if not 1 <= len(names) <= (2 if mode == "GRANDPARENT" else 1) or not mask_or_name.fullmatch(names[0].value):
+    if not 1 <= len(names) <= (2 if mode in {"NAMEONLY", "GRANDPARENT"} else 1) or not mask_or_name.fullmatch(names[0].value):
         raise ValueError(f"{key}: invalid {mode} name")
     dates = {}
     for item in node.children:
@@ -225,9 +238,15 @@ def public_mode(node, key):
             if mode == "MASKED" and item.children:
                 raise ValueError(f"{key}: unsupported name field in MASKED person")
             if mode in {"NAMEONLY", "GRANDPARENT"}:
-                public_name_parts(item, key, maiden=mode == "GRANDPARENT" and item is not names[0])
+                public_name_parts(item, key, maiden=item is not names[0] or item.get("TYPE") == "maiden")
         elif mode == "GRANDPARENT" and item.tag in {"BIRT", "DEAT"}:
-            dates[item.tag] = vetted_grandparent_event(item, key)
+            if (approved := APPROVED_ADDITIONAL_BIRTHS.get(node.xref)) is not None:
+                if (item.tag != "BIRT" or len(item.children) != len(approved)
+                        or any(n.children for n in item.children)
+                        or {n.tag: n.value for n in item.children} != approved):
+                    raise ValueError(f"{key}: date/place outside the individually approved facts")
+            else:
+                dates[item.tag] = vetted_grandparent_event(item, key)
         elif item.children:
             raise ValueError(f"{key}: nested fields are not allowed in {mode} person")
         elif item.tag in {"FAMC", "FAMS", "SOUR"} and not XREF.fullmatch(item.value):
@@ -297,6 +316,8 @@ def build_data(roots, public=False):
             "aliases": names[1:],
             "romanized": romanized,
             "masked": mode == "MASKED",
+            "identityHint": IDENTITY_HINTS.get(node.get("_IDENTITY"), "") if mode != "MASKED" else "",
+            "nameEvidence": "hypothesis" if mode != "MASKED" and node.get("_NAME_EVIDENCE") == "HYPOTHESIS" else "",
             # Never infer sex from a name, patronymic or family role.
             "sex": node.get("SEX") if mode != "MASKED" and node.get("SEX") in {"F", "M"} else "",
             "birth": born,
@@ -381,6 +402,9 @@ def render_page(tree, output_path, page):
             variants = " · ".join(person["romanized"])
             if variants:
                 names += f' <span class="muted" lang="en">({escape(variants, quote=True)})</span>'
+            identity = person["identityHint"] or ("Отчество: гипотеза" if person["nameEvidence"] else "")
+            if identity:
+                names += f' <span class="identity-hint muted">({escape(identity, quote=True)})</span>'
             items.append(f'<li><a href="#{key}">{names}</a></li>')
         if items:
             index = '<nav class="directory" id="name-index" aria-label="Именной указатель"><h2>Именной указатель / Name index</h2><ul>' + "".join(items) + "</ul></nav>"

@@ -27,3 +27,10 @@
 - Review sources, connections, file content, the HTML, and embedded data for indirect disclosures. Keep raw exports, private notes and images, addresses, contact details, DNA and health data, credentials, and unencrypted backups out of public Git history, issues, pull requests, CI, logs, and artifacts. Cite an open source rather than copying a private image or scan.
 - With authorization, the same repository may contain only a verified encrypted backup at `archive/tree.ged.age`. Plaintext and the private key never enter the repository or CI; CI builds solely from the public GEDCOM. See [encrypted backup instructions](docs/private-backup.md).
 - In Genotek, prefer an official genealogy export. Otherwise only read the visible family-tree cards and links; do not modify them or access unrelated health, genetics, or raw DNA sections. Verify coverage and preserve what was not present or could not be verified.
+
+## Patronymics and name variants
+
+- Keep the wording of a historical source as the primary or an alternate name. A historical possessive patronymic is not a second surname. Store editorial modern equivalents as typed aliases; do not overwrite a different historical spelling or merge people from names alone.
+- Add a patronymic from a direct record or an established father where derivation is unambiguous. Mark indirect, evidence-backed patronymics individually with `_NAME_EVIDENCE HYPOTHESIS`; leave genuinely unknown names blank. Never reveal unmasked or alternate names for private cards.
+- Record an attested birth surname as a `NAME` with `TYPE maiden`. Keep alternative or disproven surname readings out of that field and do not infer a birth surname from a marriage or a father alone.
+- An individually authorized public biographical fact does not waive any restriction on the person's relatives or private documents.
