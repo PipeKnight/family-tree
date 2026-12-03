@@ -306,8 +306,11 @@ class RendererTests(unittest.TestCase):
                 self.assertIn("6 individuals and 2 family records", run.stdout)
             self.assertEqual(first.read_bytes(), second.read_bytes())
             self.assertNotRegex(first.read_text(encoding="utf-8"), r'<(?:script|link) [^>]*(?:src|href)=')
-            self.assertRegex(first.read_text(encoding="utf-8"),
+            generated = first.read_text(encoding="utf-8")
+            self.assertRegex(generated,
                              r'<footer[^>]*><a href="https://github\.com/PipeKnight/family-tree">')
+            self.assertRegex(generated,
+                             r'<footer[^>]*>.*<a href="https://pipeknight\.github\.io/contacts/">Связаться со мной</a></footer>')
 
     def test_graph_uses_recorded_sex_only_and_masks_have_no_sex(self):
         tree = self.build((ROOT / "data/public.ged").read_text())
@@ -443,6 +446,15 @@ const fs=require("node:fs"), vm=require("node:vm"), assert=require("node:assert/
 const html=fs.readFileSync(process.argv[1],"utf-8");
 const scripts=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)];
 const data=JSON.parse(scripts[0][1]), route=process.argv[2]||"/family-tree/";
+const datedId=Object.keys(data.people).find(i=>!data.people[i].masked&&data.people[i].birth.date&&data.people[i].death.date);
+const hintExample="Архивная запись <проверить>", maidenExample="Тестовая Девичья";
+if(data.page==="standalone" && datedId){
+  // Exercise optional metadata before or without the archival supplement.
+  data.people[datedId].identityHint=hintExample;
+  data.people[datedId].nameEvidence="hypothesis";
+  data.people[datedId].maidenNames=[maidenExample,maidenExample.toLowerCase(),""];
+  data.people[datedId].aliases.push(maidenExample);
+}
 for (const cw of [390,1280]){
   const byid=new Map(), listeners={};
   class N {
@@ -456,13 +468,14 @@ for (const cw of [390,1280]){
   }
   for(const m of html.matchAll(/\bid="([^"]+)"/g))byid.set(m[1],new N("x"));
   const get=id=>byid.get(id), click=id=>get(id).emit("click",{preventDefault(){}});
-  get("tree-data").textContent=scripts[0][1];get("stage").clientWidth=cw;get("stage").clientHeight=510;
+  get("tree-data").textContent=JSON.stringify(data);get("stage").clientWidth=cw;get("stage").clientHeight=510;
   const location=new URL(route,"https://demo.invalid");
   const change=v=>{location.href=new URL(v,location)};
   const history={pushState(a,b,v){change(v)},replaceState(a,b,v){change(v)}};
   const document={getElementById:get,createElement:n=>new N(n),createElementNS:(ns,n)=>new N(n),createDocumentFragment:()=>new N("frag")};
   const window={addEventListener(k,f){listeners[k]=f}};
-  vm.runInNewContext(scripts[1][1],{document,window,history,location,console,URLSearchParams});
+  const context=vm.createContext({document,window,history,location,console,URLSearchParams});
+  vm.runInContext(scripts[1][1],context);
   const home=data.home??Object.keys(data.people).find(i=>data.people[i].masked&&data.people[i].asChild.length&&!data.people[i].asParent.length);
   const profile=get("profile"), active=()=>profile.children.map(c=>c.dataset.person);
   if(data.page==="list"){
@@ -527,7 +540,10 @@ for (const cw of [390,1280]){
       assert(p.masked);assert.equal(p.sex,"");assert.deepEqual(p.aliases,[]);assert.deepEqual(p.romanized,[]);
       assert.deepEqual(p.birth,{date:"",place:""});assert.deepEqual(p.death,{date:"",place:""});
     }
-    assert(byPerson(home).children.some(n=>n.textContent==="7 июля 1999"));
+    assert(byPerson(home).children.some(n=>n.textContent==="Рождение: 7 июля 1999"));
+    assert(!byPerson(home).children.some(n=>n.textContent?.startsWith("Смерть:")));
+    for(const id of [...relatives(home),sibling])
+      assert(!byPerson(id).children.some(n=>n.className==="node-date"));
     byPerson(home).emit("click");
     assert(get("detail-content").children.some(n=>n.textContent==="Рождение: 7 июля 1999 · Москва"));
     const siblingLink=findKin(get("detail-content"),"siblings",sibling);
@@ -543,6 +559,34 @@ for (const cw of [390,1280]){
     get("query").value="";get("query").emit("input");
     click("tree-mode");click("home");
   }
+  assert(datedId,"public data should have at least one recorded birth and death date");
+  const dated=data.people[datedId], dNode=byPerson(datedId);
+  const localDate=value=>vm.runInContext("readableDate("+JSON.stringify(value)+")",context);
+  const birthLabel="Рождение: "+localDate(dated.birth.date), deathLabel="Смерть: "+localDate(dated.death.date);
+  const dateLabels=n=>n.children.filter(c=>c.className==="node-date"||c.className==="summary-date").map(c=>c.textContent);
+  assert.deepEqual(dateLabels(dNode),[birthLabel,deathLabel]);
+  assert(dNode.getAttribute("aria-label").includes(deathLabel));
+  click("search-toggle");
+  get("query").value=localDate(dated.death.date);get("query").emit("input");
+  const summary=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===dated.name&&dateLabels(b).includes(deathLabel));
+  assert(summary);assert.deepEqual(dateLabels(summary),[birthLabel,deathLabel]);
+  const maidenLabel="Девичье имя: "+maidenExample;
+  assert(summary.children.some(n=>n.className==="maiden-name"&&n.textContent===maidenLabel));
+  get("query").value=maidenExample;get("query").emit("input");
+  const maidenHit=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===dated.name);
+  assert(maidenHit);
+  const hint=hintExample+" · Отчество указано предположительно";
+  assert(maidenHit.children.some(n=>n.className==="identity-hint"&&n.textContent===hint));
+  maidenHit.emit("click");
+  assert(get("detail-content").children.some(n=>n.textContent?.startsWith(deathLabel)));
+  assert(get("detail-content").children.some(n=>n.className==="identity-hint"&&n.textContent===hint));
+  click("show-profile");
+  const details=profile.children[0].children[0].children;
+  assert(details.some(n=>n.textContent?.startsWith(deathLabel)));
+  assert(details.some(n=>n.className==="identity-hint"&&n.textContent===hint));
+  assert(details.some(n=>n.className==="maiden-name"&&n.textContent===maidenLabel));
+  assert(!details.some(n=>n.textContent?.startsWith("Другие имена:")&&n.textContent.includes(maidenExample)));
+  click("tree-mode");click("home");fixed();
   click("larger");const scale=get("scale").textContent;
   byPerson(grandmother).emit("click");
   assert.equal(location.hash,"#"+grandmother);assert.equal(get("scale").textContent,scale);
