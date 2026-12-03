@@ -60,7 +60,8 @@ for(const [fid,f] of Object.entries(families)){
     f.partners.length===2&&!families[e.fid].distinctParentage&&families[e.fid].status===f.status&&
     families[e.fid].partners.length===2&&f.partners.every(p=>families[e.fid].partners.includes(p))));
   assert.equal(matching.length,1,"each confirmed parent pair must use one wire group");
-  for(const c of f.children)assert(matching[0].arrows.some(a=>a.child===c));
+  for(const c of f.children)assert(matching[0].arrows.some(a=>a.child===c)||
+    d.edges.some(e=>e.sourceFamily===fid&&e.scopeChildren.includes(c)&&e.sharedParent===f.partners[0]));
 }
 // Two archival sources, one confirmed couple. Preserve the underlying
 // records; their child routes must share one trunk and not double up.
@@ -91,6 +92,38 @@ for(const [fid,f] of Object.entries(families)){
     assert(segments(siblings).some(([[a,b],[u,v]])=>a===x+25&&b===v&&u>a&&b>y),
       "a sibling-only link touches the side of the card, not the top");
   }
+}
+// A single documented origin alongside one couple yields a lateral link
+// through the shared parent, never a new arrow implying the spouse.
+{
+  people={};families={};homePerson="coupleChild";
+  function person(id){return people[id]??={sex:"",asParent:[],asChild:[]};}
+  function fam(fid,partners,children,status,otherParentScope){
+    families[fid]={partners,children,status,otherParentScope};
+    partners.forEach(p=>person(p).asParent.push(fid));
+    children.forEach(c=>person(c).asChild.push(fid));
+  }
+  fam("f1",["p","q"],["coupleChild"],"hypothesis");
+  fam("f2",["p"],["unknown","mixed"],"confirmed","UNKNOWN");
+  fam("f3",["r"],["mixed"],"hypothesis");
+  fam("f4",["p"],["distinct"],"confirmed","DISTINCT_UNION");
+  const original=JSON.stringify(families),d=build();
+  const byID=id=>d.edges.find(e=>e.fid===id);
+  assert.deepEqual(byID("f1").arrows.map(a=>a.child),["coupleChild"]);
+  assert.deepEqual(byID("f2").arrows.map(a=>a.child),["mixed"]);
+  assert.deepEqual(byID("f3").arrows.map(a=>a.child),["mixed"]);
+  assert.deepEqual(byID("f4").arrows.map(a=>a.child),["distinct"]);
+  const side=byID("f2:shared");
+  assert(side.siblingsOnly);assert.equal(side.sharedParent,"p");
+  assert.equal(side.status,"hypothesis","proof of one link cannot upgrade the other");
+  assert.deepEqual(side.scopeChildren,["unknown"]);assert.deepEqual(side.arrows,[]);
+  assert.equal(side.joint,null);assert.equal(JSON.stringify(families),original);
+  // Where two partner-bearing records exist there is no safe visual grouping
+  // with either couple, so keep the independent, qualified line.
+  fam("f5",["p","z"],["otherUnionChild"],"confirmed");
+  const many=build();
+  assert(many.edges.every(e=>!e.sharedParent));
+  assert.deepEqual(many.edges.find(e=>e.fid==="f2").arrows.map(a=>a.child),["unknown","mixed"]);
 }
 // Two separate, differently evidenced parent records should be easy to read
 // without fabricating a union. A synthetic fixture keeps the regression

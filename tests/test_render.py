@@ -143,15 +143,41 @@ class RendererTests(unittest.TestCase):
                 tree = self.build(fixture("CONFIRMED", membership))
                 self.assertEqual(tree["people"]["p3"]["asChild"], ["f1", "f3"])
                 self.assertTrue(tree["families"]["f3"]["distinctParentage"])
-        # A second source can point to an existing parent, or a separately
-        # evidenced group can supply the other parent of an incomplete family.
-        self.assertEqual(len(self.build(fixture("CONFIRMED", family="@DEMO1@"))["families"]), 3)
+        # Duplicate assertions are not second visual routes. Two complementary
+        # records, each with a different parent, do represent separate evidence.
+        with self.assertRaisesRegex(ValueError, "redundant one-parent link"):
+            self.build(fixture("CONFIRMED", family="@DEMO1@"))
+        duplicate_pair = fixture("CONFIRMED", family="@DEMO1@").replace(
+            "0 @DF3@ FAM\n", "0 @DF3@ FAM\n1 WIFE @DEMO2@\n")
+        self.assertEqual(len(self.build(duplicate_pair)["families"]), 3)
         missing = fixture("HYPOTHESIS").replace("1 WIFE @DEMO1@\n", "").replace("1 FAMS @DF1@\n", "", 1)
         self.assertEqual(self.build(missing)["people"]["p3"]["asChild"], ["f1", "f3"])
         # Ordinary identity/kinship associations are not FAM parent links.
         link = "1 ASSO @DEMO6@\n2 RELA Possible kinship\n2 _HYPOTHESIS KINSHIP\n"
         note = self.example.replace("0 @DEMO3@ INDI\n", "0 @DEMO3@ INDI\n" + link)
         self.assertEqual(self.build(note)["people"]["p3"]["asChild"], ["f1"])
+
+    def test_solo_children_beside_a_coparent_pair_require_explicit_scope(self):
+        def fixture(scope):
+            fam = "0 @DF3@ FAM\n1 HUSB @DEMO2@\n1 CHIL @DEMO6@\n1 _STATUS HYPOTHESIS\n"
+            return self.example.replace("0 TRLR", fam + scope + "0 TRLR")
+
+        with self.assertRaisesRegex(ValueError, "@DF3@: one-parent family beside"):
+            self.build(fixture(""))
+        for scope in ("UNKNOWN", "DISTINCT_UNION"):
+            with self.subTest(scope=scope):
+                tree = self.build(fixture(f"1 _OTHER_PARENT {scope}\n"))
+                f = tree["families"]["f3"]
+                self.assertEqual(f["otherParentScope"], scope)
+                self.assertEqual(f["partners"], ["p2"])
+                self.assertEqual(tree["people"]["p6"]["asChild"], ["f3"])
+        for bad in ("1 _OTHER_PARENT FILL_WITH_PARTNER\n",
+                    "1 _OTHER_PARENT UNKNOWN\n1 _OTHER_PARENT DISTINCT_UNION\n"):
+            with self.assertRaisesRegex(ValueError, "_OTHER_PARENT must be"):
+                self.build(fixture(bad))
+        abused = fixture("1 _OTHER_PARENT UNKNOWN\n").replace("1 CHIL @DEMO6@", "1 CHIL @DEMO3@")
+        with self.assertRaisesRegex(ValueError, "redundant one-parent link"):
+            self.build(abused)
 
     def test_escape_and_do_not_embed_arbitrary_gedcom_notes(self):
         malicious = "</script><img src=x onerror=alert(1)>"

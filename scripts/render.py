@@ -444,6 +444,7 @@ def build_data(roots, public=False, bookmarks=None):
 
     biological_parents = {}
     possible_biological_parents = {}
+    birth_children = {}
     for ref, node in families.items():
         key = aliases[ref]
         if public and node.all("RESN"):
@@ -464,6 +465,7 @@ def build_data(roots, public=False, bookmarks=None):
             ),
             "status": field_status(node),
         }
+        birth_children[key] = set()
         for member in node.all("CHIL"):
             if (member.value, ref) in distinct_memberships:
                 tree["families"][key]["distinctParentage"] = True
@@ -471,6 +473,14 @@ def build_data(roots, public=False, bookmarks=None):
                 parent_map = (biological_parents if tree["families"][key]["status"] == "confirmed"
                               else possible_biological_parents)
                 parent_map.setdefault(aliases[member.value], set()).update(partners)
+                birth_children[key].add(aliases[member.value])
+        scopes = node.all("_OTHER_PARENT")
+        if scopes:
+            scope = scopes[0].value.strip().upper()
+            if (len(scopes) != 1 or len(partners) != 1 or not birth_children[key]
+                    or scope not in {"UNKNOWN", "DISTINCT_UNION"}):
+                raise ValueError(f"{ref}: _OTHER_PARENT must be UNKNOWN or DISTINCT_UNION on a one-parent family")
+            tree["families"][key]["otherParentScope"] = scope
         for person in partners:
             tree["people"][person]["asParent"].append(key)
         for person in children:
@@ -489,6 +499,25 @@ def build_data(roots, public=False, bookmarks=None):
         if len(parents) == 2 and possible_biological_parents.get(person, set()) - parents:
             raise ValueError(f"{person}: another possible biological parent alongside two confirmed parents; "
                              "record the alternative as a research link or qualify the parentage")
+    # A solo birth-parent assertion must preserve what its source did not
+    # establish. A documented pair does not make all other children theirs.
+    paired_parents = {p for fid, f in tree["families"].items() if len(f["partners"]) == 2
+                      and birth_children[fid] for p in f["partners"]}
+    for ref in families:
+        fid = aliases[ref]
+        family = tree["families"][fid]
+        if len(family["partners"]) != 1 or not birth_children[fid]:
+            continue
+        parent, = family["partners"]
+        for child in birth_children[fid]:
+            if any(other != fid and child in birth_children[other] and
+                   parent in tree["families"][other]["partners"]
+                   for other in tree["people"][child]["asChild"]):
+                raise ValueError(f"{ref}: redundant one-parent link for child {child}; "
+                                 "keep the parent once and preserve both sources")
+        if parent in paired_parents and "otherParentScope" not in family:
+            raise ValueError(f"{ref}: one-parent family beside a named coparent pair; "
+                             "set _OTHER_PARENT UNKNOWN or DISTINCT_UNION on evidence")
     if public and (owner := tree.get("home")):
         person = tree["people"][owner]
         if person["asParent"] or len(person["asChild"]) != 1:
