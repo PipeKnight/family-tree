@@ -240,6 +240,11 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
 
+    def test_patronymic_keeps_each_component_masked(self):
+        self.assertIsNotNone(renderer.MASKED_NAME.fullmatch("В***р В***ч /Л***н/"))
+        self.assertIsNone(renderer.MASKED_NAME.fullmatch("В***р Владимирович /Л***н/"))
+        self.assertIsNone(renderer.MASKED_NAME.fullmatch("В***р В***ч /Лупашин/"))
+
     def test_owner_immediate_family_stays_masked_and_out_of_name_indexes(self):
         source = ROOT / "data/public.ged"
         raw = source.read_text(encoding="utf-8")

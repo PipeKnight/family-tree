@@ -86,7 +86,7 @@ def historical_date(value, cutoff):
 NAME_PART = r"[^\W\d_]+(?:[ '’\-][^\W\d_]+)*"
 PLAIN_NAME = re.compile(rf"(?P<given>{NAME_PART})(?: /(?P<surname>{NAME_PART})/)?")
 LETTER = r"[^\W\d_]"
-MASKED_NAME = re.compile(rf"{LETTER}\*\*\*{LETTER} /{LETTER}\*\*\*{LETTER}/")
+MASKED_NAME = re.compile(rf"{LETTER}\*\*\*{LETTER}(?: {LETTER}\*\*\*{LETTER})? /{LETTER}\*\*\*{LETTER}/")
 XREF = re.compile(r"@[^@\s]+@")
 GRANDPARENT_XREFS = {"@I44@", "@I45@", "@I46@", "@I47@"}
 GRANDPARENT_BIRTH_CUTOFF = 1950
