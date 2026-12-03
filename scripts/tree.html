@@ -72,10 +72,12 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .node .question{font:800 11px/1 system-ui;position:absolute;bottom:-4px;right:-5px;background:#fff2db;color:#7a4316;border:1px solid #d5ab7d;border-radius:50%;padding:3px 4px}
 .graph-foot{padding:.55rem .9rem;display:flex;align-items:center;justify-content:space-between;gap:.35rem 1rem;flex-wrap:wrap}.graph-foot p,.line-key{font-size:.78rem;color:var(--muted);margin:0}.sample{width:24px;border-top:2px solid #448074}.sample.hyp{border-top:2px dashed #9b724e}
 @media(max-width:680px){#stage{height:clamp(26rem,61vh,34rem)}.graph-head{display:block}.graph-tools{margin-top:.55rem}.toolbar button,.graph-tools button,.graph-tools select{min-height:44px}.graph-tools{gap:.3rem}.graph-tools select{max-width:11rem}.graph-foot{display:block}.line-key{margin-bottom:.2rem}#finder .fields{grid-template-columns:1fr}}
+.graph-foot .touch-hint{display:none}
+@media(pointer:coarse){.graph-foot .mouse-hint{display:none}.graph-foot .touch-hint{display:block}}
 #stage-shell{position:relative}
 .n-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .node-date{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
-#stage{scrollbar-width:none;touch-action:pan-x pan-y}
+#stage{scrollbar-width:none;touch-action:none}
 #stage::-webkit-scrollbar{display:none}
 #regions{position:absolute;inset:0;pointer-events:none}
 .board-region{position:absolute;border:1px solid #d5e0e2;background:#f8fbfb80;border-radius:20px}
@@ -139,7 +141,7 @@ __RELATIONSHIP_CSS__
 <div id="space"><div id="world"><div id="regions" aria-hidden="true"></div><svg id="wires" aria-hidden="true"></svg><div id="people" role="group" aria-label="Люди на схеме"></div></div></div></div>
 <aside id="graph-details" aria-label="Сведения о выбранном человеке" hidden><div class="detail-head"><span class="eyebrow">Карточка</span><button type="button" id="close-details" aria-label="Закрыть сведения">×</button></div><div id="detail-content"></div><button type="button" id="show-profile">Сведения и связи списком</button></aside></div>
 <div class="graph-foot"><div class="line-key" aria-label="Обозначения связей"><span class="sample"></span>Подтверждена <span class="sample hyp"></span>? Гипотеза</div>
-<p>Выберите человека, чтобы открыть карточку. Перетаскивание и масштаб не меняют схему.</p></div></section>
+<p class="mouse-hint">Выберите человека, чтобы открыть карточку. Перетаскивание и масштаб не меняют схему.</p><p class="touch-hint">Коснитесь узла для карточки. Один палец — сдвиг, два — масштаб.</p></div></section>
 <section class="panel" id="list-panel" aria-label="Карточка и связи" hidden>
 <h2 class="profile-list-title" id="profiles-title">Карточки людей</h2>
 <div id="profile" class="profile-stack" aria-labelledby="profiles-title"></div>
@@ -943,13 +945,21 @@ function focusCamera(id, initial=false) {
   stage.scrollLeft=person.x*zoom+(showDetail&&!mobile?115:0);
   stage.scrollTop=(person.y+27)*zoom+stage.clientHeight*(.5-fraction);
 }
-function magnify(value, sx=stage.clientWidth/2, sy=stage.clientHeight/2) {
-  const x=(stage.scrollLeft+sx-stage.clientWidth/2)/zoom;
-  const y=(stage.scrollTop+sy-stage.clientHeight/2)/zoom;
-  zoom=bound(value,.025,2.4);sizeWorld();
+function cameraPoint(sx,sy){
+  return [(stage.scrollLeft+sx-stage.clientWidth/2)/zoom,
+    (stage.scrollTop+sy-stage.clientHeight/2)/zoom];
+}
+function moveCamera(value,x,y,sx,sy) {
+  const scale=bound(value,.025,2.4);
+  if(scale!==zoom){
+    zoom=scale;sizeWorld();
+    el("scale").textContent=Math.round(100*zoom)+"%";
+  }
   stage.scrollLeft=x*zoom+stage.clientWidth/2-sx;
   stage.scrollTop=y*zoom+stage.clientHeight/2-sy;
-  el("scale").textContent=Math.round(100*zoom)+"%";
+}
+function magnify(value,sx=stage.clientWidth/2,sy=stage.clientHeight/2) {
+  moveCamera(value,...cameraPoint(sx,sy),sx,sy);
 }
 function graph() {
   const regions=document.createDocumentFragment(), links=document.createDocumentFragment(), cards=document.createDocumentFragment();
@@ -1087,13 +1097,63 @@ el("fit").onclick=()=>{
   if(showDetail){showDetail=false;boardSelection();}
   fitBoard();
 };
-let drag=null;
+let drag=null, touchStart=null, suppressTouchClick=false;
+const touches=new Map();
+function boardPoint(e){
+  const r=stage.getBoundingClientRect();
+  return {x:e.clientX-r.left-stage.clientLeft,y:e.clientY-r.top-stage.clientTop};
+}
+function touchFrame(){
+  const [a,b]=touches.values();
+  return b?{x:(a.x+b.x)/2,y:(a.y+b.y)/2,span:Math.max(1,Math.hypot(a.x-b.x,a.y-b.y))}:a;
+}
+function rebaseTouch(){
+  const frame=touchFrame();
+  touchStart=frame?{...frame,at:cameraPoint(frame.x,frame.y),zoom}:null;
+}
 stage.addEventListener("pointerdown",e=>{
-  if(e.pointerType!=="mouse"||e.button!==0||e.target.closest("button"))return;
-  drag={x:e.clientX,y:e.clientY,l:stage.scrollLeft,t:stage.scrollTop};stage.setPointerCapture(e.pointerId);stage.classList.add("dragging");
+  if(e.pointerType==="touch"){
+    if(!touches.size)suppressTouchClick=false;
+    // Keep the touch's implicit capture on its original target. A tap can
+    // still click the card, and drags keep reaching this stage off its edge.
+    touches.set(e.pointerId,boardPoint(e));
+    if(touches.size>1)suppressTouchClick=true;
+    rebaseTouch();
+    return;
+  }
+  if(e.pointerType!=="mouse"||e.button!==0||touches.size)return;
+  suppressTouchClick=false;
+  if(e.target.closest("button"))return;
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,l:stage.scrollLeft,t:stage.scrollTop};
+  stage.setPointerCapture(e.pointerId);stage.classList.add("dragging");
 });
-stage.addEventListener("pointermove",e=>{if(drag){stage.scrollLeft=drag.l+drag.x-e.clientX;stage.scrollTop=drag.t+drag.y-e.clientY;}});
-for(const event of ["pointerup","pointercancel","lostpointercapture"])stage.addEventListener(event,()=>{drag=null;stage.classList.remove("dragging");});
+stage.addEventListener("pointermove",e=>{
+  if(touches.has(e.pointerId)){
+    touches.set(e.pointerId,boardPoint(e));
+    const {x,y,span}=touchFrame(), start=touchStart;
+    if(!suppressTouchClick&&Math.hypot(x-start.x,y-start.y)<6)return;
+    suppressTouchClick=true;
+    const value=span===undefined?start.zoom:start.zoom*span/start.span;
+    moveCamera(value,...start.at,x,y);
+    if(value!==zoom)rebaseTouch(); // A reversal should respond even at a zoom bound.
+  }else if(drag?.id===e.pointerId){
+    stage.scrollLeft=drag.l+drag.x-e.clientX;stage.scrollTop=drag.t+drag.y-e.clientY;
+  }
+});
+for(const event of ["pointerup","pointercancel","lostpointercapture"])stage.addEventListener(event,e=>{
+  if(touches.delete(e.pointerId)){
+    if(event!=="pointerup")suppressTouchClick=true;
+    // Adding or lifting a finger changes the gesture, not the camera.
+    rebaseTouch();
+  }
+  if(drag?.id===e.pointerId){drag=null;stage.classList.remove("dragging");}
+});
+stage.addEventListener("click",e=>{
+  // A browser may synthesize a click on the original card when a pan or pinch
+  // ends. Keep keyboard activation (detail=0) and subsequent real taps intact.
+  if(!suppressTouchClick||e.detail===0)return;
+  e.preventDefault();e.stopImmediatePropagation();
+},true);
 stage.addEventListener("wheel",e=>{
   if(e.defaultPrevented||!e.deltaY||
      e.target.closest?.("input,textarea,select,[contenteditable],a,button:not(.node)"))return;

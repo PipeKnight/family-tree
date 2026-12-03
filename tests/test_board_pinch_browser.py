@@ -1,0 +1,111 @@
+"""Real mobile touch events for the family-board camera."""
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+CHROMIUM = os.environ.get("CHROMIUM_PATH")
+
+
+@unittest.skipUnless(CHROMIUM, "Set CHROMIUM_PATH to run the mobile Chromium regression")
+class BoardPinchBrowserTests(unittest.TestCase):
+    def test_mobile_pinch_moves_with_its_midpoint_and_preserves_pan_and_tap(self):
+        from playwright.sync_api import sync_playwright
+
+        with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
+            dist = Path(tmp)
+            subprocess.run(
+                [sys.executable, str(ROOT / "scripts/render.py"), "--public", "--site",
+                 str(ROOT / "data/public.ged"), str(dist / "index.html")],
+                check=True, stdout=subprocess.DEVNULL,
+            )
+            browser = pw.chromium.launch(executable_path=CHROMIUM, args=["--no-sandbox"])
+            mobile = browser.new_context(viewport={"width": 412, "height": 840}, is_mobile=True, has_touch=True)
+            page = mobile.new_page()
+            cdp = mobile.new_cdp_session(page)
+
+            def touch(event, *points):
+                cdp.send("Input.dispatchTouchEvent", {"type": "touch" + event,
+                         "touchPoints": [dict(id=i, x=x, y=y) for i, x, y in points]})
+
+            def camera():
+                return page.locator("#stage").evaluate("""s => {
+                  const w = document.getElementById("world"), r = w.getBoundingClientRect();
+                  const z = new DOMMatrix(getComputedStyle(w).transform).a;
+                  return {x:s.scrollLeft,y:s.scrollTop,l:r.left,t:r.top,z,
+                          pageY:scrollY,pageZoom:visualViewport.scale};
+                }""")
+
+            def center(locator):
+                box = locator.bounding_box()
+                return round(box["x"] + box["width"] / 2), round(box["y"] + box["height"] / 2)
+
+            page.goto((dist / "tree/index.html").as_uri() + "#p0")
+            stage = page.locator("#stage")
+            stage.evaluate('s=>s.scrollIntoView({block:"center"})')
+            chip = page.locator('#people [data-person="p0"] .chip')
+            details = page.locator("#graph-details")
+            self.assertTrue(details.is_hidden())
+            self.assertTrue(page.locator(".touch-hint").is_visible())
+            self.assertTrue(page.locator(".mouse-hint").is_hidden())
+            x, y = center(chip)
+            start = camera()
+            touch("Start", (1, x, y))
+            self.assertEqual(camera(), start)
+            x, y = x - 24, y - 22
+            touch("Move", (1, x, y))
+            after_pan = camera()
+            self.assertAlmostEqual(after_pan["x"] - start["x"], 24, delta=1)
+            self.assertAlmostEqual(after_pan["y"] - start["y"], 22, delta=1)
+            self.assertEqual(after_pan["z"], start["z"])
+
+            touch("Start", (1, x, y), (2, x + 52, y))
+            self.assertEqual(camera(), after_pan)  # No jump when adding a finger.
+            old_center = (x + 26, y)
+            anchor = ((old_center[0] - after_pan["l"]) / after_pan["z"],
+                      (old_center[1] - after_pan["t"]) / after_pan["z"])
+            touch("Move", (1, x - 5, y - 11), (2, x + 73, y - 11))
+            zoomed = camera()
+            self.assertAlmostEqual(zoomed["z"], after_pan["z"] * 78 / 52, places=4)
+            self.assertAlmostEqual((x + 34 - zoomed["l"]) / zoomed["z"], anchor[0], delta=1.5)
+            self.assertAlmostEqual((y - 11 - zoomed["t"]) / zoomed["z"], anchor[1], delta=1.5)
+            self.assertEqual(zoomed["pageY"], start["pageY"])
+            self.assertEqual(zoomed["pageZoom"], 1)
+
+            touch("End", (2, x + 73, y - 11))
+            self.assertEqual(camera(), zoomed)  # No jump when returning to one finger.
+            touch("Move", (1, x + 10, y - 23))
+            carry = camera()
+            self.assertEqual(carry["z"], zoomed["z"])
+            self.assertAlmostEqual(carry["x"] - zoomed["x"], -15, delta=1)
+            self.assertAlmostEqual(carry["y"] - zoomed["y"], 12, delta=1)
+            touch("End")
+            self.assertTrue(details.is_hidden())
+            # Defend against platform click synthesis on the original card.
+            chip.evaluate('n=>n.dispatchEvent(new MouseEvent("click",{bubbles:true,detail:1}))')
+            self.assertTrue(details.is_hidden())
+
+            # A canceled two-finger gesture must not leave stale pointers.
+            cx, cy = center(stage)
+            touch("Start", (3, cx - 25, cy), (4, cx + 25, cy))
+            touch("Cancel")
+            page.locator("#home").click()
+            stage.evaluate('s=>s.scrollIntoView({block:"center"})')
+            a, b = center(chip)
+            touch("Start", (5, a, b))
+            touch("End")
+            details.wait_for(state="visible")
+            self.assertEqual(page.locator('#people [aria-current="true"]').get_attribute("data-person"), "p0")
+
+            # The top-level page still scrolls by touch outside the board.
+            page.evaluate("window.scrollTo(0,0)")
+            header = page.locator("header").bounding_box()
+            sx, sy = round(header["x"] + 30), round(header["y"] + header["height"] - 10)
+            touch("Start", (6, sx, sy))
+            touch("Move", (6, sx, sy - 45))
+            touch("End")
+            page.wait_for_function("() => window.scrollY > 0", timeout=2500)
+            browser.close()
