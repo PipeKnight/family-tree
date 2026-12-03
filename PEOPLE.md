@@ -9,12 +9,12 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Русское имя | Latin transliteration | Фамилия, имя, отчество |
 | --- | --- | --- |
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
-| Александра | Alexandra |  |
 | Александра Антоновна Лупашина | Aleksandra Antonovna Lupashina | Лупашина Александра Антоновна |
 | Александра Ивановна Масленникова | Aleksandra Ivanovna Maslennikova | Масленникова Александра Ивановна |
 | Александра Ивановна Меринова | Aleksandra Ivanovna Merinova | Меринова Александра Ивановна |
 | Александра Никитина Масленикова | Aleksandra Nikitina Maslenikova | Масленикова Александра Никитина |
 | Александра Никитична Масленикова | Aleksandra Nikitichna Maslenikova | Масленикова Александра Никитична |
+| Александра Петровна | Alexandra Petrovna |  |
 | Александра Фёдоровна Лупашина | Aleksandra Fyodorovna Lupashina | Лупашина Александра Фёдоровна |
 | Анастасия Ивановна Отставнова | Anastasiya Ivanovna Otstavnova | Отставнова Анастасия Ивановна |
 | Анастасия Ивановна Самсонова | Anastasiya Ivanovna Samsonova | Самсонова Анастасия Ивановна |
@@ -32,10 +32,10 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Арина Ларионовна Масленникова | Arina Larionovna Maslennikova | Масленникова Арина Ларионовна |
 | Арина Хохлова | Arina Khokhlova |  |
 | Афанасья Максимовна Клюкина | Afanasya Maksimovna Klyukina | Клюкина Афанасья Максимовна |
-| Борис | Boris |  |
-| Валентин | Valentin |  |
+| Борис Петрович | Boris Petrovich |  |
 | Валентин Васильевич Лупашин | Valentin Vasilevich Lupashin | Лупашин Валентин Васильевич |
 | Валентин Павлович Масленников | Valentin Pavlovich Maslennikov | Масленников Валентин Павлович |
+| Валентин Петрович | Valentin Petrovich |  |
 | Валентина Ивановна Лупашина | Valentina Ivanovna Lupashina | Лупашина Валентина Ивановна |
 | Валентина Ивановна Масленникова | Valentina Ivanovna Maslennikova | Масленникова Валентина Ивановна |
 | Валерий Валентинович Масленников | Valerii Valentinovich Maslennikov | Масленников Валерий Валентинович |
@@ -73,7 +73,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Ирина Сергеевна Лупашина | Irina Sergeevna Lupashina | Лупашина Ирина Сергеевна |
 | Клавдия Николаевна Глинских | Klavdiya Nikolaevna Glinskikh | Глинских Клавдия Николаевна |
 | Константин Осипов Масленников | Konstantin Osipov Maslennikov | Масленников Константин Осипов |
-| Леонид | Leonid |  |
+| Леонид Петрович | Leonid Petrovich |  |
 | Лидия Филипповна Отставнова | Lidiya Filippovna Otstavnova | Отставнова Лидия Филипповна |
 | Лидия Филипповна Фалькова | Lidiya Filippovna Falkova | Фалькова Лидия Филипповна |
 | Людмила Федоровна Масленникова | Lyudmila Fedorovna Maslennikova | Масленникова Людмила Федоровна |
@@ -95,7 +95,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Матрена Андреевна Лупашина | Matrena Andreevna Lupashina | Лупашина Матрена Андреевна |
 | Матрёна Андреевна Лупашина | Matryona Andreevna Lupashina | Лупашина Матрёна Андреевна |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
-| Нина | Nina |  |
+| Нина Петровна | Nina Petrovna |  |
 | Олимпиада Максимовна | Olimpiada Maksimovna |  |
 | Ольга Павловна | Olga Pavlovna |  |
 | Осип Ефимов Маслеников | Osip Efimov Maslenikov | Маслеников Осип Ефимов |
