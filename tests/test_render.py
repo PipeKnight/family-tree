@@ -238,6 +238,34 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
 
+    def test_owner_immediate_family_stays_masked_and_out_of_name_indexes(self):
+        source = ROOT / "data/public.ged"
+        raw = source.read_text(encoding="utf-8")
+        records = {node.xref: node for node in renderer.parse(raw) if node.tag == "INDI"}
+        masks = []
+        for ref in ("@I49@", "@I50@", "@I51@"):
+            record = records[ref]
+            self.assertEqual(record.get("_PUBLIC_MODE"), "MASKED")
+            self.assertFalse(record.first("NAME").children)
+            self.assertTrue({c.tag for c in record.children} <= {"NAME", "_PUBLIC", "_PUBLIC_MODE", "FAMC", "FAMS"})
+            masks.append(renderer.display_name(record.get("NAME")))
+            with self.subTest(ref=ref), self.assertRaisesRegex(ValueError, "must stay masked"):
+                self.build(self.example.replace("@DEMO6@",ref).replace(
+                    "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875",
+                    "1 NAME Зоя /Примерова/\n1 _PUBLIC_MODE NAMEONLY",
+                ))
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp, "index.html")
+            renderer.render(source, output, public=True)
+            result = output.read_text(encoding="utf-8")
+        directory = re.search(r'<nav [^>]+id="name-index"[^>]*>.*?</nav>', result)
+        self.assertIsNotNone(directory)
+        persistent_index = (ROOT / "PEOPLE.md").read_text(encoding="utf-8")
+        for mask in masks:
+            self.assertIn(mask, result)
+            self.assertNotIn(mask, directory[0])
+            self.assertNotIn(mask, persistent_index)
+
     def test_plain_public_index_excludes_masks_and_escapes_legacy_names(self):
         source_text = self.example.replace("1 NAME Варвара /Вымышленная/",
                                            "1 NAME Варвара & <пример> /Вымышленная/\n2 ROMN Varvara /Vymyshlennaya/")
@@ -444,10 +472,23 @@ for (const cw of [390,1280]){
     const owner=data.people[data.home];
     assert(!owner.masked);
     assert(relatives(home).every(id=>data.people[id].masked));
-    assert.deepEqual(owner.asChild.flatMap(f=>data.families[f].children),[home]);
+    const siblings=owner.asChild.flatMap(f=>data.families[f].children).filter(id=>id!==home);
+    assert.equal(siblings.length,1);
+    const [sibling]=siblings;
+    for (const id of [...relatives(home),sibling]){
+      const p=data.people[id];
+      assert(p.masked);assert.equal(p.sex,"");assert.deepEqual(p.aliases,[]);assert.deepEqual(p.romanized,[]);
+      assert.deepEqual(p.birth,{date:"",place:""});assert.deepEqual(p.death,{date:"",place:""});
+    }
     assert(byPerson(home).children.some(n=>n.textContent==="7 июля 1999"));
     byPerson(home).emit("click");
     assert(get("detail-content").children.some(n=>n.textContent==="Рождение: 7 июля 1999 · Москва"));
+    const siblingLink=findKin(get("detail-content"),"siblings",sibling);
+    assert(siblingLink);siblingLink.emit("click",{preventDefault(){}});
+    assert.equal(location.hash,"#"+sibling);
+    assert.equal(get("detail-content").querySelector("h3").textContent,data.people[sibling].name);
+    assert(!get("detail-content").children.some(n=>/^(Рождение|Смерть):/.test(n.textContent||"")));
+    byPerson(home).emit("click");
     click("list-mode");
     assert(get("profile").children[0].children.some(n=>n.textContent==="Рождение: 7 июля 1999 · Москва"));
     get("query").value="июля 1999";get("query").emit("input");

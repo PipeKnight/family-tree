@@ -93,6 +93,7 @@ GRANDPARENT_BIRTH_CUTOFF = 1950
 # This is individual consent, not a way to make other living records public.
 OWNER_XREF = "@I52@"
 OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
+PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@"}
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 VETTED_DATE = re.compile(r"(?:(?:([0-9]{1,2}) )?(" + "|".join(MONTHS) + r") )?([0-9]{4})")
 LOCALITY = re.compile(rf"{LETTER}(?:{LETTER}|[ .,'’()\-–]){{0,127}}")
@@ -166,6 +167,8 @@ def public_mode(node, key):
     if node.all("RESN"):
         raise ValueError(f"{key}: restricted individual cannot be rendered publicly")
     modes = node.all("_PUBLIC_MODE")
+    if node.xref in PRIVATE_FAMILY_XREFS and (len(modes) != 1 or modes[0].value != "MASKED"):
+        raise ValueError(f"{key}: this family member must stay masked")
     if not modes:
         return "DATED"
     if len(modes) != 1 or modes[0].children or modes[0].value not in {"MASKED", "NAMEONLY", "GRANDPARENT", "OWNER"}:

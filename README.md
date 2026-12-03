@@ -26,7 +26,7 @@ python3 -m unittest discover -s tests -v
 
 ## Updating the public tree
 
-Keep the full working GEDCOM outside this public repository. Commit only the reviewed historical export at `data/public.ged`. The owner has opted to publish his name and birth details recorded in the family tree. His parents are shown only as masked links, and his sister is omitted from the public dataset and indexes. Other published people use their recorded Russian names and GEDCOM `ROMN` transliteration; unknown patronymics are left blank. Never add private notes, photographs, addresses, or contact details. Use stable GEDCOM IDs and cite publishable archival sources. The public renderer requires an explicit `1 _PUBLIC Y` marker on every individual, but CI is not a substitute for review: a rejected commit is still visible in Git history.
+Keep the full working GEDCOM outside this public repository. Commit only the reviewed public export at `data/public.ged`. The owner has opted to publish his name and birth details recorded in the family tree. His parents and sister appear only under masked names in the tree, with no dates or other personal details; they are excluded from the public name indexes. Other published people use their recorded Russian names and GEDCOM `ROMN` transliteration; unknown patronymics are left blank. Never add private notes, photographs, addresses, or contact details. Use stable GEDCOM IDs and cite publishable archival sources. The public renderer requires an explicit `1 _PUBLIC Y` marker on every individual, but CI is not a substitute for review: a rejected commit is still visible in Git history.
 
 After changing the public GEDCOM, regenerate the repository name index:
 
