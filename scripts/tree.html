@@ -485,13 +485,39 @@ function fullProfile(id) {
 function familyBoard() {
   // Leave room under two date lines, each of which can wrap.
   const GAP=184, ROW=240, PAD=44, TOP=65, HALF=26, BELOW_CARD=160;
-  const keys=Object.keys(people), fids=Object.keys(families);
   const familyMembers=f=>[...new Set([...f.partners,...f.children])];
   const cmp=(a,b)=>a.localeCompare(b,"en",{numeric:true});
+  // Project wires separately from family records, which remain intact for
+  // cards and kinship. Some records split the same confirmed parents by source.
+  const routes=new Map(), pairs=new Map(), confirmedByChild=new Map();
+  for(const fid of Object.keys(families).sort(cmp)){
+    const f=families[fid];
+    if(f.status!=="confirmed"||f.partners.length!==2||f.distinctParentage){
+      routes.set(fid,f);continue;
+    }
+    const pair=JSON.stringify(f.partners.slice().sort(cmp));
+    if(!pairs.has(pair)){
+      pairs.set(pair,fid);routes.set(fid,{...f,children:[]});
+    }
+    const route=routes.get(pairs.get(pair));
+    route.children=[...new Set([...route.children,...f.children])];
+    for(const child of f.children){
+      if(!confirmedByChild.has(child))confirmedByChild.set(child,new Set());
+      confirmedByChild.get(child).add(pair);
+    }
+  }
+  for(const [fid,f] of routes){
+    if(f.partners.length)continue;
+    // Leave novel sibling groups on the board, but not a second wire when
+    // all members already share one confirmed parental route.
+    const allPairs=confirmedByChild.get(f.children[0])??new Set();
+    if(f.children.length<2||[...allPairs].some(pair=>f.children.every(c=>confirmedByChild.get(c)?.has(pair))))routes.delete(fid);
+  }
+  const fids=[...routes.keys()];
   const nodes=[], edges=[], regions=[], position=new Map();
   const componentOf=new Map();
   groups.forEach((g,i)=>g.forEach(p=>componentOf.set(p,i)));
-  const parts=groups.map((members,i)=>({members,fids:fids.filter(id=>componentOf.get(familyMembers(families[id])[0])===i)}));
+  const parts=groups.map((members,i)=>({members,fids:fids.filter(id=>componentOf.get(familyMembers(routes.get(id))[0])===i)}));
   const main=componentOf.get(homePerson);
   function part(component, number) {
     const {members,fids}=component;
@@ -505,14 +531,14 @@ function familyBoard() {
       return r;
     }
     for(const id of fids){
-      const ps=families[id].partners;
+      const ps=routes.get(id).partners;
       for(const p of ps.slice(1))rep.set(root(p),root(ps[0]));
     }
     const blocks=new Map();
     for(const p of members){const r=root(p);if(!blocks.has(r))blocks.set(r,[]);blocks.get(r).push(p);}
     const links=new Map([...blocks.keys()].map(id=>[id,new Set()]));
     for(const id of fids){
-      const {partners,children}=families[id];
+      const {partners,children}=routes.get(id);
       for(const a of partners)for(const b of children)if(root(a)!==root(b))links.get(root(a)).add(root(b));
     }
     // Tarjan SCC, then longest depth on the acyclic condensed graph.
@@ -556,7 +582,7 @@ function familyBoard() {
       (rows[row]??=[]).push({id,p:p.slice().sort(cmp)});
     }
     const neighbors=new Map(members.map(id=>[id,new Set()]));
-    for(const fid of fids)for(const a of families[fid].partners)for(const b of families[fid].children){
+    for(const fid of fids)for(const a of routes.get(fid).partners)for(const b of routes.get(fid).children){
       neighbors.get(a).add(b);neighbors.get(b).add(a);
     }
     const localX=new Map();
@@ -594,7 +620,7 @@ function familyBoard() {
     }
     for(const child of members){
       const records=people[child].asChild.map(fid=>families[fid]).filter(f=>f.partners.length);
-      if(records.length!==2||records.some(f=>f.partners.length!==1)||!records.some(f=>f.status==="confirmed"))continue;
+      if(records.length!==2||records.some(f=>f.partners.length!==1||f.distinctParentage)||!records.some(f=>f.status==="confirmed"))continue;
       const [a,b]=records.map(f=>f.partners[0]);
       // Do not visually pair alternative candidates for the same parental
       // role, unknown roles, or members of an existing multi-person block.
@@ -621,15 +647,15 @@ function familyBoard() {
     // Row spacing grows with congestion; tracks never wrap via a modulo.
     const rankOf=p=>level(scc.get(root(p)));
     const specs=fids.slice().sort(cmp).map(fid=>{
-      const f=families[fid], ps=f.partners, rs=[...new Set(f.children.map(rankOf))].sort((a,b)=>a-b);
+      const f=routes.get(fid), ps=f.partners, rs=[...new Set(f.children.map(rankOf))].sort((a,b)=>a-b);
       const source=ps.length?rankOf(ps[0]):null;
       const adjacent=ps.length===2&&Math.abs(localX.get(ps[0])-localX.get(ps[1]))===1;
       const detour=source===null?rs.length>1:rs.some(r=>r!==source+1);
       return {fid,source,rs,adjacent,detour};
     });
-    const incomingRows=rows.map(()=>[]), departing=rows.map(()=>[]), collectors=rows.map(()=>[]);
+    const incomingRows=rows.map(()=>[]), departing=rows.map(()=>[]), collectors=rows.map(()=>[]), siblings=rows.map(()=>[]);
     for(const s of specs){
-      for(const r of s.rs)incomingRows[r].push(s.fid);
+      for(const r of s.rs)(s.source===null?siblings:incomingRows)[r].push(s.fid);
       if(s.source!==null&&!s.adjacent)collectors[s.source].push(s.fid);
       if(s.source!==null&&s.detour&&!s.rs.includes(s.source+1))departing[s.source].push(s.fid);
     }
@@ -639,7 +665,7 @@ function familyBoard() {
     for(const [r,tracks] of incomingRows.entries()){
       if(!tracks||tracks.length<2)continue;
       const spans=new Map(tracks.map(fid=>{
-        const s=specById.get(fid),f=families[fid];
+        const s=specById.get(fid),f=routes.get(fid);
         if(s.source!==r-1||!s.adjacent||s.detour)return [fid,null];
         const from=f.partners.reduce((n,p)=>n+localX.get(p),0)/2;
         const to=f.children.map(p=>localX.get(p));
@@ -661,15 +687,17 @@ function familyBoard() {
       }
     }
     const STEP=14, rowY=[];
+    const departures=r=>(collectors[r]?.length??0)+(departing[r]?.length??0);
+    const below=r=>departures(r)+(siblings[r]?.length??0);
     for(let r=0;r<rows.length;r++){
       const before=(incomingRows[r]?.length??0)*STEP;
       rowY[r]=r===0?TOP+before:Math.max(rowY[r-1]+ROW,
-        rowY[r-1]+BELOW_CARD+((collectors[r-1]?.length??0)+(departing[r-1]?.length??0))*STEP+before+42);
+        rowY[r-1]+BELOW_CARD+below(r-1)*STEP+before+42);
     }
     const coreWidth=Math.max(...rows.filter(Boolean).map(rowCount))*GAP+2*PAD;
     const detours=specs.filter(s=>s.detour).map(s=>s.fid);
-    return {specs,rows,rowY,localX,coreWidth,detours,step:STEP,incomingRows,departing,collectors,
-      w:coreWidth+detours.length*STEP,h:rowY.at(-1)+189+(collectors.at(-1)?.length??0)*STEP+(departing.at(-1)?.length??0)*STEP,fids};
+    return {specs,rows,rowY,localX,coreWidth,detours,step:STEP,incomingRows,departing,collectors,siblings,departures,
+      w:coreWidth+detours.length*STEP,h:rowY.at(-1)+189+below(rowY.length-1)*STEP,fids};
   }
   function place(tile, x, y, isMain) {
     const label=isMain?"Основное древо":tile.fids.length?"Отдельная семейная группа":"Отдельная запись";
@@ -686,11 +714,12 @@ function familyBoard() {
       const ids=map.get(p);return (ids.indexOf(fid)-(ids.length-1)/2)*Math.min(10,2*limit/Math.max(1,ids.length-1));
     }
     for(const s of tile.specs){
-      const f=families[s.fid];for(const p of f.children)register(ports,p,s.fid);
+      const f=routes.get(s.fid);
+      for(const p of f.children)register(f.partners.length?ports:sidePorts,p,s.fid);
       if(!s.adjacent)for(const p of f.partners)register(sidePorts,p,s.fid);
     }
     for(const s of tile.specs){
-      const {fid,source,rs,adjacent,detour}=s, f=families[fid], ps=f.partners.map(p=>position.get(p)).sort((a,b)=>a.x-b.x);
+      const {fid,source,rs,adjacent,detour}=s, f=routes.get(fid), ps=f.partners.map(p=>position.get(p)).sort((a,b)=>a.x-b.x);
       const paths=[],arrows=[],junctions=[], runs=[];
       // Consecutive branches are described once. Round their turns but leave
       // genuine T junctions and the child endpoint in their exact positions.
@@ -730,13 +759,35 @@ function familyBoard() {
           if(arms>2)junctions.push({x:px,y:rail});
         }
       }
+      const outer=x+tile.coreWidth+tile.detours.indexOf(fid)*tile.step-12, stops=[];
+      function sidePort(p){
+        const off=offset(sidePorts,p.id,fid,6), py=p.y+HALF+9+off;
+        return [[p.x+25,py],[p.x+GAP/2-3+off,py]];
+      }
+      if(!ps.length){
+        // Siblings without named parents have no origin node. Use capped
+        // horizontal taps and a shared rail below their cards, not down-arrows.
+        for(const r of rs){
+          const rail=y+tile.rowY[r]+BELOW_CARD+
+            (tile.departures(r)+tile.siblings[r].indexOf(fid))*tile.step;
+          const ends=f.children.map(p=>position.get(p)).filter(p=>p.row===r).map(p=>{
+            const [begin,end]=sidePort(p);draw([begin,end]);return end;
+          });
+          if(detour){ends.push([outer,rail]);stops.push(rail);}
+          bus(ends,rail);
+        }
+        if(stops.length)draw([[outer,Math.min(...stops)],[outer,Math.max(...stops)]]);
+        edges.push({fid,paths,arrows,joint:null,junctions,runs,siblingsOnly:true});
+        continue;
+      }
       const childPort=id=>{const c=position.get(id);return [c.x+offset(ports,id,fid,18),c.y-6];};
       const targets=new Map(rs.map(r=>[r,[]]));
-      const foreignPorts=source===null?[]:tile.incomingRows[source+1]?.filter(id=>id!==fid)
-        .flatMap(id=>families[id].children.filter(p=>position.get(p).row===source+1)
+      const foreignPorts=tile.incomingRows[source+1]?.filter(id=>id!==fid)
+        .flatMap(id=>routes.get(id).children.filter(p=>position.get(p).row===source+1)
         .map(p=>position.get(p).x+offset(ports,p,id,18)))??[];
       for(const id of f.children){
-        const p=childPort(id);targets.get(position.get(id).row).push(p);arrows.push({x:p[0],y:p[1],child:id});
+        const p=childPort(id);targets.get(position.get(id).row).push(p);
+        arrows.push({x:p[0],y:p[1],child:id});
       }
       let joint=null,start=null;
       if(adjacent){
@@ -749,19 +800,17 @@ function familyBoard() {
         },mid);
         start=[nx,py];draw([[ps[0].x+27,py],[ps[1].x-27,py]]);
         if(f.children.length)joint={x:nx,y:py};
-      }else if(ps.length){
+      }else{
         const rail=ps[0].y+BELOW_CARD+tile.collectors[source].indexOf(fid)*tile.step;
         const exits=ps.map(p=>{
-          const off=offset(sidePorts,p.id,fid,6), py=p.y+HALF+9+off;
-          const sx=p.x+GAP/2-3+off;
-          draw([[p.x+25,py],[sx,py],[sx,rail]]);return sx;
+          const [begin,end]=sidePort(p);
+          draw([begin,end,[end[0],rail]]);return end[0];
         });
         draw([[Math.min(...exits),rail],[Math.max(...exits),rail]]);
         start=[exits[0],rail];
         if(ps.length>1&&f.children.length)joint={x:start[0],y:rail};
       }
       const track=r=>y+tile.rowY[r]-44-tile.incomingRows[r].indexOf(fid)*tile.step;
-      const outer=x+tile.coreWidth+tile.detours.indexOf(fid)*tile.step-12, stops=[];
       for(const [r,children] of targets){
         const rail=track(r), ends=children.slice();
         if(start&&r===source+1)ends.push(start);
@@ -844,7 +893,7 @@ function graph() {
   el("regions").replaceChildren(regions);
   for(const e of diagram.edges){
     const status=families[e.fid].status;
-    const g=svg("g",{"data-family":e.fid});
+    const g=svg("g",{"data-family":e.fid,...(e.siblingsOnly?{"data-siblings-only":"true"}:{})});
     // An under-stroke interrupts unrelated lines at crossings. A real branch
     // stays joined because its entire family is painted in one group.
     const d=e.paths.join(" ");

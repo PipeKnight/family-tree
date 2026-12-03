@@ -122,6 +122,38 @@ class RendererTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     self.build(changed)
 
+    def test_confirmed_birth_parents_block_only_extra_active_candidates(self):
+        def fixture(status, person_membership="", family="@DEMO6@", child="@DEMO3@"):
+            extra_family = f"0 @DF3@ FAM\n1 HUSB {family}\n1 CHIL {child}\n1 _STATUS {status}\n"
+            source = self.example.replace("0 TRLR", extra_family + "0 TRLR")
+            header = f"0 {child} INDI\n"
+            return source.replace(header, header + person_membership)
+
+        with self.assertRaisesRegex(ValueError, "p3: more than two confirmed biological parents"):
+            self.build(fixture("CONFIRMED"))
+        for status in ("HYPOTHESIS", "UNVERIFIED"):
+            with self.subTest(status=status):
+                with self.assertRaisesRegex(ValueError, "another possible biological parent"):
+                    self.build(fixture(status))
+
+        for membership in ("1 FAMC @DF3@\n2 PEDI adopted\n",
+                           "1 FAMC @DF3@\n2 PEDI foster\n",
+                           "1 FAMC @DF3@\n2 STAT challenged\n",
+                           "1 ADOP\n2 FAMC @DF3@\n3 ADOP HUSB\n"):
+            with self.subTest(membership=membership):
+                tree = self.build(fixture("CONFIRMED", membership))
+                self.assertEqual(tree["people"]["p3"]["asChild"], ["f1", "f3"])
+                self.assertTrue(tree["families"]["f3"]["distinctParentage"])
+        # A second source can point to an existing parent, or a separately
+        # evidenced group can supply the other parent of an incomplete family.
+        self.assertEqual(len(self.build(fixture("CONFIRMED", family="@DEMO1@"))["families"]), 3)
+        missing = fixture("HYPOTHESIS").replace("1 WIFE @DEMO1@\n", "").replace("1 FAMS @DF1@\n", "", 1)
+        self.assertEqual(self.build(missing)["people"]["p3"]["asChild"], ["f1", "f3"])
+        # Ordinary identity/kinship associations are not FAM parent links.
+        link = "1 ASSO @DEMO6@\n2 RELA Possible kinship\n2 _HYPOTHESIS KINSHIP\n"
+        note = self.example.replace("0 @DEMO3@ INDI\n", "0 @DEMO3@ INDI\n" + link)
+        self.assertEqual(self.build(note)["people"]["p3"]["asChild"], ["f1"])
+
     def test_escape_and_do_not_embed_arbitrary_gedcom_notes(self):
         malicious = "</script><img src=x onerror=alert(1)>"
         source = self.example.replace("Деревня Примерная", malicious, 1)
@@ -402,11 +434,11 @@ function checkedBoard(){
     assert(d.nodes.slice(i+1).every(b=>a.region!==b.region||a.row!==b.row||Math.abs(a.x-b.x)>=162));
   }
   assert.equal(d.regions.length,groups.length);
-  assert.equal(d.edges.length,Object.keys(families).length);
+  assert(d.edges.length<=Object.keys(families).length);
   for(const e of d.edges){
     assert(e.paths.every(p=>!p.includes("NaN")));
-    assert.equal(e.arrows.length,families[e.fid].children.length);
-    const members=[...families[e.fid].partners,...families[e.fid].children];
+    if(e.siblingsOnly)assert.equal(e.arrows.length,0);
+    const members=[...families[e.fid].partners,...families[e.fid].children,...e.arrows.map(a=>a.child)];
     assert.equal(new Set(members.map(p=>d.position.get(p).region)).size,1);
     assert(new Set(families[e.fid].partners.map(p=>d.position.get(p).row)).size<=1);
   }

@@ -51,8 +51,46 @@ const mRail=segments(maternal).filter(([[x,y],[u,v]])=>y===v&&y>maternal.joint.y
 const pRail=segments(paternal).filter(([[x,y],[u,v]])=>y===v&&y>paternal.joint.y)[0][0][1];
 assert.notEqual(mRail,pRail,"unrelated families may not share a bus track");
 for(const e of d.edges){
-  assert.deepEqual(new Set(e.arrows.map(a=>a.child)),new Set(families[e.fid].children));
   for(const a of e.arrows)assert(Math.abs(a.x-d.position.get(a.child).x)<=18);
+  if(e.siblingsOnly){assert.equal(e.arrows.length,0);assert.equal(e.joint,null);}
+}
+for(const [fid,f] of Object.entries(families)){
+  if(!f.partners.length)continue;
+  const matching=d.edges.filter(e=>e.fid===fid||(!f.distinctParentage&&f.status==="confirmed"&&
+    f.partners.length===2&&!families[e.fid].distinctParentage&&families[e.fid].status===f.status&&
+    families[e.fid].partners.length===2&&f.partners.every(p=>families[e.fid].partners.includes(p))));
+  assert.equal(matching.length,1,"each confirmed parent pair must use one wire group");
+  for(const c of f.children)assert(matching[0].arrows.some(a=>a.child===c));
+}
+// Two archival sources, one confirmed couple. Preserve the underlying
+// records; their child routes must share one trunk and not double up.
+{
+  people={};families={};homePerson="c1";
+  function person(id){return people[id]??={sex:"",asParent:[],asChild:[]};}
+  function fam(fid,partners,children,status,distinctParentage=false){
+    families[fid]={partners,children,status,distinctParentage};
+    partners.forEach(p=>person(p).asParent.push(fid));
+    children.forEach(c=>person(c).asChild.push(fid));
+  }
+  fam("f1",["p","q"],["c1","c2"],"confirmed");
+  fam("f2",["q","p"],["c2","c3"],"confirmed");
+  fam("f3",[],["c2","c3"],"hypothesis");  // Redundant only on the board.
+  fam("f4",[],["c1","c4"],"hypothesis");  // Unresolved sibling candidate.
+  fam("f5",["q","p"],["c5"],"confirmed",true); // E.g. adoption.
+  const snapshot=JSON.stringify(families),d=build();
+  assert.equal(JSON.stringify(families),snapshot);
+  assert.deepEqual(d.edges.map(e=>e.fid),["f1","f4","f5"]);
+  const [unified,siblings,otherParentage]=d.edges;
+  assert(unified.joint);
+  assert.deepEqual(unified.arrows.map(a=>a.child),["c1","c2","c3"]);
+  assert.deepEqual(otherParentage.arrows.map(a=>a.child),["c5"]);
+  assert.deepEqual(siblings.arrows,[]);assert.equal(siblings.joint,null);
+  assert(siblings.siblingsOnly);
+  for(const c of ["c1","c4"]){
+    const {x,y}=d.position.get(c);
+    assert(segments(siblings).some(([[a,b],[u,v]])=>a===x+25&&b===v&&u>a&&b>y),
+      "a sibling-only link touches the side of the card, not the top");
+  }
 }
 // Two separate, differently evidenced parent records should be easy to read
 // without fabricating a union. A synthetic fixture keeps the regression
