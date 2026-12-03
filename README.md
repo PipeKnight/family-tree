@@ -6,7 +6,7 @@ This repository tracks a public, historical subset of the family tree in GEDCOM 
 
 ## Reading the tree
 
-Use **Древо** for the full interactive board, or **Список и карточки** for the list. Selecting a person opens their card and centers the camera without hiding other branches. Pan, zoom, use **Вместить** to fit the whole board, or search for a name in Cyrillic or Latin. The viewer works offline after download.
+Use **Древо** for the full interactive board, or **Список и карточки** for the list. Selecting a person opens their card and centers the camera without hiding other branches. Pan, zoom, use **Вместить** to fit the whole board, or search for a name in Cyrillic or Latin. The viewer works offline after download. It shows Russian-formatted dates; the source GEDCOM keeps standard GEDCOM date syntax.
 
 A historical record may identify someone without establishing how they connect to the rest of the tree. A question mark flags a hypothesis. Confirmed family relationships within a historical record do not confirm a connection to another branch.
 
@@ -26,7 +26,7 @@ python3 -m unittest discover -s tests -v
 
 ## Updating the public tree
 
-Keep the full working GEDCOM outside this public repository. Commit only the reviewed historical export at `data/public.ged`. The three most recent family members have masked labels and no personal details. Older generations use their recorded Russian names and GEDCOM `ROMN` transliteration; unknown patronymics are left blank. Never add private notes, photographs, addresses, or contact details. Use stable GEDCOM IDs and cite publishable archival sources. The public renderer requires an explicit `1 _PUBLIC Y` marker on every individual, but CI is not a substitute for review: a rejected commit is still visible in Git history.
+Keep the full working GEDCOM outside this public repository. Commit only the reviewed historical export at `data/public.ged`. The owner has opted to publish his name and birth details recorded in the family tree. His parents are shown only as masked links, and his sister is omitted from the public dataset and indexes. Other published people use their recorded Russian names and GEDCOM `ROMN` transliteration; unknown patronymics are left blank. Never add private notes, photographs, addresses, or contact details. Use stable GEDCOM IDs and cite publishable archival sources. The public renderer requires an explicit `1 _PUBLIC Y` marker on every individual, but CI is not a substitute for review: a rejected commit is still visible in Git history.
 
 After changing the public GEDCOM, regenerate the repository name index:
 

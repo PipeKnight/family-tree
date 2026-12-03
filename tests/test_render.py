@@ -200,6 +200,44 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
 
+    def owner_fixture(self):
+        registration = ("0 @I52@ INDI\n1 NAME Лев /Вымышленный/\n2 GIVN Лев\n2 SURN Вымышленный\n"
+                        "2 ROMN Lev /Vymyshlenny/\n3 TYPE Cyrillic transliteration\n"
+                        "3 GIVN Lev\n3 SURN Vymyshlenny\n1 SEX M\n1 BIRT\n"
+                        "2 DATE 7 JUL 1999\n2 PLAC Москва\n1 FAMC @FD@\n"
+                        "1 _STATUS CONFIRMED\n1 _PUBLIC Y\n1 _PUBLIC_MODE OWNER\n"
+                        "0 @DM@ INDI\n1 NAME А***а /П***а/\n1 _PUBLIC Y\n1 _PUBLIC_MODE MASKED\n1 FAMS @FD@\n"
+                        "0 @DF@ INDI\n1 NAME Я***в /П***в/\n1 _PUBLIC Y\n1 _PUBLIC_MODE MASKED\n1 FAMS @FD@\n"
+                        "0 @FD@ FAM\n1 HUSB @DF@\n1 WIFE @DM@\n1 CHIL @I52@\n")
+        return self.example.replace("0 TRLR\n", registration + "0 TRLR\n")
+
+    def test_owner_is_public_home_and_only_explicitly_vetted_fields_are_allowed(self):
+        fixture = self.owner_fixture()
+        tree = self.build(fixture)
+        owner = tree["people"][tree["home"]]
+        self.assertEqual(owner["name"], "Лев Вымышленный")
+        self.assertEqual(owner["birth"], {"date": "7 JUL 1999", "place": "Москва"})
+        self.assertFalse(owner["masked"])
+        self.assertEqual(owner["asChild"], ["f3"])
+        self.assertEqual(tree["families"]["f3"]["children"], [tree["home"]])
+        self.assertTrue(all(tree["people"][p]["masked"] for p in tree["families"]["f3"]["partners"]))
+        for changed in (
+            fixture.replace("@I52@", "@DEMO_UNAPPROVED@"),
+            fixture.replace("7 JUL 1999", "6 JUL 1999"),
+            fixture.replace("2 PLAC Москва", "2 PLAC Московская область"),
+            fixture.replace("2 PLAC Москва", "2 PLAC Москва\n3 NOTE private"),
+            fixture.replace("2 PLAC Москва", "2 PLAC Москва\n2 DATE 7 JUL 1999"),
+            fixture.replace("1 SEX M\n1 BIRT\n2 DATE 7", "1 SEX M\n1 NOTE private\n1 BIRT\n2 DATE 7"),
+            fixture.replace("1 FAMC @FD@", "1 FAMC @FD@\n1 SOUR @S1@"),
+            fixture.replace("1 _PUBLIC_MODE OWNER", "1 _PUBLIC_MODE OWNER\n1 FAMS @DF1@"),
+            fixture.replace("1 NAME Лев /Вымышленный/", "1 NAME Лев /Дубль/\n1 NAME Лев /Вымышленный/"),
+            fixture.replace("1 CHIL @I52@", "1 CHIL @DEMO6@"),
+            fixture.replace("1 WIFE @DM@", "1 WIFE @DEMO6@\n1 WIFE @DM@"),
+            fixture.replace("0 @DF1@ FAM\n", "0 @DF1@ FAM\n1 CHIL @I52@\n"),
+        ):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(changed)
+
     def test_plain_public_index_excludes_masks_and_escapes_legacy_names(self):
         source_text = self.example.replace("1 NAME Варвара /Вымышленная/",
                                            "1 NAME Варвара & <пример> /Вымышленная/\n2 ROMN Varvara /Vymyshlennaya/")
@@ -233,6 +271,8 @@ class RendererTests(unittest.TestCase):
                 self.assertIn("6 individuals and 2 family records", run.stdout)
             self.assertEqual(first.read_bytes(), second.read_bytes())
             self.assertNotRegex(first.read_text(encoding="utf-8"), r'<(?:script|link) [^>]*(?:src|href)=')
+            self.assertRegex(first.read_text(encoding="utf-8"),
+                             r'<footer[^>]*><a href="https://github\.com/PipeKnight/family-tree">')
 
     def test_graph_uses_recorded_sex_only_and_masks_have_no_sex(self):
         tree = self.build((ROOT / "data/public.ged").read_text())
@@ -283,7 +323,7 @@ function checkedBoard(){
   return d;
 }
 regroup();
-homePerson=Object.keys(people).find(i=>people[i].masked&&people[i].asChild.length&&!people[i].asParent.length);
+homePerson=MODEL.home??Object.keys(people).find(i=>people[i].masked&&people[i].asChild.length&&!people[i].asParent.length);
 const d=checkedBoard();
 const parents=id=>people[id].asChild.flatMap(f=>families[f].partners);
 const pp=parents(homePerson), gp=pp.flatMap(parents);
@@ -332,6 +372,33 @@ assert.deepEqual([...kinFor("p").partners.get("r").qualifiers],["Жена"]);
 """
         subprocess.run(["node", "-e", script.replace("FUNCTION", kin)], check=True)
 
+    @unittest.skipUnless(shutil.which("node"), "Node optional for Russian date formatting")
+    def test_russian_dates_keep_gedcom_precision_and_uncertainty(self):
+        template = renderer.TEMPLATE.read_text()
+        localized = template[template.index("const russianMonths"):template.index("const ids =")]
+        js = r"""
+const assert = require("node:assert/strict");
+FUNCTIONS
+for(const [raw,expected] of [
+  ["23 DEC 1935","23 декабря 1935"],["07 JUL 1999","7 июля 1999"],
+  ["NOV 1841","ноябрь 1841"],["1898","1898"],["ABT 1874","около 1874"],
+  ["CAL OCT 1874","расчётная дата: октябрь 1874"],["EST 1874","ориентировочно 1874"],
+  ["BEF 1851","до 1851"],["AFT JAN 1851","после января 1851"],
+  ["BET MAR 1851 AND 1860","между мартом 1851 и 1860"],
+  ["FROM 1851 TO 3 AUG 1860","с 1851 по 3 августа 1860"],
+  ["FROM 1851","с 1851"],["TO 1860","по 1860"],
+  ["@#DJULIAN@ 1 DEC 1699/00","1 декабря 1699/00 (ст. ст.)"],
+  ["BET @#DJULIAN@ 3 NOV 1851 AND 1860","между 3 ноября 1851 (ст. ст.) и 1860"],
+  ["JULIAN 1200","1200 (ст. ст.)"],["@#DGREGORIAN@ 10 MAR 1850","10 марта 1850"],
+  ["27 MAY 0200 BCE","27 мая 0200 до н. э."],
+  ["@#DGREGORIAN@ 80B.C.","80 до н. э."],
+  ["INT 1900 (косвенные данные)","предположительно 1900 (косвенные данные)"],
+  ["@#DHEBREW@ 3 CSH 5660","@#DHEBREW@ 3 CSH 5660"],
+  ["(после пожара)","(после пожара)"],["",""]
+]) assert.equal(readableDate(raw),expected,raw);
+"""
+        subprocess.run(["node", "-e", js.replace("FUNCTIONS", localized)], check=True)
+
     @unittest.skipUnless(shutil.which("node"), "Node optional for HTML navigation checks")
     def test_board_person_click_search_back_and_list_never_replace_board(self):
         # Run the built public page script and its event handlers unchanged.
@@ -359,7 +426,7 @@ for (const cw of [390,1280]){
   const window={addEventListener(k,f){listeners[k]=f}};
   vm.runInNewContext(scripts[1][1],{document,window,history,location,console});
   const data=JSON.parse(scripts[0][1]);
-  const home=Object.keys(data.people).find(i=>data.people[i].masked&&data.people[i].asChild.length&&!data.people[i].asParent.length);
+  const home=data.home??Object.keys(data.people).find(i=>data.people[i].masked&&data.people[i].asChild.length&&!data.people[i].asParent.length);
   const relatives=id=>data.people[id].asChild.flatMap(f=>data.families[f].partners);
   const [mum,dad]=relatives(home), grandparents=relatives(dad);
   const grandmother=grandparents.find(id=>data.people[id].sex==="F");
@@ -373,6 +440,21 @@ for (const cw of [390,1280]){
   assert.equal(cards.length,Object.keys(data.people).length);assert.equal(location.hash,"#"+home);
   assert(get("list-panel").hidden&&!get("tree-panel").hidden&&get("graph-details").hidden);
   assert(byPerson(grandmother));
+  if(data.home){
+    const owner=data.people[data.home];
+    assert(!owner.masked);
+    assert(relatives(home).every(id=>data.people[id].masked));
+    assert.deepEqual(owner.asChild.flatMap(f=>data.families[f].children),[home]);
+    assert(byPerson(home).children.some(n=>n.textContent==="7 июля 1999"));
+    byPerson(home).emit("click");
+    assert(get("detail-content").children.some(n=>n.textContent==="Рождение: 7 июля 1999 · Москва"));
+    click("list-mode");
+    assert(get("profile").children[0].children.some(n=>n.textContent==="Рождение: 7 июля 1999 · Москва"));
+    get("query").value="июля 1999";get("query").emit("input");
+    assert(get("results").children.some(li=>li.children[0].children[0].textContent===owner.name));
+    get("query").value="";get("query").emit("input");
+    click("tree-mode");click("home");
+  }
   click("larger");const scale=get("scale").textContent;
   byPerson(grandmother).emit("click");
   assert.equal(location.hash,"#"+grandmother);assert.equal(get("scale").textContent,scale);

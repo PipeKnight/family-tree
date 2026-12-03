@@ -38,6 +38,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Галина Петровна Ломанова | Galina Petrovna Lomanova | Ломанова Галина Петровна |
 | Глафира Лупашина | Glafira Lupashina |  |
 | Григорий Федотов | Grigorii Fedotov |  |
+| Евгений Игоревич Лупашин | Evgenii Igorevich Lupashin | Лупашин Евгений Игоревич |
 | Евдокия Ефремова | Yevdokiya Yefremova |  |
 | Евдокия Неустроева | Yevdokiya Neustroeva |  |
 | Егор Осипович Лупашин | Egor Osipovich Lupashin | Лупашин Егор Осипович |
@@ -73,6 +74,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Матрёна Лупашина | Matrena Lupashina |  |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Олимпиада | Olimpiada |  |
+| Ольга | Olga |  |
 | Осип Ефимов Маслеников | Osip Efimov Maslenikov | Маслеников Осип Ефимов |
 | Павел Осипович Масленников | Pavel Osipovich Maslennikov | Масленников Павел Осипович |
 | Пелагея Гаврилова Титова | Pelageya Gavrilova Titova | Титова Пелагея Гаврилова |

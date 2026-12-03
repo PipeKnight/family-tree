@@ -90,6 +90,9 @@ MASKED_NAME = re.compile(rf"{LETTER}\*\*\*{LETTER} /{LETTER}\*\*\*{LETTER}/")
 XREF = re.compile(r"@[^@\s]+@")
 GRANDPARENT_XREFS = {"@I44@", "@I45@", "@I46@", "@I47@"}
 GRANDPARENT_BIRTH_CUTOFF = 1950
+# This is individual consent, not a way to make other living records public.
+OWNER_XREF = "@I52@"
+OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 VETTED_DATE = re.compile(r"(?:(?:([0-9]{1,2}) )?(" + "|".join(MONTHS) + r") )?([0-9]{4})")
 LOCALITY = re.compile(rf"{LETTER}(?:{LETTER}|[ .,'’()\-–]){{0,127}}")
@@ -165,9 +168,39 @@ def public_mode(node, key):
     modes = node.all("_PUBLIC_MODE")
     if not modes:
         return "DATED"
-    if len(modes) != 1 or modes[0].children or modes[0].value not in {"MASKED", "NAMEONLY", "GRANDPARENT"}:
+    if len(modes) != 1 or modes[0].children or modes[0].value not in {"MASKED", "NAMEONLY", "GRANDPARENT", "OWNER"}:
         raise ValueError(f"{key}: invalid or ambiguous public record mode")
     mode = modes[0].value
+    if mode == "OWNER":
+        if node.xref != OWNER_XREF:
+            raise ValueError(f"{key}: OWNER mode is not approved for this record")
+        # Inspect the complete record so private notes or links cannot be
+        # uploaded merely because the viewer wouldn't render them.
+        allowed = {"NAME", "SEX", "BIRT", "FAMC", "_PUBLIC", "_PUBLIC_MODE", "_STATUS"}
+        required = allowed - {"_STATUS"}
+        seen = set()
+        for item in node.children:
+            if item.tag not in allowed or item.tag in seen:
+                raise ValueError(f"{key}: unsupported or duplicate OWNER field")
+            seen.add(item.tag)
+            if item.tag == "NAME":
+                public_name_parts(item, key)
+            elif item.tag == "BIRT":
+                if (item.value not in {"", "Y"} or len(item.children) != len(OWNER_BIRTH)
+                        or any(n.children for n in item.children)
+                        or {n.tag: n.value for n in item.children} != OWNER_BIRTH):
+                    raise ValueError(f"{key}: OWNER birth fields outside approved scope")
+            elif item.children:
+                raise ValueError(f"{key}: nested fields are not allowed in OWNER person")
+            elif item.tag == "FAMC" and not XREF.fullmatch(item.value):
+                raise ValueError(f"{key}: invalid OWNER family pointer")
+            elif item.tag == "_STATUS" and item.value != "CONFIRMED":
+                raise ValueError(f"{key}: invalid OWNER status")
+            elif item.tag == "SEX" and item.value not in {"M", "F", "U", "X"}:
+                raise ValueError(f"{key}: invalid OWNER sex")
+        if not required <= seen:
+            raise ValueError(f"{key}: missing required OWNER field")
+        return mode
     allowed = {"NAME", "FAMC", "FAMS", "_PUBLIC", "_PUBLIC_MODE", "_STATUS"}
     if mode in {"NAMEONLY", "GRANDPARENT"}:
         allowed |= {"SEX", "SOUR"}
@@ -268,6 +301,8 @@ def build_data(roots, public=False):
             "asChild": [],
             "asParent": [],
         }
+        if mode == "OWNER" and ref == OWNER_XREF:
+            tree["home"] = key
 
     def people_refs(family, tags):
         found = []
@@ -312,6 +347,13 @@ def build_data(roots, public=False):
             for child in node.all(tag):
                 if child.value not in families or aliases[child.value] not in tree["people"][key][kind]:
                     raise ValueError(f"{key}: inconsistent {tag} family pointer")
+    if public and (owner := tree.get("home")):
+        person = tree["people"][owner]
+        if person["asParent"] or len(person["asChild"]) != 1:
+            raise ValueError(f"{owner}: unexpected public OWNER family link")
+        if any(not tree["people"][parent]["masked"]
+               for parent in tree["families"][person["asChild"][0]]["partners"]):
+            raise ValueError(f"{owner}: public OWNER parents must stay masked")
     return tree
 
 

@@ -223,6 +223,7 @@
 2 DATE 1930
 2 PLAC Верхний Тагил
 1 FAMC @F27@
+1 FAMC @F47@
 0 @H18@ INDI
 1 NAME Анна Павловна /Масленникова/
 2 GIVN Анна Павловна
@@ -241,6 +242,7 @@
 2 DATE 1930
 2 PLAC Верхний Тагил
 1 FAMC @F27@
+1 FAMC @F47@
 0 @I03@ INDI
 1 NAME Сергей /Лупашин/
 2 GIVN Сергей
@@ -538,6 +540,7 @@
 1 _STATUS UNVERIFIED
 1 FAMC @F08@
 1 FAMS @F13@
+1 FAMC @F47@
 0 @I31@ INDI
 1 NAME Иван Павлович /Масленников/
 2 GIVN Иван Павлович
@@ -558,6 +561,7 @@
 1 SOUR @S28@
 1 SOUR @S29@
 1 SOUR @S30@
+1 FAMC @F47@
 0 @I32@ INDI
 1 NAME Александра Ивановна /Масленникова/
 2 GIVN Александра Ивановна
@@ -816,9 +820,20 @@
 1 FAMC @F22@
 1 FAMS @F23@
 0 @I52@ INDI
-1 NAME Е***й /Л***н/
+1 NAME Евгений Игоревич /Лупашин/
+2 GIVN Евгений Игоревич
+2 SURN Лупашин
+2 ROMN Evgenii Igorevich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgenii Igorevich
+3 SURN Lupashin
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE OWNER
+1 SEX M
+1 _STATUS CONFIRMED
+1 BIRT
+2 DATE 7 JUL 1999
+2 PLAC Москва
 1 FAMC @F23@
 0 @F02@ FAM
 1 _STATUS HYPOTHESIS
@@ -928,10 +943,11 @@
 1 HUSB @I47@
 1 CHIL @I50@
 0 @F23@ FAM
-1 _STATUS HYPOTHESIS
 1 WIFE @I49@
 1 HUSB @I50@
 1 CHIL @I52@
+1 _STATUS CONFIRMED
+1 SOUR @S35@
 0 @S2@ SOUR
 1 TITL Открытый список: Иван Иванович Лупашин, 1886
 1 NOTE https://ru.openlist.wiki/Лупашин_Иван_Иванович_(1886)
@@ -1041,7 +1057,7 @@
 1 NOTE Акт № 197 — от 16 сентября 1891 г.; реестр № 6370, выпись № 676; ввод 27 июня 1892 г. Отдельная площадь 222 кв. сажени.
 1 NOTE В двух листах расходится номер страницы реестра (197 или 199). Свидетель: староста Константин Осипов Масленников.
 0 @S32@ SOUR
-1 TITL Семейный архив: завещание Максима Федотова Масленникова, 12 июля 1885 года
+1 TITL Семейный архив: завещание Максима Федотова Масленникова, 12 мая 1885 года
 1 NOTE Верхнетагильская волость, Екатеринбургский уезд. Прямо названы пятеро детей завещателя, его брат и жена старшего сына.
 1 NOTE Из совпадения имени и места не следует тождество с Максимом Фёдоровым из актов 1891–1892 годов.
 0 @S33@ SOUR
@@ -1610,4 +1626,45 @@
 1 CHIL @I80@
 1 CHIL @I87@
 1 NOTE Записаны как братья. Общие родители в завещании не названы.
+0 @S35@ SOUR
+1 TITL Семейное свидетельство владельца древа, 3 декабря 2026 года
+1 NOTE Родство владельца с обоими родителями подтверждено им лично.
+0 @S36@ SOUR
+1 TITL Семейный рассказ о шестерых братьях и сёстрах Масленниковых
+1 NOTE Иван, Валентин, Ольга, Анна, Мария и Пётр перечислены как братья и сёстры; это рабочая гипотеза для полного состава семьи.
+1 NOTE Мария и Анна сопоставлены с карточкой 1930 года предположительно. Эта группа не устанавливает общих родителей всех шестерых.
+0 @I90@ INDI
+1 NAME Ольга
+2 GIVN Ольга
+2 ROMN Olga
+3 TYPE Cyrillic transliteration
+3 GIVN Olga
+1 SEX F
+1 _STATUS HYPOTHESIS
+1 SOUR @S36@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F47@
+0 @I91@ INDI
+1 NAME Пётр
+2 GIVN Пётр
+2 ROMN Pyotr
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S36@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F47@
+0 @F47@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S36@
+1 CHIL @I31@
+1 CHIL @I30@
+1 CHIL @I90@
+1 CHIL @H18@
+1 CHIL @H17@
+1 CHIL @I91@
+1 NOTE Список сестёр и братьев из семейного рассказа. Родительская пара не задана — её подтверждает только поимённый документ.
 0 TRLR
