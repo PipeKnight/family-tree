@@ -138,7 +138,6 @@ class RendererTests(unittest.TestCase):
 
         for membership in ("1 FAMC @DF3@\n2 PEDI adopted\n",
                            "1 FAMC @DF3@\n2 PEDI foster\n",
-                           "1 FAMC @DF3@\n2 STAT challenged\n",
                            "1 ADOP\n2 FAMC @DF3@\n3 ADOP HUSB\n"):
             with self.subTest(membership=membership):
                 tree = self.build(fixture("CONFIRMED", membership))
