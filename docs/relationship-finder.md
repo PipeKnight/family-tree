@@ -31,6 +31,25 @@ The browser should receive no new personal data. Reuse public IDs, existing mask
 3. **Name what the graph can support.** Use familiar labels where unambiguous: `бабушка`, `внук`, `двоюродная сестра`. When a word is ambiguous, generations differ, or sex is unavailable, prefer a plain Russian description plus the chain. For example, `дочь двоюродного брата` or `на одно поколение младше; общий предок …`. When only one shared parent is known, say so without calling the siblings half-siblings. Same rule for adoption, step relations and biological kinship: type a link only when the source explicitly supports it. An explicit adoptive relationship can be labeled in a later version when the data distinguishes it.
 4. **Never conclude unrelatedness from an incomplete tree.** Show `Связь в этом древе не найдена` when no path exists. Display the selected direction in the result itself, with an explicit swap control. An example already supported by the graph: Galina Petrovna is Evgenii’s grandmother; reversed, Evgenii is her grandson. Keep the masked parent label in the chain.
 
+## Russian terms for relationships by marriage
+
+Neither `genealogy-mcp` nor the browser calculator in `gene_archive` names the six terms below. The former gives a generic spouse-relative description; the latter shows a generic label and the chain. For example, a wife's brother and a husband's brother are both shown as a brother on the spouse's side. The two-marriage route for a wife's sister's husband is a generic `свойственник` in the browser. See [genealogy-mcp formatter](https://github.com/igormel81/genealogy-mcp/blob/main/src/genealogy_mcp/kinship.py#L173-L199) and [gene_archive rendering rules](https://github.com/igormel81/gene_archive/blob/main/gene_archive/engine/web/app.js#L1173-L1188).
+
+| Label for B relative to A | B's relationship to A |
+| --- | --- |
+| деверь | Brother of A's husband |
+| шурин | Brother of A's wife |
+| золовка | Sister of A's husband |
+| свояченица | Sister of A's wife |
+| свояк | Husband of A's wife's sister; husbands of sisters are each other's свояк |
+| невестка | Wife of A's son, or wife of A's brother; wider usage exists, so include the exact relationship |
+
+[Gramota's guide and dictionary guidance](https://gramota.ru/poisk?mode=all&query=%D1%81%D0%B2%D0%B5%D0%BA%D1%80%D1%83) and its [entry for свояк](https://gramota.ru/meta/svoyak) support these senses. `Сноха` can also mean a son's wife; do not artificially split the modern usages by whether the reference parent is the mother or father. The more specific word `свояк` is not a suitable default for an arbitrary marriage path.
+
+[Gramps](https://github.com/gramps-project/gramps/blob/maintenance/gramps61/gramps/plugins/rel/rel_ru.py#L746-L773) contains all six labels and treats a son's wife separately. [webtrees](https://github.com/fisharebest/webtrees/blob/main/app/I18N/Languages/Russian.php#L496-L506) contains the five other terms but no distinct свояк rule in its Russian formatter. These are comparison references, not source to copy.
+
+Add our own small table of directed, typed relationship paths with a short explanation displayed next to the standard term (e.g. `шурин (брат жены)`). Recompute the reverse independently; for example, the inverse of `деверь` can be `невестка (жена брата)`. Match named in-law terms only where the relevant marriage is recorded and the relevant family links are known or explicitly labeled as hypothetical. With unknown roles, use a plain explanation or the labeled steps rather than guessing from a masked name. Add a fixture for each of the six terms, both directions, the two-marriage chain, absent marriage, unknown roles, and uncertain links.
+
 ## V1 acceptance checklist
 
 - Works in the deployed static pages and in a downloaded copy; no API.
