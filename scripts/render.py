@@ -86,15 +86,27 @@ def historical_date(value, cutoff):
 NAME_PART = r"[^\W\d_]+(?:[ '’\-][^\W\d_]+)*"
 PLAIN_NAME = re.compile(rf"(?P<given>{NAME_PART})(?: /(?P<surname>{NAME_PART})/)?")
 LETTER = r"[^\W\d_]"
-MASKED_NAME = re.compile(rf"{LETTER}\*\*\*{LETTER} /{LETTER}\*\*\*{LETTER}/")
+MASKED_NAME = re.compile(rf"{LETTER}\*\*\*{LETTER}(?: {LETTER}\*\*\*{LETTER})? /{LETTER}\*\*\*{LETTER}/")
 XREF = re.compile(r"@[^@\s]+@")
 GRANDPARENT_XREFS = {"@I44@", "@I45@", "@I46@", "@I47@"}
 GRANDPARENT_BIRTH_CUTOFF = 1950
+APPROVED_ADDITIONAL_BIRTHS = {
+    "@H09@": {"DATE": "19 APR 1939", "PLAC": "Ленинград"},
+    "@I93@": {"DATE": "23 SEP 1953", "PLAC": "Никольск, Пензенская область"},
+}
+IDENTITY_HINTS = {
+    "FAMILY_CANDIDATE": "Семейное древо · возможный дубль",
+    "ARCHIVE_CANDIDATE": "Архивная запись · возможный дубль",
+    "EARLIER_SAME_NAME": "Старшее поколение · рабочая схема",
+    "LATER_SAME_NAME": "Младшее поколение · рабочая схема",
+    "RECORD_1736": "Другая запись · 1736",
+    "RECORD_1841": "Другая запись · 1841",
+}
+
 # This is individual consent, not a way to make other living records public.
 OWNER_XREF = "@I52@"
 OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
-OWNER_LEGACY_ANCHOR = "p54"
-PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@H09@", "@I93@", "@I94@"}
+PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@I94@"}
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 VETTED_DATE = re.compile(r"(?:(?:([0-9]{1,2}) )?(" + "|".join(MONTHS) + r") )?([0-9]{4})")
 LOCALITY = re.compile(rf"{LETTER}(?:{LETTER}|[ .,'’()\-–]){{0,127}}")
@@ -207,16 +219,16 @@ def public_mode(node, key):
         return mode
     allowed = {"NAME", "FAMC", "FAMS", "_PUBLIC", "_PUBLIC_MODE", "_STATUS"}
     if mode in {"NAMEONLY", "GRANDPARENT"}:
-        allowed |= {"SEX", "SOUR"}
+        allowed |= {"SEX", "SOUR", "_IDENTITY", "_NAME_EVIDENCE"}
     if mode == "GRANDPARENT":
-        if node.xref not in GRANDPARENT_XREFS:
+        if node.xref not in GRANDPARENT_XREFS and node.xref not in APPROVED_ADDITIONAL_BIRTHS:
             raise ValueError(f"{key}: GRANDPARENT mode is not approved for this record")
         allowed |= {"BIRT", "DEAT"}
         if any(len(node.all(tag)) > 1 for tag in ("BIRT", "DEAT", "SEX", "_STATUS")):
             raise ValueError(f"{key}: duplicate GRANDPARENT field")
     names = node.all("NAME")
     mask_or_name = MASKED_NAME if mode == "MASKED" else PLAIN_NAME
-    if not 1 <= len(names) <= (2 if mode == "GRANDPARENT" else 1) or not mask_or_name.fullmatch(names[0].value):
+    if not 1 <= len(names) <= (2 if mode in {"NAMEONLY", "GRANDPARENT"} else 1) or not mask_or_name.fullmatch(names[0].value):
         raise ValueError(f"{key}: invalid {mode} name")
     dates = {}
     for item in node.children:
@@ -226,9 +238,15 @@ def public_mode(node, key):
             if mode == "MASKED" and item.children:
                 raise ValueError(f"{key}: unsupported name field in MASKED person")
             if mode in {"NAMEONLY", "GRANDPARENT"}:
-                public_name_parts(item, key, maiden=mode == "GRANDPARENT" and item is not names[0])
+                public_name_parts(item, key, maiden=item is not names[0] or item.get("TYPE") == "maiden")
         elif mode == "GRANDPARENT" and item.tag in {"BIRT", "DEAT"}:
-            dates[item.tag] = vetted_grandparent_event(item, key)
+            if (approved := APPROVED_ADDITIONAL_BIRTHS.get(node.xref)) is not None:
+                if (item.tag != "BIRT" or len(item.children) != len(approved)
+                        or any(n.children for n in item.children)
+                        or {n.tag: n.value for n in item.children} != approved):
+                    raise ValueError(f"{key}: date/place outside the individually approved facts")
+            else:
+                dates[item.tag] = vetted_grandparent_event(item, key)
         elif item.children:
             raise ValueError(f"{key}: nested fields are not allowed in {mode} person")
         elif item.tag in {"FAMC", "FAMS", "SOUR"} and not XREF.fullmatch(item.value):
@@ -247,12 +265,28 @@ def public_mode(node, key):
 def display_name(value):
     return " ".join(value.replace("/", " ").split())
 
-def build_data(roots, public=False):
+def build_data(roots, public=False, bookmarks=None):
+    if bookmarks is not None:
+        if not isinstance(bookmarks, dict) or set(bookmarks) != {"people", "redirects"}:
+            raise ValueError("invalid public bookmark table")
+        stable, redirects = bookmarks["people"], bookmarks["redirects"]
+        if not isinstance(stable, dict) or not isinstance(redirects, dict):
+            raise ValueError("invalid public bookmark entries")
+        expected = {r.xref for r in roots if r.tag == "INDI"}
+        if set(stable) != expected:
+            raise ValueError("public bookmark table must cover exactly the published individuals")
+        ids = list(stable.values()) + list(redirects)
+        if any(not isinstance(i, str) or not re.fullmatch(r"p(?:0|[1-9][0-9]*)", i)
+               or i == "p54" for i in ids) or len(set(ids)) != len(ids):
+            raise ValueError("invalid, reserved, or duplicate public bookmark")
+        if any(not isinstance(i, str) or i not in stable.values() or i == "p0"
+               for i in redirects.values()):
+            raise ValueError("bookmark redirects must point directly to a non-owner card")
+    else:
+        stable, redirects = {}, {}
     people = {}
     families = {}
     aliases = {}
-    owner_shown = any(r.tag == "INDI" and r.xref == OWNER_XREF
-                      and r.get("_PUBLIC_MODE") == "OWNER" for r in roots)
     for record in roots:
         if record.tag not in {"INDI", "FAM"}:
             continue
@@ -260,21 +294,22 @@ def build_data(roots, public=False):
             raise ValueError(f"missing identifier on {record.tag} record")
         # No internal database IDs in the generated snapshot.
         key = f"p{len(people) + 1}" if record.tag == "INDI" else f"f{len(families) + 1}"
-        if owner_shown and record.tag == "INDI":
-            if record.xref == OWNER_XREF:
+        if record.tag == "INDI":
+            owner = record.xref == OWNER_XREF and record.get("_PUBLIC_MODE") == "OWNER"
+            if stable:
+                key = stable[record.xref]
+                if (key == "p0") != owner:
+                    raise ValueError("p0 is reserved for the owner")
+            elif owner:
                 key = "p0"
-            elif key == OWNER_LEGACY_ANCHOR:
-                # The old bookmark stays reserved even if later edits put a
-                # different person at this position in the GEDCOM.
-                key += "-record"
         aliases[record.xref] = key
         (people if record.tag == "INDI" else families)[record.xref] = record
     if not people:
         raise ValueError("no individual records found")
 
     tree = {"people": {}, "families": {}}
-    if owner_shown:
-        tree["legacyAnchors"] = {OWNER_LEGACY_ANCHOR: "p0"}
+    if redirects:
+        tree["redirects"] = redirects
     for ref, node in people.items():
         key = aliases[ref]
         born, died = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT"))
@@ -305,8 +340,12 @@ def build_data(roots, public=False):
         tree["people"][key] = {
             "name": names[0] if names else "Имя неизвестно",
             "aliases": names[1:],
+            "maidenNames": [display_name(n.value) for n in node.all("NAME")
+                            if n.value and n.get("TYPE") == "maiden"] if mode != "MASKED" else [],
             "romanized": romanized,
             "masked": mode == "MASKED",
+            "identityHint": IDENTITY_HINTS.get(node.get("_IDENTITY"), "") if mode != "MASKED" else "",
+            "nameEvidence": "hypothesis" if mode != "MASKED" and node.get("_NAME_EVIDENCE") == "HYPOTHESIS" else "",
             # Never infer sex from a name, patronymic or family role.
             "sex": node.get("SEX") if mode != "MASKED" and node.get("SEX") in {"F", "M"} else "",
             "birth": born,
@@ -391,6 +430,9 @@ def render_page(tree, output_path, page):
             variants = " · ".join(person["romanized"])
             if variants:
                 names += f' <span class="muted" lang="en">({escape(variants, quote=True)})</span>'
+            identity = person["identityHint"] or ("Отчество: гипотеза" if person["nameEvidence"] else "")
+            if identity:
+                names += f' <span class="identity-hint muted">({escape(identity, quote=True)})</span>'
             items.append(f'<li><a href="#{key}">{names}</a></li>')
         if items:
             index = '<nav class="directory" id="name-index" aria-label="Именной указатель"><h2>Именной указатель / Name index</h2><ul>' + "".join(items) + "</ul></nav>"
@@ -403,7 +445,9 @@ def render_page(tree, output_path, page):
 
 
 def render(input_path, output_path, public=False, demo=False, site=False):
-    tree = build_data(parse(input_path.read_text(encoding="utf-8-sig")), public=public)
+    bookmark_path = input_path.with_name(f"{input_path.stem}-ids.json")
+    bookmarks = json.loads(bookmark_path.read_text(encoding="utf-8")) if public and bookmark_path.is_file() else None
+    tree = build_data(parse(input_path.read_text(encoding="utf-8-sig")), public=public, bookmarks=bookmarks)
     tree["mode"] = "demo" if demo else "public" if public else "local"
     if site:
         if output_path.name != "index.html":
