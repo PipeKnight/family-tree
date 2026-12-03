@@ -95,6 +95,8 @@ APPROVED_ADDITIONAL_BIRTHS = {
     "@I93@": {"DATE": "23 SEP 1953", "PLAC": "Никольск, Пензенская область"},
 }
 IDENTITY_HINTS = {
+    "WIFE_EGOR_1902": "Жена Егора Осиповича",
+    "WIFE_IVAN_1900": "Жена Ивана Сафроновича",
     "FAMILY_CANDIDATE": "Семейное древо · возможный дубль",
     "ARCHIVE_CANDIDATE": "Архивная запись · возможный дубль",
     "EARLIER_SAME_NAME": "Старшее поколение · рабочая схема",
@@ -174,6 +176,30 @@ def public_name_parts(name, key, *, romanized=False, maiden=False):
         raise ValueError(f"{key}: additional GRANDPARENT name must be typed maiden")
 
 
+ASSOCIATION_KINDS = {"IDENTITY": "Possible identity match", "KINSHIP": "Possible kinship"}
+
+
+def association_kind(node, *, minimized=False):
+    """Validate opt-in cross-references; never project free-text/sources."""
+    kinds, roles = node.all("_HYPOTHESIS"), node.all("RELA")
+    if len(kinds) != 1 or len(roles) != 1 or not XREF.fullmatch(node.value):
+        raise ValueError("invalid hypothesis association")
+    kind = kinds[0].value
+    if kind not in ASSOCIATION_KINDS or roles[0].value != ASSOCIATION_KINDS[kind]:
+        raise ValueError("unrecognized hypothesis association")
+    if kinds[0].children or roles[0].children:
+        raise ValueError("nested hypothesis labels are not supported")
+    for item in node.children:
+        if item.tag in {"_HYPOTHESIS", "RELA"}:
+            continue
+        if item.tag == "SOUR" and XREF.fullmatch(item.value) and (not minimized or not item.children):
+            continue
+        if not minimized and item.tag == "NOTE":
+            continue
+        raise ValueError("unsupported hypothesis association field")
+    return kind
+
+
 def public_mode(node, key):
     """Check all person fields for minimized records, not just output fields."""
     approvals = node.all("_PUBLIC")
@@ -222,6 +248,8 @@ def public_mode(node, key):
     allowed = {"NAME", "FAMC", "FAMS", "_PUBLIC", "_PUBLIC_MODE", "_STATUS"}
     if mode in {"NAMEONLY", "GRANDPARENT"}:
         allowed |= {"SEX", "SOUR", "_IDENTITY", "_NAME_EVIDENCE"}
+    if mode == "NAMEONLY":
+        allowed.add("ASSO")
     if mode == "GRANDPARENT":
         if node.xref not in GRANDPARENT_XREFS and node.xref not in APPROVED_ADDITIONAL_BIRTHS:
             raise ValueError(f"{key}: GRANDPARENT mode is not approved for this record")
@@ -241,6 +269,8 @@ def public_mode(node, key):
                 raise ValueError(f"{key}: unsupported name field in MASKED person")
             if mode in {"NAMEONLY", "GRANDPARENT"}:
                 public_name_parts(item, key, maiden=item is not names[0] or item.get("TYPE") == "maiden")
+        elif item.tag == "ASSO":
+            association_kind(item, minimized=True)
         elif mode == "GRANDPARENT" and item.tag in {"BIRT", "DEAT"}:
             if (approved := APPROVED_ADDITIONAL_BIRTHS.get(node.xref)) is not None:
                 if (item.tag != "BIRT" or len(item.children) != len(approved)
@@ -366,6 +396,27 @@ def build_data(roots, public=False, bookmarks=None):
             tree["people"][key]["omitDeathPlaceholder"] = True
         if mode == "OWNER" and ref == OWNER_XREF:
             tree["home"] = key
+
+    # Associations are card-to-card research leads, not family memberships or
+    # paths traversed by the kinship finder. Project only typed, audited labels.
+    private_refs = PRIVATE_FAMILY_XREFS | GRANDPARENT_XREFS | set(APPROVED_ADDITIONAL_BIRTHS) | {OWNER_XREF}
+    def eligible(ref):
+        return (ref in people and ref not in private_refs and not people[ref].all("RESN")
+                and people[ref].get("_PUBLIC_MODE") in {"", "NAMEONLY"})
+
+    for ref, node in people.items():
+        for link in node.all("ASSO"):
+            if not link.all("_HYPOTHESIS"):  # Ordinary GEDCOM association, not opted in.
+                continue
+            other = link.value
+            if ref == other or not eligible(ref) or not eligible(other):
+                raise ValueError("research link requires two distinct eligible historical records")
+            kind = association_kind(link, minimized=public and node.get("_PUBLIC_MODE") == "NAMEONLY")
+            for src, dst in ((ref, other), (other, ref)):
+                links = tree["people"][aliases[src]].setdefault("researchLinks", [])
+                entry = {"id": aliases[dst], "kind": kind}
+                if entry not in links:
+                    links.append(entry)
 
     def people_refs(family, tags):
         found = []

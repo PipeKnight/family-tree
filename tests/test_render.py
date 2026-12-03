@@ -24,6 +24,37 @@ class RendererTests(unittest.TestCase):
     def build(self, source=None, public=True):
         return renderer.build_data(renderer.parse(source or self.example), public)
 
+    def test_opt_in_associations_are_bidirectional_not_kinship(self):
+        for kind, text in renderer.ASSOCIATION_KINDS.items():
+            link = lambda person: f"1 ASSO @{person}@\n2 RELA {text}\n2 _HYPOTHESIS {kind}\n"
+            src = self.example.replace("0 @DEMO1@ INDI\n", "0 @DEMO1@ INDI\n"+link("DEMO6")+"2 NOTE TEST_SECRET\n")
+            src = src.replace("0 @DEMO6@ INDI\n", "0 @DEMO6@ INDI\n"+link("DEMO1"))
+            data, original = self.build(src), self.build()
+            self.assertEqual(data["people"]["p1"].pop("researchLinks"), [{"id":"p6", "kind":kind}])
+            self.assertEqual(data["people"]["p6"].pop("researchLinks"), [{"id":"p1", "kind":kind}])
+            self.assertEqual(data, original)
+
+    def test_opt_in_associations_fail_closed(self):
+        link = "1 ASSO @DEMO6@\n2 RELA Possible identity match\n2 _HYPOTHESIS IDENTITY\n"
+        for path in (link.replace("DEMO6","DEMO1"), link.replace("DEMO6","ABSENT"),
+                     link.replace("Possible identity match","private note"),
+                     link+"2 _HYPOTHESIS IDENTITY\n", link+"2 RELA Possible kinship\n"):
+            with self.subTest(path=path), self.assertRaises(ValueError):
+                self.build(self.example.replace("0 @DEMO1@ INDI\n", "0 @DEMO1@ INDI\n"+path))
+        src = self.example.replace("0 @DEMO1@ INDI\n", "0 @DEMO1@ INDI\n"+link)
+        end = src.index("0 @DEMO6@ INDI")
+        for fld in ("1 RESN PRIVACY\n","1 _PUBLIC_MODE MASKED\n"):
+            with self.subTest(fld=fld), self.assertRaises(ValueError):
+                self.build(src[:end]+src[end:].replace("1 _PUBLIC Y\n","1 _PUBLIC Y\n"+fld))
+        plain = self.example.replace("0 @DEMO1@ INDI\n", "0 @DEMO1@ INDI\n1 ASSO @DEMO6@\n2 RELA Private sourcing\n")
+        self.assertEqual(self.build(plain), self.build())
+        # A minimized NAMEONLY person can publish only the audited schema.
+        a = src.index("1 BIRT"); b = src.index("1 _PUBLIC Y",a)
+        minimized = src[:a]+"1 _PUBLIC_MODE NAMEONLY\n"+src[b:]
+        self.assertTrue(self.build(minimized)["people"]["p1"]["researchLinks"])
+        with self.assertRaises(ValueError):
+            self.build(minimized.replace(link,link+"2 NOTE TEST_SECRET\n"))
+
     def test_graph_from_demo_is_ordered_and_keeps_disconnected_people(self):
         tree = self.build()
         self.assertEqual(len(tree["people"]), 6)
@@ -493,6 +524,9 @@ const datedId=Object.keys(data.people).find(i=>!data.people[i].masked&&data.peop
 const hintExample="Архивная запись <проверить>", maidenExample="Тестовая Девичья";
 if(data.page==="standalone" && datedId){
   // Exercise optional metadata before or without the archival supplement.
+  const demoPeer=Object.keys(data.people).find(i=>i!==datedId&&!data.people[i].masked&&data.people[i].birth.date);
+  data.people[datedId].researchLinks=[{id:demoPeer,kind:"IDENTITY"}];
+  data.people[demoPeer].researchLinks=[{id:datedId,kind:"IDENTITY"}];
   data.people[datedId].identityHint=hintExample;
   data.people[datedId].nameEvidence="hypothesis";
   data.people[datedId].maidenNames=[maidenExample,maidenExample.toLowerCase(),""];
@@ -669,12 +703,20 @@ for (const cw of [390,1280]){
   assert(!get("graph-details").hidden);fixed();
   function findKin(host,key,id){
     const secs=host.children.find(n=>n.className==="kin-list").children;
-    assert.deepEqual(secs.map(n=>n.dataset.kin).sort(),["children","parents","partners","siblings"]);
+    assert.deepEqual(secs.map(n=>n.dataset.kin).filter(k=>k!=="research").sort(),["children","parents","partners","siblings"]);
     const sec=secs.find(n=>n.dataset.kin===key), ul=sec.querySelector("ul");
     return ul?.children.map(n=>n.querySelector("a")).find(n=>n.getAttribute("href").endsWith("#"+id));
   }
   const go=a=>{assert(a);a.emit("click",{preventDefault(){}});};
   const h3=()=>get("detail-content").querySelector("h3").textContent;
+  const peer=data.people[datedId].researchLinks[0].id;
+  byPerson(datedId).emit("click");
+  const hintLink=findKin(get("detail-content"),"research",peer);
+  assert.equal(hintLink.querySelector("small").textContent,"Возможное совпадение записей");
+  go(hintLink);assert.equal(h3(),data.people[peer].name);fixed();
+  click("show-profile");go(findKin(profile.children[0],"research",datedId));
+  assert.equal(profile.querySelector("h2").textContent,data.people[datedId].name);
+  click("tree-mode");byPerson(grandmother).emit("click");
   go(findKin(get("detail-content"),"children",dad));
   assert.equal(h3(),data.people[dad].name);assert.equal(location.hash,"#"+dad);
   assert(!get("graph-details").hidden&&get("list-panel").hidden);assert.equal(get("scale").textContent,scale);fixed();
