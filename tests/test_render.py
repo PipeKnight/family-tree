@@ -2,6 +2,7 @@ from pathlib import Path
 import importlib.util
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -164,6 +165,53 @@ class RendererTests(unittest.TestCase):
                 self.assertIn("6 individuals and 2 family records", run.stdout)
             self.assertEqual(first.read_bytes(), second.read_bytes())
             self.assertNotRegex(first.read_text(encoding="utf-8"), r'<(?:script|link) [^>]*(?:src|href)=')
+
+    def test_graph_uses_recorded_sex_only_and_masks_have_no_sex(self):
+        tree = self.build((ROOT / "data/public.ged").read_text())
+        self.assertTrue(any(p["sex"] == "F" for p in tree["people"].values()))
+        self.assertTrue(any(p["sex"] == "M" for p in tree["people"].values()))
+        self.assertTrue(all(not p["sex"] for p in tree["people"].values() if p["masked"]))
+
+    @unittest.skipUnless(shutil.which("node"), "Node optional for JavaScript layout checks")
+    def test_pedigree_layout_for_public_tree_and_non_tree_families(self):
+        # Exercise the actual inline layout; no DOM, network or package install.
+        template = renderer.TEMPLATE.read_text()
+        layout = template[template.index("function pedigree("):template.index("const svgNS=")]
+        public = self.build((ROOT / "data/public.ged").read_text())
+        inputs = json.dumps(public, ensure_ascii=False)
+        js = r"""
+const assert = require("node:assert/strict"); let {people,families} = MODEL;
+LAYOUT
+const keys=Object.keys(people), root=keys.filter(i=>people[i].masked && people[i].asChild.length&&!people[i].asParent.length);
+assert.equal(root.length,1);
+const home=pedigree(root[0],2), visible=new Set(home.nodes.map(n=>n.id));
+const parents = id=>people[id].asChild.flatMap(f=>families[f].partners);
+const pp=parents(root[0]), gp=pp.flatMap(parents);
+assert.equal(pp.length,2);assert.equal(gp.length,4);
+assert.deepEqual(visible,new Set([root[0],...pp,...gp]));
+assert.equal(home.edges.length,3);
+for(const n of home.nodes) assert.equal(n.row,n.id===root[0]?0:pp.includes(n.id)?-1:-2);
+for(const id of keys)for(let depth=1;depth<=4;depth++){
+  const g=pedigree(id,depth);
+  assert(g.nodes.length>=1);assert.equal(g.focus.id,id);
+  assert(g.nodes.every(n=>n.x>=0&&n.x<=g.w&&n.y>=0&&n.y<=g.h));
+  assert(g.edges.every(e=>families[e.fid]&&e.paths.every(p=>!p.includes("NaN"))));
+  const coords=g.nodes.map(p=>p.x+":"+p.y);assert.equal(new Set(coords).size,coords.length);
+}
+people=Object.fromEntries(["s","a","b","k","l","c"].map(p=>[p,{asParent:[],asChild:[]}]));
+families={};
+function fam(id,ps,cs){families[id]={partners:ps,children:cs};ps.forEach(p=>people[p].asParent.push(id));cs.forEach(c=>people[c].asChild.push(id));}
+fam("first",["s","a"],["k","l"]);fam("second",["s","b"],["c"]);
+const multi=pedigree("s",4);
+assert.equal(multi.edges.length,2);assert.equal(multi.nodes.filter(n=>n.id==="s").length,2);
+assert.equal(multi.nodes.filter(n=>n.repeated).length,1);
+const edge1=multi.edges.find(e=>e.fid==="first"),edge2=multi.edges.find(e=>e.fid==="second");
+assert(edge1.joint.x<edge2.joint.x);
+fam("cycle",["k"],["s"]);fam("alternate",["a"],["s"]);
+const cyc=pedigree("s",4);assert(cyc.nodes.length<20);assert(cyc.nodes.some(n=>n.repeated));
+assert(cyc.edges.some(e=>e.fid==="cycle"));assert(cyc.edges.some(e=>e.fid==="alternate"));
+"""
+        subprocess.run(["node", "-e", js.replace("MODEL", inputs).replace("LAYOUT", layout)], check=True)
 
 
 if __name__ == "__main__":

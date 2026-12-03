@@ -202,6 +202,8 @@ def build_data(roots, public=False):
             "aliases": names[1:],
             "romanized": romanized,
             "masked": mode == "MASKED",
+            # Never infer sex from a name, patronymic or family role.
+            "sex": node.get("SEX") if mode != "MASKED" and node.get("SEX") in {"F", "M"} else "",
             "birth": born,
             "death": died,
             "status": field_status(node),

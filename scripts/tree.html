@@ -38,19 +38,60 @@ h3{margin:1rem 0 .25rem;font-size:1.06rem}
 .directory a{color:var(--accent)}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:700px){main{grid-template-columns:1fr}#results{max-height:10rem}.person-name{line-height:1.13}}
+[hidden]{display:none!important}
+:root{--ground:#f5f6f7;--surface:#fff;--line:#d6dce1;--ink:#24313b;--muted:#54636c;--accent:#175c58}
+header{padding:1.15rem max(1.25rem,calc((100vw - 1200px)/2));background:#fff;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(2rem,4vw,3rem);margin:.2rem 0}.eyebrow{letter-spacing:.1em}header p:last-child{font-size:.92rem;color:var(--muted)}
+main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+.toolbar{justify-content:space-between;margin-bottom:.75rem}.toolset{gap:.15rem;background:#e6eaec;border-radius:.68rem;padding:.2rem}
+.toolset button{border:0;background:transparent}.toolset [aria-pressed=true]{background:#fff;box-shadow:0 1px 5px #182c3f20;color:#104b48;font-weight:720}
+#finder{margin-bottom:.8rem}#finder .fields{display:grid;grid-template-columns:2fr 1fr;gap:.65rem}
+#finder #results{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));max-height:14rem}
+.panel{padding:clamp(.8rem,2vw,1.35rem)}#tree-panel{padding:0;overflow:hidden}
+.graph-head{padding:.75rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.graph-head h2{font-size:1.13rem;margin:0}.graph-head p{margin:0;font-size:.84rem}.graph-tools button,.graph-tools select{min-height:38px;margin:0;line-height:1.15}
+.graph-tools select{width:auto}.graph-tools button{font-weight:680}.graph-tools .zoom{min-width:40px;text-align:center}
+#stage{height:clamp(27rem,62vh,42rem);overflow:auto;position:relative;overscroll-behavior:contain;border-block:1px solid var(--line);isolation:isolate;background-color:#fdfefe;background-image:radial-gradient(#d8e1e4 .9px,transparent 1px);background-size:20px 20px;cursor:grab}
+#stage.dragging{cursor:grabbing;user-select:none}#space{position:relative;min-width:100%;min-height:100%;overflow:hidden}#world{position:absolute;transform-origin:top left}#wires,#people{position:absolute;inset:0}#wires{overflow:visible;pointer-events:none}
+.wire{fill:none;stroke:#8799a6;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.wire.hypothesis{stroke:#9b724e;stroke-dasharray:6 5}.wire.confirmed{stroke:#448074}
+.joint{fill:#fff;stroke:#8799a6;stroke-width:1.7}.joint.hypothesis{stroke:#9b724e}.joint.confirmed{stroke:#448074}
+.node{position:absolute;transform:translateX(-50%);width:162px;padding:0 4px;display:flex;flex-direction:column;align-items:center;text-align:center;background:none;border:0;border-radius:.65rem;line-height:1.22}.node:hover{background:none}.node:focus-visible{outline-offset:1px}
+.chip{display:grid;place-items:center;position:relative;width:52px;height:53px;flex-shrink:0;border-radius:16px;background:#dfe9e5;color:#2e544a;border:1px solid #aebfb7;font:680 22px/1 system-ui,sans-serif;letter-spacing:-.05em;box-shadow:0 2px 3px #16283f10}
+.sex-M .chip{background:#dcecff;color:#315d93;border-color:#acc8e9}.sex-F .chip{background:#f9e1eb;color:#934d70;border-color:#e4bbce}
+.node:hover .chip{box-shadow:0 0 0 3px #9fb5bd75}.node.is-focus .chip{outline:2.5px solid #24665e;outline-offset:3px}
+.n-name{font-weight:650;font-size:13px;margin-top:8px;line-height:1.25;overflow-wrap:anywhere;max-width:100%}.n-role{font-size:11px;line-height:1.25;color:#536671;margin-top:3px;max-width:100%}
+.node .question{font:800 11px/1 system-ui;position:absolute;bottom:-4px;right:-5px;background:#fff2db;color:#7a4316;border:1px solid #d5ab7d;border-radius:50%;padding:3px 4px}
+.graph-foot{padding:.55rem .9rem;display:flex;align-items:center;justify-content:space-between;gap:.35rem 1rem;flex-wrap:wrap}.graph-foot p,.line-key{font-size:.78rem;color:var(--muted);margin:0}.sample{width:24px;border-top:2px solid #448074}.sample.hyp{border-top:2px dashed #9b724e}.sample.unv{border-color:#8799a6}
+@media(max-width:680px){#stage{height:clamp(26rem,61vh,34rem)}.graph-head{display:block}.graph-tools{margin-top:.55rem}.toolbar button,.graph-tools button,.graph-tools select{min-height:44px}.graph-tools{gap:.3rem}.graph-tools select{max-width:11rem}.graph-foot{display:block}.line-key{margin-bottom:.2rem}#finder .fields{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><p class="eyebrow">Генеалогия</p><h1>Семейное древо</h1><p id="subtitle"></p></header>
 <main>
-<aside aria-label="Поиск по древу">
-<label for="query">Найти человека</label>
-<input id="query" type="search" placeholder="Имя, фамилия или год" autocomplete="off">
-<label for="branch">Ветка</label>
-<select id="branch"><option value="">Все ветки</option></select>
+<div class="toolbar"><div class="toolset" role="group" aria-label="Вид древа">
+<button type="button" id="tree-mode" aria-controls="tree-panel" aria-pressed="true">Древо</button>
+<button type="button" id="list-mode" aria-controls="list-panel" aria-pressed="false">Список и карточки</button>
+</div><button type="button" id="search-toggle" aria-expanded="false" aria-controls="finder">Поиск по древу</button></div>
+<aside id="finder" aria-label="Поиск по древу" hidden>
+<div class="fields"><div><label for="query">Найти человека</label>
+<input id="query" type="search" placeholder="Имя, фамилия или год" autocomplete="off"></div>
+<div><label for="branch">Ветка</label>
+<select id="branch"><option value="">Все ветки</option></select></div></div>
 <p id="count" class="muted" role="status"></p><ul id="results"></ul>
 </aside>
-<section class="panel" aria-label="Карточка и связи">
+<section class="panel" id="tree-panel" aria-label="Интерактивная схема древа">
+<div class="graph-head"><div><h2 id="graph-title" tabindex="-1">Семейные связи</h2><p id="graph-count" class="muted" aria-live="polite"></p></div>
+<div class="graph-tools" role="group" aria-label="Настройки схемы">
+<label for="depth" class="sr-only">Поколений предков</label>
+<select id="depth"><option value="1">Предки: 1 поколение</option><option value="2" selected>Предки: 2 поколения</option><option value="3">Предки: 3 поколения</option><option value="4">Предки: 4 поколения</option></select>
+<button type="button" id="smaller" class="zoom" aria-label="Уменьшить масштаб">−</button><button type="button" id="larger" class="zoom" aria-label="Увеличить масштаб">+</button>
+<button type="button" id="fit">Вместить</button><button type="button" id="home">К началу</button>
+</div></div>
+<div id="stage" tabindex="0" role="region" aria-label="Древо. Используйте стрелки для прокрутки, Tab для выбора человека.">
+<div id="space"><div id="world"><svg id="wires" aria-hidden="true"></svg><div id="people" role="group" aria-label="Люди на схеме"></div></div></div></div>
+<div class="graph-foot"><div class="line-key" aria-label="Обозначения связей"><span class="sample"></span>Подтверждена <span class="sample hyp"></span>? Гипотеза <span class="sample unv"></span>Не проверена</div>
+<p>Нажмите на человека, чтобы перейти к его ветке. Схему можно перетаскивать.</p></div></section>
+<section class="panel" id="list-panel" aria-label="Карточка и связи" hidden>
 <div id="profile"></div>
 <div class="tabs" role="group" aria-label="Показать связи">
 <button id="parents" type="button" aria-pressed="true">Родители и сиблинги</button>
@@ -105,7 +146,11 @@ el("subtitle").textContent = model.mode === "demo"
   ? "Демонстрация на вымышленных данных. Выберите человека, чтобы перейти по связям."
   : "Выберите человека, чтобы перейти по связям. Знак «?» отмечает гипотезу.";
 const hashId = () => location.hash.slice(1);
-let selected = Object.hasOwn(people,hashId()) ? hashId() : (groups.reduce((a,b)=>a.length>=b.length?a:b)[0]);
+const leaves = ids.filter(id=>people[id].masked && people[id].asChild.length && !people[id].asParent.length);
+const broadest = groups.reduce((a,b)=>a.length>=b.length?a:b);
+const homePerson = leaves.length === 1 ? leaves[0] : broadest.reduce((a,b)=>Number(people[b].asChild.length>0)+Number(people[b].asParent.length>0)>Number(people[a].asChild.length>0)+Number(people[a].asParent.length>0)?b:a);
+let selected = Object.hasOwn(people,hashId()) ? hashId() : homePerson;
+let mode = "tree";
 let view = people[selected].asChild.length || !people[selected].asParent.length ? "parents" : "children";
 
 function personButton(id) {
@@ -173,6 +218,183 @@ function profile() {
   }
   return heading;
 }
+// Lay out a pedigree for the selected individual, not a generic social-network
+// graph. A union is a GEDCOM family, never an inferred marriage or parent.
+function pedigree(subject, depth) {
+  const GAP=174, ROW=152, PAD=20, AV=26, nodes=[], unions=[];
+  const seen=new Set(), uniq=a=>[...new Set(a)];
+  function up(id,remaining,path=new Set()) {
+    const repeated=seen.has(id)||path.has(id);
+    seen.add(id);
+    const groups=[];
+    if (!repeated && remaining) {
+      const next=new Set(path); next.add(id);
+      for(const fid of people[id].asChild) {
+        const pars=families[fid].partners;
+        if(pars.length) groups.push({fid,trees:pars.map(p=>up(p,remaining-1,next))});
+      }
+    }
+    const trees=groups.flatMap(g=>g.trees);
+    return {id,repeated,groups,width:Math.max(GAP,trees.reduce((k,n)=>k+n.width,0))};
+  }
+  const ancestry=up(subject,depth);
+  const add=(id,x,row,role,repeated=false)=>{
+    const node={id,x,row,role,repeated};nodes.push(node);return node;
+  };
+  function place(t,x,row,role) {
+    const n=add(t.id,x,row,role,t.repeated);
+    let cursor=x-t.width/2;
+    for(const g of t.groups){
+      const ps=[];
+      for(const child of g.trees) {
+        const ancRole=row===0?"Родитель":row===-1?"Прародитель":row===-2?"Предок · 3":"Предок · 4";
+        ps.push(place(child,cursor+child.width/2,row-1,ancRole));
+        cursor+=child.width;
+      }
+      unions.push({fid:g.fid,ps,cs:[n]});
+    }
+    return n;
+  }
+  const focus=place(ancestry,0,0,"В центре");
+  // For separate unions, repeat the focal person rather than drawing a link
+  // between unrelated partners. A repeated glyph is always the same record.
+  let previousRight=null;
+  for(const fid of people[subject].asParent) {
+    const fam=families[fid], others=fam.partners.filter(p=>p!==subject);
+    const slots=Math.max(1,1+others.length,fam.children.length);
+    const width=slots*GAP;
+    const left=previousRight===null ? -(slots-(1+others.length)+1)*GAP/2 : previousRight+GAP/2;
+    const center=left+width/2;
+    const x0=center-others.length*GAP/2;
+    const self=previousRight===null ? focus : add(subject,x0,0,"Та же запись",true);
+    const ps=[self,...others.map((p,i)=>add(p,x0+GAP*(i+1),0,"Партнёр"))];
+    const cs=fam.children.map((p,i)=>add(p,center+(i-(fam.children.length-1)/2)*GAP,1,"Ребёнок"));
+    if(ps.length>1||cs.length)unions.push({fid,ps,cs});
+    previousRight=left+width;
+  }
+  const minRow=Math.min(...nodes.map(n=>n.row)), maxRow=Math.max(...nodes.map(n=>n.row));
+  const minX=Math.min(...nodes.map(n=>n.x))-GAP/2-PAD, maxX=Math.max(...nodes.map(n=>n.x))+GAP/2+PAD;
+  for(const n of nodes){n.x-=minX;n.y=(n.row-minRow)*ROW+PAD+8;}
+  const edges=[];
+  for(const u of unions){
+    const p=u.ps,c=u.cs, left=Math.min(...p.map(n=>n.x)), right=Math.max(...p.map(n=>n.x));
+    const joint=(left+right)/2, y=p[0].y+AV, paths=[];
+    if(p.length>1) {
+      // Draw only in the gaps, not through the avatar of a third partner.
+      const xs=p.map(n=>n.x).sort((a,b)=>a-b);
+      for(let i=1;i<xs.length;i++)paths.push('M'+(xs[i-1]+27)+','+y+' H'+(xs[i]-27));
+    }
+    if(c.length){
+      const sourceY=p.length===1?p[0].y+113:y;
+      const rail=c[0].y-21;
+      const xs=uniq(c.map(n=>n.x));
+      paths.push('M'+joint+','+sourceY+' V'+rail);
+      const lo=Math.min(joint,...xs), hi=Math.max(joint,...xs);
+      if(hi>lo)paths.push('M'+lo+','+rail+' H'+hi);
+      for(const x of xs)paths.push('M'+x+','+rail+' V'+(c[0].y-4));
+    }
+    edges.push({fid:u.fid,paths,joint:p.length>1&&c.length?{x:joint,y}:null});
+  }
+  return {nodes,edges,w:maxX-minX,h:(maxRow-minRow)*ROW+154,focus};
+}
+
+const svgNS="http://www.w3.org/2000/svg";
+function svg(tag,attrs){const n=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n;}
+const stage=el("stage"),space=el("space"),world=el("world"),wires=el("wires"),dots=el("people");
+let diagram,zoom=1,primed=false;
+const bound=(v,a,b)=>Math.max(a,Math.min(v,b));
+function sizeWorld(){
+  if(!diagram || !stage.clientWidth)return;
+  const w=Math.max(stage.clientWidth,Math.ceil(diagram.w*zoom)),h=Math.max(stage.clientHeight,Math.ceil(diagram.h*zoom));
+  space.style.width=w+"px";space.style.height=h+"px";
+  world.style.width=diagram.w+"px";world.style.height=diagram.h+"px";
+  world.style.left=Math.max(0,(stage.clientWidth-diagram.w*zoom)/2)+"px";
+  world.style.top=Math.max(0,(stage.clientHeight-diagram.h*zoom)/2)+"px";
+  world.style.transform="scale("+zoom+")";
+}
+function focusCamera(){
+  if(!diagram||!stage.clientWidth)return;
+  // Default fits the generations vertically; keep readable type on phones
+  // and allow horizontal panning. A separate control fits the entire pedigree.
+  zoom=Math.min(1,Math.max(.82,(stage.clientHeight-5)/diagram.h));
+  sizeWorld();
+  stage.scrollLeft=diagram.focus.x*zoom+world.offsetLeft-stage.clientWidth/2;
+  stage.scrollTop=stage.clientHeight>=diagram.h*zoom?0:diagram.focus.y*zoom+world.offsetTop-stage.clientHeight*.65;
+}
+function magnify(value){
+  if(!diagram)return;
+  const x=(stage.scrollLeft+stage.clientWidth/2-world.offsetLeft)/zoom;
+  const y=(stage.scrollTop+stage.clientHeight/2-world.offsetTop)/zoom;
+  zoom=bound(value,.08,2.4);sizeWorld();
+  stage.scrollLeft=x*zoom+world.offsetLeft-stage.clientWidth/2;
+  stage.scrollTop=y*zoom+world.offsetTop-stage.clientHeight/2;
+}
+function graph(){
+  diagram=pedigree(selected,Number(el("depth").value));
+  el("graph-title").textContent=people[selected].name;
+  const n=new Set(diagram.nodes.map(v=>v.id)).size;
+  el("graph-count").textContent="На схеме: "+n+" · Сверху предки, снизу дети";
+  const links=document.createDocumentFragment(), cards=document.createDocumentFragment();
+  for(const e of diagram.edges){
+    const status=families[e.fid].status;
+    const g=svg("g",{"data-family":e.fid});
+    g.append(svg("path",{d:e.paths.join(" "),"class":"wire "+status}));
+    if(e.joint)g.append(svg("circle",{cx:e.joint.x,cy:e.joint.y,r:3.3,"class":"joint "+status}));
+    links.append(g);
+  }
+  wires.setAttribute("width",diagram.w);wires.setAttribute("height",diagram.h);wires.replaceChildren(links);
+  for(const v of diagram.nodes){
+    const p=people[v.id];
+    const b=create("button",undefined,"node sex-"+(p.sex||"U")+(v===diagram.focus?" is-focus":""));b.type="button";
+    b.style.left=v.x+"px";b.style.top=v.y+"px";b.dataset.person=v.id;
+    const words=p.name.replaceAll("?","").trim().split(/\s+/).filter(Boolean);
+    const letters=words.length?[words[0],...(words.length>1?[words[words.length-1]]:[])].map(w=>Array.from(w)[0]).join(""):"?";
+    const chip=create("span",letters,"chip");chip.setAttribute("aria-hidden","true");
+    if(p.status==="hypothesis")chip.append(create("span","?","question"));
+    let role=v.role;
+    if(v.role==="Родитель")role=p.sex==="M"?"Отец":p.sex==="F"?"Мать":"Родитель";
+    if(v.role==="Прародитель")role=p.sex==="M"?"Дедушка":p.sex==="F"?"Бабушка":"Предок · 2";
+    if(v.role==="Предок · 3")role=p.sex==="M"?"Прадедушка":p.sex==="F"?"Прабабушка":"Предок · 3";
+    if(v.role==="Ребёнок")role=p.sex==="M"?"Сын":p.sex==="F"?"Дочь":"Ребёнок";
+    if(v.repeated && role!=="Та же запись")role+=" · та же запись";
+    const text=create("span",p.name,"n-name");
+    const more=(!p.masked&&p.status==="hypothesis")?" · ?":"";
+    b.append(chip,text,create("span",role+more,"n-role"));
+    b.setAttribute("aria-label",p.name+", "+role+(p.status==="hypothesis"?", гипотеза":"")+". Показать ветку");
+    b.addEventListener("click",()=>selectPerson(v.id,true));
+    cards.append(b);
+  }
+  dots.replaceChildren(cards);focusCamera();primed=true;
+}
+function finder(open){
+  el("finder").hidden=!open;el("search-toggle").setAttribute("aria-expanded",String(open));
+}
+function setMode(m){
+  mode=m;el("tree-panel").hidden=m!=="tree";el("list-panel").hidden=m!=="list";
+  el("tree-mode").setAttribute("aria-pressed",String(m==="tree"));el("list-mode").setAttribute("aria-pressed",String(m==="list"));
+  finder(m==="list");
+  if(m==="tree")graph();else profile();
+}
+el("tree-mode").onclick=()=>setMode("tree");el("list-mode").onclick=()=>setMode("list");
+el("search-toggle").onclick=()=>{const open=el("finder").hidden;finder(open);if(open)el("query").focus();};
+el("depth").onchange=graph;
+el("home").onclick=()=>selectPerson(homePerson,true);
+el("smaller").onclick=()=>magnify(zoom/1.22);el("larger").onclick=()=>magnify(zoom*1.22);
+el("fit").onclick=()=>{if(diagram){magnify(Math.min(1.3,(stage.clientWidth-8)/diagram.w,(stage.clientHeight-8)/diagram.h));stage.scrollTo(0,0);}};
+let drag=null;
+stage.addEventListener("pointerdown",e=>{
+  if(e.pointerType!=="mouse"||e.button!==0||e.target.closest("button"))return;
+  drag={x:e.clientX,y:e.clientY,l:stage.scrollLeft,t:stage.scrollTop};stage.setPointerCapture(e.pointerId);stage.classList.add("dragging");
+});
+stage.addEventListener("pointermove",e=>{if(drag){stage.scrollLeft=drag.l+drag.x-e.clientX;stage.scrollTop=drag.t+drag.y-e.clientY;}});
+for(const event of ["pointerup","pointercancel","lostpointercapture"])stage.addEventListener(event,()=>{drag=null;stage.classList.remove("dragging");});
+stage.addEventListener("keydown",e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey)return;
+  if(e.key==="+"||e.key==="="||e.key==="-"){e.preventDefault();magnify(e.key==="-"?zoom/1.22:zoom*1.22);}
+});
+if(window.ResizeObserver)new ResizeObserver(()=>{if(primed&&mode==="tree")sizeWorld();}).observe(stage);
+else window.addEventListener("resize",sizeWorld);
+
 function selectPerson(id,updateHash) {
   if (!Object.hasOwn(people,id)) return;
   if (selected !== id) {
@@ -182,8 +404,13 @@ function selectPerson(id,updateHash) {
     else if (view === "children" && !p.asParent.length && p.asChild.length) view = "parents";
   }
   if (updateHash && hashId() !== id) history.pushState(null,"","#" + id);
-  const heading = profile(); listResults();
-  if (updateHash) heading.focus();
+  listResults();
+  if (mode === "tree") {
+    if(updateHash)finder(false);
+    graph();if(updateHash)el("graph-title").focus();
+  } else {
+    const heading=profile();if(updateHash)heading.focus();
+  }
 }
 for (const type of ["hashchange","popstate"]) window.addEventListener(type,()=>selectPerson(hashId(),false));
 el("query").addEventListener("input",listResults);
@@ -198,6 +425,6 @@ if (directory) directory.addEventListener("click", event => {
 });
 for (const key of ["parents","children"]) el(key).addEventListener("click",()=>{view=key;profile();});
 if (!Object.hasOwn(people,hashId())) history.replaceState(null,"","#" + selected);
-profile(); listResults();
+setMode("tree"); listResults();
 </script>
 </body></html>
