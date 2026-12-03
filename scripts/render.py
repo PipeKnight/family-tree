@@ -430,13 +430,12 @@ def build_data(roots, public=False, bookmarks=None):
         return found
 
     # GEDCOM can give a person several child-to-family links, e.g. for
-    # adoption or foster care. These != birth links do not count as additional
+    # adoption or foster care. These non-birth links do not count as additional
     # biological parents and must not be coalesced with another family route.
     distinct_memberships = set()
     for person_ref, person_node in people.items():
         for link in person_node.all("FAMC"):
-            if (link.get("PEDI").strip().upper() not in {"", "BIRTH"}
-                    or link.get("STAT").strip().upper() in {"CHALLENGED", "DISPROVEN"}):
+            if link.get("PEDI").strip().upper() in {"ADOPTED", "FOSTER", "SEALING", "OTHER"}:
                 distinct_memberships.add((person_ref, link.value))
         for event in person_node.all("ADOP"):
             distinct_memberships.update((person_ref, link.value) for link in event.all("FAMC"))

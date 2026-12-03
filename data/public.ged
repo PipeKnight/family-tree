@@ -1283,6 +1283,7 @@
 3 GIVN Efim Matveevich
 3 SURN Maslenikov
 1 SOUR @S58@
+1 FAMC @F74@
 0 @I62@ INDI
 1 NAME Марина Тимофеева /Масленикова/
 2 GIVN Марина Тимофеева
@@ -2390,6 +2391,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 FAMS @F63@
 1 SOUR @S61@
+1 SOUR @S66@
 0 @I115@ INDI
 1 NAME Анна Петрова
 2 GIVN Анна Петрова
@@ -2413,6 +2415,9 @@
 2 SOUR @S61@
 1 SOUR @S61@
 1 NOTE Запись о рождении 1831 года прямо называет отца Федота и его законную жену Матрёну.
+1 CHIL @I138@
+2 SOUR @S66@
+1 SOUR @S66@
 0 @F64@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I80@
@@ -2764,4 +2769,75 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 FAMS @F63@
+1 FAMC @F73@
+1 SOUR @S66@
+0 @S66@ SOUR
+1 TITL ГАСО: исповедная ведомость Верхне-Тагильского завода, 1827, двор № 26
+1 NOTE Ф. 6, оп. 2, д. 455, л. 1345 об.; УР-38. https://metriki.gaso-ural.ru/show/images/398105/
+1 NOTE Подворник Степан Матвеев Маслеников, 45, жена Евдокия Михеева (чтение), 45, их сын Федот, 21, его жена Матрона Яковлева, 21, их дочь Варвара, 1.
+1 NOTE У Максима в 1858 г. бабка названа Евдокией Михайловой; тождество и разночтение отчества требуют проверки. Ведомость 1827 г. не называет Степана братом Ефима.
+0 @I136@ INDI
+1 NAME Степан Матвеев /Маслеников/
+2 GIVN Степан Матвеев
+2 SURN Маслеников
+2 ROMN Stepan Matveev /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Matveev
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S66@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S66@
+1 FAMS @F73@
+1 FAMC @F74@
+0 @I137@ INDI
+1 NAME Евдокия Михеева
+2 GIVN Евдокия Михеева
+2 ROMN Evdokiya Mikheyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Mikheyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S66@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S66@
+1 NOTE Отчество по чтению ведомости 1827 г. Девичья фамилия неизвестна. Не отождествлена с Евдокией Михайловой из записи 1858 г.
+1 FAMS @F73@
+0 @I138@ INDI
+1 NAME Варвара Федотова /Масленикова/
+2 GIVN Варвара Федотова
+2 SURN Масленикова
+2 ROMN Varvara Fedotova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Fedotova
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S66@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1826
+2 SOUR @S66@
+1 FAMC @F63@
+0 @F73@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I136@
+1 WIFE @I137@
+1 CHIL @I129@
+1 SOUR @S66@
+1 NOTE Федот прямо назван сыном Степана и Евдокии; его отчество независимо установлено метрикой сына.
+1 MARR Y
+2 SOUR @S66@
+0 @F74@ FAM
+1 _STATUS HYPOTHESIS
+1 CHIL @I61@
+1 CHIL @I136@
+1 SOUR @S58@
+1 SOUR @S66@
+1 NOTE Гипотеза о братстве двух Матвеевых Маслениковых Верхнего Тагила. Фамилия, имя отца, завод и поколения совпадают. Имена общего отца и матери документом не установлены.
 0 TRLR
