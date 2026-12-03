@@ -1236,6 +1236,8 @@
 3 GIVN Matvei Savelevich
 3 SURN Maslenikov
 1 SOUR @S67@
+1 FAMC @F76@
+1 SOUR @S69@
 0 @I60@ INDI
 1 NAME Анастасия Стефанова /Масленикова/
 2 GIVN Анастасия Стефанова
@@ -1286,8 +1288,9 @@
 3 GIVN Efim Matveevich
 3 SURN Maslenikov
 1 SOUR @S58@
-1 FAMC @F74@
 1 SOUR @S67@
+1 SOUR @S69@
+1 NOTE В 1795 г. женой Ефима названа Марина Ермилова (читается также Ефимова; взята из семьи Козкина), 21, с дочерью Дарьей полугода; в 1812 г. жена Марина Тимофеева, 44, дочь Дарья 18. Отчества и возраст жён расходятся; тождество не установлено.
 0 @I62@ INDI
 1 NAME Марина Тимофеева /Масленикова/
 2 GIVN Марина Тимофеева
@@ -1414,19 +1417,19 @@
 3 SURN Maslenikova
 1 SOUR @S56@
 0 @I67@ INDI
-1 NAME Иван Савин /Меринов/
-2 GIVN Иван Савин
+1 NAME Иван Савельев /Меринов/
+2 GIVN Иван Савельев
 2 SURN Меринов
-2 ROMN Ivan Savin /Merinov/
+2 ROMN Ivan Savelev /Merinov/
 3 TYPE Cyrillic transliteration
-3 GIVN Ivan Savin
+3 GIVN Ivan Savelev
 3 SURN Merinov
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 1706
+2 DATE ABT 1706
 1 DEAT
 2 DATE 1785
 1 FAMS @F37@
@@ -1439,6 +1442,24 @@
 3 GIVN Ivan Savvich
 3 SURN Merinov
 1 SOUR @S43@
+1 SOUR @S68@
+1 NAME Иван Савин /Меринов/
+2 TYPE aka
+2 GIVN Иван Савин
+2 SURN Меринов
+2 ROMN Ivan Savin /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Savin
+3 SURN Merinov
+1 NAME Иван Савельевич /Меринов/
+2 TYPE aka
+2 GIVN Иван Савельевич
+2 SURN Меринов
+2 ROMN Ivan Savelevich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Savelevich
+3 SURN Merinov
+1 NOTE В ревизии 1795 г. записан как Иван Савельев сын Меринов. Савин — вариант из более ранней расшифровки; точный год рождения не установлен.
 0 @I68@ INDI
 1 NAME Фёдор Иванов /Меринов/
 2 GIVN Фёдор Иванов
@@ -1448,11 +1469,11 @@
 3 GIVN Fyodor Ivanov
 3 SURN Merinov
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 1736
+2 DATE ABT 1736
 2 PLAC Верхний Тагил, Свердловская область
 1 DEAT
 2 DATE 1785
@@ -1468,6 +1489,7 @@
 3 SURN Merinov
 1 _IDENTITY RECORD_1736
 1 SOUR @S43@
+1 SOUR @S68@
 0 @I69@ INDI
 1 NAME Пелагея Фёдорова /Меринова/
 2 GIVN Пелагея Фёдорова
@@ -1492,7 +1514,9 @@
 3 GIVN Pelageya Fyodorovna
 3 SURN Merinova
 1 SOUR @S60@
-1 FAMS @F69@
+1 FAMS @F38@
+1 SOUR @S68@
+1 NOTE Возраст в ревизии 1795 г. 42, в ведомости 1812 г. 61; год рождения приблизительный. Девичья фамилия неизвестна.
 0 @I70@ INDI
 1 NAME Ефим Фёдоров /Меринов/
 2 GIVN Ефим Фёдоров
@@ -1519,7 +1543,7 @@
 3 GIVN Efim Fyodorovich
 3 SURN Merinov
 1 SOUR @S60@
-1 FAMC @F69@
+1 SOUR @S68@
 0 @I71@ INDI
 1 NAME Марья Фёдорова /Меринова/
 2 GIVN Марья Фёдорова
@@ -1734,12 +1758,16 @@
 1 SOUR @S67@
 1 MARR Y
 2 SOUR @S67@
-1 CHIL @I139@
+1 CHIL @I136@
 1 CHIL @I140@
 1 CHIL @I141@
 1 CHIL @I142@
 1 CHIL @I143@
 1 CHIL @I144@
+1 CHIL @I157@
+1 SOUR @S69@
+1 CHIL @I158@
+1 SOUR @S70@
 0 @F34@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S30@
@@ -1779,11 +1807,21 @@
 1 HUSB @I67@
 1 CHIL @I68@
 1 SOUR @S43@
+1 CHIL @I145@
+1 SOUR @S68@
 0 @F38@ FAM
-1 _STATUS HYPOTHESIS
-1 SOUR @S30@
+1 _STATUS CONFIRMED
 1 HUSB @I68@
+1 WIFE @I69@
+1 CHIL @I146@
+1 CHIL @I132@
 1 CHIL @I70@
+1 CHIL @I147@
+1 CHIL @I148@
+1 CHIL @I149@
+1 SOUR @S68@
+1 SOUR @S60@
+1 NOTE Родство прямо указано в ревизии 1795 г.; ведомость 1812 г. дополнительно подтверждает Пелагею с сыновьями Макаром и Ефимом.
 0 @F39@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S30@
@@ -2642,6 +2680,7 @@
 1 NOTE На обороте продолжается двор № 110: https://metriki.gaso-ural.ru/show/images/1754696/
 1 NOTE У вдовы Пелагеи Фёдоровой сыновья Макар, 45, и Ефим, 34; жена Ефима Марья Фёдорова, 33; их дети: Фёдор, 9, Иван, 7, Евдокия, 3. У этой семьи собственного написания фамилии не видно.
 1 NOTE Возраст Ивана подходит к крещению 1805 г. (УР-22), а в 1827 г. вдова Марья Фёдорова Меринова названа матерью невесты Евдокии (УР-25). В семейной схеме указан 1766 г.; возраст ведомости даёт около 1779 г. Имена и родство в архивных источниках согласуются, прежний год рождения не подтверждён.
+1 NOTE Двор № 112 в продолжении ведомости: Иван Иванов Меринов, вдовец 74 лет, сын Василий 35. Совпадает с парой отец–сын из ревизии 1795 г.
 0 @S62@ SOUR
 1 TITL ГАСО: крещение Евдокии Мериновой, Верхне-Тагильский завод, 1809
 1 NOTE Ф. 6, оп. 3, д. 290, л. 194 об., запись о девочке № 16. https://metriki.gaso-ural.ru/show/images/472649/
@@ -2721,11 +2760,13 @@
 2 DATE 15 JUL 1827
 2 SOUR @S63@
 0 @I132@ INDI
-1 NAME Макар
-2 GIVN Макар
-2 ROMN Makar
+1 NAME Макар Фёдоров /Меринов/
+2 GIVN Макар Фёдоров
+2 SURN Меринов
+2 ROMN Makar Fyodorov /Merinov/
 3 TYPE Cyrillic transliteration
-3 GIVN Makar
+3 GIVN Makar Fyodorov
+3 SURN Merinov
 1 SEX M
 1 _STATUS CONFIRMED
 1 SOUR @S60@
@@ -2733,16 +2774,10 @@
 1 BIRT
 2 DATE ABT 1767
 2 SOUR @S60@
-1 NOTE В росписи Макар — сын Пелагеи и брат Ефима. Фамилия для Макара не выписана отдельно.
-1 FAMC @F69@
+1 NOTE Ревизия 1795 г. называет Макара сыном Фёдора Меринова и Пелагеи; 13 лет в прошлой ревизии и 26 в 1795 г. В 1812 г. записан с матерью и братом Ефимом.
+1 FAMC @F38@
 1 FAMS @F71@
-0 @F69@ FAM
-1 _STATUS CONFIRMED
-1 WIFE @I69@
-1 CHIL @I70@
-1 CHIL @I132@
-1 SOUR @S60@
-1 NOTE Два сына вдовы Пелагеи названы прямо. Имя их отца исповедная ведомость не приводит.
+1 SOUR @S68@
 0 @I133@ INDI
 1 NAME Ульяна Кирилова
 2 GIVN Ульяна Кирилова
@@ -2784,6 +2819,7 @@
 1 FAMS @F63@
 1 FAMC @F73@
 1 SOUR @S66@
+1 SOUR @S70@
 0 @S66@ SOUR
 1 TITL ГАСО: исповедная ведомость Верхне-Тагильского завода, 1827, двор № 26
 1 NOTE Ф. 6, оп. 2, д. 455, л. 1345 об.; УР-38. https://metriki.gaso-ural.ru/show/images/398105/
@@ -2802,11 +2838,17 @@
 1 SOUR @S66@
 1 _PUBLIC Y
 1 BIRT
-2 DATE ABT 1782
+2 DATE ABT 1778
+2 SOUR @S67@
+2 SOUR @S69@
+2 SOUR @S70@
 2 SOUR @S66@
 1 FAMS @F73@
-1 FAMC @F74@
-1 _IDENTITY RECORD_1827
+1 FAMC @F33@
+1 SOUR @S67@
+1 SOUR @S69@
+1 SOUR @S70@
+1 NOTE 13 лет в 1791, 17 в 1795 и 34 в 1812. В 1812 живёт у брата Егора с женой Евдокией и сыном Федотом (6 лет), который записан с ними в 1827 г. уже 21-летним. Возраст 45 лет у Степана в 1827 расходится с предыдущими источниками.
 0 @I137@ INDI
 1 NAME Евдокия Михеева
 2 GIVN Евдокия Михеева
@@ -2822,6 +2864,8 @@
 2 SOUR @S66@
 1 NOTE Отчество по чтению ведомости 1827 г. Девичья фамилия неизвестна. Не отождествлена с Евдокией Михайловой из записи 1858 г.
 1 FAMS @F73@
+1 SOUR @S70@
+1 NOTE В 1812 г. та же жена Степана Евдокия и сын Федот, тогда 6 лет. Отчество следует сверить; тождество с бабушкой в отдельной ревизии 1858 г. пока не установлено.
 0 @I138@ INDI
 1 NAME Варвара Федотова /Масленикова/
 2 GIVN Варвара Федотова
@@ -2847,40 +2891,13 @@
 1 NOTE Федот прямо назван сыном Степана и Евдокии; его отчество независимо установлено метрикой сына.
 1 MARR Y
 2 SOUR @S66@
-0 @F74@ FAM
-1 _STATUS HYPOTHESIS
-1 CHIL @I61@
-1 CHIL @I136@
-1 SOUR @S58@
-1 SOUR @S66@
-1 NOTE Гипотеза о братстве двух Матвеевых Маслениковых Верхнего Тагила. Фамилия, имя отца, завод и поколения совпадают. Имена общего отца и матери документом не установлены.
-1 SOUR @S67@
-1 NOTE В 1791 г. найдены братья Ефим и Степан. Степана из 1827 г. вероятно можно с ним отождествить, но расчётные годы рождения отличаются на четыре года. Тождество не устанавливаем автоматически.
+1 SOUR @S70@
+1 NOTE В 1812 г. те же Степан и Евдокия с Федотом, 6 лет, и дочерью, 4 года; чтение имени и отчества Евдокии по снимку требует сверки.
 0 @S67@ SOUR
 1 TITL ГАСО: исповедная ведомость Верхне-Тагильского завода, 1791, двор № 45
 1 NOTE Ф. 6, оп. 3, д. 2, левая страница разворота напротив л. 61; УР-39. https://metriki.gaso-ural.ru/show/images/411812/
 1 NOTE Матвей Савельев Маслеников 53, жена Настасья Степанова 46; их дети: Ефим 23, Иов 19, Степан 13, Евдокия 30 (цифра исправлена писцом), Прасковья 22, Марина 15 и Васса 9.
 1 NOTE Двор № 46 принадлежит другой семье; Матвей Осипов оттуда не тождествен Матвею Савельеву. Степана 1791 г. пока не сливаем с человеком того же имени из 1827 г., которому указали 45 лет.
-0 @I139@ INDI
-1 NAME Степан Матвеев /Маслеников/
-2 GIVN Степан Матвеев
-2 SURN Маслеников
-2 ROMN Stepan Matveev /Maslenikov/
-3 TYPE Cyrillic transliteration
-3 GIVN Stepan Matveev
-3 SURN Maslenikov
-1 SEX M
-1 _STATUS CONFIRMED
-1 SOUR @S67@
-1 _PUBLIC Y
-1 BIRT
-2 DATE ABT 1778
-2 SOUR @S67@
-1 FAMC @F33@
-1 ASSO @I136@
-2 RELA Possible identity match
-2 _HYPOTHESIS IDENTITY
-1 _IDENTITY RECORD_1791
 0 @I140@ INDI
 1 NAME Иов Матвеев /Маслеников/
 2 GIVN Иов Матвеев
@@ -2897,6 +2914,7 @@
 2 DATE ABT 1772
 2 SOUR @S67@
 1 FAMC @F33@
+1 NOTE В той же семье в 1795 г. на сопоставимой по возрасту позиции записан Егор (22), а в 1791 г. Иов (19). Записи не отождествлены автоматически.
 0 @I141@ INDI
 1 NAME Евдокия Матвеева /Масленикова/
 2 GIVN Евдокия Матвеева
@@ -2961,4 +2979,361 @@
 2 DATE ABT 1782
 2 SOUR @S67@
 1 FAMC @F33@
+0 @I145@ INDI
+1 NAME Иван Иванов /Меринов/
+2 GIVN Иван Иванов
+2 SURN Меринов
+2 ROMN Ivan Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1739
+2 SOUR @S68@
+1 FAMC @F37@
+1 SOUR @S68@
+1 NOTE 43 года в предшествующей ревизии, 56 в 1795 г. и 74 в 1812 г.; в обоих документах при нём сын Василий (19 и 35).
+1 FAMS @F75@
+1 SOUR @S60@
+0 @I146@ INDI
+1 NAME Михаил Фёдоров /Меринов/
+2 GIVN Михаил Фёдоров
+2 SURN Меринов
+2 ROMN Mikhail Fyodorov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Fyodorov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1763
+2 SOUR @S68@
+1 FAMC @F38@
+1 SOUR @S68@
+1 NOTE В предшествующей ревизии 19½ лет, в 1789 г. отдан в рекруты.
+1 NOTE Отчество и фамилия нормализованы по прямо названному отцу в этом дворе.
+0 @I147@ INDI
+1 NAME Филип Фёдоров /Меринов/
+2 GIVN Филип Фёдоров
+2 SURN Меринов
+2 ROMN Filip Fyodorov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Filip Fyodorov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1780
+2 SOUR @S68@
+1 DEAT
+2 DATE 1785
+2 SOUR @S68@
+1 FAMC @F38@
+1 SOUR @S68@
+1 NOTE Два года в предшествующей ревизии; умер в 1785 г.
+1 NOTE Отчество и фамилия нормализованы по прямо названному отцу в этом дворе.
+0 @I148@ INDI
+1 NAME Марья Фёдорова /Меринова/
+2 GIVN Марья Фёдорова
+2 SURN Меринова
+2 ROMN Marya Fyodorova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Fyodorova
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1768
+2 SOUR @S68@
+1 FAMC @F38@
+1 SOUR @S68@
+1 NOTE 14 лет в предшествующей ревизии, 27 в 1795 г. Это сестра Ефима, не его одноимённая жена.
+1 NOTE Отчество и фамилия нормализованы по прямо названному отцу в этом дворе.
+0 @I149@ INDI
+1 NAME Минодора Фёдорова /Меринова/
+2 GIVN Минодора Фёдорова
+2 SURN Меринова
+2 ROMN Minodora Fyodorova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Minodora Fyodorova
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1774
+2 SOUR @S68@
+1 FAMC @F38@
+1 SOUR @S68@
+1 NOTE 8 лет в предшествующей ревизии. Выдана замуж за крепостного Анику Сидорова Сапожникова в Верх-Нейвинский завод.
+1 NOTE Отчество и фамилия нормализованы по прямо названному отцу в этом дворе.
+0 @S68@ SOUR
+1 TITL ГАСО: ревизская сказка Верхне-Тагильского завода, 1795 г., семья Мериновых
+1 NOTE Ф. 24, оп. 23, д. 6674, л. 24 об.–25. https://metriki.gaso-ural.ru/show/images/1385696/
+1 NOTE Иван Савельев сын Меринов (77 лет в предшествующей ревизии) и его сын Фёдор (47 лет) умерли в 1785 г.; второй сын Иван, 43→56. Жена Фёдора Пелагея Фёдорова, 29→42, и их дети Михаил, Макар, Ефим, Филип, Марья и Минодора. Имена, родство и возраст Макара и Ефима при матери подтверждаются исповедной ведомостью 1812 г.
+1 NOTE На обороте л. 25 семья второго сына Ивана, его жена Ирина Михайлова, три сына и две дочери: https://metriki.gaso-ural.ru/show/images/1385719/
+0 @I150@ INDI
+1 NAME Ирина Михайлова /Меринова/
+2 GIVN Ирина Михайлова
+2 SURN Меринова
+2 ROMN Irina Mikhailova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Mikhailova
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1741
+2 SOUR @S68@
+1 SOUR @S68@
+1 NOTE В 1795 г. 54 года. В 1812 г. муж записан вдовцом; год смерти не указан.
+1 FAMS @F75@
+0 @I151@ INDI
+1 NAME Максим Иванов /Меринов/
+2 GIVN Максим Иванов
+2 SURN Меринов
+2 ROMN Maksim Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1768
+2 SOUR @S68@
+1 FAMC @F75@
+1 SOUR @S68@
+1 NOTE 27 лет в 1795 г.
+0 @I152@ INDI
+1 NAME Иван Иванов /Меринов/
+2 GIVN Иван Иванов
+2 SURN Меринов
+2 ROMN Ivan Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1770
+2 SOUR @S68@
+1 FAMC @F75@
+1 SOUR @S68@
+1 NOTE В предыдущей ревизии 12 лет, рекрут 1790 г. Не смешивать с отцом Иваном Ивановым.
+0 @I153@ INDI
+1 NAME Василий Иванов /Меринов/
+2 GIVN Василий Иванов
+2 SURN Меринов
+2 ROMN Vasilii Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasilii Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1776
+2 SOUR @S68@
+1 FAMC @F75@
+1 SOUR @S68@
+1 NOTE 19 лет в 1795 г., 35 в 1812 г. в том же заводе у вдовца Ивана Иванова.
+1 SOUR @S60@
+0 @I154@ INDI
+1 NAME Марья Иванова /Меринова/
+2 GIVN Марья Иванова
+2 SURN Меринова
+2 ROMN Marya Ivanova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Ivanova
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1766
+2 SOUR @S68@
+1 FAMC @F75@
+1 SOUR @S68@
+1 NOTE 16 лет в предшествующей ревизии; выдана замуж, в доме в 1795 г. отсутствует.
+0 @I155@ INDI
+1 NAME Дарья Иванова /Меринова/
+2 GIVN Дарья Иванова
+2 SURN Меринова
+2 ROMN Darya Ivanova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Ivanova
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1781
+2 SOUR @S68@
+1 FAMC @F75@
+1 SOUR @S68@
+1 NOTE 14 лет в 1795 г.
+0 @I156@ INDI
+1 NAME Илья Савельев /Маслеников/
+2 GIVN Илья Савельев
+2 SURN Маслеников
+2 ROMN Ilya Savelev /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Savelev
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1716
+2 SOUR @S69@
+1 FAMC @F76@
+1 SOUR @S69@
+1 NOTE 66 лет в предыдущей ревизии. Матвей назван его братом.
+0 @I157@ INDI
+1 NAME Григорий Матвеев /Маслеников/
+2 GIVN Григорий Матвеев
+2 SURN Маслеников
+2 ROMN Grigory Matveev /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigory Matveev
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1763
+2 SOUR @S69@
+1 FAMC @F33@
+1 SOUR @S69@
+1 NOTE 19 лет в предыдущей ревизии; отдан в рекруты.
+0 @F75@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I145@
+1 WIFE @I150@
+1 CHIL @I151@
+1 CHIL @I152@
+1 CHIL @I153@
+1 CHIL @I154@
+1 CHIL @I155@
+1 SOUR @S68@
+0 @F76@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I156@
+1 CHIL @I59@
+1 SOUR @S69@
+1 NOTE Матвей прямо назван братом Ильи; родитель в записи не назван и не добавлен.
+0 @S69@ SOUR
+1 TITL ГАСО: ревизская сказка Верхне-Тагильского завода, 1795 г., семьи Маслениковых и Козкиных
+1 NOTE Ф. 24, оп. 23, д. 6674, л. 83 об.–84. https://metriki.gaso-ural.ru/show/images/1385733/
+1 NOTE Матвей (47→60) назван братом Ильи Савельева Масленикова. Жена Матвея Настасья Степанова (40→53); в числе их детей Григорий, Ефим, Егор, Степан и четыре дочери.
+1 NOTE Жена Ефима Марина, 21 (отчество читается Ермилова или Ефимова), взята за него из семьи крестьянина Козкина; дочь Дарья полугода. Зеркальная запись о выдаче Марины замуж в доме Ермила/Ефима Михайлова и Татьяны Михайловой: л. 15 об., https://metriki.gaso-ural.ru/show/images/1385751/. Отчество и возраст жены Ефима расходятся с записью 1812 г.
+0 @I158@ INDI
+1 NAME Егор Матвеев /Маслеников/
+2 GIVN Егор Матвеев
+2 SURN Маслеников
+2 ROMN Egor Matveev /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Matveev
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1773
+2 SOUR @S70@
+1 SOUR @S70@
+1 NOTE Сын Матвея по ревизии 1795 г. (22 года). В 1812 г. Егор Матвеев, 40 лет, назван братом Степана. Не объединён с Иовом из ведомости 1791 г.
+1 SOUR @S69@
+1 FAMC @F33@
+1 FAMS @F77@
+0 @I159@ INDI
+1 NAME Матрона Михайлова
+2 GIVN Матрона Михайлова
+2 ROMN Matrona Mikhailova
+3 TYPE Cyrillic transliteration
+3 GIVN Matrona Mikhailova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1775
+2 SOUR @S70@
+1 SOUR @S70@
+1 NOTE Жена Егора в 1812 г., 37 лет; девичья фамилия не указана.
+1 FAMS @F77@
+0 @I160@ INDI
+1 NAME Меланья Егорова /Масленикова/
+2 GIVN Меланья Егорова
+2 SURN Масленикова
+2 ROMN Melanya Egorova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Melanya Egorova
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1799
+2 SOUR @S70@
+1 SOUR @S70@
+1 NOTE Дочь Егора и Матроны, 13 лет в 1812 г.
+1 NOTE Отчество и фамилия нормализованы по отцу, названному прямо в документе.
+1 FAMC @F77@
+0 @I161@ INDI
+1 NAME Агафья Егорова /Масленикова/
+2 GIVN Агафья Егорова
+2 SURN Масленикова
+2 ROMN Agafya Egorova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Agafya Egorova
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1803
+2 SOUR @S70@
+1 SOUR @S70@
+1 NOTE Дочь Егора и Матроны, 9 лет в 1812 г. Не смешивать с дочерью Степана, рождённой в 1801 г.
+1 NOTE Отчество и фамилия нормализованы по отцу, названному прямо в документе.
+1 FAMC @F77@
+0 @I162@ INDI
+1 NAME Ксенья Егорова /Масленикова/
+2 GIVN Ксенья Егорова
+2 SURN Масленикова
+2 ROMN Ksenya Egorova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ksenya Egorova
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1808
+2 SOUR @S70@
+1 SOUR @S70@
+1 NOTE Дочь Егора и Матроны, 4 года в 1812 г.
+1 NOTE Отчество и фамилия нормализованы по отцу, названному прямо в документе.
+1 FAMC @F77@
+0 @F77@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I158@
+1 WIFE @I159@
+1 CHIL @I160@
+1 CHIL @I161@
+1 CHIL @I162@
+1 SOUR @S70@
+0 @S70@ SOUR
+1 TITL ГАСО: исповедная ведомость Верхне-Тагильского завода 1812 г., двор № 22
+1 NOTE Ф. 24, оп. 23, д. 7081а, л. 134. https://metriki.gaso-ural.ru/show/images/1754687/
+1 NOTE Егор Матвеев Маслеников 40, его жена Матрона Михайлова 37, их дочери Меланья 13, Агафья 9, Ксенья 4. Его брат Степан 34, жена Евдокия, их сын Федот 6 и дочь 4. Двор связывает сына Матвея из 1795 г. со Степаном, отцом 21-летнего Федота, из 1827 г.
 0 TRLR
