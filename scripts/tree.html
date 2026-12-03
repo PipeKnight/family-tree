@@ -107,6 +107,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
  #detail-content h3{margin:.12rem 0 .35rem}
  #show-profile{width:auto}
 }
+__RELATIONSHIP_CSS__
 </style>
 </head>
 <body>
@@ -115,6 +116,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 <div class="toolbar"><div class="toolset" role="group" aria-label="Вид древа">
 <a href="?view=tree" id="tree-mode" aria-current="page">Древо</a>
 <a href="?view=list" id="list-mode">Список и карточки</a>
+<a href="?view=relationship" id="relationship-mode">Родство</a>
 </div><button type="button" id="search-toggle" aria-expanded="false" aria-controls="finder">Поиск по древу</button></div>
 <aside id="finder" aria-label="Поиск по древу" hidden>
 <div class="fields"><div><label for="query">Найти человека</label>
@@ -142,12 +144,14 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 <span class="badge hypothesis">? Гипотеза</span>
 <span class="badge">Не проверено</span></div>
 </section>
+<section class="panel" id="relationship-panel" aria-label="Определение родства" hidden></section>
 </main>
 __PUBLIC_NAME_INDEX__
 <footer class="site-footer"><a href="https://github.com/PipeKnight/family-tree">Исходный репозиторий на GitHub</a><a href="https://pipeknight.github.io/contacts/">Связаться со мной</a></footer>
 <script type="application/json" id="tree-data">__GEDCOM_DATA__</script>
 <script>
 "use strict";
+__RELATIONSHIP_JS__
 const model = JSON.parse(document.getElementById("tree-data").textContent);
 const people = model.people, families = model.families;
 const el = id => document.getElementById(id);
@@ -343,6 +347,7 @@ function personButton(id) {
   return button;
 }
 function listResults() {
+  if(mode==="relationship")return;
   const tokens = normalize(el("query").value).split(/\s+/).filter(Boolean);
   const branch = el("branch").value;
   const visible = ids.filter(id => {
@@ -731,7 +736,10 @@ function finder(open){
 }
 function setMode(m){
   mode=m;el("tree-panel").hidden=m!=="tree";el("list-panel").hidden=m!=="list";
-  el("search-toggle").hidden=m==="list";
+  el("relationship-panel").hidden=m!=="relationship";
+  el("search-toggle").hidden=m!=="tree";
+  el("relationship-mode").removeAttribute("aria-current");
+  if(m==="relationship" && el("name-index"))el("name-index").hidden=true;
   el("tree-mode").removeAttribute("aria-current");el("list-mode").removeAttribute("aria-current");
   el(m+"-mode").setAttribute("aria-current","page");
   finder(m==="list");
@@ -753,9 +761,10 @@ function navLinks(){
   const treeTarget=mode==="tree" ? selected || homePerson : (!params().has("q") && !params().has("branch") && Object.hasOwn(people,hashId()) ? hashId() : homePerson);
   el("tree-mode").setAttribute("href",viewURL("tree",treeTarget));
   el("list-mode").setAttribute("href",viewURL("list"));
+  el("relationship-mode").setAttribute("href",viewURL("relationship"));
 }
-for(const name of ["tree","list"]){
-  if(!site)el(name+"-mode").onclick=ev=>{
+for(const name of ["tree","list","relationship"]){
+  if(!site && location.protocol!=="file:")el(name+"-mode").onclick=ev=>{
     if(!openNormally(ev)||mode===name)return;
     ev.preventDefault();history.pushState(null,"",el(name+"-mode").getAttribute("href"));applyRoute();
   };
@@ -819,8 +828,25 @@ function selectPerson(id,updateHash,reveal=true) {
     if(updateHash)el("profile").querySelector("h2").focus();
   }
 }
+let relationshipTool;
 function applyRoute(){
-  const p=params(), list=model.page==="list" || (!site&&(p.get("view")==="list" || p.has("q")));
+  const p=params();
+  if(model.page==="relationship" || (!site && p.get("view")==="relationship")){
+    selected=null;showDetail=false;setMode("relationship");navLinks();
+    relationshipTool ??= mountRelationship(el("relationship-panel"),people,families,{
+      publicMeta:boardLifeSpan,personURL:id=>viewURL("tree",id),
+      onChange:(a,b)=>{
+        const args=new URLSearchParams();if(!site)args.set("view","relationship");
+        if(a)args.set("a",a);if(b)args.set("b",b);
+        const here=location.pathname+(args.size?"?"+args:"");
+        try{history.replaceState(null,"",here);}
+        catch(error){if(location.protocol!=="file:")throw error;location.replace(here);}
+      }
+    });
+    const resolve=id=>Object.hasOwn(people,id)?id:Object.hasOwn(model.redirects||{},id)?model.redirects[id]:"";
+    relationshipTool.set(resolve(p.get("a")),resolve(p.get("b")));return;
+  }
+  const list=model.page==="list" || (!site&&(p.get("view")==="list" || p.has("q")));
   let target=hashId();
   const redirects=model.redirects || {};
   if(Object.hasOwn(redirects,target)){

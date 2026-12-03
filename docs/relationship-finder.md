@@ -1,6 +1,6 @@
 # Relationship finder: research and recommendation
 
-Status: research only. No implementation or deployment.
+Status: implemented in the static viewer ([relationship calculator](../scripts/relationship.js)). The comparison below records the design research; no third-party calculator source is embedded.
 
 ## Recommendation
 
