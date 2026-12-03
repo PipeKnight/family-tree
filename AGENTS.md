@@ -1,88 +1,24 @@
-# Правила работы с родословной
+# Family tree project instructions
 
-## Что искать и считать доказанным
+## Evidence and research
 
-- Ведите исследования параллельно по Ломановым из Лукьянова
-  (Малоярославецкий район), Лупашиным Пензенской области (в том числе
-  Базарная Кеньша и Чернозерье) и Масленниковым. Не приписывайте
-  Масленниковым конкретное место только по месту жительства Лупашиных.
-  Не путайте одноимённые населённые пункты; учитывайте историческое
-  административное деление и варианты написания фамилий. По Ломановым
-  отдельно ищите девичью фамилию Марии Григорьевны, прежде всего в акте о
-  браке и других первичных записях, где она могла быть указана.
-- Сведения о четырёх бабушках и дедушках, **сообщённые и подтверждённые
-  владельцем**, считаются подтверждёнными семейным свидетельством. Это не
-  подтверждает автоматически имена, даты, биографии и связи их родителей.
-  Начиная с прабабушек и прадедушек, для статуса установленного факта нужны
-  документальные основания. Надёжный документ, который однозначно относится
-  к нужному человеку и прямо подтверждает факт, достаточен без отдельного
-  подтверждения владельцем. Допуск сведений к публикации — отдельное решение,
-  не равное установлению факта.
-- Рукописная схема, исходный PDF, дерево в Genotek и другие пользовательские
-  деревья — подсказки для поиска, а не самостоятельные доказательства
-  неподтверждённых фактов и связей. Отличайте утверждения владельца от
-  реконструкции по отчествам и датам. Семейное подтверждение принадлежности
-  к роду или местной ветви не устанавливает конкретное родительство.
-- Храните происхождение каждого факта и каждой связи отдельно. Например,
-  запись о браке может доказать супружество, но не родительство. Указывайте,
-  что именно подтверждает источник, что он не устанавливает, а для
-  расхождений сохраняйте версии с источниками. Не подменяйте оригинал
-  каталожной карточкой или пересказом; отмечайте, проверен ли образ документа.
-- Помечайте гипотезы «?» и, где форматом предусмотрено, `_STATUS HYPOTHESIS`.
-  Записывайте основания и способ проверки; не выдавайте неподтверждённую
-  связь за установленную. Не объединяйте карточки только из-за совпадения
-  фамилии, отчества, возраста или села. До разрешения разночтений оставляйте
-  отдельные записи и альтернативные варианты.
+- **Reliable, direct evidence is enough.** Mark a fact or relationship as confirmed when a reliable document or source clearly identifies the right person and directly establishes that particular claim. Do not wait for the owner to approve the finding, and do not require a separate pull request for confirmation. A reliable index can establish what its entry says; identify it as an index, not as an original record you have inspected.
+- Apply this standard to **each fact and each relationship separately**. A marriage record can confirm a marriage, not a child's parentage. A record can establish someone's birth date or identity while their connection to this tree remains uncertain.
+- Mark indirect links as hypotheses (`?` or `_STATUS HYPOTHESIS`). A matching given name and patronymic, a 20–30 year age gap, and a shared village can suggest parentage; they do not prove it without direct evidence. Record what supports the hypothesis and what would test it. Do not merge people on a surname, patronymic, age, or place alone.
+- The owner's supplied facts about the four grandparents are confirmed as family testimony; cite them as such, not as archival findings. This does not confirm the birth details or ancestry of the great-grandparents. From the great-grandparent generation back, use the handwritten tree, PDF, and user-entered Genotek entries as research leads unless independently supported. Membership in an extended family does not establish a specific line of descent.
+- Cite sources at the relevant fact or relationship. Record the archive, fond, inventory, file, folio or reverse side, entry number/date, and a stable public link where available. Label an original, transcript, index, or family account accurately. Preserve disagreements and alternate readings with their sources; do not silently overwrite or merge them.
+- Research every discovered ancestral surname and branch, including maiden names and spelling variants. Do not privilege a fixed surname list or assume one branch shares another branch's geography. Check historical jurisdictions and duplicate village names. For an unknown maiden name, prioritize the marriage entry and other primary records that might name the person before marriage.
 
-## Имена, источники и версии
+## GEDCOM, publication, and viewer
 
-- Основная запись имени в GEDCOM — на кириллице, в исходном написании или
-  с отдельно отмеченными историческими вариантами. Для латиницы используйте
-  стандартное поле `NAME.ROMN` GEDCOM 5.5.1; отражайте компоненты в
-  `GIVN` и `SURN`, где они известны. Не выдумывайте неизвестное отчество
-  или фамилию. Не превращайте транслитерацию в ещё одного человека.
-- Привязывайте источники к конкретным полям/связям. Сохраняйте архив, фонд,
-  опись, дело, лист (включая оборот при необходимости), номер и дату записи,
-  и устойчивую ссылку, если она пригодна к публикации. Для базы с
-  расхождениями между индексом и оригиналом отмечайте оба чтения.
-- Публичный источник древа — `data/public.ged`; он содержит только
-  разрешённую выборку, не мастер-копию. Вносите независимые изменения
-  отдельными ветками/PR; по сообщению коммита должно быть видно, что и на
-  каком основании поменялось. Перед коммитом проверяйте полный diff, включая
-  новые файлы. Поддерживайте README на русском и английском согласованными;
-  синхронизируйте именной указатель и интерактивную версию GitHub Pages.
-- После правки публичного GEDCOM обновите `PEOPLE.md` и проверьте сборку:
-  `python3 scripts/name_index.py data/public.ged > PEOPLE.md`,
-  `python3 scripts/render.py --public data/public.ged dist/index.html`,
-  `python3 -m unittest discover -s tests -v`. В статический индекс для
-  поисковиков и в `PEOPLE.md` не включайте записи под масками.
+- Keep names in the original Cyrillic, using GEDCOM 5.5.1 `NAME.ROMN` for Latin transliteration and `GIVN`/`SURN` where known. Prefer a documented Latin spelling when available; retain useful variants for search. Do not invent patronymics or surnames. Keep stable IDs.
+- The graph is one pannable, zoomable board. Show all public people and their recorded connections at once, with unrelated or unlinked groups clearly separate. Selecting a person opens their card and moves the camera to them; it must never hide other branches, change the layout, or filter by generation. Keep the list view, search, and visually distinct hypotheses.
+- `data/public.ged` is the source for the public site, not the full working tree. Keep the English README primary, link its Russian version, and maintain the permanent GitHub Pages link. Regenerate the plain-text `PEOPLE.md` and the site's crawlable name index from the public data; exclude masked entries. Verify the change and its data diff before publishing.
+- After changing the public GEDCOM, run `python3 scripts/name_index.py data/public.ged > PEOPLE.md`, `python3 scripts/render.py --public data/public.ged dist/index.html`, and `python3 -m unittest discover -s tests -v`.
 
-## Приватность и доступ
+## Privacy and Genotek
 
-- В публичном древе используйте маски для владельца и его родителей:
-  первая и последняя буквы имени/фамилии, между ними три звёздочки.
-  Для этих трёх записей допустимы только маски, разрешённые семейные связи
-  и необходимые технические поля. Никаких полных имён, латинских вариантов,
-  дат, мест, пола, источников, фото или заметок. Не маскируйте другие
-  поколения вместо проверки: публикуйте разрешённые сведения либо
-  исключайте карточку до согласования. Данные живых людей, кроме прямо
-  разрешённого минимума, оставляйте вне публичной версии.
-- Проверяйте, не раскроют ли данные о живом человеке косвенно подпись,
-  примечание к связи, источник, файл, HTML или его встроенные данные.
-  Не выкладывайте семейные фотографии, скриншоты источников с личными
-  данными, приватные медиа, адреса, контакты, генетические, медицинские и
-  другие чувствительные сведения. Это касается и Git-истории, веток, Issues,
-  PR, комментариев, Actions, логов и артефактов. В публичной копии лучше
-  дать архивный шифр или ссылку на открытый источник, чем копировать скан.
-- Полный GEDCOM храните вне репозитория в открытом виде. В том же
-  репозитории допустим только отдельно одобренный зашифрованный снимок
-  `archive/tree.ged.age`: шифрование локально на публичный ключ владельца,
-  проверка восстановления до коммита, секретный ключ никогда не попадает
-  в репозиторий, чат, CI или артефакты. Сборка сайта использует только
-  `data/public.ged`. См. [порядок резервного копирования](docs/private-backup.md).
-- Для получения дерева из Genotek сначала ищите официальный экспорт
-  семейного древа. Если его нет или он недоступен, считывайте только
-  видимые поля и связи семейного древа в интерфейсе, без изменений, и
-  отмечайте пропуски. Не используйте скрытые данные или обход ограничений
-  доступа; не открывайте разделы генетики, здоровья или анализов, не
-  относящиеся к запросу.
+- Evidence and permission to publish are separate. A confirmed fact does not grant permission to disclose private data. Use the agreed masks for the owner and both parents: first and last characters of each name, separated by exactly three asterisks. Their records may contain only the masked labels, permitted links, and technical tags, not transliterations, dates, places, sex, sources, photos, or notes.
+- Review sources, connections, file content, the HTML, and embedded data for indirect disclosures. Keep raw exports, private notes and images, addresses, contact details, DNA and health data, credentials, and unencrypted backups out of public Git history, issues, pull requests, CI, logs, and artifacts. Cite an open source rather than copying a private image or scan.
+- With authorization, the same repository may contain only a verified encrypted backup at `archive/tree.ged.age`. Plaintext and the private key never enter the repository or CI; CI builds solely from the public GEDCOM. See [encrypted backup instructions](docs/private-backup.md).
+- In Genotek, prefer an official genealogy export. Otherwise only read the visible family-tree cards and links; do not modify them or access unrelated health, genetics, or raw DNA sections. Verify coverage and preserve what was not present or could not be verified.

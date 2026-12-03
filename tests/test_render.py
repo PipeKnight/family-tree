@@ -223,45 +223,131 @@ class RendererTests(unittest.TestCase):
         self.assertTrue(all(not p["sex"] for p in tree["people"].values() if p["masked"]))
 
     @unittest.skipUnless(shutil.which("node"), "Node optional for JavaScript layout checks")
-    def test_pedigree_layout_for_public_tree_and_non_tree_families(self):
-        # Exercise the actual inline layout; no DOM, network or package install.
+    def test_fixed_board_has_all_records_and_keeps_cyclic_links_distinct(self):
         template = renderer.TEMPLATE.read_text()
-        layout = template[template.index("function pedigree("):template.index("const svgNS=")]
+        layout = template[template.index("function familyBoard("):template.index("const svgNS=")]
         public = self.build((ROOT / "data/public.ged").read_text())
-        inputs = json.dumps(public, ensure_ascii=False)
         js = r"""
 const assert = require("node:assert/strict"); let {people,families} = MODEL;
+let groups, homePerson;
 LAYOUT
-const keys=Object.keys(people), root=keys.filter(i=>people[i].masked && people[i].asChild.length&&!people[i].asParent.length);
-assert.equal(root.length,1);
-const home=pedigree(root[0],2), visible=new Set(home.nodes.map(n=>n.id));
-const parents = id=>people[id].asChild.flatMap(f=>families[f].partners);
-const pp=parents(root[0]), gp=pp.flatMap(parents);
-assert.equal(pp.length,2);assert.equal(gp.length,4);
-assert.deepEqual(visible,new Set([root[0],...pp,...gp]));
-assert.equal(home.edges.length,3);
-for(const n of home.nodes) assert.equal(n.row,n.id===root[0]?0:pp.includes(n.id)?-1:-2);
-for(const id of keys)for(let depth=1;depth<=4;depth++){
-  const g=pedigree(id,depth);
-  assert(g.nodes.length>=1);assert.equal(g.focus.id,id);
-  assert(g.nodes.every(n=>n.x>=0&&n.x<=g.w&&n.y>=0&&n.y<=g.h));
-  assert(g.edges.every(e=>families[e.fid]&&e.paths.every(p=>!p.includes("NaN"))));
-  const coords=g.nodes.map(p=>p.x+":"+p.y);assert.equal(new Set(coords).size,coords.length);
+function regroup(){
+  const todo=new Set(Object.keys(people)); groups=[];
+  while(todo.size){
+    const stack=[todo.values().next().value], members=[];
+    for(const id of stack){
+      if(!todo.delete(id))continue;
+      members.push(id);
+      for(const f of [...people[id].asChild,...people[id].asParent])
+        stack.push(...families[f].partners,...families[f].children);
+    }
+    groups.push(members);
+  }
 }
-people=Object.fromEntries(["s","a","b","k","l","c"].map(p=>[p,{asParent:[],asChild:[]}]));
-families={};
+function checkedBoard(){
+  const d=familyBoard(), all=Object.keys(people);
+  assert.equal(d.nodes.length,all.length);
+  assert.deepEqual(new Set(d.nodes.map(p=>p.id)),new Set(all));
+  for (const [i,a] of d.nodes.entries()){
+    const region=d.regions[a.region];
+    assert(a.x>region.x&&a.x<region.x+region.w&&a.y>region.y&&a.y<region.y+region.h);
+    assert(d.nodes.slice(i+1).every(b=>a.region!==b.region||a.row!==b.row||Math.abs(a.x-b.x)>=162));
+  }
+  assert.equal(d.regions.length,groups.length);
+  assert.equal(d.edges.length,Object.keys(families).length);
+  for(const e of d.edges){
+    assert(e.paths.every(p=>!p.includes("NaN")));
+    assert.equal(e.arrows.length,families[e.fid].children.length);
+    const members=[...families[e.fid].partners,...families[e.fid].children];
+    assert.equal(new Set(members.map(p=>d.position.get(p).region)).size,1);
+    assert(new Set(families[e.fid].partners.map(p=>d.position.get(p).row)).size<=1);
+  }
+  return d;
+}
+regroup();
+homePerson=Object.keys(people).find(i=>people[i].masked&&people[i].asChild.length&&!people[i].asParent.length);
+const d=checkedBoard();
+const parents=id=>people[id].asChild.flatMap(f=>families[f].partners);
+const pp=parents(homePerson), gp=pp.flatMap(parents);
+assert.equal(pp.length,2);assert.equal(gp.length,4);
+const row=d.position.get(homePerson).row;
+for(const i of pp)assert.equal(d.position.get(i).row,row-1);
+for(const i of gp)assert.equal(d.position.get(i).row,row-2);
+assert(d.regions.some(r=>!r.isMain));
+assert.deepEqual(d.nodes,familyBoard().nodes);
+people=Object.fromEntries(["s","a","b","k","l","c","n","x","y"].map(p=>[p,{asParent:[],asChild:[]}]));
+families={};homePerson="s";
 function fam(id,ps,cs){families[id]={partners:ps,children:cs};ps.forEach(p=>people[p].asParent.push(id));cs.forEach(c=>people[c].asChild.push(id));}
 fam("first",["s","a"],["k","l"]);fam("second",["s","b"],["c"]);
-const multi=pedigree("s",4);
-assert.equal(multi.edges.length,2);assert.equal(multi.nodes.filter(n=>n.id==="s").length,2);
-assert.equal(multi.nodes.filter(n=>n.repeated).length,1);
-const edge1=multi.edges.find(e=>e.fid==="first"),edge2=multi.edges.find(e=>e.fid==="second");
-assert(edge1.joint.x<edge2.joint.x);
-fam("cycle",["k"],["s"]);fam("alternate",["a"],["s"]);
-const cyc=pedigree("s",4);assert(cyc.nodes.length<20);assert(cyc.nodes.some(n=>n.repeated));
-assert(cyc.edges.some(e=>e.fid==="cycle"));assert(cyc.edges.some(e=>e.fid==="alternate"));
+fam("cycle",["k"],["s"]);fam("p",["c"],["n"]);fam("other",["x"],["y"]);
+regroup();
+const cyc=checkedBoard();assert.equal(cyc.regions.length,2);
+assert(cyc.position.get("n").row>cyc.position.get("c").row);
+assert.equal(cyc.position.get("k").row,cyc.position.get("s").row);
 """
-        subprocess.run(["node", "-e", js.replace("MODEL", inputs).replace("LAYOUT", layout)], check=True)
+        subprocess.run(["node", "-e", js.replace("MODEL", json.dumps(public)).replace("LAYOUT", layout)], check=True)
+
+    @unittest.skipUnless(shutil.which("node"), "Node optional for HTML navigation checks")
+    def test_board_person_click_search_back_and_list_never_replace_board(self):
+        # Run the built public page script and its event handlers unchanged.
+        # This small DOM harness checks invariants, not CSS/browser rendering.
+        js = r"""
+const fs=require("node:fs"), vm=require("node:vm"), assert=require("node:assert/strict");
+const html=fs.readFileSync(process.argv[1],"utf-8");
+const scripts=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)];
+for (const cw of [390,1280]){
+  const byid=new Map(), listeners={};
+  class N {
+    constructor(tag){this.tagName=tag;this.children=[];this.style={};this.dataset={};this.events={};this.attr={};this.value="";this.classList={add(){},remove(){}};this.scrollTo(0,0);}
+    setAttribute(k,v){this.attr[k]=v}getAttribute(k){return this.attr[k]}removeAttribute(k){delete this.attr[k]}
+    append(...ns){for(const n of ns){if(n.tagName==="frag")this.children.push(...n.children);else this.children.push(n)}}
+    replaceChildren(...ns){this.children=[];this.append(...ns)}addEventListener(k,f){(this.events[k]??=[]).push(f)}
+    emit(k,e={}){this["on"+k]?.(e);for(const f of this.events[k]??[])f(e)}
+    focus(){}scrollTo(x,y){this.scrollLeft=x;this.scrollTop=y}
+  }
+  for(const m of html.matchAll(/\bid="([^"]+)"/g))byid.set(m[1],new N("x"));
+  const get=id=>byid.get(id), click=id=>get(id).emit("click");
+  get("tree-data").textContent=scripts[0][1];get("stage").clientWidth=cw;get("stage").clientHeight=510;
+  const location={hash:""}, history={pushState(a,b,v){location.hash=v},replaceState(a,b,v){location.hash=v}};
+  const document={getElementById:get,createElement:n=>new N(n),createElementNS:(ns,n)=>new N(n),createDocumentFragment:()=>new N("frag")};
+  const window={addEventListener(k,f){listeners[k]=f}};
+  vm.runInNewContext(scripts[1][1],{document,window,history,location,console});
+  const data=JSON.parse(scripts[0][1]);
+  const home=Object.keys(data.people).find(i=>data.people[i].masked&&data.people[i].asChild.length&&!data.people[i].asParent.length);
+  const relatives=id=>data.people[id].asChild.flatMap(f=>data.families[f].partners);
+  const [mum,dad]=relatives(home), grandparents=relatives(dad);
+  const grandmother=grandparents.find(id=>data.people[id].sex==="F");
+  const cards=get("people").children, edges=get("wires").children;
+  const coords=()=>cards.map(n=>[n.dataset.person,n.style.left,n.style.top]);
+  const snapshot=coords(), byPerson=id=>cards.find(n=>n.dataset.person===id);
+  function fixed(){
+    assert.equal(get("people").children,cards);assert.equal(get("wires").children,edges);
+    assert.deepEqual(coords(),snapshot);assert(relatives(mum).every(p=>byPerson(p)));
+  }
+  assert.equal(cards.length,57);assert.equal(location.hash,"#"+home);
+  assert(get("list-panel").hidden&&!get("tree-panel").hidden&&get("graph-details").hidden);
+  assert(byPerson(grandmother));
+  click("larger");const scale=get("scale").textContent;
+  byPerson(grandmother).emit("click");
+  assert.equal(location.hash,"#"+grandmother);assert.equal(get("scale").textContent,scale);
+  assert(!get("graph-details").hidden);fixed();
+  location.hash="#"+home;listeners.popstate();assert.equal(byPerson(home).getAttribute("aria-current"),"true");fixed();
+  const island=Object.keys(data.people).find(id=>!data.people[id].asChild.length&&!data.people[id].asParent.length);
+  click("search-toggle");get("query").value=data.people[island].name;get("query").emit("input");
+  assert(get("results").children.length);
+  const result=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===data.people[island].name);
+  assert(result);result.emit("click");
+  assert.equal(location.hash,"#"+island);assert.equal(get("scale").textContent,scale);fixed();
+  click("fit");assert.notEqual(scale,get("scale").textContent);fixed();
+  click("home");assert.equal(location.hash,"#"+home);assert(get("graph-details").hidden);fixed();
+  click("list-mode");assert(!get("list-panel").hidden&&get("tree-panel").hidden);
+  click("tree-mode");assert(get("list-panel").hidden&&!get("tree-panel").hidden);fixed();
+}
+"""
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp, "index.html")
+            renderer.render(ROOT / "data/public.ged", out, public=True)
+            subprocess.run(["node", "-e", js, str(out)], check=True)
 
 
 if __name__ == "__main__":

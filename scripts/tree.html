@@ -63,6 +63,31 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .node .question{font:800 11px/1 system-ui;position:absolute;bottom:-4px;right:-5px;background:#fff2db;color:#7a4316;border:1px solid #d5ab7d;border-radius:50%;padding:3px 4px}
 .graph-foot{padding:.55rem .9rem;display:flex;align-items:center;justify-content:space-between;gap:.35rem 1rem;flex-wrap:wrap}.graph-foot p,.line-key{font-size:.78rem;color:var(--muted);margin:0}.sample{width:24px;border-top:2px solid #448074}.sample.hyp{border-top:2px dashed #9b724e}.sample.unv{border-color:#8799a6}
 @media(max-width:680px){#stage{height:clamp(26rem,61vh,34rem)}.graph-head{display:block}.graph-tools{margin-top:.55rem}.toolbar button,.graph-tools button,.graph-tools select{min-height:44px}.graph-tools{gap:.3rem}.graph-tools select{max-width:11rem}.graph-foot{display:block}.line-key{margin-bottom:.2rem}#finder .fields{grid-template-columns:1fr}}
+#stage-shell{position:relative}
+.n-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.n-role{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stage{scrollbar-width:none;touch-action:pan-x pan-y}
+#stage::-webkit-scrollbar{display:none}
+#regions{position:absolute;inset:0;pointer-events:none}
+.board-region{position:absolute;border:1px solid #d5e0e2;background:#f8fbfb80;border-radius:20px}
+.board-region.primary-region{background:#ffffff80;border-color:#dde7e7}
+.board-region span{position:absolute;top:15px;left:16px;font-size:12px;font-weight:650;color:#5a7078}
+.archive-label{position:absolute;top:19px;font-size:13px;font-weight:700;color:#415c65;white-space:nowrap}
+#graph-details{position:absolute;z-index:2;right:.7rem;top:.7rem;width:min(17rem,45%);max-height:calc(100% - 1.4rem);overflow:auto;background:#fff;padding:.8rem;border:1px solid #d6dfe0;border-radius:.9rem;box-shadow:0 6px 25px #293e4b25;overscroll-behavior:contain}
+.detail-head{display:flex;justify-content:space-between;align-items:center;gap:.45rem}
+.detail-head button{font-size:1.2rem;min-height:44px;min-width:44px;text-align:center;padding:0}
+#detail-content h3{margin:.5rem 0 .25rem;font-size:1.04rem;overflow-wrap:anywhere}
+#detail-content p{font-size:.84rem;margin:.28rem 0;overflow-wrap:anywhere}
+#show-profile{font-size:.85rem;margin:.5rem 0 0;width:100%}
+.node[aria-current=true]{box-shadow:none;border:0}
+.tip{stroke:#8799a6;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.tip.confirmed{stroke:#448074}.tip.hypothesis{stroke:#9b724e}
+#scale{font-size:.81rem;min-width:2.6rem;text-align:center;color:#4f6269;font-variant-numeric:tabular-nums}
+@media(max-width:680px){
+ #graph-details{top:auto;bottom:.6rem;left:.6rem;right:.6rem;width:auto;max-height:44%;box-shadow:0 -4px 20px #293e4b22}
+ .detail-head{float:right;padding:0 0 .3rem .6rem}.detail-head span{display:none}
+ #detail-content h3{margin:.12rem 0 .35rem}
+ #show-profile{width:auto}
+}
 </style>
 </head>
 <body>
@@ -82,15 +107,14 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 <section class="panel" id="tree-panel" aria-label="Интерактивная схема древа">
 <div class="graph-head"><div><h2 id="graph-title" tabindex="-1">Семейные связи</h2><p id="graph-count" class="muted" aria-live="polite"></p></div>
 <div class="graph-tools" role="group" aria-label="Настройки схемы">
-<label for="depth" class="sr-only">Поколений предков</label>
-<select id="depth"><option value="1">Предки: 1 поколение</option><option value="2" selected>Предки: 2 поколения</option><option value="3">Предки: 3 поколения</option><option value="4">Предки: 4 поколения</option></select>
 <button type="button" id="smaller" class="zoom" aria-label="Уменьшить масштаб">−</button><button type="button" id="larger" class="zoom" aria-label="Увеличить масштаб">+</button>
-<button type="button" id="fit">Вместить</button><button type="button" id="home">К началу</button>
+<output id="scale" aria-label="Масштаб">100%</output><button type="button" id="fit">Вместить</button><button type="button" id="home">К началу</button>
 </div></div>
-<div id="stage" tabindex="0" role="region" aria-label="Древо. Используйте стрелки для прокрутки, Tab для выбора человека.">
-<div id="space"><div id="world"><svg id="wires" aria-hidden="true"></svg><div id="people" role="group" aria-label="Люди на схеме"></div></div></div></div>
+<div id="stage-shell"><div id="stage" tabindex="0" role="region" aria-label="Древо. Используйте стрелки для прокрутки, Tab для выбора человека.">
+<div id="space"><div id="world"><div id="regions" aria-hidden="true"></div><svg id="wires" aria-hidden="true"></svg><div id="people" role="group" aria-label="Люди на схеме"></div></div></div></div>
+<aside id="graph-details" aria-label="Сведения о выбранном человеке" hidden><div class="detail-head"><span class="eyebrow">Карточка</span><button type="button" id="close-details" aria-label="Закрыть сведения">×</button></div><div id="detail-content"></div><button type="button" id="show-profile">Сведения и связи списком</button></aside></div>
 <div class="graph-foot"><div class="line-key" aria-label="Обозначения связей"><span class="sample"></span>Подтверждена <span class="sample hyp"></span>? Гипотеза <span class="sample unv"></span>Не проверена</div>
-<p>Нажмите на человека, чтобы перейти к его ветке. Схему можно перетаскивать.</p></div></section>
+<p>Выберите человека, чтобы открыть карточку. Перетаскивание и масштаб не меняют схему.</p></div></section>
 <section class="panel" id="list-panel" aria-label="Карточка и связи" hidden>
 <div id="profile"></div>
 <div class="tabs" role="group" aria-label="Показать связи">
@@ -218,153 +242,267 @@ function profile() {
   }
   return heading;
 }
-// Lay out a pedigree for the selected individual, not a generic social-network
-// graph. A union is a GEDCOM family, never an inferred marriage or parent.
-function pedigree(subject, depth) {
-  const GAP=174, ROW=152, PAD=20, AV=26, nodes=[], unions=[];
-  const seen=new Set(), uniq=a=>[...new Set(a)];
-  function up(id,remaining,path=new Set()) {
-    const repeated=seen.has(id)||path.has(id);
-    seen.add(id);
-    const groups=[];
-    if (!repeated && remaining) {
-      const next=new Set(path); next.add(id);
-      for(const fid of people[id].asChild) {
-        const pars=families[fid].partners;
-        if(pars.length) groups.push({fid,trees:pars.map(p=>up(p,remaining-1,next))});
+// Lay out the entire GEDCOM once. Selecting a person later only changes the
+// camera and their highlight. A disconnected record gets its own board area.
+function familyBoard() {
+  const GAP=184, ROW=194, PAD=44, TOP=65, HALF=26;
+  const keys=Object.keys(people), fids=Object.keys(families);
+  const familyMembers=f=>[...new Set([...f.partners,...f.children])];
+  const cmp=(a,b)=>a.localeCompare(b,"en",{numeric:true});
+  const nodes=[], edges=[], regions=[], position=new Map();
+  const componentOf=new Map();
+  groups.forEach((g,i)=>g.forEach(p=>componentOf.set(p,i)));
+  const parts=groups.map((members,i)=>({members,fids:fids.filter(id=>componentOf.get(familyMembers(families[id])[0])===i)}));
+  const main=componentOf.get(homePerson);
+  function part(component, number) {
+    const {members,fids}=component;
+    // Merge known partners for one row (including people with several unions).
+    // If records imply contradictory generations, collapse their cycle as one
+    // level, not one person. Their connectors are still drawn.
+    const rep=new Map(members.map(p=>[p,p]));
+    function root(p) {
+      let r=p;while(rep.get(r)!==r)r=rep.get(r);
+      while(p!==r){const next=rep.get(p);rep.set(p,r);p=next;}
+      return r;
+    }
+    for(const id of fids){
+      const ps=families[id].partners;
+      for(const p of ps.slice(1))rep.set(root(p),root(ps[0]));
+    }
+    const blocks=new Map();
+    for(const p of members){const r=root(p);if(!blocks.has(r))blocks.set(r,[]);blocks.get(r).push(p);}
+    const links=new Map([...blocks.keys()].map(id=>[id,new Set()]));
+    for(const id of fids){
+      const {partners,children}=families[id];
+      for(const a of partners)for(const b of children)if(root(a)!==root(b))links.get(root(a)).add(root(b));
+    }
+    // Tarjan SCC, then longest depth on the acyclic condensed graph.
+    const index=new Map(), low=new Map(), stack=[], onStack=new Set(), scc=new Map();
+    let turn=0, size=0;
+    function visit(id) {
+      index.set(id,turn);low.set(id,turn++);stack.push(id);onStack.add(id);
+      for(const b of links.get(id)){
+        if(!index.has(b)){visit(b);low.set(id,Math.min(low.get(id),low.get(b)));}
+        else if(onStack.has(b))low.set(id,Math.min(low.get(id),index.get(b)));
+      }
+      if(low.get(id)===index.get(id)){
+        let b;do{b=stack.pop();onStack.delete(b);scc.set(b,size);}while(b!==id);size++;
       }
     }
-    const trees=groups.flatMap(g=>g.trees);
-    return {id,repeated,groups,width:Math.max(GAP,trees.reduce((k,n)=>k+n.width,0))};
-  }
-  const ancestry=up(subject,depth);
-  const add=(id,x,row,role,repeated=false)=>{
-    const node={id,x,row,role,repeated};nodes.push(node);return node;
-  };
-  function place(t,x,row,role) {
-    const n=add(t.id,x,row,role,t.repeated);
-    let cursor=x-t.width/2;
-    for(const g of t.groups){
-      const ps=[];
-      for(const child of g.trees) {
-        const ancRole=row===0?"Родитель":row===-1?"Прародитель":row===-2?"Предок · 3":"Предок · 4";
-        ps.push(place(child,cursor+child.width/2,row-1,ancRole));
-        cursor+=child.width;
+    for(const id of blocks.keys())if(!index.has(id))visit(id);
+    const incoming=Array.from({length:size},()=>new Set());
+    for(const [a,outs] of links)for(const b of outs)if(scc.get(a)!==scc.get(b))incoming[scc.get(b)].add(scc.get(a));
+    const ranks=new Map(), lifted=new Map();
+    function rank(id){
+      if(!ranks.has(id))ranks.set(id,Math.max(0,...[...incoming[id]].map(parent=>rank(parent)+1)));
+      return ranks.get(id);
+    }
+    for(let i=0;i<size;i++)rank(i);
+    if(number===main){
+      const anchor=scc.get(root(homePerson)), end=rank(anchor);
+      function lift(id,proposed){
+        if(lifted.has(id)&&lifted.get(id)<=proposed)return;
+        lifted.set(id,proposed);for(const parent of incoming[id])lift(parent,proposed-1);
       }
-      unions.push({fid:g.fid,ps,cs:[n]});
+      lift(anchor,end);
     }
-    return n;
-  }
-  const focus=place(ancestry,0,0,"В центре");
-  // For separate unions, repeat the focal person rather than drawing a link
-  // between unrelated partners. A repeated glyph is always the same record.
-  let previousRight=null;
-  for(const fid of people[subject].asParent) {
-    const fam=families[fid], others=fam.partners.filter(p=>p!==subject);
-    const slots=Math.max(1,1+others.length,fam.children.length);
-    const width=slots*GAP;
-    const left=previousRight===null ? -(slots-(1+others.length)+1)*GAP/2 : previousRight+GAP/2;
-    const center=left+width/2;
-    const x0=center-others.length*GAP/2;
-    const self=previousRight===null ? focus : add(subject,x0,0,"Та же запись",true);
-    const ps=[self,...others.map((p,i)=>add(p,x0+GAP*(i+1),0,"Партнёр"))];
-    const cs=fam.children.map((p,i)=>add(p,center+(i-(fam.children.length-1)/2)*GAP,1,"Ребёнок"));
-    if(ps.length>1||cs.length)unions.push({fid,ps,cs});
-    previousRight=left+width;
-  }
-  const minRow=Math.min(...nodes.map(n=>n.row)), maxRow=Math.max(...nodes.map(n=>n.row));
-  const minX=Math.min(...nodes.map(n=>n.x))-GAP/2-PAD, maxX=Math.max(...nodes.map(n=>n.x))+GAP/2+PAD;
-  for(const n of nodes){n.x-=minX;n.y=(n.row-minRow)*ROW+PAD+8;}
-  const edges=[];
-  for(const u of unions){
-    const p=u.ps,c=u.cs, left=Math.min(...p.map(n=>n.x)), right=Math.max(...p.map(n=>n.x));
-    const joint=(left+right)/2, y=p[0].y+AV, paths=[];
-    if(p.length>1) {
-      // Draw only in the gaps, not through the avatar of a third partner.
-      const xs=p.map(n=>n.x).sort((a,b)=>a-b);
-      for(let i=1;i<xs.length;i++)paths.push('M'+(xs[i-1]+27)+','+y+' H'+(xs[i]-27));
+    const levels=new Map();
+    function level(id){
+      if(!levels.has(id))levels.set(id,Math.max(rank(id),lifted.get(id)??0,...[...incoming[id]].map(p=>level(p)+1)));
+      return levels.get(id);
     }
-    if(c.length){
-      const sourceY=p.length===1?p[0].y+113:y;
-      const rail=c[0].y-21;
-      const xs=uniq(c.map(n=>n.x));
-      paths.push('M'+joint+','+sourceY+' V'+rail);
-      const lo=Math.min(joint,...xs), hi=Math.max(joint,...xs);
-      if(hi>lo)paths.push('M'+lo+','+rail+' H'+hi);
-      for(const x of xs)paths.push('M'+x+','+rail+' V'+(c[0].y-4));
+    const rows=[];
+    for(const [id,p] of blocks){
+      const row=level(scc.get(id));
+      (rows[row]??=[]).push({id,p:p.slice().sort(cmp)});
     }
-    edges.push({fid:u.fid,paths,joint:p.length>1&&c.length?{x:joint,y}:null});
+    const neighbors=new Map(members.map(id=>[id,new Set()]));
+    for(const fid of fids)for(const a of families[fid].partners)for(const b of families[fid].children){
+      neighbors.get(a).add(b);neighbors.get(b).add(a);
+    }
+    const localX=new Map();
+    const rowCount=row=>row.reduce((n,b)=>n+b.p.length,0);
+    function positions(row){
+      let slot=-(rowCount(row)-1)/2;
+      for(const block of row)for(const p of block.p)localX.set(p,slot++);
+    }
+    rows.forEach(row=>{row.sort((a,b)=>cmp(a.id,b.id));positions(row);});
+    // A few reproducible median/average sweeps keep related branches closer
+    // while keeping the partner blocks contiguous. Never filter by selection.
+    function bary(ps,row){
+      const near=ps.flatMap(p=>[...neighbors.get(p)].filter(n=>level(scc.get(root(n)))!==row));
+      return near.length?near.reduce((v,p)=>v+localX.get(p),0)/near.length:ps.reduce((v,p)=>v+localX.get(p),0)/ps.length;
+    }
+    for(let pass=0;pass<6;pass++){
+      const order=[...rows.keys()];if(pass%2)order.reverse();
+      for(const r of order){
+        const row=rows[r];if(!row)continue;
+        row.sort((a,b)=>bary(a.p,r)-bary(b.p,r)||cmp(a.id,b.id));
+        for(const b of row)b.p.sort((a,rhs)=>bary([a],r)-bary([rhs],r)||cmp(a,rhs));
+        positions(row);
+      }
+    }
+    return {fids,rows,w:Math.max(...rows.filter(Boolean).map(rowCount))*GAP+2*PAD,h:TOP+(rows.length-1)*ROW+149,localX};
   }
-  return {nodes,edges,w:maxX-minX,h:(maxRow-minRow)*ROW+154,focus};
+  function place(tile, x, y, isMain) {
+    const label=isMain?"Основное древо":tile.fids.length?"Отдельная семейная группа":"Отдельная запись";
+    const region={x,y,w:tile.w,h:tile.h,label,isMain};regions.push(region);
+    tile.rows.forEach((row,r)=>{
+      for(const block of row)for(const id of block.p){
+        const p={id,x:x+tile.w/2+tile.localX.get(id)*GAP,y:y+TOP+r*ROW,row:r,region:regions.length-1};
+        nodes.push(p);position.set(id,p);
+      }
+    });
+    const usage=new Map();
+    const ports=new Map();
+    for(const f of tile.fids)for (const id of families[f].children){
+      if(!ports.has(id))ports.set(id,[]);ports.get(id).push(f);
+    }
+    for(const fid of tile.fids){
+      const f=families[fid], ps=f.partners.map(id=>position.get(id)).sort((a,b)=>a.x-b.x);
+      const cs=f.children.map(id=>position.get(id)), paths=[], arrows=[];
+      const row=ps[0]?.row ?? cs[0]?.row;
+      if(row===undefined)continue;
+      const lane=(usage.get(row)??0);usage.set(row,lane+1);
+      const spread=(lane%5)*7;
+      let junction=null;
+      if(ps.length===2 && ps[1].x-ps[0].x===GAP){
+        junction={x:(ps[0].x+ps[1].x)/2,y:ps[0].y+HALF};
+        paths.push(`M${ps[0].x+27},${junction.y} H${ps[1].x-27}`);
+      } else if(ps.length){
+        // Longer unions collect the partners on a dedicated lane below the
+        // labels. They never cross an unrelated avatar or claim a second union.
+        const sx=ps.map(p=>p.x+85);
+        const rail=ps[0].y+116+spread;
+        junction={x:ps.find(p=>p.id===f.partners[0]).x+85,y:rail};
+        for(const p of ps)paths.push(`M${p.x+27},${p.y+HALF} H${p.x+85} V${rail}`);
+        if(sx.length>1)paths.push(`M${Math.min(...sx)},${rail} H${Math.max(...sx)}`);
+      } else if(cs.length>1) {
+        const first=cs.reduce((a,b)=>a.row<=b.row?a:b);
+        junction={x:first.x,y:first.y-24-spread};
+      }
+      if(junction)for(const c of cs){
+        const slot=ports.get(c.id), px=c.x+(slot.indexOf(fid)-(slot.length-1)/2)*10;
+        const end=c.y-6;
+        const sourceY=ps.length?ps[0].y+116+spread:junction.y;
+        const childRail=c.y-21-spread;
+        // A trunk in a card gutter can cross intermediate generations without
+        // crossing a name or avatar. Same-row/ancestral cycles route at edge.
+        const backwards=ps.some(p=>p.row>=c.row||p.row<c.row-1);
+        const outer=x+tile.w-13-spread/2;
+        const trunk=backwards?outer:junction.x;
+        paths.push(`M${junction.x},${junction.y} V${sourceY} H${trunk} V${childRail} H${px} V${end}`);
+        arrows.push({x:px,y:end});
+      }
+      if(paths.length)edges.push({fid,paths,arrows,joint:junction&&ps.length>1&&cs.length?junction:null});
+    }
+  }
+  const mainTile=part(parts[main],main);
+  place(mainTile,24,24,true);
+  // One clearly labeled gallery for separate components. No visual or data
+  // connections bridge component boxes.
+  const detached=parts.map((p,i)=>({p,i})).filter(({i})=>i!==main).sort((a,b)=>b.p.members.length-a.p.members.length||a.i-b.i);
+  const startX=mainTile.w+118, shelfWidth=850;
+  let x=startX,y=56,shelf=0,right=mainTile.w+24,bottom=mainTile.h+24;
+  for(const {p,i} of detached){
+    const t=part(p,i);
+    if(x>startX&&x+t.w>startX+shelfWidth){x=startX;y+=shelf+32;shelf=0;}
+    place(t,x,y,false);
+    shelf=Math.max(shelf,t.h);right=Math.max(right,x+t.w);bottom=Math.max(bottom,y+t.h);x+=t.w+32;
+  }
+  return {nodes,edges,regions,position,w:right+24,h:bottom+24,archiveX:detached.length?startX:null};
 }
 
 const svgNS="http://www.w3.org/2000/svg";
 function svg(tag,attrs){const n=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n;}
 const stage=el("stage"),space=el("space"),world=el("world"),wires=el("wires"),dots=el("people");
-let diagram,zoom=1,primed=false;
+const detail=el("graph-details"), detailContent=el("detail-content");
+const diagram=familyBoard(), buttons=new Map();
+let zoom=1, primed=false, activeCard=null, showDetail=false;
 const bound=(v,a,b)=>Math.max(a,Math.min(v,b));
 function sizeWorld(){
-  if(!diagram || !stage.clientWidth)return;
-  const w=Math.max(stage.clientWidth,Math.ceil(diagram.w*zoom)),h=Math.max(stage.clientHeight,Math.ceil(diagram.h*zoom));
-  space.style.width=w+"px";space.style.height=h+"px";
+  if(!stage.clientWidth)return;
+  // Half a viewport of slack on each side lets every person, including a
+  // singleton at the edge, be centered without changing the model coordinates.
+  const w=stage.clientWidth,h=stage.clientHeight;
+  space.style.width=Math.ceil(diagram.w*zoom+w)+"px";space.style.height=Math.ceil(diagram.h*zoom+h)+"px";
   world.style.width=diagram.w+"px";world.style.height=diagram.h+"px";
-  world.style.left=Math.max(0,(stage.clientWidth-diagram.w*zoom)/2)+"px";
-  world.style.top=Math.max(0,(stage.clientHeight-diagram.h*zoom)/2)+"px";
+  world.style.left=w/2+"px";world.style.top=h/2+"px";
   world.style.transform="scale("+zoom+")";
 }
-function focusCamera(){
-  if(!diagram||!stage.clientWidth)return;
-  // Default fits the generations vertically; keep readable type on phones
-  // and allow horizontal panning. A separate control fits the entire pedigree.
-  zoom=Math.min(1,Math.max(.82,(stage.clientHeight-5)/diagram.h));
-  sizeWorld();
-  stage.scrollLeft=diagram.focus.x*zoom+world.offsetLeft-stage.clientWidth/2;
-  stage.scrollTop=stage.clientHeight>=diagram.h*zoom?0:diagram.focus.y*zoom+world.offsetTop-stage.clientHeight*.65;
+function focusCamera(id, initial=false) {
+  if(!stage.clientWidth)return;
+  const person=diagram.position.get(id);
+  const mobile=stage.clientWidth<680;
+  const fraction=initial ? .82 : mobile&&showDetail ? .37 : .52;
+  stage.scrollLeft=person.x*zoom+(showDetail&&!mobile?115:0);
+  stage.scrollTop=(person.y+27)*zoom+stage.clientHeight*(.5-fraction);
 }
-function magnify(value){
-  if(!diagram)return;
-  const x=(stage.scrollLeft+stage.clientWidth/2-world.offsetLeft)/zoom;
-  const y=(stage.scrollTop+stage.clientHeight/2-world.offsetTop)/zoom;
-  zoom=bound(value,.08,2.4);sizeWorld();
-  stage.scrollLeft=x*zoom+world.offsetLeft-stage.clientWidth/2;
-  stage.scrollTop=y*zoom+world.offsetTop-stage.clientHeight/2;
+function magnify(value, sx=stage.clientWidth/2, sy=stage.clientHeight/2) {
+  const x=(stage.scrollLeft+sx-stage.clientWidth/2)/zoom;
+  const y=(stage.scrollTop+sy-stage.clientHeight/2)/zoom;
+  zoom=bound(value,.025,2.4);sizeWorld();
+  stage.scrollLeft=x*zoom+stage.clientWidth/2-sx;
+  stage.scrollTop=y*zoom+stage.clientHeight/2-sy;
+  el("scale").textContent=Math.round(100*zoom)+"%";
 }
-function graph(){
-  diagram=pedigree(selected,Number(el("depth").value));
-  el("graph-title").textContent=people[selected].name;
-  const n=new Set(diagram.nodes.map(v=>v.id)).size;
-  el("graph-count").textContent="На схеме: "+n+" · Сверху предки, снизу дети";
-  const links=document.createDocumentFragment(), cards=document.createDocumentFragment();
+function graph() {
+  const regions=document.createDocumentFragment(), links=document.createDocumentFragment(), cards=document.createDocumentFragment();
+  for(const z of diagram.regions){
+    const box=create("div",undefined,"board-region"+(z.isMain?" primary-region":""));
+    box.style.left=z.x+"px";box.style.top=z.y+"px";box.style.width=z.w+"px";box.style.height=z.h+"px";
+    const title=create("span",z.label);box.append(title);
+    regions.append(box);
+  }
+  if(diagram.archiveX!==null){
+    const caption=create("div","Отдельные архивные записи · связи с основным древом пока не установлены","archive-label");
+    caption.style.left=diagram.archiveX+"px";regions.append(caption);
+  }
+  el("regions").replaceChildren(regions);
   for(const e of diagram.edges){
     const status=families[e.fid].status;
     const g=svg("g",{"data-family":e.fid});
     g.append(svg("path",{d:e.paths.join(" "),"class":"wire "+status}));
     if(e.joint)g.append(svg("circle",{cx:e.joint.x,cy:e.joint.y,r:3.3,"class":"joint "+status}));
+    for(const a of e.arrows)g.append(svg("path",{d:`M${a.x-3},${a.y-4} l3,4 l3,-4`,"class":"tip "+status}));
     links.append(g);
   }
   wires.setAttribute("width",diagram.w);wires.setAttribute("height",diagram.h);wires.replaceChildren(links);
   for(const v of diagram.nodes){
     const p=people[v.id];
-    const b=create("button",undefined,"node sex-"+(p.sex||"U")+(v===diagram.focus?" is-focus":""));b.type="button";
+    const b=create("button",undefined,"node sex-"+(p.sex||"U"));b.type="button";
     b.style.left=v.x+"px";b.style.top=v.y+"px";b.dataset.person=v.id;
     const words=p.name.replaceAll("?","").trim().split(/\s+/).filter(Boolean);
     const letters=words.length?[words[0],...(words.length>1?[words[words.length-1]]:[])].map(w=>Array.from(w)[0]).join(""):"?";
     const chip=create("span",letters,"chip");chip.setAttribute("aria-hidden","true");
     if(p.status==="hypothesis")chip.append(create("span","?","question"));
-    let role=v.role;
-    if(v.role==="Родитель")role=p.sex==="M"?"Отец":p.sex==="F"?"Мать":"Родитель";
-    if(v.role==="Прародитель")role=p.sex==="M"?"Дедушка":p.sex==="F"?"Бабушка":"Предок · 2";
-    if(v.role==="Предок · 3")role=p.sex==="M"?"Прадедушка":p.sex==="F"?"Прабабушка":"Предок · 3";
-    if(v.role==="Ребёнок")role=p.sex==="M"?"Сын":p.sex==="F"?"Дочь":"Ребёнок";
-    if(v.repeated && role!=="Та же запись")role+=" · та же запись";
-    const text=create("span",p.name,"n-name");
-    const more=(!p.masked&&p.status==="hypothesis")?" · ?":"";
-    b.append(chip,text,create("span",role+more,"n-role"));
-    b.setAttribute("aria-label",p.name+", "+role+(p.status==="hypothesis"?", гипотеза":"")+". Показать ветку");
+    b.append(chip,create("span",p.name,"n-name"));
+    if(!p.masked && lifetime(p))b.append(create("span",lifetime(p),"n-role"));
+    b.setAttribute("aria-controls","graph-details");b.setAttribute("aria-expanded","false");
+    b.setAttribute("aria-label",p.name+(p.status==="hypothesis"?", гипотеза":"")+". Открыть сведения");
     b.addEventListener("click",()=>selectPerson(v.id,true));
-    cards.append(b);
+    buttons.set(v.id,b);cards.append(b);
   }
-  dots.replaceChildren(cards);focusCamera();primed=true;
+  dots.replaceChildren(cards);
+  el("graph-count").textContent="На схеме: "+diagram.nodes.length+" · Сверху предки, снизу потомки";
+}
+function boardSelection() {
+  if(activeCard){activeCard.classList.remove("is-focus");activeCard.removeAttribute("aria-current");activeCard.setAttribute("aria-expanded","false");}
+  activeCard=buttons.get(selected);activeCard.classList.add("is-focus");activeCard.setAttribute("aria-current","true");activeCard.setAttribute("aria-expanded",String(showDetail));
+  detail.hidden=!showDetail;
+  if(!showDetail)return;
+  const p=people[selected], content=document.createDocumentFragment();
+  content.append(create("h3",p.name));
+  if(!p.masked){
+    content.append(badge(p.status));
+    for(const [label,event] of [["Рождение",p.birth],["Смерть",p.death]]){
+      if(event.date||event.place)content.append(create("p",label+": "+[event.date,event.place].filter(Boolean).join(" · ")));
+    }
+    if(p.aliases.length)content.append(create("p",p.aliases.join(", "),"muted"));
+    if(p.romanized.length)content.append(create("p",p.romanized.join(", "),"muted"));
+  }
+  if(!diagram.regions[diagram.position.get(selected).region].isMain)content.append(create("p","Связь с основным древом не установлена.","muted"));
+  detailContent.replaceChildren(content);
 }
 function finder(open){
   el("finder").hidden=!open;el("search-toggle").setAttribute("aria-expanded",String(open));
@@ -373,14 +511,29 @@ function setMode(m){
   mode=m;el("tree-panel").hidden=m!=="tree";el("list-panel").hidden=m!=="list";
   el("tree-mode").setAttribute("aria-pressed",String(m==="tree"));el("list-mode").setAttribute("aria-pressed",String(m==="list"));
   finder(m==="list");
-  if(m==="tree")graph();else profile();
+  if(m==="tree"){
+    if(!primed){
+      graph();primed=true;
+      zoom=Math.min(1,Math.max(.82,stage.clientHeight*.82/424));
+      el("scale").textContent=Math.round(100*zoom)+"%";
+    }
+    boardSelection();sizeWorld();focusCamera(selected,!showDetail);
+  } else profile();
 }
-el("tree-mode").onclick=()=>setMode("tree");el("list-mode").onclick=()=>setMode("list");
+el("tree-mode").onclick=()=>{if(mode!=="tree")setMode("tree");};
+el("list-mode").onclick=()=>{if(mode!=="list")setMode("list");};
 el("search-toggle").onclick=()=>{const open=el("finder").hidden;finder(open);if(open)el("query").focus();};
-el("depth").onchange=graph;
-el("home").onclick=()=>selectPerson(homePerson,true);
+el("close-details").onclick=()=>{showDetail=false;boardSelection();activeCard.focus({preventScroll:true});};
+el("show-profile").onclick=()=>{setMode("list");el("profile").querySelector("h2").focus({preventScroll:true});};
+el("home").onclick=()=>{
+  selectPerson(homePerson,true,false);focusCamera(homePerson,true);stage.focus({preventScroll:true});
+};
 el("smaller").onclick=()=>magnify(zoom/1.22);el("larger").onclick=()=>magnify(zoom*1.22);
-el("fit").onclick=()=>{if(diagram){magnify(Math.min(1.3,(stage.clientWidth-8)/diagram.w,(stage.clientHeight-8)/diagram.h));stage.scrollTo(0,0);}};
+el("fit").onclick=()=>{
+  if(showDetail){showDetail=false;boardSelection();}
+  magnify(Math.min(1.3,(stage.clientWidth-16)/diagram.w,(stage.clientHeight-16)/diagram.h));
+  stage.scrollTo(diagram.w*zoom/2,diagram.h*zoom/2);
+};
 let drag=null;
 stage.addEventListener("pointerdown",e=>{
   if(e.pointerType!=="mouse"||e.button!==0||e.target.closest("button"))return;
@@ -388,14 +541,21 @@ stage.addEventListener("pointerdown",e=>{
 });
 stage.addEventListener("pointermove",e=>{if(drag){stage.scrollLeft=drag.l+drag.x-e.clientX;stage.scrollTop=drag.t+drag.y-e.clientY;}});
 for(const event of ["pointerup","pointercancel","lostpointercapture"])stage.addEventListener(event,()=>{drag=null;stage.classList.remove("dragging");});
+stage.addEventListener("wheel",e=>{
+  if(!(e.ctrlKey||e.metaKey))return;
+  e.preventDefault();const p=stage.getBoundingClientRect();
+  magnify(zoom*Math.exp(-e.deltaY*.008),e.clientX-p.left,e.clientY-p.top);
+},{passive:false});
 stage.addEventListener("keydown",e=>{
   if(e.ctrlKey||e.altKey||e.metaKey)return;
   if(e.key==="+"||e.key==="="||e.key==="-"){e.preventDefault();magnify(e.key==="-"?zoom/1.22:zoom*1.22);}
+  if(e.key==="Escape"&&showDetail)el("close-details").click();
 });
+detail.addEventListener("keydown",e=>{if(e.key==="Escape")el("close-details").click();});
 if(window.ResizeObserver)new ResizeObserver(()=>{if(primed&&mode==="tree")sizeWorld();}).observe(stage);
 else window.addEventListener("resize",sizeWorld);
 
-function selectPerson(id,updateHash) {
+function selectPerson(id,updateHash,reveal=true) {
   if (!Object.hasOwn(people,id)) return;
   if (selected !== id) {
     selected = id;
@@ -403,11 +563,13 @@ function selectPerson(id,updateHash) {
     if (view === "parents" && !p.asChild.length && p.asParent.length) view = "children";
     else if (view === "children" && !p.asParent.length && p.asChild.length) view = "parents";
   }
+  showDetail=reveal;
   if (updateHash && hashId() !== id) history.pushState(null,"","#" + id);
   listResults();
   if (mode === "tree") {
     if(updateHash)finder(false);
-    graph();if(updateHash)el("graph-title").focus();
+    boardSelection();focusCamera(selected);
+    if(updateHash && reveal)activeCard.focus({preventScroll:true});
   } else {
     const heading=profile();if(updateHash)heading.focus();
   }
@@ -425,6 +587,7 @@ if (directory) directory.addEventListener("click", event => {
 });
 for (const key of ["parents","children"]) el(key).addEventListener("click",()=>{view=key;profile();});
 if (!Object.hasOwn(people,hashId())) history.replaceState(null,"","#" + selected);
+showDetail=Object.hasOwn(people,hashId())&&selected!==homePerson;
 setMode("tree"); listResults();
 </script>
 </body></html>

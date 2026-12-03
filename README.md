@@ -6,7 +6,7 @@ This repository tracks a public, historical subset of the family tree in GEDCOM 
 
 ## Reading the tree
 
-Use **Древо** to explore the generations as a graph, or **Список и карточки** for the original relationship cards. Select a person from the tree or search for their name in Cyrillic or Latin. The viewer works offline after download.
+Use **Древо** for the full interactive board, or **Список и карточки** for the list. Selecting a person opens their card and centers the camera without hiding other branches. Pan, zoom, use **Вместить** to fit the whole board, or search for a name in Cyrillic or Latin. The viewer works offline after download.
 
 A historical record may identify someone without establishing how they connect to the rest of the tree. A question mark flags a hypothesis. Confirmed family relationships within a historical record do not confirm a connection to another branch.
 
