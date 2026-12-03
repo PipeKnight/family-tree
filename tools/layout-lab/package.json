@@ -1,0 +1,8 @@
+{
+  "name": "family-tree-layout-lab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Offline development-only comparison of family board routing",
+  "scripts": { "bench": "node bench.cjs" },
+  "devDependencies": { "elkjs": "0.12.2" }
+}
