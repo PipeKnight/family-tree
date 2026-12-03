@@ -87,6 +87,74 @@ class RendererTests(unittest.TestCase):
         embedded = re.search(r'<script type="application/json" id="tree-data">(.*?)</script>', result)
         self.assertEqual(json.loads(embedded[1])["people"]["p1"]["birth"]["place"], malicious)
 
+    def test_masks_and_nameonly_reject_extra_information(self):
+        old = "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        mask = "1 NAME З***я /П***а/\n1 _PUBLIC_MODE MASKED"
+        name_only = "1 NAME Зоя /Примерова/\n2 ROMN Zoya /Primerova/\n3 TYPE Cyrillic transliteration\n3 GIVN Zoya\n3 SURN Primerova\n1 _PUBLIC_MODE NAMEONLY"
+        self.assertTrue(self.build(self.example.replace(old, mask))["people"]["p6"]["masked"])
+        self.assertEqual(self.build(self.example.replace(old, name_only))["people"]["p6"]["romanized"], ["Zoya Primerova"])
+        for value in (
+            mask.replace("З***я", "Зоя"),
+            mask.replace("П***а", "Примерова"),
+            mask.replace("З***я", "З***"),
+            mask.replace("П***а", "П***"),
+            mask.replace("З***я", "З***яя"),
+            mask.replace("П***а", "Пр***а"),
+            mask + "\n1 SEX F",
+            mask + "\n1 RESI Лукьяново",
+            mask + "\n1 SOUR @S1@",
+            mask + "\n1 _STATUS unrelated personal data",
+            mask.replace("1 _PUBLIC_MODE", "2 ROMN Zoya /Primerova/\n1 _PUBLIC_MODE"),
+            name_only + "\n1 DEAT\n2 DATE 1920",
+            name_only + "\n1 NOTE free-form text",
+            name_only + "\n1 NOTE",
+            name_only + "\n1 _PUBLIC_MODE MASKED",
+            name_only.replace("Zoya /Primerova/", "Zoya /<script>/"),
+            name_only.replace("Zoya /Primerova/", "Zoya /Primerova/\n3 NOTE extra"),
+            name_only.replace("3 TYPE Cyrillic transliteration\n", ""),
+            name_only.replace("3 TYPE Cyrillic transliteration", "3 TYPE private extra"),
+            name_only.replace("3 GIVN Zoya", "3 GIVN Zoya Other"),
+            name_only.replace("3 SURN Primerova", "3 SURN Primerova\n4 NOTE extra"),
+            name_only.replace("3 SURN Primerova", "3 SURN Primerova\n3 SURN Primerova"),
+            name_only.replace("2 ROMN", "2 GIVN Different\n2 ROMN"),
+        ):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, value))
+
+    def test_nameonly_can_have_no_known_surname(self):
+        old = "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        new = ("1 NAME Зоя\n2 GIVN Зоя\n2 ROMN Zoya\n"
+               "3 TYPE Cyrillic transliteration\n3 GIVN Zoya\n1 _PUBLIC_MODE NAMEONLY")
+        person = self.build(self.example.replace(old, new))["people"]["p6"]
+        self.assertEqual(person["name"], "Зоя")
+        self.assertEqual(person["romanized"], ["Zoya"])
+        with self.assertRaises(ValueError):
+            self.build(self.example.replace(old, new + "\n2 SURN invented"))
+
+    def test_plain_public_index_excludes_masks_and_escapes_legacy_names(self):
+        source_text = self.example.replace("1 NAME Варвара /Вымышленная/",
+                                           "1 NAME Варвара & <пример> /Вымышленная/\n2 ROMN Varvara /Vymyshlennaya/")
+        source_text = source_text.replace("1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875",
+                                          "1 NAME З***я /П***а/\n1 _PUBLIC_MODE MASKED")
+        with tempfile.TemporaryDirectory() as tmp:
+            source, output = Path(tmp, "input.ged"), Path(tmp, "index.html")
+            source.write_text(source_text, encoding="utf-8")
+            renderer.render(source, output, public=True)
+            result = output.read_text(encoding="utf-8")
+            renderer.render(source, output, public=True, demo=True)
+            demo = output.read_text(encoding="utf-8")
+        directory = re.search(r'<nav [^>]+id="name-index"[^>]*>.*?</nav>', result)
+        self.assertIsNotNone(directory)
+        self.assertIn('href="#p1"', directory[0])
+        self.assertIn("Варвара &amp; &lt;пример&gt; Вымышленная", directory[0])
+        self.assertIn("Varvara Vymyshlennaya", directory[0])
+        self.assertNotIn("З***", directory[0])
+        self.assertNotIn('href="#p6"', directory[0])
+        self.assertIn("З***", result)
+        self.assertIn('name="robots" content="index,follow"', result)
+        self.assertIn('name="robots" content="noindex,nofollow"', demo)
+        self.assertNotIn('id="name-index"', demo)
+
     def test_cli_build_is_deterministic_with_no_external_assets(self):
         with tempfile.TemporaryDirectory() as tmp:
             first, second = [Path(tmp, name, "index.html") for name in ("first", "second")]

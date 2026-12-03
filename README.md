@@ -1,6 +1,6 @@
 # Family Tree
 
-[Русская версия](README.ru.md) · **[Open the latest interactive tree](https://pipeknight.github.io/family-tree/)** · [Download the public GEDCOM](data/public.ged)
+[Русская версия](README.ru.md) · **[Open the latest interactive tree](https://pipeknight.github.io/family-tree/)** · [Download the public GEDCOM](data/public.ged) · [Searchable name index](PEOPLE.md)
 
 This repository tracks a public, historical subset of the family tree in GEDCOM 5.5.1. GitHub Actions rebuilds and publishes the standalone HTML from the main branch. For an offline copy, download the `family-tree-html` artifact from the [latest successful build](https://github.com/PipeKnight/family-tree/actions/workflows/render-tree.yml) and open `index.html`.
 
@@ -19,4 +19,10 @@ python3 -m unittest discover -s tests -v
 
 ## Updating the public tree
 
-Keep the full working GEDCOM outside this public repository. Commit only the reviewed historical export at `data/public.ged`. Do not include living or potentially living people, private notes, photographs, addresses, or contact details. Use stable GEDCOM IDs and cite publishable archival sources. The public renderer requires an explicit `1 _PUBLIC Y` marker on every individual, but CI is not a substitute for review: a rejected commit is still visible in Git history.
+Keep the full working GEDCOM outside this public repository. Commit only the reviewed historical export at `data/public.ged`. The three most recent family members have masked labels and no personal details. Older generations use their recorded Russian names and GEDCOM `ROMN` transliteration; unknown patronymics are left blank. Never add private notes, photographs, addresses, or contact details. Use stable GEDCOM IDs and cite publishable archival sources. The public renderer requires an explicit `1 _PUBLIC Y` marker on every individual, but CI is not a substitute for review: a rejected commit is still visible in Git history.
+
+After changing the public GEDCOM, regenerate the repository name index:
+
+```sh
+python3 scripts/name_index.py data/public.ged > PEOPLE.md
+```

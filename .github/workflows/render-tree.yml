@@ -30,6 +30,8 @@ jobs:
           fi
           if [[ -f data/public.ged ]]; then
             python3 scripts/render.py --public data/public.ged dist/index.html
+            python3 scripts/name_index.py data/public.ged > "$RUNNER_TEMP/family-tree-people.md"
+            diff -u PEOPLE.md "$RUNNER_TEMP/family-tree-people.md"
           else
             python3 scripts/render.py --demo data/example.ged dist/index.html
           fi

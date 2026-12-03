@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Render a UTF-8 GEDCOM 5.5.1/7 subset to a standalone HTML file."""
 import argparse
+from html import escape
 from dataclasses import dataclass, field
 import json
 from pathlib import Path
@@ -81,6 +82,76 @@ def historical_date(value, cutoff):
     return bool(match and 1 <= int(match.group(1)) <= cutoff)
 
 
+NAME_PART = r"[^\W\d_]+(?:[ '’\-][^\W\d_]+)*"
+PLAIN_NAME = re.compile(rf"(?P<given>{NAME_PART})(?: /(?P<surname>{NAME_PART})/)?")
+LETTER = r"[^\W\d_]"
+MASKED_NAME = re.compile(rf"{LETTER}\*\*\*{LETTER} /{LETTER}\*\*\*{LETTER}/")
+XREF = re.compile(r"@[^@\s]+@")
+
+
+def public_name_parts(name, key, *, romanized=False):
+    """Check that optional components do not carry extra identifying data."""
+    match = PLAIN_NAME.fullmatch(name.value)
+    if not match:
+        raise ValueError(f"{key}: invalid NAMEONLY name")
+    expected = {"GIVN": match["given"]}
+    if match["surname"]:
+        expected["SURN"] = match["surname"]
+    if romanized:
+        expected["TYPE"] = "Cyrillic transliteration"
+    seen = set()
+    for part in name.children:
+        if part.tag == "ROMN" and not romanized and part.tag not in seen:
+            public_name_parts(part, key, romanized=True)
+        elif part.tag not in expected or part.tag in seen or part.children or part.value != expected[part.tag]:
+            raise ValueError(f"{key}: invalid or unsupported NAMEONLY name component")
+        seen.add(part.tag)
+    if romanized and seen != expected.keys():
+        raise ValueError(f"{key}: ROMN requires a TYPE and mirrored name components")
+
+
+def public_mode(node, key):
+    """Check all person fields for minimized records, not just output fields."""
+    approvals = node.all("_PUBLIC")
+    if len(approvals) != 1 or approvals[0].value != "Y" or approvals[0].children:
+        raise ValueError(f"{key}: public rendering requires exactly one individual _PUBLIC Y marker")
+    if node.all("RESN"):
+        raise ValueError(f"{key}: restricted individual cannot be rendered publicly")
+    modes = node.all("_PUBLIC_MODE")
+    if not modes:
+        return "DATED"
+    if len(modes) != 1 or modes[0].children or modes[0].value not in {"MASKED", "NAMEONLY"}:
+        raise ValueError(f"{key}: invalid or ambiguous public record mode")
+    mode = modes[0].value
+    allowed = {"NAME", "FAMC", "FAMS", "_PUBLIC", "_PUBLIC_MODE", "_STATUS"}
+    if mode == "NAMEONLY":
+        allowed |= {"SEX", "SOUR"}
+    names = node.all("NAME")
+    mask_or_name = MASKED_NAME if mode == "MASKED" else PLAIN_NAME
+    if len(names) != 1 or not mask_or_name.fullmatch(names[0].value):
+        raise ValueError(f"{key}: invalid {mode} name")
+    for item in node.children:
+        if item.tag not in allowed:
+            raise ValueError(f"{key}: unsupported field in {mode} person")
+        if item.tag == "NAME":
+            if mode == "MASKED" and item.children:
+                raise ValueError(f"{key}: unsupported name field in MASKED person")
+            if mode == "NAMEONLY":
+                public_name_parts(item, key)
+        elif item.children:
+            raise ValueError(f"{key}: nested fields are not allowed in {mode} person")
+        elif item.tag in {"FAMC", "FAMS", "SOUR"} and not XREF.fullmatch(item.value):
+            raise ValueError(f"{key}: invalid pointer in {mode} person")
+        elif item.tag == "_STATUS" and item.value not in {"CONFIRMED", "UNVERIFIED", "HYPOTHESIS", "UNCERTAIN", "DISPUTED"}:
+            raise ValueError(f"{key}: invalid status in {mode} person")
+        elif item.tag == "SEX" and item.value not in {"M", "F", "U", "X"}:
+            raise ValueError(f"{key}: invalid sex in {mode} person")
+    return mode
+
+
+def display_name(value):
+    return " ".join(value.replace("/", " ").split())
+
 def build_data(roots, public=False):
     people = {}
     families = {}
@@ -102,12 +173,8 @@ def build_data(roots, public=False):
     for ref, node in people.items():
         key = aliases[ref]
         born, died = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT"))
-        if public:
-            approvals = node.all("_PUBLIC")
-            if len(approvals) != 1 or approvals[0].value != "Y":
-                raise ValueError(f"{key}: public rendering requires exactly one individual _PUBLIC Y marker")
-            if node.all("RESN"):
-                raise ValueError(f"{key}: restricted individual cannot be rendered publicly")
+        mode = public_mode(node, key) if public else node.get("_PUBLIC_MODE") or "DATED"
+        if public and mode == "DATED":
             for tag in ("BIRT", "DEAT"):
                 if len(node.all(tag)) > 1 or len(node.first(tag).all("DATE")) > 1:
                     raise ValueError(f"{key}: ambiguous public event date")
@@ -124,10 +191,17 @@ def build_data(roots, public=False):
                 )
             if not eligible:
                 raise ValueError(f"{key}: public rendering requires a historical birth/death date")
-        names = [" ".join(n.value.replace("/", " ").split()) for n in node.all("NAME") if n.value.strip()]
+        names = [display_name(n.value) for n in node.all("NAME") if n.value.strip()]
+        romanized = list(dict.fromkeys(
+            display_name(variant.value)
+            for record in node.all("NAME") for variant in record.all("ROMN")
+            if variant.value.strip()
+        ))
         tree["people"][key] = {
             "name": names[0] if names else "Имя неизвестно",
             "aliases": names[1:],
+            "romanized": romanized,
+            "masked": mode == "MASKED",
             "birth": born,
             "death": died,
             "status": field_status(node),
@@ -183,10 +257,28 @@ def render(input_path, output_path, public=False, demo=False):
         str.maketrans({"<": "\\u003c", ">": "\\u003e", "&": "\\u0026", "\u2028": "\\u2028", "\u2029": "\\u2029"})
     )
     template = TEMPLATE.read_text(encoding="utf-8")
-    if template.count("__GEDCOM_DATA__") != 1:
+    placeholders = ("__GEDCOM_DATA__", "__PUBLIC_NAME_INDEX__", "__ROBOTS__")
+    if any(template.count(placeholder) != 1 for placeholder in placeholders):
         raise ValueError("invalid template placeholder")
+    index = ""
+    if public and not demo:
+        items = []
+        for key, person in sorted(tree["people"].items(), key=lambda item: item[1]["name"].casefold()):
+            if person["masked"]:
+                continue
+            names = escape(person["name"], quote=True)
+            variants = " · ".join(person["romanized"])
+            if variants:
+                names += f' <span class="muted" lang="en">({escape(variants, quote=True)})</span>'
+            items.append(f'<li><a href="#{key}">{names}</a></li>')
+        if items:
+            index = '<nav class="directory" id="name-index" aria-label="Именной указатель"><h2>Именной указатель / Name index</h2><ul>' + "".join(items) + "</ul></nav>"
+    # Replace placeholders in one pass so values supplied by the GEDCOM
+    # cannot themselves be interpreted as template markers.
+    values = dict(zip(placeholders, (encoded, index, "index,follow" if index else "noindex,nofollow")))
+    rendered = re.sub("|".join(map(re.escape, placeholders)), lambda match: values[match[0]], template)
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(template.replace("__GEDCOM_DATA__", encoded), encoding="utf-8")
+    output_path.write_text(rendered, encoding="utf-8")
     return len(tree["people"]), len(tree["families"])
 
 

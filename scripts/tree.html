@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
+<meta name="robots" content="__ROBOTS__">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <title>Семейное древо</title>
 <style>
@@ -32,6 +33,9 @@ button:hover{background:#edf4e9}button[aria-current=true]{border-color:var(--acc
 .family.hypothesis{border-left:3px dashed #bb6b37}.family.confirmed{border-left-color:var(--accent)}
 h3{margin:1rem 0 .25rem;font-size:1.06rem}
 .legend{border-top:1px solid var(--line);margin-top:1.25rem;padding-top:.7rem}.legend small{margin-right:.15rem}
+.directory{max-width:1200px;margin:0 auto 2rem;padding:1rem clamp(.75rem,2.4vw,1.3rem)}
+.directory ul{columns:3 15rem;padding-left:1.35rem}.directory li{break-inside:avoid;padding:.15rem 0;overflow-wrap:anywhere}
+.directory a{color:var(--accent)}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:700px){main{grid-template-columns:1fr}#results{max-height:10rem}.person-name{line-height:1.13}}
 </style>
@@ -59,6 +63,7 @@ h3{margin:1rem 0 .25rem;font-size:1.06rem}
 <span class="badge">Не проверено</span></div>
 </section>
 </main>
+__PUBLIC_NAME_INDEX__
 <script type="application/json" id="tree-data">__GEDCOM_DATA__</script>
 <script>
 "use strict";
@@ -120,7 +125,7 @@ function listResults() {
   const branch = el("branch").value;
   const visible = ids.filter(id => {
     const person = people[id];
-    const hay = normalize([person.name,...person.aliases,person.birth.date,person.death.date].join(" "));
+    const hay = normalize([person.name,...person.aliases,...person.romanized,person.birth.date,person.death.date].join(" "));
     return (!branch || String(groupByPerson.get(id)) === branch) && tokens.every(term => hay.includes(term));
   });
   const result = el("results");
@@ -143,8 +148,10 @@ function profile() {
   const p = people[selected], section = create("div",undefined,"person");
   section.append(create("p","Карточка человека","eyebrow"));
   const heading = create("h2",p.name,"person-name"); heading.tabIndex = -1;
-  section.append(heading,badge(p.status));
+  section.append(heading);
+  if (!p.masked) section.append(badge(p.status));
   if (p.aliases.length) section.append(create("p","Другие имена: " + p.aliases.join(", "),"muted"));
+  if (p.romanized.length) section.append(create("p","Латиницей: " + p.romanized.join(", "),"muted"));
   for (const [label,event] of [["Рождение",p.birth],["Смерть",p.death]]) {
     if (event.date || event.place) section.append(create("p",label + ": " + [event.date,event.place].filter(Boolean).join(" · ")));
   }
@@ -181,6 +188,14 @@ function selectPerson(id,updateHash) {
 for (const type of ["hashchange","popstate"]) window.addEventListener(type,()=>selectPerson(hashId(),false));
 el("query").addEventListener("input",listResults);
 el("branch").addEventListener("change",listResults);
+const directory = el("name-index");
+if (directory) directory.addEventListener("click", event => {
+  const link = event.target.closest("a");
+  if (link && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    event.preventDefault();
+    selectPerson(link.getAttribute("href").slice(1), true);
+  }
+});
 for (const key of ["parents","children"]) el(key).addEventListener("click",()=>{view=key;profile();});
 if (!Object.hasOwn(people,hashId())) history.replaceState(null,"","#" + selected);
 profile(); listResults();
