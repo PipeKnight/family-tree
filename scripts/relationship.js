@@ -5,21 +5,30 @@ const FamilyRelationships = (() => {
   const inverse = {up:"down",down:"up",mate:"mate",sib:"sib"};
   function graph(people, families) {
     const adj = new Map(Object.keys(people).map(id => [id, new Map()]));
-    function add(a,b,kind,status){
+    function add(a,b,kind,status,household=""){
       if(a===b || !adj.has(a) || !adj.has(b)) return;
-      const key=b+":"+kind, prev=adj.get(a).get(key);
+      const key=b+":"+kind+(household?":"+household:""), prev=adj.get(a).get(key);
       // Do not let a second, less certain family downgrade a supported edge.
       if(!prev || (status==="confirmed" && prev.status!=="confirmed"))
-        adj.get(a).set(key,{from:a,to:b,kind,status});
+        adj.get(a).set(key,{from:a,to:b,kind,status,household});
     }
-    function pair(a,b,k,s){add(a,b,k,s);add(b,a,inverse[k],s);}
-    for(const f of Object.values(families)){
+    function pair(a,b,k,s,h){add(a,b,k,s,h);add(b,a,inverse[k],s,h);}
+    for(const [household,f] of Object.entries(families)){
       const ps=[...new Set(f.partners)], cs=[...new Set(f.children)];
       for(const p of ps) for(const c of cs) pair(c,p,"up",f.status);
       if(f.marriageRecorded===true && ps.length===2) pair(ps[0],ps[1],"mate",f.status);
-      if(!ps.length) for(let i=0;i<cs.length;i++) for(const c of cs.slice(i+1)) pair(cs[i],c,"sib",f.status);
+      if(!ps.length) for(let i=0;i<cs.length;i++) for(const c of cs.slice(i+1)) pair(cs[i],c,"sib",f.status,household);
     }
-    return new Map([...adj].map(([id,es])=>[id,[...es.values()].sort((a,b)=>a.to.localeCompare(b.to,"en",{numeric:true}) || a.kind.localeCompare(b.kind))]));
+    function redundantSibling(e){
+      if(e.kind!=="sib" || e.status==="confirmed")return false;
+      // This shortcut says only that the two people are siblings. A shared
+      // confirmed parent already supports that very same step. Drop it
+      // before searching, so it cannot hide a genuinely different route.
+      return [...adj.get(e.from).values()].some(link=>link.kind==="up" && link.status==="confirmed" &&
+        adj.get(e.to).get(link.to+":up")?.status==="confirmed");
+    }
+    return new Map([...adj].map(([id,es])=>[id,[...es.values()].filter(e=>!redundantSibling(e))
+      .sort((a,b)=>a.to.localeCompare(b.to,"en",{numeric:true}) || a.kind.localeCompare(b.kind))]));
   }
   function reverse(path){return path.slice().reverse().map(e=>({...e,from:e.to,to:e.from,kind:inverse[e.kind]}));}
   const choice=(sex,m,f,n)=>sex==="M"?m:sex==="F"?f:n;
@@ -88,19 +97,26 @@ const FamilyRelationships = (() => {
   // BFS over (person, descent phase) for simple common-ancestor paths, and
   // separately over (person) for household/marriage paths. Collect tied
   // shortest paths, using bounded backtracking rather than all simple paths.
-  function shortest(adj,a,b,blood,confirmed){
-    const state=(id,phase)=>id+"|"+phase, start=state(a,0), queue=[[a,0]];
+  function shortest(adj,a,b,blood,evidence){
+    const needsTentative=evidence==="tentative";
+    const state=(id,phase,tentative,household)=>JSON.stringify([id,phase,needsTentative&&tentative,household]);
+    const start=state(a,0,false,""), queue=[[a,0,false,""]];
     const dist=new Map([[start,0]]), prior=new Map(), ends=[];
     let best=Infinity, capped=false;
     for(let i=0;i<queue.length;i++){
-      const [id,phase]=queue[i], here=state(id,phase), depth=dist.get(here);
+      const [id,phase,tentative,household]=queue[i], here=state(id,phase,tentative,household), depth=dist.get(here);
       if(depth>=best)continue;
       for(const e of adj.get(id)){
-        if((confirmed && e.status!=="confirmed") || e.to===a)continue;
+        if((evidence==="confirmed" && e.status!=="confirmed") || e.to===a)continue;
         if(blood && (e.kind==="mate" || e.kind==="sib" || (phase===1 && e.kind==="up")))continue;
-        const ph=Number(blood && (phase===1 || e.kind==="down")), next=state(e.to,ph);
+        // A parentless household is one sibling step between any two members,
+        // not an alternate lineage through each of their shared siblings.
+        if(e.household && e.household===household)continue;
+        const uncertain=tentative || e.status!=="confirmed";
+        if(needsTentative && e.to===b && !uncertain)continue;
+        const ph=Number(blood && (phase===1 || e.kind==="down")), next=state(e.to,ph,uncertain,e.household);
         if(!dist.has(next)){
-          dist.set(next,depth+1);prior.set(next,[]);queue.push([e.to,ph]);
+          dist.set(next,depth+1);prior.set(next,[]);queue.push([e.to,ph,uncertain,e.household]);
           if(e.to===b){best=depth+1;ends.push(next);}
         }
         if(dist.get(next)===depth+1)prior.get(next).push([here,e]);
@@ -123,8 +139,11 @@ const FamilyRelationships = (() => {
     if(!adj.has(a)||!adj.has(b))return {groups:[],capped:false};
     if(a===b)return {groups:[{paths:[[]],confirmed:true}],capped:false};
     const groups=new Map(), seen=new Set();let capped=false;
-    for(const certain of [true,false])for(const blood of [true,false]){
-      const r=shortest(adj,a,b,blood,certain);capped ||= r.capped;
+    const searches=[["confirmed",true],["confirmed",false],["any",true],["any",false]];
+    // A longer, genuinely different possible line of ancestry still matters
+    // even if the ordinary shortest path was already confirmed.
+    for(const [evidence,blood] of [...searches,["tentative",true]]){
+      const r=shortest(adj,a,b,blood,evidence);capped ||= r.capped;
       for(const p of r.paths){
         const s=p.map(e=>e.kind+":"+e.to+":"+e.status).join("|");
         if(seen.has(s))continue;
@@ -191,7 +210,9 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
     return {wrap,set(id){inp.value=id?people[id].name:"";close();}};
   }
   pickers.push(makePicker(0,"Первый человек"),makePicker(1,"Второй человек"));
-  const swap=el("button","⇄ Поменять местами","rel-swap");swap.type="button";
+  const swap=el("button",null,"rel-swap");swap.type="button";
+  const swapIcon=el("span","⇄");swapIcon.setAttribute("aria-hidden","true");swap.append(swapIcon);
+  swap.setAttribute("aria-label","Поменять людей местами");swap.title="Поменять людей местами";
   swap.onclick=()=>{set(pair[1],pair[0]);onChange(...pair);};
   pickerRow.append(pickers[0].wrap,swap,pickers[1].wrap);
   function personLink(id){const a=el("a",people[id].name);a.href=personURL(id);return a;}
@@ -210,6 +231,9 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
     if(!groups.length){result.append(el("h3","Связь в этом древе не найдена"),el("p","Это не исключает родства: в записях может не хватать связей.","muted"));return;}
     if(a===b){result.append(el("h3","Выбран один и тот же человек"),personLink(a));return;}
     const direction=(from,to)=>people[to].name+" → "+people[from].name;
+    const confirmed=groups.filter(g=>g.confirmed), possible=groups.filter(g=>!g.confirmed);
+    const alternatives=confirmed.length&&possible.length?el("details",null,"rel-alternatives"):null;
+    if(alternatives)alternatives.append(el("summary","Другие возможные связи ("+possible.length+")"));
     groups.forEach((g,idx)=>{
       const section=el("section",null,"rel-result"),p=g.paths[0];
       section.append(el("span",g.confirmed?"Подтверждённая цепочка":"Возможная связь: есть неподтверждённые звенья","badge "+(g.confirmed?"confirmed":"hypothesis")),
@@ -221,8 +245,9 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
         const more=el("details");more.append(el("summary","Равнозначные цепочки через других общих предков: "+(g.paths.length-1)));
         for(const extra of g.paths.slice(1))more.append(chain(a,extra));section.append(more);
       }
-      result.append(section);
+      (!g.confirmed&&alternatives?alternatives:result).append(section);
     });
+    if(alternatives)result.append(alternatives);
     if(capped)result.append(el("p","При большом числе равнозначных путей показана только часть.","muted"));
   }
   function set(a,b){[a,b].forEach((id,i)=>{pair[i]=Object.hasOwn(people,id)?id:"";pickers[i].set(pair[i]);});display();}
