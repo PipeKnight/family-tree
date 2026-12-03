@@ -214,6 +214,8 @@ class RendererTests(unittest.TestCase):
     def test_owner_is_public_home_and_only_explicitly_vetted_fields_are_allowed(self):
         fixture = self.owner_fixture()
         tree = self.build(fixture)
+        self.assertEqual(tree["home"], "p0")
+        self.assertEqual(tree["legacyAnchors"], {"p54": "p0"})
         owner = tree["people"][tree["home"]]
         self.assertEqual(owner["name"], "Лев Вымышленный")
         self.assertEqual(owner["birth"], {"date": "7 JUL 1999", "place": "Москва"})
@@ -435,6 +437,7 @@ for(const [raw,expected] of [
 const fs=require("node:fs"), vm=require("node:vm"), assert=require("node:assert/strict");
 const html=fs.readFileSync(process.argv[1],"utf-8");
 const scripts=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)];
+const data=JSON.parse(scripts[0][1]), route=process.argv[2]||"/family-tree/";
 for (const cw of [390,1280]){
   const byid=new Map(), listeners={};
   class N {
@@ -447,14 +450,41 @@ for (const cw of [390,1280]){
     focus(){}scrollTo(x,y){this.scrollLeft=x;this.scrollTop=y}
   }
   for(const m of html.matchAll(/\bid="([^"]+)"/g))byid.set(m[1],new N("x"));
-  const get=id=>byid.get(id), click=id=>get(id).emit("click");
+  const get=id=>byid.get(id), click=id=>get(id).emit("click",{preventDefault(){}});
   get("tree-data").textContent=scripts[0][1];get("stage").clientWidth=cw;get("stage").clientHeight=510;
-  const location={hash:""}, history={pushState(a,b,v){location.hash=v},replaceState(a,b,v){location.hash=v}};
+  const location=new URL(route,"https://demo.invalid");
+  const change=v=>{location.href=new URL(v,location)};
+  const history={pushState(a,b,v){change(v)},replaceState(a,b,v){change(v)}};
   const document={getElementById:get,createElement:n=>new N(n),createElementNS:(ns,n)=>new N(n),createDocumentFragment:()=>new N("frag")};
   const window={addEventListener(k,f){listeners[k]=f}};
-  vm.runInNewContext(scripts[1][1],{document,window,history,location,console});
-  const data=JSON.parse(scripts[0][1]);
+  vm.runInNewContext(scripts[1][1],{document,window,history,location,console,URLSearchParams});
   const home=data.home??Object.keys(data.people).find(i=>data.people[i].masked&&data.people[i].asChild.length&&!data.people[i].asParent.length);
+  const profile=get("profile"), active=()=>profile.children.map(c=>c.dataset.person);
+  if(data.page==="list"){
+    const original=new URL(route,"https://demo.invalid");
+    const q=original.searchParams.get("q");
+    const legacy=original.hash==="#p54";
+    assert(get("tree-panel").hidden&&!get("finder").hidden);
+    assert.equal(get("results").children.length,0);
+    assert.equal(get("tree-mode").getAttribute("href"),"../tree/#p0");
+    if(q){
+      assert.equal(get("query").value,q);
+      assert(active().length>0&&!active().includes(home));
+      assert(profile.children.every(c=>c.tagName==="article"&&c.querySelector("h2")&&c.children.some(k=>k.className==="kin-list")));
+      assert(profile.children.every(c=>c.querySelector("h2").textContent.toLowerCase().includes(q.toLowerCase())));
+      assert(get("name-index").hidden);
+      get("query").value="zz-no-results-zz";get("query").emit("input");
+      assert.deepEqual(active(),[]);assert(get("list-panel").hidden);assert(get("name-index").hidden);
+      assert.equal(location.searchParams.get("q"),"zz-no-results-zz");
+    }else if(legacy){
+      assert.equal(location.hash,"#p0");assert.deepEqual(active(),[home]);
+    }else{
+      assert.deepEqual(active(),[]);assert(get("list-panel").hidden);assert(!get("name-index").hidden);
+    }
+    get("query").value="";get("query").emit("input");
+    assert.deepEqual(active(),[]);assert(!get("name-index").hidden);assert(!location.search);
+    continue;
+  }
   const relatives=id=>data.people[id].asChild.flatMap(f=>data.families[f].partners);
   const [mum,dad]=relatives(home), grandparents=relatives(dad);
   const grandmother=grandparents.find(id=>data.people[id].sex==="F");
@@ -468,6 +498,12 @@ for (const cw of [390,1280]){
   assert.equal(cards.length,Object.keys(data.people).length);assert.equal(location.hash,"#"+home);
   assert(get("list-panel").hidden&&!get("tree-panel").hidden&&get("graph-details").hidden);
   assert(byPerson(grandmother));
+  if(data.page!=="standalone"){
+    const path=(data.page==="landing"?"":"../");
+    assert.equal(get("tree-mode").getAttribute("href"),path+"tree/#p0");
+    assert.equal(get("list-mode").getAttribute("href"),path+"list/");
+    continue;
+  }
   if(data.home){
     const owner=data.people[data.home];
     assert(!owner.masked);
@@ -489,10 +525,10 @@ for (const cw of [390,1280]){
     assert.equal(get("detail-content").querySelector("h3").textContent,data.people[sibling].name);
     assert(!get("detail-content").children.some(n=>/^(Рождение|Смерть):/.test(n.textContent||"")));
     byPerson(home).emit("click");
-    click("list-mode");
-    assert(get("profile").children[0].children.some(n=>n.textContent==="Рождение: 7 июля 1999 · Москва"));
+    click("show-profile");
+    assert(profile.children[0].children[0].children.some(n=>n.textContent==="Рождение: 7 июля 1999 · Москва"));
     get("query").value="июля 1999";get("query").emit("input");
-    assert(get("results").children.some(li=>li.children[0].children[0].textContent===owner.name));
+    assert(profile.children.some(c=>c.querySelector("h2").textContent===owner.name));
     get("query").value="";get("query").emit("input");
     click("tree-mode");click("home");
   }
@@ -504,7 +540,7 @@ for (const cw of [390,1280]){
     const secs=host.children.find(n=>n.className==="kin-list").children;
     assert.deepEqual(secs.map(n=>n.dataset.kin).sort(),["children","parents","partners","siblings"]);
     const sec=secs.find(n=>n.dataset.kin===key), ul=sec.querySelector("ul");
-    return ul?.children.map(n=>n.querySelector("a")).find(n=>n.getAttribute("href")==="#"+id);
+    return ul?.children.map(n=>n.querySelector("a")).find(n=>n.getAttribute("href").endsWith("#"+id));
   }
   const go=a=>{assert(a);a.emit("click",{preventDefault(){}});};
   const h3=()=>get("detail-content").querySelector("h3").textContent;
@@ -516,7 +552,7 @@ for (const cw of [390,1280]){
   const otherGp=grandparents.find(g=>g!==grandmother);
   go(findKin(get("detail-content"),"partners",otherGp));
   assert.equal(h3(),data.people[otherGp].name);fixed();
-  click("list-mode");go(findKin(get("families"),"children",dad));
+  click("show-profile");go(findKin(profile.children[0],"children",dad));
   assert.equal(get("profile").querySelector("h2").textContent,data.people[dad].name);
   assert(!get("list-panel").hidden&&get("tree-panel").hidden);click("tree-mode");
   assert.equal(h3(),data.people[dad].name);assert.equal(get("scale").textContent,scale);fixed();
@@ -533,7 +569,7 @@ for (const cw of [390,1280]){
   assert.equal(location.hash,"#"+island);assert.equal(get("scale").textContent,scale);fixed();
   click("fit");assert.notEqual(scale,get("scale").textContent);fixed();
   click("home");assert.equal(location.hash,"#"+home);assert(get("graph-details").hidden);fixed();
-  click("list-mode");assert(!get("list-panel").hidden&&get("tree-panel").hidden);
+  click("list-mode");assert(get("list-panel").hidden&&get("tree-panel").hidden);assert.deepEqual(active(),[]);
   click("tree-mode");assert(get("list-panel").hidden&&!get("tree-panel").hidden);fixed();
 }
 """
@@ -541,6 +577,16 @@ for (const cw of [390,1280]){
             out = Path(tmp, "index.html")
             renderer.render(ROOT / "data/public.ged", out, public=True)
             subprocess.run(["node", "-e", js, str(out)], check=True)
+            renderer.render(ROOT / "data/public.ged", out, public=True, site=True)
+            for path, route in (
+                (out, "/family-tree/#p54"),
+                (out.parent / "tree/index.html", "/family-tree/tree/#p0"),
+                (out.parent / "list/index.html", "/family-tree/list/"),
+                (out.parent / "list/index.html", "/family-tree/list/?q=Антон"),
+                (out.parent / "list/index.html", "/family-tree/list/#p54"),
+            ):
+                with self.subTest(path=path, route=route):
+                    subprocess.run(["node", "-e", js, str(path), route], check=True)
 
 
 if __name__ == "__main__":

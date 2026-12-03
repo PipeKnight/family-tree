@@ -46,7 +46,8 @@ header{padding:1.15rem max(1.25rem,calc((100vw - 1200px)/2));background:#fff;bor
 h1{font-size:clamp(2rem,4vw,3rem);margin:.2rem 0}.eyebrow{letter-spacing:.1em}header p:last-child{font-size:.92rem;color:var(--muted)}
 main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
 .toolbar{justify-content:space-between;margin-bottom:.75rem}.toolset{gap:.15rem;background:#e6eaec;border-radius:.68rem;padding:.2rem}
-.toolset button{border:0;background:transparent}.toolset [aria-pressed=true]{background:#fff;box-shadow:0 1px 5px #182c3f20;color:#104b48;font-weight:720}
+.toolset a{display:flex;align-items:center;border:0;border-radius:.5rem;color:inherit;text-decoration:none;padding:.48rem .7rem;min-height:44px}
+.toolset [aria-current=page]{background:#fff;box-shadow:0 1px 5px #182c3f20;color:#104b48;font-weight:720}
 #finder{margin-bottom:.8rem}#finder .fields{display:grid;grid-template-columns:2fr 1fr;gap:.65rem}
 #finder #results{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));max-height:14rem}
 .panel{padding:clamp(.8rem,2vw,1.35rem)}#tree-panel{padding:0;overflow:hidden}
@@ -91,6 +92,10 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .kin-link small{display:block;color:var(--muted);font-size:.73rem;margin-top:.18rem}
 .kin-link .kin-hypothesis{color:var(--hyp)}.kin-link .kin-confirmed{color:var(--accent)}
 #detail-content .kin-list{grid-template-columns:1fr;margin-top:.85rem;padding-top:.7rem;border-top:1px solid var(--line);gap:.65rem}
+.profile-stack{display:grid;gap:1.55rem}
+.full-profile{min-width:0;border:1px solid var(--line);border-radius:.85rem;padding:clamp(.8rem,2.4vw,1.3rem)}
+.profile-tree-link{display:inline-block;color:var(--accent);margin-top:.65rem;text-underline-offset:.18em}
+.profile-list-title{margin:0 0 .85rem;font-size:1.1rem}
 .node[aria-current=true]{box-shadow:none;border:0}
 .tip{stroke:#8799a6;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.tip.confirmed{stroke:#448074}.tip.hypothesis{stroke:#9b724e}
 #scale{font-size:.81rem;min-width:2.6rem;text-align:center;color:#4f6269;font-variant-numeric:tabular-nums}
@@ -106,8 +111,8 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 <header><p class="eyebrow">Генеалогия</p><h1>Семейное древо</h1><p id="subtitle"></p></header>
 <main>
 <div class="toolbar"><div class="toolset" role="group" aria-label="Вид древа">
-<button type="button" id="tree-mode" aria-controls="tree-panel" aria-pressed="true">Древо</button>
-<button type="button" id="list-mode" aria-controls="list-panel" aria-pressed="false">Список и карточки</button>
+<a href="?view=tree" id="tree-mode" aria-current="page">Древо</a>
+<a href="?view=list" id="list-mode">Список и карточки</a>
 </div><button type="button" id="search-toggle" aria-expanded="false" aria-controls="finder">Поиск по древу</button></div>
 <aside id="finder" aria-label="Поиск по древу" hidden>
 <div class="fields"><div><label for="query">Найти человека</label>
@@ -128,8 +133,8 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 <div class="graph-foot"><div class="line-key" aria-label="Обозначения связей"><span class="sample"></span>Подтверждена <span class="sample hyp"></span>? Гипотеза <span class="sample unv"></span>Не проверена</div>
 <p>Выберите человека, чтобы открыть карточку. Перетаскивание и масштаб не меняют схему.</p></div></section>
 <section class="panel" id="list-panel" aria-label="Карточка и связи" hidden>
-<div id="profile"></div>
-<div id="families"></div>
+<h2 class="profile-list-title" id="profiles-title">Карточки людей</h2>
+<div id="profile" class="profile-stack" aria-labelledby="profiles-title"></div>
 <div class="legend"><small class="muted">Статус записи или связи:</small>
 <span class="badge confirmed">Подтверждено</span>
 <span class="badge hypothesis">? Гипотеза</span>
@@ -216,7 +221,22 @@ for (const id of ids) {
 el("subtitle").textContent = model.mode === "demo"
   ? "Демонстрация на вымышленных данных. Выберите человека, чтобы перейти по связям."
   : "Выберите человека, чтобы перейти по связям. Знак «?» отмечает гипотезу.";
-const hashId = () => location.hash.slice(1);
+const rawHashId = () => location.hash.slice(1);
+const hashId = () => {
+  const raw = rawHashId(), legacy = model.legacyAnchors || {};
+  return Object.hasOwn(legacy,raw) ? legacy[raw] : raw;
+};
+const openNormally = e => !(e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button>0);
+const site = model.page && model.page !== "standalone";
+const params = () => new URLSearchParams(location.search || "");
+function viewURL(view,id="",query="",branch=""){
+  const prefix = site ? (model.page === "landing" ? "" : "../") + view + "/" : "";
+  const args = new URLSearchParams();
+  if (!site) args.set("view",view);
+  if (query.trim()) args.set("q",query.trim());
+  if (branch) args.set("branch",branch);
+  return prefix + (args.size ? "?" + args : "") + (id ? "#" + id : "");
+}
 const leaves = ids.filter(id=>people[id].masked && people[id].asChild.length && !people[id].asParent.length);
 const broadest = groups.reduce((a,b)=>a.length>=b.length?a:b);
 const homePerson = Object.hasOwn(people,model.home) ? model.home : leaves.length === 1 ? leaves[0] : broadest.reduce((a,b)=>Number(people[b].asChild.length>0)+Number(people[b].asParent.length>0)>Number(people[a].asChild.length>0)+Number(people[a].asParent.length>0)?b:a);
@@ -246,6 +266,18 @@ function listResults() {
   });
   const result = el("results");
   result.replaceChildren();
+  if(mode==="list"){
+    const filtered = tokens.length > 0 || Boolean(branch);
+    const target = hashId();
+    const displayed = filtered ? visible : Object.hasOwn(people,target) ? [target] : [];
+    el("profile").replaceChildren(...displayed.map(fullProfile));
+    el("profiles-title").textContent=filtered?"Результаты поиска":"Карточка человека";
+    el("list-panel").hidden=!displayed.length;
+    const directory=el("name-index");
+    if(directory)directory.hidden=filtered;
+    el("count").textContent=filtered?(visible.length?"Найдено: "+visible.length:"Совпадений нет"):"";
+    return;
+  }
   for (const id of visible) {
     const li = create("li");
     const button = personButton(id);
@@ -302,12 +334,12 @@ function kinList(id){
     const list=create("ul");section.append(list);
     for(const rel of [...kin[key].values()].sort((a,b)=>compare(name(a.id),name(b.id)))){
       const item=create("li"), link=create("a",undefined,"kin-link");
-      link.setAttribute("href","#"+rel.id);
+      link.setAttribute("href",mode==="list"?viewURL("list",rel.id):"#"+rel.id);
       link.append(create("strong",name(rel.id)));
       const status=[...rel.statuses].map(s=>statusText[s]).join(" / ");
       link.append(create("small",[...rel.qualifiers,status].join(" · "),"kin-"+(rel.statuses.size===1?[...rel.statuses][0]:"mixed")));
       link.addEventListener("click",ev=>{
-        if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey||ev.button>0)return;
+        if(!openNormally(ev))return;
         ev.preventDefault();selectPerson(rel.id,true);
         if(mode==="tree")detailContent.querySelector("h3").focus({preventScroll:true});
       });
@@ -316,8 +348,10 @@ function kinList(id){
   }
   return host;
 }
-function profile() {
-  const p = people[selected], section = create("div",undefined,"person");
+function fullProfile(id) {
+  const p = people[id], card = create("article",undefined,"full-profile");
+  const section=create("div",undefined,"person");
+  card.dataset.person=id;
   section.append(create("p","Карточка человека","eyebrow"));
   const heading = create("h2",p.name,"person-name"); heading.tabIndex = -1;
   section.append(heading);
@@ -327,9 +361,15 @@ function profile() {
   for (const [label,event] of [["Рождение",p.birth],["Смерть",p.death]]) {
     if (event.date || event.place) section.append(create("p",label + ": " + eventDetails(event)));
   }
-  el("profile").replaceChildren(section);
-  el("families").replaceChildren(kinList(selected));
-  return heading;
+  const onTree=create("a","Показать на древе","profile-tree-link");
+  onTree.setAttribute("href",viewURL("tree",id));
+  if(!site)onTree.addEventListener("click",ev=>{
+    if(!openNormally(ev))return;
+    ev.preventDefault();history.pushState(null,"",viewURL("tree",id));applyRoute();
+  });
+  section.append(onTree);
+  card.append(section,kinList(id));
+  return card;
 }
 // Lay out the entire GEDCOM once. Selecting a person later only changes the
 // camera and their highlight. A disconnected record gets its own board area.
@@ -599,7 +639,9 @@ function finder(open){
 }
 function setMode(m){
   mode=m;el("tree-panel").hidden=m!=="tree";el("list-panel").hidden=m!=="list";
-  el("tree-mode").setAttribute("aria-pressed",String(m==="tree"));el("list-mode").setAttribute("aria-pressed",String(m==="list"));
+  el("search-toggle").hidden=m==="list";
+  el("tree-mode").removeAttribute("aria-current");el("list-mode").removeAttribute("aria-current");
+  el(m+"-mode").setAttribute("aria-current","page");
   finder(m==="list");
   if(m==="tree"){
     if(!primed){
@@ -608,13 +650,29 @@ function setMode(m){
       el("scale").textContent=Math.round(100*zoom)+"%";
     }
     boardSelection();sizeWorld();focusCamera(selected,!showDetail);
-  } else profile();
+    const directory=el("name-index");
+    if(directory)directory.hidden=false;
+  }
+  listResults();
 }
-el("tree-mode").onclick=()=>{if(mode!=="tree")setMode("tree");};
-el("list-mode").onclick=()=>{if(mode!=="list")setMode("list");};
+function navLinks(){
+  const treeTarget=mode==="tree" ? selected : (!params().has("q") && !params().has("branch") && Object.hasOwn(people,hashId()) ? hashId() : homePerson);
+  el("tree-mode").setAttribute("href",viewURL("tree",treeTarget));
+  el("list-mode").setAttribute("href",viewURL("list"));
+}
+for(const name of ["tree","list"]){
+  if(!site)el(name+"-mode").onclick=ev=>{
+    if(!openNormally(ev)||mode===name)return;
+    ev.preventDefault();history.pushState(null,"",el(name+"-mode").getAttribute("href"));applyRoute();
+  };
+}
 el("search-toggle").onclick=()=>{const open=el("finder").hidden;finder(open);if(open)el("query").focus();};
 el("close-details").onclick=()=>{showDetail=false;boardSelection();activeCard.focus({preventScroll:true});};
-el("show-profile").onclick=()=>{setMode("list");el("profile").querySelector("h2").focus({preventScroll:true});};
+el("show-profile").onclick=()=>{
+  if(site){location.assign(viewURL("list",selected));return;}
+  history.pushState(null,"",viewURL("list",selected));applyRoute();
+  el("profile").querySelector("h2").focus({preventScroll:true});
+};
 el("home").onclick=()=>{
   selectPerson(homePerson,true,false);focusCamera(homePerson,true);stage.focus({preventScroll:true});
 };
@@ -649,29 +707,53 @@ function selectPerson(id,updateHash,reveal=true) {
   if (!Object.hasOwn(people,id)) return;
   selected=id;
   showDetail=reveal;
-  if (updateHash && hashId() !== id) history.pushState(null,"","#" + id);
-  listResults();
   if (mode === "tree") {
+    if (updateHash && rawHashId() !== id) history.pushState(null,"","#" + id);
+    listResults();navLinks();
     if(updateHash)finder(false);
     boardSelection();focusCamera(selected);
     if(updateHash && reveal)activeCard.focus({preventScroll:true});
   } else {
-    const heading=profile();if(updateHash)heading.focus();
+    if(updateHash){
+      history.pushState(null,"",viewURL("list",id));
+      el("query").value="";el("branch").value="";
+    }
+    listResults();navLinks();
+    if(updateHash)el("profile").querySelector("h2").focus();
   }
 }
-for (const type of ["hashchange","popstate"]) window.addEventListener(type,()=>selectPerson(hashId(),false));
-el("query").addEventListener("input",listResults);
-el("branch").addEventListener("change",listResults);
+function applyRoute(){
+  const p=params(), list=model.page==="list" || (!site&&(p.get("view")==="list" || p.has("q")));
+  const target=hashId();
+  selected=Object.hasOwn(people,target)?target:homePerson;
+  if((target!==rawHashId()&&Object.hasOwn(people,target))||(!list&&!rawHashId())){
+    history.replaceState(null,"",(location.search||"")+"#"+selected);
+  }
+  el("query").value=list?(p.get("q")||""):"";
+  const branch=p.get("branch");
+  el("branch").value=list&&groups.some((_,i)=>String(i)===branch)?branch:"";
+  showDetail=selected!==homePerson;
+  setMode(list?"list":"tree");navLinks();
+}
+function changedFilters(){
+  if(mode==="list"){
+    const query=el("query").value, branch=el("branch").value;
+    history.replaceState(null,"",viewURL("list","",query,branch));
+    navLinks();
+  }
+  listResults();
+}
+for (const type of ["hashchange","popstate"]) window.addEventListener(type,applyRoute);
+el("query").addEventListener("input",changedFilters);
+el("branch").addEventListener("change",changedFilters);
 const directory = el("name-index");
 if (directory) directory.addEventListener("click", event => {
   const link = event.target.closest("a");
-  if (link && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+  if (link && openNormally(event)) {
     event.preventDefault();
     selectPerson(link.getAttribute("href").slice(1), true);
   }
 });
-if (!Object.hasOwn(people,hashId())) history.replaceState(null,"","#" + selected);
-showDetail=Object.hasOwn(people,hashId())&&selected!==homePerson;
-setMode("tree"); listResults();
+applyRoute();
 </script>
 </body></html>

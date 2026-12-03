@@ -93,6 +93,7 @@ GRANDPARENT_BIRTH_CUTOFF = 1950
 # This is individual consent, not a way to make other living records public.
 OWNER_XREF = "@I52@"
 OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
+OWNER_LEGACY_ANCHOR = "p54"
 PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@"}
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 VETTED_DATE = re.compile(r"(?:(?:([0-9]{1,2}) )?(" + "|".join(MONTHS) + r") )?([0-9]{4})")
@@ -250,20 +251,30 @@ def build_data(roots, public=False):
     people = {}
     families = {}
     aliases = {}
+    owner_shown = any(r.tag == "INDI" and r.xref == OWNER_XREF
+                      and r.get("_PUBLIC_MODE") == "OWNER" for r in roots)
     for record in roots:
         if record.tag not in {"INDI", "FAM"}:
             continue
         if not record.xref:
             raise ValueError(f"missing identifier on {record.tag} record")
         # No internal database IDs in the generated snapshot.
-        aliases[record.xref] = (
-            f"p{len(people) + 1}" if record.tag == "INDI" else f"f{len(families) + 1}"
-        )
+        key = f"p{len(people) + 1}" if record.tag == "INDI" else f"f{len(families) + 1}"
+        if owner_shown and record.tag == "INDI":
+            if record.xref == OWNER_XREF:
+                key = "p0"
+            elif key == OWNER_LEGACY_ANCHOR:
+                # The old bookmark stays reserved even if later edits put a
+                # different person at this position in the GEDCOM.
+                key += "-record"
+        aliases[record.xref] = key
         (people if record.tag == "INDI" else families)[record.xref] = record
     if not people:
         raise ValueError("no individual records found")
 
     tree = {"people": {}, "families": {}}
+    if owner_shown:
+        tree["legacyAnchors"] = {OWNER_LEGACY_ANCHOR: "p0"}
     for ref, node in people.items():
         key = aliases[ref]
         born, died = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT"))
@@ -360,12 +371,10 @@ def build_data(roots, public=False):
     return tree
 
 
-def render(input_path, output_path, public=False, demo=False):
-    tree = build_data(parse(input_path.read_text(encoding="utf-8-sig")), public=public)
-    tree["mode"] = "demo" if demo else "public" if public else "local"
+def render_page(tree, output_path, page):
     # JSON goes in a non-executable script block. Escape raw-text terminators,
     # including a literal closing script tag, before embedding it.
-    encoded = json.dumps(tree, ensure_ascii=False, separators=(",", ":")).translate(
+    encoded = json.dumps({**tree, "page": page}, ensure_ascii=False, separators=(",", ":")).translate(
         str.maketrans({"<": "\\u003c", ">": "\\u003e", "&": "\\u0026", "\u2028": "\\u2028", "\u2029": "\\u2029"})
     )
     template = TEMPLATE.read_text(encoding="utf-8")
@@ -373,7 +382,7 @@ def render(input_path, output_path, public=False, demo=False):
     if any(template.count(placeholder) != 1 for placeholder in placeholders):
         raise ValueError("invalid template placeholder")
     index = ""
-    if public and not demo:
+    if tree["mode"] == "public":
         items = []
         for key, person in sorted(tree["people"].items(), key=lambda item: item[1]["name"].casefold()):
             if person["masked"]:
@@ -391,6 +400,21 @@ def render(input_path, output_path, public=False, demo=False):
     rendered = re.sub("|".join(map(re.escape, placeholders)), lambda match: values[match[0]], template)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(rendered, encoding="utf-8")
+
+
+def render(input_path, output_path, public=False, demo=False, site=False):
+    tree = build_data(parse(input_path.read_text(encoding="utf-8-sig")), public=public)
+    tree["mode"] = "demo" if demo else "public" if public else "local"
+    if site:
+        if output_path.name != "index.html":
+            raise ValueError("--site requires an index.html output")
+        for path, page in ((output_path, "landing"), (output_path.parent / "tree/index.html", "tree"),
+                           (output_path.parent / "list/index.html", "list")):
+            if path.resolve() == input_path.resolve():
+                raise ValueError("input and output must be different files")
+            render_page(tree, path, page)
+    else:
+        render_page(tree, output_path, "standalone")
     return len(tree["people"]), len(tree["families"])
 
 
@@ -400,11 +424,12 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--public", action="store_true", help="enforce historical, manually approved individuals")
     parser.add_argument("--demo", action="store_true", help="label the synthetic demonstration; also applies public checks")
+    parser.add_argument("--site", action="store_true", help="also create tree/index.html and list/index.html")
     args = parser.parse_args()
     if args.input.resolve() == args.output.resolve():
         parser.error("input and output must be different files")
     try:
-        people, families = render(args.input, args.output, public=args.public or args.demo, demo=args.demo)
+        people, families = render(args.input, args.output, public=args.public or args.demo, demo=args.demo, site=args.site)
     except (OSError, ValueError) as error:
         print(f"Render failed: {error}", file=sys.stderr)
         return 1
