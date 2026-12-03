@@ -57,7 +57,7 @@ for(const e of d.edges){
 for(const [fid,f] of Object.entries(families)){
   if(!f.partners.length)continue;
   const matching=d.edges.filter(e=>e.fid===fid||(!f.distinctParentage&&f.status==="confirmed"&&
-    f.partners.length===2&&!families[e.fid].distinctParentage&&families[e.fid].status===f.status&&
+    f.partners.length===2&&families[e.fid]&&!families[e.fid].distinctParentage&&families[e.fid].status===f.status&&
     families[e.fid].partners.length===2&&f.partners.every(p=>families[e.fid].partners.includes(p))));
   assert.equal(matching.length,1,"each confirmed parent pair must use one wire group");
   for(const c of f.children)assert(matching[0].arrows.some(a=>a.child===c)||

@@ -114,6 +114,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Максим Данилов Лаптев | Maksim Danilov Laptev | Лаптев Максим Данилов |
 | Максим Иванов Меринов | Maksim Ivanov Merinov | Меринов Максим Иванов |
 | Максим Федотов Масленников | Maksim Fedotov Maslennikov | Масленников Максим Федотов |
+| Максим Фёдоров Маслеников | Maksim Fyodorov Maslenikov | Маслеников Максим Фёдоров |
 | Максим Фёдорович Масленников | Maksim Fyodorovich Maslennikov | Масленников Максим Фёдорович |
 | Марина Аверьяновна Ломанова | Marina Averyanovna Lomanova | Ломанова Марина Аверьяновна |
 | Марина Матвеева Масленикова | Marina Matveeva Maslenikova | Масленикова Марина Матвеева |
