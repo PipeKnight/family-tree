@@ -1548,12 +1548,17 @@
 3 GIVN Ivan Fyodorov
 3 SURN Merinov
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 21 APR 1873
+2 DATE 3 MAY 1873
 2 PLAC Верхний Тагил, Свердловская область
+2 SOUR @S50@
+2 NOTE 21 апреля по старому стилю.
+1 CHR
+2 DATE 4 MAY 1873
+2 SOUR @S50@
 1 FAMC @F42@
 1 FAMS @F43@
 1 NAME Иван Фёдорович /Меринов/
@@ -1655,11 +1660,12 @@
 2 NOTE 21 апреля по старому стилю.
 2 SOUR @S48@
 0 @F42@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 HUSB @I75@
 1 WIFE @I76@
 1 CHIL @I77@
+1 SOUR @S50@
 0 @F43@ FAM
 1 _STATUS HYPOTHESIS
 1 SOUR @S30@
@@ -1991,4 +1997,8 @@
 1 TITL ГАСО: запись о рождении Ивана Меринова, 1805
 1 NOTE УР-22. Ф. 6, оп. 1, д. 34, л. 1, ч. I, № 2. Мать не названа.
 1 NOTE https://metriki.gaso-ural.ru/show/images/99311/
+0 @S50@ SOUR
+1 TITL ГАСО: запись о рождении Иоанна Меринова, 1873
+1 NOTE УР-23. Ф. 6, оп. 1, д. 259, л. 136 об., ч. I, № 20.
+1 NOTE https://metriki.gaso-ural.ru/show/images/224138/
 0 TRLR
