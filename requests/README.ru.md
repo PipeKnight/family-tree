@@ -62,7 +62,7 @@
 - [Акт брака Ивана и Александры, 1929](ural-1929-ivan-alexandra-marriage-act.md)
 - [Два двора Верхнего Тагила, росписи 1896–1898](ural-1896-98-households-museum.md) · Отправлен 03.12.2026, ожидается ответ
 - [Крещение Павла Масленникова, 1870–1871](ural-1870-71-pavel-baptism.md)
-- [Брак Меринова и Титовой, 1827](ural-1827-merinov-titova-marriage.md)
+- [Брак Меринова и Титовой, 1827](ural-1827-merinov-titova-marriage.md) · Запись № 24 найдена в двух экземплярах.
 - [Рождение Фёдора Меринова, 1841](ural-1841-fedor-merinov-baptism.md)
 - [Рождение Ивана Меринова, 1873](ural-1873-ivan-merinov-baptism.md)
 - [Ревизии Верхнего Тагила, 1850–1858](ural-1850-58-verkhniy-tagil-revisions.md)
