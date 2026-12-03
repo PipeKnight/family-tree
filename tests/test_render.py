@@ -335,7 +335,7 @@ for (const cw of [390,1280]){
     assert.equal(get("people").children,cards);assert.equal(get("wires").children,edges);
     assert.deepEqual(coords(),snapshot);assert(relatives(mum).every(p=>byPerson(p)));
   }
-  assert.equal(cards.length,57);assert.equal(location.hash,"#"+home);
+  assert.equal(cards.length,Object.keys(data.people).length);assert.equal(location.hash,"#"+home);
   assert(get("list-panel").hidden&&!get("tree-panel").hidden&&get("graph-details").hidden);
   assert(byPerson(grandmother));
   click("larger");const scale=get("scale").textContent;

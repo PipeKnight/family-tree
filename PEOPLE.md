@@ -54,7 +54,6 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Пелагея Лупашина | Pelageya Lupashina |  |
 | Пётр | Pyotr |  |
 | Пётр Константинович Ломанов | Pyotr Konstantinovich Lomanov | Ломанов Пётр Константинович |
-| Пётр Ломанов | Petr Lomanov |  |
 | Сергей Ефимович Ломанов | Sergei Efimovich Lomanov | Ломанов Сергей Ефимович |
 | Сергей Иванов | Sergei Ivanov |  |
 | Сергей Лупашин | Sergei Lupashin |  |

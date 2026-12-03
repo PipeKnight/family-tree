@@ -125,22 +125,6 @@
 1 SEX F
 1 _STATUS HYPOTHESIS
 1 SOUR @S8@
-0 @H10@ INDI
-1 NAME Пётр Константинович /Ломанов/
-2 GIVN Пётр Константинович
-2 SURN Ломанов
-2 ROMN Pyotr Konstantinovich /Lomanov/
-3 TYPE Cyrillic transliteration
-3 GIVN Pyotr Konstantinovich
-3 SURN Lomanov
-1 _PUBLIC Y
-1 SEX M
-1 _STATUS CONFIRMED
-1 SOUR @S11@
-1 BIRT
-2 DATE 1907
-2 PLAC Лукьяново, Малоярославецкий район, Калужская область
-1 FAMS @F25@
 0 @H11@ INDI
 1 NAME Мария Григорьевна /Ломанова/
 2 GIVN Мария Григорьевна
@@ -154,7 +138,8 @@
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S11@
-1 FAMS @F25@
+1 FAMS @F16@
+1 SOUR @S18@
 0 @H12@ INDI
 1 NAME Сергей Ефимович /Ломанов/
 2 GIVN Сергей Ефимович
@@ -616,18 +601,22 @@
 1 FAMC @F09@
 1 FAMS @F15@
 0 @I36@ INDI
-1 NAME Пётр /Ломанов/
-2 GIVN Пётр
+1 NAME Пётр Константинович /Ломанов/
+2 GIVN Пётр Константинович
 2 SURN Ломанов
-2 ROMN Petr /Lomanov/
+2 ROMN Pyotr Konstantinovich /Lomanov/
 3 TYPE Cyrillic transliteration
-3 GIVN Petr
+3 GIVN Pyotr Konstantinovich
 3 SURN Lomanov
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX M
-1 _STATUS UNVERIFIED
+1 _STATUS CONFIRMED
+1 SOUR @S11@
+1 BIRT
+2 DATE 1907
+2 PLAC Лукьяново, Малоярославецкий район, Калужская область
 1 FAMS @F16@
+1 SOUR @S18@
 0 @I37@ INDI
 1 NAME Василий /Лупашин/
 2 GIVN Василий
@@ -887,6 +876,9 @@
 1 SOUR @S16@
 1 HUSB @I36@
 1 CHIL @I44@
+1 WIFE @H11@
+1 SOUR @S18@
+1 SOUR @S11@
 0 @F17@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I37@
@@ -945,11 +937,6 @@
 1 TITL ЦАМО: донесение, уточняющее потери, строка 22
 1 NOTE Ф. 58, оп. 18004, д. 776; ОБД Мемориал, ID 58895940.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=58895940
-0 @F25@ FAM
-1 _STATUS CONFIRMED
-1 HUSB @H10@
-1 WIFE @H11@
-1 SOUR @S11@
 0 @S13@ SOUR
 1 TITL ЦАМО: донесение, уточняющее потери, строка 32
 1 NOTE Ф. 58, оп. 18004, д. 211; ОБД Мемориал, ID 57418659.
@@ -984,4 +971,8 @@
 0 @S17@ SOUR
 1 TITL Карточки Валентины Ивановны и Валентина Васильевича в Genotek; подтверждение семьи
 1 NOTE Даты, населённые пункты и девичья фамилия из семейных карточек.
+0 @S18@ SOUR
+1 TITL Семейное свидетельство владельца древа, 3 декабря 2026 года
+1 NOTE Пётр Константинович Ломанов и Мария Григорьевна Ломанова подтверждены как родители Галины Петровны.
+1 NOTE Донесение ЦАМО отдельно подтверждает имена супругов, но детей не называет. Акт о рождении Галины не найден.
 0 TRLR
