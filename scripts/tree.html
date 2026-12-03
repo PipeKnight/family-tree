@@ -56,9 +56,9 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .graph-tools select{width:auto}.graph-tools button{font-weight:680}.graph-tools .zoom{min-width:40px;text-align:center}
 #stage{height:clamp(27rem,62vh,42rem);overflow:auto;position:relative;overscroll-behavior:contain;border-block:1px solid var(--line);isolation:isolate;background-color:#fdfefe;background-image:radial-gradient(#d8e1e4 .9px,transparent 1px);background-size:20px 20px;cursor:grab}
 #stage.dragging{cursor:grabbing;user-select:none}#space{position:relative;min-width:100%;min-height:100%;overflow:hidden}#world{position:absolute;transform-origin:top left}#wires,#people{position:absolute;inset:0}#wires{overflow:visible;pointer-events:none}
-.wire-clearance{fill:none;stroke:#fbfdfc;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.branch-dot{fill:#8799a6}.branch-dot.confirmed{fill:#448074}.branch-dot.hypothesis{fill:#9b724e}
-.wire{fill:none;stroke:#8799a6;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.wire.hypothesis{stroke:#9b724e;stroke-dasharray:6 5}.wire.confirmed{stroke:#448074}
-.joint{fill:#fff;stroke:#8799a6;stroke-width:1.7}.joint.hypothesis{stroke:#9b724e}.joint.confirmed{stroke:#448074}
+.wire-clearance{fill:none;stroke:#fbfdfc;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.branch-dot.confirmed{fill:#448074}.branch-dot.hypothesis{fill:#9b724e}
+.wire{fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.wire.hypothesis{stroke:#9b724e;stroke-dasharray:6 5}.wire.confirmed{stroke:#448074}
+.joint{fill:#fff;stroke-width:1.7}.joint.hypothesis{stroke:#9b724e}.joint.confirmed{stroke:#448074}
 .node{position:absolute;transform:translateX(-50%);width:162px;padding:0 4px;display:flex;flex-direction:column;align-items:center;text-align:center;background:none;border:0;border-radius:.65rem;line-height:1.22}.node:hover{background:none}.node:focus-visible{outline-offset:1px}
 .chip{display:grid;place-items:center;position:relative;width:52px;height:53px;flex-shrink:0;border-radius:16px;background:#dfe9e5;color:#2e544a;border:1px solid #aebfb7;font:680 22px/1 system-ui,sans-serif;letter-spacing:-.05em;box-shadow:0 2px 3px #16283f10}
 .sex-M .chip{background:#dcecff;color:#315d93;border-color:#acc8e9}.sex-F .chip{background:#f9e1eb;color:#934d70;border-color:#e4bbce}
@@ -67,7 +67,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .summary-date,.identity-hint,.maiden-name{display:block;color:var(--muted);font-size:.84rem;margin-top:.14rem}
 .identity-hint,.maiden-name{overflow-wrap:anywhere}
 .node .question{font:800 11px/1 system-ui;position:absolute;bottom:-4px;right:-5px;background:#fff2db;color:#7a4316;border:1px solid #d5ab7d;border-radius:50%;padding:3px 4px}
-.graph-foot{padding:.55rem .9rem;display:flex;align-items:center;justify-content:space-between;gap:.35rem 1rem;flex-wrap:wrap}.graph-foot p,.line-key{font-size:.78rem;color:var(--muted);margin:0}.sample{width:24px;border-top:2px solid #448074}.sample.hyp{border-top:2px dashed #9b724e}.sample.unv{border-color:#8799a6}
+.graph-foot{padding:.55rem .9rem;display:flex;align-items:center;justify-content:space-between;gap:.35rem 1rem;flex-wrap:wrap}.graph-foot p,.line-key{font-size:.78rem;color:var(--muted);margin:0}.sample{width:24px;border-top:2px solid #448074}.sample.hyp{border-top:2px dashed #9b724e}
 @media(max-width:680px){#stage{height:clamp(26rem,61vh,34rem)}.graph-head{display:block}.graph-tools{margin-top:.55rem}.toolbar button,.graph-tools button,.graph-tools select{min-height:44px}.graph-tools{gap:.3rem}.graph-tools select{max-width:11rem}.graph-foot{display:block}.line-key{margin-bottom:.2rem}#finder .fields{grid-template-columns:1fr}}
 #stage-shell{position:relative}
 .n-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -100,7 +100,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .profile-tree-link{display:inline-block;color:var(--accent);margin-top:.65rem;text-underline-offset:.18em}
 .profile-list-title{margin:0 0 .85rem;font-size:1.1rem}
 .node[aria-current=true]{box-shadow:none;border:0}
-.tip{stroke:#8799a6;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.tip.confirmed{stroke:#448074}.tip.hypothesis{stroke:#9b724e}
+.tip{fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.tip.confirmed{stroke:#448074}.tip.hypothesis{stroke:#9b724e}
 #scale{font-size:.81rem;min-width:2.6rem;text-align:center;color:#4f6269;font-variant-numeric:tabular-nums}
 @media(max-width:680px){
  #graph-details{top:auto;bottom:.6rem;left:.6rem;right:.6rem;width:auto;max-height:44%;box-shadow:0 -4px 20px #293e4b22}
@@ -135,15 +135,14 @@ __RELATIONSHIP_CSS__
 <div id="stage-shell"><div id="stage" tabindex="0" role="region" aria-label="Древо. Используйте стрелки для прокрутки, Tab для выбора человека.">
 <div id="space"><div id="world"><div id="regions" aria-hidden="true"></div><svg id="wires" aria-hidden="true"></svg><div id="people" role="group" aria-label="Люди на схеме"></div></div></div></div>
 <aside id="graph-details" aria-label="Сведения о выбранном человеке" hidden><div class="detail-head"><span class="eyebrow">Карточка</span><button type="button" id="close-details" aria-label="Закрыть сведения">×</button></div><div id="detail-content"></div><button type="button" id="show-profile">Сведения и связи списком</button></aside></div>
-<div class="graph-foot"><div class="line-key" aria-label="Обозначения связей"><span class="sample"></span>Подтверждена <span class="sample hyp"></span>? Гипотеза <span class="sample unv"></span>Не проверена</div>
+<div class="graph-foot"><div class="line-key" aria-label="Обозначения связей"><span class="sample"></span>Подтверждена <span class="sample hyp"></span>? Гипотеза</div>
 <p>Выберите человека, чтобы открыть карточку. Перетаскивание и масштаб не меняют схему.</p></div></section>
 <section class="panel" id="list-panel" aria-label="Карточка и связи" hidden>
 <h2 class="profile-list-title" id="profiles-title">Карточки людей</h2>
 <div id="profile" class="profile-stack" aria-labelledby="profiles-title"></div>
 <div class="legend"><small class="muted">Статус записи или связи:</small>
 <span class="badge confirmed">Подтверждено</span>
-<span class="badge hypothesis">? Гипотеза</span>
-<span class="badge">Не проверено</span></div>
+<span class="badge hypothesis">? Гипотеза</span></div>
 </section>
 <section class="panel" id="relationship-panel" aria-label="Определение родства" hidden></section>
 </main>
@@ -163,8 +162,14 @@ const create = (tag, text, cls) => {
   return node;
 };
 const compare = (a,b) => a.localeCompare(b,"ru");
-const statusText = {confirmed:"Подтверждено",hypothesis:"? Гипотеза",unverified:"Не проверено"};
-const badge = status => create("span", statusText[status], "badge " + status);
+// Collapse evidence at the presentation boundary. The original classification
+// and records are still available to the layout and relationship logic.
+const displayStatus = status => status === "confirmed" ? "confirmed" : "hypothesis";
+const statusText = {confirmed:"Подтверждено",hypothesis:"? Гипотеза"};
+const badge = status => {
+  const uiStatus=displayStatus(status);
+  return create("span",statusText[uiStatus],"badge "+uiStatus);
+};
 const name = id => people[id].name;
 const normalize = text => text.toLowerCase().normalize("NFC").replaceAll("ё","е").trim();
 const russianMonths = {
@@ -340,7 +345,12 @@ function personButton(id) {
   const button = create("button");
   button.type = "button";
   button.append(create("strong",person.name));
-  if (person.status === "hypothesis" && !person.name.includes("?")) button.append(create("span"," ?"));
+  if (displayStatus(person.status)==="hypothesis") {
+    if(!person.name.includes("?")) {
+      const marker=create("span"," ?");marker.setAttribute("aria-hidden","true");button.append(marker);
+    }
+    button.append(create("span","Гипотеза","sr-only"));
+  }
   appendEvidenceHint(button,person,"small");
   appendMaidenName(button,person,"small");
   dateRows(button,person,"small","summary-date");
@@ -384,7 +394,7 @@ function kinFor(id) {
   const section = {parents:new Map(), partners:new Map(), siblings:new Map(), children:new Map()};
   const priority={hypothesis:0,unverified:1,confirmed:2};
   const sourceScope=f=>f.otherParentScope==="UNKNOWN"?"Второй родитель в этой записи не указан":
-    f.otherParentScope==="DISTINCT_UNION"?"От другого союза":"";
+    f.otherParentScope==="DISTINCT_UNION"?(f.status==="confirmed"?"От другого союза":"Возможно, от другого союза"):"";
   function add(group,other,status,qualifier=""){
     if(other===id)return;
     const entries=section[group], prev=entries.get(other);
@@ -406,7 +416,8 @@ function kinFor(id) {
           if(!people[id].asChild.some(g=>families[g].children.includes(sibling)))
             add("siblings",sibling,status,
               f.otherParentScope==="UNKNOWN"||other.otherParentScope==="UNKNOWN"?
-                "Общий родитель: "+people[parent].name:"Через общего родителя");
+                (status==="confirmed"?"Общий родитель: ":"Возможный общий родитель: ")+people[parent].name:
+                status==="confirmed"?"Через общего родителя":"Возможно, через общего родителя");
         }
       }
     }
@@ -433,8 +444,9 @@ function kinList(id){
       const item=create("li"), link=create("a",undefined,"kin-link");
       link.setAttribute("href",mode==="list"?viewURL("list",rel.id):"#"+rel.id);
       link.append(create("strong",name(rel.id)));
-      const status=[...rel.statuses].map(s=>statusText[s]).join(" / ");
-      link.append(create("small",[...rel.qualifiers,status].join(" · "),"kin-"+(rel.statuses.size===1?[...rel.statuses][0]:"mixed")));
+      const statuses=[...new Set([...rel.statuses].map(displayStatus))];
+      const status=statuses.map(s=>statusText[s]).join(" / ");
+      link.append(create("small",[...rel.qualifiers,status].join(" · "),"kin-"+(statuses.length===1?statuses[0]:"mixed")));
       link.addEventListener("click",ev=>{
         if(!openNormally(ev))return;
         ev.preventDefault();selectPerson(rel.id,true);
@@ -451,7 +463,7 @@ function kinList(id){
       const label=labels[rel.kind];if(!label)continue;
       const item=create("li"),link=create("a",undefined,"kin-link");
       link.setAttribute("href",mode==="list"?viewURL("list",rel.id):"#"+rel.id);
-      link.append(create("strong",name(rel.id)),create("small",label,"kin-hypothesis"));
+      link.append(create("strong",name(rel.id)),create("small",label+" · "+statusText.hypothesis,"kin-hypothesis"));
       link.addEventListener("click",ev=>{
         if(!openNormally(ev))return;
         ev.preventDefault();selectPerson(rel.id,true);
@@ -666,14 +678,22 @@ function familyBoard() {
       const childRow=children.reduce((sum,c)=>sum+rankOf(c),0)/children.length;
       const distance=p=>4*Math.abs(rankOf(p)-childRow)+Math.abs(localX.get(p)-childX);
       const nearest=pair.children.slice().sort((a,b)=>distance(a)-distance(b)||cmp(a,b))[0];
-      const remaining=f.children.filter(c=>!children.includes(c));
+      // Keep a direct single-parent wire if there is already a confirmed
+      // sibling rail to this anchor. Another lateral wire would compete with
+      // that proven connection and obscure the tentative parentage itself.
+      const lateral=children.filter(c=>!people[c].asChild.some(id=>{
+        const siblingRail=routes.get(id);
+        return siblingRail?.status==="confirmed"&&!siblingRail.partners.length&&siblingRail.children.includes(nearest);
+      }));
+      if(!lateral.length)continue;
+      const remaining=f.children.filter(c=>!lateral.includes(c));
       if(remaining.length)drawing.set(fid,{...f,children:remaining});
       else drawing.delete(fid);
       const confidence={hypothesis:0,unverified:1,confirmed:2};
       drawing.set(remaining.length?fid+":shared":fid,{
-        partners:[],children:[...children,nearest],
+        partners:[],children:[...lateral,nearest],
         status:confidence[f.status]<=confidence[pair.status]?f.status:pair.status,
-        sourceFamily:fid,sharedParent:parent,scopeChildren:children
+        sourceFamily:fid,sharedParent:parent,scopeChildren:lateral
       });
     }
     // Reserve separate tracks for departure, long-union collection, and arrivals.
@@ -934,7 +954,7 @@ function graph() {
   el("regions").replaceChildren(regions);
   const sharedByChild=new Map();
   for(const e of diagram.edges){
-    const status=e.status??families[e.fid].status;
+    const status=displayStatus(e.status??families[e.fid].status);
     const g=svg("g",{"data-family":e.fid,...(e.siblingsOnly?{"data-siblings-only":"true"}:{})});
     if(e.sharedParent){
       const assertion=(status==="confirmed"?"Общий родитель: ":"Возможный общий родитель: ")+people[e.sharedParent].name;
@@ -959,7 +979,8 @@ function graph() {
     const words=p.name.replaceAll("?","").trim().split(/\s+/).filter(Boolean);
     const letters=words.length?[words[0],...(words.length>1?[words[words.length-1]]:[])].map(w=>Array.from(w)[0]).join(""):"?";
     const chip=create("span",letters,"chip");chip.setAttribute("aria-hidden","true");
-    if(p.status==="hypothesis")chip.append(create("span","?","question"));
+    const tentative=displayStatus(p.status)==="hypothesis";
+    if(tentative)chip.append(create("span","?","question"));
     b.append(chip,create("span",p.name,"n-name"));
     const dates=lifeEvents(p).filter(event=>event.date).map(({label,date})=>label+": "+date);
     const lifespan=boardLifeSpan(p);
@@ -971,7 +992,7 @@ function graph() {
     b.setAttribute("aria-controls","graph-details");b.setAttribute("aria-expanded","false");
     const shared=sharedByChild.get(v.id);
     if(shared)b.setAttribute("title",shared);
-    b.setAttribute("aria-label",[p.name+(p.status==="hypothesis"?", гипотеза":""),evidenceHint(p),...dates,shared,"Открыть сведения"].filter(Boolean).join(". "));
+    b.setAttribute("aria-label",[p.name+(tentative?", гипотеза":""),evidenceHint(p),...dates,shared,"Открыть сведения"].filter(Boolean).join(". "));
     b.addEventListener("click",()=>selectPerson(v.id,true));
     buttons.set(v.id,b);cards.append(b);
   }

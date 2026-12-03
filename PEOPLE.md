@@ -15,7 +15,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Александра Ивановна Меринова | Aleksandra Ivanovna Merinova | Меринова Александра Ивановна |
 | Александра Никитина Масленикова | Aleksandra Nikitina Maslenikova | Масленикова Александра Никитина |
 | Александра Никитична Масленикова | Aleksandra Nikitichna Maslenikova | Масленикова Александра Никитична |
-| Александра Петровна | Alexandra Petrovna |  |
+| Александра Петровна Ломанова | Aleksandra Petrovna Lomanova | Ломанова Александра Петровна |
+| Александра Петровна Щербакова | Aleksandra Petrovna Shcherbakova | Щербакова Александра Петровна |
 | Александра Фёдоровна Лупашина | Aleksandra Fyodorovna Lupashina | Лупашина Александра Фёдоровна |
 | Анастасия Ивановна Отставнова | Anastasiya Ivanovna Otstavnova | Отставнова Анастасия Ивановна |
 | Анастасия Ивановна Самсонова | Anastasiya Ivanovna Samsonova | Самсонова Анастасия Ивановна |
@@ -36,10 +37,10 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Арина Ларионовна Масленникова | Arina Larionovna Maslennikova | Масленникова Арина Ларионовна |
 | Арина Хохлова | Arina Khokhlova |  |
 | Афанасья Максимовна Клюкина | Afanasya Maksimovna Klyukina | Клюкина Афанасья Максимовна |
-| Борис Петрович | Boris Petrovich |  |
+| Борис Петрович Ломанов | Boris Petrovich Lomanov | Ломанов Борис Петрович |
 | Валентин Васильевич Лупашин | Valentin Vasilevich Lupashin | Лупашин Валентин Васильевич |
 | Валентин Павлович Масленников | Valentin Pavlovich Maslennikov | Масленников Валентин Павлович |
-| Валентин Петрович | Valentin Petrovich |  |
+| Валентин Петрович Ломанов | Valentin Petrovich Lomanov | Ломанов Валентин Петрович |
 | Валентина Ивановна Лупашина | Valentina Ivanovna Lupashina | Лупашина Валентина Ивановна |
 | Валентина Ивановна Масленникова | Valentina Ivanovna Maslennikova | Масленникова Валентина Ивановна |
 | Валерий Валентинович Масленников | Valerii Valentinovich Maslennikov | Масленников Валерий Валентинович |
@@ -102,7 +103,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Константин Осипов Масленников | Konstantin Osipov Maslennikov | Масленников Константин Осипов |
 | Ксения Ивановна Ломанова | Kseniya Ivanovna Lomanova | Ломанова Ксения Ивановна |
 | Ксенья Егорова Масленикова | Ksenya Egorova Maslenikova | Масленикова Ксенья Егорова |
-| Леонид Петрович | Leonid Petrovich |  |
+| Леонид Петрович Ломанов | Leonid Petrovich Lomanov | Ломанов Леонид Петрович |
 | Леонтий Ефимов Маслеников | Leonty Efimov Maslenikov | Маслеников Леонтий Ефимов |
 | Лидия Филипповна Отставнова | Lidiya Filippovna Otstavnova | Отставнова Лидия Филипповна |
 | Лидия Филипповна Фалькова | Lidiya Filippovna Falkova | Фалькова Лидия Филипповна |
@@ -137,7 +138,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Мирон Ефимов Маслеников | Miron Efimov Maslenikov | Маслеников Мирон Ефимов |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
-| Нина Петровна | Nina Petrovna |  |
+| Нина Петровна Ломанова | Nina Petrovna Lomanova | Ломанова Нина Петровна |
 | Олимпиада Максимовна | Olimpiada Maksimovna |  |
 | Ольга Павловна | Olga Pavlovna |  |
 | Осип Ефимов Маслеников | Osip Efimov Maslenikov | Маслеников Осип Ефимов |

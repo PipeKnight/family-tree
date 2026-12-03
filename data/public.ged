@@ -459,7 +459,6 @@
 1 _PUBLIC Y
 1 SEX M
 1 FAMC @F04@
-1 FAMS @F10@
 1 FAMS @F11@
 1 BIRT
 2 DATE 1875
@@ -687,7 +686,7 @@
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS UNVERIFIED
-1 FAMC @F10@
+1 FAMC @F11@
 1 FAMS @F17@
 1 BIRT
 2 DATE 1901
@@ -898,65 +897,88 @@
 2 PLAC Москва
 1 FAMC @F23@
 0 @I105@ INDI
-1 NAME Валентин Петрович
+1 NAME Валентин Петрович /Ломанов/
 2 GIVN Валентин Петрович
-2 ROMN Valentin Petrovich
+2 SURN Ломанов
+2 ROMN Valentin Petrovich /Lomanov/
 3 TYPE Cyrillic transliteration
 3 GIVN Valentin Petrovich
+3 SURN Lomanov
 1 SEX M
 1 _STATUS CONFIRMED
 1 FAMC @F16@
 1 SOUR @S51@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S72@
 0 @I106@ INDI
-1 NAME Нина Петровна
+1 NAME Нина Петровна /Ломанова/
 2 GIVN Нина Петровна
-2 ROMN Nina Petrovna
+2 SURN Ломанова
+2 ROMN Nina Petrovna /Lomanova/
 3 TYPE Cyrillic transliteration
 3 GIVN Nina Petrovna
+3 SURN Lomanova
 1 SEX F
 1 _STATUS CONFIRMED
 1 FAMC @F16@
 1 SOUR @S51@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S72@
 0 @I107@ INDI
-1 NAME Леонид Петрович
+1 NAME Леонид Петрович /Ломанов/
 2 GIVN Леонид Петрович
-2 ROMN Leonid Petrovich
+2 SURN Ломанов
+2 ROMN Leonid Petrovich /Lomanov/
 3 TYPE Cyrillic transliteration
 3 GIVN Leonid Petrovich
+3 SURN Lomanov
 1 SEX M
 1 _STATUS CONFIRMED
 1 FAMC @F16@
 1 SOUR @S51@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S72@
 0 @I108@ INDI
-1 NAME Борис Петрович
+1 NAME Борис Петрович /Ломанов/
 2 GIVN Борис Петрович
-2 ROMN Boris Petrovich
+2 SURN Ломанов
+2 ROMN Boris Petrovich /Lomanov/
 3 TYPE Cyrillic transliteration
 3 GIVN Boris Petrovich
+3 SURN Lomanov
 1 SEX M
 1 _STATUS CONFIRMED
 1 FAMC @F16@
 1 SOUR @S51@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S72@
 0 @I109@ INDI
-1 NAME Александра Петровна
+1 NAME Александра Петровна /Щербакова/
 2 GIVN Александра Петровна
-2 ROMN Alexandra Petrovna
+2 SURN Щербакова
+2 ROMN Aleksandra Petrovna /Shcherbakova/
 3 TYPE Cyrillic transliteration
-3 GIVN Alexandra Petrovna
+3 GIVN Aleksandra Petrovna
+3 SURN Shcherbakova
+1 NAME Александра Петровна /Ломанова/
+2 TYPE maiden
+2 GIVN Александра Петровна
+2 SURN Ломанова
+2 ROMN Aleksandra Petrovna /Lomanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Petrovna
+3 SURN Lomanova
 1 SEX F
 1 _STATUS CONFIRMED
 1 FAMC @F16@
 1 SOUR @S51@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S72@
 0 @F02@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I03@
@@ -1001,16 +1023,16 @@
 1 _STATUS HYPOTHESIS
 1 WIFE @I20@
 1 HUSB @I21@
-0 @F10@ FAM
-1 _OTHER_PARENT UNKNOWN
-1 HUSB @I24@
-1 CHIL @I37@
-1 _STATUS HYPOTHESIS
 0 @F11@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I24@
 1 WIFE @I25@
 1 CHIL @I39@
+1 CHIL @I37@
+2 _INFERRED_COPARENT @I25@
+2 NOTE Предположение: Антон уже указан как возможный отец, а Антон и Глафира предположительно родители Александры. Мать Василия не названа в документе; общий второй родитель возможен, но не установлен.
+2 SOUR @S44@
+2 SOUR @S73@
 0 @F12@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I27@
@@ -1051,6 +1073,7 @@
 1 CHIL @I107@
 1 CHIL @I108@
 1 CHIL @I109@
+1 SOUR @S72@
 0 @F17@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I37@
@@ -1962,6 +1985,7 @@
 1 FAMC @F44@
 1 FAMS @F45@
 1 SOUR @S57@
+1 FAMC @F78@
 0 @I82@ INDI
 1 NAME Александр Максимов /Масленников/
 2 GIVN Александр Максимов
@@ -1990,6 +2014,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F44@
 1 SOUR @S57@
+1 FAMC @F78@
 0 @I84@ INDI
 1 NAME Олимпиада Максимовна
 2 GIVN Олимпиада Максимовна
@@ -2041,6 +2066,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F46@
 1 SOUR @S57@
+1 FAMC @F79@
 0 @F44@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S32@
@@ -2474,6 +2500,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 FAMS @F64@
+1 FAMS @F78@
 0 @F63@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I114@
@@ -2839,6 +2866,7 @@
 1 FAMC @F73@
 1 SOUR @S66@
 1 SOUR @S70@
+1 FAMS @F79@
 0 @S66@ SOUR
 1 TITL ГАСО: исповедная ведомость Верхне-Тагильского завода, 1827, двор № 26
 1 NOTE Ф. 6, оп. 2, д. 455, л. 1345 об.; УР-38. https://metriki.gaso-ural.ru/show/images/398105/
@@ -3375,4 +3403,29 @@
 1 TITL РГАДА: ревизская сказка Верхне-Тагильского завода 1747 г., двор Савы Иванова сына Масленикова
 1 NOTE Ф. 350, оп. 2, д. 584, л. 511 об., № 8463–8466. https://1670.ru/census/1747/demidov/verkhny-tagil/
 1 NOTE В расшифровке Сава Иванов 53, молотовой мастер; его сыновья Илья, 29, подмастерье, Иван, 14, Матвей, 10. Илья и Матвей в ревизии 1795 г. снова названы братьями, оба возраста по прошлой ревизии ровно на 37 лет больше.
+0 @S72@ SOUR
+1 TITL Семейное свидетельство: фамилии детей Петра и Марии Ломановых
+1 NOTE 3 декабря 2026 г. Владелец подтвердил фамилию Ломановы у всех шестерых; Александра в замужестве Щербакова. Муж и дата брака не установлены.
+0 @S73@ SOUR
+1 TITL Исследовательская гипотеза: Глафира Семёновна как возможная мать Василия Антоновича
+1 NOTE Брак/партнёрство и родство с Александрой не доказывают материнство. Гипотеза основана на предполагаемом общем отце, годах рождения и семейных сведениях об одной деревне.
+1 NOTE Перепись 1917 г. ГАПО ф. 158, оп. 3, д. 2622, 00000111.JPG в дворе Антона не называет ни Василия, ни хозяйку по имени; это не подтверждает гипотезу. https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx?NodeId=166799&NodeType=9
+0 @F78@ FAM
+1 _STATUS HYPOTHESIS
+1 WIFE @I115@
+1 CHIL @I81@
+2 SOUR @S57@
+1 CHIL @I83@
+2 SOUR @S57@
+1 SOUR @S57@
+1 NOTE Иван и Екатерина указаны детьми Максима в той же ревизии 1858 г., где Анна Петрова названа его женой. Совместное проживание делает материнство возможным, но не устанавливает его. Для детей, известных только из завещания, эта гипотеза не применялась.
+0 @F79@ FAM
+1 _STATUS HYPOTHESIS
+1 _OTHER_PARENT UNKNOWN
+1 HUSB @I129@
+1 CHIL @I87@
+2 SOUR @S57@
+1 SOUR @S57@
+1 SOUR @S61@
+1 NOTE Григорий Федотов назван братом Максима Федотова в ревизии 1858 г.; метрика Максима 1831 г. прямо называет его отцом Федота Стефанова. Общее отчество и прямое указание на братство поддерживают предположение об общем отце. Мать Григория не установлена.
 0 TRLR
