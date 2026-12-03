@@ -358,6 +358,14 @@ class RendererTests(unittest.TestCase):
         source = ROOT / "data/public.ged"
         raw = source.read_text(encoding="utf-8")
         records = {node.xref: node for node in renderer.parse(raw) if node.tag == "INDI"}
+        data = renderer.build_data(renderer.parse(raw), public=True, bookmarks=json.loads(
+            (ROOT / "data/public-ids.json").read_text(encoding="utf-8")))
+        for key in ("p52", "p53", "p89"):
+            person = data["people"][key]
+            self.assertTrue(person["masked"])
+            self.assertEqual(person["status"], "confirmed")
+            self.assertFalse(person["aliases"] or person["romanized"])
+            self.assertEqual(person["birth"], {"date": "", "place": ""})
         masks = []
         for ref in ("@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@I94@"):
             record = records[ref]
