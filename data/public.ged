@@ -112,7 +112,6 @@
 1 SOUR @S11@
 1 FAMS @F16@
 1 SOUR @S18@
-1 FAMS @F57@
 0 @H12@ INDI
 1 NAME Сергей Ефимович /Ломанов/
 2 GIVN Сергей Ефимович
@@ -865,62 +864,62 @@
 2 PLAC Москва
 1 FAMC @F23@
 0 @I105@ INDI
-1 NAME Валентин
-2 GIVN Валентин
-2 ROMN Valentin
+1 NAME Валентин Петрович
+2 GIVN Валентин Петрович
+2 ROMN Valentin Petrovich
 3 TYPE Cyrillic transliteration
-3 GIVN Valentin
+3 GIVN Valentin Petrovich
 1 SEX M
 1 _STATUS CONFIRMED
-1 FAMC @F57@
+1 FAMC @F16@
 1 SOUR @S51@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 0 @I106@ INDI
-1 NAME Нина
-2 GIVN Нина
-2 ROMN Nina
+1 NAME Нина Петровна
+2 GIVN Нина Петровна
+2 ROMN Nina Petrovna
 3 TYPE Cyrillic transliteration
-3 GIVN Nina
+3 GIVN Nina Petrovna
 1 SEX F
 1 _STATUS CONFIRMED
-1 FAMC @F57@
+1 FAMC @F16@
 1 SOUR @S51@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 0 @I107@ INDI
-1 NAME Леонид
-2 GIVN Леонид
-2 ROMN Leonid
+1 NAME Леонид Петрович
+2 GIVN Леонид Петрович
+2 ROMN Leonid Petrovich
 3 TYPE Cyrillic transliteration
-3 GIVN Leonid
+3 GIVN Leonid Petrovich
 1 SEX M
 1 _STATUS CONFIRMED
-1 FAMC @F57@
+1 FAMC @F16@
 1 SOUR @S51@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 0 @I108@ INDI
-1 NAME Борис
-2 GIVN Борис
-2 ROMN Boris
+1 NAME Борис Петрович
+2 GIVN Борис Петрович
+2 ROMN Boris Petrovich
 3 TYPE Cyrillic transliteration
-3 GIVN Boris
+3 GIVN Boris Petrovich
 1 SEX M
 1 _STATUS CONFIRMED
-1 FAMC @F57@
+1 FAMC @F16@
 1 SOUR @S51@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 0 @I109@ INDI
-1 NAME Александра
-2 GIVN Александра
-2 ROMN Alexandra
+1 NAME Александра Петровна
+2 GIVN Александра Петровна
+2 ROMN Alexandra Petrovna
 3 TYPE Cyrillic transliteration
-3 GIVN Alexandra
+3 GIVN Alexandra Petrovna
 1 SEX F
 1 _STATUS CONFIRMED
-1 FAMC @F57@
+1 FAMC @F16@
 1 SOUR @S51@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -1003,6 +1002,12 @@
 1 WIFE @H11@
 1 SOUR @S18@
 1 SOUR @S11@
+1 SOUR @S51@
+1 CHIL @I105@
+1 CHIL @I106@
+1 CHIL @I107@
+1 CHIL @I108@
+1 CHIL @I109@
 0 @F17@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I37@
@@ -2062,17 +2067,8 @@
 1 TITL ГАСО: запись о рождении Иоанна Меринова, 1873
 1 NOTE УР-23. Ф. 6, оп. 1, д. 259, л. 136 об., ч. I, № 20.
 1 NOTE https://metriki.gaso-ural.ru/show/images/224138/
-0 @F57@ FAM
-1 WIFE @H11@
-1 _STATUS CONFIRMED
-1 SOUR @S51@
-1 CHIL @I105@
-1 CHIL @I106@
-1 CHIL @I107@
-1 CHIL @I108@
-1 CHIL @I109@
 0 @S51@ SOUR
 1 TITL Семейное свидетельство о детях Марии Григорьевны, 3 декабря 2026 года
 1 NOTE Семья назвала шестерых детей Марии Григорьевны: Валентин, Нина, Леонид, Галина, Борис и Александра.
-1 NOTE Свидетельство устанавливает материнскую связь. Отец пятерых добавленных детей, их отчества, фамилии, даты и места пока не установлены.
+1 NOTE По уточнению семьи, отец всех шестерых — Пётр Константинович Ломанов. Отчества пятерых добавленных детей записаны по имени подтверждённого отца. Их фамилии, даты и места не установлены.
 0 TRLR
