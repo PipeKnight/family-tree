@@ -54,6 +54,43 @@ for(const e of d.edges){
   assert.deepEqual(new Set(e.arrows.map(a=>a.child)),new Set(families[e.fid].children));
   for(const a of e.arrows)assert(Math.abs(a.x-d.position.get(a.child).x)<=18);
 }
+// Two separate, differently evidenced parent records should be easy to read
+// without fabricating a union. A synthetic fixture keeps the regression
+// independent of future discoveries concerning Ivan Merinov and his mother.
+{
+  const c="qq",dad="a1",mum="a2",other="m";
+  people={};families={};homePerson=c;
+  function person(id){return people[id]??={sex:"",asParent:[],asChild:[]};}
+  function fam(fid,parent,children,status){
+    families[fid]={partners:[parent],children,status};
+    person(parent).asParent.push(fid);children.forEach(child=>person(child).asChild.push(fid));
+  }
+  fam("fa",dad,[c,"l"],"confirmed");fam("fb",mum,[c,"r"],"hypothesis");fam("fc",other,["l","r"],"confirmed");
+  person(dad).sex="M";person(mum).sex="F";
+  const separate=JSON.stringify(families),mixed=build(),target=mixed.position.get(c);
+  const a=mixed.position.get(dad),b=mixed.position.get(mum);
+  assert.equal(a.row,b.row);
+  const between=(d,x,y)=>d.nodes.filter(n=>n.region===x.region&&n.row===x.row&&n.x>Math.min(x.x,y.x)&&n.x<Math.max(x.x,y.x));
+  assert.equal(between(mixed,a,b).length,0,"split parents should occupy neighbouring slots");
+  const tips=[];
+  for(const [fid,status] of [["fa","confirmed"],["fb","hypothesis"]]){
+    const e=mixed.edges.find(edge=>edge.fid===fid);
+    assert.equal(families[e.fid].status,status);
+    assert.equal(e.joint,null,"independent parent records must not acquire a union junction");
+    const tip=e.arrows.find(a=>a.child===c);
+    assert(tip);assert.equal(tip.y,target.y-6);tips.push(tip.x);
+    assert(!e.arrows.some(a=>a.child===dad||a.child===mum));
+  }
+  assert.notEqual(tips[0],tips[1],"each independent wire has its own port at the child");
+  assert.equal(JSON.stringify(families),separate);
+  assert.equal(mixed.edges.length,3);assert.equal(mixed.nodes.length,6);
+  // Competing candidates for the same role, or unknown roles, stay in
+  // their ordinary barycentric slots instead of being paired automatically.
+  for(const sex of ["M",""]){
+    person(mum).sex=sex;const d=build();
+    assert.deepEqual(between(d,d.position.get(dad),d.position.get(mum)).map(n=>n.id),[other]);
+  }
+}
 // More than five competing families, a common child with several possible
 // parental links, and mixed link evidence. No modulo-wrapped lanes or ports.
 people={};families={};homePerson="shared";

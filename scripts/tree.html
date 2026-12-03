@@ -581,6 +581,42 @@ function familyBoard() {
         positions(row);
       }
     }
+    // Two single-parent records can describe one child's parents at different
+    // evidence levels. Nearness is useful; a partnership wire would be false.
+    // Reorder only free slots after ranking and sweeps: never create a family,
+    // a partner block, a common junction, or a new kinship edge.
+    const beside=new Map();
+    function suggest(a,b,child){
+      if(!beside.has(a))beside.set(a,new Map());
+      const peers=beside.get(a);
+      if(!peers.has(b))peers.set(b,[]);
+      peers.get(b).push(child);
+    }
+    for(const child of members){
+      const records=people[child].asChild.map(fid=>families[fid]).filter(f=>f.partners.length);
+      if(records.length!==2||records.some(f=>f.partners.length!==1)||!records.some(f=>f.status==="confirmed"))continue;
+      const [a,b]=records.map(f=>f.partners[0]);
+      // Do not visually pair alternative candidates for the same parental
+      // role, unknown roles, or members of an existing multi-person block.
+      if(!["FM","MF"].includes(people[a].sex+people[b].sex))continue;
+      if(blocks.get(root(a)).length!==1||blocks.get(root(b)).length!==1||level(scc.get(root(a)))!==level(scc.get(root(b))))continue;
+      suggest(a,b,child);suggest(b,a,child);
+    }
+    for(const [a,peers] of beside){
+      if(peers.size!==1)continue;
+      const [[b,shared]]=peers;
+      if(cmp(a,b)>=0||beside.get(b).size!==1)continue;
+      const row=rows[level(scc.get(root(a)))];
+      const [lo,hi]=[row.findIndex(block=>block.id===a),row.findIndex(block=>block.id===b)].sort((u,v)=>u-v);
+      if(hi-lo<=1)continue;
+      const target=shared.reduce((sum,c)=>sum+localX.get(c),0)/shared.length;
+      const left=localX.get(row[lo].id)+.5,right=localX.get(row[hi].id)-.5;
+      // Slide the more distant parent to the nearer one. Existing partnership
+      // blocks and the relative order of every unrelated block stay intact.
+      if(Math.abs(target-left)<=Math.abs(target-right))row.splice(lo+1,0,row.splice(hi,1)[0]);
+      else row.splice(hi-1,0,row.splice(lo,1)[0]);
+      positions(row);
+    }
     // Reserve separate tracks for departure, long-union collection, and arrivals.
     // Row spacing grows with congestion; tracks never wrap via a modulo.
     const rankOf=p=>level(scc.get(root(p)));
