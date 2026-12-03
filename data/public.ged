@@ -103,6 +103,7 @@
 2 RELA Possible kinship
 2 _HYPOTHESIS KINSHIP
 1 FAMS @F65@
+1 FAMC @F68@
 0 @H07@ INDI
 1 NAME Иван Сафронович /Лупашин/
 2 GIVN Иван Сафронович
@@ -123,6 +124,7 @@
 2 RELA Possible kinship
 2 _HYPOTHESIS KINSHIP
 1 FAMS @F66@
+1 FAMC @F72@
 0 @H11@ INDI
 1 NAME Мария Григорьевна /Ломанова/
 2 GIVN Мария Григорьевна
@@ -190,7 +192,7 @@
 1 RESI
 2 DATE 1930
 2 PLAC Верхний Тагил
-1 FAMC @F27@
+1 FAMC @F08@
 1 FAMC @F47@
 0 @H18@ INDI
 1 NAME Анна Павловна /Масленникова/
@@ -209,7 +211,7 @@
 1 RESI
 2 DATE 1930
 2 PLAC Верхний Тагил
-1 FAMC @F27@
+1 FAMC @F08@
 1 FAMC @F47@
 0 @I03@ INDI
 1 NAME Сергей Иванович /Лупашин/
@@ -372,7 +374,6 @@
 1 SEX F
 1 FAMS @F08@
 1 SOUR @S30@
-1 FAMS @F27@
 1 _STATUS CONFIRMED
 1 SOUR @S15@
 1 BIRT
@@ -404,7 +405,6 @@
 1 FAMS @F08@
 1 SOUR @S30@
 1 FAMC @F36@
-1 FAMS @F27@
 1 _STATUS CONFIRMED
 1 SOUR @S15@
 1 BIRT
@@ -561,7 +561,7 @@
 1 SEX M
 1 FAMS @F13@
 1 FAMC @F47@
-1 FAMC @F27@
+1 FAMC @F08@
 1 _STATUS CONFIRMED
 1 SOUR @S15@
 1 BIRT
@@ -989,6 +989,14 @@
 1 SOUR @S30@
 1 _STATUS CONFIRMED
 1 SOUR @S45@
+1 CHIL @I30@
+2 SOUR @S15@
+1 CHIL @H17@
+2 SOUR @S15@
+1 CHIL @H18@
+2 SOUR @S15@
+1 SOUR @S15@
+1 NOTE Иван назван сыном Павла и Арины (Ирины) в метрике 1898 г. Валентин, Мария и Анна названы детьми той же пары в карточке 1930 г.; Ивана в списке 1930 г. нет.
 0 @F09@ FAM
 1 _STATUS HYPOTHESIS
 1 WIFE @I20@
@@ -1122,15 +1130,6 @@
 1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/15466/
 1 NOTE ГАСО ф. Р-88, оп. 21, д. 55, л. 75.
 1 NOTE ГААОСО ф. Р-1, оп. 2, д. 16769 (15644), л. 29.
-0 @F27@ FAM
-1 _STATUS CONFIRMED
-1 HUSB @I19@
-1 WIFE @I18@
-1 CHIL @I30@
-1 CHIL @H17@
-1 CHIL @H18@
-1 SOUR @S15@
-1 NOTE Состав семьи по архивной карточке 1930 г.; Ивана в списке нет.
 0 @S16@ SOUR
 1 TITL Семейные сведения, подтверждённые владельцем древа; карточки Genotek
 1 NOTE Имя и родственная связь сверены по семейному древу.
@@ -1268,11 +1267,11 @@
 3 GIVN Efim Matveev
 3 SURN Maslenikov
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 1769
+2 DATE ABT 1768
 1 FAMC @F33@
 1 FAMS @F34@
 1 NAME Ефим Матвеевич /Маслеников/
@@ -1283,6 +1282,7 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Efim Matveevich
 3 SURN Maslenikov
+1 SOUR @S58@
 0 @I62@ INDI
 1 NAME Марина Тимофеева /Масленикова/
 2 GIVN Марина Тимофеева
@@ -1292,11 +1292,11 @@
 3 GIVN Marina Timofeeva
 3 SURN Maslenikova
 1 SEX F
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 1774
+2 DATE ABT 1768
 1 FAMS @F34@
 1 NAME Марина Тимофеевна /Масленикова/
 2 TYPE aka
@@ -1306,6 +1306,7 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Marina Timofeevna
 3 SURN Maslenikova
+1 SOUR @S58@
 0 @I63@ INDI
 1 NAME Ефим Ефимов /Маслеников/
 2 GIVN Ефим Ефимов
@@ -1315,11 +1316,11 @@
 3 GIVN Efim Efimov
 3 SURN Maslenikov
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 1801
+2 DATE ABT 1801
 1 FAMC @F34@
 1 FAMS @F35@
 1 NAME Ефим Ефимович /Маслеников/
@@ -1331,6 +1332,7 @@
 3 GIVN Efim Efimovich
 3 SURN Maslenikov
 1 SOUR @S56@
+1 SOUR @S58@
 0 @I64@ INDI
 1 NAME Анна Николаева /Масленикова/
 2 GIVN Анна Николаева
@@ -1470,13 +1472,12 @@
 3 GIVN Pelageya Fyodorova
 3 SURN Merinova
 1 SEX F
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 1753
+2 DATE ABT 1751
 2 PLAC Верхний Тагил, Свердловская область
-1 FAMS @F38@
 1 NAME Пелагея Фёдоровна /Меринова/
 2 TYPE aka
 2 GIVN Пелагея Фёдоровна
@@ -1485,6 +1486,8 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Pelageya Fyodorovna
 3 SURN Merinova
+1 SOUR @S60@
+1 FAMS @F69@
 0 @I70@ INDI
 1 NAME Ефим Фёдоров /Меринов/
 2 GIVN Ефим Фёдоров
@@ -1494,11 +1497,11 @@
 3 GIVN Efim Fyodorov
 3 SURN Merinov
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 1779
+2 DATE ABT 1778
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMC @F38@
 1 FAMS @F39@
@@ -1510,21 +1513,33 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Efim Fyodorovich
 3 SURN Merinov
+1 SOUR @S60@
+1 FAMC @F69@
 0 @I71@ INDI
-1 NAME Мария /Меринова/
-2 GIVN Мария
+1 NAME Марья Фёдорова /Меринова/
+2 GIVN Марья Фёдорова
 2 SURN Меринова
-2 ROMN Mariya /Merinova/
+2 ROMN Marya Fyodorova /Merinova/
 3 TYPE Cyrillic transliteration
-3 GIVN Mariya
+3 GIVN Marya Fyodorova
 3 SURN Merinova
 1 SEX F
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 1766
-1 FAMS @F56@
+2 DATE ABT 1779
+1 FAMS @F39@
+1 NAME Мария Фёдоровна /Меринова/
+2 TYPE aka
+2 GIVN Мария Фёдоровна
+2 SURN Меринова
+2 ROMN Mariya Fyodorovna /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Fyodorovna
+3 SURN Merinova
+1 SOUR @S60@
+1 SOUR @S63@
 0 @I72@ INDI
 1 NAME Гаврил /Титов/
 2 GIVN Гаврил
@@ -1557,7 +1572,6 @@
 2 SOUR @S49@
 2 NOTE 20 января по старому стилю.
 1 FAMC @F39@
-1 FAMC @F56@
 1 FAMS @F41@
 1 NAME Иван Ефимович /Меринов/
 2 TYPE aka
@@ -1713,11 +1727,19 @@
 1 WIFE @I60@
 1 CHIL @I61@
 0 @F34@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 HUSB @I61@
 1 WIFE @I62@
 1 CHIL @I63@
+1 SOUR @S58@
+1 MARR Y
+2 SOUR @S58@
+1 CHIL @I123@
+1 CHIL @I124@
+1 CHIL @I125@
+1 CHIL @I126@
+1 CHIL @I128@
 0 @F35@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S30@
@@ -1747,7 +1769,6 @@
 1 _STATUS HYPOTHESIS
 1 SOUR @S30@
 1 HUSB @I68@
-1 WIFE @I69@
 1 CHIL @I70@
 0 @F39@ FAM
 1 _STATUS CONFIRMED
@@ -1755,6 +1776,16 @@
 1 HUSB @I70@
 1 CHIL @I73@
 1 SOUR @S49@
+1 WIFE @I71@
+1 SOUR @S60@
+1 SOUR @S62@
+1 SOUR @S63@
+1 MARR Y
+2 SOUR @S60@
+1 NOTE В росписи 1812 г. семилетний Иван и трёхлетняя Евдокия названы детьми Ефима и Марьи. Метрики Ивана и Евдокии называют одного отца, а венчание Евдокии подтверждает имя и фамилию матери. Дата брака родителей неизвестна.
+1 SOUR @S64@
+1 CHIL @I130@
+1 CHIL @I131@
 0 @F40@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S30@
@@ -1819,8 +1850,15 @@
 1 FAMC @F63@
 1 FAMS @F64@
 1 BIRT
-2 DATE ABT 1832
+2 DATE 18 AUG 1831
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд
+2 SOUR @S61@
 2 SOUR @S57@
+1 CHR
+2 DATE 19 AUG 1831
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд
+2 SOUR @S61@
+1 SOUR @S61@
 0 @I89@ INDI
 1 NAME Константин Осипов /Масленников/
 2 GIVN Константин Осипов
@@ -2117,11 +2155,6 @@
 1 NOTE УР-17. Ф. 6, оп. 3, д. 324, л. 601; д. 325, л. 599; № 24.
 1 NOTE https://metriki.gaso-ural.ru/show/images/2259787/
 1 NOTE https://metriki.gaso-ural.ru/show/images/2263952/
-0 @F56@ FAM
-1 _STATUS HYPOTHESIS
-1 SOUR @S30@
-1 WIFE @I71@
-1 CHIL @I73@
 0 @S49@ SOUR
 1 TITL ГАСО: запись о рождении Ивана Меринова, 1805
 1 NOTE УР-22. Ф. 6, оп. 1, д. 34, л. 1, ч. I, № 2. Мать не названа.
@@ -2356,6 +2389,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 FAMS @F63@
+1 SOUR @S61@
 0 @I115@ INDI
 1 NAME Анна Петрова
 2 GIVN Анна Петрова
@@ -2374,6 +2408,11 @@
 1 CHIL @I80@
 1 SOUR @S57@
 1 NOTE В ревизии прямо названа матерью Максима. Мать Григория не установлена.
+1 HUSB @I129@
+1 MARR Y
+2 SOUR @S61@
+1 SOUR @S61@
+1 NOTE Запись о рождении 1831 года прямо называет отца Федота и его законную жену Матрёну.
 0 @F64@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I80@
@@ -2431,4 +2470,298 @@
 1 NOTE В послевоенном донесении, строка 4, названа жена Татьяна. Отчество и регистрация брака не установлены.
 1 MARR Y
 2 SOUR @S55@
+0 @S58@ SOUR
+1 TITL ГАСО: исповедная ведомость Знаменской церкви Верхне-Тагильского завода, 1812, двор № 72
+1 NOTE Ф. 24, оп. 23, д. 7081а, л. 139. https://metriki.gaso-ural.ru/show/images/1754692/
+1 NOTE Ефим Матвеев Масленников, 44; жена Марина Тимофеева, 44; дети: Мирон, Ефим, Леонтий, Дарья, Офимья (написание в источнике), Анна. Возрасты не равны точным годам рождения.
+0 @I123@ INDI
+1 NAME Мирон Ефимов /Маслеников/
+2 GIVN Мирон Ефимов
+2 SURN Маслеников
+2 ROMN Miron Efimov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Miron Efimov
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S58@
+1 _PUBLIC Y
+1 FAMC @F34@
+1 BIRT
+2 DATE ABT 1797
+2 SOUR @S58@
+0 @I124@ INDI
+1 NAME Леонтий Ефимов /Маслеников/
+2 GIVN Леонтий Ефимов
+2 SURN Маслеников
+2 ROMN Leonty Efimov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonty Efimov
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S58@
+1 _PUBLIC Y
+1 FAMC @F34@
+1 BIRT
+2 DATE ABT 1809
+2 SOUR @S58@
+0 @I125@ INDI
+1 NAME Дарья Ефимова /Масленикова/
+2 GIVN Дарья Ефимова
+2 SURN Масленикова
+2 ROMN Darya Efimova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Efimova
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S58@
+1 _PUBLIC Y
+1 FAMC @F34@
+1 BIRT
+2 DATE ABT 1794
+2 SOUR @S58@
+0 @I126@ INDI
+1 NAME Анна Ефимова /Масленикова/
+2 GIVN Анна Ефимова
+2 SURN Масленикова
+2 ROMN Anna Efimova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Efimova
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S58@
+1 _PUBLIC Y
+1 FAMC @F34@
+1 BIRT
+2 DATE ABT 1811
+2 SOUR @S58@
+0 @I128@ INDI
+1 NAME Офимья Ефимова /Масленикова/
+2 GIVN Офимья Ефимова
+2 SURN Масленикова
+2 ROMN Ofimya Efimova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ofimya Efimova
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S58@
+1 _PUBLIC Y
+1 FAMC @F34@
+1 BIRT
+2 DATE ABT 1802
+2 SOUR @S58@
+0 @S59@ SOUR
+1 TITL ГАПО: сельскохозяйственная перепись 1917 года, Базарная Кеньша, двор Осипа Фёдорова
+1 NOTE Ф. 158, оп. 3, д. 2622, карточка № 16, файл 00000102.JPG. Осип Фёдорович, 57, жена 55, сыновья 15, 19, 23 лет, без имён.
+1 NOTE https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx?NodeId=166790&NodeType=9
+0 @I127@ INDI
+1 NAME Осип Фёдорович /Лупашин/
+2 GIVN Осип Фёдорович
+2 SURN Лупашин
+2 ROMN Osip Fyodorovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Osip Fyodorovich
+3 SURN Lupashin
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S59@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1860
+2 SOUR @S59@
+1 RESI
+2 DATE 1917
+2 PLAC Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S59@
+1 FAMS @F68@
+0 @F68@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I127@
+1 CHIL @H06@
+1 SOUR @S59@
+1 SOUR @S7@
+1 SOUR @S54@
+1 NOTE Родство предположительно: в 1917 г. у Осипа записан безымянный сын 15 лет; Егору 1902 г. рождения было бы около 15. Совпадают село, фамилия и имя возможного отца по отчеству Егора. Для проверки нужна метрическая запись.
+0 @S65@ SOUR
+1 TITL ГАПО: сельскохозяйственная перепись 1917 года, Базарная Кеньша, двор Сафрона Евфимова
+1 NOTE Ф. 158, оп. 3, д. 2622, именная позиция 001797, файл 00000120.JPG. Сафрон и жена по 49 лет, сыновья 5, 17 (предварительно), 21, 25, без имён.
+1 NOTE https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx?NodeId=166808&NodeType=9
+0 @I135@ INDI
+1 NAME Сафрон Евфимович /Лупашин/
+2 GIVN Сафрон Евфимович
+2 SURN Лупашин
+2 ROMN Safron Evfimovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Safron Evfimovich
+3 SURN Lupashin
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S65@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1868
+2 SOUR @S65@
+1 RESI
+2 DATE 1917
+2 PLAC Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S65@
+1 FAMS @F72@
+0 @F72@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I135@
+1 CHIL @H07@
+1 SOUR @S65@
+1 SOUR @S7@
+1 SOUR @S55@
+1 NOTE Гипотеза: в 1917 у Сафрона один сын без имени, возраст предварительно читается 17; Иван 1900 г. р. подходит по возрасту, селению, фамилии и имени возможного отца. Для проверки нужна метрическая запись.
+0 @S60@ SOUR
+1 TITL ГАСО: исповедная ведомость 1812 года, Знаменская церковь Верхне-Тагильского завода, двор № 110
+1 NOTE Ф. 24, оп. 23, д. 7081а, л. 142 и 142 об. https://metriki.gaso-ural.ru/show/images/1754695/
+1 NOTE На обороте продолжается двор № 110: https://metriki.gaso-ural.ru/show/images/1754696/
+1 NOTE У вдовы Пелагеи Фёдоровой сыновья Макар, 45, и Ефим, 34; жена Ефима Марья Фёдорова, 33; их дети: Фёдор, 9, Иван, 7, Евдокия, 3. У этой семьи собственного написания фамилии не видно.
+1 NOTE Возраст Ивана подходит к крещению 1805 г. (УР-22), а в 1827 г. вдова Марья Фёдорова Меринова названа матерью невесты Евдокии (УР-25). В семейной схеме указан 1766 г.; возраст ведомости даёт около 1779 г. Имена и родство в архивных источниках согласуются, прежний год рождения не подтверждён.
+0 @S62@ SOUR
+1 TITL ГАСО: крещение Евдокии Мериновой, Верхне-Тагильский завод, 1809
+1 NOTE Ф. 6, оп. 3, д. 290, л. 194 об., запись о девочке № 16. https://metriki.gaso-ural.ru/show/images/472649/
+1 NOTE 26 июля родилась, 30 июля крещена (ст. ст.); дочь крестьянина Ефима Фёдорова Меринова. Мать в этой записи не названа.
+0 @S63@ SOUR
+1 TITL ГАСО: венчание Максима Лаптева и Евдокии Мериновой, 1827
+1 NOTE Ф. 6, оп. 3, д. 325, л. 599 об., № 28. https://metriki.gaso-ural.ru/show/images/2263953/
+1 NOTE 3 июля (ст. ст., 15 июля по новому стилю) венчаны крестьянин Максим Данилов Лаптев и девица Евдокия, дочь вдовы Марьи Фёдоровой Мериновой. Возрасты в записи не указаны.
+0 @I130@ INDI
+1 NAME Евдокия Ефимова /Меринова/
+2 TYPE maiden
+2 GIVN Евдокия Ефимова
+2 SURN Меринова
+2 ROMN Evdokiya Efimova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Efimova
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S62@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 7 AUG 1809
+2 SOUR @S62@
+1 CHR
+2 DATE 11 AUG 1809
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд
+2 SOUR @S62@
+1 FAMC @F39@
+1 FAMS @F70@
+0 @I131@ INDI
+1 NAME Фёдор Ефимов /Меринов/
+2 GIVN Фёдор Ефимов
+2 SURN Меринов
+2 ROMN Fyodor Efimov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Efimov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S60@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 22 FEB 1803
+2 SOUR @S64@
+1 CHR
+2 DATE 23 FEB 1803
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд
+2 SOUR @S64@
+1 SOUR @S64@
+1 FAMC @F39@
+0 @S64@ SOUR
+1 TITL ГАСО: крещение Фёдора Меринова, Верхне-Тагильский завод, 1803
+1 NOTE Ф. 6, оп. 3, д. 280, л. 54 об., № 8. https://metriki.gaso-ural.ru/show/images/463570/
+1 NOTE 10 февраля родился и 11 февраля крещён (ст. ст.), отец Ефим Фёдоров Меринов; мать не названа.
+0 @I134@ INDI
+1 NAME Максим Данилов /Лаптев/
+2 GIVN Максим Данилов
+2 SURN Лаптев
+2 ROMN Maksim Danilov /Laptev/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Danilov
+3 SURN Laptev
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S63@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F70@
+0 @F70@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I134@
+1 WIFE @I130@
+1 SOUR @S63@
+1 NOTE Оба первым браком, Знаменский приход Верхне-Тагильского завода.
+1 MARR
+2 DATE 15 JUL 1827
+2 SOUR @S63@
+0 @I132@ INDI
+1 NAME Макар
+2 GIVN Макар
+2 ROMN Makar
+3 TYPE Cyrillic transliteration
+3 GIVN Makar
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S60@
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1767
+2 SOUR @S60@
+1 NOTE В росписи Макар — сын Пелагеи и брат Ефима. Фамилия для Макара не выписана отдельно.
+1 FAMC @F69@
+1 FAMS @F71@
+0 @F69@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I69@
+1 CHIL @I70@
+1 CHIL @I132@
+1 SOUR @S60@
+1 NOTE Два сына вдовы Пелагеи названы прямо. Имя их отца исповедная ведомость не приводит.
+0 @I133@ INDI
+1 NAME Ульяна Кирилова
+2 GIVN Ульяна Кирилова
+2 ROMN Ulyana Kirilova
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana Kirilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S60@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F71@
+0 @F71@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I132@
+1 WIFE @I133@
+1 SOUR @S60@
+1 NOTE Ульяна прямо названа женой Макара; девичья фамилия неизвестна.
+1 MARR Y
+2 SOUR @S60@
+0 @S61@ SOUR
+1 TITL ГАСО: крещение Максима, Верхне-Тагильский завод, 1831
+1 NOTE Ф. 6, оп. 1, д. 68, л. 557, № 56, Знаменская церковь. https://metriki.gaso-ural.ru/show/images/81169/
+1 NOTE 6 августа родился, 7 августа крещён (ст. ст.); отец Федот Стефанов Маслеников, мать Матрёна Яковлева, законная жена. В новом стиле 18 и 19 августа.
+1 NOTE Имя матери и возраст Максима совпадают с ревизией 1858 года, двор № 123. Прямой связи с двором Ефима Ефимова в этих бумагах нет.
+0 @I129@ INDI
+1 NAME Федот Стефанов /Маслеников/
+2 GIVN Федот Стефанов
+2 SURN Маслеников
+2 ROMN Fedot Stefanov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedot Stefanov
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S61@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F63@
 0 TRLR

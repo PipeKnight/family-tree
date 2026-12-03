@@ -429,6 +429,20 @@ def build_data(roots, public=False, bookmarks=None):
                     found.append(person_key)
         return found
 
+    # GEDCOM can give a person several child-to-family links, e.g. for
+    # adoption or foster care. These != birth links do not count as additional
+    # biological parents and must not be coalesced with another family route.
+    distinct_memberships = set()
+    for person_ref, person_node in people.items():
+        for link in person_node.all("FAMC"):
+            if (link.get("PEDI").strip().upper() not in {"", "BIRTH"}
+                    or link.get("STAT").strip().upper() in {"CHALLENGED", "DISPROVEN"}):
+                distinct_memberships.add((person_ref, link.value))
+        for event in person_node.all("ADOP"):
+            distinct_memberships.update((person_ref, link.value) for link in event.all("FAMC"))
+
+    biological_parents = {}
+    possible_biological_parents = {}
     for ref, node in families.items():
         key = aliases[ref]
         if public and node.all("RESN"):
@@ -449,6 +463,13 @@ def build_data(roots, public=False, bookmarks=None):
             ),
             "status": field_status(node),
         }
+        for member in node.all("CHIL"):
+            if (member.value, ref) in distinct_memberships:
+                tree["families"][key]["distinctParentage"] = True
+            else:
+                parent_map = (biological_parents if tree["families"][key]["status"] == "confirmed"
+                              else possible_biological_parents)
+                parent_map.setdefault(aliases[member.value], set()).update(partners)
         for person in partners:
             tree["people"][person]["asParent"].append(key)
         for person in children:
@@ -461,6 +482,12 @@ def build_data(roots, public=False, bookmarks=None):
             for child in node.all(tag):
                 if child.value not in families or aliases[child.value] not in tree["people"][key][kind]:
                     raise ValueError(f"{key}: inconsistent {tag} family pointer")
+    for person, parents in biological_parents.items():
+        if len(parents) > 2:
+            raise ValueError(f"{person}: more than two confirmed biological parents")
+        if len(parents) == 2 and possible_biological_parents.get(person, set()) - parents:
+            raise ValueError(f"{person}: another possible biological parent alongside two confirmed parents; "
+                             "record the alternative as a research link or qualify the parentage")
     if public and (owner := tree.get("home")):
         person = tree["people"][owner]
         if person["asParent"] or len(person["asChild"]) != 1:
