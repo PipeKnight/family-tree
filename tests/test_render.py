@@ -455,6 +455,21 @@ for(const [raw,expected] of [
   ["@#DHEBREW@ 3 CSH 5660","@#DHEBREW@ 3 CSH 5660"],
   ["(после пожара)","(после пожара)"],["",""]
 ]) assert.equal(readableDate(raw),expected,raw);
+for(const [birth,death,expected] of [
+  ["1706","1785","1706 - 1785"],
+  ["ABT 1874","1930","ок. 1874 - 1930"],
+  ["","1785","н/д - 1785"],
+  ["1742","","1742 - н/д"],
+  ["","","н/д - н/д"],
+  ["7 JUL 1999","2 DEC 2037","07.07.1999 - 02.12.2037"],
+  ["NOV 1841","ABT 1875","11.1841 - ок. 1875"],
+  ["ABT 20 JAN 1805","","ок. 20.01.1805 - н/д"],
+  ["BEF 1851","BET 1852 AND 1860","до 1851 - 1852…1860"]
+]){
+  const person={masked:false,birth:{date:birth},death:{date:death}};
+  assert.equal(boardLifeSpan(person),expected);
+  assert.equal(boardLifeSpan({...person,masked:true}),"");
+}
 """
         subprocess.run(["node", "-e", js.replace("FUNCTIONS", localized)], check=True)
 
@@ -575,8 +590,8 @@ for (const cw of [390,1280]){
       assert(p.masked);assert.equal(p.sex,"");assert.deepEqual(p.aliases,[]);assert.deepEqual(p.romanized,[]);
       assert.deepEqual(p.birth,{date:"",place:""});assert.deepEqual(p.death,{date:"",place:""});
     }
-    assert(byPerson(home).children.some(n=>n.textContent==="Рождение: 7 июля 1999"));
-    assert(!byPerson(home).children.some(n=>n.textContent?.startsWith("Смерть:")));
+    assert.deepEqual(byPerson(home).children.filter(n=>n.className==="node-date")
+      .map(n=>n.textContent),["07.07.1999 - н/д"]);
     for(const id of [...relatives(home),sibling])
       assert(!byPerson(id).children.some(n=>n.className==="node-date"));
     byPerson(home).emit("click");
@@ -599,7 +614,14 @@ for (const cw of [390,1280]){
   const localDate=value=>vm.runInContext("readableDate("+JSON.stringify(value)+")",context);
   const birthLabel="Рождение: "+localDate(dated.birth.date), deathLabel="Смерть: "+localDate(dated.death.date);
   const dateLabels=n=>n.children.filter(c=>c.className==="node-date"||c.className==="summary-date").map(c=>c.textContent);
-  assert.deepEqual(dateLabels(dNode),[birthLabel,deathLabel]);
+  const lifespan=vm.runInContext("boardLifeSpan("+JSON.stringify(dated)+")",context);
+  assert.deepEqual(dateLabels(dNode),[lifespan]);
+  assert(!dateLabels(dNode)[0].includes("Рождение:"));
+  assert(!dateLabels(dNode)[0].includes("Смерть:"));
+  const bothUnknown=Object.keys(data.people).find(id=>!data.people[id].masked
+    && !data.people[id].birth.date && !data.people[id].death.date);
+  assert(bothUnknown);
+  assert.deepEqual(dateLabels(byPerson(bothUnknown)),["н/д - н/д"]);
   assert(dNode.getAttribute("aria-label").includes(deathLabel));
   click("search-toggle");
   get("query").value=localDate(dated.death.date);get("query").emit("input");

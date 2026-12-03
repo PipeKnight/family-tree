@@ -70,7 +70,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 @media(max-width:680px){#stage{height:clamp(26rem,61vh,34rem)}.graph-head{display:block}.graph-tools{margin-top:.55rem}.toolbar button,.graph-tools button,.graph-tools select{min-height:44px}.graph-tools{gap:.3rem}.graph-tools select{max-width:11rem}.graph-foot{display:block}.line-key{margin-bottom:.2rem}#finder .fields{grid-template-columns:1fr}}
 #stage-shell{position:relative}
 .n-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.node-date{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.node-date{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
 #stage{scrollbar-width:none;touch-action:pan-x pan-y}
 #stage::-webkit-scrollbar{display:none}
 #regions{position:absolute;inset:0;pointer-events:none}
@@ -168,13 +168,16 @@ const russianMonths = {
   JUL:["июль","июля","июлем"], AUG:["август","августа","августом"], SEP:["сентябрь","сентября","сентябрём"],
   OCT:["октябрь","октября","октябрём"], NOV:["ноябрь","ноября","ноябрём"], DEC:["декабрь","декабря","декабрём"]
 };
-function datePart(value,monthCase=0) {
+function dateParts(value) {
   // Format the reported date, not a calendar conversion. Leave unsupported
   // calendars and unparsed phrases intact instead of guessing at precision.
   const m = /^(?:(@#D(?:GREGORIAN|JULIAN)@|GREGORIAN|JULIAN) )?(?:(?:(0?[1-9]|[12][0-9]|3[01]) )?([A-Z]{3}) )?([0-9]{1,4}(?:\/[0-9]{1,4})?)(?: (BCE)| ?(B\.C\.))?$/.exec(value);
+  return m && (!m[3] || Object.hasOwn(russianMonths,m[3])) ? m : null;
+}
+function datePart(value,monthCase=0) {
+  const m = dateParts(value);
   if (!m) return "";
   const [,calendar,day,month,year,bce,bc] = m;
-  if (month && !Object.hasOwn(russianMonths,month)) return "";
   return [day && String(Number(day)),month && russianMonths[month][day ? 1 : monthCase],year,
           (bce || bc) && "до н. э.",calendar?.includes("JULIAN") && "(ст. ст.)"].filter(Boolean).join(" ");
 }
@@ -198,6 +201,39 @@ function readableDate(raw) {
     if (one) return "предположительно " + one + " " + m[2];
   }
   return datePart(value) || raw;
+}
+const dateMonthNumber = Object.fromEntries(
+  Object.keys(russianMonths).map((month,index)=>[month,String(index+1).padStart(2,"0")])
+);
+function compactDate(raw) {
+  const value = raw.trim().replace(/\s+/g," ");
+  function numeric(part) {
+    const m = dateParts(part);
+    if (!m) return "";
+    const [,calendar,day,month,year,bce,bc] = m;
+    const date = [day && day.padStart(2,"0"),month && dateMonthNumber[month],year]
+      .filter(Boolean).join(".");
+    return date + ((bce || bc) ? " до н. э." : "")
+      + (calendar?.includes("JULIAN") ? " ст. ст." : "");
+  }
+  const limits = /^(BET|FROM) (.+?) (AND|TO) (.+)$/.exec(value);
+  if (limits && (limits[1] === "BET") === (limits[3] === "AND")) {
+    const first = numeric(limits[2]), last = numeric(limits[4]);
+    if (first && last) return first+"…"+last;
+  }
+  const modifier = /^(ABT|CAL|EST|BEF|AFT|FROM|TO) (.+)$/.exec(value);
+  if (modifier) {
+    const date = numeric(modifier[2]);
+    const prefixes = {ABT:"ок. ",CAL:"ок. ",EST:"ок. ",BEF:"до ",AFT:"после ",FROM:"с ",TO:"по "};
+    if (date) return prefixes[modifier[1]]+date;
+  }
+  const interpreted = /^INT (.+?) \(.+\)$/.exec(value);
+  if (interpreted && numeric(interpreted[1])) return "ок. "+numeric(interpreted[1]);
+  return numeric(value) || "н/д";
+}
+function boardLifeSpan(person) {
+  if (person.masked) return "";
+  return compactDate(person.birth.date)+" - "+compactDate(person.death.date);
 }
 function lifeEvents(person) {
   if (person.masked) return [];
@@ -652,7 +688,13 @@ function graph() {
     const chip=create("span",letters,"chip");chip.setAttribute("aria-hidden","true");
     if(p.status==="hypothesis")chip.append(create("span","?","question"));
     b.append(chip,create("span",p.name,"n-name"));
-    const dates=dateRows(b,p,"span","node-date");
+    const dates=lifeEvents(p).filter(event=>event.date).map(({label,date})=>label+": "+date);
+    const lifespan=boardLifeSpan(p);
+    if(lifespan){
+      const row=create("span",lifespan,"node-date");
+      row.setAttribute("title",dates.join(" · ") || lifespan);
+      b.append(row);
+    }
     b.setAttribute("aria-controls","graph-details");b.setAttribute("aria-expanded","false");
     b.setAttribute("aria-label",[p.name+(p.status==="hypothesis"?", гипотеза":""),evidenceHint(p),...dates,"Открыть сведения"].filter(Boolean).join(". "));
     b.addEventListener("click",()=>selectPerson(v.id,true));
