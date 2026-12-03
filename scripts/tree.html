@@ -62,7 +62,10 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .node{position:absolute;transform:translateX(-50%);width:162px;padding:0 4px;display:flex;flex-direction:column;align-items:center;text-align:center;background:none;border:0;border-radius:.65rem;line-height:1.22}.node:hover{background:none}.node:focus-visible{outline-offset:1px}
 .chip{display:grid;place-items:center;position:relative;width:52px;height:53px;flex-shrink:0;border-radius:16px;background:#dfe9e5;color:#2e544a;border:1px solid #aebfb7;font:680 22px/1 system-ui,sans-serif;letter-spacing:-.05em;box-shadow:0 2px 3px #16283f10}
 .sex-M .chip{background:#dcecff;color:#315d93;border-color:#acc8e9}.sex-F .chip{background:#f9e1eb;color:#934d70;border-color:#e4bbce}
-.node:hover .chip{box-shadow:0 0 0 3px #9fb5bd75}.node.is-focus .chip{outline:2.5px solid #24665e;outline-offset:3px}
+.node:hover .chip{box-shadow:0 0 0 3px #9fb5bd75}
+.node.is-focus{z-index:1}
+.node.is-focus .chip::before{content:"";position:absolute;left:50%;top:50%;width:calc(100% + 6px);height:calc(100% + 6px);box-sizing:content-box;transform:translate(-50%,-50%);border:var(--selection-ring,3px) solid #075748;border-radius:calc(18px + var(--selection-ring,3px));outline:var(--selection-halo,2px) solid white;pointer-events:none}
+@media(forced-colors:active){.node.is-focus .chip::before{forced-color-adjust:none;border-color:CanvasText;outline-color:Canvas}}
 .n-name{font-weight:650;font-size:13px;margin-top:8px;line-height:1.25;overflow-wrap:anywhere;max-width:100%}.node-date{font-size:11px;line-height:1.25;color:#435760;margin-top:2px;max-width:100%;overflow-wrap:anywhere}
 .summary-date,.identity-hint,.maiden-name{display:block;color:var(--muted);font-size:.84rem;margin-top:.14rem}
 .identity-hint,.maiden-name{overflow-wrap:anywhere}
@@ -926,9 +929,11 @@ function sizeWorld(){
   // singleton at the edge, be centered without changing the model coordinates.
   const w=stage.clientWidth,h=stage.clientHeight;
   space.style.width=Math.ceil(diagram.w*zoom+w)+"px";space.style.height=Math.ceil(diagram.h*zoom+h)+"px";
-  world.style.width=diagram.w+"px";world.style.height=diagram.h+"px";
-  world.style.left=w/2+"px";world.style.top=h/2+"px";
-  world.style.transform="scale("+zoom+")";
+  // Compensate for the world transform so the selection outline does not
+  // disappear at small zoom. Taper only at overview scales to avoid crowding.
+  const ring=Math.min(3,Math.max(1.25,28*zoom))/zoom;
+  const halo=Math.min(2,Math.max(.5,14*zoom))/zoom;
+  world.style.cssText=`width:${diagram.w}px;height:${diagram.h}px;left:${w/2}px;top:${h/2}px;transform:scale(${zoom});--selection-ring:${ring}px;--selection-halo:${halo}px`;
 }
 function focusCamera(id, initial=false) {
   if(!stage.clientWidth)return;
