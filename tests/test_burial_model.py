@@ -1,0 +1,52 @@
+"""Burial remains separate from death and minimized approvals remain narrow."""
+import json
+from pathlib import Path
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import render
+
+
+def parse_project(src):
+    return render.build_data(render.parse(src), public=True)
+
+
+class BurialModelTests(unittest.TestCase):
+    def setUp(self):
+        self.public = (ROOT / 'data/public.ged').read_text(encoding="utf-8")
+
+    def test_all_five_and_no_unapproved_burials(self):
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        people = render.build_data(render.parse(self.public), public=True, bookmarks=bookmarks)["people"]
+        expected = {"p48", "p96", "p97", "p98", "p99"}
+        actual = {ref for ref, person in people.items() if person["burial"]["place"]}
+        self.assertEqual(actual, expected)
+        for ref in expected:
+            self.assertEqual(people[ref]["burial"], {"date":"", "place":"Лукьяново"})
+            self.assertEqual(people[ref]["death"], {"date":"", "place":""})
+            self.assertTrue(people[ref]["deathRecorded"])
+
+    def test_minimized_permission_not_generalized(self):
+        for burial in ("1 BURI\n2 PLAC Другое село\n", "1 BURI\n2 PLAC Лукьяново\n2 DATE 2020\n",
+                       "1 BURI\n2 PLAC Лукьяново\n3 NOTE unwanted\n"):
+            with self.subTest(burial=burial), self.assertRaisesRegex(ValueError, "individually approved locality"):
+                parse_project(self.public.replace("1 BURI\n2 PLAC Лукьяново\n", burial, 1))
+        for ref in ("@I109@", "@I49@", "@I52@"):
+            supplied = self.public.replace(f"0 {ref} INDI\n",f"0 {ref} INDI\n1 BURI\n2 PLAC Лукьяново\n",1)
+            with self.subTest(ref=ref), self.assertRaisesRegex(ValueError, "unsupported"):
+                parse_project(supplied)
+
+    def test_historical_death_place_and_burial_place_remain_distinct(self):
+        ref = "@I136@"
+        supplied = self.public.replace(f"0 {ref} INDI\n",f"0 {ref} INDI\n1 DEAT\n2 PLAC Екатеринбург\n1 BURI\n2 DATE 1870\n2 PLAC Верхний Тагил\n",1)
+        p = next(p for p in parse_project(supplied)["people"].values() if p["burial"]["place"] == "Верхний Тагил")
+        self.assertEqual(p["death"], {"date":"", "place":"Екатеринбург"})
+        self.assertEqual(p["burial"], {"date":"1870", "place":"Верхний Тагил"})
+        with self.assertRaisesRegex(ValueError, "burial place must be a locality"):
+            parse_project(supplied.replace("2 DATE 1870\n2 PLAC Верхний Тагил\n","2 DATE 1870\n2 PLAC улица Городская\n",1))
+
+
+if __name__ == "__main__":
+    unittest.main()

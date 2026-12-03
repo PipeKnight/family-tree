@@ -1,0 +1,35 @@
+"""Rendering tests for independently documented death and burial events."""
+import shutil
+import subprocess
+import unittest
+from pathlib import Path
+
+
+@unittest.skipUnless(shutil.which("node"), "Node required for card UI tests")
+class CardEventTests(unittest.TestCase):
+    def test_death_and_burial_do_not_substitute_for_each_other(self):
+        template = (Path(__file__).resolve().parents[1] / "scripts/tree.html").read_text(encoding="utf-8")
+        # Use the same event rendering shared by the tree detail and list profile.
+        funcs = template[template.index("const russianMonths"):template.index("const ids =")]
+        js = r"""
+const assert=require("node:assert/strict");
+const create=(tag,textContent)=>({tag,textContent});
+FUNCTIONS
+const known={birth:{date:"1935",place:"Село"},death:{date:"",place:"Астрахань"},deathRecorded:true};
+function rows(person) {
+  const values=[];eventRows({append(node){values.push(node.textContent);}},person);return values;
+}
+assert.deepEqual(rows(known),["Рождение: 1935 · Село","Смерть: Астрахань"]);
+const cemetery={date:"7 NOV 2020",place:"Москва, кладбище"};
+assert.deepEqual(rows({...known,burial:cemetery}),["Рождение: 1935 · Село","Смерть: Астрахань","Захоронение: 7 ноября 2020 · Москва, кладбище"]);
+assert.deepEqual(rows({...known,burial:{date:"",place:cemetery.place}}).slice(-1),["Захоронение: Москва, кладбище"]);
+assert.deepEqual(rows({...known,burial:{date:"NOV 2020",place:""}}).slice(-1),["Захоронение: ноябрь 2020"]);
+assert.deepEqual(rows({...known,burial:{date:"",place:""}}),rows(known));
+const burialOnly={birth:{date:"",place:""},death:{date:"",place:""},burial:cemetery};
+assert.deepEqual(rows(burialOnly),["Захоронение: 7 ноября 2020 · Москва, кладбище"]);
+assert.deepEqual(rows({...known,death:{date:"",place:""}}).slice(-1),["Смерть: дата неизвестна"]);
+assert.deepEqual(rows({...known,burial:cemetery,masked:true}),[]);
+assert.equal(boardLifeSpan({...known,burial:cemetery}),"1935 - н/д");
+assert(!lifeEvents({...known,burial:cemetery}).some(e=>e.label==="Захоронение"));
+"""
+        subprocess.run(["node", "-"], input=js.replace("FUNCTIONS", funcs), text=True, check=True)

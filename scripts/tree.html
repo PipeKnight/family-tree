@@ -292,8 +292,15 @@ function dateRows(host,person,tag,style) {
   }
   return dates;
 }
+function cardEvents(person) {
+  const events=lifeEvents(person);
+  if (!person.masked && person.burial) {
+    events.push({label:"Захоронение",date:readableDate(person.burial.date),place:person.burial.place});
+  }
+  return events;
+}
 function eventRows(host,person) {
-  for (const {label,date,place} of lifeEvents(person)) {
+  for (const {label,date,place} of cardEvents(person)) {
     const details=[date,place].filter(Boolean).join(" · ") ||
       (label === "Смерть" && person.deathRecorded ? "дата неизвестна" : "");
     if (details) host.append(create("p",label+": "+details));
