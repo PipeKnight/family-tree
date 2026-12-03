@@ -110,6 +110,8 @@ IDENTITY_HINTS = {
 # This is individual consent, not a way to make other living records public.
 OWNER_XREF = "@I52@"
 OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
+# Explicit family testimony authorizes only this burial locality, not dates or other events.
+APPROVED_BURIAL_PLACES = dict.fromkeys(("@I44@", "@I105@", "@I106@", "@I107@", "@I108@"), "Лукьяново")
 PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@I94@"}
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 VETTED_DATE = re.compile(r"(?:(?:([0-9]{1,2}) )?(" + "|".join(MONTHS) + r") )?([0-9]{4})")
@@ -202,6 +204,31 @@ def association_kind(node, *, minimized=False):
     return kind
 
 
+def vetted_burial_event(event, key):
+    """Project a single burial locality/date independently from the death."""
+    if event.value not in {"", "Y"} or not event.children or len(event.children) > 2:
+        raise ValueError(f"{key}: invalid public burial event")
+    seen = set()
+    for part in event.children:
+        if part.tag not in {"PLAC", "DATE"} or part.tag in seen or part.children:
+            raise ValueError(f"{key}: unsupported public burial event field")
+        seen.add(part.tag)
+        if part.tag == "PLAC":
+            if not LOCALITY.fullmatch(part.value) or ADDRESS_WORD.search(part.value):
+                raise ValueError(f"{key}: public burial place must be a locality")
+        else:
+            match = VETTED_DATE.fullmatch(part.value)
+            if not match:
+                raise ValueError(f"{key}: invalid public burial date")
+            day, month, year = match.groups()
+            try:
+                value = date(int(year), MONTHS.index(month) + 1 if month else 1, int(day or 1))
+            except ValueError:
+                raise ValueError(f"{key}: invalid public burial date") from None
+            if value > date.today():
+                raise ValueError(f"{key}: public burial date is in the future")
+
+
 def public_mode(node, key):
     """Check all person fields for minimized records, not just output fields."""
     approvals = node.all("_PUBLIC")
@@ -252,6 +279,12 @@ def public_mode(node, key):
         allowed |= {"SEX", "SOUR", "_IDENTITY", "_NAME_EVIDENCE"}
     if mode == "NAMEONLY":
         allowed.add("ASSO")
+    approved_burial = APPROVED_BURIAL_PLACES.get(node.xref)
+    if mode in {"NAMEONLY", "GRANDPARENT"} and approved_burial:
+        allowed.add("BURI")
+        if len(node.all("BURI")) > 1:
+            raise ValueError(f"{key}: duplicate burial event")
+
     if mode == "GRANDPARENT":
         if node.xref not in GRANDPARENT_XREFS and node.xref not in APPROVED_ADDITIONAL_BIRTHS:
             raise ValueError(f"{key}: GRANDPARENT mode is not approved for this record")
@@ -273,6 +306,10 @@ def public_mode(node, key):
                 public_name_parts(item, key, maiden=item is not names[0] or item.get("TYPE") == "maiden")
         elif item.tag == "ASSO":
             association_kind(item, minimized=True)
+        elif item.tag == "BURI":
+            if item.value not in {"", "Y"} or len(item.children) != 1 or (
+                    (place := item.children[0]).tag != "PLAC" or place.children or place.value != approved_burial):
+                raise ValueError(f"{key}: burial fields outside the individually approved locality")
         elif mode == "GRANDPARENT" and item.tag in {"BIRT", "DEAT"}:
             if (approved := APPROVED_ADDITIONAL_BIRTHS.get(node.xref)) is not None:
                 if (item.tag != "BIRT" or len(item.children) != len(approved)
@@ -346,12 +383,17 @@ def build_data(roots, public=False, bookmarks=None):
         tree["redirects"] = redirects
     for ref, node in people.items():
         key = aliases[ref]
-        born, died = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT"))
+        born, died, buried = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT", "BURI"))
         mode = public_mode(node, key) if public else node.get("_PUBLIC_MODE") or "DATED"
         death_recorded = mode != "MASKED" and (
-            node.first("DEAT").value.strip().upper() == "Y" or bool(died["date"] or died["place"])
+            node.first("DEAT").value.strip().upper() == "Y"
+            or bool(died["date"] or died["place"] or buried["date"] or buried["place"])
         )
         if public and mode == "DATED":
+            if len(node.all("BURI")) > 1:
+                raise ValueError(f"{key}: duplicate burial event")
+            for burial in node.all("BURI"):
+                vetted_burial_event(burial, key)
             for tag in ("BIRT", "DEAT"):
                 if len(node.all(tag)) > 1 or len(node.first(tag).all("DATE")) > 1:
                     raise ValueError(f"{key}: ambiguous public event date")
@@ -387,6 +429,7 @@ def build_data(roots, public=False, bookmarks=None):
             "sex": node.get("SEX") if mode != "MASKED" and node.get("SEX") in {"F", "M"} else "",
             "birth": born,
             "death": died,
+            "burial": buried if mode != "MASKED" else {"date": "", "place": ""},
             "status": field_status(node),
             "asChild": [],
             "asParent": [],
