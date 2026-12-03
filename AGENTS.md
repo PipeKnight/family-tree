@@ -12,7 +12,7 @@
 ## Research tracking
 
 - Keep the Russian [source index](SOURCES.ru.md) current. Distinguish the original record, an index or transcription, and an unverified catalogue lead. Index every relevant public source used or mentioned, including incidental mentions, alternate editions, and secondary leads. List the exact facts and people supported, state what remains unproven, and group links by source type without treating mirrors as corroboration. Keep private correspondence and identifying details of living people out of the public index.
-- Track outgoing research as one Russian draft per file in [the request queue](requests/README.ru.md). Record the recipient, archive references, purpose, and current status. Use placeholders for the applicant and private attachments. A draft is not permission to send; mark requests as sent only after verification.
+- Track outgoing research as one Russian draft per file in [the request queue](requests/README.ru.md). Record the recipient, archive references, purpose, and current status. Use placeholders for the applicant and private attachments. A draft is not permission to send; mark requests as sent only after verification. Ask how to pay and what it costs without volunteering the payer’s location or country.
 
 ## GEDCOM, publication, and viewer
 
