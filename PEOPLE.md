@@ -20,10 +20,11 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Арина Ларионовна Масленникова | Arina Larionovna Maslennikova | Масленникова Арина Ларионовна |
 | Арина Масленникова | Arina Maslennikova |  |
 | Арина Хохлова | Arina Khokhlova |  |
-| Валентин Лупашин | Valentin Lupashin |  |
+| Валентин Васильевич Лупашин | Valentin Vasilevich Lupashin | Лупашин Валентин Васильевич |
 | Валентин Масленников | Valentin Maslennikov |  |
 | Валентин Павлович Масленников | Valentin Pavlovich Maslennikov | Масленников Валентин Павлович |
-| Валентина Лупашина | Valentina Lupashina |  |
+| Валентина Ивановна Лупашина | Valentina Ivanovna Lupashina | Лупашина Валентина Ивановна |
+| Валентина Ивановна Масленникова | Valentina Ivanovna Maslennikova | Масленникова Валентина Ивановна |
 | Валерий Масленников | Valerii Maslennikov |  |
 | Василий Лупашин | Vasilii Lupashin |  |
 | Владимир Глинских | Vladimir Glinskikh |  |

@@ -733,9 +733,13 @@
 3 GIVN Galina Petrovna
 3 SURN Lomanova
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC_MODE GRANDPARENT
 1 SEX F
 1 _STATUS CONFIRMED
+1 SOUR @S16@
+1 BIRT
+2 DATE 23 DEC 1935
+2 PLAC Лукьяново, Малоярославецкий район, Калужская область
 1 FAMC @F16@
 1 FAMS @F21@
 0 @I45@ INDI
@@ -745,36 +749,55 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Pyotr
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC_MODE GRANDPARENT
 1 SEX M
-1 _STATUS UNVERIFIED
+1 _STATUS CONFIRMED
+1 SOUR @S16@
 1 FAMS @F21@
 0 @I46@ INDI
-1 NAME Валентина /Лупашина/
-2 GIVN Валентина
+1 NAME Валентина Ивановна /Лупашина/
+2 GIVN Валентина Ивановна
 2 SURN Лупашина
-2 ROMN Valentina /Lupashina/
+2 ROMN Valentina Ivanovna /Lupashina/
 3 TYPE Cyrillic transliteration
-3 GIVN Valentina
+3 GIVN Valentina Ivanovna
 3 SURN Lupashina
+1 NAME Валентина Ивановна /Масленникова/
+2 TYPE maiden
+2 GIVN Валентина Ивановна
+2 SURN Масленникова
+2 ROMN Valentina Ivanovna /Maslennikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Ivanovna
+3 SURN Maslennikova
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC_MODE GRANDPARENT
 1 SEX F
-1 _STATUS UNVERIFIED
+1 _STATUS CONFIRMED
+1 SOUR @S17@
+1 BIRT
+2 DATE 10 OCT 1939
+2 PLAC Верхний Тагил, Свердловская область, Россия
 1 FAMC @F14@
 1 FAMS @F22@
 0 @I47@ INDI
-1 NAME Валентин /Лупашин/
-2 GIVN Валентин
+1 NAME Валентин Васильевич /Лупашин/
+2 GIVN Валентин Васильевич
 2 SURN Лупашин
-2 ROMN Valentin /Lupashin/
+2 ROMN Valentin Vasilevich /Lupashin/
 3 TYPE Cyrillic transliteration
-3 GIVN Valentin
+3 GIVN Valentin Vasilevich
 3 SURN Lupashin
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC_MODE GRANDPARENT
 1 SEX M
-1 _STATUS UNVERIFIED
+1 _STATUS CONFIRMED
+1 SOUR @S17@
+1 BIRT
+2 DATE 5 MAY 1939
+2 PLAC Базарная Кеньша, Никольский район, Пензенская область, Россия
+1 DEAT
+2 PLAC Новомичуринск, Пронский район, Рязанская область, Россия
 1 FAMC @F17@
 1 FAMS @F22@
 0 @I49@ INDI
@@ -860,7 +883,8 @@
 1 HUSB @I33@
 1 WIFE @I34@
 0 @F16@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
+1 SOUR @S16@
 1 HUSB @I36@
 1 CHIL @I44@
 0 @F17@ FAM
@@ -880,12 +904,14 @@
 1 WIFE @I42@
 1 HUSB @I43@
 0 @F21@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
+1 SOUR @S16@
 1 WIFE @I44@
 1 HUSB @I45@
 1 CHIL @I49@
 0 @F22@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
+1 SOUR @S17@
 1 WIFE @I46@
 1 HUSB @I47@
 1 CHIL @I50@
@@ -951,4 +977,11 @@
 1 CHIL @H17@
 1 CHIL @H18@
 1 SOUR @S15@
+0 @S16@ SOUR
+1 TITL Семейные сведения, подтверждённые владельцем древа; карточки Genotek
+1 NOTE Имя и родственная связь сверены по семейному древу.
+1 NOTE Дата и место рождения Галины Петровны по семейным сведениям, не по акту ЗАГС.
+0 @S17@ SOUR
+1 TITL Карточки Валентины Ивановны и Валентина Васильевича в Genotek; подтверждение семьи
+1 NOTE Даты, населённые пункты и девичья фамилия из семейных карточек.
 0 TRLR

@@ -28,3 +28,5 @@ After changing the public GEDCOM, regenerate the repository name index:
 ```sh
 python3 scripts/name_index.py data/public.ged > PEOPLE.md
 ```
+
+[Optional encrypted backup in the same repository](docs/private-backup.md).

@@ -132,6 +132,56 @@ class RendererTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.build(self.example.replace(old, new + "\n2 SURN invented"))
 
+    def grandparent_fixture(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        new = ("0 @I44@ INDI\n1 NAME Зоя /Примерова/\n"
+               "2 ROMN Zoya /Primerova/\n3 TYPE Cyrillic transliteration\n"
+               "3 GIVN Zoya\n3 SURN Primerova\n"
+               "1 NAME Зоя /Девичья/\n2 TYPE maiden\n"
+               "1 BIRT\n2 DATE 29 FEB 1948\n2 PLAC Лукьяново, Калужская область\n"
+               "1 DEAT\n2 DATE 2 NOV 2020\n2 PLAC Малоярославец\n"
+               "1 _PUBLIC_MODE GRANDPARENT")
+        return self.example.replace(old, new)
+
+    def test_grandparent_event_fields_are_rendered_and_missing_date_is_fine(self):
+        fixture = self.grandparent_fixture()
+        person = self.build(fixture)["people"]["p6"]
+        self.assertEqual(person["aliases"], ["Зоя Девичья"])
+        self.assertEqual(person["romanized"], ["Zoya Primerova"])
+        self.assertEqual(person["birth"], {"date": "29 FEB 1948", "place": "Лукьяново, Калужская область"})
+        self.assertEqual(person["death"], {"date": "2 NOV 2020", "place": "Малоярославец"})
+        no_date = fixture.replace("2 DATE 29 FEB 1948\n", "").replace("2 DATE 2 NOV 2020\n", "")
+        self.assertEqual(self.build(no_date)["people"]["p6"]["birth"]["date"], "")
+        self.assertEqual(self.build(no_date)["people"]["p6"]["death"]["place"], "Малоярославец")
+        no_event = fixture.replace("1 BIRT\n2 DATE 29 FEB 1948\n2 PLAC Лукьяново, Калужская область\n", "").replace(
+            "1 DEAT\n2 DATE 2 NOV 2020\n2 PLAC Малоярославец\n", ""
+        )
+        self.assertEqual(self.build(no_event)["people"]["p6"]["birth"], {"date": "", "place": ""})
+
+    def test_grandparent_exceptions_do_not_expose_extra_personal_data(self):
+        fixture = self.grandparent_fixture()
+        for changed in (
+            fixture.replace("@I44@", "@I48@"),
+            fixture.replace("GRANDPARENT", "NAMEONLY"),
+            fixture.replace("29 FEB 1948", "1 MAR 1951"),
+            fixture.replace("29 FEB 1948", "30 FEB 1948"),
+            fixture.replace("29 FEB 1948", "AFT 1948"),
+            fixture.replace("2 NOV 2020", "2 NOV 2999"),
+            fixture.replace("2 NOV 2020", "2 NOV 1947"),
+            fixture.replace("2 NOV 2020", "2 NOV 2020\n2 DATE 3 NOV 2020"),
+            fixture.replace("2 NOV 2020", "2 NOV 2020\n3 NOTE private"),
+            fixture.replace("2 NOV 2020", "2 NOV 2020\n2 ADDR street"),
+            fixture.replace("2 PLAC Малоярославец", "2 PLAC Малоярославец, ул. Садовая"),
+            fixture.replace("2 PLAC Малоярославец", "2 PLAC Малоярославец, Садовая 12"),
+            fixture.replace("2 PLAC Малоярославец", "2 PLAC https://example.com"),
+            fixture.replace("1 _PUBLIC_MODE GRANDPARENT", "1 _PUBLIC_MODE GRANDPARENT\n1 NOTE private"),
+            fixture.replace("2 TYPE maiden\n", ""),
+            fixture.replace("2 TYPE maiden", "2 TYPE married"),
+            fixture.replace("2 TYPE maiden", "2 TYPE maiden\n1 NAME Зоя /Ещёодна/\n2 TYPE maiden"),
+        ):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(changed)
+
     def test_plain_public_index_excludes_masks_and_escapes_legacy_names(self):
         source_text = self.example.replace("1 NAME Варвара /Вымышленная/",
                                            "1 NAME Варвара & <пример> /Вымышленная/\n2 ROMN Varvara /Vymyshlennaya/")

@@ -3,6 +3,7 @@
 import argparse
 from html import escape
 from dataclasses import dataclass, field
+from datetime import date
 import json
 from pathlib import Path
 import re
@@ -87,9 +88,47 @@ PLAIN_NAME = re.compile(rf"(?P<given>{NAME_PART})(?: /(?P<surname>{NAME_PART})/)
 LETTER = r"[^\W\d_]"
 MASKED_NAME = re.compile(rf"{LETTER}\*\*\*{LETTER} /{LETTER}\*\*\*{LETTER}/")
 XREF = re.compile(r"@[^@\s]+@")
+GRANDPARENT_XREFS = {"@I44@", "@I45@", "@I46@", "@I47@"}
+GRANDPARENT_BIRTH_CUTOFF = 1950
+MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
+VETTED_DATE = re.compile(r"(?:(?:([0-9]{1,2}) )?(" + "|".join(MONTHS) + r") )?([0-9]{4})")
+LOCALITY = re.compile(rf"{LETTER}(?:{LETTER}|[ .,'’()\-–]){{0,127}}")
+ADDRESS_WORD = re.compile(
+    r"(?<!\w)(?:улица|ул|литер|корп|корпус|квартира|кварт|кв|подъезд|этаж|"
+    r"street|str|avenue|ave|apt|suite|apartment|floor|postcode|zipcode)(?!\w)", re.IGNORECASE
+)
 
 
-def public_name_parts(name, key, *, romanized=False):
+def vetted_grandparent_event(event, key):
+    """Allow only fixed dates and locality-level places, with no free text."""
+    if event.value not in {"", "Y"} or not event.children or len(event.children) > 2:
+        raise ValueError(f"{key}: invalid GRANDPARENT event")
+    seen = set()
+    event_date = None
+    for part in event.children:
+        if part.tag not in {"DATE", "PLAC"} or part.tag in seen or part.children:
+            raise ValueError(f"{key}: extra or nested GRANDPARENT event fields")
+        seen.add(part.tag)
+        if part.tag == "PLAC":
+            if not LOCALITY.fullmatch(part.value) or ADDRESS_WORD.search(part.value):
+                raise ValueError(f"{key}: GRANDPARENT event place must be an approved locality")
+            continue
+        match = VETTED_DATE.fullmatch(part.value)
+        if not match:
+            raise ValueError(f"{key}: invalid GRANDPARENT event date")
+        day, month, year = match.groups()
+        today = date.today()
+        try:
+            event_date = date(int(year), MONTHS.index(month) + 1 if month else 1, int(day or 1))
+        except ValueError:
+            raise ValueError(f"{key}: invalid GRANDPARENT calendar date") from None
+        if (event.tag == "BIRT" and event_date.year > GRANDPARENT_BIRTH_CUTOFF) or event_date > today:
+            raise ValueError(f"{key}: GRANDPARENT event date is out of range")
+    return event_date
+
+
+
+def public_name_parts(name, key, *, romanized=False, maiden=False):
     """Check that optional components do not carry extra identifying data."""
     match = PLAIN_NAME.fullmatch(name.value)
     if not match:
@@ -99,6 +138,10 @@ def public_name_parts(name, key, *, romanized=False):
         expected["SURN"] = match["surname"]
     if romanized:
         expected["TYPE"] = "Cyrillic transliteration"
+    if maiden:
+        if not match["surname"]:
+            raise ValueError(f"{key}: a maiden name must specify a surname")
+        expected["TYPE"] = "maiden"
     seen = set()
     for part in name.children:
         if part.tag == "ROMN" and not romanized and part.tag not in seen:
@@ -108,6 +151,8 @@ def public_name_parts(name, key, *, romanized=False):
         seen.add(part.tag)
     if romanized and seen != expected.keys():
         raise ValueError(f"{key}: ROMN requires a TYPE and mirrored name components")
+    if maiden and "TYPE" not in seen:
+        raise ValueError(f"{key}: additional GRANDPARENT name must be typed maiden")
 
 
 def public_mode(node, key):
@@ -120,24 +165,33 @@ def public_mode(node, key):
     modes = node.all("_PUBLIC_MODE")
     if not modes:
         return "DATED"
-    if len(modes) != 1 or modes[0].children or modes[0].value not in {"MASKED", "NAMEONLY"}:
+    if len(modes) != 1 or modes[0].children or modes[0].value not in {"MASKED", "NAMEONLY", "GRANDPARENT"}:
         raise ValueError(f"{key}: invalid or ambiguous public record mode")
     mode = modes[0].value
     allowed = {"NAME", "FAMC", "FAMS", "_PUBLIC", "_PUBLIC_MODE", "_STATUS"}
-    if mode == "NAMEONLY":
+    if mode in {"NAMEONLY", "GRANDPARENT"}:
         allowed |= {"SEX", "SOUR"}
+    if mode == "GRANDPARENT":
+        if node.xref not in GRANDPARENT_XREFS:
+            raise ValueError(f"{key}: GRANDPARENT mode is not approved for this record")
+        allowed |= {"BIRT", "DEAT"}
+        if any(len(node.all(tag)) > 1 for tag in ("BIRT", "DEAT", "SEX", "_STATUS")):
+            raise ValueError(f"{key}: duplicate GRANDPARENT field")
     names = node.all("NAME")
     mask_or_name = MASKED_NAME if mode == "MASKED" else PLAIN_NAME
-    if len(names) != 1 or not mask_or_name.fullmatch(names[0].value):
+    if not 1 <= len(names) <= (2 if mode == "GRANDPARENT" else 1) or not mask_or_name.fullmatch(names[0].value):
         raise ValueError(f"{key}: invalid {mode} name")
+    dates = {}
     for item in node.children:
         if item.tag not in allowed:
             raise ValueError(f"{key}: unsupported field in {mode} person")
         if item.tag == "NAME":
             if mode == "MASKED" and item.children:
                 raise ValueError(f"{key}: unsupported name field in MASKED person")
-            if mode == "NAMEONLY":
-                public_name_parts(item, key)
+            if mode in {"NAMEONLY", "GRANDPARENT"}:
+                public_name_parts(item, key, maiden=mode == "GRANDPARENT" and item is not names[0])
+        elif mode == "GRANDPARENT" and item.tag in {"BIRT", "DEAT"}:
+            dates[item.tag] = vetted_grandparent_event(item, key)
         elif item.children:
             raise ValueError(f"{key}: nested fields are not allowed in {mode} person")
         elif item.tag in {"FAMC", "FAMS", "SOUR"} and not XREF.fullmatch(item.value):
@@ -146,6 +200,10 @@ def public_mode(node, key):
             raise ValueError(f"{key}: invalid status in {mode} person")
         elif item.tag == "SEX" and item.value not in {"M", "F", "U", "X"}:
             raise ValueError(f"{key}: invalid sex in {mode} person")
+    # Compare years only: a standalone year is not a known calendar day.
+    birth, death = dates.get("BIRT"), dates.get("DEAT")
+    if birth and death and death.year < birth.year:
+        raise ValueError(f"{key}: death precedes birth")
     return mode
 
 

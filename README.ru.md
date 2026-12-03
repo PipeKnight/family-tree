@@ -28,3 +28,5 @@ python3 -m unittest discover -s tests -v
 ```sh
 python3 scripts/name_index.py data/public.ged > PEOPLE.md
 ```
+
+[Как хранить зашифрованную копию в том же репозитории](docs/private-backup.md).
