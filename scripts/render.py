@@ -314,6 +314,8 @@ def build_data(roots, public=False):
         tree["people"][key] = {
             "name": names[0] if names else "Имя неизвестно",
             "aliases": names[1:],
+            "maidenNames": [display_name(n.value) for n in node.all("NAME")
+                            if n.value and n.get("TYPE") == "maiden"] if mode != "MASKED" else [],
             "romanized": romanized,
             "masked": mode == "MASKED",
             "identityHint": IDENTITY_HINTS.get(node.get("_IDENTITY"), "") if mode != "MASKED" else "",
