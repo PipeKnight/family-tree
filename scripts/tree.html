@@ -823,7 +823,7 @@ function graph() {
     buttons.set(v.id,b);cards.append(b);
   }
   dots.replaceChildren(cards);
-  el("graph-count").textContent="На схеме: "+diagram.nodes.length+" · Стрелка указывает на ребёнка. Точка отмечает соединение, просвет на пересечении означает, что связи нет.";
+  el("graph-count").textContent="На схеме: "+diagram.nodes.length;
 }
 function boardSelection() {
   if(activeCard){activeCard.classList.remove("is-focus");activeCard.removeAttribute("aria-current");activeCard.setAttribute("aria-expanded","false");}
@@ -909,9 +909,15 @@ stage.addEventListener("pointerdown",e=>{
 stage.addEventListener("pointermove",e=>{if(drag){stage.scrollLeft=drag.l+drag.x-e.clientX;stage.scrollTop=drag.t+drag.y-e.clientY;}});
 for(const event of ["pointerup","pointercancel","lostpointercapture"])stage.addEventListener(event,()=>{drag=null;stage.classList.remove("dragging");});
 stage.addEventListener("wheel",e=>{
-  if(!(e.ctrlKey||e.metaKey))return;
-  e.preventDefault();const p=stage.getBoundingClientRect();
-  magnify(zoom*Math.exp(-e.deltaY*.008),e.clientX-p.left,e.clientY-p.top);
+  if(e.defaultPrevented||!e.deltaY||
+     e.target.closest?.("input,textarea,select,[contenteditable],a,button:not(.node)"))return;
+  // Person nodes belong to the canvas. Toolbars and the separately scrolling
+  // detail card are outside this listener and keep their usual behavior.
+  e.preventDefault();
+  const p=stage.getBoundingClientRect();
+  const units=e.deltaMode===1?16:e.deltaMode===2?stage.clientHeight:1;
+  magnify(zoom*Math.pow(1.22,-bound(e.deltaY*units,-240,240)/100),
+    e.clientX-p.left-stage.clientLeft,e.clientY-p.top-stage.clientTop);
 },{passive:false});
 stage.addEventListener("keydown",e=>{
   if(e.ctrlKey||e.altKey||e.metaKey)return;
