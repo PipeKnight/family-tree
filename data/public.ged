@@ -549,30 +549,34 @@
 1 FAMC @F08@
 1 FAMS @F13@
 0 @I31@ INDI
-1 NAME Иван /Масленников/
-2 GIVN Иван
+1 NAME Иван Павлович /Масленников/
+2 GIVN Иван Павлович
 2 SURN Масленников
-2 ROMN Ivan /Maslennikov/
+2 ROMN Ivan Pavlovich /Maslennikov/
 3 TYPE Cyrillic transliteration
-3 GIVN Ivan
+3 GIVN Ivan Pavlovich
 3 SURN Maslennikov
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX M
-1 _STATUS UNVERIFIED
 1 FAMC @F08@
 1 FAMS @F14@
+1 _STATUS CONFIRMED
+1 SOUR @S19@
 0 @I32@ INDI
-1 NAME Александра
-2 GIVN Александра
-2 ROMN Aleksandra
+1 NAME Александра Ивановна /Масленникова/
+2 GIVN Александра Ивановна
+2 SURN Масленникова
+2 ROMN Aleksandra Ivanovna /Maslennikova/
 3 TYPE Cyrillic transliteration
-3 GIVN Aleksandra
+3 GIVN Aleksandra Ivanovna
+3 SURN Maslennikova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
-1 _STATUS UNVERIFIED
 1 FAMS @F14@
+1 _STATUS CONFIRMED
+1 SOUR @S19@
 0 @I33@ INDI
 1 NAME Филипп /Отставнов/
 2 GIVN Филипп
@@ -700,19 +704,20 @@
 1 _STATUS UNVERIFIED
 1 FAMS @F20@
 0 @I43@ INDI
-1 NAME Михаил /Масленников/
-2 GIVN Михаил
+1 NAME Михаил Иванович /Масленников/
+2 GIVN Михаил Иванович
 2 SURN Масленников
-2 ROMN Mikhail /Maslennikov/
+2 ROMN Mikhail Ivanovich /Maslennikov/
 3 TYPE Cyrillic transliteration
-3 GIVN Mikhail
+3 GIVN Mikhail Ivanovich
 3 SURN Maslennikov
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX M
-1 _STATUS UNVERIFIED
 1 FAMC @F14@
 1 FAMS @F20@
+1 _STATUS CONFIRMED
+1 SOUR @S19@
 0 @I44@ INDI
 1 NAME Галина Петровна /Ломанова/
 2 GIVN Галина Петровна
@@ -862,11 +867,12 @@
 1 HUSB @I30@
 1 CHIL @I41@
 0 @F14@ FAM
-1 _STATUS HYPOTHESIS
 1 HUSB @I31@
 1 WIFE @I32@
 1 CHIL @I43@
 1 CHIL @I46@
+1 _STATUS CONFIRMED
+1 SOUR @S19@
 0 @F15@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I33@
@@ -975,4 +981,8 @@
 1 TITL Семейное свидетельство владельца древа, 3 декабря 2026 года
 1 NOTE Пётр Константинович Ломанов и Мария Григорьевна Ломанова подтверждены как родители Галины Петровны.
 1 NOTE Донесение ЦАМО отдельно подтверждает имена супругов, но детей не называет. Акт о рождении Галины не найден.
+0 @S19@ SOUR
+1 TITL Семейные сведения, подтверждённые владельцем древа, 3 декабря 2026 года
+1 NOTE Иван Павлович и Александра Ивановна Масленниковы — родители Валентины Ивановны. Михаил Иванович — её брат.
+1 NOTE Родство подтверждено семейными сведениями, а не актовыми записями.
 0 TRLR

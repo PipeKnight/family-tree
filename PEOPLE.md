@@ -8,8 +8,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 
 | Русское имя | Latin transliteration | Фамилия, имя, отчество |
 | --- | --- | --- |
-| Александра | Aleksandra |  |
 | Александра Антоновна Лупашина | Aleksandra Antonovna Lupashina | Лупашина Александра Антоновна |
+| Александра Ивановна Масленникова | Aleksandra Ivanovna Maslennikova | Масленникова Александра Ивановна |
 | Александра Лупашина | Aleksandra Lupashina |  |
 | Александра Фёдоровна Лупашина | Aleksandra Fyodorovna Lupashina | Лупашина Александра Фёдоровна |
 | Анастасия Отставнова | Anastasiya Otstavnova |  |
@@ -37,7 +37,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Иван Иванович Лупашин | Ivan Ivanovich Lupashin | Лупашин Иван Иванович |
 | Иван Лупашин | Ivan Lupashin |  |
 | Иван Лупошин | Ivan Luposhin |  |
-| Иван Масленников | Ivan Maslennikov |  |
+| Иван Павлович Масленников | Ivan Pavlovich Maslennikov | Масленников Иван Павлович |
 | Иван Сафронович Лупашин | Ivan Safronovich Lupashin | Лупашин Иван Сафронович |
 | Ирина Ларионовна Масленникова | Irina Larionovna Maslennikova | Масленникова Ирина Ларионовна |
 | Клавдия Глинских | Klavdiya Glinskikh |  |
@@ -48,7 +48,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Мария Павловна Масленникова | Mariya Pavlovna Maslennikova | Масленникова Мария Павловна |
 | Матрёна Андреевна Лупашина | Matryona Andreevna Lupashina | Лупашина Матрёна Андреевна |
 | Матрёна Лупашина | Matrena Lupashina |  |
-| Михаил Масленников | Mikhail Maslennikov |  |
+| Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Павел Масленников | Pavel Maslennikov |  |
 | Павел Осипович Масленников | Pavel Osipovich Maslennikov | Масленников Павел Осипович |
 | Пелагея Лупашина | Pelageya Lupashina |  |

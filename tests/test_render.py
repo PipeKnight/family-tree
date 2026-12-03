@@ -35,6 +35,13 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(tree["people"]["p6"]["asChild"], [])
         self.assertEqual(tree["people"]["p6"]["asParent"], [])
 
+    def test_partner_label_requires_recorded_marriage_event(self):
+        for event, expected in (("", False), ("1 MARR N\n", False), ("1 MARR Y\n", True),
+                                ("1 MARR\n2 DATE 1871\n", True)):
+            with self.subTest(event=event):
+                source = self.example.replace("0 @DF1@ FAM\n", "0 @DF1@ FAM\n" + event)
+                self.assertIs(self.build(source)["families"]["f1"]["marriageRecorded"], expected)
+
     def test_public_gate_rejects_unreviewed_or_recent_records(self):
         for changed in (
             self.example.replace("1 _PUBLIC Y\n", "", 1),
@@ -298,6 +305,33 @@ assert.equal(cyc.position.get("k").row,cyc.position.get("s").row);
 """
         subprocess.run(["node", "-e", js.replace("MODEL", json.dumps(public)).replace("LAYOUT", layout)], check=True)
 
+    @unittest.skipUnless(shutil.which("node"), "Node optional for mixed household relationship checks")
+    def test_siblings_across_two_households_do_not_imply_marriage_or_full_siblings(self):
+        template = renderer.TEMPLATE.read_text()
+        kin = template[template.index("function kinFor("):template.index("function kinList(")]
+        script = """
+const assert=require("node:assert/strict");
+const families={
+  f1:{partners:["p","q"],children:["a","b"],status:"confirmed",marriageRecorded:false},
+  f2:{partners:["p","r"],children:["c"],status:"hypothesis",marriageRecorded:true},
+  f3:{partners:[],children:["a","d"],status:"unverified",marriageRecorded:false},
+  f4:{partners:["q"],children:["a"],status:"confirmed",marriageRecorded:false}
+};
+const people=Object.fromEntries(["p","q","r","a","b","c","d"].map(k=>[k,{asParent:[],asChild:[],sex:""}]));
+people.r.sex="F";
+for(const [fid,f] of Object.entries(families)){for(const p of f.partners)people[p].asParent.push(fid);for(const c of f.children)people[c].asChild.push(fid);}
+FUNCTION
+const {siblings,parents}=kinFor("a");
+assert.deepEqual([...parents.keys()].sort(),["p","q"]);assert.deepEqual([...siblings.keys()].sort(),["b","c","d"]);
+assert.deepEqual([...siblings.get("b").statuses],["confirmed"]);
+assert.deepEqual([...siblings.get("d").statuses],["unverified"]);
+assert.deepEqual([...siblings.get("c").statuses],["hypothesis"]);
+assert.deepEqual([...siblings.get("c").qualifiers],["Через общего родителя"]);
+assert.deepEqual([...kinFor("p").partners.get("q").qualifiers],["Партнёр по семейной записи"]);
+assert.deepEqual([...kinFor("p").partners.get("r").qualifiers],["Жена"]);
+"""
+        subprocess.run(["node", "-e", script.replace("FUNCTION", kin)], check=True)
+
     @unittest.skipUnless(shutil.which("node"), "Node optional for HTML navigation checks")
     def test_board_person_click_search_back_and_list_never_replace_board(self):
         # Run the built public page script and its event handlers unchanged.
@@ -314,6 +348,7 @@ for (const cw of [390,1280]){
     append(...ns){for(const n of ns){if(n.tagName==="frag")this.children.push(...n.children);else this.children.push(n)}}
     replaceChildren(...ns){this.children=[];this.append(...ns)}addEventListener(k,f){(this.events[k]??=[]).push(f)}
     emit(k,e={}){this["on"+k]?.(e);for(const f of this.events[k]??[])f(e)}
+    querySelector(tag){for(const c of this.children){if(c.tagName===tag)return c;const d=c.querySelector(tag);if(d)return d;}return null;}
     focus(){}scrollTo(x,y){this.scrollLeft=x;this.scrollTop=y}
   }
   for(const m of html.matchAll(/\bid="([^"]+)"/g))byid.set(m[1],new N("x"));
@@ -342,6 +377,30 @@ for (const cw of [390,1280]){
   byPerson(grandmother).emit("click");
   assert.equal(location.hash,"#"+grandmother);assert.equal(get("scale").textContent,scale);
   assert(!get("graph-details").hidden);fixed();
+  function findKin(host,key,id){
+    const secs=host.children.find(n=>n.className==="kin-list").children;
+    assert.deepEqual(secs.map(n=>n.dataset.kin).sort(),["children","parents","partners","siblings"]);
+    const sec=secs.find(n=>n.dataset.kin===key), ul=sec.querySelector("ul");
+    return ul?.children.map(n=>n.querySelector("a")).find(n=>n.getAttribute("href")==="#"+id);
+  }
+  const go=a=>{assert(a);a.emit("click",{preventDefault(){}});};
+  const h3=()=>get("detail-content").querySelector("h3").textContent;
+  go(findKin(get("detail-content"),"children",dad));
+  assert.equal(h3(),data.people[dad].name);assert.equal(location.hash,"#"+dad);
+  assert(!get("graph-details").hidden&&get("list-panel").hidden);assert.equal(get("scale").textContent,scale);fixed();
+  go(findKin(get("detail-content"),"parents",grandmother));
+  assert.equal(h3(),data.people[grandmother].name);fixed();
+  const otherGp=grandparents.find(g=>g!==grandmother);
+  go(findKin(get("detail-content"),"partners",otherGp));
+  assert.equal(h3(),data.people[otherGp].name);fixed();
+  click("list-mode");go(findKin(get("families"),"children",dad));
+  assert.equal(get("profile").querySelector("h2").textContent,data.people[dad].name);
+  assert(!get("list-panel").hidden&&get("tree-panel").hidden);click("tree-mode");
+  assert.equal(h3(),data.people[dad].name);assert.equal(get("scale").textContent,scale);fixed();
+  // Both click directions use the actual published sibling group, independent of order.
+  const sample=Object.values(data.families).find(f=>f.children.length>=2);
+  const [a,b]=sample.children;byPerson(a).emit("click");go(findKin(get("detail-content"),"siblings",b));
+  assert.equal(h3(),data.people[b].name);go(findKin(get("detail-content"),"siblings",a));fixed();
   location.hash="#"+home;listeners.popstate();assert.equal(byPerson(home).getAttribute("aria-current"),"true");fixed();
   const island=Object.keys(data.people).find(id=>!data.people[id].asChild.length&&!data.people[id].asParent.length);
   click("search-toggle");get("query").value=data.people[island].name;get("query").emit("input");

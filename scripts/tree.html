@@ -79,6 +79,16 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 #detail-content h3{margin:.5rem 0 .25rem;font-size:1.04rem;overflow-wrap:anywhere}
 #detail-content p{font-size:.84rem;margin:.28rem 0;overflow-wrap:anywhere}
 #show-profile{font-size:.85rem;margin:.5rem 0 0;width:100%}
+.kin-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.15rem;align-items:start}
+.kin-group{min-width:0}.kin-group h4{font-size:.85rem;line-height:1.4;margin:0 0 .35rem;font-weight:720}
+.kin-group ul{margin:0;padding:0;list-style:none;display:grid;gap:.22rem}
+.kin-group .kin-empty{font-size:.81rem;margin:0;color:var(--muted)}
+.kin-link{display:block;position:relative;padding:.45rem 1.15rem .45rem .55rem;border-radius:.4rem;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.88rem;line-height:1.3;min-height:44px;background:white;overflow-wrap:anywhere}
+.kin-link:hover{border-color:var(--accent);background:#f1f7f5}
+.kin-link::after{content:"›";position:absolute;right:.45rem;top:50%;transform:translateY(-50%);color:var(--accent)}
+.kin-link small{display:block;color:var(--muted);font-size:.73rem;margin-top:.18rem}
+.kin-link .kin-hypothesis{color:var(--hyp)}.kin-link .kin-confirmed{color:var(--accent)}
+#detail-content .kin-list{grid-template-columns:1fr;margin-top:.85rem;padding-top:.7rem;border-top:1px solid var(--line);gap:.65rem}
 .node[aria-current=true]{box-shadow:none;border:0}
 .tip{stroke:#8799a6;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.tip.confirmed{stroke:#448074}.tip.hypothesis{stroke:#9b724e}
 #scale{font-size:.81rem;min-width:2.6rem;text-align:center;color:#4f6269;font-variant-numeric:tabular-nums}
@@ -117,10 +127,6 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 <p>Выберите человека, чтобы открыть карточку. Перетаскивание и масштаб не меняют схему.</p></div></section>
 <section class="panel" id="list-panel" aria-label="Карточка и связи" hidden>
 <div id="profile"></div>
-<div class="tabs" role="group" aria-label="Показать связи">
-<button id="parents" type="button" aria-pressed="true">Родители и сиблинги</button>
-<button id="children" type="button" aria-pressed="false">Партнёры и дети</button>
-</div>
 <div id="families"></div>
 <div class="legend"><small class="muted">Статус записи или связи:</small>
 <span class="badge confirmed">Подтверждено</span>
@@ -175,7 +181,7 @@ const broadest = groups.reduce((a,b)=>a.length>=b.length?a:b);
 const homePerson = leaves.length === 1 ? leaves[0] : broadest.reduce((a,b)=>Number(people[b].asChild.length>0)+Number(people[b].asParent.length>0)>Number(people[a].asChild.length>0)+Number(people[a].asParent.length>0)?b:a);
 let selected = Object.hasOwn(people,hashId()) ? hashId() : homePerson;
 let mode = "tree";
-let view = people[selected].asChild.length || !people[selected].asParent.length ? "parents" : "children";
+
 
 function personButton(id) {
   const person = people[id];
@@ -207,11 +213,67 @@ function listResults() {
   }
   el("count").textContent = visible.length ? "Найдено: " + visible.length : "Совпадений нет";
 }
-function relatives(parent,label,ids) {
-  if (!ids.length) return;
-  const cards = create("div",undefined,"cards");
-  for (const id of ids) cards.append(personButton(id));
-  parent.append(create("h3",label),cards);
+// A recorded family group is not, on its own, evidence of a legal marriage.
+function kinFor(id) {
+  const section = {parents:new Map(), partners:new Map(), siblings:new Map(), children:new Map()};
+  const priority={hypothesis:0,unverified:1,confirmed:2};
+  function add(group,other,status,qualifier=""){
+    if(other===id)return;
+    const entries=section[group], prev=entries.get(other);
+    // Keep distinct possible/verified paths visible without duplicating people.
+    if(!prev)entries.set(other,{id:other,statuses:new Set([status]),qualifiers:new Set(qualifier?[qualifier]:[])});
+    else{prev.statuses.add(status);if(qualifier)prev.qualifiers.add(qualifier);}
+  }
+  for(const fid of people[id].asChild){
+    const f=families[fid];
+    for(const parent of f.partners){
+      add("parents",parent,f.status);
+      for(const otherFid of people[parent].asParent){
+        if(otherFid===fid)continue;
+        const other=families[otherFid];
+        // Across households only a shared recorded parent is established.
+        // Do not infer a full or half sibling from the absence of another parent.
+        const status=priority[other.status]<priority[f.status]?other.status:f.status;
+        for(const sibling of other.children){
+          if(!people[id].asChild.some(g=>families[g].children.includes(sibling)))
+            add("siblings",sibling,status,"Через общего родителя");
+        }
+      }
+    }
+    for(const sibling of f.children)add("siblings",sibling,f.status);
+  }
+  for(const fid of people[id].asParent){
+    const f=families[fid];
+    for(const partner of f.partners){
+      const label=f.marriageRecorded?(people[partner].sex==="M"?"Муж":people[partner].sex==="F"?"Жена":"Супруг или супруга"):"Партнёр по семейной записи";
+      add("partners",partner,f.status,label);
+    }
+    for(const child of f.children)add("children",child,f.status);
+  }
+  return section;
+}
+function kinList(id){
+  const host=create("div",undefined,"kin-list"), kin=kinFor(id);
+  for(const [key,title] of [["parents","Родители"],["partners","Супруги и партнёры"],["siblings","Братья и сёстры"],["children","Дети"]]){
+    const section=create("section",undefined,"kin-group");section.dataset.kin=key;
+    section.append(create("h4",title));host.append(section);
+    if(!kin[key].size){section.append(create("p","Нет данных","kin-empty"));continue;}
+    const list=create("ul");section.append(list);
+    for(const rel of [...kin[key].values()].sort((a,b)=>compare(name(a.id),name(b.id)))){
+      const item=create("li"), link=create("a",undefined,"kin-link");
+      link.setAttribute("href","#"+rel.id);
+      link.append(create("strong",name(rel.id)));
+      const status=[...rel.statuses].map(s=>statusText[s]).join(" / ");
+      link.append(create("small",[...rel.qualifiers,status].join(" · "),"kin-"+(rel.statuses.size===1?[...rel.statuses][0]:"mixed")));
+      link.addEventListener("click",ev=>{
+        if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey||ev.button>0)return;
+        ev.preventDefault();selectPerson(rel.id,true);
+        if(mode==="tree")detailContent.querySelector("h3").focus({preventScroll:true});
+      });
+      item.append(link);list.append(item);
+    }
+  }
+  return host;
 }
 function profile() {
   const p = people[selected], section = create("div",undefined,"person");
@@ -225,21 +287,7 @@ function profile() {
     if (event.date || event.place) section.append(create("p",label + ": " + [event.date,event.place].filter(Boolean).join(" · ")));
   }
   el("profile").replaceChildren(section);
-  const result = el("families");
-  result.replaceChildren();
-  const isParentView = view === "parents";
-  const familyIds = isParentView ? p.asChild : p.asParent;
-  el("parents").setAttribute("aria-pressed",String(isParentView));
-  el("children").setAttribute("aria-pressed",String(!isParentView));
-  if (!familyIds.length) result.append(create("p","Для этой части древа связи не указаны.","muted"));
-  for (const id of familyIds) {
-    const family = families[id];
-    const container = create("div",undefined,"family " + family.status);
-    container.append(badge(family.status));
-    relatives(container,isParentView ? "Родители" : "Партнёры",family.partners.filter(x=>x!==selected));
-    relatives(container,isParentView ? "Братья и сёстры" : "Дети",family.children.filter(x=>x!==selected));
-    result.append(container);
-  }
+  el("families").replaceChildren(kinList(selected));
   return heading;
 }
 // Lay out the entire GEDCOM once. Selecting a person later only changes the
@@ -492,7 +540,7 @@ function boardSelection() {
   detail.hidden=!showDetail;
   if(!showDetail)return;
   const p=people[selected], content=document.createDocumentFragment();
-  content.append(create("h3",p.name));
+  const heading=create("h3",p.name);heading.tabIndex=-1;content.append(heading);
   if(!p.masked){
     content.append(badge(p.status));
     for(const [label,event] of [["Рождение",p.birth],["Смерть",p.death]]){
@@ -502,7 +550,8 @@ function boardSelection() {
     if(p.romanized.length)content.append(create("p",p.romanized.join(", "),"muted"));
   }
   if(!diagram.regions[diagram.position.get(selected).region].isMain)content.append(create("p","Связь с основным древом не установлена.","muted"));
-  detailContent.replaceChildren(content);
+  content.append(kinList(selected));
+  detailContent.replaceChildren(content);detail.scrollTop=0;
 }
 function finder(open){
   el("finder").hidden=!open;el("search-toggle").setAttribute("aria-expanded",String(open));
@@ -557,12 +606,7 @@ else window.addEventListener("resize",sizeWorld);
 
 function selectPerson(id,updateHash,reveal=true) {
   if (!Object.hasOwn(people,id)) return;
-  if (selected !== id) {
-    selected = id;
-    const p = people[id];
-    if (view === "parents" && !p.asChild.length && p.asParent.length) view = "children";
-    else if (view === "children" && !p.asParent.length && p.asChild.length) view = "parents";
-  }
+  selected=id;
   showDetail=reveal;
   if (updateHash && hashId() !== id) history.pushState(null,"","#" + id);
   listResults();
@@ -585,7 +629,6 @@ if (directory) directory.addEventListener("click", event => {
     selectPerson(link.getAttribute("href").slice(1), true);
   }
 });
-for (const key of ["parents","children"]) el(key).addEventListener("click",()=>{view=key;profile();});
 if (!Object.hasOwn(people,hashId())) history.replaceState(null,"","#" + selected);
 showDetail=Object.hasOwn(people,hashId())&&selected!==homePerson;
 setMode("tree"); listResults();

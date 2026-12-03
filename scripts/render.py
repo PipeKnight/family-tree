@@ -291,6 +291,13 @@ def build_data(roots, public=False):
         tree["families"][key] = {
             "partners": partners,
             "children": children,
+            # HUSB and WIFE identify family roles; neither asserts a marriage.
+            # Only expose an event flag, never private MARR notes/dates/places.
+            "marriageRecorded": len(partners) == 2 and any(
+                event.value.strip().upper() == "Y" or
+                (not event.value.strip() and (event.get("DATE") or event.get("PLAC")))
+                for event in node.all("MARR")
+            ),
             "status": field_status(node),
         }
         for person in partners:
