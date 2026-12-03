@@ -56,6 +56,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .graph-tools select{width:auto}.graph-tools button{font-weight:680}.graph-tools .zoom{min-width:40px;text-align:center}
 #stage{height:clamp(27rem,62vh,42rem);overflow:auto;position:relative;overscroll-behavior:contain;border-block:1px solid var(--line);isolation:isolate;background-color:#fdfefe;background-image:radial-gradient(#d8e1e4 .9px,transparent 1px);background-size:20px 20px;cursor:grab}
 #stage.dragging{cursor:grabbing;user-select:none}#space{position:relative;min-width:100%;min-height:100%;overflow:hidden}#world{position:absolute;transform-origin:top left}#wires,#people{position:absolute;inset:0}#wires{overflow:visible;pointer-events:none}
+.wire-clearance{fill:none;stroke:#fbfdfc;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}.branch-dot{fill:#8799a6}.branch-dot.confirmed{fill:#448074}.branch-dot.hypothesis{fill:#9b724e}
 .wire{fill:none;stroke:#8799a6;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.wire.hypothesis{stroke:#9b724e;stroke-dasharray:6 5}.wire.confirmed{stroke:#448074}
 .joint{fill:#fff;stroke:#8799a6;stroke-width:1.7}.joint.hypothesis{stroke:#9b724e}.joint.confirmed{stroke:#448074}
 .node{position:absolute;transform:translateX(-50%);width:162px;padding:0 4px;display:flex;flex-direction:column;align-items:center;text-align:center;background:none;border:0;border-radius:.65rem;line-height:1.22}.node:hover{background:none}.node:focus-visible{outline-offset:1px}
@@ -562,59 +563,167 @@ function familyBoard() {
         positions(row);
       }
     }
-    return {fids,rows,w:Math.max(...rows.filter(Boolean).map(rowCount))*GAP+2*PAD,h:TOP+(rows.length-1)*ROW+189,localX};
+    // Reserve separate tracks for departure, long-union collection, and arrivals.
+    // Row spacing grows with congestion; tracks never wrap via a modulo.
+    const rankOf=p=>level(scc.get(root(p)));
+    const specs=fids.slice().sort(cmp).map(fid=>{
+      const f=families[fid], ps=f.partners, rs=[...new Set(f.children.map(rankOf))].sort((a,b)=>a-b);
+      const source=ps.length?rankOf(ps[0]):null;
+      const adjacent=ps.length===2&&Math.abs(localX.get(ps[0])-localX.get(ps[1]))===1;
+      const detour=source===null?rs.length>1:rs.some(r=>r!==source+1);
+      return {fid,source,rs,adjacent,detour};
+    });
+    const incomingRows=rows.map(()=>[]), departing=rows.map(()=>[]), collectors=rows.map(()=>[]);
+    for(const s of specs){
+      for(const r of s.rs)incomingRows[r].push(s.fid);
+      if(s.source!==null&&!s.adjacent)collectors[s.source].push(s.fid);
+      if(s.source!==null&&s.detour&&!s.rs.includes(s.source+1))departing[s.source].push(s.fid);
+    }
+    // Order adjacent-family buses as well as allocating them. If A's source
+    // sits above B's child, A should turn *above* the bus that feeds B.
+    const specById=new Map(specs.map(s=>[s.fid,s]));
+    for(const [r,tracks] of incomingRows.entries()){
+      if(!tracks||tracks.length<2)continue;
+      const spans=new Map(tracks.map(fid=>{
+        const s=specById.get(fid),f=families[fid];
+        if(s.source!==r-1||!s.adjacent||s.detour)return [fid,null];
+        const from=f.partners.reduce((n,p)=>n+localX.get(p),0)/2;
+        const to=f.children.map(p=>localX.get(p));
+        return [fid,{from,to,lo:Math.min(from,...to),hi:Math.max(from,...to)}];
+      }));
+      function cost(low,high){
+        if(!low||!high)return 0;
+        const inside=(x,s)=>x>s.lo&&x<s.hi;
+        return Number(inside(low.from,high))+high.to.filter(x=>inside(x,low)).length
+          +4*high.to.filter(x=>x===low.from).length;
+      }
+      for(let end=tracks.length;end>1;end--){
+        let moved=false;
+        for(let i=1;i<tracks.length;i++){
+          const a=spans.get(tracks[i-1]),b=spans.get(tracks[i]);
+          if(cost(a,b)>cost(b,a)){[tracks[i-1],tracks[i]]=[tracks[i],tracks[i-1]];moved=true;}
+        }
+        if(!moved)break;
+      }
+    }
+    const STEP=14, rowY=[];
+    for(let r=0;r<rows.length;r++){
+      const before=(incomingRows[r]?.length??0)*STEP;
+      rowY[r]=r===0?TOP+before:Math.max(rowY[r-1]+ROW,
+        rowY[r-1]+BELOW_CARD+((collectors[r-1]?.length??0)+(departing[r-1]?.length??0))*STEP+before+42);
+    }
+    const coreWidth=Math.max(...rows.filter(Boolean).map(rowCount))*GAP+2*PAD;
+    const detours=specs.filter(s=>s.detour).map(s=>s.fid);
+    return {specs,rows,rowY,localX,coreWidth,detours,step:STEP,incomingRows,departing,collectors,
+      w:coreWidth+detours.length*STEP,h:rowY.at(-1)+189+(collectors.at(-1)?.length??0)*STEP+(departing.at(-1)?.length??0)*STEP,fids};
   }
   function place(tile, x, y, isMain) {
     const label=isMain?"Основное древо":tile.fids.length?"Отдельная семейная группа":"Отдельная запись";
     const region={x,y,w:tile.w,h:tile.h,label,isMain};regions.push(region);
     tile.rows.forEach((row,r)=>{
       for(const block of row)for(const id of block.p){
-        const p={id,x:x+tile.w/2+tile.localX.get(id)*GAP,y:y+TOP+r*ROW,row:r,region:regions.length-1};
+        const p={id,x:x+tile.coreWidth/2+tile.localX.get(id)*GAP,y:y+tile.rowY[r],row:r,region:regions.length-1};
         nodes.push(p);position.set(id,p);
       }
     });
-    const usage=new Map();
-    const ports=new Map();
-    for(const f of tile.fids)for (const id of families[f].children){
-      if(!ports.has(id))ports.set(id,[]);ports.get(id).push(f);
+    const ports=new Map(), sidePorts=new Map();
+    function register(map,p,fid){if(!map.has(p))map.set(p,[]);map.get(p).push(fid);}
+    function offset(map,p,fid,limit){
+      const ids=map.get(p);return (ids.indexOf(fid)-(ids.length-1)/2)*Math.min(10,2*limit/Math.max(1,ids.length-1));
     }
-    for(const fid of tile.fids){
-      const f=families[fid], ps=f.partners.map(id=>position.get(id)).sort((a,b)=>a.x-b.x);
-      const cs=f.children.map(id=>position.get(id)), paths=[], arrows=[];
-      const row=ps[0]?.row ?? cs[0]?.row;
-      if(row===undefined)continue;
-      const lane=(usage.get(row)??0);usage.set(row,lane+1);
-      const spread=(lane%5)*7;
-      let junction=null;
-      if(ps.length===2 && ps[1].x-ps[0].x===GAP){
-        junction={x:(ps[0].x+ps[1].x)/2,y:ps[0].y+HALF};
-        paths.push(`M${ps[0].x+27},${junction.y} H${ps[1].x-27}`);
-      } else if(ps.length){
-        // Longer unions collect the partners on a dedicated lane below the
-        // labels. They never cross an unrelated avatar or claim a second union.
-        const sx=ps.map(p=>p.x+85);
-        const rail=ps[0].y+BELOW_CARD+spread;
-        junction={x:ps.find(p=>p.id===f.partners[0]).x+85,y:rail};
-        for(const p of ps)paths.push(`M${p.x+27},${p.y+HALF} H${p.x+85} V${rail}`);
-        if(sx.length>1)paths.push(`M${Math.min(...sx)},${rail} H${Math.max(...sx)}`);
-      } else if(cs.length>1) {
-        const first=cs.reduce((a,b)=>a.row<=b.row?a:b);
-        junction={x:first.x,y:first.y-24-spread};
+    for(const s of tile.specs){
+      const f=families[s.fid];for(const p of f.children)register(ports,p,s.fid);
+      if(!s.adjacent)for(const p of f.partners)register(sidePorts,p,s.fid);
+    }
+    for(const s of tile.specs){
+      const {fid,source,rs,adjacent,detour}=s, f=families[fid], ps=f.partners.map(p=>position.get(p)).sort((a,b)=>a.x-b.x);
+      const paths=[],arrows=[],junctions=[], runs=[];
+      // Consecutive branches are described once. Round their turns but leave
+      // genuine T junctions and the child endpoint in their exact positions.
+      function draw(points){
+        const a=[];
+        for(const [x,y] of points){
+          const p=a.at(-1),q=a.at(-2);
+          if(p&&x===p[0]&&y===p[1])continue;
+          if(q&&((x===p[0]&&x===q[0])||(y===p[1]&&y===q[1])))a.pop();
+          a.push([x,y]);
+        }
+        if(a.length<2)return;
+        runs.push(a);
+        let d="M"+a[0];
+        for(let i=1;i<a.length-1;i++){
+          const [x,y]=a[i], [u,v]=a[i-1],[w,h]=a[i+1];
+          const r=Math.min(8,(Math.abs(u-x)+Math.abs(v-y))/2,(Math.abs(w-x)+Math.abs(h-y))/2);
+          d+=" L"+[x+Math.sign(u-x)*r,y+Math.sign(v-y)*r]+" Q"+[x,y]+" "+[x+Math.sign(w-x)*r,y+Math.sign(h-y)*r];
+        }
+        paths.push(d+" L"+a.at(-1));
       }
-      if(junction)for(const c of cs){
-        const slot=ports.get(c.id), px=c.x+(slot.indexOf(fid)-(slot.length-1)/2)*10;
-        const end=c.y-6;
-        const sourceY=ps.length?ps[0].y+BELOW_CARD+spread:junction.y;
-        const childRail=c.y-21-spread;
-        // A trunk in a card gutter can cross intermediate generations without
-        // crossing a name or avatar. Same-row/ancestral cycles route at edge.
-        const backwards=ps.some(p=>p.row>=c.row||p.row<c.row-1);
-        const outer=x+tile.w-13-spread/2;
-        const trunk=backwards?outer:junction.x;
-        paths.push(`M${junction.x},${junction.y} V${sourceY} H${trunk} V${childRail} H${px} V${end}`);
-        arrows.push({x:px,y:end});
+      function bus(ends,rail){
+        const by=new Map();
+        for(const [x,y] of ends){if(!by.has(x))by.set(x,new Set());by.get(x).add(y);}
+        const xx=[...by.keys()].sort((a,b)=>a-b), left=xx[0],right=xx.at(-1);
+        if(!xx.length)return;
+        if(left===right){
+          const yy=[rail,...by.get(left)];draw([[left,Math.min(...yy)],[left,Math.max(...yy)]]);return;
+        }
+        const elbow=x=>{const yy=[...by.get(x)].filter(y=>y!==rail);return yy.length===1?yy[0]:rail;};
+        draw([[left,elbow(left)],[left,rail],[right,rail],[right,elbow(right)]]);
+        for(const px of xx){
+          const ys=[...by.get(px)].filter(y=>y!==rail);
+          if((px===left||px===right)&&ys.length===1)continue;
+          const all=[...ys,rail];draw([[px,Math.min(...all)],[px,Math.max(...all)]]);
+          const arms=Number(px>left)+Number(px<right)+Number(ys.some(y=>y<rail))+Number(ys.some(y=>y>rail));
+          if(arms>2)junctions.push({x:px,y:rail});
+        }
       }
-      if(paths.length)edges.push({fid,paths,arrows,joint:junction&&ps.length>1&&cs.length?junction:null});
+      const childPort=id=>{const c=position.get(id);return [c.x+offset(ports,id,fid,18),c.y-6];};
+      const targets=new Map(rs.map(r=>[r,[]]));
+      const foreignPorts=source===null?[]:tile.incomingRows[source+1]?.filter(id=>id!==fid)
+        .flatMap(id=>families[id].children.filter(p=>position.get(p).row===source+1)
+        .map(p=>position.get(p).x+offset(ports,p,id,18)))??[];
+      for(const id of f.children){
+        const p=childPort(id);targets.get(position.get(id).row).push(p);arrows.push({x:p[0],y:p[1],child:id});
+      }
+      let joint=null,start=null;
+      if(adjacent){
+        const mid=(ps[0].x+ps[1].x)/2, py=ps[0].y+HALF;
+        // A union directly above another family's child must NOT look like a
+        // continuous vertical parent line. Stay inside the 22px card gutter.
+        const nx=[mid,mid-9,mid+9].reduce((best,v)=>{
+          const separation=a=>Math.min(9,...foreignPorts.map(px=>Math.abs(a-px)));
+          return separation(v)>separation(best)?v:best;
+        },mid);
+        start=[nx,py];draw([[ps[0].x+27,py],[ps[1].x-27,py]]);
+        if(f.children.length)joint={x:nx,y:py};
+      }else if(ps.length){
+        const rail=ps[0].y+BELOW_CARD+tile.collectors[source].indexOf(fid)*tile.step;
+        const exits=ps.map(p=>{
+          const off=offset(sidePorts,p.id,fid,6), py=p.y+HALF+9+off;
+          const sx=p.x+GAP/2-3+off;
+          draw([[p.x+25,py],[sx,py],[sx,rail]]);return sx;
+        });
+        draw([[Math.min(...exits),rail],[Math.max(...exits),rail]]);
+        start=[exits[0],rail];
+        if(ps.length>1&&f.children.length)joint={x:start[0],y:rail};
+      }
+      const track=r=>y+tile.rowY[r]-44-tile.incomingRows[r].indexOf(fid)*tile.step;
+      const outer=x+tile.coreWidth+tile.detours.indexOf(fid)*tile.step-12, stops=[];
+      for(const [r,children] of targets){
+        const rail=track(r), ends=children.slice();
+        if(start&&r===source+1)ends.push(start);
+        if(detour){ends.push([outer,rail]);stops.push(rail);}
+        bus(ends,rail);
+      }
+      if(start&&detour&&!targets.has(source+1)){
+        const rail=y+tile.rowY[source]+BELOW_CARD+(tile.collectors[source].length+tile.departing[source].indexOf(fid))*tile.step;
+        draw([start,[start[0],rail],[outer,rail]]);stops.push(rail);
+      }
+      if(stops.length){
+        const lo=Math.min(...stops),hi=Math.max(...stops);
+        draw([[outer,lo],[outer,hi]]);
+        for(const sy of stops)if(sy>lo&&sy<hi)junctions.push({x:outer,y:sy});
+      }
+      if(paths.length)edges.push({fid,paths,arrows,joint,junctions,runs});
     }
   }
   const mainTile=part(parts[main],main);
@@ -682,7 +791,11 @@ function graph() {
   for(const e of diagram.edges){
     const status=families[e.fid].status;
     const g=svg("g",{"data-family":e.fid});
-    g.append(svg("path",{d:e.paths.join(" "),"class":"wire "+status}));
+    // An under-stroke interrupts unrelated lines at crossings. A real branch
+    // stays joined because its entire family is painted in one group.
+    const d=e.paths.join(" ");
+    g.append(svg("path",{d,"class":"wire-clearance"}),svg("path",{d,"class":"wire "+status}));
+    for(const j of e.junctions)g.append(svg("circle",{cx:j.x,cy:j.y,r:2.5,"class":"branch-dot "+status}));
     if(e.joint)g.append(svg("circle",{cx:e.joint.x,cy:e.joint.y,r:3.3,"class":"joint "+status}));
     for(const a of e.arrows)g.append(svg("path",{d:`M${a.x-3},${a.y-4} l3,4 l3,-4`,"class":"tip "+status}));
     links.append(g);
@@ -710,7 +823,7 @@ function graph() {
     buttons.set(v.id,b);cards.append(b);
   }
   dots.replaceChildren(cards);
-  el("graph-count").textContent="На схеме: "+diagram.nodes.length+" · Сверху предки, снизу потомки";
+  el("graph-count").textContent="На схеме: "+diagram.nodes.length+" · Стрелка указывает на ребёнка. Точка отмечает соединение, просвет на пересечении означает, что связи нет.";
 }
 function boardSelection() {
   if(activeCard){activeCard.classList.remove("is-focus");activeCard.removeAttribute("aria-current");activeCard.setAttribute("aria-expanded","false");}

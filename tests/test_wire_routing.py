@@ -1,0 +1,85 @@
+"""Regressions for visually misleading lines in the complete family board."""
+from pathlib import Path
+import json
+import shutil
+import subprocess
+import sys
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import render
+
+
+@unittest.skipUnless(shutil.which("node"), "Node required for board geometry")
+class WireRoutingTests(unittest.TestCase):
+    def test_public_parents_and_busy_channels(self):
+        template = render.TEMPLATE.read_text(encoding="utf-8")
+        layout = template[template.index("function familyBoard("):template.index("const svgNS=")]
+        public = render.build_data(
+            render.parse((ROOT / "data/public.ged").read_text(encoding="utf-8")), public=True,
+            bookmarks=json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8")))
+        script = r"""
+const assert=require("node:assert/strict"); let {people,families,home:homePerson}=MODEL,groups;
+LAYOUT
+function build(){
+  groups=[];const todo=new Set(Object.keys(people));
+  while(todo.size){const stack=[todo.values().next().value],g=[];
+    while(stack.length){let id=stack.pop();if(!todo.delete(id))continue;g.push(id);
+      for(const f of [...people[id].asChild,...people[id].asParent])
+        stack.push(...families[f].partners,...families[f].children);
+    }groups.push(g);
+  }
+  return familyBoard();
+}
+const d=build(),edgeFor=child=>d.edges.find(e=>e.fid===people[child].asChild[0]);
+const maternal=edgeFor("p52"),paternal=edgeFor("p53");
+assert.deepEqual(new Set(families[maternal.fid].partners),new Set(["p48","p49"]));
+assert.deepEqual(new Set(families[paternal.fid].partners),new Set(["p50","p51"]));
+const segments=e=>e.runs.flatMap(a=>a.slice(1).map((b,i)=>[a[i],b]));
+for(const [e,child,other] of [[maternal,"p52","p53"],[paternal,"p53","p52"]]){
+  const target=d.position.get(child), wrong=d.position.get(other);
+  assert.deepEqual(e.arrows,[{x:target.x,y:target.y-6,child}]);
+  assert(e.paths.some(p=>p.includes(" Q")),"readable rounded turns");
+  assert(Math.abs(e.joint.x-wrong.x)>=8,"a grandparent trunk must not continue down another parent's column");
+  const wires=segments(e);
+  assert(!wires.some(([[x,y],[u,v]])=>x===u&&x===wrong.x&&Math.max(y,v)>=wrong.y-18),
+    "a foreign wire touched the wrong child's entry");
+  assert(wires.some(([[x,y],[u,v]])=>x===u&&x===target.x&&Math.max(y,v)===target.y-6));
+}
+const mRail=segments(maternal).filter(([[x,y],[u,v]])=>y===v&&y>maternal.joint.y)[0][0][1];
+const pRail=segments(paternal).filter(([[x,y],[u,v]])=>y===v&&y>paternal.joint.y)[0][0][1];
+assert.notEqual(mRail,pRail,"unrelated families may not share a bus track");
+for(const e of d.edges){
+  assert.deepEqual(new Set(e.arrows.map(a=>a.child)),new Set(families[e.fid].children));
+  for(const a of e.arrows)assert(Math.abs(a.x-d.position.get(a.child).x)<=18);
+}
+// More than five competing families, a common child with several possible
+// parental links, and mixed link evidence. No modulo-wrapped lanes or ports.
+people={};families={};homePerson="shared";
+const add=id=>people[id]??={asParent:[],asChild:[]};
+for(let i=0;i<8;i++){
+  const id="f"+i,partners=["a"+i,"b"+i],children=["shared","c"+i];
+  families[id]={partners,children,status:["confirmed","hypothesis","unverified"][i%3]};
+  for(const p of partners)add(p).asParent.push(id);
+  for(const c of children)add(c).asChild.push(id);
+}
+const busy=build(), ys=[],xs=[];
+for(const e of busy.edges){
+  const px=e.arrows.find(a=>a.child==="shared").x;
+  xs.push(px);const h=segments(e).find(([[x,y],[u,v]])=>y===v&&y>e.joint.y);
+  assert(h);ys.push(h[0][1]);
+}
+assert.equal(new Set(ys).size,8);assert.equal(new Set(xs).size,8);
+"""
+        subprocess.run(["node", "-"], input=script.replace("MODEL", json.dumps(public)).replace("LAYOUT", layout),
+                       text=True, check=True)
+
+    def test_clearance_is_painted_below_each_familys_evidence_stroke(self):
+        page = render.TEMPLATE.read_text(encoding="utf-8")
+        graph = page[page.index("function graph()"):page.index("function boardSelection()")]
+        self.assertIn('g.append(svg("path",{d,"class":"wire-clearance"}),svg("path",{d,"class":"wire "+status}))', graph)
+        self.assertIn(".wire.hypothesis", page)
+        self.assertIn("stroke-dasharray:", page)
+        self.assertIn(".wire.confirmed", page)
+        self.assertIn("e.junctions", graph)
