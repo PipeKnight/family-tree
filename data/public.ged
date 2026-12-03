@@ -375,8 +375,13 @@
 1 _STATUS CONFIRMED
 1 SOUR @S15@
 1 BIRT
-2 DATE 1870
+2 DATE 17 NOV 1870
 2 SOUR @S15@
+2 SOUR @S46@
+2 NOTE 5 ноября по старому стилю. В семейной схеме указан 1871 год.
+1 CHR
+2 DATE 17 NOV 1870
+2 SOUR @S46@
 1 RESI
 2 DATE 1930
 2 PLAC Верхний Тагил
@@ -547,8 +552,13 @@
 1 _STATUS CONFIRMED
 1 SOUR @S19@
 1 BIRT
-2 DATE 1898
+2 DATE 17 NOV 1898
 2 PLAC Верхний Тагил, Свердловская область
+2 SOUR @S45@
+2 NOTE 5 ноября по старому стилю. Семейная дата 22 ноября 1898 г. расходится с метрикой.
+1 CHR
+2 DATE 18 NOV 1898
+2 SOUR @S45@
 1 SOUR @S28@
 1 SOUR @S29@
 1 SOUR @S30@
@@ -883,7 +893,8 @@
 1 HUSB @I19@
 1 CHIL @I31@
 1 SOUR @S30@
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
+1 SOUR @S45@
 0 @F09@ FAM
 1 _STATUS HYPOTHESIS
 1 WIFE @I20@
@@ -1592,11 +1603,12 @@
 1 WIFE @I64@
 1 CHIL @I65@
 0 @F36@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 HUSB @I65@
 1 WIFE @I66@
 1 CHIL @I19@
+1 SOUR @S46@
 0 @F37@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S30@
@@ -1937,4 +1949,12 @@
 0 @S44@ SOUR
 1 TITL Семейные сведения о рождении в Базарной Кеньше
 1 NOTE Семейное сообщение от 2 февраля 2026 г. См. исследовательскую заметку о переписи 1917 г. Это не метрическая запись.
+0 @S45@ SOUR
+1 TITL ГАСО: запись о рождении Иоанна Масленникова, 1898
+1 NOTE УР-18. Ф. 6, оп. 7, д. 728, л. 254 об. — 255, № 113.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1885598/
+0 @S46@ SOUR
+1 TITL ГАСО: запись о рождении Павла Масленникова, 1870
+1 NOTE УР-19. Ф. 6, оп. 3, д. 590, л. 815 об. — 816, № 80.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1111802/
 0 TRLR
