@@ -459,13 +459,22 @@ function checkedBoard(){
     assert(d.nodes.slice(i+1).every(b=>a.region!==b.region||a.row!==b.row||Math.abs(a.x-b.x)>=162));
   }
   assert.equal(d.regions.length,groups.length);
-  assert(d.edges.length<=Object.keys(families).length);
+  const additional=d.edges.filter(e=>!Object.hasOwn(families,e.fid));
+  assert.equal(new Set(additional.map(e=>e.sourceFamily)).size,additional.length);
+  assert(d.edges.length<=Object.keys(families).length+additional.length);
   for(const e of d.edges){
     assert(e.paths.every(p=>!p.includes("NaN")));
     if(e.siblingsOnly)assert.equal(e.arrows.length,0);
-    const members=[...families[e.fid].partners,...families[e.fid].children,...e.arrows.map(a=>a.child)];
+    const family=families[e.fid]??families[e.sourceFamily];
+    assert(family);
+    if(!families[e.fid]){
+      const direct=d.edges.find(link=>link.fid===e.sourceFamily);
+      assert(direct && e.sharedParent===family.partners[0] && e.scopeChildren.length);
+      assert(e.scopeChildren.every(c=>family.children.includes(c)&&!direct.arrows.some(a=>a.child===c)));
+    }
+    const members=[...family.partners,...family.children,...e.arrows.map(a=>a.child)];
     assert.equal(new Set(members.map(p=>d.position.get(p).region)).size,1);
-    assert(new Set(families[e.fid].partners.map(p=>d.position.get(p).row)).size<=1);
+    assert(new Set(family.partners.map(p=>d.position.get(p).row)).size<=1);
   }
   return d;
 }
