@@ -125,6 +125,27 @@ for(const [fid,f] of Object.entries(families)){
   assert(many.edges.every(e=>!e.sharedParent));
   assert.deepEqual(many.edges.find(e=>e.fid==="f2").arrows.map(a=>a.child),["unknown","mixed"]);
 }
+// An existing confirmed sibling rail is stronger than an optional lateral
+// presentation of candidate parentage. Keep the candidate's direct origin.
+{
+  people={};families={};homePerson="documented";
+  function person(id){return people[id]??={sex:"",asParent:[],asChild:[]};}
+  function fam(fid,partners,children,status,otherParentScope){
+    families[fid]={partners,children,status,otherParentScope};
+    partners.forEach(p=>person(p).asParent.push(fid));
+    children.forEach(c=>person(c).asChild.push(fid));
+  }
+  fam("f1",["p","q"],["documented"],"confirmed");
+  fam("f2",["p"],["candidate"],"hypothesis","UNKNOWN");
+  fam("f3",[],["candidate","documented"],"confirmed");
+  const original=JSON.stringify(families),d=build();
+  const byID=id=>d.edges.find(e=>e.fid===id);
+  assert.deepEqual(byID("f2").arrows.map(a=>a.child),["candidate"]);
+  assert(!byID("f2").sharedParent);
+  assert(byID("f3").siblingsOnly);
+  assert.equal(d.edges.filter(e=>e.siblingsOnly).length,1);
+  assert.equal(JSON.stringify(families),original);
+}
 // Two separate, differently evidenced parent records should be easy to read
 // without fabricating a union. A synthetic fixture keeps the regression
 // independent of future discoveries concerning Ivan Merinov and his mother.

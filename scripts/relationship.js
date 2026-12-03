@@ -191,7 +191,9 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
       active=-1;inp.removeAttribute("aria-activedescendant");list.replaceChildren();
       for(const [j,id] of matches.entries()){
         const p=people[id],opt=el("div",null,"rel-option");opt.id=inp.id+"-opt-"+j;opt.setAttribute("role","option");opt.setAttribute("aria-selected","false");
-        opt.append(el("strong",p.name),el("small",p.masked?id:[publicMeta(p),p.identityHint,id].filter(Boolean).join(" · ")));
+        const evidence=p.status==="confirmed"?"":"? Гипотеза";
+        const metadata=p.masked?[evidence,id]:[publicMeta(p),p.identityHint,evidence,id];
+        opt.append(el("strong",p.name),el("small",metadata.filter(Boolean).join(" · ")));
         opt.addEventListener("pointerdown",e=>e.preventDefault());
         opt.addEventListener("click",()=>accept(i,id));list.append(opt);
       }
@@ -219,7 +221,7 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
   function chain(a,path){
     const ol=el("ol",null,"rel-chain"),first=el("li");first.append(personLink(a));ol.append(first);
     for(const e of path){
-      const li=el("li"), tag=e.status==="confirmed"?"":e.status==="hypothesis"?" · гипотеза":" · не проверено";
+      const li=el("li"), tag=e.status==="confirmed"?"":" · гипотеза";
       li.append(el("span","→ "+FamilyRelationships.step(people,e)+tag+" →","rel-edge"+(tag?" uncertain":"")),personLink(e.to));ol.append(li);
     }
     return ol;
@@ -236,7 +238,7 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
     if(alternatives)alternatives.append(el("summary","Другие возможные связи ("+possible.length+")"));
     groups.forEach((g,idx)=>{
       const section=el("section",null,"rel-result"),p=g.paths[0];
-      section.append(el("span",g.confirmed?"Подтверждённая цепочка":"Возможная связь: есть неподтверждённые звенья","badge "+(g.confirmed?"confirmed":"hypothesis")),
+      section.append(el("span",g.confirmed?"Подтверждённая цепочка":"Гипотеза: цепочка включает предположительные связи","badge "+(g.confirmed?"confirmed":"hypothesis")),
         el("p","Второй человек по отношению к первому: "+direction(a,b),"muted"),
         el(idx===0?"h3":"h4",FamilyRelationships.label(people,p)),
         el("p","Обратно: "+direction(b,a)+" · "+FamilyRelationships.label(people,FamilyRelationships.reverse(p))));

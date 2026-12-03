@@ -445,6 +445,17 @@ def build_data(roots, public=False, bookmarks=None):
     biological_parents = {}
     possible_biological_parents = {}
     birth_children = {}
+    birth_memberships = {}
+    unmarked_children_by_pair = {}
+    inferred = {}
+    # Do not silently drop or mistake an annotation in the wrong place for
+    # evidence. An inferred co-parent is a claim about a particular child.
+    pending = [(node, ()) for node in roots]
+    while pending:
+        node, path = pending.pop()
+        if node.tag == "_INFERRED_COPARENT" and path != ("FAM", "CHIL"):
+            raise ValueError("_INFERRED_COPARENT must be a child of FAM.CHIL")
+        pending.extend((item, path + (node.tag,)) for item in node.children)
     for ref, node in families.items():
         key = aliases[ref]
         if public and node.all("RESN"):
@@ -466,14 +477,38 @@ def build_data(roots, public=False, bookmarks=None):
             "status": field_status(node),
         }
         birth_children[key] = set()
+        child_counts = {}
         for member in node.all("CHIL"):
-            if (member.value, ref) in distinct_memberships:
+            child_counts[member.value] = child_counts.get(member.value, 0) + 1
+        pair = frozenset(partners)
+        for member in node.all("CHIL"):
+            marked = member.all("_INFERRED_COPARENT")
+            child = aliases[member.value]
+            distinct = (member.value, ref) in distinct_memberships
+            if marked:
+                supported = marked[0].value
+                if (len(marked) != 1 or child_counts[member.value] != 1 or distinct or len(pair) != 2 or
+                        len(node.all("_STATUS")) != 1 or node.get("_STATUS").strip().upper() != "HYPOTHESIS" or
+                        aliases.get(supported) not in pair or marked[0].children):
+                    raise ValueError(f"{ref}: _INFERRED_COPARENT requires one named candidate in a two-parent "
+                                     "biological HYPOTHESIS family and a unique CHIL record")
+                if not any(note.value.strip() or any(
+                        part.value.strip() for part in note.children if part.tag in {"CONC", "CONT"})
+                        for note in member.all("NOTE")):
+                    raise ValueError(f"{ref}: _INFERRED_COPARENT requires a nonempty CHIL.NOTE with the basis")
+                if not any(source.value.strip() for source in member.all("SOUR")):
+                    raise ValueError(f"{ref}: _INFERRED_COPARENT requires a nonempty CHIL.SOUR citation")
+                inferred[(key, child)] = aliases[supported]
+            if distinct:
                 tree["families"][key]["distinctParentage"] = True
             else:
                 parent_map = (biological_parents if tree["families"][key]["status"] == "confirmed"
                               else possible_biological_parents)
-                parent_map.setdefault(aliases[member.value], set()).update(partners)
-                birth_children[key].add(aliases[member.value])
+                parent_map.setdefault(child, set()).update(partners)
+                birth_children[key].add(child)
+                birth_memberships.setdefault(child, {}).setdefault(key, []).append(member)
+                if not marked and len(pair) == 2:
+                    unmarked_children_by_pair.setdefault(pair, set()).add(child)
         scopes = node.all("_OTHER_PARENT")
         if scopes:
             scope = scopes[0].value.strip().upper()
@@ -496,9 +531,45 @@ def build_data(roots, public=False, bookmarks=None):
     for person, parents in biological_parents.items():
         if len(parents) > 2:
             raise ValueError(f"{person}: more than two confirmed biological parents")
-        if len(parents) == 2 and possible_biological_parents.get(person, set()) - parents:
+        alternatives = possible_biological_parents.get(person, set()) - parents
+        if len(parents) == 2 and alternatives:
             raise ValueError(f"{person}: another possible biological parent alongside two confirmed parents; "
                              "record the alternative as a research link or qualify the parentage")
+        if len(parents) == 1 and len(alternatives) > 1:
+            raise ValueError(f"{person}: more than one candidate for the missing biological parent alongside "
+                             "a confirmed parent; record competing candidates as research links")
+
+    def claim_sources(members):
+        # Competing hypotheses need attributable citations, not a copied
+        # family-level note or the same citation repeated on every child.
+        return {(" ".join(s.value.split()), " ".join(s.get("PAGE").split()))
+                for member in members for s in member.all("SOUR") if s.value.strip()}
+
+    for (fid, child), candidate in inferred.items():
+        family = tree["families"][fid]
+        pair = frozenset(family["partners"])
+        if not (unmarked_children_by_pair.get(pair, set()) - {child}):
+            raise ValueError(f"{fid}: inferred co-parent needs another independently recorded biological child "
+                             "of the exact pair, without an inference marker")
+        confirmed = biological_parents.get(child, set())
+        anchor, = pair - {candidate}
+        if confirmed and confirmed != {anchor}:
+            raise ValueError(f"{fid}: inferred co-parent conflicts with confirmed biological parentage")
+        citations = claim_sources(birth_memberships[child][fid])
+        for other, members in birth_memberships[child].items():
+            if other == fid:
+                continue
+            alternate = tree["families"][other]
+            parents = set(alternate["partners"])
+            if parents == pair:
+                raise ValueError(f"{fid}: inferred co-parent repeats the same parent pair for this child")
+            if not (parents - pair):
+                continue
+            alternate_sources = claim_sources(members)
+            if (confirmed or alternate["status"] != "hypothesis" or
+                    not alternate_sources or citations & alternate_sources):
+                raise ValueError(f"{fid}: competing inferred co-parents require distinct CHIL.SOUR citations "
+                                 "on hypothetical claims and no confirmed biological parent")
     # A solo birth-parent assertion must preserve what its source did not
     # establish. A documented pair does not make all other children theirs.
     paired_parents = {p for fid, f in tree["families"].items() if len(f["partners"]) == 2
@@ -510,9 +581,14 @@ def build_data(roots, public=False, bookmarks=None):
             continue
         parent, = family["partners"]
         for child in birth_children[fid]:
-            if any(other != fid and child in birth_children[other] and
-                   parent in tree["families"][other]["partners"]
-                   for other in tree["people"][child]["asChild"]):
+            duplicates = [other for other in tree["people"][child]["asChild"]
+                          if other != fid and child in birth_children[other]
+                          and parent in tree["families"][other]["partners"]]
+            # Retain a confirmed solo parent when an explicitly marked
+            # hypothesis supplies the missing co-parent. This exception is
+            # directional: a same-confidence duplicate still fails.
+            if any(not (family["status"] == "confirmed" and family.get("otherParentScope") == "UNKNOWN"
+                        and inferred.get((other, child)) not in {None, parent}) for other in duplicates):
                 raise ValueError(f"{ref}: redundant one-parent link for child {child}; "
                                  "keep the parent once and preserve both sources")
         if parent in paired_parents and "otherParentScope" not in family:

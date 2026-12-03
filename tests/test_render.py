@@ -514,7 +514,7 @@ assert.deepEqual([...parents.keys()].sort(),["p","q"]);assert.deepEqual([...sibl
 assert.deepEqual([...siblings.get("b").statuses],["confirmed"]);
 assert.deepEqual([...siblings.get("d").statuses],["unverified"]);
 assert.deepEqual([...siblings.get("c").statuses],["hypothesis"]);
-assert.deepEqual([...siblings.get("c").qualifiers],["Через общего родителя"]);
+assert.deepEqual([...siblings.get("c").qualifiers],["Возможно, через общего родителя"]);
 assert.deepEqual([...kinFor("p").partners.get("q").qualifiers],["Партнёр по семейной записи"]);
 assert.deepEqual([...kinFor("p").partners.get("r").qualifiers],["Жена"]);
 """
@@ -579,12 +579,19 @@ const scripts=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)];
 const data=JSON.parse(scripts[0][1]), route=process.argv[2]||"/family-tree/";
 const datedId=Object.keys(data.people).find(i=>!data.people[i].masked&&data.people[i].birth.date&&data.people[i].death.date);
 const hintExample="Архивная запись <проверить>", maidenExample="Тестовая Девичья";
+assert(!/Не проверен[ао]/i.test(html));
+let legacyFamily;
 if(data.page==="standalone" && datedId){
   // Exercise optional metadata before or without the archival supplement.
   const demoPeer=Object.keys(data.people).find(i=>i!==datedId&&!data.people[i].masked&&data.people[i].birth.date);
   data.people[datedId].researchLinks=[{id:demoPeer,kind:"IDENTITY"}];
   data.people[demoPeer].researchLinks=[{id:datedId,kind:"IDENTITY"}];
   data.people[datedId].identityHint=hintExample;
+  data.people[datedId].status="unverified";
+  legacyFamily=Object.keys(data.families).find(fid=>data.families[fid].partners.length&&data.families[fid].children.length===1
+    && !data.families[fid].children.includes(data.home) && !data.families[fid].partners.includes(data.home));
+  assert(legacyFamily);
+  data.families[legacyFamily].status="unverified";
   data.people[datedId].nameEvidence="hypothesis";
   data.people[datedId].maidenNames=[maidenExample,maidenExample.toLowerCase(),""];
   data.people[datedId].aliases.push(maidenExample);
@@ -721,6 +728,16 @@ for (const cw of [390,1280]){
   }
   assert(datedId,"public data should have at least one recorded birth and death date");
   const dated=data.people[datedId], dNode=byPerson(datedId);
+  assert(dNode.getAttribute("aria-label").includes("гипотеза"));
+  assert(dNode.children.some(n=>n.className==="chip"&&n.children.some(q=>q.className==="question")));
+  assert(edges.find(e=>e.getAttribute("data-family")===legacyFamily).children
+    .some(n=>n.getAttribute("class")==="wire hypothesis"));
+  assert(edges.some(e=>e.children.some(n=>n.getAttribute("class")==="wire confirmed")));
+  const f=data.families[legacyFamily], child=f.children[0];
+  byPerson(child).emit("click");
+  const tentativeParent=findKin(get("detail-content"),"parents",f.partners[0]).querySelector("small");
+  assert(tentativeParent.textContent.includes("? Гипотеза"));
+  click("home");
   const localDate=value=>vm.runInContext("readableDate("+JSON.stringify(value)+")",context);
   const birthLabel="Рождение: "+localDate(dated.birth.date), deathLabel="Смерть: "+localDate(dated.death.date);
   const dateLabels=n=>n.children.filter(c=>c.className==="node-date"||c.className==="summary-date").map(c=>c.textContent);
@@ -737,6 +754,7 @@ for (const cw of [390,1280]){
   get("query").value=localDate(dated.death.date);get("query").emit("input");
   const summary=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===dated.name&&dateLabels(b).includes(deathLabel));
   assert(summary);assert.deepEqual(dateLabels(summary),[birthLabel,deathLabel]);
+  assert(summary.children.some(n=>n.className==="sr-only"&&n.textContent==="Гипотеза"));
   const maidenLabel="Девичье имя: "+maidenExample;
   assert(summary.children.some(n=>n.className==="maiden-name"&&n.textContent===maidenLabel));
   get("query").value=maidenExample;get("query").emit("input");
@@ -745,10 +763,12 @@ for (const cw of [390,1280]){
   const hint=hintExample+" · Отчество указано предположительно";
   assert(maidenHit.children.some(n=>n.className==="identity-hint"&&n.textContent===hint));
   maidenHit.emit("click");
+  assert(get("detail-content").children.some(n=>n.className==="badge hypothesis"&&n.textContent==="? Гипотеза"));
   assert(get("detail-content").children.some(n=>n.textContent?.startsWith(deathLabel)));
   assert(get("detail-content").children.some(n=>n.className==="identity-hint"&&n.textContent===hint));
   click("show-profile");
   const details=profile.children[0].children[0].children;
+  assert(details.some(n=>n.className==="badge hypothesis"&&n.textContent==="? Гипотеза"));
   assert(details.some(n=>n.textContent?.startsWith(deathLabel)));
   assert(details.some(n=>n.className==="identity-hint"&&n.textContent===hint));
   assert(details.some(n=>n.className==="maiden-name"&&n.textContent===maidenLabel));
@@ -769,7 +789,7 @@ for (const cw of [390,1280]){
   const peer=data.people[datedId].researchLinks[0].id;
   byPerson(datedId).emit("click");
   const hintLink=findKin(get("detail-content"),"research",peer);
-  assert.equal(hintLink.querySelector("small").textContent,"Возможное совпадение записей");
+  assert.equal(hintLink.querySelector("small").textContent,"Возможное совпадение записей · ? Гипотеза");
   go(hintLink);assert.equal(h3(),data.people[peer].name);fixed();
   click("show-profile");go(findKin(profile.children[0],"research",datedId));
   assert.equal(profile.querySelector("h2").textContent,data.people[datedId].name);
