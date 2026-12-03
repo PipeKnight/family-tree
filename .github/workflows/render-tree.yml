@@ -31,6 +31,7 @@ jobs:
             exit 1
           fi
           if [[ -f data/public.ged ]]; then
+            python3 scripts/check_parent_ages.py --public data/public.ged
             python3 scripts/render.py --public --site data/public.ged dist/index.html
             python3 scripts/render.py --public data/public.ged dist/offline/index.html
             python3 scripts/name_index.py data/public.ged > "$RUNNER_TEMP/family-tree-people.md"
