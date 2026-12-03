@@ -427,7 +427,8 @@ def render_page(tree, output_path, page):
         str.maketrans({"<": "\\u003c", ">": "\\u003e", "&": "\\u0026", "\u2028": "\\u2028", "\u2029": "\\u2029"})
     )
     template = TEMPLATE.read_text(encoding="utf-8")
-    placeholders = ("__GEDCOM_DATA__", "__PUBLIC_NAME_INDEX__", "__ROBOTS__")
+    placeholders = ("__GEDCOM_DATA__", "__PUBLIC_NAME_INDEX__", "__ROBOTS__",
+                    "__RELATIONSHIP_JS__", "__RELATIONSHIP_CSS__")
     if any(template.count(placeholder) != 1 for placeholder in placeholders):
         raise ValueError("invalid template placeholder")
     index = ""
@@ -448,7 +449,9 @@ def render_page(tree, output_path, page):
             index = '<nav class="directory" id="name-index" aria-label="Именной указатель"><h2>Именной указатель / Name index</h2><ul>' + "".join(items) + "</ul></nav>"
     # Replace placeholders in one pass so values supplied by the GEDCOM
     # cannot themselves be interpreted as template markers.
-    values = dict(zip(placeholders, (encoded, index, "index,follow" if index else "noindex,nofollow")))
+    values = dict(zip(placeholders, (encoded, index, "index,follow" if index else "noindex,nofollow",
+                                     TEMPLATE.with_name("relationship.js").read_text(encoding="utf-8"),
+                                     TEMPLATE.with_name("relationship.css").read_text(encoding="utf-8"))))
     rendered = re.sub("|".join(map(re.escape, placeholders)), lambda match: values[match[0]], template)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(rendered, encoding="utf-8")
@@ -463,7 +466,8 @@ def render(input_path, output_path, public=False, demo=False, site=False):
         if output_path.name != "index.html":
             raise ValueError("--site requires an index.html output")
         for path, page in ((output_path, "landing"), (output_path.parent / "tree/index.html", "tree"),
-                           (output_path.parent / "list/index.html", "list")):
+                           (output_path.parent / "list/index.html", "list"),
+                           (output_path.parent / "relationship/index.html", "relationship")):
             if path.resolve() == input_path.resolve():
                 raise ValueError("input and output must be different files")
             render_page(tree, path, page)
@@ -478,7 +482,7 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--public", action="store_true", help="enforce historical, manually approved individuals")
     parser.add_argument("--demo", action="store_true", help="label the synthetic demonstration; also applies public checks")
-    parser.add_argument("--site", action="store_true", help="also create tree/index.html and list/index.html")
+    parser.add_argument("--site", action="store_true", help="also create tree, list and relationship routes")
     args = parser.parse_args()
     if args.input.resolve() == args.output.resolve():
         parser.error("input and output must be different files")

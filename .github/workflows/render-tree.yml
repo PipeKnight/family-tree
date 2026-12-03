@@ -19,6 +19,8 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+      - name: Test relationship calculator
+        run: node --test tests/test_relationship.js
       - name: Test renderer
         run: python3 -m unittest discover -s tests -v
       - name: Render explicitly public dataset (or synthetic example)
@@ -52,6 +54,7 @@ jobs:
           install -m 0644 dist/index.html "$site_dir/index.html"
           install -D -m 0644 dist/tree/index.html "$site_dir/tree/index.html"
           install -D -m 0644 dist/list/index.html "$site_dir/list/index.html"
+          install -D -m 0644 dist/relationship/index.html "$site_dir/relationship/index.html"
           printf 'path=%s\n' "$site_dir" >> "$GITHUB_OUTPUT"
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
