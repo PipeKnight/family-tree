@@ -1197,19 +1197,34 @@
 1 TITL Семейный архив: историческая справка о Верхне-Тагильском заводе
 1 NOTE Контекст и указания на архивные источники, в частности исповедные росписи; не заменяет именные акты рождения и брака.
 0 @I58@ INDI
+1 NAME Сава Иванов /Маслеников/
+2 GIVN Сава Иванов
+2 SURN Маслеников
+2 ROMN Sava Ivanov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sava Ivanov
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1694
+2 SOUR @S71@
+1 FAMS @F32@
+1 SOUR @S30@
+1 SOUR @S71@
+1 OCCU Молотовой мастер
+2 DATE 1747
+2 SOUR @S71@
 1 NAME Савелий /Маслеников/
+2 TYPE aka
 2 GIVN Савелий
 2 SURN Маслеников
 2 ROMN Savelii /Maslenikov/
 3 TYPE Cyrillic transliteration
 3 GIVN Savelii
 3 SURN Maslenikov
-1 SEX M
-1 _STATUS HYPOTHESIS
-1 SOUR @S30@
-1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
-1 FAMS @F32@
+1 NOTE Сава Иванов сын Маслеников, 53 года в 1747 г. Савелий — прежнее имя в семейной схеме; сыновья в 1795 г. именуются Савельевыми.
 0 @I59@ INDI
 1 NAME Матвей Савельев /Маслеников/
 2 GIVN Матвей Савельев
@@ -1236,8 +1251,8 @@
 3 GIVN Matvei Savelevich
 3 SURN Maslenikov
 1 SOUR @S67@
-1 FAMC @F76@
 1 SOUR @S69@
+1 SOUR @S71@
 0 @I60@ INDI
 1 NAME Анастасия Стефанова /Масленикова/
 2 GIVN Анастасия Стефанова
@@ -1745,10 +1760,14 @@
 3 GIVN Anna Grigorevna
 3 SURN Merinova
 0 @F32@ FAM
-1 _STATUS HYPOTHESIS
-1 SOUR @S30@
+1 _STATUS CONFIRMED
 1 HUSB @I58@
+1 CHIL @I156@
+1 CHIL @I163@
 1 CHIL @I59@
+1 SOUR @S71@
+1 SOUR @S69@
+1 NOTE Ревизия 1747 г. называет трёх сыновей Савы; в 1795 г. Илья и Матвей названы братьями, возраста из прежней ревизии расходятся с 1747 на одинаковые 37 лет. Мать не названа.
 0 @F33@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S30@
@@ -3195,9 +3214,14 @@
 1 BIRT
 2 DATE ABT 1716
 2 SOUR @S69@
-1 FAMC @F76@
+1 FAMC @F32@
 1 SOUR @S69@
 1 NOTE 66 лет в предыдущей ревизии. Матвей назван его братом.
+1 SOUR @S71@
+1 OCCU Подмастерье
+2 DATE 1747
+2 SOUR @S71@
+1 NOTE 29 лет в 1747 г.; 66 в возрастной графе предшествующей ревизии в сказке 1795 г.
 0 @I157@ INDI
 1 NAME Григорий Матвеев /Маслеников/
 2 GIVN Григорий Матвеев
@@ -3225,12 +3249,6 @@
 1 CHIL @I154@
 1 CHIL @I155@
 1 SOUR @S68@
-0 @F76@ FAM
-1 _STATUS CONFIRMED
-1 CHIL @I156@
-1 CHIL @I59@
-1 SOUR @S69@
-1 NOTE Матвей прямо назван братом Ильи; родитель в записи не назван и не добавлен.
 0 @S69@ SOUR
 1 TITL ГАСО: ревизская сказка Верхне-Тагильского завода, 1795 г., семьи Маслениковых и Козкиных
 1 NOTE Ф. 24, оп. 23, д. 6674, л. 83 об.–84. https://metriki.gaso-ural.ru/show/images/1385733/
@@ -3336,4 +3354,25 @@
 1 TITL ГАСО: исповедная ведомость Верхне-Тагильского завода 1812 г., двор № 22
 1 NOTE Ф. 24, оп. 23, д. 7081а, л. 134. https://metriki.gaso-ural.ru/show/images/1754687/
 1 NOTE Егор Матвеев Маслеников 40, его жена Матрона Михайлова 37, их дочери Меланья 13, Агафья 9, Ксенья 4. Его брат Степан 34, жена Евдокия, их сын Федот 6 и дочь 4. Двор связывает сына Матвея из 1795 г. со Степаном, отцом 21-летнего Федота, из 1827 г.
+0 @I163@ INDI
+1 NAME Иван Савин /Маслеников/
+2 GIVN Иван Савин
+2 SURN Маслеников
+2 ROMN Ivan Savin /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Savin
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1733
+2 SOUR @S71@
+1 FAMC @F32@
+1 SOUR @S71@
+1 NOTE Сын Савы, 14 лет в 1747 г.; его дальнейшая судьба не установлена.
+0 @S71@ SOUR
+1 TITL РГАДА: ревизская сказка Верхне-Тагильского завода 1747 г., двор Савы Иванова сына Масленикова
+1 NOTE Ф. 350, оп. 2, д. 584, л. 511 об., № 8463–8466. https://1670.ru/census/1747/demidov/verkhny-tagil/
+1 NOTE В расшифровке Сава Иванов 53, молотовой мастер; его сыновья Илья, 29, подмастерье, Иван, 14, Матвей, 10. Илья и Матвей в ревизии 1795 г. снова названы братьями, оба возраста по прошлой ревизии ровно на 37 лет больше.
 0 TRLR

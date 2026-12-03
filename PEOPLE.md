@@ -85,6 +85,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Иван Саввич Меринов | Ivan Savvich Merinov | Меринов Иван Саввич |
 | Иван Савельев Меринов | Ivan Savelev Merinov | Меринов Иван Савельев |
 | Иван Савельевич Меринов | Ivan Savelevich Merinov | Меринов Иван Савельевич |
+| Иван Савин Маслеников | Ivan Savin Maslenikov | Маслеников Иван Савин |
 | Иван Савин Меринов | Ivan Savin Merinov | Меринов Иван Савин |
 | Иван Сафронович Лупашин | Ivan Safronovich Lupashin | Лупашин Иван Сафронович |
 | Иван Сергеевич Лупошин | Ivan Sergeevich Luposhin | Лупошин Иван Сергеевич |
@@ -153,6 +154,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Пётр | Pyotr |  |
 | Пётр Константинович Ломанов | Pyotr Konstantinovich Lomanov | Ломанов Пётр Константинович |
 | Пётр Павлович | Pyotr Pavlovich |  |
+| Сава Иванов Маслеников | Sava Ivanov Maslenikov | Маслеников Сава Иванов |
 | Савелий Маслеников | Savelii Maslenikov |  |
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
 | Сергей Андреевич Иванов | Sergei Andreevich Ivanov | Иванов Сергей Андреевич |
