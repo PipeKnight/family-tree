@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Семейное древо</title>
+<style>
+:root{color-scheme:light;--ink:#252d27;--muted:#52635a;--ground:#f9f7ef;--surface:#fffdf6;--line:#c8cdbf;--accent:#285a46;--hyp:#84400e;--shadow:0 10px 38px #24372c0c}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--ground);font:1rem/1.53 system-ui,sans-serif}
+header{padding:clamp(1.25rem,4vw,3rem) max(1.25rem,calc((100vw - 1200px)/2));background:#e8eee1;border-bottom:1px solid var(--line)}
+.eyebrow{margin:0;color:var(--accent);font-weight:750;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase}
+h1,.person-name{font-family:Georgia,serif;font-weight:500;line-height:1.04;overflow-wrap:anywhere}
+h1{font-size:clamp(2.5rem,5vw,4.7rem);margin:.35rem 0 .65rem}
+p{margin:.5rem 0}main{max-width:1240px;margin:auto;padding:clamp(.65rem,2.4vw,1.3rem);display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:clamp(.75rem,2.5vw,1.5rem)}
+aside,.panel{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:clamp(.75rem,2.3vw,1.35rem);box-shadow:var(--shadow);align-self:start}
+label{font-weight:700;display:block;margin-bottom:.3rem}
+input,select,button{font:inherit;color:inherit}input,select{width:100%;border:1px solid var(--line);background:#fff;border-radius:.45rem;padding:.53rem .65rem;min-height:44px}
+select{margin-bottom:.75rem}input{margin-bottom:.45rem}
+button{border:1px solid var(--line);border-radius:.5rem;background:#fff;cursor:pointer;min-width:0;min-height:44px;text-align:left;padding:.48rem .7rem;overflow-wrap:anywhere}
+button:hover{background:#edf4e9}button[aria-current=true]{border-color:var(--accent);box-shadow:inset 4px 0 var(--accent)}
+:focus-visible{outline:3px solid #6b3db4;outline-offset:3px}
+#results{list-style:none;padding:.2rem;margin:.5rem -.2rem 0;max-height:24rem;overflow:auto;display:grid;gap:.45rem}
+#results button{width:100%}.muted{color:var(--muted)}small{font-size:.84rem}.person-name{font-size:clamp(1.85rem,4vw,3.8rem);margin:.25rem 0 .55rem}
+.person{padding-bottom:1rem;border-bottom:1px solid var(--line);margin-bottom:1rem}
+.badge{display:inline-block;background:#ebede6;color:#414c43;border-radius:1rem;padding:.15rem .5rem;font:700 .75rem/1.4 system-ui,sans-serif;margin:.2rem 0}
+.badge.hypothesis{background:#f9e6d1;color:var(--hyp)}.badge.confirmed{background:#dcebdd;color:var(--accent)}
+.tabs,.cards,.legend{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}.cards button{flex:1 1 11rem}
+.tabs button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}
+.family{border-left:3px solid var(--line);padding-left:.8rem;margin:.85rem 0 1.15rem}
+.family.hypothesis{border-left:3px dashed #bb6b37}.family.confirmed{border-left-color:var(--accent)}
+h3{margin:1rem 0 .25rem;font-size:1.06rem}
+.legend{border-top:1px solid var(--line);margin-top:1.25rem;padding-top:.7rem}.legend small{margin-right:.15rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:700px){main{grid-template-columns:1fr}#results{max-height:10rem}.person-name{line-height:1.13}}
+</style>
+</head>
+<body>
+<header><p class="eyebrow">Генеалогия</p><h1>Семейное древо</h1><p id="subtitle"></p></header>
+<main>
+<aside aria-label="Поиск по древу">
+<label for="query">Найти человека</label>
+<input id="query" type="search" placeholder="Имя, фамилия или год" autocomplete="off">
+<label for="branch">Ветка</label>
+<select id="branch"><option value="">Все ветки</option></select>
+<p id="count" class="muted" role="status"></p><ul id="results"></ul>
+</aside>
+<section class="panel" aria-label="Карточка и связи">
+<div id="profile"></div>
+<div class="tabs" role="group" aria-label="Показать связи">
+<button id="parents" type="button" aria-pressed="true">Родители и сиблинги</button>
+<button id="children" type="button" aria-pressed="false">Партнёры и дети</button>
+</div>
+<div id="families"></div>
+<div class="legend"><small class="muted">Статус записи или связи:</small>
+<span class="badge confirmed">Подтверждено</span>
+<span class="badge hypothesis">? Гипотеза</span>
+<span class="badge">Не проверено</span></div>
+</section>
+</main>
+<script type="application/json" id="tree-data">__GEDCOM_DATA__</script>
+<script>
+"use strict";
+const model = JSON.parse(document.getElementById("tree-data").textContent);
+const people = model.people, families = model.families;
+const el = id => document.getElementById(id);
+const create = (tag, text, cls) => {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+};
+const compare = (a,b) => a.localeCompare(b,"ru");
+const statusText = {confirmed:"Подтверждено",hypothesis:"? Гипотеза",unverified:"Не проверено"};
+const badge = status => create("span", statusText[status], "badge " + status);
+const name = id => people[id].name;
+const normalize = text => text.toLowerCase().normalize("NFC").replaceAll("ё","е").trim();
+const lifetime = p => [p.birth.date, p.death.date].filter(Boolean).join(" · ");
+const ids = Object.keys(people).sort((a,b) => compare(name(a),name(b)));
+const groupByPerson = new Map(), groups = [];
+for (const id of ids) {
+  if (groupByPerson.has(id)) continue;
+  const group = groups.length;
+  const stack = [id], members = [];
+  while (stack.length) {
+    const member = stack.pop();
+    if (groupByPerson.has(member)) continue;
+    groupByPerson.set(member,group); members.push(member);
+    const p = people[member];
+    for (const f of [...p.asChild,...p.asParent]) {
+      stack.push(...families[f].partners,...families[f].children);
+    }
+  }
+  groups.push(members);
+  const label = members.length === 1 ? name(id) : name(id) + " · " + members.length + " чел.";
+  const option = create("option",label); option.value = String(group); el("branch").append(option);
+}
+el("subtitle").textContent = model.mode === "demo"
+  ? "Демонстрация на вымышленных данных. Выберите человека, чтобы перейти по связям."
+  : "Выберите человека, чтобы перейти по связям. Знак «?» отмечает гипотезу.";
+const hashId = () => location.hash.slice(1);
+let selected = Object.hasOwn(people,hashId()) ? hashId() : (groups.reduce((a,b)=>a.length>=b.length?a:b)[0]);
+let view = people[selected].asChild.length || !people[selected].asParent.length ? "parents" : "children";
+
+function personButton(id) {
+  const person = people[id];
+  const button = create("button");
+  button.type = "button";
+  button.append(create("strong",person.name));
+  if (person.status === "hypothesis" && !person.name.includes("?")) button.append(create("span"," ?"));
+  if (lifetime(person)) {
+    button.append(create("br"),create("small",lifetime(person),"muted"));
+  }
+  button.addEventListener("click",()=>selectPerson(id,true));
+  return button;
+}
+function listResults() {
+  const tokens = normalize(el("query").value).split(/\s+/).filter(Boolean);
+  const branch = el("branch").value;
+  const visible = ids.filter(id => {
+    const person = people[id];
+    const hay = normalize([person.name,...person.aliases,person.birth.date,person.death.date].join(" "));
+    return (!branch || String(groupByPerson.get(id)) === branch) && tokens.every(term => hay.includes(term));
+  });
+  const result = el("results");
+  result.replaceChildren();
+  for (const id of visible) {
+    const li = create("li");
+    const button = personButton(id);
+    if (id === selected) button.setAttribute("aria-current","true");
+    li.append(button); result.append(li);
+  }
+  el("count").textContent = visible.length ? "Найдено: " + visible.length : "Совпадений нет";
+}
+function relatives(parent,label,ids) {
+  if (!ids.length) return;
+  const cards = create("div",undefined,"cards");
+  for (const id of ids) cards.append(personButton(id));
+  parent.append(create("h3",label),cards);
+}
+function profile() {
+  const p = people[selected], section = create("div",undefined,"person");
+  section.append(create("p","Карточка человека","eyebrow"));
+  const heading = create("h2",p.name,"person-name"); heading.tabIndex = -1;
+  section.append(heading,badge(p.status));
+  if (p.aliases.length) section.append(create("p","Другие имена: " + p.aliases.join(", "),"muted"));
+  for (const [label,event] of [["Рождение",p.birth],["Смерть",p.death]]) {
+    if (event.date || event.place) section.append(create("p",label + ": " + [event.date,event.place].filter(Boolean).join(" · ")));
+  }
+  el("profile").replaceChildren(section);
+  const result = el("families");
+  result.replaceChildren();
+  const isParentView = view === "parents";
+  const familyIds = isParentView ? p.asChild : p.asParent;
+  el("parents").setAttribute("aria-pressed",String(isParentView));
+  el("children").setAttribute("aria-pressed",String(!isParentView));
+  if (!familyIds.length) result.append(create("p","Для этой части древа связи не указаны.","muted"));
+  for (const id of familyIds) {
+    const family = families[id];
+    const container = create("div",undefined,"family " + family.status);
+    container.append(badge(family.status));
+    relatives(container,isParentView ? "Родители" : "Партнёры",family.partners.filter(x=>x!==selected));
+    relatives(container,isParentView ? "Братья и сёстры" : "Дети",family.children.filter(x=>x!==selected));
+    result.append(container);
+  }
+  return heading;
+}
+function selectPerson(id,updateHash) {
+  if (!Object.hasOwn(people,id)) return;
+  if (selected !== id) {
+    selected = id;
+    const p = people[id];
+    if (view === "parents" && !p.asChild.length && p.asParent.length) view = "children";
+    else if (view === "children" && !p.asParent.length && p.asChild.length) view = "parents";
+  }
+  if (updateHash && hashId() !== id) history.pushState(null,"","#" + id);
+  const heading = profile(); listResults();
+  if (updateHash) heading.focus();
+}
+for (const type of ["hashchange","popstate"]) window.addEventListener(type,()=>selectPerson(hashId(),false));
+el("query").addEventListener("input",listResults);
+el("branch").addEventListener("change",listResults);
+for (const key of ["parents","children"]) el(key).addEventListener("click",()=>{view=key;profile();});
+if (!Object.hasOwn(people,hashId())) history.replaceState(null,"","#" + selected);
+profile(); listResults();
+</script>
+</body></html>

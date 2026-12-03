@@ -1,0 +1,8 @@
+/dist/
+/private/
+*.pdf
+*.ged
+!/data/example.ged
+!/data/public.ged
+__pycache__/
+*.pyc
