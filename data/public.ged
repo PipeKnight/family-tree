@@ -1415,7 +1415,7 @@
 1 _PUBLIC Y
 1 BIRT
 2 DATE 1766
-1 FAMS @F39@
+1 FAMS @F56@
 0 @I72@ INDI
 1 NAME Гаврил /Титов/
 2 GIVN Гаврил
@@ -1439,13 +1439,16 @@
 3 GIVN Ivan Efimov
 3 SURN Merinov
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE 20 JAN 1805
+2 DATE 1 FEB 1805
 2 PLAC Верхний Тагил, Свердловская область
+2 SOUR @S49@
+2 NOTE 20 января по старому стилю.
 1 FAMC @F39@
+1 FAMC @F56@
 1 FAMS @F41@
 1 NAME Иван Ефимович /Меринов/
 2 TYPE aka
@@ -1490,12 +1493,17 @@
 3 GIVN Fyodor Ivanov
 3 SURN Merinov
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
-2 DATE NOV 1841
+2 DATE 20 NOV 1841
 2 PLAC Верхний Тагил, Свердловская область
+2 SOUR @S47@
+2 NOTE 8 ноября по старому стилю.
+1 CHR
+2 DATE 21 NOV 1841
+2 SOUR @S47@
 1 FAMC @F41@
 1 FAMS @F42@
 1 NAME Фёдор Иванович /Меринов/
@@ -1622,22 +1630,30 @@
 1 WIFE @I69@
 1 CHIL @I70@
 0 @F39@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 HUSB @I70@
-1 WIFE @I71@
 1 CHIL @I73@
+1 SOUR @S49@
 0 @F40@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 HUSB @I72@
 1 CHIL @I74@
+1 SOUR @S48@
 0 @F41@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 HUSB @I73@
 1 WIFE @I74@
 1 CHIL @I75@
+1 SOUR @S47@
+1 SOUR @S48@
+1 MARR
+2 DATE 3 MAY 1827
+2 PLAC Верхнетагильский завод, Екатеринбургский уезд
+2 NOTE 21 апреля по старому стилю.
+2 SOUR @S48@
 0 @F42@ FAM
 1 _STATUS HYPOTHESIS
 1 SOUR @S30@
@@ -1957,4 +1973,22 @@
 1 TITL ГАСО: запись о рождении Павла Масленникова, 1870
 1 NOTE УР-19. Ф. 6, оп. 3, д. 590, л. 815 об. — 816, № 80.
 1 NOTE https://metriki.gaso-ural.ru/show/images/1111802/
+0 @S47@ SOUR
+1 TITL ГАСО: запись о рождении Феодора Меринова, 1841
+1 NOTE УР-21. Ф. 6, оп. 1, д. 94, л. 1237 об., № 71.
+1 NOTE https://metriki.gaso-ural.ru/show/images/20900/
+0 @S48@ SOUR
+1 TITL ГАСО: брак Ивана Меринова и Пелагеи, дочери Гаврилы Титова, 1827
+1 NOTE УР-17. Ф. 6, оп. 3, д. 324, л. 601; д. 325, л. 599; № 24.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2259787/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2263952/
+0 @F56@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 WIFE @I71@
+1 CHIL @I73@
+0 @S49@ SOUR
+1 TITL ГАСО: запись о рождении Ивана Меринова, 1805
+1 NOTE УР-22. Ф. 6, оп. 1, д. 34, л. 1, ч. I, № 2. Мать не названа.
+1 NOTE https://metriki.gaso-ural.ru/show/images/99311/
 0 TRLR
