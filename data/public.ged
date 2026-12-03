@@ -143,68 +143,6 @@
 1 _STATUS HYPOTHESIS
 1 SOUR @S13@
 1 FAMS @F26@
-0 @H14@ INDI
-1 NAME Павел Осипович /Масленников/
-2 GIVN Павел Осипович
-2 SURN Масленников
-2 ROMN Pavel Osipovich /Maslennikov/
-3 TYPE Cyrillic transliteration
-3 GIVN Pavel Osipovich
-3 SURN Maslennikov
-1 _PUBLIC Y
-1 SEX M
-1 _STATUS HYPOTHESIS
-1 SOUR @S15@
-1 BIRT
-2 DATE 1870
-1 RESI
-2 DATE 1930
-2 PLAC Верхний Тагил
-1 FAMS @F27@
-0 @H15@ INDI
-1 NAME Арина Ларионовна /Масленникова/
-2 GIVN Арина Ларионовна
-2 SURN Масленникова
-2 ROMN Arina Larionovna /Maslennikova/
-3 TYPE Cyrillic transliteration
-3 GIVN Arina Larionovna
-3 SURN Maslennikova
-1 NAME Ирина Ларионовна /Масленникова/
-2 TYPE aka
-2 GIVN Ирина Ларионовна
-2 SURN Масленникова
-2 ROMN Irina Larionovna /Maslennikova/
-3 TYPE Cyrillic transliteration
-3 GIVN Irina Larionovna
-3 SURN Maslennikova
-1 _PUBLIC Y
-1 SEX F
-1 _STATUS HYPOTHESIS
-1 SOUR @S15@
-1 BIRT
-2 DATE ABT 1874
-1 RESI
-2 DATE 1930
-2 PLAC Верхний Тагил
-1 FAMS @F27@
-0 @H16@ INDI
-1 NAME Валентин Павлович /Масленников/
-2 GIVN Валентин Павлович
-2 SURN Масленников
-2 ROMN Valentin Pavlovich /Maslennikov/
-3 TYPE Cyrillic transliteration
-3 GIVN Valentin Pavlovich
-3 SURN Maslennikov
-1 _PUBLIC Y
-1 SEX M
-1 _STATUS HYPOTHESIS
-1 SOUR @S15@
-1 BIRT
-2 DATE ABT 1914
-1 RESI
-2 DATE 1930
-2 PLAC Верхний Тагил
-1 FAMC @F27@
 0 @H17@ INDI
 1 NAME Мария Павловна /Масленникова/
 2 GIVN Мария Павловна
@@ -244,25 +182,26 @@
 1 FAMC @F27@
 1 FAMC @F47@
 0 @I03@ INDI
-1 NAME Сергей /Лупашин/
-2 GIVN Сергей
+1 NAME Сергей Иванович /Лупашин/
+2 GIVN Сергей Иванович
 2 SURN Лупашин
-2 ROMN Sergei /Lupashin/
+2 ROMN Sergei Ivanovich /Lupashin/
 3 TYPE Cyrillic transliteration
-3 GIVN Sergei
+3 GIVN Sergei Ivanovich
 3 SURN Lupashin
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 _STATUS UNVERIFIED
 1 FAMS @F02@
+1 _NAME_EVIDENCE HYPOTHESIS
 0 @I06@ INDI
-1 NAME Андрей /Лупашин/
-2 GIVN Андрей
+1 NAME Андрей Иванович /Лупашин/
+2 GIVN Андрей Иванович
 2 SURN Лупашин
-2 ROMN Andrei /Lupashin/
+2 ROMN Andrei Ivanovich /Lupashin/
 3 TYPE Cyrillic transliteration
-3 GIVN Andrei
+3 GIVN Andrei Ivanovich
 3 SURN Lupashin
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -270,18 +209,20 @@
 1 _STATUS UNVERIFIED
 1 FAMS @F03@
 0 @I07@ INDI
-1 NAME Иван /Лупашин/
-2 GIVN Иван
+1 NAME Иван Иванович /Лупашин/
+2 GIVN Иван Иванович
 2 SURN Лупашин
-2 ROMN Ivan /Lupashin/
+2 ROMN Ivan Ivanovich /Lupashin/
 3 TYPE Cyrillic transliteration
-3 GIVN Ivan
+3 GIVN Ivan Ivanovich
 3 SURN Lupashin
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 _STATUS UNVERIFIED
 1 FAMS @F04@
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _IDENTITY EARLIER_SAME_NAME
 0 @I09@ INDI
 1 NAME Арина /Хохлова/
 2 GIVN Арина
@@ -296,12 +237,12 @@
 1 _STATUS UNVERIFIED
 1 FAMS @F05@
 0 @I10@ INDI
-1 NAME Иван /Лупошин/
-2 GIVN Иван
+1 NAME Иван Сергеевич /Лупошин/
+2 GIVN Иван Сергеевич
 2 SURN Лупошин
-2 ROMN Ivan /Luposhin/
+2 ROMN Ivan Sergeevich /Luposhin/
 3 TYPE Cyrillic transliteration
-3 GIVN Ivan
+3 GIVN Ivan Sergeevich
 3 SURN Luposhin
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -309,12 +250,12 @@
 1 _STATUS UNVERIFIED
 1 FAMC @F02@
 0 @I11@ INDI
-1 NAME Фёдор /Лупашин/
-2 GIVN Фёдор
+1 NAME Федор Сергеевич /Лупашин/
+2 GIVN Федор Сергеевич
 2 SURN Лупашин
-2 ROMN Fedor /Lupashin/
+2 ROMN Fedor Sergeevich /Lupashin/
 3 TYPE Cyrillic transliteration
-3 GIVN Fedor
+3 GIVN Fedor Sergeevich
 3 SURN Lupashin
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -322,12 +263,12 @@
 1 _STATUS UNVERIFIED
 1 FAMC @F02@
 0 @I13@ INDI
-1 NAME Пелагея /Лупашина/
-2 GIVN Пелагея
+1 NAME Пелагея Андреевна /Лупашина/
+2 GIVN Пелагея Андреевна
 2 SURN Лупашина
-2 ROMN Pelageya /Lupashina/
+2 ROMN Pelageya Andreevna /Lupashina/
 3 TYPE Cyrillic transliteration
-3 GIVN Pelageya
+3 GIVN Pelageya Andreevna
 3 SURN Lupashina
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -335,12 +276,12 @@
 1 _STATUS UNVERIFIED
 1 FAMC @F03@
 0 @I14@ INDI
-1 NAME Владимир /Глинских/
-2 GIVN Владимир
+1 NAME Владимир Дмитриевич /Глинских/
+2 GIVN Владимир Дмитриевич
 2 SURN Глинских
-2 ROMN Vladimir /Glinskikh/
+2 ROMN Vladimir Dmitrievich /Glinskikh/
 3 TYPE Cyrillic transliteration
-3 GIVN Vladimir
+3 GIVN Vladimir Dmitrievich
 3 SURN Glinskikh
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -348,12 +289,12 @@
 1 _STATUS UNVERIFIED
 1 FAMS @F07@
 0 @I15@ INDI
-1 NAME Клавдия /Глинских/
-2 GIVN Клавдия
+1 NAME Клавдия Николаевна /Глинских/
+2 GIVN Клавдия Николаевна
 2 SURN Глинских
-2 ROMN Klavdiya /Glinskikh/
+2 ROMN Klavdiya Nikolaevna /Glinskikh/
 3 TYPE Cyrillic transliteration
-3 GIVN Klavdiya
+3 GIVN Klavdiya Nikolaevna
 3 SURN Glinskikh
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -361,12 +302,12 @@
 1 _STATUS UNVERIFIED
 1 FAMS @F07@
 0 @I16@ INDI
-1 NAME Матрёна /Лупашина/
-2 GIVN Матрёна
+1 NAME Матрена Андреевна /Лупашина/
+2 GIVN Матрена Андреевна
 2 SURN Лупашина
-2 ROMN Matrena /Lupashina/
+2 ROMN Matrena Andreevna /Lupashina/
 3 TYPE Cyrillic transliteration
-3 GIVN Matrena
+3 GIVN Matrena Andreevna
 3 SURN Lupashina
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -374,12 +315,12 @@
 1 _STATUS UNVERIFIED
 1 FAMC @F03@
 0 @I17@ INDI
-1 NAME Фёдор /Лупашин/
-2 GIVN Фёдор
+1 NAME Фёдор Иванович /Лупашин/
+2 GIVN Фёдор Иванович
 2 SURN Лупашин
-2 ROMN Fyodor /Lupashin/
+2 ROMN Fyodor Ivanovich /Lupashin/
 3 TYPE Cyrillic transliteration
-3 GIVN Fyodor
+3 GIVN Fyodor Ivanovich
 3 SURN Lupashin
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -395,11 +336,28 @@
 3 GIVN Arina Larionovna
 3 SURN Maslennikova
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX F
-1 _STATUS UNVERIFIED
 1 FAMS @F08@
 1 SOUR @S30@
+1 FAMS @F27@
+1 _STATUS CONFIRMED
+1 SOUR @S15@
+1 BIRT
+2 DATE ABT 1874
+2 SOUR @S15@
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+2 SOUR @S15@
+1 NAME Ирина Ларионовна /Масленникова/
+2 TYPE aka
+2 GIVN Ирина Ларионовна
+2 SURN Масленникова
+2 ROMN Irina Larionovna /Maslennikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Larionovna
+3 SURN Maslennikova
+2 SOUR @S15@
 0 @I19@ INDI
 1 NAME Павел Осипович /Масленников/
 2 GIVN Павел Осипович
@@ -409,12 +367,20 @@
 3 GIVN Pavel Osipovich
 3 SURN Maslennikov
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX M
-1 _STATUS UNVERIFIED
 1 FAMS @F08@
 1 SOUR @S30@
 1 FAMC @F36@
+1 FAMS @F27@
+1 _STATUS CONFIRMED
+1 SOUR @S15@
+1 BIRT
+2 DATE 1870
+2 SOUR @S15@
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+2 SOUR @S15@
 0 @I20@ INDI
 1 NAME Евдокия /Ефремова/
 2 GIVN Евдокия
@@ -428,13 +394,14 @@
 1 SEX F
 1 _STATUS UNVERIFIED
 1 FAMS @F09@
+1 FAMS @F49@
 0 @I21@ INDI
-1 NAME Иван /Лупашин/
-2 GIVN Иван
+1 NAME Иван Иванович /Лупашин/
+2 GIVN Иван Иванович
 2 SURN Лупашин
-2 ROMN Ivan /Lupashin/
+2 ROMN Ivan Ivanovich /Lupashin/
 3 TYPE Cyrillic transliteration
-3 GIVN Ivan
+3 GIVN Ivan Ivanovich
 3 SURN Lupashin
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -442,6 +409,7 @@
 1 _STATUS UNVERIFIED
 1 FAMC @F04@
 1 FAMS @F09@
+1 _IDENTITY LATER_SAME_NAME
 0 @I24@ INDI
 1 NAME Антон Иванович /Лупашин/
 2 GIVN Антон Иванович
@@ -473,12 +441,12 @@
 2 DATE 30 JUN 1989
 2 SOUR @S3@
 0 @I25@ INDI
-1 NAME Глафира /Лупашина/
-2 GIVN Глафира
+1 NAME Глафира Семеновна /Лупашина/
+2 GIVN Глафира Семеновна
 2 SURN Лупашина
-2 ROMN Glafira /Lupashina/
+2 ROMN Glafira Semenovna /Lupashina/
 3 TYPE Cyrillic transliteration
-3 GIVN Glafira
+3 GIVN Glafira Semenovna
 3 SURN Lupashina
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -486,26 +454,34 @@
 1 _STATUS UNVERIFIED
 1 FAMC @F05@
 1 FAMS @F11@
-0 @I27@ INDI
-1 NAME Фёдор /Немикин/
-2 GIVN Фёдор
-2 SURN Немикин
-2 ROMN Fedor /Nemikin/
+1 NAME Глафира Семеновна /Хохлова/
+2 TYPE maiden
+2 GIVN Глафира Семеновна
+2 SURN Хохлова
+2 ROMN Glafira Semenovna /Khokhlova/
 3 TYPE Cyrillic transliteration
-3 GIVN Fedor
-3 SURN Nemikin
+3 GIVN Glafira Semenovna
+3 SURN Khokhlova
+0 @I27@ INDI
+1 NAME Фёдор /Немыкин/
+2 GIVN Фёдор
+2 SURN Немыкин
+2 ROMN Fyodor /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor
+3 SURN Nemykin
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 _STATUS UNVERIFIED
 1 FAMS @F12@
 0 @I28@ INDI
-1 NAME Евдокия /Неустроева/
-2 GIVN Евдокия
+1 NAME Евдокия Минеевна /Неустроева/
+2 GIVN Евдокия Минеевна
 2 SURN Неустроева
-2 ROMN Yevdokiya /Neustroeva/
+2 ROMN Evdokiya Mineevna /Neustroeva/
 3 TYPE Cyrillic transliteration
-3 GIVN Yevdokiya
+3 GIVN Evdokiya Mineevna
 3 SURN Neustroeva
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -513,12 +489,12 @@
 1 _STATUS UNVERIFIED
 1 FAMS @F12@
 0 @I29@ INDI
-1 NAME Мария /Масленникова/
-2 GIVN Мария
+1 NAME Мария Владимировна /Масленникова/
+2 GIVN Мария Владимировна
 2 SURN Масленникова
-2 ROMN Mariya /Maslennikova/
+2 ROMN Mariya Vladimirovna /Maslennikova/
 3 TYPE Cyrillic transliteration
-3 GIVN Mariya
+3 GIVN Mariya Vladimirovna
 3 SURN Maslennikova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -526,21 +502,36 @@
 1 _STATUS UNVERIFIED
 1 FAMC @F07@
 1 FAMS @F13@
-0 @I30@ INDI
-1 NAME Валентин /Масленников/
-2 GIVN Валентин
-2 SURN Масленников
-2 ROMN Valentin /Maslennikov/
+1 NAME Мария Владимировна /Глинских/
+2 TYPE maiden
+2 GIVN Мария Владимировна
+2 SURN Глинских
+2 ROMN Mariya Vladimirovna /Glinskikh/
 3 TYPE Cyrillic transliteration
-3 GIVN Valentin
+3 GIVN Mariya Vladimirovna
+3 SURN Glinskikh
+0 @I30@ INDI
+1 NAME Валентин Павлович /Масленников/
+2 GIVN Валентин Павлович
+2 SURN Масленников
+2 ROMN Valentin Pavlovich /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentin Pavlovich
 3 SURN Maslennikov
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX M
-1 _STATUS UNVERIFIED
-1 FAMC @F08@
 1 FAMS @F13@
 1 FAMC @F47@
+1 FAMC @F27@
+1 _STATUS CONFIRMED
+1 SOUR @S15@
+1 BIRT
+2 DATE ABT 1914
+2 SOUR @S15@
+1 RESI
+2 DATE 1930
+2 PLAC Верхний Тагил
+2 SOUR @S15@
 0 @I31@ INDI
 1 NAME Иван Павлович /Масленников/
 2 GIVN Иван Павлович
@@ -590,12 +581,12 @@
 1 SOUR @S30@
 1 FAMC @F43@
 0 @I33@ INDI
-1 NAME Филипп /Отставнов/
-2 GIVN Филипп
+1 NAME Филипп Иванович /Отставнов/
+2 GIVN Филипп Иванович
 2 SURN Отставнов
-2 ROMN Filipp /Otstavnov/
+2 ROMN Filipp Ivanovich /Otstavnov/
 3 TYPE Cyrillic transliteration
-3 GIVN Filipp
+3 GIVN Filipp Ivanovich
 3 SURN Otstavnov
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -603,19 +594,27 @@
 1 _STATUS UNVERIFIED
 1 FAMS @F15@
 0 @I34@ INDI
-1 NAME Анастасия /Отставнова/
-2 GIVN Анастасия
+1 NAME Анастасия Ивановна /Отставнова/
+2 GIVN Анастасия Ивановна
 2 SURN Отставнова
-2 ROMN Anastasiya /Otstavnova/
+2 ROMN Anastasiya Ivanovna /Otstavnova/
 3 TYPE Cyrillic transliteration
-3 GIVN Anastasiya
+3 GIVN Anastasiya Ivanovna
 3 SURN Otstavnova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS UNVERIFIED
-1 FAMC @F09@
 1 FAMS @F15@
+1 FAMC @F49@
+1 NAME Анастасия Ивановна /Самсонова/
+2 TYPE maiden
+2 GIVN Анастасия Ивановна
+2 SURN Самсонова
+2 ROMN Anastasiya Ivanovna /Samsonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Ivanovna
+3 SURN Samsonova
 0 @I36@ INDI
 1 NAME Пётр Константинович /Ломанов/
 2 GIVN Пётр Константинович
@@ -634,26 +633,30 @@
 1 FAMS @F16@
 1 SOUR @S18@
 0 @I37@ INDI
-1 NAME Василий /Лупашин/
-2 GIVN Василий
+1 NAME Василий Антонович /Лупашин/
+2 GIVN Василий Антонович
 2 SURN Лупашин
-2 ROMN Vasilii /Lupashin/
+2 ROMN Vasilii Antonovich /Lupashin/
 3 TYPE Cyrillic transliteration
-3 GIVN Vasilii
+3 GIVN Vasilii Antonovich
 3 SURN Lupashin
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 _STATUS UNVERIFIED
 1 FAMC @F10@
 1 FAMS @F17@
+1 BIRT
+2 DATE 1901
+2 PLAC Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S44@
+3 NOTE Семейное указание на год рождения и родное село; метрической записи пока нет.
 0 @I38@ INDI
-1 NAME Сергей /Иванов/
-2 GIVN Сергей
+1 NAME Сергей Андреевич /Иванов/
+2 GIVN Сергей Андреевич
 2 SURN Иванов
-2 ROMN Sergei /Ivanov/
+2 ROMN Sergei Andreevich /Ivanov/
 3 TYPE Cyrillic transliteration
-3 GIVN Sergei
+3 GIVN Sergei Andreevich
 3 SURN Ivanov
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -669,19 +672,23 @@
 3 GIVN Aleksandra Antonovna
 3 SURN Lupashina
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 FAMC @F11@
 1 FAMS @F18@
 1 _STATUS CONFIRMED
-1 SOUR @S8@
+1 FAMS @F24@
+1 BIRT
+2 DATE 12 APR 1910
+2 PLAC Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S44@
+3 NOTE Базарная Кеньша и дата по прямому свидетельству семьи; стиль даты не установлен.
 0 @I40@ INDI
-1 NAME Людмила /Масленникова/
-2 GIVN Людмила
+1 NAME Людмила Федоровна /Масленникова/
+2 GIVN Людмила Федоровна
 2 SURN Масленникова
-2 ROMN Lyudmila /Maslennikova/
+2 ROMN Lyudmila Fedorovna /Maslennikova/
 3 TYPE Cyrillic transliteration
-3 GIVN Lyudmila
+3 GIVN Lyudmila Fedorovna
 3 SURN Maslennikova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -689,13 +696,21 @@
 1 _STATUS UNVERIFIED
 1 FAMC @F12@
 1 FAMS @F19@
-0 @I41@ INDI
-1 NAME Валерий /Масленников/
-2 GIVN Валерий
-2 SURN Масленников
-2 ROMN Valerii /Maslennikov/
+1 NAME Людмила Федоровна /Немыкина/
+2 TYPE maiden
+2 GIVN Людмила Федоровна
+2 SURN Немыкина
+2 ROMN Lyudmila Fedorovna /Nemykina/
 3 TYPE Cyrillic transliteration
-3 GIVN Valerii
+3 GIVN Lyudmila Fedorovna
+3 SURN Nemykina
+0 @I41@ INDI
+1 NAME Валерий Валентинович /Масленников/
+2 GIVN Валерий Валентинович
+2 SURN Масленников
+2 ROMN Valerii Valentinovich /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Valerii Valentinovich
 3 SURN Maslennikov
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -704,12 +719,12 @@
 1 FAMC @F13@
 1 FAMS @F19@
 0 @I42@ INDI
-1 NAME Галина /Масленникова/
-2 GIVN Галина
+1 NAME Галина Павловна /Масленникова/
+2 GIVN Галина Павловна
 2 SURN Масленникова
-2 ROMN Galina /Maslennikova/
+2 ROMN Galina Pavlovna /Maslennikova/
 3 TYPE Cyrillic transliteration
-3 GIVN Galina
+3 GIVN Galina Pavlovna
 3 SURN Maslennikova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -733,6 +748,7 @@
 1 SOUR @S19@
 0 @I44@ INDI
 1 NAME Галина Петровна /Ломанова/
+2 TYPE maiden
 2 GIVN Галина Петровна
 2 SURN Ломанова
 2 ROMN Galina Petrovna /Lomanova/
@@ -808,13 +824,13 @@
 1 FAMC @F17@
 1 FAMS @F22@
 0 @I49@ INDI
-1 NAME М***я /Л***а/
+1 NAME М***я П***а /Л***а/
 1 _PUBLIC Y
 1 _PUBLIC_MODE MASKED
 1 FAMC @F21@
 1 FAMS @F23@
 0 @I50@ INDI
-1 NAME И***ь /Л***н/
+1 NAME И***ь В***ч /Л***н/
 1 _PUBLIC Y
 1 _PUBLIC_MODE MASKED
 1 FAMC @F22@
@@ -861,21 +877,19 @@
 1 WIFE @I15@
 1 CHIL @I29@
 0 @F08@ FAM
-1 _STATUS HYPOTHESIS
 1 WIFE @I18@
 1 HUSB @I19@
-1 CHIL @I30@
 1 CHIL @I31@
 1 SOUR @S30@
+1 _STATUS HYPOTHESIS
 0 @F09@ FAM
 1 _STATUS HYPOTHESIS
 1 WIFE @I20@
 1 HUSB @I21@
-1 CHIL @I34@
 0 @F10@ FAM
-1 _STATUS HYPOTHESIS
 1 HUSB @I24@
 1 CHIL @I37@
+1 _STATUS HYPOTHESIS
 0 @F11@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I24@
@@ -887,10 +901,10 @@
 1 WIFE @I28@
 1 CHIL @I40@
 0 @F13@ FAM
-1 _STATUS HYPOTHESIS
 1 WIFE @I29@
 1 HUSB @I30@
 1 CHIL @I41@
+1 _STATUS CONFIRMED
 0 @F14@ FAM
 1 HUSB @I31@
 1 WIFE @I32@
@@ -903,9 +917,10 @@
 2 PLAC Верхний Тагил, Свердловская область
 2 SOUR @S28@
 0 @F15@ FAM
-1 _STATUS HYPOTHESIS
 1 HUSB @I33@
 1 WIFE @I34@
+1 CHIL @I93@
+1 _STATUS CONFIRMED
 0 @F16@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S16@
@@ -923,9 +938,10 @@
 1 HUSB @I38@
 1 WIFE @I39@
 0 @F19@ FAM
-1 _STATUS HYPOTHESIS
 1 WIFE @I40@
 1 HUSB @I41@
+1 CHIL @I53@
+1 _STATUS CONFIRMED
 0 @F20@ FAM
 1 _STATUS HYPOTHESIS
 1 WIFE @I42@
@@ -946,6 +962,7 @@
 1 WIFE @I49@
 1 HUSB @I50@
 1 CHIL @I52@
+1 CHIL @I51@
 1 _STATUS CONFIRMED
 1 SOUR @S35@
 0 @S2@ SOUR
@@ -966,9 +983,6 @@
 0 @S7@ SOUR
 1 TITL Книга памяти Никольского района, с. 143–144
 1 NOTE https://km-penza.ru/wp-content/uploads/2022/05/Книга-Памяти-Никольского-района.pdf#page=143
-0 @S8@ SOUR
-1 TITL В. Помазов. Скажем спасибо и этой судьбе
-1 NOTE https://vgulage.name/chapters/skazhem-spasibo-i-jetoj-sudbe/
 0 @S11@ SOUR
 1 TITL ЦАМО: донесение, уточняющее потери, строка 22
 1 NOTE Ф. 58, оп. 18004, д. 776; ОБД Мемориал, ID 58895940.
@@ -994,12 +1008,13 @@
 1 NOTE ГААОСО ф. Р-1, оп. 2, д. 16769 (15644), л. 29.
 0 @F27@ FAM
 1 _STATUS CONFIRMED
-1 HUSB @H14@
-1 WIFE @H15@
-1 CHIL @H16@
+1 HUSB @I19@
+1 WIFE @I18@
+1 CHIL @I30@
 1 CHIL @H17@
 1 CHIL @H18@
 1 SOUR @S15@
+1 NOTE Состав семьи по архивной карточке 1930 г.; Ивана в списке нет.
 0 @S16@ SOUR
 1 TITL Семейные сведения, подтверждённые владельцем древа; карточки Genotek
 1 NOTE Имя и родственная связь сверены по семейному древу.
@@ -1094,6 +1109,14 @@
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMC @F32@
 1 FAMS @F33@
+1 NAME Матвей Савельевич /Маслеников/
+2 TYPE aka
+2 GIVN Матвей Савельевич
+2 SURN Маслеников
+2 ROMN Matvei Savelevich /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Matvei Savelevich
+3 SURN Maslenikov
 0 @I60@ INDI
 1 NAME Анастасия Стефанова /Масленикова/
 2 GIVN Анастасия Стефанова
@@ -1110,6 +1133,14 @@
 2 DATE 1742
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMS @F33@
+1 NAME Анастасия Стефановна /Масленикова/
+2 TYPE aka
+2 GIVN Анастасия Стефановна
+2 SURN Масленикова
+2 ROMN Anastasiya Stefanovna /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Stefanovna
+3 SURN Maslenikova
 0 @I61@ INDI
 1 NAME Ефим Матвеев /Маслеников/
 2 GIVN Ефим Матвеев
@@ -1126,6 +1157,14 @@
 2 DATE 1769
 1 FAMC @F33@
 1 FAMS @F34@
+1 NAME Ефим Матвеевич /Маслеников/
+2 TYPE aka
+2 GIVN Ефим Матвеевич
+2 SURN Маслеников
+2 ROMN Efim Matveevich /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Matveevich
+3 SURN Maslenikov
 0 @I62@ INDI
 1 NAME Марина Тимофеева /Масленикова/
 2 GIVN Марина Тимофеева
@@ -1141,6 +1180,14 @@
 1 BIRT
 2 DATE 1774
 1 FAMS @F34@
+1 NAME Марина Тимофеевна /Масленикова/
+2 TYPE aka
+2 GIVN Марина Тимофеевна
+2 SURN Масленикова
+2 ROMN Marina Timofeevna /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marina Timofeevna
+3 SURN Maslenikova
 0 @I63@ INDI
 1 NAME Ефим Ефимов /Маслеников/
 2 GIVN Ефим Ефимов
@@ -1157,6 +1204,14 @@
 2 DATE 1801
 1 FAMC @F34@
 1 FAMS @F35@
+1 NAME Ефим Ефимович /Маслеников/
+2 TYPE aka
+2 GIVN Ефим Ефимович
+2 SURN Маслеников
+2 ROMN Efim Efimovich /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Efimovich
+3 SURN Maslenikov
 0 @I64@ INDI
 1 NAME Анна Николаева /Масленикова/
 2 GIVN Анна Николаева
@@ -1172,6 +1227,14 @@
 1 BIRT
 2 DATE 1802
 1 FAMS @F35@
+1 NAME Анна Николаевна /Масленикова/
+2 TYPE aka
+2 GIVN Анна Николаевна
+2 SURN Масленикова
+2 ROMN Anna Nikolaevna /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Nikolaevna
+3 SURN Maslenikova
 0 @I65@ INDI
 1 NAME Осип Ефимов /Маслеников/
 2 GIVN Осип Ефимов
@@ -1189,6 +1252,14 @@
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMC @F35@
 1 FAMS @F36@
+1 NAME Осип Ефимович /Маслеников/
+2 TYPE aka
+2 GIVN Осип Ефимович
+2 SURN Маслеников
+2 ROMN Osip Efimovich /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Osip Efimovich
+3 SURN Maslenikov
 0 @I66@ INDI
 1 NAME Александра Никитина /Масленикова/
 2 GIVN Александра Никитина
@@ -1205,6 +1276,14 @@
 2 DATE 1837
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMS @F36@
+1 NAME Александра Никитична /Масленикова/
+2 TYPE aka
+2 GIVN Александра Никитична
+2 SURN Масленикова
+2 ROMN Aleksandra Nikitichna /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Nikitichna
+3 SURN Maslenikova
 0 @I67@ INDI
 1 NAME Иван Савин /Меринов/
 2 GIVN Иван Савин
@@ -1222,6 +1301,15 @@
 1 DEAT
 2 DATE 1785
 1 FAMS @F37@
+1 NAME Иван Саввич /Меринов/
+2 TYPE aka
+2 GIVN Иван Саввич
+2 SURN Меринов
+2 ROMN Ivan Savvich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Savvich
+3 SURN Merinov
+1 SOUR @S43@
 0 @I68@ INDI
 1 NAME Фёдор Иванов /Меринов/
 2 GIVN Фёдор Иванов
@@ -1241,6 +1329,16 @@
 2 DATE 1785
 1 FAMC @F37@
 1 FAMS @F38@
+1 NAME Фёдор Иванович /Меринов/
+2 TYPE aka
+2 GIVN Фёдор Иванович
+2 SURN Меринов
+2 ROMN Fyodor Ivanovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Ivanovich
+3 SURN Merinov
+1 _IDENTITY RECORD_1736
+1 SOUR @S43@
 0 @I69@ INDI
 1 NAME Пелагея Фёдорова /Меринова/
 2 GIVN Пелагея Фёдорова
@@ -1257,6 +1355,14 @@
 2 DATE 1753
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMS @F38@
+1 NAME Пелагея Фёдоровна /Меринова/
+2 TYPE aka
+2 GIVN Пелагея Фёдоровна
+2 SURN Меринова
+2 ROMN Pelageya Fyodorovna /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Fyodorovna
+3 SURN Merinova
 0 @I70@ INDI
 1 NAME Ефим Фёдоров /Меринов/
 2 GIVN Ефим Фёдоров
@@ -1274,6 +1380,14 @@
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMC @F38@
 1 FAMS @F39@
+1 NAME Ефим Фёдорович /Меринов/
+2 TYPE aka
+2 GIVN Ефим Фёдорович
+2 SURN Меринов
+2 ROMN Efim Fyodorovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Fyodorovich
+3 SURN Merinov
 0 @I71@ INDI
 1 NAME Мария /Меринова/
 2 GIVN Мария
@@ -1320,8 +1434,17 @@
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMC @F39@
 1 FAMS @F41@
+1 NAME Иван Ефимович /Меринов/
+2 TYPE aka
+2 GIVN Иван Ефимович
+2 SURN Меринов
+2 ROMN Ivan Efimovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Efimovich
+3 SURN Merinov
 0 @I74@ INDI
 1 NAME Пелагея Гаврилова /Титова/
+2 TYPE maiden
 2 GIVN Пелагея Гаврилова
 2 SURN Титова
 2 ROMN Pelageya Gavrilova /Titova/
@@ -1337,6 +1460,14 @@
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMC @F40@
 1 FAMS @F41@
+1 NAME Пелагея Гавриловна /Титова/
+2 TYPE aka
+2 GIVN Пелагея Гавриловна
+2 SURN Титова
+2 ROMN Pelageya Gavrilovna /Titova/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Gavrilovna
+3 SURN Titova
 0 @I75@ INDI
 1 NAME Фёдор Иванов /Меринов/
 2 GIVN Фёдор Иванов
@@ -1354,6 +1485,15 @@
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMC @F41@
 1 FAMS @F42@
+1 NAME Фёдор Иванович /Меринов/
+2 TYPE aka
+2 GIVN Фёдор Иванович
+2 SURN Меринов
+2 ROMN Fyodor Ivanovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Ivanovich
+3 SURN Merinov
+1 _IDENTITY RECORD_1841
 0 @I76@ INDI
 1 NAME Анисья Спиридонова /Меринова/
 2 GIVN Анисья Спиридонова
@@ -1370,6 +1510,14 @@
 2 DATE 1836
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMS @F42@
+1 NAME Анисья Спиридоновна /Меринова/
+2 TYPE aka
+2 GIVN Анисья Спиридоновна
+2 SURN Меринова
+2 ROMN Anisya Spiridonovna /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anisya Spiridonovna
+3 SURN Merinova
 0 @I77@ INDI
 1 NAME Иван Фёдоров /Меринов/
 2 GIVN Иван Фёдоров
@@ -1387,6 +1535,14 @@
 2 PLAC Верхний Тагил, Свердловская область
 1 FAMC @F42@
 1 FAMS @F43@
+1 NAME Иван Фёдорович /Меринов/
+2 TYPE aka
+2 GIVN Иван Фёдорович
+2 SURN Меринов
+2 ROMN Ivan Fyodorovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fyodorovich
+3 SURN Merinov
 0 @I78@ INDI
 1 NAME Анна Григорьева /Меринова/
 2 GIVN Анна Григорьева
@@ -1402,6 +1558,14 @@
 1 BIRT
 2 DATE 1883
 1 FAMS @F43@
+1 NAME Анна Григорьевна /Меринова/
+2 TYPE aka
+2 GIVN Анна Григорьевна
+2 SURN Меринова
+2 ROMN Anna Grigorevna /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Grigorevna
+3 SURN Merinova
 0 @F32@ FAM
 1 _STATUS HYPOTHESIS
 1 SOUR @S30@
@@ -1432,10 +1596,11 @@
 1 WIFE @I66@
 1 CHIL @I19@
 0 @F37@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 HUSB @I67@
 1 CHIL @I68@
+1 SOUR @S43@
 0 @F38@ FAM
 1 _STATUS HYPOTHESIS
 1 SOUR @S30@
@@ -1543,11 +1708,11 @@
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F44@
 0 @I83@ INDI
-1 NAME Екатерина
-2 GIVN Екатерина
-2 ROMN Ekaterina
+1 NAME Екатерина Максимовна
+2 GIVN Екатерина Максимовна
+2 ROMN Ekaterina Maksimovna
 3 TYPE Cyrillic transliteration
-3 GIVN Ekaterina
+3 GIVN Ekaterina Maksimovna
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S32@
@@ -1555,11 +1720,11 @@
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F44@
 0 @I84@ INDI
-1 NAME Олимпиада
-2 GIVN Олимпиада
-2 ROMN Olimpiada
+1 NAME Олимпиада Максимовна
+2 GIVN Олимпиада Максимовна
+2 ROMN Olimpiada Maksimovna
 3 TYPE Cyrillic transliteration
-3 GIVN Olimpiada
+3 GIVN Olimpiada Maksimovna
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S32@
@@ -1567,12 +1732,12 @@
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F44@
 0 @I85@ INDI
-1 NAME Афанасья /Клюкина/
-2 GIVN Афанасья
+1 NAME Афанасья Максимовна /Клюкина/
+2 GIVN Афанасья Максимовна
 2 SURN Клюкина
-2 ROMN Afanasya /Klyukina/
+2 ROMN Afanasya Maksimovna /Klyukina/
 3 TYPE Cyrillic transliteration
-3 GIVN Afanasya
+3 GIVN Afanasya Maksimovna
 3 SURN Klyukina
 1 SEX F
 1 _STATUS CONFIRMED
@@ -1634,29 +1799,36 @@
 1 NOTE Иван, Валентин, Ольга, Анна, Мария и Пётр перечислены как братья и сёстры; это рабочая гипотеза для полного состава семьи.
 1 NOTE Мария и Анна сопоставлены с карточкой 1930 года предположительно. Эта группа не устанавливает общих родителей всех шестерых.
 0 @I90@ INDI
-1 NAME Ольга
-2 GIVN Ольга
-2 ROMN Olga
+1 NAME Ольга Павловна
+2 GIVN Ольга Павловна
+2 ROMN Olga Pavlovna
 3 TYPE Cyrillic transliteration
-3 GIVN Olga
+3 GIVN Olga Pavlovna
 1 SEX F
 1 _STATUS HYPOTHESIS
 1 SOUR @S36@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F47@
+1 _NAME_EVIDENCE HYPOTHESIS
 0 @I91@ INDI
-1 NAME Пётр
-2 GIVN Пётр
-2 ROMN Pyotr
+1 NAME Пётр Павлович
+2 GIVN Пётр Павлович
+2 ROMN Pyotr Pavlovich
 3 TYPE Cyrillic transliteration
-3 GIVN Pyotr
+3 GIVN Pyotr Pavlovich
 1 SEX M
 1 _STATUS HYPOTHESIS
 1 SOUR @S36@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F47@
+1 _NAME_EVIDENCE HYPOTHESIS
+0 @I51@ INDI
+1 NAME Е***а И***а /П***а/
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F23@
 0 @F47@ FAM
 1 _STATUS HYPOTHESIS
 1 SOUR @S36@
@@ -1667,4 +1839,100 @@
 1 CHIL @H17@
 1 CHIL @I91@
 1 NOTE Список сестёр и братьев из семейного рассказа. Родительская пара не задана — её подтверждает только поимённый документ.
+0 @I53@ INDI
+1 NAME Н***я В***а /А***а/
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS CONFIRMED
+1 FAMC @F19@
+1 FAMS @F30@
+0 @I54@ INDI
+1 NAME В***а А***а /А***а/
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS CONFIRMED
+1 FAMC @F30@
+0 @F30@ FAM
+1 WIFE @I53@
+1 CHIL @I54@
+1 _STATUS CONFIRMED
+0 @I93@ INDI
+1 NAME Лидия Филипповна /Фалькова/
+2 GIVN Лидия Филипповна
+2 SURN Фалькова
+2 ROMN Lidiya Filippovna /Falkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Lidiya Filippovna
+3 SURN Falkova
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 _STATUS CONFIRMED
+1 FAMC @F15@
+1 FAMS @F50@
+1 BIRT
+2 DATE 23 SEP 1953
+2 PLAC Никольск, Пензенская область
+1 NAME Лидия Филипповна /Отставнова/
+2 TYPE maiden
+2 GIVN Лидия Филипповна
+2 SURN Отставнова
+2 ROMN Lidiya Filippovna /Otstavnova/
+3 TYPE Cyrillic transliteration
+3 GIVN Lidiya Filippovna
+3 SURN Otstavnova
+0 @I94@ INDI
+1 NAME О***а М***а /Ф***а/
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS CONFIRMED
+1 FAMC @F50@
+0 @F49@ FAM
+1 WIFE @I20@
+1 CHIL @I34@
+1 _STATUS CONFIRMED
+0 @F50@ FAM
+1 WIFE @I93@
+1 CHIL @I94@
+1 _STATUS CONFIRMED
+0 @H09@ INDI
+1 NAME Ирина Сергеевна /Лупашина/
+2 GIVN Ирина Сергеевна
+2 SURN Лупашина
+2 ROMN Irina Sergeevna /Lupashina/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Sergeevna
+3 SURN Lupashina
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 _STATUS CONFIRMED
+1 FAMC @F24@
+1 FAMS @F31@
+1 BIRT
+2 DATE 19 APR 1939
+2 PLAC Ленинград
+1 SOUR @S41@
+0 @I57@ INDI
+1 NAME В***р В***ч /Л***н/
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS CONFIRMED
+1 FAMC @F31@
+0 @F24@ FAM
+1 WIFE @I39@
+1 CHIL @H09@
+1 _STATUS CONFIRMED
+0 @F31@ FAM
+1 WIFE @H09@
+1 CHIL @I57@
+1 _STATUS CONFIRMED
+0 @S41@ SOUR
+1 TITL Биографический справочник выпускников физфака МГУ, с. 263
+1 NOTE https://www.prometeus.nsc.ru/elibrary/2007mgu/261-265.ssi
+0 @S43@ SOUR
+1 TITL Ревизская сказка Верхнетагильского завода 1747 года, расшифровка
+1 NOTE РГАДА ф. 350 оп. 2 д. 584, л. 535 об., № 8886–8889
+1 NOTE https://1670.ru/census/1747/demidov/verkhny-tagil/
+0 @S44@ SOUR
+1 TITL Семейные сведения о рождении в Базарной Кеньше
+1 NOTE Семейное сообщение от 2 февраля 2026 г. См. исследовательскую заметку о переписи 1917 г. Это не метрическая запись.
 0 TRLR
