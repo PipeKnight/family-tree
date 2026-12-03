@@ -439,6 +439,24 @@ function kinList(id){
       item.append(link);list.append(item);
     }
   }
+  if(people[id].researchLinks?.length){
+    const labels={IDENTITY:"Возможное совпадение записей",KINSHIP:"Возможное родство · степень не установлена"};
+    const section=create("section",undefined,"kin-group");section.dataset.kin="research";
+    section.append(create("h4","Зацепки для проверки"));const list=create("ul");
+    for(const rel of people[id].researchLinks){
+      const label=labels[rel.kind];if(!label)continue;
+      const item=create("li"),link=create("a",undefined,"kin-link");
+      link.setAttribute("href",mode==="list"?viewURL("list",rel.id):"#"+rel.id);
+      link.append(create("strong",name(rel.id)),create("small",label,"kin-hypothesis"));
+      link.addEventListener("click",ev=>{
+        if(!openNormally(ev))return;
+        ev.preventDefault();selectPerson(rel.id,true);
+        if(mode==="tree")detailContent.querySelector("h3").focus({preventScroll:true});
+      });
+      item.append(link);list.append(item);
+    }
+    section.append(list);host.append(section);
+  }
   return host;
 }
 function fullProfile(id) {

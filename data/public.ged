@@ -21,7 +21,12 @@
 1 SOUR @S2@
 1 BIRT
 2 DATE 1886
+1 RESI
 2 PLAC Чернозерье, Пензенская область
+2 SOUR @S2@
+1 ASSO @I21@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
 0 @H03@ INDI
 1 NAME Фёдор Сергеевич /Лупашин/
 2 GIVN Фёдор Сергеевич
@@ -37,6 +42,10 @@
 1 BIRT
 2 DATE 1894
 2 PLAC Чернозерье, Пензенская область
+1 FAMS @F59@
+1 ASSO @I11@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
 0 @H04@ INDI
 1 NAME Матрёна Андреевна /Лупашина/
 2 GIVN Матрёна Андреевна
@@ -52,6 +61,12 @@
 1 BIRT
 2 DATE 1893
 2 PLAC Чернозерье, Пензенская область
+1 ASSO @I16@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+1 ASSO @H03@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
 0 @H05@ INDI
 1 NAME Александра Фёдоровна /Лупашина/
 2 GIVN Александра Фёдоровна
@@ -67,6 +82,7 @@
 1 BIRT
 2 DATE 1921
 2 PLAC Чернозерье, Пензенская область
+1 FAMC @F59@
 0 @H06@ INDI
 1 NAME Егор Осипович /Лупашин/
 2 GIVN Егор Осипович
@@ -82,6 +98,11 @@
 1 BIRT
 2 DATE 1902
 2 PLAC Базарная Кеньша, Пензенская область
+1 SOUR @S54@
+1 ASSO @I24@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+1 FAMS @F65@
 0 @H07@ INDI
 1 NAME Иван Сафронович /Лупашин/
 2 GIVN Иван Сафронович
@@ -97,6 +118,11 @@
 1 BIRT
 2 DATE 1900
 2 PLAC Базарная Кеньша, Пензенская область
+1 SOUR @S55@
+1 ASSO @I24@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+1 FAMS @F66@
 0 @H11@ INDI
 1 NAME Мария Григорьевна /Ломанова/
 2 GIVN Мария Григорьевна
@@ -122,25 +148,29 @@
 3 SURN Lomanov
 1 _PUBLIC Y
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S13@
 1 SOUR @S14@
 1 BIRT
 2 DATE 1900
 2 PLAC Лукьяново, Малоярославецкий район, Калужская область
 1 FAMC @F26@
+1 ASSO @I36@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+1 FAMS @F60@
 0 @H13@ INDI
-1 NAME Мария Дмитриевна /Ломанова/
-2 GIVN Мария Дмитриевна
+1 NAME Марина Аверьяновна /Ломанова/
+2 GIVN Марина Аверьяновна
 2 SURN Ломанова
-2 ROMN Mariya Dmitrievna /Lomanova/
+2 ROMN Marina Averyanovna /Lomanova/
 3 TYPE Cyrillic transliteration
-3 GIVN Mariya Dmitrievna
+3 GIVN Marina Averyanovna
 3 SURN Lomanova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S13@
 1 FAMS @F26@
 0 @H17@ INDI
@@ -195,6 +225,7 @@
 1 _STATUS UNVERIFIED
 1 FAMS @F02@
 1 _NAME_EVIDENCE HYPOTHESIS
+1 FAMC @F01@
 0 @I06@ INDI
 1 NAME Андрей Иванович /Лупашин/
 2 GIVN Андрей Иванович
@@ -208,6 +239,7 @@
 1 SEX M
 1 _STATUS UNVERIFIED
 1 FAMS @F03@
+1 FAMC @F01@
 0 @I07@ INDI
 1 NAME Иван Иванович /Лупашин/
 2 GIVN Иван Иванович
@@ -223,6 +255,7 @@
 1 FAMS @F04@
 1 _NAME_EVIDENCE HYPOTHESIS
 1 _IDENTITY EARLIER_SAME_NAME
+1 FAMC @F01@
 0 @I09@ INDI
 1 NAME Арина /Хохлова/
 2 GIVN Арина
@@ -445,6 +478,7 @@
 2 TYPE Реабилитация
 2 DATE 30 JUN 1989
 2 SOUR @S3@
+1 FAMC @F58@
 0 @I25@ INDI
 1 NAME Глафира Семеновна /Лупашина/
 2 GIVN Глафира Семеновна
@@ -1047,6 +1081,7 @@
 0 @S2@ SOUR
 1 TITL Открытый список: Иван Иванович Лупашин, 1886
 1 NOTE https://ru.openlist.wiki/Лупашин_Иван_Иванович_(1886)
+1 NOTE Чернозерье указано как место проживания, а не место рождения.
 0 @S3@ SOUR
 1 TITL Открытый список: Антон Иванович Лупашин, 1875
 1 NOTE https://ru.openlist.wiki/Лупашин_Антон_Иванович_(1875)
@@ -1070,11 +1105,13 @@
 1 TITL ЦАМО: донесение, уточняющее потери, строка 32
 1 NOTE Ф. 58, оп. 18004, д. 211; ОБД Мемориал, ID 57418659.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=57418659
+1 NOTE Строка 32: мать — Марина Аверьяновна; письмо 03.10.1946 подтверждает чтение: https://obd-memorial.ru/html/info.htm?id=87109708
 0 @S14@ SOUR
 1 TITL ОБД Мемориал: дополнительные карточки Сергея Ефимовича
 1 NOTE Ф. 58, оп. 18004, д. 474: https://obd-memorial.ru/html/info.htm?id=57845084
 1 NOTE Головинский ОВК: https://obd-memorial.ru/html/info.htm?id=87356681
 1 NOTE Измайловский ОВК: https://obd-memorial.ru/html/info.htm?id=87109708
+1 NOTE Строка 64 и оборот письма 03.10.1946 называют жену Ксению Ивановну: https://obd-memorial.ru/html/info.htm?id=87109708&p=2
 0 @F26@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @H13@
@@ -1115,7 +1152,8 @@
 0 @S25@ SOUR
 1 TITL ГАПО: именной указатель сельскохозяйственной переписи 1917 года, Базарная Кеньша
 1 NOTE Ф. 158, оп. 3, д. 2622, Городищенский уезд. Строки 001792 (Антон) и 001794 (Макар) по семейной выписке из АИС.
-1 NOTE Подлинные карточки дворов не сверены; номера строк указателя не являются листами. Родство не вытекает из общей фамилии.
+1 NOTE Просмотрены подворные карточки № 25 (Антон, 00000111.JPG) и № 43 (Макар, 00000129.JPG). Строки указателя не являются листами.
+1 NOTE Макар жил на квартире у Ивана Фёдорова. Карточка не называет его отцом или родственником.
 1 NOTE https://ais.arhivpnz.ru/
 0 @I55@ INDI
 1 NAME Макар Иванович /Лупашин/
@@ -1126,10 +1164,11 @@
 3 GIVN Makar Ivanovich
 3 SURN Lupashin
 1 SEX M
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S25@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F58@
 0 @S28@ SOUR
 1 TITL Семейный архив: свидетельство о браке Ивана Масленникова и Александры Мериновой, копия 1963 года
 1 NOTE Место рождения обоих указано как Верхний Тагил; годы 1898 и 1908. Фамилия до брака читается как Меринова.
@@ -1291,6 +1330,7 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Efim Efimovich
 3 SURN Maslenikov
+1 SOUR @S56@
 0 @I64@ INDI
 1 NAME Анна Николаева /Масленикова/
 2 GIVN Анна Николаева
@@ -1314,6 +1354,7 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Anna Nikolaevna
 3 SURN Maslenikova
+1 SOUR @S56@
 0 @I65@ INDI
 1 NAME Осип Ефимов /Маслеников/
 2 GIVN Осип Ефимов
@@ -1339,6 +1380,7 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Osip Efimovich
 3 SURN Maslenikov
+1 SOUR @S56@
 0 @I66@ INDI
 1 NAME Александра Никитина /Масленикова/
 2 GIVN Александра Никитина
@@ -1363,6 +1405,7 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Aleksandra Nikitichna
 3 SURN Maslenikova
+1 SOUR @S56@
 0 @I67@ INDI
 1 NAME Иван Савин /Меринов/
 2 GIVN Иван Савин
@@ -1676,11 +1719,15 @@
 1 WIFE @I62@
 1 CHIL @I63@
 0 @F35@ FAM
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 HUSB @I63@
 1 WIFE @I64@
 1 CHIL @I65@
+1 SOUR @S56@
+1 CHIL @I118@
+1 CHIL @I119@
+1 CHIL @I120@
 0 @F36@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S30@
@@ -1688,6 +1735,8 @@
 1 WIFE @I66@
 1 CHIL @I19@
 1 SOUR @S46@
+1 SOUR @S56@
+1 CHIL @I113@
 0 @F37@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S30@
@@ -1764,9 +1813,14 @@
 1 _STATUS CONFIRMED
 1 SOUR @S32@
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 FAMS @F44@
 1 FAMC @F46@
+1 SOUR @S57@
+1 FAMC @F63@
+1 FAMS @F64@
+1 BIRT
+2 DATE ABT 1832
+2 SOUR @S57@
 0 @I89@ INDI
 1 NAME Константин Осипов /Масленников/
 2 GIVN Константин Осипов
@@ -1780,6 +1834,9 @@
 1 SOUR @S34@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 ASSO @I19@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
 0 @I81@ INDI
 1 NAME Иван Максимов /Масленников/
 2 GIVN Иван Максимов
@@ -1795,6 +1852,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F44@
 1 FAMS @F45@
+1 SOUR @S57@
 0 @I82@ INDI
 1 NAME Александр Максимов /Масленников/
 2 GIVN Александр Максимов
@@ -1809,6 +1867,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F44@
+1 FAMS @F61@
 0 @I83@ INDI
 1 NAME Екатерина Максимовна
 2 GIVN Екатерина Максимовна
@@ -1821,6 +1880,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F44@
+1 SOUR @S57@
 0 @I84@ INDI
 1 NAME Олимпиада Максимовна
 2 GIVN Олимпиада Максимовна
@@ -1871,6 +1931,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F46@
+1 SOUR @S57@
 0 @F44@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S32@
@@ -1880,6 +1941,7 @@
 1 CHIL @I83@
 1 CHIL @I84@
 1 CHIL @I85@
+1 SOUR @S57@
 0 @F45@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S32@
@@ -1893,6 +1955,7 @@
 1 CHIL @I80@
 1 CHIL @I87@
 1 NOTE Записаны как братья. Общие родители в завещании не названы.
+1 SOUR @S57@
 0 @S35@ SOUR
 1 TITL Семейное свидетельство владельца древа, 3 декабря 2026 года
 1 NOTE Родство владельца с обоими родителями подтверждено им лично.
@@ -2071,4 +2134,301 @@
 1 TITL Семейное свидетельство о детях Марии Григорьевны, 3 декабря 2026 года
 1 NOTE Семья назвала шестерых детей Марии Григорьевны: Валентин, Нина, Леонид, Галина, Борис и Александра.
 1 NOTE По уточнению семьи, отец всех шестерых — Пётр Константинович Ломанов. Отчества пятерых добавленных детей записаны по имени подтверждённого отца. Их фамилии, даты и места не установлены.
+0 @F01@ FAM
+1 _STATUS HYPOTHESIS
+1 CHIL @I03@
+1 CHIL @I06@
+1 CHIL @I07@
+1 SOUR @S16@
+1 NOTE Рабочая семейная схема. Предполагаемые братья; документы об общем родителе не найдены.
+0 @S52@ SOUR
+1 TITL Семейное свидетельство об Антоне и Макаре Ивановичах
+1 NOTE Семейное сообщение называет Макара братом Антона. Перепись 1917 года подтверждает обоих в Базарной Кеньше, но не родство.
+1 NOTE См. СМ-05 и ПН-22 в указателе источников.
+0 @F58@ FAM
+1 _STATUS HYPOTHESIS
+1 CHIL @I24@
+1 CHIL @I55@
+1 SOUR @S52@
+1 SOUR @S25@
+1 NOTE Братья по семейному свидетельству. Общий отец или мать не установлены.
+0 @F59@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @H03@
+1 CHIL @H05@
+1 SOUR @S4@
+1 SOUR @S6@
+1 NOTE Возможное отцовство: Чернозерье, 27 лет разницы, отчество и выселение. Проверять по записи о рождении 1921 г.; мать не установлена.
+0 @I110@ INDI
+1 NAME Ксения Ивановна /Ломанова/
+2 GIVN Ксения Ивановна
+2 SURN Ломанова
+2 ROMN Kseniya Ivanovna /Lomanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Ivanovna
+3 SURN Lomanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S14@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F60@
+0 @F60@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @H12@
+1 WIFE @I110@
+1 SOUR @S14@
+1 NOTE В донесении и обороте письма о розыске прямо названа жена. Девичья фамилия, дата и место регистрации брака не установлены.
+1 MARR Y
+2 SOUR @S14@
+0 @S53@ SOUR
+1 TITL ГАСО: метрическая запись о браке Александра Масленникова и Евгении Поляковой, 1890
+1 NOTE Ф. 6, оп. 7, д. 185, ч. II, л. 256 об.–257, № 41; УР-20.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1127128/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1125919/
+0 @I111@ INDI
+1 NAME Евгения Филиппова /Полякова/
+2 TYPE maiden
+2 GIVN Евгения Филиппова
+2 SURN Полякова
+2 ROMN Evgeniya Filippova /Polyakova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniya Filippova
+3 SURN Polyakova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S53@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F61@
+1 FAMC @F62@
+0 @I112@ INDI
+1 NAME Филипп Димитриев /Поляков/
+2 GIVN Филипп Димитриев
+2 SURN Поляков
+2 ROMN Filipp Dimitriev /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Dimitriev
+3 SURN Polyakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S53@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F62@
+0 @F61@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I82@
+1 WIFE @I111@
+1 SOUR @S53@
+1 NOTE Знаменская церковь, Верхне-Тагильский завод. По метрике венчались 2 ноября 1890 г. по старому стилю; указано 23 года жениху и 17 лет невесте.
+1 MARR
+2 DATE 14 NOV 1890
+2 SOUR @S53@
+0 @F62@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I112@
+1 CHIL @I111@
+1 SOUR @S53@
+1 NOTE В брачной записи Евгения названа дочерью Филиппа Димитриева Полякова. Имя матери не названо.
+0 @S54@ SOUR
+1 TITL ЦАМО: послевоенное донесение, Егор Осипович Лупашин
+1 NOTE Ф. 58, оп. 18004, д. 2620, кадр 00000233.jpg. https://obd-memorial.ru/html/info.htm?id=7841183
+1 NOTE В указателе даны 1902 г., деревня «Б.-Кульша», Кузнецкий РВК, п/п 04521 и пропажа без вести в феврале 1944 г.
+1 NOTE Книга памяти указывает Базарную Кеньшу и Никольский РВК; призыв и историческое чтение селения требуют сверки.
+1 NOTE Оборот формы № 9, поля 12–14: жена Татьяна Лупашина, отчество сокращено «Вас.», записана в Базарной Кеньше. https://obd-memorial.ru/html/info.htm?id=7841183&p=2
+0 @S55@ SOUR
+1 TITL ЦАМО: послевоенное донесение, Иван Сафронович Лупашин
+1 NOTE Ф. 58, оп. 18004, д. 247, кадр 00000011.jpg. https://obd-memorial.ru/html/info.htm?id=57727344
+1 NOTE В указателе: 1900 г., Базарная Кеньша, Кузнецкий РВК (1941), пропал без вести в декабре 1941 г. Книга памяти указывает Никольский РВК.
+1 NOTE Строка 4, графы 11–13: жена Татьяна Лупашина, Базарная Кеньша. Сокращённое отчество предварительно читается «Вас.», не раскрыто.
+0 @S56@ SOUR
+1 TITL ГАСО: ревизская сказка Верхне-Тагильского завода 1858 года, двор Ефима Ефимова
+1 NOTE Ф. 24, оп. 23, д. 4872, л. 166 об.–167, текущий двор № 120; УР-31.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2210203/
+1 NOTE Осип назван сыном Ефима от второй жены Анны Николаевой; жена Осипа — Александра Никитина, их дочь Анна. Другой Константин назван сыном Григория Ефимова.
+0 @I113@ INDI
+1 NAME Анна Осиповна /Масленикова/
+2 GIVN Анна Осиповна
+2 SURN Масленикова
+2 ROMN Anna Osipovna /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Osipovna
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S56@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F36@
+0 @I118@ INDI
+1 NAME Григорий Ефимов /Маслеников/
+2 GIVN Григорий Ефимов
+2 SURN Маслеников
+2 ROMN Grigory Efimov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigory Efimov
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S56@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F35@
+1 FAMS @F67@
+0 @I119@ INDI
+1 NAME Василий Ефимов /Маслеников/
+2 GIVN Василий Ефимов
+2 SURN Маслеников
+2 ROMN Vasily Efimov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasily Efimov
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S56@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F35@
+0 @I120@ INDI
+1 NAME Давыд Ефимов /Маслеников/
+2 GIVN Давыд Ефимов
+2 SURN Маслеников
+2 ROMN Davyd Efimov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Davyd Efimov
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S56@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F35@
+0 @I121@ INDI
+1 NAME Константин Григорьевич /Маслеников/
+2 GIVN Константин Григорьевич
+2 SURN Маслеников
+2 ROMN Konstantin Grigoryevich /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Konstantin Grigoryevich
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S56@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F67@
+0 @I122@ INDI
+1 NAME Илья Григорьевич /Маслеников/
+2 GIVN Илья Григорьевич
+2 SURN Маслеников
+2 ROMN Ilya Grigoryevich /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Grigoryevich
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S56@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F67@
+0 @F67@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I118@
+1 CHIL @I121@
+1 CHIL @I122@
+1 SOUR @S56@
+1 NOTE В ревизии прямо названы сыновья Григория. Мать не установлена. Отчества раскрыты по имени отца.
+0 @S57@ SOUR
+1 TITL ГАСО: ревизская сказка Верхне-Тагильского завода 1858 года, двор Максима Федотова
+1 NOTE Ф. 24, оп. 23, д. 4872, л. 167 об.–168, двор № 123, 1 марта по старому стилю; УР-32.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2210204/
+1 NOTE Максим Федотов Маслеников, 26 лет; сын Иван, дочь Екатерина (3 года), брат Григорий Федотов. Мать — Матрёна Яковлева, жена — Анна Петрова, бабка — Евдокия Михайлова. Сторона бабки и материнство Анны Петровой не указаны.
+0 @I114@ INDI
+1 NAME Матрёна Яковлева
+2 GIVN Матрёна Яковлева
+2 ROMN Matryona Yakovleva
+3 TYPE Cyrillic transliteration
+3 GIVN Matryona Yakovleva
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S57@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F63@
+0 @I115@ INDI
+1 NAME Анна Петрова
+2 GIVN Анна Петрова
+2 ROMN Anna Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Petrova
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S57@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F64@
+0 @F63@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I114@
+1 CHIL @I80@
+1 SOUR @S57@
+1 NOTE В ревизии прямо названа матерью Максима. Мать Григория не установлена.
+0 @F64@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I80@
+1 WIFE @I115@
+1 SOUR @S57@
+1 NOTE В ревизии прямо названа женой Максима. Рождение детей от Анны Петровой и дата брака не установлены.
+1 MARR Y
+2 SOUR @S57@
+0 @I116@ INDI
+1 NAME Татьяна /Лупашина/
+2 GIVN Татьяна
+2 SURN Лупашина
+2 ROMN Tatyana /Lupashina/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana
+3 SURN Lupashina
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S54@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _IDENTITY WIFE_EGOR_1902
+1 ASSO @I117@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+1 FAMS @F65@
+0 @I117@ INDI
+1 NAME Татьяна /Лупашина/
+2 GIVN Татьяна
+2 SURN Лупашина
+2 ROMN Tatyana /Lupashina/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana
+3 SURN Lupashina
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S55@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _IDENTITY WIFE_IVAN_1900
+1 FAMS @F66@
+0 @F65@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @H06@
+1 WIFE @I116@
+1 SOUR @S54@
+1 NOTE Оборот послевоенного донесения прямо называет Татьяну женой Егора. Отчество и регистрация брака не установлены.
+1 MARR Y
+2 SOUR @S54@
+0 @F66@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @H07@
+1 WIFE @I117@
+1 SOUR @S55@
+1 NOTE В послевоенном донесении, строка 4, названа жена Татьяна. Отчество и регистрация брака не установлены.
+1 MARR Y
+2 SOUR @S55@
 0 TRLR
