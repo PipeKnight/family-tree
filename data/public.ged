@@ -385,31 +385,34 @@
 1 _STATUS UNVERIFIED
 1 FAMC @F04@
 0 @I18@ INDI
-1 NAME Арина /Масленникова/
-2 GIVN Арина
+1 NAME Арина Ларионовна /Масленникова/
+2 GIVN Арина Ларионовна
 2 SURN Масленникова
-2 ROMN Arina /Maslennikova/
+2 ROMN Arina Larionovna /Maslennikova/
 3 TYPE Cyrillic transliteration
-3 GIVN Arina
+3 GIVN Arina Larionovna
 3 SURN Maslennikova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS UNVERIFIED
 1 FAMS @F08@
+1 SOUR @S30@
 0 @I19@ INDI
-1 NAME Павел /Масленников/
-2 GIVN Павел
+1 NAME Павел Осипович /Масленников/
+2 GIVN Павел Осипович
 2 SURN Масленников
-2 ROMN Pavel /Maslennikov/
+2 ROMN Pavel Osipovich /Maslennikov/
 3 TYPE Cyrillic transliteration
-3 GIVN Pavel
+3 GIVN Pavel Osipovich
 3 SURN Maslennikov
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 _STATUS UNVERIFIED
 1 FAMS @F08@
+1 SOUR @S30@
+1 FAMC @F36@
 0 @I20@ INDI
 1 NAME Евдокия /Ефремова/
 2 GIVN Евдокия
@@ -544,12 +547,17 @@
 3 GIVN Ivan Pavlovich
 3 SURN Maslennikov
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 FAMC @F08@
 1 FAMS @F14@
 1 _STATUS CONFIRMED
 1 SOUR @S19@
+1 BIRT
+2 DATE 1898
+2 PLAC Верхний Тагил, Свердловская область
+1 SOUR @S28@
+1 SOUR @S29@
+1 SOUR @S30@
 0 @I32@ INDI
 1 NAME Александра Ивановна /Масленникова/
 2 GIVN Александра Ивановна
@@ -559,11 +567,24 @@
 3 GIVN Aleksandra Ivanovna
 3 SURN Maslennikova
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 FAMS @F14@
 1 _STATUS CONFIRMED
 1 SOUR @S19@
+1 BIRT
+2 DATE 1908
+2 PLAC Верхний Тагил, Свердловская область
+1 NAME Александра Ивановна /Меринова/
+2 TYPE maiden
+2 GIVN Александра Ивановна
+2 SURN Меринова
+2 ROMN Aleksandra Ivanovna /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Ivanovna
+3 SURN Merinova
+1 SOUR @S28@
+1 SOUR @S30@
+1 FAMC @F43@
 0 @I33@ INDI
 1 NAME Филипп /Отставнов/
 2 GIVN Филипп
@@ -830,6 +851,7 @@
 1 HUSB @I19@
 1 CHIL @I30@
 1 CHIL @I31@
+1 SOUR @S30@
 0 @F09@ FAM
 1 _STATUS HYPOTHESIS
 1 WIFE @I20@
@@ -861,6 +883,10 @@
 1 CHIL @I46@
 1 _STATUS CONFIRMED
 1 SOUR @S19@
+1 SOUR @S28@
+1 MARR Y
+2 PLAC Верхний Тагил, Свердловская область
+2 SOUR @S28@
 0 @F15@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I33@
@@ -994,4 +1020,594 @@
 1 SOUR @S25@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+0 @S28@ SOUR
+1 TITL Семейный архив: свидетельство о браке Ивана Масленникова и Александры Мериновой, копия 1963 года
+1 NOTE Место рождения обоих указано как Верхний Тагил; годы 1898 и 1908. Фамилия до брака читается как Меринова.
+1 NOTE В графе вступления в брак написано 8 мая 1929 г.; строка актовой записи № 43 датирована 29 марта 1929 г. Требуется оригинал.
+0 @S29@ SOUR
+1 TITL Семейный архив: военный билет Ивана Павловича Масленникова, внутренние страницы
+1 NOTE Военный билет подтверждает год и место рождения, гражданскую профессию и сведения воинского учета.
+0 @S30@ SOUR
+1 TITL Семейный архив: схема двух восходящих линий Маслениковых и Мериновых
+1 NOTE Схема является семейной реконструкцией, не оригиналом метрической записи. Даты и связи предварительны.
+1 NOTE В схеме встречается написание Маслеников с одной буквой н; его сохраняем там, где оно было подписано.
+0 @S31@ SOUR
+1 TITL Семейный архив: данная 1891 года и вводный лист 1892 года на усадебную землю
+1 NOTE Верхне-Тагильский завод, Екатеринбургский уезд: Максим Фёдоров Масленников назван получателем участка и введён во владение.
+1 NOTE Данная от 16 сентября 1891 г. № 196; ввод во владение 27 июня 1892 г. Даты в написании документов.
+1 NOTE Кровное родство с другими Масленниковыми этими актами не установлено.
+0 @S34@ SOUR
+1 TITL Семейный архив: рукописный комплект земельного акта № 197 и ввода во владение
+1 NOTE Акт № 197 — от 16 сентября 1891 г.; реестр № 6370, выпись № 676; ввод 27 июня 1892 г. Отдельная площадь 222 кв. сажени.
+1 NOTE В двух листах расходится номер страницы реестра (197 или 199). Свидетель: староста Константин Осипов Масленников.
+0 @S32@ SOUR
+1 TITL Семейный архив: завещание Максима Федотова Масленникова, 12 июля 1885 года
+1 NOTE Верхнетагильская волость, Екатеринбургский уезд. Прямо названы пятеро детей завещателя, его брат и жена старшего сына.
+1 NOTE Из совпадения имени и места не следует тождество с Максимом Фёдоровым из актов 1891–1892 годов.
+0 @S33@ SOUR
+1 TITL Семейный архив: историческая справка о Верхне-Тагильском заводе
+1 NOTE Контекст и указания на архивные источники, в частности исповедные росписи; не заменяет именные акты рождения и брака.
+0 @I58@ INDI
+1 NAME Савелий /Маслеников/
+2 GIVN Савелий
+2 SURN Маслеников
+2 ROMN Savelii /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Savelii
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F32@
+0 @I59@ INDI
+1 NAME Матвей Савельев /Маслеников/
+2 GIVN Матвей Савельев
+2 SURN Маслеников
+2 ROMN Matvei Savelev /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Matvei Savelev
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1735
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMC @F32@
+1 FAMS @F33@
+0 @I60@ INDI
+1 NAME Анастасия Стефанова /Масленикова/
+2 GIVN Анастасия Стефанова
+2 SURN Масленикова
+2 ROMN Anastasiya Stefanova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Stefanova
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1742
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMS @F33@
+0 @I61@ INDI
+1 NAME Ефим Матвеев /Маслеников/
+2 GIVN Ефим Матвеев
+2 SURN Маслеников
+2 ROMN Efim Matveev /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Matveev
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1769
+1 FAMC @F33@
+1 FAMS @F34@
+0 @I62@ INDI
+1 NAME Марина Тимофеева /Масленикова/
+2 GIVN Марина Тимофеева
+2 SURN Масленикова
+2 ROMN Marina Timofeeva /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marina Timofeeva
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1774
+1 FAMS @F34@
+0 @I63@ INDI
+1 NAME Ефим Ефимов /Маслеников/
+2 GIVN Ефим Ефимов
+2 SURN Маслеников
+2 ROMN Efim Efimov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Efimov
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1801
+1 FAMC @F34@
+1 FAMS @F35@
+0 @I64@ INDI
+1 NAME Анна Николаева /Масленикова/
+2 GIVN Анна Николаева
+2 SURN Масленикова
+2 ROMN Anna Nikolaeva /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Nikolaeva
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1802
+1 FAMS @F35@
+0 @I65@ INDI
+1 NAME Осип Ефимов /Маслеников/
+2 GIVN Осип Ефимов
+2 SURN Маслеников
+2 ROMN Osip Efimov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Osip Efimov
+3 SURN Maslenikov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1837
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMC @F35@
+1 FAMS @F36@
+0 @I66@ INDI
+1 NAME Александра Никитина /Масленикова/
+2 GIVN Александра Никитина
+2 SURN Масленикова
+2 ROMN Aleksandra Nikitina /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Nikitina
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1837
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMS @F36@
+0 @I67@ INDI
+1 NAME Иван Савин /Меринов/
+2 GIVN Иван Савин
+2 SURN Меринов
+2 ROMN Ivan Savin /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Savin
+3 SURN Merinov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1706
+1 DEAT
+2 DATE 1785
+1 FAMS @F37@
+0 @I68@ INDI
+1 NAME Фёдор Иванов /Меринов/
+2 GIVN Фёдор Иванов
+2 SURN Меринов
+2 ROMN Fyodor Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1736
+2 PLAC Верхний Тагил, Свердловская область
+1 DEAT
+2 DATE 1785
+1 FAMC @F37@
+1 FAMS @F38@
+0 @I69@ INDI
+1 NAME Пелагея Фёдорова /Меринова/
+2 GIVN Пелагея Фёдорова
+2 SURN Меринова
+2 ROMN Pelageya Fyodorova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Fyodorova
+3 SURN Merinova
+1 SEX F
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1753
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMS @F38@
+0 @I70@ INDI
+1 NAME Ефим Фёдоров /Меринов/
+2 GIVN Ефим Фёдоров
+2 SURN Меринов
+2 ROMN Efim Fyodorov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Fyodorov
+3 SURN Merinov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1779
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMC @F38@
+1 FAMS @F39@
+0 @I71@ INDI
+1 NAME Мария /Меринова/
+2 GIVN Мария
+2 SURN Меринова
+2 ROMN Mariya /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+3 SURN Merinova
+1 SEX F
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1766
+1 FAMS @F39@
+0 @I72@ INDI
+1 NAME Гаврил /Титов/
+2 GIVN Гаврил
+2 SURN Титов
+2 ROMN Gavril /Titov/
+3 TYPE Cyrillic transliteration
+3 GIVN Gavril
+3 SURN Titov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F40@
+0 @I73@ INDI
+1 NAME Иван Ефимов /Меринов/
+2 GIVN Иван Ефимов
+2 SURN Меринов
+2 ROMN Ivan Efimov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Efimov
+3 SURN Merinov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 20 JAN 1805
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMC @F39@
+1 FAMS @F41@
+0 @I74@ INDI
+1 NAME Пелагея Гаврилова /Титова/
+2 GIVN Пелагея Гаврилова
+2 SURN Титова
+2 ROMN Pelageya Gavrilova /Titova/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Gavrilova
+3 SURN Titova
+1 SEX F
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1811
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMC @F40@
+1 FAMS @F41@
+0 @I75@ INDI
+1 NAME Фёдор Иванов /Меринов/
+2 GIVN Фёдор Иванов
+2 SURN Меринов
+2 ROMN Fyodor Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE NOV 1841
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMC @F41@
+1 FAMS @F42@
+0 @I76@ INDI
+1 NAME Анисья Спиридонова /Меринова/
+2 GIVN Анисья Спиридонова
+2 SURN Меринова
+2 ROMN Anisya Spiridonova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anisya Spiridonova
+3 SURN Merinova
+1 SEX F
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1836
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMS @F42@
+0 @I77@ INDI
+1 NAME Иван Фёдоров /Меринов/
+2 GIVN Иван Фёдоров
+2 SURN Меринов
+2 ROMN Ivan Fyodorov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fyodorov
+3 SURN Merinov
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 21 APR 1873
+2 PLAC Верхний Тагил, Свердловская область
+1 FAMC @F42@
+1 FAMS @F43@
+0 @I78@ INDI
+1 NAME Анна Григорьева /Меринова/
+2 GIVN Анна Григорьева
+2 SURN Меринова
+2 ROMN Anna Grigoreva /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Grigoreva
+3 SURN Merinova
+1 SEX F
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1883
+1 FAMS @F43@
+0 @F32@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I58@
+1 CHIL @I59@
+0 @F33@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I59@
+1 WIFE @I60@
+1 CHIL @I61@
+0 @F34@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I61@
+1 WIFE @I62@
+1 CHIL @I63@
+0 @F35@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I63@
+1 WIFE @I64@
+1 CHIL @I65@
+0 @F36@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I65@
+1 WIFE @I66@
+1 CHIL @I19@
+0 @F37@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I67@
+1 CHIL @I68@
+0 @F38@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I68@
+1 WIFE @I69@
+1 CHIL @I70@
+0 @F39@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I70@
+1 WIFE @I71@
+1 CHIL @I73@
+0 @F40@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I72@
+1 CHIL @I74@
+0 @F41@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I73@
+1 WIFE @I74@
+1 CHIL @I75@
+0 @F42@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I75@
+1 WIFE @I76@
+1 CHIL @I77@
+0 @F43@ FAM
+1 _STATUS HYPOTHESIS
+1 SOUR @S30@
+1 HUSB @I77@
+1 WIFE @I78@
+1 CHIL @I32@
+0 @I79@ INDI
+1 NAME Максим Фёдорович /Масленников/
+2 GIVN Максим Фёдорович
+2 SURN Масленников
+2 ROMN Maksim Fyodorovich /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Fyodorovich
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S31@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S34@
+0 @I80@ INDI
+1 NAME Максим Федотов /Масленников/
+2 GIVN Максим Федотов
+2 SURN Масленников
+2 ROMN Maksim Fedotov /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Fedotov
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F44@
+1 FAMC @F46@
+0 @I89@ INDI
+1 NAME Константин Осипов /Масленников/
+2 GIVN Константин Осипов
+2 SURN Масленников
+2 ROMN Konstantin Osipov /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Konstantin Osipov
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S34@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+0 @I81@ INDI
+1 NAME Иван Максимов /Масленников/
+2 GIVN Иван Максимов
+2 SURN Масленников
+2 ROMN Ivan Maksimov /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Maksimov
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F44@
+1 FAMS @F45@
+0 @I82@ INDI
+1 NAME Александр Максимов /Масленников/
+2 GIVN Александр Максимов
+2 SURN Масленников
+2 ROMN Aleksandr Maksimov /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Maksimov
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F44@
+0 @I83@ INDI
+1 NAME Екатерина
+2 GIVN Екатерина
+2 ROMN Ekaterina
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F44@
+0 @I84@ INDI
+1 NAME Олимпиада
+2 GIVN Олимпиада
+2 ROMN Olimpiada
+3 TYPE Cyrillic transliteration
+3 GIVN Olimpiada
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F44@
+0 @I85@ INDI
+1 NAME Афанасья /Клюкина/
+2 GIVN Афанасья
+2 SURN Клюкина
+2 ROMN Afanasya /Klyukina/
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasya
+3 SURN Klyukina
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F44@
+0 @I86@ INDI
+1 NAME Марья Исаева
+2 GIVN Марья Исаева
+2 ROMN Marya Isaeva
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Isaeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F45@
+0 @I87@ INDI
+1 NAME Григорий Федотов
+2 GIVN Григорий Федотов
+2 ROMN Grigorii Fedotov
+3 TYPE Cyrillic transliteration
+3 GIVN Grigorii Fedotov
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F46@
+0 @F44@ FAM
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 HUSB @I80@
+1 CHIL @I81@
+1 CHIL @I82@
+1 CHIL @I83@
+1 CHIL @I84@
+1 CHIL @I85@
+0 @F45@ FAM
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 HUSB @I81@
+1 WIFE @I86@
+1 MARR Y
+2 SOUR @S32@
+0 @F46@ FAM
+1 _STATUS CONFIRMED
+1 SOUR @S32@
+1 CHIL @I80@
+1 CHIL @I87@
+1 NOTE Записаны как братья. Общие родители в завещании не названы.
 0 TRLR
