@@ -9,6 +9,11 @@
 - Cite sources at the relevant fact or relationship. Record the archive, fond, inventory, file, folio or reverse side, entry number/date, and a stable public link where available. Label an original, transcript, index, or family account accurately. Preserve disagreements and alternate readings with their sources; do not silently overwrite or merge them.
 - Research every discovered ancestral surname and branch, including maiden names and spelling variants. Do not privilege a fixed surname list or assume one branch shares another branch's geography. Check historical jurisdictions and duplicate village names. For an unknown maiden name, prioritize the marriage entry and other primary records that might name the person before marriage.
 
+## Research tracking
+
+- Keep the Russian [source index](SOURCES.ru.md) current. Distinguish the original record, an index or transcription, and an unverified catalogue lead. List the exact facts and people supported, and state what remains unproven. Keep private correspondence and identifying details of living people out of the public index.
+- Track outgoing research as one Russian draft per file in [the request queue](requests/README.ru.md). Record the recipient, archive references, purpose, and current status. Use placeholders for the applicant and private attachments. A draft is not permission to send; mark requests as sent only after verification.
+
 ## GEDCOM, publication, and viewer
 
 - Keep names in the original Cyrillic, using GEDCOM 5.5.1 `NAME.ROMN` for Latin transliteration and `GIVN`/`SURN` where known. Prefer a documented Latin spelling when available; retain useful variants for search. Do not invent patronymics or surnames. Keep stable IDs.

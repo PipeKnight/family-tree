@@ -22,21 +22,6 @@
 1 BIRT
 2 DATE 1886
 2 PLAC Чернозерье, Пензенская область
-0 @H02@ INDI
-1 NAME Антон Иванович /Лупашин/
-2 GIVN Антон Иванович
-2 SURN Лупашин
-2 ROMN Anton Ivanovich /Lupashin/
-3 TYPE Cyrillic transliteration
-3 GIVN Anton Ivanovich
-3 SURN Lupashin
-1 _PUBLIC Y
-1 SEX M
-1 _STATUS HYPOTHESIS
-1 SOUR @S3@
-1 BIRT
-2 DATE 1875
-2 PLAC Базарная Кеньша, Пензенская область
 0 @H03@ INDI
 1 NAME Фёдор Сергеевич /Лупашин/
 2 GIVN Фёдор Сергеевич
@@ -112,19 +97,6 @@
 1 BIRT
 2 DATE 1900
 2 PLAC Базарная Кеньша, Пензенская область
-0 @H08@ INDI
-1 NAME Александра Антоновна /Лупашина/
-2 GIVN Александра Антоновна
-2 SURN Лупашина
-2 ROMN Aleksandra Antonovna /Lupashina/
-3 TYPE Cyrillic transliteration
-3 GIVN Aleksandra Antonovna
-3 SURN Lupashina
-1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
-1 SEX F
-1 _STATUS HYPOTHESIS
-1 SOUR @S8@
 0 @H11@ INDI
 1 NAME Мария Григорьевна /Ломанова/
 2 GIVN Мария Григорьевна
@@ -466,20 +438,35 @@
 1 FAMC @F04@
 1 FAMS @F09@
 0 @I24@ INDI
-1 NAME Антон /Лупашин/
-2 GIVN Антон
+1 NAME Антон Иванович /Лупашин/
+2 GIVN Антон Иванович
 2 SURN Лупашин
-2 ROMN Anton /Lupashin/
+2 ROMN Anton Ivanovich /Lupashin/
 3 TYPE Cyrillic transliteration
-3 GIVN Anton
+3 GIVN Anton Ivanovich
 3 SURN Lupashin
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX M
-1 _STATUS UNVERIFIED
 1 FAMC @F04@
 1 FAMS @F10@
 1 FAMS @F11@
+1 BIRT
+2 DATE 1875
+2 PLAC Базарная Кеньша, Пензенская область
+1 _STATUS CONFIRMED
+1 SOUR @S3@
+1 EVEN
+2 TYPE Арест
+2 DATE 19 OCT 1937
+2 SOUR @S3@
+1 EVEN
+2 TYPE Приговор: 8 лет заключения
+2 DATE 2 DEC 1937
+2 SOUR @S3@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 30 JUN 1989
+2 SOUR @S3@
 0 @I25@ INDI
 1 NAME Глафира /Лупашина/
 2 GIVN Глафира
@@ -649,19 +636,20 @@
 1 _STATUS UNVERIFIED
 1 FAMS @F18@
 0 @I39@ INDI
-1 NAME Александра /Лупашина/
-2 GIVN Александра
+1 NAME Александра Антоновна /Лупашина/
+2 GIVN Александра Антоновна
 2 SURN Лупашина
-2 ROMN Aleksandra /Lupashina/
+2 ROMN Aleksandra Antonovna /Lupashina/
 3 TYPE Cyrillic transliteration
-3 GIVN Aleksandra
+3 GIVN Aleksandra Antonovna
 3 SURN Lupashina
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
-1 _STATUS UNVERIFIED
 1 FAMC @F11@
 1 FAMS @F18@
+1 _STATUS CONFIRMED
+1 SOUR @S8@
 0 @I40@ INDI
 1 NAME Людмила /Масленникова/
 2 GIVN Людмила
@@ -985,4 +973,25 @@
 1 TITL Семейные сведения, подтверждённые владельцем древа, 3 декабря 2026 года
 1 NOTE Иван Павлович и Александра Ивановна Масленниковы — родители Валентины Ивановны. Михаил Иванович — её брат.
 1 NOTE Родство подтверждено семейными сведениями, а не актовыми записями.
+0 @S10@ SOUR
+1 TITL История Базарной Кеньши (ПГУАС), с. 133
+1 NOTE https://www.pguas.ru/images/pdf/nauka/naukay_2019.pdf#page=133
+0 @S25@ SOUR
+1 TITL ГАПО: именной указатель сельскохозяйственной переписи 1917 года, Базарная Кеньша
+1 NOTE Ф. 158, оп. 3, д. 2622, Городищенский уезд. Строки 001792 (Антон) и 001794 (Макар) по семейной выписке из АИС.
+1 NOTE Подлинные карточки дворов не сверены; номера строк указателя не являются листами. Родство не вытекает из общей фамилии.
+1 NOTE https://ais.arhivpnz.ru/
+0 @I55@ INDI
+1 NAME Макар Иванович /Лупашин/
+2 GIVN Макар Иванович
+2 SURN Лупашин
+2 ROMN Makar Ivanovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Makar Ivanovich
+3 SURN Lupashin
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 SOUR @S25@
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
 0 TRLR

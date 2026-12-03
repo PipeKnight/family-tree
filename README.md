@@ -10,6 +10,11 @@ Use **Древо** for the full interactive board, or **Список и карт
 
 A historical record may identify someone without establishing how they connect to the rest of the tree. A question mark flags a hypothesis. Confirmed family relationships within a historical record do not confirm a connection to another branch.
 
+## Research records
+
+- [Source index (Russian)](SOURCES.ru.md): documents, catalogue entries, search leads, and what each establishes.
+- [Archive request queue (Russian)](requests/README.ru.md): one draft per request, with filing details and status.
+
 ## Build locally
 
 Requires Python 3; no third-party packages.

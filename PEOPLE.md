@@ -10,13 +10,11 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | --- | --- | --- |
 | Александра Антоновна Лупашина | Aleksandra Antonovna Lupashina | Лупашина Александра Антоновна |
 | Александра Ивановна Масленникова | Aleksandra Ivanovna Maslennikova | Масленникова Александра Ивановна |
-| Александра Лупашина | Aleksandra Lupashina |  |
 | Александра Фёдоровна Лупашина | Aleksandra Fyodorovna Lupashina | Лупашина Александра Фёдоровна |
 | Анастасия Отставнова | Anastasiya Otstavnova |  |
 | Андрей Лупашин | Andrei Lupashin |  |
 | Анна Павловна Масленникова | Anna Pavlovna Maslennikova | Масленникова Анна Павловна |
 | Антон Иванович Лупашин | Anton Ivanovich Lupashin | Лупашин Антон Иванович |
-| Антон Лупашин | Anton Lupashin |  |
 | Арина Ларионовна Масленникова | Arina Larionovna Maslennikova | Масленникова Арина Ларионовна |
 | Арина Масленникова | Arina Maslennikova |  |
 | Арина Хохлова | Arina Khokhlova |  |
@@ -42,6 +40,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Ирина Ларионовна Масленникова | Irina Larionovna Maslennikova | Масленникова Ирина Ларионовна |
 | Клавдия Глинских | Klavdiya Glinskikh |  |
 | Людмила Масленникова | Lyudmila Maslennikova |  |
+| Макар Иванович Лупашин | Makar Ivanovich Lupashin | Лупашин Макар Иванович |
 | Мария Григорьевна Ломанова | Mariya Grigorevna Lomanova | Ломанова Мария Григорьевна |
 | Мария Дмитриевна Ломанова | Mariya Dmitrievna Lomanova | Ломанова Мария Дмитриевна |
 | Мария Масленникова | Mariya Maslennikova |  |
