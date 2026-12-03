@@ -24,17 +24,17 @@ class BurialModelTests(unittest.TestCase):
         actual = {ref for ref, person in people.items() if person["burial"]["place"]}
         self.assertEqual(actual, expected)
         for ref in expected:
-            self.assertEqual(people[ref]["burial"], {"date":"", "place":"Лукьяново"})
+            self.assertEqual(people[ref]["burial"], {"date":"", "place":"деревня Лукьяново, Малоярославецкий район, Калужская область, Россия"})
             self.assertEqual(people[ref]["death"], {"date":"", "place":""})
             self.assertTrue(people[ref]["deathRecorded"])
 
     def test_minimized_permission_not_generalized(self):
-        for burial in ("1 BURI\n2 PLAC Другое село\n", "1 BURI\n2 PLAC Лукьяново\n2 DATE 2020\n",
-                       "1 BURI\n2 PLAC Лукьяново\n3 NOTE unwanted\n"):
+        for burial in ("1 BURI\n2 PLAC Другое село\n", "1 BURI\n2 PLAC деревня Лукьяново, Малоярославецкий район, Калужская область, Россия\n2 DATE 2020\n",
+                       "1 BURI\n2 PLAC деревня Лукьяново, Малоярославецкий район, Калужская область, Россия\n3 NOTE unwanted\n"):
             with self.subTest(burial=burial), self.assertRaisesRegex(ValueError, "individually approved locality"):
-                parse_project(self.public.replace("1 BURI\n2 PLAC Лукьяново\n", burial, 1))
+                parse_project(self.public.replace("1 BURI\n2 PLAC деревня Лукьяново, Малоярославецкий район, Калужская область, Россия\n", burial, 1))
         for ref in ("@I109@", "@I49@", "@I52@"):
-            supplied = self.public.replace(f"0 {ref} INDI\n",f"0 {ref} INDI\n1 BURI\n2 PLAC Лукьяново\n",1)
+            supplied = self.public.replace(f"0 {ref} INDI\n",f"0 {ref} INDI\n1 BURI\n2 PLAC деревня Лукьяново, Малоярославецкий район, Калужская область, Россия\n",1)
             with self.subTest(ref=ref), self.assertRaisesRegex(ValueError, "unsupported"):
                 parse_project(supplied)
 

@@ -91,8 +91,8 @@ XREF = re.compile(r"@[^@\s]+@")
 GRANDPARENT_XREFS = {"@I44@", "@I45@", "@I46@", "@I47@"}
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
-    "@H09@": {"DATE": "19 APR 1939", "PLAC": "Ленинград"},
-    "@I93@": {"DATE": "23 SEP 1953", "PLAC": "Никольск, Пензенская область"},
+    "@H09@": {"DATE": "19 APR 1939", "PLAC": "город Ленинград республиканского подчинения, РСФСР, СССР"},
+    "@I93@": {"DATE": "23 SEP 1953", "PLAC": "рабочий посёлок Никольская Пестравка, Николо-Пестравский район, Пензенская область, РСФСР, СССР"},
 }
 IDENTITY_HINTS = {
     "RECORD_1791": "Исповедная ведомость · 1791",
@@ -111,7 +111,7 @@ IDENTITY_HINTS = {
 OWNER_XREF = "@I52@"
 OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
 # Explicit family testimony authorizes only this burial locality, not dates or other events.
-APPROVED_BURIAL_PLACES = dict.fromkeys(("@I44@", "@I105@", "@I106@", "@I107@", "@I108@"), "Лукьяново")
+APPROVED_BURIAL_PLACES = dict.fromkeys(("@I44@", "@I105@", "@I106@", "@I107@", "@I108@"), "деревня Лукьяново, Малоярославецкий район, Калужская область, Россия")
 PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@I94@"}
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 VETTED_DATE = re.compile(r"(?:(?:([0-9]{1,2}) )?(" + "|".join(MONTHS) + r") )?([0-9]{4})")
