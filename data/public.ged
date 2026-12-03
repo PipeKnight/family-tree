@@ -763,6 +763,7 @@
 1 BIRT
 2 DATE 23 DEC 1935
 2 PLAC Лукьяново, Малоярославецкий район, Калужская область
+1 DEAT Y
 1 FAMC @F16@
 1 FAMS @F21@
 0 @I45@ INDI
@@ -776,6 +777,7 @@
 1 SEX M
 1 _STATUS CONFIRMED
 1 SOUR @S16@
+1 DEAT Y
 1 FAMS @F21@
 0 @I46@ INDI
 1 NAME Валентина Ивановна /Лупашина/

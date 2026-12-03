@@ -402,7 +402,8 @@ const cyc=checkedBoard();assert.equal(cyc.regions.length,2);
 assert(cyc.position.get("n").row>cyc.position.get("c").row);
 assert.equal(cyc.position.get("k").row,cyc.position.get("s").row);
 """
-        subprocess.run(["node", "-e", js.replace("MODEL", json.dumps(public)).replace("LAYOUT", layout)], check=True)
+        subprocess.run(["node", "-"], input=js.replace("MODEL", json.dumps(public)).replace("LAYOUT", layout),
+                       text=True, check=True)
 
     @unittest.skipUnless(shutil.which("node"), "Node optional for mixed household relationship checks")
     def test_siblings_across_two_households_do_not_imply_marriage_or_full_siblings(self):
@@ -470,6 +471,12 @@ for(const [birth,death,expected] of [
   assert.equal(boardLifeSpan(person),expected);
   assert.equal(boardLifeSpan({...person,masked:true}),"");
 }
+assert.equal(boardLifeSpan({masked:false,omitDeathPlaceholder:true,
+  birth:{date:"10 OCT 1939"},death:{date:""}}),"10.10.1939");
+assert.equal(boardLifeSpan({masked:false,omitDeathPlaceholder:true,
+  birth:{date:""},death:{date:""}}),"");
+assert.equal(boardLifeSpan({masked:false,omitDeathPlaceholder:true,
+  birth:{date:"1939"},death:{date:"2020"}}),"1939 - 2020");
 """
         subprocess.run(["node", "-e", js.replace("FUNCTIONS", localized)], check=True)
 
@@ -591,11 +598,23 @@ for (const cw of [390,1280]){
       assert.deepEqual(p.birth,{date:"",place:""});assert.deepEqual(p.death,{date:"",place:""});
     }
     assert.deepEqual(byPerson(home).children.filter(n=>n.className==="node-date")
-      .map(n=>n.textContent),["07.07.1999 - н/д"]);
+      .map(n=>n.textContent),["07.07.1999"]);
     for(const id of [...relatives(home),sibling])
       assert(!byPerson(id).children.some(n=>n.className==="node-date"));
     byPerson(home).emit("click");
     assert(get("detail-content").children.some(n=>n.textContent==="Рождение: 7 июля 1999 · Москва"));
+    const grandma=Object.keys(data.people).find(id=>data.people[id].name==="Галина Петровна Ломанова");
+    const livingGrandma=Object.keys(data.people).find(id=>data.people[id].name==="Валентина Ивановна Лупашина");
+    assert(grandma && livingGrandma);
+    assert.equal(data.people[grandma].deathRecorded,true);
+    assert.equal(data.people[grandma].death.date,"");
+    assert.deepEqual(byPerson(grandma).children.filter(n=>n.className==="node-date")
+      .map(n=>n.textContent),["23.12.1935 - н/д"]);
+    assert.deepEqual(byPerson(livingGrandma).children.filter(n=>n.className==="node-date")
+      .map(n=>n.textContent),["10.10.1939"]);
+    byPerson(grandma).emit("click");
+    assert(get("detail-content").children.some(n=>n.textContent==="Смерть: дата неизвестна"));
+    byPerson(home).emit("click");
     const siblingLink=findKin(get("detail-content"),"siblings",sibling);
     assert(siblingLink);siblingLink.emit("click",{preventDefault(){}});
     assert.equal(location.hash,"#"+sibling);

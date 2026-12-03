@@ -233,6 +233,9 @@ function compactDate(raw) {
 }
 function boardLifeSpan(person) {
   if (person.masked) return "";
+  if (person.omitDeathPlaceholder && !person.death.date) {
+    return person.birth.date ? compactDate(person.birth.date) : "";
+  }
   return compactDate(person.birth.date)+" - "+compactDate(person.death.date);
 }
 function lifeEvents(person) {
@@ -281,7 +284,8 @@ function dateRows(host,person,tag,style) {
 }
 function eventRows(host,person) {
   for (const {label,date,place} of lifeEvents(person)) {
-    const details=[date,place].filter(Boolean).join(" · ");
+    const details=[date,place].filter(Boolean).join(" · ") ||
+      (label === "Смерть" && person.deathRecorded ? "дата неизвестна" : "");
     if (details) host.append(create("p",label+": "+details));
   }
 }
