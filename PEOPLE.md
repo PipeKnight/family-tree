@@ -8,8 +8,11 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 
 | Русское имя | Latin transliteration | Фамилия, имя, отчество |
 | --- | --- | --- |
+| Авдотья Петрова | Avdotya Petrova |  |
 | Агап Иванов Сапожников | Agap Ivanov Sapozhnikov | Сапожников Агап Иванов |
+| Агафья Васильева Сапожникова | Agafya Vasilyeva Sapozhnikova | Сапожникова Агафья Васильева |
 | Агафья Егорова Масленикова | Agafya Egorova Maslenikova | Масленикова Агафья Егорова |
+| Акилина Васильева Сапожникова | Akilina Vasilyeva Sapozhnikova | Сапожникова Акилина Васильева |
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
 | Александра Андреева | Aleksandra Andreeva |  |
 | Александра Антоновна Лупашина | Aleksandra Antonovna Lupashina | Лупашина Александра Антоновна |
@@ -48,9 +51,11 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Валентина Ивановна Масленникова | Valentina Ivanovna Maslennikova | Масленникова Валентина Ивановна |
 | Валерий Валентинович Масленников | Valerii Valentinovich Maslennikov | Масленников Валерий Валентинович |
 | Варвара Федотова Масленикова | Varvara Fedotova Maslenikova | Масленикова Варвара Федотова |
+| Василей Павлов Сапожников | Vasiley Pavlov Sapozhnikov | Сапожников Василей Павлов |
 | Василий Антонович Лупашин | Vasilii Antonovich Lupashin | Лупашин Василий Антонович |
 | Василий Ефимов Маслеников | Vasily Efimov Maslenikov | Маслеников Василий Ефимов |
 | Василий Иванов Меринов | Vasilii Ivanov Merinov | Меринов Василий Иванов |
+| Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
 | Васса Матвеева Масленикова | Vassa Matveeva Maslenikova | Масленикова Васса Матвеева |
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
 | Гаврил Титов | Gavril Titov |  |
@@ -62,17 +67,22 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Григорий Матвеев Маслеников | Grigory Matveev Maslenikov | Маслеников Григорий Матвеев |
 | Григорий Федотов | Grigorii Fedotov |  |
 | Давыд Ефимов Маслеников | Davyd Efimov Maslenikov | Маслеников Давыд Ефимов |
+| Дарья Васильева Щекалева | Darya Vasilyeva Shchekaleva | Щекалева Дарья Васильева |
 | Дарья Ефимова Масленикова | Darya Efimova Maslenikova | Масленикова Дарья Ефимова |
 | Дарья Иванова Меринова | Darya Ivanova Merinova | Меринова Дарья Иванова |
+| Дарья Семёнова | Darya Semyonova |  |
 | Евгений Игоревич Лупашин | Evgenii Igorevich Lupashin | Лупашин Евгений Игоревич |
 | Евгения Филиппова Полякова | Evgeniya Filippova Polyakova | Полякова Евгения Филиппова |
+| Евдокея Васильева Щекалева | Evdokeya Vasilyeva Shchekaleva | Щекалева Евдокея Васильева |
 | Евдокия Ефимова Меринова | Evdokiya Efimova Merinova | Меринова Евдокия Ефимова |
 | Евдокия Ефремова | Yevdokiya Yefremova |  |
 | Евдокия Матвеева Масленикова | Evdokiya Matveeva Maslenikova | Масленикова Евдокия Матвеева |
 | Евдокия Минеевна Неустроева | Evdokiya Mineevna Neustroeva | Неустроева Евдокия Минеевна |
 | Евдокия Михеева | Evdokiya Mikheyeva |  |
+| Евдокия Петрова | Evdokiya Petrova |  |
 | Егор Матвеев Маслеников | Egor Matveev Maslenikov | Маслеников Егор Матвеев |
 | Егор Осипович Лупашин | Egor Osipovich Lupashin | Лупашин Егор Осипович |
+| Егор Павлов Сапожников | Egor Pavlov Sapozhnikov | Сапожников Егор Павлов |
 | Екатерина Максимовна | Ekaterina Maksimovna |  |
 | Ефим Ефимов Маслеников | Efim Efimov Maslenikov | Маслеников Ефим Ефимов |
 | Ефим Ефимович Маслеников | Efim Efimovich Maslenikov | Маслеников Ефим Ефимович |
@@ -85,13 +95,13 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Иван Иванов Меринов | Ivan Ivanov Merinov | Меринов Иван Иванов |
 | Иван Иванович Лупашин | Ivan Ivanovich Lupashin | Лупашин Иван Иванович |
 | Иван Максимов Масленников | Ivan Maksimov Maslennikov | Масленников Иван Максимов |
+| Иван Павлов Сапожников | Ivan Pavlov Sapozhnikov | Сапожников Иван Павлов |
 | Иван Павлович Масленников | Ivan Pavlovich Maslennikov | Масленников Иван Павлович |
 | Иван Саввич Меринов | Ivan Savvich Merinov | Меринов Иван Саввич |
 | Иван Савельев Меринов | Ivan Savelev Merinov | Меринов Иван Савельев |
 | Иван Савельевич Меринов | Ivan Savelevich Merinov | Меринов Иван Савельевич |
 | Иван Савин Маслеников | Ivan Savin Maslenikov | Маслеников Иван Савин |
 | Иван Савин Меринов | Ivan Savin Merinov | Меринов Иван Савин |
-| Иван Сапожников | Ivan Sapozhnikov |  |
 | Иван Сафронович Лупашин | Ivan Safronovich Lupashin | Лупашин Иван Сафронович |
 | Иван Сергеевич Лупошин | Ivan Sergeevich Luposhin | Лупошин Иван Сергеевич |
 | Иван Фёдоров Меринов | Ivan Fyodorov Merinov | Меринов Иван Фёдоров |
@@ -99,9 +109,12 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Илья Григорьевич Маслеников | Ilya Grigoryevich Maslenikov | Маслеников Илья Григорьевич |
 | Илья Савельев Маслеников | Ilya Savelev Maslenikov | Маслеников Илья Савельев |
 | Иов Матвеев Маслеников | Iov Matveev Maslenikov | Маслеников Иов Матвеев |
+| Ирина Васильева Сапожникова | Irina Vasilyeva Sapozhnikova | Сапожникова Ирина Васильева |
 | Ирина Ларионовна Масленникова | Irina Larionovna Maslennikova | Масленникова Ирина Ларионовна |
 | Ирина Михайлова Меринова | Irina Mikhailova Merinova | Меринова Ирина Михайлова |
+| Ирина Павлова Сапожникова | Irina Pavlova Sapozhnikova | Сапожникова Ирина Павлова |
 | Ирина Сергеевна Лупашина | Irina Sergeevna Lupashina | Лупашина Ирина Сергеевна |
+| Ирина Степанова | Irina Stepanova |  |
 | Клавдия Николаевна Глинских | Klavdiya Nikolaevna Glinskikh | Глинских Клавдия Николаевна |
 | Константин Григорьевич Маслеников | Konstantin Grigoryevich Maslenikov | Маслеников Константин Григорьевич |
 | Константин Осипов Масленников | Konstantin Osipov Maslennikov | Масленников Константин Осипов |
@@ -131,6 +144,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Мария Григорьевна Ломанова | Mariya Grigorevna Lomanova | Ломанова Мария Григорьевна |
 | Мария Павловна Масленникова | Mariya Pavlovna Maslennikova | Масленникова Мария Павловна |
 | Мария Фёдоровна Меринова | Mariya Fyodorovna Merinova | Меринова Мария Фёдоровна |
+| Марфа Карпова Жданова | Marfa Karpova Zhdanova | Жданова Марфа Карпова |
 | Марья Иванова Меринова | Marya Ivanova Merinova | Меринова Марья Иванова |
 | Марья Исаева | Marya Isaeva |  |
 | Марья Карпова | Marya Karpova |  |
@@ -138,6 +152,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Матвей Савельев Маслеников | Matvei Savelev Maslenikov | Маслеников Матвей Савельев |
 | Матвей Савельевич Маслеников | Matvei Savelevich Maslenikov | Маслеников Матвей Савельевич |
 | Матрена Андреевна Лупашина | Matrena Andreevna Lupashina | Лупашина Матрена Андреевна |
+| Матрена Васильева Щекалева | Matrena Vasilyeva Shchekaleva | Щекалева Матрена Васильева |
+| Матрена Никитина | Matrena Nikitina |  |
 | Матрона Михайлова | Matrona Mikhailova |  |
 | Матрёна Андреевна Лупашина | Matryona Andreevna Lupashina | Лупашина Матрёна Андреевна |
 | Матрёна Яковлева | Matryona Yakovleva |  |
@@ -155,7 +171,9 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Осип Ефимович Маслеников | Osip Efimovich Maslenikov | Маслеников Осип Ефимович |
 | Осип Фёдорович Лупашин | Osip Fyodorovich Lupashin | Лупашин Осип Фёдорович |
 | Офимья Ефимова Масленикова | Ofimya Efimova Maslenikova | Масленикова Офимья Ефимова |
+| Офимья Михайлова | Ofimya Mikhaylova |  |
 | Павел Осипович Масленников | Pavel Osipovich Maslennikov | Масленников Павел Осипович |
+| Павел Фомин Сапожников | Pavel Fomin Sapozhnikov | Сапожников Павел Фомин |
 | Пелагея Андреевна Лупашина | Pelageya Andreevna Lupashina | Лупашина Пелагея Андреевна |
 | Пелагея Гаврилова Титова | Pelageya Gavrilova Titova | Титова Пелагея Гаврилова |
 | Пелагея Гавриловна Титова | Pelageya Gavrilovna Titova | Титова Пелагея Гавриловна |
@@ -165,22 +183,29 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Пётр | Pyotr |  |
 | Пётр Константинович Ломанов | Pyotr Konstantinovich Lomanov | Ломанов Пётр Константинович |
 | Пётр Павлович | Pyotr Pavlovich |  |
+| Родион Васильев Щекалев | Rodion Vasilyev Shchekalev | Щекалев Родион Васильев |
 | Сава Иванов Маслеников | Sava Ivanov Maslenikov | Маслеников Сава Иванов |
 | Савелий Маслеников | Savelii Maslenikov |  |
+| Самсон Васильев Сапожников | Samson Vasilyev Sapozhnikov | Сапожников Самсон Васильев |
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
 | Сергей Андреевич Иванов | Sergei Andreevich Ivanov | Иванов Сергей Андреевич |
 | Сергей Ефимович Ломанов | Sergei Efimovich Lomanov | Ломанов Сергей Ефимович |
 | Сергей Иванович Лупашин | Sergei Ivanovich Lupashin | Лупашин Сергей Иванович |
+| Сидор Михайлов Щекалев | Sidor Mikhaylov Shchekalev | Щекалев Сидор Михайлов |
 | Сидор Павлов Сапожников | Sidor Pavlov Sapozhnikov | Сапожников Сидор Павлов |
 | Степан Матвеев Маслеников | Stepan Matveev Maslenikov | Маслеников Степан Матвеев |
 | Стефанида Андреева | Stefanida Andreeva |  |
+| Татьяна Васильева Щекалева | Tatyana Vasilyeva Shchekaleva | Щекалева Татьяна Васильева |
 | Татьяна Лупашина | Tatyana Lupashina |  |
+| Ульяна Васильева Щекалева | Ulyana Vasilyeva Shchekaleva | Щекалева Ульяна Васильева |
 | Ульяна Кирилова | Ulyana Kirilova |  |
 | Федор Сергеевич Лупашин | Fedor Sergeevich Lupashin | Лупашин Федор Сергеевич |
 | Федот Стефанов Маслеников | Fedot Stefanov Maslenikov | Маслеников Федот Стефанов |
 | Филип Фёдоров Меринов | Filip Fyodorov Merinov | Меринов Филип Фёдоров |
 | Филипп Димитриев Поляков | Filipp Dimitriev Polyakov | Поляков Филипп Димитриев |
 | Филипп Иванович Отставнов | Filipp Ivanovich Otstavnov | Отставнов Филипп Иванович |
+| Фома Федотов Рышков | Foma Fedotov Ryshkov | Рышков Фома Федотов |
+| Фома Федотов Сапожников | Foma Fedotov Sapozhnikov | Сапожников Фома Федотов |
 | Фёдор Ефимов Меринов | Fyodor Efimov Merinov | Меринов Фёдор Ефимов |
 | Фёдор Иванов Меринов | Fyodor Ivanov Merinov | Меринов Фёдор Иванов |
 | Фёдор Иванович Лупашин | Fyodor Ivanovich Lupashin | Лупашин Фёдор Иванович |
