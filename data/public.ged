@@ -140,6 +140,8 @@
 1 SOUR @S11@
 1 FAMS @F16@
 1 SOUR @S18@
+1 FAMC @F82@
+1 SOUR @S85@
 0 @H12@ INDI
 1 NAME Сергей Ефимович /Ломанов/
 2 GIVN Сергей Ефимович
@@ -3634,17 +3636,29 @@
 1 _STATUS CONFIRMED
 1 FAMC @F20@
 0 @I56@ INDI
-1 NAME М***я Н***а
+1 NAME Мария Никитична
+2 GIVN Мария Никитична
+2 ROMN Mariya Nikitichna
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Nikitichna
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS HYPOTHESIS
+1 SOUR @S86@
 0 @I88@ INDI
-1 NAME Л***а А***в /П***в/
+1 NAME Лука Аксенов /Позняков/
+2 GIVN Лука Аксенов
+2 SURN Позняков
+2 ROMN Luka Aksenov /Poznyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Luka Aksenov
+3 SURN Poznyakov
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 _STATUS CONFIRMED
+1 SOUR @S76@
 0 @I92@ INDI
 1 NAME А***й А***ч /А***в/
 1 _PUBLIC Y
@@ -3771,11 +3785,18 @@
 1 _STATUS CONFIRMED
 1 FAMS @F52@
 0 @I104@ INDI
-1 NAME Т***я /О***а/
+1 NAME Таисия /Отставнова/
+2 GIVN Таисия
+2 SURN Отставнова
+2 ROMN Taisiya /Otstavnova/
+3 TYPE Cyrillic transliteration
+3 GIVN Taisiya
+3 SURN Otstavnova
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS UNVERIFIED
+1 SOUR @S87@
 0 @I164@ INDI
 1 NAME Геннадий Валентинович /Масленников/
 2 GIVN Геннадий Валентинович
@@ -3838,4 +3859,46 @@
 0 @S83@ SOUR
 1 TITL Семейное свидетельство о Петре Константиновиче Ломанове
 1 NOTE Семья помнит, что он пропал без вести на войне. Дата смерти не установлена; в архивной записи и её индексе разные даты исчезновения.
+0 @S86@ SOUR
+1 TITL Семейные сведения о Марии Никитичне
+1 NOTE Фамилия, даты и места рождения и смерти неизвестны. В семье её вспоминают в связи с хозяйством в Базарной Кеньше и его раскулачиванием. Архивной записи о раскулачивании или происхождении не найдено.
+1 NOTE Возможная связь с Валентином Васильевичем Лупашиным требует проверки по его акту рождения. Карточка не устанавливает, кем она ему приходилась.
+0 @S87@ SOUR
+1 TITL Семейное древо, опубликовано с разрешения владельца проекта
+1 NOTE В источнике названа Таисия Отставнова. Её даты и родственные связи не установлены; не объединять с другими Отставновыми только по фамилии.
+0 @I166@ INDI
+1 NAME Наталья
+2 GIVN Наталья
+2 ROMN Natalya
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMS @F82@
+1 SOUR @S85@
+0 @I167@ INDI
+1 NAME Елизавета
+2 GIVN Елизавета
+2 ROMN Elizaveta
+3 TYPE Cyrillic transliteration
+3 GIVN Elizaveta
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F82@
+1 SOUR @S85@
+0 @F82@ FAM
+1 _OTHER_PARENT UNKNOWN
+1 WIFE @I166@
+1 CHIL @H11@
+1 CHIL @I167@
+1 _STATUS CONFIRMED
+1 SOUR @S85@
+0 @S85@ SOUR
+1 TITL Семейное свидетельство о двух сёстрах, получено 4 декабря 2026 года
+1 NOTE Мать владельца уточнила: Лиза (Елизавета) была сестрой Марии Григорьевны, а их мать звали Наташа (Наталья). Это семейное свидетельство, не актовая запись.
+1 NOTE Семья ведёт от Елизаветы ветвь Калининых. Её фамилия, супруг и цепочка до Калининых документально не установлены; отца сестёр не приписываем по отчеству одной из них.
 0 TRLR
