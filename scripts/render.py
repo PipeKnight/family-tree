@@ -97,7 +97,18 @@ MASKED_NAME = re.compile(rf"(?:Имя неизвестно|{MASK_PART}(?: {MASK_
 XREF = re.compile(r"@[^@\s]+@")
 GRANDPARENT_XREFS = {"@I44@", "@I45@", "@I46@", "@I47@"}
 # Individually reviewed historical or deceased relatives in collateral branches.
-REVIEWED_OLDER_XREFS = {"@I26@", "@I95@", "@I97@", "@I98@", "@H11@", "@I106@", "@I166@"}
+REVIEWED_OLDER_XREFS = {"@I26@", "@I95@", "@I97@", "@I98@", "@H11@", "@I105@", "@I106@", "@I108@", "@I166@"}
+# Only these interpretation phrases are individually approved for publication.
+# Keep general date, address and free-text restrictions in force.
+APPROVED_HEADSTONE_READINGS = {
+    ("@H11@", "BIRT"): "INT 17 FEB 1913 (чтение надгробия)",
+    ("@I166@", "DEAT"): "INT 1951 (возможно 1961)",
+    ("@I105@", "BIRT"): "INT 1929 (возможно 1923)",
+    ("@I105@", "DEAT"): "INT 1991 (чтение надгробия)",
+    ("@I108@", "BIRT"): "INT 1939 (чтение надгробия)",
+    ("@I108@", "DEAT"): "INT 1981 (атрибуция памятника не подтверждена)",
+}
+APPROVED_DATE_DETAILS = {("@H11@", "DEAT"): "2-е число; месяц не читается"}
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
     "@H09@": {"DATE": "19 APR 1939", "PLAC": "город Ленинград республиканского подчинения, РСФСР, СССР"},
@@ -137,23 +148,30 @@ ADDRESS_WORD = re.compile(
 )
 
 
-def vetted_grandparent_event(event, key):
+def vetted_grandparent_event(event, key, *, reading=None, detail=None):
     """Allow only fixed dates and locality-level places, with no free text."""
     if event.tag == "DEAT" and event.value == "Y" and not event.children:
         return None  # Death is recorded, but no date or place was supplied.
-    if event.value not in {"", "Y"} or not event.children or len(event.children) > 2:
+    if event.value not in {"", "Y"} or not event.children or len(event.children) > 2 + bool(detail):
         raise ValueError(f"{key}: invalid GRANDPARENT event")
     seen = set()
     event_date = None
     for part in event.children:
-        if part.tag not in {"DATE", "PLAC"} or part.tag in seen or part.children:
+        if part.tag not in {"DATE", "PLAC", "_DATE_DETAIL"} or part.tag in seen or part.children:
             raise ValueError(f"{key}: extra or nested GRANDPARENT event fields")
         seen.add(part.tag)
+        if part.tag == "_DATE_DETAIL":
+            if detail is None or part.value != detail:
+                raise ValueError(f"{key}: date detail outside the individually approved facts")
+            continue
         if part.tag == "PLAC":
             if not LOCALITY.fullmatch(part.value) or ADDRESS_WORD.search(part.value):
                 raise ValueError(f"{key}: GRANDPARENT event place must be an approved locality")
             continue
-        match = VETTED_DATE.fullmatch(part.value)
+        value = part.value
+        if reading is not None and value == reading:
+            value = reading[4:].split(" (", 1)[0]
+        match = VETTED_DATE.fullmatch(value)
         if not match:
             raise ValueError(f"{key}: invalid GRANDPARENT event date")
         day, month, year = match.groups()
@@ -336,7 +354,11 @@ def public_mode(node, key):
                         or {n.tag: n.value for n in item.children} != approved):
                     raise ValueError(f"{key}: date/place outside the individually approved facts")
             else:
-                dates[item.tag] = vetted_grandparent_event(item, key)
+                dates[item.tag] = vetted_grandparent_event(
+                    item, key,
+                    reading=APPROVED_HEADSTONE_READINGS.get((node.xref, item.tag)),
+                    detail=APPROVED_DATE_DETAILS.get((node.xref, item.tag)),
+                )
         elif item.children:
             raise ValueError(f"{key}: nested fields are not allowed in {mode} person")
         elif item.tag in {"FAMC", "FAMS", "SOUR"} and not XREF.fullmatch(item.value):
@@ -404,6 +426,10 @@ def build_data(roots, public=False, bookmarks=None):
         key = aliases[ref]
         born, died, buried = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT", "BURI"))
         mode = public_mode(node, key) if public else node.get("_PUBLIC_MODE") or "DATED"
+        death_detail = node.first("DEAT").get("_DATE_DETAIL")
+        if death_detail and mode != "MASKED" and (
+                not public or death_detail == APPROVED_DATE_DETAILS.get((ref, "DEAT"))):
+            died["detail"] = death_detail
         death_recorded = mode != "MASKED" and (
             node.first("DEAT").value.strip().upper() == "Y"
             or bool(died["date"] or died["place"] or buried["date"] or buried["place"])

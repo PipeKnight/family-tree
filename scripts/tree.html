@@ -256,7 +256,7 @@ function boardLifeSpan(person) {
 function lifeEvents(person) {
   if (person.masked) return [];
   return [["Рождение",person.birth],["Смерть",person.death]].map(([label,event])=>({
-    label,date:readableDate(event.date),place:event.place
+    label,date:readableDate(event.date),place:event.place,detail:event.detail
   }));
 }
 function evidenceHint(person) {
@@ -305,8 +305,8 @@ function cardEvents(person) {
   return events;
 }
 function eventRows(host,person) {
-  for (const {label,date,place} of cardEvents(person)) {
-    const details=[date,place].filter(Boolean).join(" · ") ||
+  for (const {label,date,place,detail} of cardEvents(person)) {
+    const details=[date,detail,place].filter(Boolean).join(" · ") ||
       (label === "Смерть" && person.deathRecorded ? "дата неизвестна" : "");
     if (details) host.append(create("p",label+": "+details));
   }

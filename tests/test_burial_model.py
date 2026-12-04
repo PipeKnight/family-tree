@@ -21,22 +21,40 @@ class BurialModelTests(unittest.TestCase):
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
         people = render.build_data(render.parse(self.public), public=True, bookmarks=bookmarks)["people"]
         expected = {"p7", "p48", "p96", "p97", "p98", "p99", "p181"}
-        death_dates = {"p7": "1992", "p48": "2 NOV 2013", "p97": "9 AUG 2019"}
+        death_dates = {
+            "p7": "1992", "p48": "2 NOV 2013", "p97": "9 AUG 2019",
+            "p181": "INT 1951 (возможно 1961)",
+            "p96": "INT 1991 (чтение надгробия)",
+            "p99": "INT 1981 (атрибуция памятника не подтверждена)",
+        }
         actual = {ref for ref, person in people.items() if person["burial"]["place"]}
         self.assertEqual(actual, expected)
         for ref in expected:
             self.assertEqual(people[ref]["burial"], {"date":"", "place":"деревня Лукьяново, Малоярославецкий район, Калужская область, Россия"})
-            self.assertEqual(people[ref]["death"], {"date": death_dates.get(ref, ""), "place": ""})
+            death = {"date": death_dates.get(ref, ""), "place": ""}
+            if ref == "p7":
+                death["detail"] = "2-е число; месяц не читается"
+            self.assertEqual(people[ref]["death"], death)
             self.assertTrue(people[ref]["deathRecorded"])
 
-    def test_partially_read_stones_do_not_fill_uncertain_dates(self):
+    def test_partially_read_stones_explicitly_label_uncertain_dates(self):
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
         people = render.build_data(render.parse(self.public), public=True, bookmarks=bookmarks)["people"]
         self.assertEqual(people["p181"]["name"], "Наталья Евдокимовна Барышникова")
         self.assertEqual(people["p181"]["birth"], {"date": "1873", "place": ""})
-        self.assertEqual(people["p181"]["death"]["date"], "")
-        self.assertEqual(people["p7"]["birth"]["date"], "")
+        self.assertEqual(people["p181"]["death"]["date"], "INT 1951 (возможно 1961)")
+        self.assertEqual(people["p7"]["birth"]["date"], "INT 17 FEB 1913 (чтение надгробия)")
+        self.assertEqual(people["p96"]["birth"]["date"], "INT 1929 (возможно 1923)")
+        self.assertEqual(people["p99"]["birth"]["date"], "INT 1939 (чтение надгробия)")
         self.assertEqual(people["p97"]["birth"]["date"], "5 JAN 1931")
+
+    def test_unapproved_interpretation_text_never_renders(self):
+        for changed in (
+            self.public.replace("INT 1951 (возможно 1961)", "INT 1951 (непроверенный адрес)"),
+            self.public.replace("2-е число; месяц не читается", "личные сведения"),
+        ):
+            with self.subTest(changed=changed != self.public), self.assertRaises(ValueError):
+                parse_project(changed)
 
     def test_minimized_permission_not_generalized(self):
         for burial in ("1 BURI\n2 PLAC Другое село\n", "1 BURI\n2 PLAC деревня Лукьяново, Малоярославецкий район, Калужская область, Россия\n2 DATE 2020\n",
