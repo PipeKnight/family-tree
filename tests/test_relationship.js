@@ -165,9 +165,10 @@ test("relationship view puts the role under its owner, before and after swapping
   function check(slots){
     const [badge,grid,details]=output.children[0].children;
     assert.equal(badge.className,"badge hypothesis");
-    assert.equal(details.tagName,"details");
+    assert.equal(details.tagName,"div");
+    assert.equal(details.children[0].tagName,"h4");
     assert.equal(details.children[0].textContent,"Как нашли связь");
-    assert.equal(details.open,undefined);
+    assert.equal(details.children[1].tagName,"ol");
     assert.deepEqual(grid.children.map(card=>card.children.map((node,i)=>i===1?node.textContent:node.children[0].textContent)),slots);
     assert.equal(details.children[1].children[0].children[0].href,"/tree/#"+(slots[0][0]==="Племянник"?"n":"u"));
   }
