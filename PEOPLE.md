@@ -74,7 +74,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Егор Матвеев Маслеников | Egor Matveev Maslenikov | Маслеников Егор Матвеев |
 | Егор Осипович Лупашин | Egor Osipovich Lupashin | Лупашин Егор Осипович |
 | Екатерина Максимовна | Ekaterina Maksimovna |  |
-| Елизавета | Elizaveta |  |
+| Елизавета Григорьевна Барышникова | Elizaveta Grigorevna Baryshnikova | Барышникова Елизавета Григорьевна |
 | Ефим Ефимов Маслеников | Efim Efimov Maslenikov | Маслеников Ефим Ефимов |
 | Ефим Ефимович Маслеников | Efim Efimovich Maslenikov | Маслеников Ефим Ефимович |
 | Ефим Матвеев Маслеников | Efim Matveev Maslenikov | Маслеников Ефим Матвеев |
@@ -98,6 +98,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Иван Фёдорович Меринов | Ivan Fyodorovich Merinov | Меринов Иван Фёдорович |
 | Илья Григорьевич Маслеников | Ilya Grigoryevich Maslenikov | Маслеников Илья Григорьевич |
 | Илья Савельев Маслеников | Ilya Savelev Maslenikov | Маслеников Илья Савельев |
+| Имя неизвестно Калинин | Name unknown Kalinin | Калинин Имя неизвестно |
 | Иов Матвеев Маслеников | Iov Matveev Maslenikov | Маслеников Иов Матвеев |
 | Ирина Ларионовна Масленникова | Irina Larionovna Maslennikova | Масленникова Ирина Ларионовна |
 | Ирина Михайлова Меринова | Irina Mikhailova Merinova | Меринова Ирина Михайлова |
@@ -128,6 +129,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Марина Тимофеевна Масленикова | Marina Timofeevna Maslenikova | Масленикова Марина Тимофеевна |
 | Мария Владимировна Глинских | Mariya Vladimirovna Glinskikh | Глинских Мария Владимировна |
 | Мария Владимировна Масленникова | Mariya Vladimirovna Maslennikova | Масленникова Мария Владимировна |
+| Мария Григорьевна Барышникова | Mariya Grigorevna Baryshnikova | Барышникова Мария Григорьевна |
 | Мария Григорьевна Ломанова | Mariya Grigorevna Lomanova | Ломанова Мария Григорьевна |
 | Мария Никитична | Mariya Nikitichna |  |
 | Мария Павловна Масленникова | Mariya Pavlovna Maslennikova | Масленникова Мария Павловна |
