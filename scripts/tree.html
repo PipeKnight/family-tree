@@ -837,16 +837,30 @@ function familyBoard() {
         return [[p.x+dir*25,py],[p.x+dir*(gutter+off),py]];
       }
       if(!ps.length){
-        // Siblings without named parents have no origin node. Use capped
-        // horizontal taps and a shared rail below their cards, not down-arrows.
-        for(const r of rs){
-          const rail=y+tile.rowY[r]+BELOW_CARD+
-            (tile.departures(r)+tile.siblings[r].indexOf(fid))*tile.step;
-          const ends=f.children.map(p=>position.get(p)).filter(p=>p.row===r).map(p=>{
-            const [begin,end]=sidePort(p,true);draw([begin,end]);return end;
-          });
-          if(detour){ends.push([outer,rail]);stops.push(rail);}
-          bus(ends,rail);
+        // A lateral connection is not a marriage or a parent arrow. Two
+        // neighbouring chips have an empty gap: use a shallow bracket on
+        // their inward-facing sides, distinct from a straight partner wire.
+        const lateral=f.children.map(id=>position.get(id)).sort((a,b)=>a.x-b.x);
+        const [left,right]=lateral;
+        const compact=lateral.length===2&&!detour&&right.x-left.x===GAP&&
+          !rightUnions.has(left.id)&&!leftUnions.has(right.id)&&
+          lateral.every(p=>sidePorts.get(p.id).length===1);
+        if(compact){
+          const py=left.y+HALF+9,rail=py+12,elbow=43;
+          draw([[left.x+25,py],[left.x+elbow,py],[left.x+elbow,rail],
+            [right.x-elbow,rail],[right.x-elbow,py],[right.x-25,py]]);
+        }else{
+          // With intervening cards, competing ports, multiple siblings, or
+          // different rows, keep the separately allocated rail below labels.
+          for(const r of rs){
+            const rail=y+tile.rowY[r]+BELOW_CARD+
+              (tile.departures(r)+tile.siblings[r].indexOf(fid))*tile.step;
+            const ends=lateral.filter(p=>p.row===r).map(p=>{
+              const [begin,end]=sidePort(p,true);draw([begin,end]);return end;
+            });
+            if(detour){ends.push([outer,rail]);stops.push(rail);}
+            bus(ends,rail);
+          }
         }
         if(stops.length)draw([[outer,Math.min(...stops)],[outer,Math.max(...stops)]]);
         edges.push({fid,paths,arrows,joint:null,junctions,runs,siblingsOnly:true,
@@ -979,8 +993,10 @@ function graph() {
     const status=displayStatus(e.status??families[e.fid].status);
     const g=svg("g",{"data-family":e.fid,...(e.siblingsOnly?{"data-siblings-only":"true"}:{})});
     if(e.sharedParent){
-      const assertion=(status==="confirmed"?"Общий родитель: ":"Возможный общий родитель: ")+people[e.sharedParent].name;
-      const explanation=assertion+". Второй родитель в этой записи не указан.";
+      const parent=people[e.sharedParent],certain=status==="confirmed";
+      const role=parent.sex==="F"?(certain?"Общая мать":"Возможная общая мать"):
+        parent.sex==="M"?(certain?"Общий отец":"Возможный общий отец"):(certain?"Общий родитель":"Возможный общий родитель");
+      const explanation=role+": "+parent.name+". Эта связь не означает, что второй родитель у них тоже общий.";
       const title=svg("title",{});title.textContent=explanation;g.append(title);
       for(const id of e.scopeChildren)sharedByChild.set(id,explanation);
     }
