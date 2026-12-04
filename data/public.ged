@@ -3610,11 +3610,20 @@
 1 _STATUS HYPOTHESIS
 1 FAMS @F06@
 0 @I22@ INDI
-1 NAME М***л И***ч /Л***н/
+1 NAME Михаил Иванович /Лупашин/
+2 GIVN Михаил Иванович
+2 SURN Лупашин
+2 ROMN Mikhail Ivanovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanovich
+3 SURN Lupashin
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
 1 SEX M
 1 FAMC @F04@
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE ABT 1918
+1 SOUR @S16@
 0 @I23@ INDI
 1 NAME А***а И***а /Л***а/
 1 _PUBLIC Y
@@ -3622,17 +3631,36 @@
 1 SEX F
 1 FAMC @F04@
 0 @I26@ INDI
-1 NAME А***а Ф***а /Л***а/
+1 NAME Александра Фёдоровна /Лупашина/
+2 GIVN Александра Фёдоровна
+2 SURN Лупашина
+2 ROMN Aleksandra Fyodorovna /Lupashina/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Fyodorovna
+3 SURN Lupashina
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 SEX F
 1 FAMC @F06@
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE 1921
+1 SOUR @S16@
 0 @I35@ INDI
-1 NAME Н***я И***а /Л***а/
+1 NAME Наталья Ивановна /Лупашина/
+2 GIVN Наталья Ивановна
+2 SURN Лупашина
+2 ROMN Natalya Ivanovna /Lupashina/
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Ivanovna
+3 SURN Lupashina
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
 1 SEX F
 1 FAMC @F09@
+1 _STATUS HYPOTHESIS
+1 BIRT
+2 DATE ABT 1915
+2 SOUR @S16@
 0 @I48@ INDI
 1 NAME А***а М***а /М***а/
 1 _PUBLIC Y
@@ -3660,13 +3688,26 @@
 1 _STATUS CONFIRMED
 1 FAMS @F30@
 0 @I95@ INDI
-1 NAME М***л В***ч /Ф***в/
+1 NAME Михаил Васильевич /Фальков/
+2 GIVN Михаил Васильевич
+2 SURN Фальков
+2 ROMN Mikhail Vasilyevich /Falkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Vasilyevich
+3 SURN Falkov
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 SEX M
 1 _STATUS CONFIRMED
 1 FAMS @F50@
 1 FAMC @F51@
+1 BIRT
+2 DATE 10 MAR 1949
+2 PLAC рабочий посёлок Кувандык, Кувандыкский район, Чкаловская область, РСФСР, СССР
+1 DEAT
+2 DATE 27 AUG 2016
+2 PLAC город Самара, Самарская область, Россия
+1 SOUR @S82@
 0 @I96@ INDI
 1 NAME В***в М***ч /Ф***в/
 1 _PUBLIC Y
@@ -3675,19 +3716,42 @@
 1 _STATUS CONFIRMED
 1 FAMC @F50@
 0 @I97@ INDI
-1 NAME В***й И***ч /Ф***в/
+1 NAME Василий Иванович /Фальков/
+2 GIVN Василий Иванович
+2 SURN Фальков
+2 ROMN Vasiliy Ivanovich /Falkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Ivanovich
+3 SURN Falkov
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 SEX M
 1 _STATUS CONFIRMED
 1 FAMS @F51@
+1 BIRT
+2 PLAC Кувандык
+1 DEAT
+2 DATE 1998
+1 SOUR @S82@
 0 @I98@ INDI
-1 NAME Л***я И***а /Ф***а/
+1 NAME Лидия Ивановна /Фалькова/
+2 GIVN Лидия Ивановна
+2 SURN Фалькова
+2 ROMN Lidiya Ivanovna /Falkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Lidiya Ivanovna
+3 SURN Falkova
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 SEX F
 1 _STATUS CONFIRMED
 1 FAMS @F51@
+1 BIRT
+2 DATE 12 APR 1927
+2 PLAC Кувандык, Кувандыкский сельсовет, Усерганская волость, Зилаирский кантон, Башкирская АССР, РСФСР, СССР
+1 DEAT
+2 DATE 2011
+1 SOUR @S82@
 0 @I99@ INDI
 1 NAME А***р Ф***ч /О***в/
 1 _PUBLIC Y
@@ -3779,6 +3843,9 @@
 1 TITL ГАСО: метрическая запись о рождении Екатерины Маслениковой, 1853
 1 NOTE Ф. 6, оп. 3, д. 467, л. 1288 об., женская запись № 70. https://metriki.gaso-ural.ru/show/images/494336/
 1 NOTE Знаменская церковь Верхне-Тагильского завода. Рождение 12 ноября по старому стилю. День крещения предположительно 13 ноября по старому стилю; чтение не окончательное. Родители: Максим Федотов Маслеников и его законная жена Анна Петрова. Не смешивать с тёзками на том же развороте. Возраст по ревизии 1858 года приблизительный.
+0 @S82@ SOUR
+1 TITL Семейные сведения о старших поколениях Фальковых
+1 NOTE Даты и населённые пункты по семейной родословной, не по сверенным записям ЗАГС.
 0 @I166@ INDI
 1 NAME Фёдор Константинович /Ломанов/
 2 GIVN Фёдор Константинович
