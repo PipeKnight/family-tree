@@ -3032,6 +3032,8 @@
 2 DATE ABT 1769
 2 SOUR @S67@
 1 FAMC @F33@
+1 SOUR @S69@
+1 NOTE В ревизии 1795 г. Парасковье 25 лет, в ведомости 1791 г. Прасковье 22. На л. 84 ревизии прямо назван муж Филат Бороздин.
 0 @I143@ INDI
 1 NAME Марина Матвеева /Масленикова/
 2 GIVN Марина Матвеева
@@ -3266,6 +3268,275 @@
 1 FAMC @F75@
 1 SOUR @S68@
 1 NOTE 14 лет в 1795 г.
+0 @I200@ INDI
+1 NAME Катерина Иванова
+2 GIVN Катерина Иванова
+2 ROMN Katerina Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Katerina Ivanova
+1 SEX F
+1 BIRT
+2 DATE ABT 1713
+2 SOUR @S69@
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMS @F95@
+1 DEAT Y
+2 SOUR @S69@
+1 NOTE На л. 83 об. названа женой Ильи. Иванова — отчество. В графе выбытия отмечена смерть.
+0 @I201@ INDI
+1 NAME Иван Ильин /Маслеников/
+2 GIVN Иван Ильин
+2 SURN Маслеников
+2 ROMN Ivan Ilin /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ilin
+3 SURN Maslenikov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMC @F95@
+1 FAMS @F96@
+1 DEAT Y
+2 DATE 1785
+2 SOUR @S69@
+1 NOTE У Ильи и Катерины записан сын Иван, 35 лет по прежней ревизии. Отчество передано по имени отца. Фамилия относится ко двору.
+0 @I202@ INDI
+1 NAME Татьяна Андреева
+2 GIVN Татьяна Андреева
+2 ROMN Tatyana Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Andreeva
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMS @F96@
+1 DEAT Y
+2 DATE 1787
+2 SOUR @S69@
+1 NOTE На л. 84 названа женой Ивана. Андреева — отчество. В графе прошлой ревизии 35 лет.
+0 @I203@ INDI
+1 NAME Иван Иванов /Маслеников/
+2 GIVN Иван Иванов
+2 SURN Маслеников
+2 ROMN Ivan Ivanov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanov
+3 SURN Maslenikov
+1 SEX M
+1 BIRT
+2 DATE ABT 1777
+2 SOUR @S69@
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMC @F96@
+1 NOTE В ревизии 1795 г. возраст — 18 лет. Ребёнок Ивана и Татьяны по л. 84. Отчество передано по имени отца. Фамилия относится ко двору.
+0 @I204@ INDI
+1 NAME Ефим Иванов /Маслеников/
+2 GIVN Ефим Иванов
+2 SURN Маслеников
+2 ROMN Efim Ivanov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Ivanov
+3 SURN Maslenikov
+1 SEX M
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S69@
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMC @F96@
+1 NOTE В ревизии 1795 г. возраст — 13 лет 10 недель. Ребёнок Ивана и Татьяны по л. 84. Отчество передано по имени отца. Фамилия относится ко двору.
+1 ASSO @I206@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S69@
+2 SOUR @S83@
+2 NOTE Возраст, отчество и завод совпадают. Проверить ревизию 1811 года по брату Ивану либо сыну Логину.
+0 @I205@ INDI
+1 NAME Степанида Иванова /Масленикова/
+2 GIVN Степанида Иванова
+2 SURN Масленикова
+2 ROMN Stepanida Ivanova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepanida Ivanova
+3 SURN Maslenikova
+1 SEX F
+1 BIRT
+2 DATE ABT 1779
+2 SOUR @S69@
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMC @F96@
+1 NOTE В ревизии 1795 г. возраст — 16 лет. Ребёнок Ивана и Татьяны по л. 84. Отчество передано по имени отца. Фамилия относится ко двору.
+0 @F95@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I156@
+1 WIFE @I200@
+1 MARR Y
+2 SOUR @S69@
+1 CHIL @I201@
+2 SOUR @S69@
+1 SOUR @S69@
+1 NOTE На л. 83 об. после имени Катерины Ивановой стоит «у них сын», далее Иван. Матвей на том же листе назван братом Ильи.
+0 @F96@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I201@
+1 WIFE @I202@
+1 MARR Y
+2 SOUR @S69@
+1 CHIL @I203@
+2 SOUR @S69@
+1 CHIL @I204@
+2 SOUR @S69@
+1 CHIL @I205@
+2 SOUR @S69@
+1 SOUR @S69@
+1 NOTE На л. 84 после имени Татьяны Андреевой под общей записью о детях перечислены Иван, Ефим и дочь Степанида.
+0 @I206@ INDI
+1 NAME Ефим Иванов /Маслеников/
+2 GIVN Ефим Иванов
+2 SURN Маслеников
+2 ROMN Efim Ivanov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Ivanov
+3 SURN Maslenikov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S83@
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S83@
+1 FAMS @F97@
+1 SOUR @S84@
+1 NOTE В доме Фёдора Медведева назван зятем. 30 лет в 1812 г., 45 в 1827 г.
+0 @I207@ INDI
+1 NAME Евдокея Фёдорова
+2 GIVN Евдокея Фёдорова
+2 ROMN Evdokeya Fyodorova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokeya Fyodorova
+1 NAME Евдокия Фёдорова
+2 TYPE other
+2 GIVN Евдокия Фёдорова
+2 ROMN Evdokiya Fyodorova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Fyodorova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S83@
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S83@
+1 FAMS @F97@
+1 SOUR @S84@
+1 NOTE Жена Ефима Иванова. Фёдорова — отчество. В 1812 г. записана Евдокея, в 1827 г. — Евдокия.
+0 @I208@ INDI
+1 NAME Логин Ефимов /Маслеников/
+2 GIVN Логин Ефимов
+2 SURN Маслеников
+2 ROMN Login Efimov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Login Efimov
+3 SURN Maslenikov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S85@
+1 BIRT
+2 DATE 9 OCT 1808
+2 SOUR @S85@
+1 FAMC @F97@
+1 SOUR @S83@
+1 SOUR @S84@
+1 NOTE Родился 9 и крещён 10 октября 1808 г. по старому стилю. В ведомостях назван сыном Ефима и Евдокии. По ведомости 1812 г. ему 5 лет, по ведомости 1827 г. — 20.
+0 @I209@ INDI
+1 NAME Ксенья Ефимова /Масленикова/
+2 GIVN Ксенья Ефимова
+2 SURN Масленикова
+2 ROMN Ksenya Efimova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ksenya Efimova
+3 SURN Maslenikova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S83@
+1 BIRT
+2 DATE ABT 1810
+2 SOUR @S83@
+1 FAMC @F97@
+1 NOTE Отчество передано по имени отца. Фамилия относится ко двору. Год рождения рассчитан по возрасту в ведомости.
+0 @I210@ INDI
+1 NAME Неонила Ефимова /Масленикова/
+2 GIVN Неонила Ефимова
+2 SURN Масленикова
+2 ROMN Neonila Efimova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Neonila Efimova
+3 SURN Maslenikova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S83@
+1 BIRT
+2 DATE ABT 1811
+2 SOUR @S83@
+1 FAMC @F97@
+1 NOTE Отчество передано по имени отца. Фамилия относится ко двору. Год рождения рассчитан по возрасту в ведомости.
+0 @I211@ INDI
+1 NAME Степанида Ефимова /Масленикова/
+2 GIVN Степанида Ефимова
+2 SURN Масленикова
+2 ROMN Stepanida Efimova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepanida Efimova
+3 SURN Maslenikova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S84@
+1 BIRT
+2 DATE ABT 1822
+2 SOUR @S84@
+1 FAMC @F97@
+1 NOTE Отчество передано по имени отца. Фамилия относится ко двору. Год рождения рассчитан по возрасту в ведомости.
+0 @F97@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I206@
+1 WIFE @I207@
+1 MARR Y
+2 SOUR @S83@
+2 SOUR @S84@
+1 CHIL @I208@
+2 SOUR @S83@
+2 SOUR @S84@
+1 CHIL @I209@
+2 SOUR @S83@
+1 CHIL @I210@
+2 SOUR @S83@
+1 CHIL @I211@
+2 SOUR @S84@
+1 SOUR @S83@
+1 SOUR @S84@
+1 NOTE В 1812 г. после слов «дети их» идут Логин, Ксенья и Неонила. В 1827 г. после обоих супругов названы Логин и Степанида.
+0 @S83@ SOUR
+1 TITL ГАСО. Исповедная ведомость Верхне-Тагильского завода за 1812 г., двор № 88
+1 NOTE Ф. 24, оп. 23, д. 7081а, л. 140. Двор Фёдора Петрова Медведева с женой Марфой Матвеевой. Его зять Ефим Иванов Маслеников с женой Евдокией Фёдоровой и тремя детьми. https://metriki.gaso-ural.ru/show/images/1754693/
+0 @S84@ SOUR
+1 TITL ГАСО. Исповедная ведомость Верхне-Тагильского завода за 1827 г., двор № 23
+1 NOTE Ф. 6, оп. 2, д. 455, л. 1345 об. Ефим Иванов Маслеников, его жена Евдокия Фёдорова, их дети Логин и Степанида. Следующая строка называет Марфу Матвееву тёщей. https://metriki.gaso-ural.ru/show/images/398105/
+0 @S85@ SOUR
+1 TITL ГАСО. Рождение Логина, сына Ефима Иванова Масленикова, 1808 г.
+1 NOTE Ф. 6, оп. 3, д. 289, л. 105, муж. № 23. Родился 9 октября, крещён 10 октября по старому стилю. Указан отец. Мать и совместный состав семьи установлены по исповедным ведомостям. https://metriki.gaso-ural.ru/show/images/1897541/
 0 @I156@ INDI
 1 NAME Илья Савельев /Маслеников/
 2 GIVN Илья Савельев
@@ -3282,6 +3553,9 @@
 2 SOUR @S69@
 1 FAMC @F32@
 1 SOUR @S69@
+1 FAMS @F95@
+1 DEAT Y
+2 SOUR @S69@
 1 NOTE 66 лет в предыдущей ревизии. Матвей назван его братом.
 1 SOUR @S71@
 1 OCCU Подмастерье
