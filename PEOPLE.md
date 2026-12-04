@@ -10,6 +10,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | --- | --- | --- |
 | Агафья Егорова Масленикова | Agafya Egorova Maslenikova | Масленикова Агафья Егорова |
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
+| Александр Филиппович Отставнов | Aleksandr Filippovich Otstavnov | Отставнов Александр Филиппович |
 | Александра Антоновна Лупашина | Aleksandra Antonovna Lupashina | Лупашина Александра Антоновна |
 | Александра Ивановна Масленникова | Aleksandra Ivanovna Maslennikova | Масленникова Александра Ивановна |
 | Александра Ивановна Меринова | Aleksandra Ivanovna Merinova | Меринова Александра Ивановна |
@@ -54,6 +55,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Гаврил Титов | Gavril Titov |  |
 | Галина Павловна Масленникова | Galina Pavlovna Maslennikova | Масленникова Галина Павловна |
 | Галина Петровна Ломанова | Galina Petrovna Lomanova | Ломанова Галина Петровна |
+| Геннадий Валентинович Масленников | Gennadiy Valentinovich Maslennikov | Масленников Геннадий Валентинович |
 | Глафира Семеновна Лупашина | Glafira Semenovna Lupashina | Лупашина Глафира Семеновна |
 | Глафира Семеновна Хохлова | Glafira Semenovna Khokhlova | Хохлова Глафира Семеновна |
 | Григорий Ефимов Маслеников | Grigory Efimov Maslenikov | Маслеников Григорий Ефимов |
@@ -164,6 +166,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Сава Иванов Маслеников | Sava Ivanov Maslenikov | Маслеников Сава Иванов |
 | Савелий Маслеников | Savelii Maslenikov |  |
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
+| Светлана Отставнова | Svetlana Otstavnova |  |
 | Сергей Андреевич Иванов | Sergei Andreevich Ivanov | Иванов Сергей Андреевич |
 | Сергей Ефимович Ломанов | Sergei Efimovich Lomanov | Ломанов Сергей Ефимович |
 | Сергей Ефимович Ломонов | Sergei Efimovich Lomonov | Ломонов Сергей Ефимович |
@@ -183,3 +186,4 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Фёдор Константинович Ломанов | Fyodor Konstantinovich Lomanov | Ломанов Фёдор Константинович |
 | Фёдор Немыкин | Fyodor Nemykin |  |
 | Фёдор Сергеевич Лупашин | Fyodor Sergeevich Lupashin | Лупашин Фёдор Сергеевич |
+| Юрий Филиппович Отставнов | Yuri Filippovich Otstavnov | Отставнов Юрий Филиппович |
