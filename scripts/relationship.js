@@ -255,8 +255,8 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
       // A path from a to b describes b's role in relation to a, not the reverse.
       cards.append(roleCard(a,b,FamilyRelationships.label(people,FamilyRelationships.reverse(p))),
         roleCard(b,a,FamilyRelationships.label(people,p)));
-      const explanation=el("details",null,"rel-explanation");
-      explanation.append(el("summary","Как нашли связь"),chain(a,p));
+      const explanation=el("div",null,"rel-explanation");
+      explanation.append(el("h4","Как нашли связь","rel-explanation-heading"),chain(a,p));
       if(g.paths.length>1){
         const more=el("details");more.append(el("summary","Равнозначные цепочки через других общих предков: "+(g.paths.length-1)));
         for(const extra of g.paths.slice(1))more.append(chain(a,extra));explanation.append(more);
