@@ -17,16 +17,26 @@ class BurialModelTests(unittest.TestCase):
     def setUp(self):
         self.public = (ROOT / 'data/public.ged').read_text(encoding="utf-8")
 
-    def test_all_five_and_no_unapproved_burials(self):
+    def test_confirmed_cemetery_entries_and_no_unapproved_burials(self):
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
         people = render.build_data(render.parse(self.public), public=True, bookmarks=bookmarks)["people"]
-        expected = {"p48", "p96", "p97", "p98", "p99"}
+        expected = {"p7", "p48", "p96", "p97", "p98", "p99", "p181"}
+        death_dates = {"p7": "1992", "p48": "2 NOV 2013", "p97": "9 AUG 2019"}
         actual = {ref for ref, person in people.items() if person["burial"]["place"]}
         self.assertEqual(actual, expected)
         for ref in expected:
             self.assertEqual(people[ref]["burial"], {"date":"", "place":"деревня Лукьяново, Малоярославецкий район, Калужская область, Россия"})
-            self.assertEqual(people[ref]["death"], {"date":"", "place":""})
+            self.assertEqual(people[ref]["death"], {"date": death_dates.get(ref, ""), "place": ""})
             self.assertTrue(people[ref]["deathRecorded"])
+
+    def test_partially_read_stones_do_not_fill_uncertain_dates(self):
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        people = render.build_data(render.parse(self.public), public=True, bookmarks=bookmarks)["people"]
+        self.assertEqual(people["p181"]["name"], "Наталья Евдокимовна Барышникова")
+        self.assertEqual(people["p181"]["birth"], {"date": "1873", "place": ""})
+        self.assertEqual(people["p181"]["death"]["date"], "")
+        self.assertEqual(people["p7"]["birth"]["date"], "")
+        self.assertEqual(people["p97"]["birth"]["date"], "5 JAN 1931")
 
     def test_minimized_permission_not_generalized(self):
         for burial in ("1 BURI\n2 PLAC Другое село\n", "1 BURI\n2 PLAC деревня Лукьяново, Малоярославецкий район, Калужская область, Россия\n2 DATE 2020\n",
