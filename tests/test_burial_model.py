@@ -23,9 +23,9 @@ class BurialModelTests(unittest.TestCase):
         expected = {"p7", "p48", "p96", "p97", "p98", "p99", "p181"}
         death_dates = {
             "p7": "1992", "p48": "2 NOV 2013", "p97": "9 AUG 2019",
-            "p181": "INT 1951 (возможно 1961)",
+            "p181": "1951",
             "p96": "INT 1991 (чтение надгробия)",
-            "p99": "INT 1981 (атрибуция памятника не подтверждена)",
+            "p99": "INT 1981 (чтение надгробия)",
         }
         actual = {ref for ref, person in people.items() if person["burial"]["place"]}
         self.assertEqual(actual, expected)
@@ -41,8 +41,8 @@ class BurialModelTests(unittest.TestCase):
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
         people = render.build_data(render.parse(self.public), public=True, bookmarks=bookmarks)["people"]
         self.assertEqual(people["p181"]["name"], "Наталья Евдокимовна Барышникова")
-        self.assertEqual(people["p181"]["birth"], {"date": "1873", "place": ""})
-        self.assertEqual(people["p181"]["death"]["date"], "INT 1951 (возможно 1961)")
+        self.assertEqual(people["p181"]["birth"], {"date": "INT 1873 (возможно 1879)", "place": ""})
+        self.assertEqual(people["p181"]["death"]["date"], "1951")
         self.assertEqual(people["p7"]["birth"]["date"], "INT 17 FEB 1913 (чтение надгробия)")
         self.assertEqual(people["p96"]["birth"]["date"], "INT 1929 (возможно 1923)")
         self.assertEqual(people["p99"]["birth"]["date"], "INT 1939 (чтение надгробия)")
@@ -50,7 +50,7 @@ class BurialModelTests(unittest.TestCase):
 
     def test_unapproved_interpretation_text_never_renders(self):
         for changed in (
-            self.public.replace("INT 1951 (возможно 1961)", "INT 1951 (непроверенный адрес)"),
+            self.public.replace("INT 1873 (возможно 1879)", "INT 1873 (непроверенный адрес)"),
             self.public.replace("2-е число; месяц не читается", "личные сведения"),
         ):
             with self.subTest(changed=changed != self.public), self.assertRaises(ValueError):
