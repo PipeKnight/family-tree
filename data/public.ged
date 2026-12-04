@@ -1967,6 +1967,9 @@
 1 CHIL @I68@
 1 SOUR @S43@
 1 CHIL @I145@
+1 CHIL @I300@
+2 SOUR @S43@
+3 PAGE Л. 535 об., № 8886, 8889
 1 SOUR @S68@
 0 @F38@ FAM
 1 _STATUS CONFIRMED
@@ -3071,6 +3074,13 @@
 2 ROMN Evdokiya Mikheyeva
 3 TYPE Cyrillic transliteration
 3 GIVN Evdokiya Mikheyeva
+1 NAME Евдокия Максимова
+2 TYPE aka
+2 GIVN Евдокия Максимова
+2 ROMN Evdokiya Maksimova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Maksimova
+2 SOUR @S70@
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S66@
@@ -3081,7 +3091,7 @@
 1 NOTE Отчество по чтению ведомости 1827 г. Девичья фамилия неизвестна. Не отождествлена с Евдокией Михайловой из записи 1858 г.
 1 FAMS @F73@
 1 SOUR @S70@
-1 NOTE В 1812 г. та же жена Степана Евдокия и сын Федот, тогда 6 лет. Отчество следует сверить; тождество с бабушкой в отдельной ревизии 1858 г. пока не установлено.
+1 NOTE В ведомости 1812 г. прочитано «Максимова», возраст 30 лет. В семье Степана указаны сын Федот и дочь Анисья. В ведомости 1827 г. у Евдокии при Степане и Федоте другое чтение отчества.
 0 @I138@ INDI
 1 NAME Варвара Федотова /Масленикова/
 2 GIVN Варвара Федотова
@@ -3103,12 +3113,13 @@
 1 HUSB @I136@
 1 WIFE @I137@
 1 CHIL @I129@
+1 CHIL @I350@
 1 SOUR @S66@
 1 NOTE Федот прямо назван сыном Степана и Евдокии; его отчество независимо установлено метрикой сына.
 1 MARR Y
 2 SOUR @S66@
 1 SOUR @S70@
-1 NOTE В 1812 г. те же Степан и Евдокия с Федотом, 6 лет, и дочерью, 4 года; чтение имени и отчества Евдокии по снимку требует сверки.
+1 NOTE В 1812 г. после слов «дети их» записаны Федот 6 лет и Анисья 4 лет.
 0 @S67@ SOUR
 1 TITL ГАСО: исповедная ведомость Верхне-Тагильского завода, 1791, двор № 45
 1 NOTE Ф. 6, оп. 3, д. 2, левая страница разворота напротив л. 61; УР-39. https://metriki.gaso-ural.ru/show/images/411812/
@@ -3163,6 +3174,8 @@
 2 DATE ABT 1769
 2 SOUR @S67@
 1 FAMC @F33@
+1 SOUR @S69@
+1 NOTE В ревизии 1795 г. Парасковье 25 лет, в ведомости 1791 г. Прасковье 22. На л. 84 ревизии прямо назван муж Филат Бороздин.
 0 @I143@ INDI
 1 NAME Марина Матвеева /Масленикова/
 2 GIVN Марина Матвеева
@@ -3287,7 +3300,22 @@
 2 SOUR @S68@
 1 FAMC @F38@
 1 SOUR @S68@
-1 NOTE 8 лет в предшествующей ревизии. Выдана замуж за крепостного Анику Сидорова Сапожникова в Верх-Нейвинский завод.
+1 NOTE В предыдущую ревизию ей было 8 лет. В 1795 г. записано, что она вышла замуж за Сидора Сапожникова в Верх-Нейвинский завод.
+1 NAME Минодора Фёдорова /Сапожникова/
+2 TYPE married
+2 GIVN Минодора Фёдорова
+2 SURN Сапожникова
+2 ROMN Minodora Fyodorova /Sapozhnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Minodora Fyodorova
+3 SURN Sapozhnikova
+2 SOUR @S200@
+2 SOUR @S201@
+1 SOUR @S202@
+1 NOTE На л. 37 у Сидора названа жена Минодора Фёдорова, 20 лет, из семьи крепостного крестьянина Меринова Верхнетагильского завода.
+1 FAMS @F200@
+1 SOUR @S200@
+1 SOUR @S201@
 1 NOTE Отчество и фамилия нормализованы по прямо названному отцу в этом дворе.
 0 @S68@ SOUR
 1 TITL ГАСО: ревизская сказка Верхне-Тагильского завода, 1795 г., семья Мериновых
@@ -3413,6 +3441,9 @@
 2 SOUR @S69@
 1 FAMC @F32@
 1 SOUR @S69@
+1 FAMS @F260@
+1 DEAT Y
+2 SOUR @S69@
 1 NOTE 66 лет в предыдущей ревизии. Матвей назван его братом.
 1 SOUR @S71@
 1 OCCU Подмастерье
@@ -3550,7 +3581,7 @@
 0 @S70@ SOUR
 1 TITL ГАСО: исповедная ведомость Верхне-Тагильского завода 1812 г., двор № 22
 1 NOTE Ф. 24, оп. 23, д. 7081а, л. 134. https://metriki.gaso-ural.ru/show/images/1754687/
-1 NOTE Егор Матвеев Маслеников 40, его жена Матрона Михайлова 37, их дочери Меланья 13, Агафья 9, Ксенья 4. Его брат Степан 34, жена Евдокия, их сын Федот 6 и дочь 4. Двор связывает сына Матвея из 1795 г. со Степаном, отцом 21-летнего Федота, из 1827 г.
+1 NOTE Егор Матвеев Маслеников 40, его жена Матрона Михайлова 37, их дочери Меланья 13, Агафья 9, Ксенья 4. Его брат Степан 34, жена Евдокия Максимова 30, их дети Федот 6 и Анисья 4. Двор связывает сына Матвея из 1795 г. со Степаном, отцом 21-летнего Федота, из 1827 г.
 0 @I163@ INDI
 1 NAME Иван Савин /Маслеников/
 2 GIVN Иван Савин
@@ -4022,6 +4053,1078 @@
 1 NOTE Левый тёмный камень предположительно Валентина Петровича; 1929 или 1923 и 1991 читаются неуверенно. Это возможные даты, не новые родственники.
 1 NOTE Владелец подтвердил, что Генесецкий не родственник; отдельная карточка не добавлена.
 1 NOTE https://github.com/PipeKnight/family-tree/blob/main/media/graves/lukyanovo-cemetery.ru.md
+0 @I300@ INDI
+1 NAME Ларион Иванов /Меринов/
+2 GIVN Ларион Иванов
+2 SURN Меринов
+2 ROMN Larion Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Larion Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1742
+2 SOUR @S43@
+1 FAMC @F37@
+1 SOUR @S43@
+1 NOTE В расшифровке ревизии 1747 г. Ларион, 5 лет, младший из трёх записанных сыновей Ивана Савина сына Меринова. Отчество и фамилия даны по отцу. Мать и место рождения не указаны.
+0 @I301@ INDI
+1 NAME Сидор Павлов /Сапожников/
+2 GIVN Сидор Павлов
+2 SURN Сапожников
+2 ROMN Sidor Pavlov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sidor Pavlov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1773
+2 SOUR @S200@
+2 SOUR @S201@
+1 FAMS @F200@
+1 FAMC @F204@
+1 SOUR @S68@
+1 SOUR @S200@
+1 SOUR @S201@
+1 SOUR @S202@
+1 NOTE В 1795 г. ему 23 года, в графе прежней ревизии 10.
+1 NOTE В 1812 г. записан в возрасте 39 лет, в 1824 г. — 51 года.
+0 @I302@ INDI
+1 NAME Андрей Сидоров /Сапожников/
+2 GIVN Андрей Сидоров
+2 SURN Сапожников
+2 ROMN Andrey Sidorov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Sidorov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1797
+2 SOUR @S200@
+2 SOUR @S201@
+1 FAMC @F200@
+1 FAMS @F201@
+1 SOUR @S200@
+1 SOUR @S201@
+1 NOTE В двух ведомостях среди детей Сидора и Минодоры. Возраст 15 лет в 1812 г., 26 лет в 1824 г.
+0 @I303@ INDI
+1 NAME Михаило Сидоров /Сапожников/
+2 GIVN Михаило Сидоров
+2 SURN Сапожников
+2 ROMN Mikhailo Sidorov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhailo Sidorov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1805
+2 SOUR @S200@
+2 SOUR @S201@
+1 FAMC @F200@
+1 FAMS @F202@
+1 SOUR @S200@
+1 SOUR @S201@
+1 NOTE Записан как Михаило среди детей Сидора и Минодоры. В 1812 г. ему 7 лет, в 1824 г. — 19.
+0 @I304@ INDI
+1 NAME Яков Сидоров /Сапожников/
+2 GIVN Яков Сидоров
+2 SURN Сапожников
+2 ROMN Yakov Sidorov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Sidorov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1809
+2 SOUR @S200@
+2 SOUR @S201@
+1 FAMC @F200@
+1 SOUR @S200@
+1 SOUR @S201@
+1 NOTE В 1812 г. ему 3 года, в 1824 г. — 15.
+0 @I305@ INDI
+1 NAME Мариамна Сидорова /Сапожникова/
+2 GIVN Мариамна Сидорова
+2 SURN Сапожникова
+2 ROMN Mariamna Sidorova /Sapozhnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariamna Sidorova
+3 SURN Sapozhnikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1802
+2 SOUR @S200@
+2 SOUR @S201@
+1 FAMC @F200@
+1 SOUR @S200@
+1 SOUR @S201@
+1 NOTE В 1812 г. ей 10 лет, в 1824 г. — 22.
+0 @I306@ INDI
+1 NAME Стефанида Андреева
+2 GIVN Стефанида Андреева
+2 ROMN Stefanida Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Stefanida Andreeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1799
+2 SOUR @S201@
+1 FAMS @F201@
+1 SOUR @S201@
+1 NOTE В 1824 г. жена Андрея, 25 лет. В указателе имя передано как Степанида. Девичья фамилия неизвестна.
+0 @I307@ INDI
+1 NAME Александра Андреева
+2 GIVN Александра Андреева
+2 ROMN Aleksandra Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Andreeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1803
+2 SOUR @S201@
+1 FAMS @F202@
+1 SOUR @S201@
+1 NOTE В 1824 г. жена Михаила, 21 год. Девичья фамилия неизвестна.
+0 @I308@ INDI
+1 NAME Иван Павлов /Сапожников/
+2 GIVN Иван Павлов
+2 SURN Сапожников
+2 ROMN Ivan Pavlov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Pavlov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1765
+2 SOUR @S200@
+1 FAMC @F204@
+1 FAMS @F203@
+1 FAMS @F210@
+1 SOUR @S200@
+1 SOUR @S202@
+1 NOTE В 1795 г. у Павла записан сын Иван, 14→27 лет, и его жена Марфа Карпова. В 1812 г. Иван назван братом Сидора, ему 47 лет, имя жены записано как Марья Карпова. Оценки года рождения расходятся.
+0 @I309@ INDI
+1 NAME Марья Карпова
+2 GIVN Марья Карпова
+2 ROMN Marya Karpova
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Karpova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1765
+2 SOUR @S200@
+1 FAMS @F203@
+1 SOUR @S200@
+1 ASSO @I325@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+1 NOTE У жены Ивана в 1795 г. совпадает отчество, но отличается имя и расходится возраст. Проверить брак и запись о рождении Агапа.
+1 NOTE В 1812 г. жена Ивана, 47 лет. Девичья фамилия неизвестна.
+0 @I310@ INDI
+1 NAME Агап Иванов /Сапожников/
+2 GIVN Агап Иванов
+2 SURN Сапожников
+2 ROMN Agap Ivanov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Agap Ivanov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1805
+2 SOUR @S200@
+2 SOUR @S201@
+1 FAMC @F203@
+1 SOUR @S200@
+1 SOUR @S201@
+1 NOTE Сын Ивана и Марьи, 7 лет в 1812 г. В 1824 г. записан племянником, 19 лет. В указателе дано имя Агапий.
+0 @F200@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I301@
+1 WIFE @I149@
+1 CHIL @I302@
+2 SOUR @S200@
+2 SOUR @S201@
+1 CHIL @I303@
+2 SOUR @S200@
+2 SOUR @S201@
+1 CHIL @I304@
+2 SOUR @S200@
+2 SOUR @S201@
+1 CHIL @I305@
+2 SOUR @S200@
+2 SOUR @S201@
+1 SOUR @S200@
+1 SOUR @S201@
+1 SOUR @S202@
+1 NOTE Супруги уже вместе в 1795 г.
+1 NOTE В обеих ведомостях дети записаны после имён супругов под словами «дети их».
+0 @F201@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I302@
+1 WIFE @I306@
+1 SOUR @S201@
+0 @F202@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I303@
+1 WIFE @I307@
+1 SOUR @S201@
+0 @F203@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I308@
+1 WIFE @I309@
+1 CHIL @I310@
+2 SOUR @S200@
+1 SOUR @S200@
+0 @F204@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I311@
+1 WIFE @I312@
+1 CHIL @I301@
+2 SOUR @S202@
+2 SOUR @S200@
+1 CHIL @I308@
+2 SOUR @S202@
+2 SOUR @S200@
+1 CHIL @I315@
+2 SOUR @S202@
+2 SOUR @S203@
+1 CHIL @I316@
+2 SOUR @S202@
+2 SOUR @S203@
+1 CHIL @I317@
+2 SOUR @S202@
+1 SOUR @S200@
+1 SOUR @S202@
+1 SOUR @S203@
+1 NOTE В ревизии 1795 г. после имён Павла и Евдокии под словами «у них дети» перечислены Василей, Ирина, Иван, Егор и Сидор. В 1812 г. Иван назван братом Сидора.
+0 @S200@ SOUR
+1 TITL ГАСО, исповедная ведомость Верх-Нейвинского завода 1812 г., двор № 381
+1 NOTE Ф. 24, оп. 23, д. 7081а, л. 169 об.–170. https://metriki.gaso-ural.ru/show/images/1754724/
+1 NOTE Сидор Павлов Сапожников и Минодора Фёдорова с четырьмя детьми. Продолжение на правой странице называет брата Ивана с женой Марьей Карповой и их сыном Агапом.
+1 NOTE Вспомогательный указатель А. Вершинина: https://familio.org/catalogs/irverhneyvinskiyzavod/persons/c9c058ea-9b71-45d8-aad6-9e50adee4726
+0 @S201@ SOUR
+1 TITL ГАСО, исповедная ведомость Верх-Нейвинского завода 1824 г., двор № 478
+1 NOTE Ф. 24, оп. 23, д. 7168, л. 1241. https://metriki.gaso-ural.ru/show/images/1818132/
+1 NOTE Сидор Павлов Сапожников, его жена Минодора Фёдорова, их четверо детей, жёны Андрея и Михаила, племянник Агап.
+1 NOTE Вспомогательный указатель А. Вершинина: https://familio.org/catalogs/irverhneyvinskiyzavod/persons/5b5b0c21-7968-4f27-b106-f2132fcdb8ce
+0 @I311@ INDI
+1 NAME Павел Фомин /Сапожников/
+2 GIVN Павел Фомин
+2 SURN Сапожников
+2 ROMN Pavel Fomin /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Fomin
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1742
+2 SOUR @S202@
+1 FAMC @F205@
+1 FAMS @F204@
+1 SOUR @S202@
+1 SOUR @S203@
+1 SOUR @S204@
+1 NOTE Сын Фомы, № 422 в ревизии 1747 г., 3 года. В 1763 г. молотовой ученик, 21 год. В 1795 г. возраст 40→53. Совпадают жена Евдокия (Авдотья) Петрова и двое старших детей.
+0 @I312@ INDI
+1 NAME Евдокия Петрова
+2 GIVN Евдокия Петрова
+2 ROMN Evdokiya Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Petrova
+1 NAME Авдотья Петрова
+2 GIVN Авдотья Петрова
+2 ROMN Avdotya Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Petrova
+2 SOUR @S203@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1738
+2 SOUR @S202@
+1 FAMS @F204@
+1 SOUR @S202@
+1 SOUR @S203@
+1 NOTE Авдотья в расшифровке 1763 г., 25 лет. В 1795 г. Евдокия, 44→57 лет. Девичья фамилия неизвестна.
+0 @I313@ INDI
+1 NAME Фома Федотов /Рышков/
+2 GIVN Фома Федотов
+2 SURN Рышков
+2 ROMN Foma Fedotov /Ryshkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Foma Fedotov
+3 SURN Ryshkov
+1 NAME Фома Федотов /Сапожников/
+2 GIVN Фома Федотов
+2 SURN Сапожников
+2 ROMN Foma Fedotov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Foma Fedotov
+3 SURN Sapozhnikov
+2 SOUR @S204@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1702
+2 SOUR @S203@
+1 FAMS @F205@
+1 FAMS @F206@
+1 SOUR @S204@
+1 SOUR @S203@
+1 NOTE В ревизиях записан под двумя фамилиями. В 1747 г. ему 43 года, в 1763 г. указан возраст 43→61. В 1763 г. дощатой подмастерье.
+0 @I314@ INDI
+1 NAME Офимья Михайлова
+2 GIVN Офимья Михайлова
+2 ROMN Ofimya Mikhaylova
+3 TYPE Cyrillic transliteration
+3 GIVN Ofimya Mikhaylova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1690
+2 SOUR @S203@
+1 FAMS @F206@
+1 SOUR @S203@
+1 NOTE Жена Фомы в 1763 г., 73 года, крестьянская дочь с Алапаевского завода. Материнство по отношению к Павлу не установлено.
+0 @I315@ INDI
+1 NAME Василей Павлов /Сапожников/
+2 GIVN Василей Павлов
+2 SURN Сапожников
+2 ROMN Vasiley Pavlov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiley Pavlov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1761
+2 SOUR @S202@
+1 FAMC @F204@
+1 FAMS @F207@
+1 SOUR @S202@
+1 SOUR @S203@
+1 NOTE В 1763 г. 2 года, в 1795 г. возраст 21→34.
+0 @I316@ INDI
+1 NAME Ирина Павлова /Сапожникова/
+2 GIVN Ирина Павлова
+2 SURN Сапожникова
+2 ROMN Irina Pavlova /Sapozhnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Pavlova
+3 SURN Sapozhnikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1762
+2 SOUR @S203@
+1 FAMC @F204@
+1 FAMS @F208@
+1 SOUR @S202@
+1 SOUR @S203@
+1 SOUR @S205@
+1 NOTE На л. 109 вторая жена Василия названа Ириной Павловой, дочерью крестьянина Сапожникова Верх-Нейвинского завода.
+1 NOTE В 1763 г. Орина, 1 год. В прежней ревизии ей было 20 лет. В 1795 г. указано замужество в деревне Тарасковой.
+0 @I317@ INDI
+1 NAME Егор Павлов /Сапожников/
+2 GIVN Егор Павлов
+2 SURN Сапожников
+2 ROMN Egor Pavlov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Pavlov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1770
+2 SOUR @S202@
+1 FAMC @F204@
+1 FAMS @F209@
+1 SOUR @S202@
+1 NOTE В 1795 г. возраст 12→25. Записан между братьями Иваном и Сидором.
+0 @I318@ INDI
+1 NAME Матрена Никитина
+2 GIVN Матрена Никитина
+2 ROMN Matrena Nikitina
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena Nikitina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1773
+2 SOUR @S202@
+1 FAMS @F207@
+1 SOUR @S202@
+1 NOTE Жена Василия, 22 года в ревизии 1795 г. Из семьи крепостного крестьянина Верх-Нейвинского завода. Чтение фамилии её отца требует сверки.
+0 @I319@ INDI
+1 NAME Дарья Семёнова
+2 GIVN Дарья Семёнова
+2 ROMN Darya Semyonova
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Semyonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1775
+2 SOUR @S202@
+1 FAMS @F209@
+1 SOUR @S202@
+1 NOTE Жена Егора, 20 лет. В источнике «Семионова дочь», из семьи крестьянина Верх-Нейвинского завода.
+0 @I320@ INDI
+1 NAME Василий Сидоров /Щекалев/
+2 GIVN Василий Сидоров
+2 SURN Щекалев
+2 ROMN Vasiliy Sidorov /Shchekalev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Sidorov
+3 SURN Shchekalev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1750
+2 SOUR @S205@
+1 FAMC @F211@
+1 FAMS @F208@
+1 FAMS @F212@
+1 FAMS @F213@
+1 SOUR @S202@
+1 SOUR @S205@
+1 NOTE На л. 108 сын Сидора от первой жены, возраст 32→45. Фамилия взята из записи отца в Тарасковой. На л. 36 об. в записи о замужестве Ирины написание фамилии отличается.
+0 @I321@ INDI
+1 NAME Самсон Васильев /Сапожников/
+2 GIVN Самсон Васильев
+2 SURN Сапожников
+2 ROMN Samson Vasilyev /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Samson Vasilyev
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1794
+2 SOUR @S202@
+1 FAMC @F207@
+1 SOUR @S202@
+1 NOTE На л. 36 об. в числе детей Василия и Матрены. Возраст по ревизии 1795 г. — 1.
+0 @I322@ INDI
+1 NAME Агафья Васильева /Сапожникова/
+2 GIVN Агафья Васильева
+2 SURN Сапожникова
+2 ROMN Agafya Vasilyeva /Sapozhnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Agafya Vasilyeva
+3 SURN Sapozhnikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1789
+2 SOUR @S202@
+1 FAMC @F207@
+1 SOUR @S202@
+1 NOTE На л. 36 об. в числе детей Василия и Матрены. Возраст по ревизии 1795 г. — 6.
+0 @I323@ INDI
+1 NAME Ирина Васильева /Сапожникова/
+2 GIVN Ирина Васильева
+2 SURN Сапожникова
+2 ROMN Irina Vasilyeva /Sapozhnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Vasilyeva
+3 SURN Sapozhnikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1791
+2 SOUR @S202@
+1 FAMC @F207@
+1 SOUR @S202@
+1 NOTE На л. 36 об. в числе детей Василия и Матрены. Возраст по ревизии 1795 г. — 4.
+0 @I324@ INDI
+1 NAME Акилина Васильева /Сапожникова/
+2 GIVN Акилина Васильева
+2 SURN Сапожникова
+2 ROMN Akilina Vasilyeva /Sapozhnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Akilina Vasilyeva
+3 SURN Sapozhnikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1792
+2 SOUR @S202@
+1 FAMC @F207@
+1 SOUR @S202@
+1 NOTE На л. 36 об. в числе детей Василия и Матрены. Возраст по ревизии 1795 г. — 3.
+0 @I325@ INDI
+1 NAME Марфа Карпова /Жданова/
+2 GIVN Марфа Карпова
+2 SURN Жданова
+2 ROMN Marfa Karpova /Zhdanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Karpova
+3 SURN Zhdanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1771
+2 SOUR @S202@
+1 FAMS @F210@
+1 SOUR @S202@
+1 NOTE В 1795 г. жена Ивана, 24 года, из семьи крестьянина Жданова Невьянского завода. В 1812 г. у Ивана жена Марья Карпова, 47 лет. Тождество требует отдельной проверки.
+1 ASSO @I309@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+0 @F205@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I313@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I311@
+2 SOUR @S203@
+2 SOUR @S204@
+1 SOUR @S203@
+1 SOUR @S204@
+1 NOTE В обеих ревизиях Павел прямо назван сыном Фомы. Мать Павла в них прямо не указана.
+0 @F206@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I313@
+1 WIFE @I314@
+1 SOUR @S203@
+0 @F207@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I315@
+1 WIFE @I318@
+1 CHIL @I321@
+2 SOUR @S202@
+1 CHIL @I322@
+2 SOUR @S202@
+1 CHIL @I323@
+2 SOUR @S202@
+1 CHIL @I324@
+2 SOUR @S202@
+1 SOUR @S202@
+0 @F208@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I320@
+1 WIFE @I316@
+1 SOUR @S202@
+1 SOUR @S205@
+0 @F209@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I317@
+1 WIFE @I319@
+1 SOUR @S202@
+0 @F210@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I308@
+1 WIFE @I325@
+1 SOUR @S202@
+0 @S202@ SOUR
+1 TITL ГАСО, ревизская сказка Верх-Нейвинского завода 1795 года, семья Павла Фомина Сапожникова
+1 NOTE Ф. 24, оп. 23, д. 6672, л. 36. Павел, его жена и начало перечня детей. https://metriki.gaso-ural.ru/show/images/2768751/
+1 NOTE Л. 36 об.–37. Продолжение перечня, супруги и дети. У Сидора жена Минодора Фёдорова, из семьи Меринова Верхнетагильского завода. https://metriki.gaso-ural.ru/show/images/2768752/
+0 @S203@ SOUR
+1 TITL РГАДА, ревизия Невьянского завода 1763 года, расшифровка А. Г. Ушенина
+1 NOTE Ф. 350, оп. 2, д. 587, л. 45–45 об., № 421–422 по предыдущей ревизии. Набор текста с архивной копии. https://1670.ru/census/1763/nevyansk/given/
+0 @S204@ SOUR
+1 TITL РГАДА, ревизия Невьянского завода 1747 года, расшифровка А. Г. Ушенина
+1 NOTE Ф. 350, оп. 2, д. 584, л. 21 об., № 421–422. Набор текста с подлинника. https://1670.ru/census/1747/nevyansk/
+0 @I326@ INDI
+1 NAME Сидор Михайлов /Щекалев/
+2 GIVN Сидор Михайлов
+2 SURN Щекалев
+2 ROMN Sidor Mikhaylov /Shchekalev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sidor Mikhaylov
+3 SURN Shchekalev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1731
+2 SOUR @S205@
+1 FAMS @F211@
+1 SOUR @S205@
+1 NOTE Тараскова, 51→64 года. Вторая жена Анна Степанова. Василий среди детей от первой жены. На л. 107 об. назван брат Сидора Григорей.
+0 @I327@ INDI
+1 NAME Ирина Степанова
+2 GIVN Ирина Степанова
+2 ROMN Irina Stepanova
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Stepanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1757
+2 SOUR @S205@
+1 FAMS @F212@
+1 SOUR @S205@
+1 NOTE Первая жена Василия. В предыдущей ревизии 25 лет, умерла в 1788 г.
+1 DEAT
+2 DATE 1788
+2 SOUR @S205@
+0 @I328@ INDI
+1 NAME Дарья Васильева /Щекалева/
+2 GIVN Дарья Васильева
+2 SURN Щекалева
+2 ROMN Darya Vasilyeva /Shchekaleva/
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Vasilyeva
+3 SURN Shchekaleva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1781
+2 SOUR @S205@
+1 FAMC @F213@
+1 SOUR @S205@
+1 NOTE В предыдущей ревизии 1 год, умерла в 1785 г., при жизни первой жены отца. Запись о семье Василия на л. 109 не распределяет детей между двумя жёнами.
+1 DEAT
+2 DATE 1785
+2 SOUR @S205@
+0 @I329@ INDI
+1 NAME Родион Васильев /Щекалев/
+2 GIVN Родион Васильев
+2 SURN Щекалев
+2 ROMN Rodion Vasilyev /Shchekalev/
+3 TYPE Cyrillic transliteration
+3 GIVN Rodion Vasilyev
+3 SURN Shchekalev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1795
+2 SOUR @S205@
+1 FAMC @F213@
+1 SOUR @S205@
+1 NOTE В 1795 г. один месяц. Запись о семье Василия на л. 109 не распределяет детей между двумя жёнами.
+0 @I330@ INDI
+1 NAME Ульяна Васильева /Щекалева/
+2 GIVN Ульяна Васильева
+2 SURN Щекалева
+2 ROMN Ulyana Vasilyeva /Shchekaleva/
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana Vasilyeva
+3 SURN Shchekaleva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1783
+2 SOUR @S205@
+1 FAMC @F213@
+1 SOUR @S205@
+1 NOTE В 1795 г. 12 лет. Запись о семье Василия на л. 109 не распределяет детей между двумя жёнами.
+0 @I331@ INDI
+1 NAME Евдокея Васильева /Щекалева/
+2 GIVN Евдокея Васильева
+2 SURN Щекалева
+2 ROMN Evdokeya Vasilyeva /Shchekaleva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokeya Vasilyeva
+3 SURN Shchekaleva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1786
+2 SOUR @S205@
+1 FAMC @F213@
+1 SOUR @S205@
+1 NOTE В 1795 г. 9 лет. Запись о семье Василия на л. 109 не распределяет детей между двумя жёнами.
+0 @I332@ INDI
+1 NAME Матрена Васильева /Щекалева/
+2 GIVN Матрена Васильева
+2 SURN Щекалева
+2 ROMN Matrena Vasilyeva /Shchekaleva/
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena Vasilyeva
+3 SURN Shchekaleva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1791
+2 SOUR @S205@
+1 FAMC @F213@
+1 SOUR @S205@
+1 NOTE В 1795 г. 4 года. Запись о семье Василия на л. 109 не распределяет детей между двумя жёнами.
+0 @I333@ INDI
+1 NAME Татьяна Васильева /Щекалева/
+2 GIVN Татьяна Васильева
+2 SURN Щекалева
+2 ROMN Tatyana Vasilyeva /Shchekaleva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Vasilyeva
+3 SURN Shchekaleva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1793
+2 SOUR @S205@
+1 FAMC @F213@
+1 SOUR @S205@
+1 NOTE В 1795 г. 2 года. Запись о семье Василия на л. 109 не распределяет детей между двумя жёнами.
+0 @F211@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I326@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I320@
+2 SOUR @S205@
+1 SOUR @S205@
+1 NOTE Василий указан среди детей от первой жены. Её имя в этом месте не названо.
+0 @F212@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I320@
+1 WIFE @I327@
+1 SOUR @S205@
+0 @F213@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I320@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I328@
+2 SOUR @S205@
+1 CHIL @I329@
+2 SOUR @S205@
+1 CHIL @I330@
+2 SOUR @S205@
+1 CHIL @I331@
+2 SOUR @S205@
+1 CHIL @I332@
+2 SOUR @S205@
+1 CHIL @I333@
+2 SOUR @S205@
+1 SOUR @S205@
+1 NOTE После имён обеих жён следует общий перечень детей. Смерть первой жены в 1788 г. позволяет разделить детей по времени. Для указания матери каждого ребёнка нужна именная запись.
+0 @S205@ SOUR
+1 TITL ГАСО, ревизия 1795 года, деревня Тараскова при Верх-Нейвинском заводе, дом Щекалевых
+1 NOTE Ф. 24, оп. 23, д. 6672, л. 107 об.–108. Сидор Михайлов, его брат, вторая жена и дети от первой жены, включая Василия. https://metriki.gaso-ural.ru/show/images/2768826/
+1 NOTE Л. 109. У Василия первая жена Ирина Степанова умерла в 1788 г. Вторая жена Ирина Павлова из семьи Сапожникова Верх-Нейвинского завода. Далее перечислены дети Василия. https://metriki.gaso-ural.ru/show/images/2768827/
+0 @I350@ INDI
+1 NAME Анисья Степанова /Масленикова/
+2 GIVN Анисья Степанова
+2 SURN Масленикова
+2 ROMN Anisya Stepanova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anisya Stepanova
+3 SURN Maslenikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1808
+2 SOUR @S70@
+1 FAMC @F73@
+1 SOUR @S70@
+1 NOTE В ведомости записана как Анисья, 4 лет, среди детей Степана и Евдокии. Отчество по имени отца, фамилия по семье. Год рождения рассчитан по возрасту.
+0 @I360@ INDI
+1 NAME Катерина Иванова
+2 GIVN Катерина Иванова
+2 ROMN Katerina Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Katerina Ivanova
+1 SEX F
+1 BIRT
+2 DATE ABT 1713
+2 SOUR @S69@
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMS @F260@
+1 DEAT Y
+2 SOUR @S69@
+1 NOTE На л. 83 об. названа женой Ильи. Иванова — отчество. В графе выбытия отмечена смерть.
+0 @I361@ INDI
+1 NAME Иван Ильин /Маслеников/
+2 GIVN Иван Ильин
+2 SURN Маслеников
+2 ROMN Ivan Ilin /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ilin
+3 SURN Maslenikov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMC @F260@
+1 FAMS @F261@
+1 DEAT Y
+2 DATE 1785
+2 SOUR @S69@
+1 NOTE У Ильи и Катерины записан сын Иван, 35 лет по прежней ревизии. Отчество передано по имени отца. Фамилия относится ко двору.
+0 @I362@ INDI
+1 NAME Татьяна Андреева
+2 GIVN Татьяна Андреева
+2 ROMN Tatyana Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Andreeva
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMS @F261@
+1 DEAT Y
+2 DATE 1787
+2 SOUR @S69@
+1 NOTE На л. 84 названа женой Ивана. Андреева — отчество. В графе прошлой ревизии 35 лет.
+0 @I363@ INDI
+1 NAME Иван Иванов /Маслеников/
+2 GIVN Иван Иванов
+2 SURN Маслеников
+2 ROMN Ivan Ivanov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanov
+3 SURN Maslenikov
+1 SEX M
+1 BIRT
+2 DATE ABT 1777
+2 SOUR @S69@
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMC @F261@
+1 NOTE В ревизии 1795 г. возраст — 18 лет. Ребёнок Ивана и Татьяны по л. 84. Отчество передано по имени отца. Фамилия относится ко двору.
+0 @I364@ INDI
+1 NAME Ефим Иванов /Маслеников/
+2 GIVN Ефим Иванов
+2 SURN Маслеников
+2 ROMN Efim Ivanov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Ivanov
+3 SURN Maslenikov
+1 SEX M
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S69@
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMC @F261@
+1 NOTE В ревизии 1795 г. возраст — 13 лет 10 недель. Ребёнок Ивана и Татьяны по л. 84. Отчество передано по имени отца. Фамилия относится ко двору.
+1 ASSO @I366@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S69@
+2 SOUR @S260@
+2 NOTE Возраст, отчество и завод совпадают. Проверить ревизию 1811 года по брату Ивану либо сыну Логину.
+0 @I365@ INDI
+1 NAME Степанида Иванова /Масленикова/
+2 GIVN Степанида Иванова
+2 SURN Масленикова
+2 ROMN Stepanida Ivanova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepanida Ivanova
+3 SURN Maslenikova
+1 SEX F
+1 BIRT
+2 DATE ABT 1779
+2 SOUR @S69@
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S69@
+1 FAMC @F261@
+1 NOTE В ревизии 1795 г. возраст — 16 лет. Ребёнок Ивана и Татьяны по л. 84. Отчество передано по имени отца. Фамилия относится ко двору.
+0 @F260@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I156@
+1 WIFE @I360@
+1 MARR Y
+2 SOUR @S69@
+1 CHIL @I361@
+2 SOUR @S69@
+1 SOUR @S69@
+1 NOTE На л. 83 об. после имени Катерины Ивановой стоит «у них сын», далее Иван. Матвей на том же листе назван братом Ильи.
+0 @F261@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I361@
+1 WIFE @I362@
+1 MARR Y
+2 SOUR @S69@
+1 CHIL @I363@
+2 SOUR @S69@
+1 CHIL @I364@
+2 SOUR @S69@
+1 CHIL @I365@
+2 SOUR @S69@
+1 SOUR @S69@
+1 NOTE На л. 84 после имени Татьяны Андреевой под общей записью о детях перечислены Иван, Ефим и дочь Степанида.
+0 @I366@ INDI
+1 NAME Ефим Иванов /Маслеников/
+2 GIVN Ефим Иванов
+2 SURN Маслеников
+2 ROMN Efim Ivanov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Ivanov
+3 SURN Maslenikov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S260@
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S260@
+1 FAMS @F262@
+1 SOUR @S261@
+1 NOTE В доме Фёдора Медведева назван зятем. 30 лет в 1812 г., 45 в 1827 г.
+0 @I367@ INDI
+1 NAME Евдокея Фёдорова
+2 GIVN Евдокея Фёдорова
+2 ROMN Evdokeya Fyodorova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokeya Fyodorova
+1 NAME Евдокия Фёдорова
+2 TYPE other
+2 GIVN Евдокия Фёдорова
+2 ROMN Evdokiya Fyodorova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Fyodorova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S260@
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S260@
+1 FAMS @F262@
+1 SOUR @S261@
+1 NOTE Жена Ефима Иванова. Фёдорова — отчество. В 1812 г. записана Евдокея, в 1827 г. — Евдокия.
+0 @I368@ INDI
+1 NAME Логин Ефимов /Маслеников/
+2 GIVN Логин Ефимов
+2 SURN Маслеников
+2 ROMN Login Efimov /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Login Efimov
+3 SURN Maslenikov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S262@
+1 BIRT
+2 DATE 21 OCT 1808
+2 SOUR @S262@
+1 FAMC @F262@
+1 SOUR @S260@
+1 SOUR @S261@
+1 NOTE Родился 9 и крещён 10 октября 1808 г. по старому стилю. В ведомостях назван сыном Ефима и Евдокии. По ведомости 1812 г. ему 5 лет, по ведомости 1827 г. — 20.
+0 @I369@ INDI
+1 NAME Ксенья Ефимова /Масленикова/
+2 GIVN Ксенья Ефимова
+2 SURN Масленикова
+2 ROMN Ksenya Efimova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ksenya Efimova
+3 SURN Maslenikova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S260@
+1 BIRT
+2 DATE ABT 1810
+2 SOUR @S260@
+1 FAMC @F262@
+1 NOTE Отчество передано по имени отца. Фамилия относится ко двору. Год рождения рассчитан по возрасту в ведомости.
+0 @I370@ INDI
+1 NAME Неонила Ефимова /Масленикова/
+2 GIVN Неонила Ефимова
+2 SURN Масленикова
+2 ROMN Neonila Efimova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Neonila Efimova
+3 SURN Maslenikova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S260@
+1 BIRT
+2 DATE ABT 1811
+2 SOUR @S260@
+1 FAMC @F262@
+1 NOTE Отчество передано по имени отца. Фамилия относится ко двору. Год рождения рассчитан по возрасту в ведомости.
+0 @I371@ INDI
+1 NAME Степанида Ефимова /Масленикова/
+2 GIVN Степанида Ефимова
+2 SURN Масленикова
+2 ROMN Stepanida Efimova /Maslenikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepanida Efimova
+3 SURN Maslenikova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S261@
+1 BIRT
+2 DATE ABT 1822
+2 SOUR @S261@
+1 FAMC @F262@
+1 NOTE Отчество передано по имени отца. Фамилия относится ко двору. Год рождения рассчитан по возрасту в ведомости.
+0 @F262@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I366@
+1 WIFE @I367@
+1 MARR Y
+2 SOUR @S260@
+2 SOUR @S261@
+1 CHIL @I368@
+2 SOUR @S260@
+2 SOUR @S261@
+1 CHIL @I369@
+2 SOUR @S260@
+1 CHIL @I370@
+2 SOUR @S260@
+1 CHIL @I371@
+2 SOUR @S261@
+1 SOUR @S260@
+1 SOUR @S261@
+1 NOTE В 1812 г. после слов «дети их» идут Логин, Ксенья и Неонила. В 1827 г. после обоих супругов названы Логин и Степанида.
+0 @S260@ SOUR
+1 TITL ГАСО. Исповедная ведомость Верхне-Тагильского завода за 1812 г., двор № 88
+1 NOTE Ф. 24, оп. 23, д. 7081а, л. 140. Двор Фёдора Петрова Медведева с женой Марфой Матвеевой. Его зять Ефим Иванов Маслеников с женой Евдокией Фёдоровой и тремя детьми. https://metriki.gaso-ural.ru/show/images/1754693/
+0 @S261@ SOUR
+1 TITL ГАСО. Исповедная ведомость Верхне-Тагильского завода за 1827 г., двор № 23
+1 NOTE Ф. 6, оп. 2, д. 455, л. 1345 об. Ефим Иванов Маслеников, его жена Евдокия Фёдорова, их дети Логин и Степанида. Следующая строка называет Марфу Матвееву тёщей. https://metriki.gaso-ural.ru/show/images/398105/
+0 @S262@ SOUR
+1 TITL ГАСО. Рождение Логина, сына Ефима Иванова Масленикова, 1808 г.
+1 NOTE Ф. 6, оп. 3, д. 289, л. 105, муж. № 23. Родился 9 октября, крещён 10 октября по старому стилю. Указан отец. Мать и совместный состав семьи установлены по исповедным ведомостям. https://metriki.gaso-ural.ru/show/images/1897541/
 0 @S19250612@ SOUR
 1 TITL ЦАМО, список команды для формирования рабочих колонн, 16 марта 1942 г.
 1 NOTE Фонд СПП Московского ГВК, оп. 179515, д. 33.
