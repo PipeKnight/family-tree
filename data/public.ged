@@ -1867,6 +1867,9 @@
 1 CHIL @I68@
 1 SOUR @S43@
 1 CHIL @I145@
+1 CHIL @I164@
+2 SOUR @S43@
+2 PAGE Л. 535 об., № 8886, 8889
 1 SOUR @S68@
 0 @F38@ FAM
 1 _STATUS CONFIRMED
@@ -3156,7 +3159,20 @@
 2 SOUR @S68@
 1 FAMC @F38@
 1 SOUR @S68@
-1 NOTE 8 лет в предшествующей ревизии. Выдана замуж за крепостного Анику Сидорова Сапожникова в Верх-Нейвинский завод.
+1 NOTE В предыдущую ревизию ей было 8 лет. В 1795 г. записано, что она вышла замуж за Сидора Сапожникова в Верх-Нейвинский завод.
+1 NAME Минодора Фёдорова /Сапожникова/
+2 TYPE married
+2 GIVN Минодора Фёдорова
+2 SURN Сапожникова
+2 ROMN Minodora Fyodorova /Sapozhnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Minodora Fyodorova
+3 SURN Sapozhnikova
+2 SOUR @S77@
+2 SOUR @S78@
+1 FAMS @F80@
+1 SOUR @S77@
+1 SOUR @S78@
 1 NOTE Отчество и фамилия нормализованы по прямо названному отцу в этом дворе.
 0 @S68@ SOUR
 1 TITL ГАСО: ревизская сказка Верхне-Тагильского завода, 1795 г., семья Мериновых
@@ -3478,4 +3494,256 @@
 1 TITL Сопоставление завещания 1885 г., актов 1891–1892 гг. и метрик семьи Максима Масленникова
 1 NOTE В завещании Лука Аксенов Позняков — сосед и подписант за неграмотного Максима; в земельных актах Лука Позняков снова указан соседом, но с другой стороны. Павел Киселев засвидетельствовал оба комплекса.
 1 NOTE Размеры двух завещанных частей (примерно 14 на 35 саженей суммарно) близки к участку № 196 (около 13 1/8 на 35 1/2), но не совпадают. Тождество собственника высоковероятно; тождество и переход участков не установлены.
+0 @I164@ INDI
+1 NAME Ларион Иванов /Меринов/
+2 GIVN Ларион Иванов
+2 SURN Меринов
+2 ROMN Larion Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Larion Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1742
+2 SOUR @S43@
+1 FAMC @F37@
+1 SOUR @S43@
+1 NOTE В расшифровке ревизии 1747 г. Ларион, 5 лет, младший из трёх записанных сыновей Ивана Савина сына Меринова. Отчество и фамилия даны по отцу. Мать и место рождения не указаны.
+0 @I165@ INDI
+1 NAME Сидор Павлов /Сапожников/
+2 GIVN Сидор Павлов
+2 SURN Сапожников
+2 ROMN Sidor Pavlov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sidor Pavlov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1773
+2 SOUR @S77@
+2 SOUR @S78@
+1 FAMS @F80@
+1 FAMC @F84@
+1 SOUR @S68@
+1 SOUR @S77@
+1 SOUR @S78@
+1 NOTE В 1812 г. записан в возрасте 39 лет, в 1824 г. — 51 года.
+0 @I166@ INDI
+1 NAME Андрей Сидоров /Сапожников/
+2 GIVN Андрей Сидоров
+2 SURN Сапожников
+2 ROMN Andrey Sidorov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Sidorov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1797
+2 SOUR @S77@
+2 SOUR @S78@
+1 FAMC @F80@
+1 FAMS @F81@
+1 SOUR @S77@
+1 SOUR @S78@
+1 NOTE В двух ведомостях среди детей Сидора и Минодоры. Возраст 15 лет в 1812 г., 26 лет в 1824 г.
+0 @I167@ INDI
+1 NAME Михаило Сидоров /Сапожников/
+2 GIVN Михаило Сидоров
+2 SURN Сапожников
+2 ROMN Mikhailo Sidorov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhailo Sidorov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1805
+2 SOUR @S77@
+2 SOUR @S78@
+1 FAMC @F80@
+1 FAMS @F82@
+1 SOUR @S77@
+1 SOUR @S78@
+1 NOTE Записан как Михаило среди детей Сидора и Минодоры. В 1812 г. ему 7 лет, в 1824 г. — 19.
+0 @I168@ INDI
+1 NAME Яков Сидоров /Сапожников/
+2 GIVN Яков Сидоров
+2 SURN Сапожников
+2 ROMN Yakov Sidorov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Sidorov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1809
+2 SOUR @S77@
+2 SOUR @S78@
+1 FAMC @F80@
+1 SOUR @S77@
+1 SOUR @S78@
+1 NOTE В 1812 г. ему 3 года, в 1824 г. — 15.
+0 @I169@ INDI
+1 NAME Мариамна Сидорова /Сапожникова/
+2 GIVN Мариамна Сидорова
+2 SURN Сапожникова
+2 ROMN Mariamna Sidorova /Sapozhnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariamna Sidorova
+3 SURN Sapozhnikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1802
+2 SOUR @S77@
+2 SOUR @S78@
+1 FAMC @F80@
+1 SOUR @S77@
+1 SOUR @S78@
+1 NOTE В 1812 г. ей 10 лет, в 1824 г. — 22.
+0 @I170@ INDI
+1 NAME Стефанида Андреева
+2 GIVN Стефанида Андреева
+2 ROMN Stefanida Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Stefanida Andreeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1799
+2 SOUR @S78@
+1 FAMS @F81@
+1 SOUR @S78@
+1 NOTE В 1824 г. жена Андрея, 25 лет. В указателе имя передано как Степанида. Девичья фамилия неизвестна.
+0 @I171@ INDI
+1 NAME Александра Андреева
+2 GIVN Александра Андреева
+2 ROMN Aleksandra Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Andreeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1803
+2 SOUR @S78@
+1 FAMS @F82@
+1 SOUR @S78@
+1 NOTE В 1824 г. жена Михаила, 21 год. Девичья фамилия неизвестна.
+0 @I172@ INDI
+1 NAME Иван /Сапожников/
+2 GIVN Иван
+2 SURN Сапожников
+2 ROMN Ivan /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1765
+2 SOUR @S77@
+1 FAMC @F84@
+1 FAMS @F83@
+1 SOUR @S77@
+1 NOTE Брат Сидора, 47 лет в 1812 г. В рукописи дано только имя после слов «брат его». Фамилия взята из указателя к этому двору.
+0 @I173@ INDI
+1 NAME Марья Карпова
+2 GIVN Марья Карпова
+2 ROMN Marya Karpova
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Karpova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1765
+2 SOUR @S77@
+1 FAMS @F83@
+1 SOUR @S77@
+1 NOTE В 1812 г. жена Ивана, 47 лет. Девичья фамилия неизвестна.
+0 @I174@ INDI
+1 NAME Агап Иванов /Сапожников/
+2 GIVN Агап Иванов
+2 SURN Сапожников
+2 ROMN Agap Ivanov /Sapozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Agap Ivanov
+3 SURN Sapozhnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1805
+2 SOUR @S77@
+2 SOUR @S78@
+1 FAMC @F83@
+1 SOUR @S77@
+1 SOUR @S78@
+1 NOTE Сын Ивана и Марьи, 7 лет в 1812 г. В 1824 г. записан племянником, 19 лет. В указателе дано имя Агапий.
+0 @F80@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I165@
+1 WIFE @I149@
+1 CHIL @I166@
+2 SOUR @S77@
+2 SOUR @S78@
+1 CHIL @I167@
+2 SOUR @S77@
+2 SOUR @S78@
+1 CHIL @I168@
+2 SOUR @S77@
+2 SOUR @S78@
+1 CHIL @I169@
+2 SOUR @S77@
+2 SOUR @S78@
+1 SOUR @S77@
+1 SOUR @S78@
+1 NOTE В обеих ведомостях дети записаны после имён супругов под словами «дети их».
+0 @F81@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I166@
+1 WIFE @I170@
+1 SOUR @S78@
+0 @F82@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I167@
+1 WIFE @I171@
+1 SOUR @S78@
+0 @F83@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I172@
+1 WIFE @I173@
+1 CHIL @I174@
+2 SOUR @S77@
+1 SOUR @S77@
+0 @F84@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I165@
+2 SOUR @S77@
+1 CHIL @I172@
+2 SOUR @S77@
+1 SOUR @S77@
+1 NOTE Иван назван братом Сидора; общие родители в этой записи не названы.
+0 @S77@ SOUR
+1 TITL ГАСО, исповедная ведомость Верх-Нейвинского завода 1812 г., двор № 381
+1 NOTE Ф. 24, оп. 23, д. 7081а, л. 169 об.–170. https://metriki.gaso-ural.ru/show/images/1754724/
+1 NOTE Сидор Павлов Сапожников и Минодора Фёдорова с четырьмя детьми. Продолжение на правой странице называет брата Ивана с женой Марьей Карповой и их сыном Агапом.
+1 NOTE Вспомогательный указатель А. Вершинина: https://familio.org/catalogs/irverhneyvinskiyzavod/persons/c9c058ea-9b71-45d8-aad6-9e50adee4726
+0 @S78@ SOUR
+1 TITL ГАСО, исповедная ведомость Верх-Нейвинского завода 1824 г., двор № 478
+1 NOTE Ф. 24, оп. 23, д. 7168, л. 1241. https://metriki.gaso-ural.ru/show/images/1818132/
+1 NOTE Сидор Павлов Сапожников, его жена Минодора Фёдорова, их четверо детей, жёны Андрея и Михаила, племянник Агап.
+1 NOTE Вспомогательный указатель А. Вершинина: https://familio.org/catalogs/irverhneyvinskiyzavod/persons/5b5b0c21-7968-4f27-b106-f2132fcdb8ce
 0 TRLR
