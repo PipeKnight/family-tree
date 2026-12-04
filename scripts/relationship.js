@@ -55,9 +55,16 @@ const FamilyRelationships = (() => {
       if(u===2 && d===1)return choice(g,"дядя","тётя","брат или сестра родителя");
       if(u===1 && d===2)return choice(g,"племянник","племянница","ребёнок брата или сестры");
       if(u===d && cousins[u]) return choice(g,cousins[u]+"ый брат",cousins[u]+"ая сестра",cousins[u]+"ый брат или "+cousins[u]+"ая сестра");
-      if(u>=2 && u===d-1 && cousins[u]){
-        const s=sex(people,path.at(-2).to);
-        if(s==="M" || s==="F")return choice(g,"сын","дочь","ребёнок")+" "+cousins[u]+(s==="M"?"ого брата":"ой сестры");
+      if(d>=2 && u===d+1 && cousins[d]){
+        const c=cousins[d];
+        return choice(g,c+"ый дядя",c+"ая тётя",c+"ый дядя или "+c+"ая тётя");
+      }
+      if(u>=2 && d===u+1 && cousins[u]){
+        const c=cousins[u], s=sex(people,path.at(-2).to);
+        const title=choice(g,c+"ый племянник",c+"ая племянница",c+"ый племянник или "+c+"ая племянница");
+        return s==="M" || s==="F"
+          ? title+" ("+choice(g,"сын","дочь","ребёнок")+" "+c+(s==="M"?"ого брата":"ой сестры")+")"
+          : title;
       }
       return "через общего предка: вверх на "+u+", вниз на "+d;
     }
