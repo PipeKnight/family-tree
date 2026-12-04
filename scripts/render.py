@@ -102,11 +102,11 @@ REVIEWED_OLDER_XREFS = {"@I26@", "@I95@", "@I97@", "@I98@", "@H11@", "@I105@", "
 # Keep general date, address and free-text restrictions in force.
 APPROVED_HEADSTONE_READINGS = {
     ("@H11@", "BIRT"): "INT 17 FEB 1913 (чтение надгробия)",
-    ("@I166@", "DEAT"): "INT 1951 (возможно 1961)",
+    ("@I166@", "BIRT"): "INT 1873 (возможно 1879)",
     ("@I105@", "BIRT"): "INT 1929 (возможно 1923)",
     ("@I105@", "DEAT"): "INT 1991 (чтение надгробия)",
     ("@I108@", "BIRT"): "INT 1939 (чтение надгробия)",
-    ("@I108@", "DEAT"): "INT 1981 (атрибуция памятника не подтверждена)",
+    ("@I108@", "DEAT"): "INT 1981 (чтение надгробия)",
 }
 APPROVED_DATE_DETAILS = {("@H11@", "DEAT"): "2-е число; месяц не читается"}
 GRANDPARENT_BIRTH_CUTOFF = 1950
