@@ -27,9 +27,25 @@ class BoardPinchBrowserTests(unittest.TestCase):
             page = mobile.new_page()
             cdp = mobile.new_cdp_session(page)
 
-            def touch(event, *points):
-                cdp.send("Input.dispatchTouchEvent", {"type": "touch" + event,
+            def touch(event, *points, wait=True):
+                event_type = "touch" + event
+                sequence = page.evaluate("touchProbe.sequence") if wait else None
+                cdp.send("Input.dispatchTouchEvent", {"type": event_type,
                          "touchPoints": [dict(id=i, x=x, y=y) for i, x, y in points]})
+                if wait:
+                    # Chromium can acknowledge the CDP command before dispatching
+                    # the DOM event. Observe input delivery, not the zoom result,
+                    # so a broken gesture still fails the camera assertions.
+                    page.wait_for_function(
+                        """({type, sequence, points}) => {
+                          const e = touchProbe.events[type];
+                          return e && e.sequence > sequence &&
+                            (type !== "touchmove" || points.every(([id, x, y]) =>
+                              e.points.some(([i, px, py]) => i === id && px === x && py === y)));
+                        }""",
+                        arg={"type": event_type.lower(), "sequence": sequence, "points": points},
+                        timeout=3000,
+                    )
 
             def camera():
                 return page.locator("#stage").evaluate("""s => {
@@ -44,6 +60,18 @@ class BoardPinchBrowserTests(unittest.TestCase):
                 return round(box["x"] + box["width"] / 2), round(box["y"] + box["height"] / 2)
 
             page.goto((dist / "tree/index.html").as_uri() + "#p0")
+            page.evaluate("""() => {
+              window.touchProbe = {sequence: 0, events: {}};
+              for (const type of ["touchstart", "touchmove", "touchend", "touchcancel"]) {
+                document.addEventListener(type, e => {
+                  if (!e.isTrusted) return;
+                  touchProbe.events[type] = {
+                    sequence: ++touchProbe.sequence,
+                    points: Array.from(e.touches, p => [p.identifier, p.clientX, p.clientY]),
+                  };
+                }, {capture: true, passive: true});
+              }
+            }""")
             stage = page.locator("#stage")
             stage.evaluate('s=>s.scrollIntoView({block:"center"})')
             chip = page.locator('#people [data-person="p0"] .chip')
@@ -100,12 +128,13 @@ class BoardPinchBrowserTests(unittest.TestCase):
             details.wait_for(state="visible")
             self.assertEqual(page.locator('#people [aria-current="true"]').get_attribute("data-person"), "p0")
 
-            # The top-level page still scrolls by touch outside the board.
+            # The browser can handle this gesture on the compositor. Wait for
+            # actual page scrolling rather than expecting board touch events.
             page.evaluate("window.scrollTo(0,0)")
             header = page.locator("header").bounding_box()
             sx, sy = round(header["x"] + 30), round(header["y"] + header["height"] - 10)
-            touch("Start", (6, sx, sy))
-            touch("Move", (6, sx, sy - 45))
-            touch("End")
+            touch("Start", (6, sx, sy), wait=False)
+            touch("Move", (6, sx, sy - 45), wait=False)
+            touch("End", wait=False)
             page.wait_for_function("() => window.scrollY > 0", timeout=2500)
             browser.close()
