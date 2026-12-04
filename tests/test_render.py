@@ -357,9 +357,9 @@ class RendererTests(unittest.TestCase):
     def test_masked_only_known_given_name_or_unknown_label(self):
         # Validate the accepted labels separately; the public rejection of
         # extra fields is covered by test_masks_and_nameonly_reject_extra_information.
-        for label in ("Г***й", "М***я Н***а", "Имя неизвестно"):
+        for label in ("Ф***н", "М***я Н***а", "Имя неизвестно"):
             self.assertIsNotNone(renderer.MASKED_NAME.fullmatch(label))
-        for label in ("Геннадий", "Г***й Фамилия", "Имя неизвестно /Фамилия/"):
+        for label in ("Феофан", "Ф***н Фамилия", "Имя неизвестно /Фамилия/"):
             self.assertIsNone(renderer.MASKED_NAME.fullmatch(label))
 
     def test_owner_immediate_family_stays_masked_and_out_of_name_indexes(self):
