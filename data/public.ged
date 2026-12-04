@@ -148,6 +148,16 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Sergei Efimovich
 3 SURN Lomanov
+1 NAME Сергей Ефимович /Ломонов/
+2 TYPE aka
+2 GIVN Сергей Ефимович
+2 SURN Ломонов
+2 ROMN Sergei Efimovich /Lomonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergei Efimovich
+3 SURN Lomonov
+2 SOUR @S31023640@
+3 PAGE Л. 82, запись № 14
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
@@ -162,10 +172,17 @@
 2 SOUR @S19250612@
 3 PAGE Скан 138, четвёртая строка списка
 1 EVEN
+2 TYPE Прибытие на Московский военно-пересыльный пункт по направлению комендатуры
+2 DATE 1 NOV 1942
+2 SOUR @S31023640@
+3 PAGE Л. 82, запись № 14
+1 EVEN
 2 TYPE В списке отправленных на сборный пункт
 2 DATE 2 NOV 1942
 2 SOUR @S19405366@
 3 PAGE Скан 63, строка № 9
+2 SOUR @S31023640@
+3 PAGE Л. 82, запись № 14, отметка об отправке на сборный пункт МГВК
 1 FAMC @F26@
 1 ASSO @I36@
 2 RELA Possible kinship
@@ -3496,4 +3513,8 @@
 1 TITL ЦАМО, список отправленных на сборный пункт, 2 ноября 1942 г.
 1 NOTE Фонд СПП Московского ГВК, оп. 179515, д. 159.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=19405366
+0 @S31023640@ SOUR
+1 TITL ЦАМО, журнал Московского военно-пересыльного пункта за ноябрь 1942 г.
+1 NOTE Фонд Московского ВПП, оп. 350662, д. 12, л. 82, скан 157, запись № 14.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=31023640
 0 TRLR

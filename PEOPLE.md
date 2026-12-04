@@ -161,6 +161,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
 | Сергей Андреевич Иванов | Sergei Andreevich Ivanov | Иванов Сергей Андреевич |
 | Сергей Ефимович Ломанов | Sergei Efimovich Lomanov | Ломанов Сергей Ефимович |
+| Сергей Ефимович Ломонов | Sergei Efimovich Lomonov | Ломонов Сергей Ефимович |
 | Сергей Иванович Лупашин | Sergei Ivanovich Lupashin | Лупашин Сергей Иванович |
 | Степан Матвеев Маслеников | Stepan Matveev Maslenikov | Маслеников Степан Матвеев |
 | Татьяна Лупашина | Tatyana Lupashina |  |
