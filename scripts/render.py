@@ -86,7 +86,8 @@ def historical_date(value, cutoff):
 NAME_PART = r"[^\W\d_]+(?:[ '’\-][^\W\d_]+)*"
 PLAIN_NAME = re.compile(rf"(?P<given>{NAME_PART})(?: /(?P<surname>{NAME_PART})/)?")
 LETTER = r"[^\W\d_]"
-MASKED_NAME = re.compile(rf"{LETTER}\*\*\*{LETTER}(?: {LETTER}\*\*\*{LETTER})? /{LETTER}\*\*\*{LETTER}/")
+MASK_PART = rf"{LETTER}\*\*\*{LETTER}"
+MASKED_NAME = re.compile(rf"(?:Имя неизвестно|{MASK_PART}(?: {MASK_PART})?(?: /{MASK_PART}/)?)")
 XREF = re.compile(r"@[^@\s]+@")
 GRANDPARENT_XREFS = {"@I44@", "@I45@", "@I46@", "@I47@"}
 GRANDPARENT_BIRTH_CUTOFF = 1950
@@ -113,6 +114,12 @@ OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
 # Explicit family testimony authorizes only this burial locality, not dates or other events.
 APPROVED_BURIAL_PLACES = dict.fromkeys(("@I44@", "@I105@", "@I106@", "@I107@", "@I108@"), "деревня Лукьяново, Малоярославецкий район, Калужская область, Россия")
 PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@I94@"}
+REQUIRED_MASKED_XREFS = PRIVATE_FAMILY_XREFS | {
+    "@I01@", "@I02@", "@I04@", "@I05@", "@I08@", "@I12@", "@I22@",
+    "@I23@", "@I26@", "@I35@", "@I48@", "@I56@", "@I88@", "@I92@",
+    "@I95@", "@I96@", "@I97@", "@I98@", "@I99@", "@I100@", "@I101@",
+    "@I102@", "@I103@", "@I104@", "@I164@", "@I165@",
+}
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 VETTED_DATE = re.compile(r"(?:(?:([0-9]{1,2}) )?(" + "|".join(MONTHS) + r") )?([0-9]{4})")
 LOCALITY = re.compile(rf"{LETTER}(?:{LETTER}|[ .,'’()\-–]){{0,127}}")
@@ -237,7 +244,7 @@ def public_mode(node, key):
     if node.all("RESN"):
         raise ValueError(f"{key}: restricted individual cannot be rendered publicly")
     modes = node.all("_PUBLIC_MODE")
-    if node.xref in PRIVATE_FAMILY_XREFS and (len(modes) != 1 or modes[0].value != "MASKED"):
+    if node.xref in REQUIRED_MASKED_XREFS and (len(modes) != 1 or modes[0].value != "MASKED"):
         raise ValueError(f"{key}: this family member must stay masked")
     if not modes:
         return "DATED"
