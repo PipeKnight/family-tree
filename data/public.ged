@@ -686,6 +686,10 @@
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
 1 FAMS @F16@
 1 SOUR @S18@
+1 EVEN
+2 TYPE Пропал без вести на войне
+2 SOUR @S11@
+2 SOUR @S83@
 0 @I37@ INDI
 1 NAME Василий Антонович /Лупашин/
 2 GIVN Василий Антонович
@@ -3714,17 +3718,29 @@
 2 DATE 2011
 1 SOUR @S82@
 0 @I99@ INDI
-1 NAME А***р Ф***ч /О***в/
+1 NAME Александр Филиппович /Отставнов/
+2 GIVN Александр Филиппович
+2 SURN Отставнов
+2 ROMN Aleksandr Filippovich /Otstavnov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Filippovich
+3 SURN Otstavnov
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 _STATUS CONFIRMED
 1 FAMC @F15@
 1 FAMS @F52@
 0 @I100@ INDI
-1 NAME Ю***й Ф***ч /О***в/
+1 NAME Юрий Филиппович /Отставнов/
+2 GIVN Юрий Филиппович
+2 SURN Отставнов
+2 ROMN Yuri Filippovich /Otstavnov/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuri Filippovich
+3 SURN Otstavnov
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 _STATUS CONFIRMED
 1 FAMC @F15@
@@ -3742,9 +3758,15 @@
 1 _STATUS CONFIRMED
 1 FAMC @F52@
 0 @I103@ INDI
-1 NAME С***а /О***а/
+1 NAME Светлана /Отставнова/
+2 GIVN Светлана
+2 SURN Отставнова
+2 ROMN Svetlana /Otstavnova/
+3 TYPE Cyrillic transliteration
+3 GIVN Svetlana
+3 SURN Otstavnova
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS CONFIRMED
 1 FAMS @F52@
@@ -3755,9 +3777,15 @@
 1 SEX F
 1 _STATUS UNVERIFIED
 0 @I164@ INDI
-1 NAME Г***й В***ч
+1 NAME Геннадий Валентинович /Масленников/
+2 GIVN Геннадий Валентинович
+2 SURN Масленников
+2 ROMN Gennadiy Valentinovich /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Gennadiy Valentinovich
+3 SURN Maslennikov
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 _STATUS CONFIRMED
 1 FAMC @F13@
@@ -3807,4 +3835,7 @@
 0 @S82@ SOUR
 1 TITL Семейные сведения о старших поколениях Фальковых
 1 NOTE Даты и населённые пункты по семейной родословной, не по сверенным записям ЗАГС.
+0 @S83@ SOUR
+1 TITL Семейное свидетельство о Петре Константиновиче Ломанове
+1 NOTE Семья помнит, что он пропал без вести на войне. Дата смерти не установлена; в архивной записи и её индексе разные даты исчезновения.
 0 TRLR
