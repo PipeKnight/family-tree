@@ -12,9 +12,15 @@
 .rel-option:last-child{border:0}.rel-option[aria-selected=true],.rel-option:hover{background:#e8f3ee}
 .rel-option small{display:block;color:var(--muted);margin-top:.25rem}
 .rel-result{border-top:1px solid var(--line);padding:.9rem 0}
-.rel-result h3{margin:.5rem 0 .2rem;line-height:1.2;font-size:clamp(1.3rem,3vw,2rem)}
-.rel-result h4{margin:.35rem 0;font-size:1.05rem}
 .rel-result details{margin:.55rem 0}.rel-result summary{cursor:pointer}
+.rel-role-grid{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);gap:clamp(.4rem,2vw,.8rem);margin:.65rem 0 .85rem}
+.rel-role-card{display:flex;flex-direction:column;min-width:0;padding:clamp(.75rem,2vw,1.1rem);border:1px solid var(--line);border-radius:.7rem;background:#f5f8f7;overflow-wrap:anywhere}
+.rel-role-card:nth-child(2){grid-column:3}
+.rel-role-person{margin:0;font-size:1rem;line-height:1.35}
+.rel-role-person a,.rel-role-context a{color:inherit;text-decoration:underline;text-underline-offset:.18em}
+.rel-role-label{margin:.35rem 0 .65rem;font-size:clamp(1.15rem,2.4vw,1.65rem);font-weight:750;line-height:1.22}
+.rel-role-context{margin:auto 0 0;font-size:.88rem;color:var(--muted)}
+.rel-explanation-heading{margin:.65rem 0 .25rem;font-size:1rem;color:var(--accent);font-weight:650}
 .rel-chain{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin:.55rem 0}
 .rel-chain li{display:flex;align-items:center;gap:.4rem;font-size:.86rem}
 .rel-chain a{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
@@ -25,5 +31,6 @@
  .rel-picker input{padding-inline:.4rem;font-size:.88rem}
  .rel-picker [role=listbox]{width:max(100%,min(16rem,calc(100vw - 3.5rem)))}
  .rel-picker:last-child [role=listbox]{left:auto;right:0}
- .rel-result h3{overflow-wrap:anywhere}
+ .rel-role-grid{grid-template-columns:1fr}
+ .rel-role-card:nth-child(2){grid-column:auto}
 }

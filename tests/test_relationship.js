@@ -19,7 +19,7 @@ test("ancestors, unknown sex, both directions, cousins, incomplete parentage",()
   check("a","c","бабушка","внук");check("a","b","родитель","сын");check("a","d","дядя","племянник");check("a","e","двоюродная сестра","двоюродный брат");
   check("d","g","правнучка","прадедушка");
   assert.deepEqual(names("b","d"),["брат"]);
-  assert.deepEqual(names("a","f"),["сын двоюродной сестры"]);
+  assert.deepEqual(names("a","f"),["двоюродный племянник (сын двоюродной сестры)"]);
 });
 test("six directed named in-laws, marriage recorded, reverse independent",()=>{
   const {family,marry,check}=fixture({a:"M",w:"F",bw:"M",sw:"F",hw:"M",p:"?",h:"M",bh:"M",sh:"F",v:"F",q:"?",dad:"M",son:"M",wife:"F"});
@@ -33,11 +33,11 @@ test("six directed named in-laws, marriage recorded, reverse independent",()=>{
 });
 test("public sex alone names target, never role, name, or co-parentage",()=>{
   const {family,marry,names,routes,p}=fixture({a:"M",b:"?",c:"F",d:"?",e:"M",z:"F"});
-  p.b.sex="F"; // deliberately adversarial: even if present it must not be used.
+  p.b.sex="F"; // A masked name does not override an explicitly recorded sex.
   p.b.name="hidden";family(["b","a"],["c"]);family(["d"],["b","e"]);
-  assert.deepEqual(names("a","b"),["дочь → родитель"]);assert.deepEqual(names("c","b"),["родитель"]);
+  assert.deepEqual(names("a","b"),["дочь → мать"]);assert.deepEqual(names("c","b"),["мать"]);
   marry("a","b");
-  assert(names("a","e").includes("супруг или супруга → брат"));
+  assert(names("a","e").includes("шурин (брат жены)"));
   assert.deepEqual(routes("a","z").groups,[]);
   assert.deepEqual(routes("no","a").groups,[]);
   assert.equal(names("b","b")[0],"один и тот же человек");
@@ -112,6 +112,8 @@ test("public owner and p91 have one confirmed relation and no duplicate hypothes
     {cwd,encoding:"utf8"}));
   assert.equal(model.people.p91.masked,true);
   const adj=graph(model.people,model.families);
+  assert.equal(model.people.p91.sex,"F");
+  assert.equal(label(model.people,find(adj,"p0","p91").groups.find(g=>g.confirmed).paths[0]),"четвероюродная сестра");
   for(const [x,y] of [["p0","p91"],["p91","p0"]]){
     const gs=find(adj,x,y).groups;
     assert(gs.some(g=>g.confirmed));
@@ -126,3 +128,60 @@ test("sibling paths across two distinct incomplete households are not erased",()
   const gs=routes("a","b").groups;assert.deepEqual(gs.map(g=>g.confirmed),[false]);
   assert.deepEqual(gs[0].paths[0].map(e=>e.to),["bridge","b"]);
 });
+
+test("third-generation collateral relations use recorded sex even for a masked name",()=>{
+  const {p,family,routes,check}=fixture({a:"M",b:"M",x:"?",ay:"F",a2:"F",a3:"M",b2:"F",b3:"F",g:"M"});
+  family(["x"],["a","ay"]);family(["a2"],["x"]);family(["a3"],["a2"]);
+  family(["b2"],["b"]);family(["b3"],["b2"]);family(["g"],["a3","b3"],"hypothesis");
+  check("a","b","троюродный дядя","троюродный племянник");
+  check("ay","b","троюродный дядя","троюродная племянница");
+  assert.equal(routes("a","b").groups[0].confirmed,false);
+  p.b.sex="M"; p.b.masked=true;
+  check("a","b","троюродный дядя","троюродный племянник");
+  p.b.sex="";
+  check("a","b","троюродный дядя или троюродная тётя","троюродный племянник");
+  p.b.sex="F";
+  check("a","b","троюродная тётя","троюродный племянник");
+});
+
+test("relationship view puts the role under its owner, before and after swapping",()=>{
+  const {readFileSync}=require("node:fs");
+  const {runInNewContext}=require("node:vm");
+  const {join}=require("node:path");
+  class Element {
+    constructor(tag){this.tagName=tag;this.children=[];this.value="";this.className="";this.textContent="";}
+    append(...children){this.children.push(...children);}
+    replaceChildren(...children){this.children=children;}
+    setAttribute(){}
+    removeAttribute(){}
+    addEventListener(){}
+  }
+  const context={document:{createElement:tag=>new Element(tag)}};
+  runInNewContext(readFileSync(join(__dirname,"../scripts/relationship.js"),"utf8"),context);
+  const panel=new Element("div"), events=[];
+  const people=Object.fromEntries(Object.entries({n:"Племянник",u:"Дядя",father:"Отец",ancestor:"Дедушка"}).map(([id,name])=>[id,{name,sex:"M",aliases:[],maidenNames:[],romanized:[],birth:{},death:{},status:"confirmed"}]));
+  const families=[
+    {partners:["ancestor"],children:["u","father"],status:"hypothesis"},
+    {partners:["father"],children:["n"],status:"confirmed"},
+  ];
+  const view=context.mountRelationship(panel,people,families,{personURL:id=>"/tree/#"+id,publicMeta:()=>"",onChange:(...ids)=>events.push(ids)});
+  const controls=panel.children[2], output=panel.children[3];
+  function check(slots){
+    const [badge,grid,details]=output.children[0].children;
+    assert.equal(badge.className,"badge hypothesis");
+    assert.equal(details.tagName,"div");
+    assert.equal(details.children[0].tagName,"h4");
+    assert.equal(details.children[0].textContent,"Как нашли связь");
+    assert.equal(details.children[1].tagName,"ol");
+    assert.deepEqual(grid.children.map(card=>card.children.map((node,i)=>i===1?node.textContent:node.children[0].textContent)),slots);
+    assert.equal(details.children[1].children[0].children[0].href,"/tree/#"+(slots[0][0]==="Племянник"?"n":"u"));
+  }
+  view.set("n","u");
+  check([["Племянник","племянник","Дядя"],["Дядя","дядя","Племянник"]]);
+  controls.children[1].onclick();
+  check([["Дядя","дядя","Племянник"],["Племянник","племянник","Дядя"]]);
+  assert.deepEqual(events,[["u","n"]]);
+  view.set("n","n");
+  assert.equal(output.children[0].textContent,"Выбран один и тот же человек");
+});
+

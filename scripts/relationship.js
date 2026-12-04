@@ -32,14 +32,14 @@ const FamilyRelationships = (() => {
   }
   function reverse(path){return path.slice().reverse().map(e=>({...e,from:e.to,to:e.from,kind:inverse[e.kind]}));}
   const choice=(sex,m,f,n)=>sex==="M"?m:sex==="F"?f:n;
-  const sex=(p,id)=>p[id]?.masked?"":p[id]?.sex;
+  const sex=(p,id)=>p[id]?.sex;
   const words={
     up:["отец","мать","родитель"], down:["сын","дочь","ребёнок"],
     mate:["муж","жена","супруг или супруга"], sib:["брат","сестра","брат или сестра"],
   };
   function step(people,e){return choice(sex(people,e.to),...words[e.kind]);}
   const cousins=["","","двоюродн","троюродн","четвероюродн","пятиюродн","шестиюродн"];
-  function label(people,path) {
+  function label(people,path,{chainFallback=true}={}) {
     if(!path.length)return "один и тот же человек";
     const g=sex(people,path.at(-1).to), k=path.map(e=>e.kind).join(" ");
     if(path.length===1)return step(people,path[0]);
@@ -55,9 +55,16 @@ const FamilyRelationships = (() => {
       if(u===2 && d===1)return choice(g,"дядя","тётя","брат или сестра родителя");
       if(u===1 && d===2)return choice(g,"племянник","племянница","ребёнок брата или сестры");
       if(u===d && cousins[u]) return choice(g,cousins[u]+"ый брат",cousins[u]+"ая сестра",cousins[u]+"ый брат или "+cousins[u]+"ая сестра");
-      if(u>=2 && u===d-1 && cousins[u]){
-        const s=sex(people,path.at(-2).to);
-        if(s==="M" || s==="F")return choice(g,"сын","дочь","ребёнок")+" "+cousins[u]+(s==="M"?"ого брата":"ой сестры");
+      if(d>=2 && u===d+1 && cousins[d]){
+        const c=cousins[d];
+        return choice(g,c+"ый дядя",c+"ая тётя",c+"ый дядя или "+c+"ая тётя");
+      }
+      if(u>=2 && d===u+1 && cousins[u]){
+        const c=cousins[u], s=sex(people,path.at(-2).to);
+        const title=choice(g,c+"ый племянник",c+"ая племянница",c+"ый племянник или "+c+"ая племянница");
+        return s==="M" || s==="F"
+          ? title+" ("+choice(g,"сын","дочь","ребёнок")+" "+c+(s==="M"?"ого брата":"ой сестры")+")"
+          : title;
       }
       return "через общего предка: вверх на "+u+", вниз на "+d;
     }
@@ -85,7 +92,7 @@ const FamilyRelationships = (() => {
     if(key==="sib down")return choice(g,"племянник","племянница","ребёнок брата или сестры");
     if(steps.length===1)return step(people,steps[0]);
     // Plain-language chain when there is no unambiguous single word.
-    return steps.map(e=>step(people,e)).join(" → ");
+    return chainFallback ? steps.map(e=>step(people,e)).join(" → ") : null;
   }
   function groupKey(path) {
     const pure=/^(?:up )+down(?: down)*$/.test(path.map(e=>e.kind).join(" "));
@@ -155,7 +162,24 @@ const FamilyRelationships = (() => {
     }
     return {groups:[...groups.values()],capped};
   }
-  return {graph,find,reverse,step,label};
+  // Collapse at the presentation boundary: routes are evidence, not distinct
+  // kinship titles. Never let a shorter hypothesis displace a confirmed route.
+  function displayRoutes(people,groups) {
+    const routes=new Map(), key=p=>JSON.stringify(p.map(e=>[e.from,e.kind,e.to]));
+    for(const g of groups)for(const path of g.paths){
+      const k=key(path), back=reverse(path), otherKey=key(back);
+      const roles=[back,path].map(p=>label(people,p,{chainFallback:false}));
+      const route={path,roles,uncertain:path.filter(e=>e.status!=="confirmed").length,
+        named:roles.filter(Boolean).length,stable:k<otherKey?k:otherKey};
+      const prev=routes.get(k);
+      if(!prev || route.uncertain<prev.uncertain)routes.set(k,route);
+    }
+    return [...routes.values()].sort((a,b)=>
+      Number(a.uncertain>0)-Number(b.uncertain>0) || b.named-a.named ||
+      a.uncertain-b.uncertain || a.path.length-b.path.length ||
+      (a.stable<b.stable?-1:a.stable>b.stable?1:0));
+  }
+  return {graph,find,reverse,step,label,displayRoutes};
 })();
 if(typeof module!=="undefined" && module.exports)module.exports=FamilyRelationships;
 
@@ -169,7 +193,7 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
   const pickerRow=el("div",null,"rel-pickers"), result=el("div");result.id="rel-result";result.setAttribute("aria-live","polite");
   const pair=["",""], pickers=[];
   const h=el("h2","Кто кому кем приходится?");
-  const intro=el("p","Выберите двух людей. Мы покажем связь в обе стороны и цепочку, по которой она найдена.","muted");
+  const intro=el("p","Выберите двух людей. Под каждым именем будет показано, кем этот человек приходится другому.","muted");
   panel.append(h,intro,pickerRow,result);
   function accept(i,id){pair[i]=id;pickers[i].set(id);onChange(...pair);display();}
   function makePicker(i,title) {
@@ -226,30 +250,57 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
     }
     return ol;
   }
+  function roleCard(subject, counterpart, label){
+    const card=el("div",null,"rel-role-card"), name=el("h4",null,"rel-role-person");
+    name.append(personLink(subject));
+    const context=el("p","Кому приходится: ","rel-role-context");context.append(personLink(counterpart));
+    card.append(name,el("p",label,"rel-role-label"),context);
+    return card;
+  }
   function display(){
     result.replaceChildren();swap.disabled=!pair.some(Boolean);
     const [a,b]=pair;if(!a||!b)return;
     const {groups,capped}=FamilyRelationships.find(adjacency,a,b);
     if(!groups.length){result.append(el("h3","Связь в этом древе не найдена"),el("p","Это не исключает родства: в записях может не хватать связей.","muted"));return;}
     if(a===b){result.append(el("h3","Выбран один и тот же человек"),personLink(a));return;}
-    const direction=(from,to)=>people[to].name+" → "+people[from].name;
-    const confirmed=groups.filter(g=>g.confirmed), possible=groups.filter(g=>!g.confirmed);
-    const alternatives=confirmed.length&&possible.length?el("details",null,"rel-alternatives"):null;
-    if(alternatives)alternatives.append(el("summary","Другие возможные связи ("+possible.length+")"));
-    groups.forEach((g,idx)=>{
-      const section=el("section",null,"rel-result"),p=g.paths[0];
-      section.append(el("span",g.confirmed?"Подтверждённая цепочка":"Гипотеза: цепочка включает предположительные связи","badge "+(g.confirmed?"confirmed":"hypothesis")),
-        el("p","Второй человек по отношению к первому: "+direction(a,b),"muted"),
-        el(idx===0?"h3":"h4",FamilyRelationships.label(people,p)),
-        el("p","Обратно: "+direction(b,a)+" · "+FamilyRelationships.label(people,FamilyRelationships.reverse(p))));
-      section.append(chain(a,p));
-      if(g.paths.length>1){
-        const more=el("details");more.append(el("summary","Равнозначные цепочки через других общих предков: "+(g.paths.length-1)));
-        for(const extra of g.paths.slice(1))more.append(chain(a,extra));section.append(more);
+    const [main,...others]=FamilyRelationships.displayRoutes(people,groups);
+    const badge=r=>el("span",r.uncertain?"Гипотеза: в цепочке есть неподтверждённые звенья":"Подтверждённая связь",
+      "badge "+(r.uncertain?"hypothesis":"confirmed"));
+    const section=el("section",null,"rel-result"),explanation=el("div",null,"rel-explanation");
+    section.append(badge(main));
+    if(main.named){
+      const cards=el("div",null,"rel-role-grid"),fallback="Связь через семейные ветви";
+      // Following the path from a to b describes b's role, not a's.
+      cards.append(roleCard(a,b,main.roles[0]||fallback),roleCard(b,a,main.roles[1]||fallback));
+      section.append(cards);
+    }else{
+      section.append(el("h3","Связь через семейные ветви","rel-role-label"));
+      const bridge=main.path.find((e,i)=>e.kind==="down" && main.path[i+1]?.kind==="up");
+      if(bridge){
+        const note=el("p","Ветви соединяются через общего ребёнка двух родителей: ","muted");
+        note.append(personLink(bridge.to),". Такая цепочка сама по себе не доказывает кровного родства выбранных людей.");
+        section.append(note);
+      }else{
+        section.append(el("p","Для этой цепочки нет точного названия в словаре древа.","muted"));
       }
-      (!g.confirmed&&alternatives?alternatives:result).append(section);
-    });
-    if(alternatives)result.append(alternatives);
+    }
+    explanation.append(el("h4","Как нашли связь","rel-explanation-heading"),chain(a,main.path));
+    section.append(explanation);result.append(section);
+    if(others.length){
+      const more=el("details",null,"rel-alternatives");
+      more.append(el("summary","Альтернативные цепочки ("+others.length+")"));
+      for(const [i,r] of others.entries()){
+        const alt=el("div",null,"rel-result");
+        alt.append(el("h4","Цепочка "+(i+2),"rel-explanation-heading"),badge(r));
+        if(r.roles.some((role,j)=>role && role!==main.roles[j])){
+          const cards=el("div",null,"rel-role-grid");
+          [a,b].forEach((id,j)=>cards.append(roleCard(id,j?a:b,r.roles[j]||"Связь через семейные ветви")));
+          alt.append(cards);
+        }
+        alt.append(chain(a,r.path));more.append(alt);
+      }
+      result.append(more);
+    }
     if(capped)result.append(el("p","При большом числе равнозначных путей показана только часть.","muted"));
   }
   function set(a,b){[a,b].forEach((id,i)=>{pair[i]=Object.hasOwn(people,id)?id:"";pickers[i].set(pair[i]);});display();}
