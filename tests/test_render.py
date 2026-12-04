@@ -291,6 +291,20 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
 
+    def test_published_headstone_dates_allow_only_the_public_pair(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        new = ("0 @I29@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 20 JUL 1915"
+               "\n1 DEAT\n2 DATE 27 NOV 1987")
+        fixture = self.example.replace(old, new)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "27 NOV 1987")
+        for changed in (
+            fixture.replace("@I29@", "@DEMO6@"),
+            fixture.replace("27 NOV 1987", "28 NOV 1987"),
+            fixture.replace("20 JUL 1915", "21 JUL 1915"),
+        ):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(changed)
+
     def test_public_bookmarks_preserve_existing_ids_and_validate_redirects(self):
         records = renderer.parse(self.owner_fixture())
         ids = {person.xref: "p0" if person.xref == renderer.OWNER_XREF else f"p{i + 60}"
