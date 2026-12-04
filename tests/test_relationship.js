@@ -139,3 +139,43 @@ test("third-generation collateral relations one generation apart, without inferr
   p.b.masked=false; p.b.sex="F";
   check("a","b","троюродная тётя","троюродный племянник");
 });
+
+test("relationship view puts the role under its owner, before and after swapping",()=>{
+  const {readFileSync}=require("node:fs");
+  const {runInNewContext}=require("node:vm");
+  const {join}=require("node:path");
+  class Element {
+    constructor(tag){this.tagName=tag;this.children=[];this.value="";this.className="";this.textContent="";}
+    append(...children){this.children.push(...children);}
+    replaceChildren(...children){this.children=children;}
+    setAttribute(){}
+    removeAttribute(){}
+    addEventListener(){}
+  }
+  const context={document:{createElement:tag=>new Element(tag)}};
+  runInNewContext(readFileSync(join(__dirname,"../scripts/relationship.js"),"utf8"),context);
+  const panel=new Element("div"), events=[];
+  const people=Object.fromEntries(Object.entries({n:"Племянник",u:"Дядя",father:"Отец",ancestor:"Дедушка"}).map(([id,name])=>[id,{name,sex:"M",aliases:[],maidenNames:[],romanized:[],birth:{},death:{},status:"confirmed"}]));
+  const families=[
+    {partners:["ancestor"],children:["u","father"],status:"hypothesis"},
+    {partners:["father"],children:["n"],status:"confirmed"},
+  ];
+  const view=context.mountRelationship(panel,people,families,{personURL:id=>"/tree/#"+id,publicMeta:()=>"",onChange:(...ids)=>events.push(ids)});
+  const controls=panel.children[2], output=panel.children[3];
+  function check(slots){
+    const [badge,grid,details]=output.children[0].children;
+    assert.equal(badge.className,"badge hypothesis");
+    assert.equal(details.tagName,"details");
+    assert.equal(details.children[0].textContent,"Как нашли связь");
+    assert.equal(details.open,undefined);
+    assert.deepEqual(grid.children.map(card=>card.children.map((node,i)=>i===1?node.textContent:node.children[0].textContent)),slots);
+    assert.equal(details.children[1].children[0].children[0].href,"/tree/#"+(slots[0][0]==="Племянник"?"n":"u"));
+  }
+  view.set("n","u");
+  check([["Племянник","племянник","Дядя"],["Дядя","дядя","Племянник"]]);
+  controls.children[1].onclick();
+  check([["Дядя","дядя","Племянник"],["Племянник","племянник","Дядя"]]);
+  assert.deepEqual(events,[["u","n"]]);
+  view.set("n","n");
+  assert.equal(output.children[0].textContent,"Выбран один и тот же человек");
+});
