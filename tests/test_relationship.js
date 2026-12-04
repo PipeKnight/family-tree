@@ -33,11 +33,11 @@ test("six directed named in-laws, marriage recorded, reverse independent",()=>{
 });
 test("public sex alone names target, never role, name, or co-parentage",()=>{
   const {family,marry,names,routes,p}=fixture({a:"M",b:"?",c:"F",d:"?",e:"M",z:"F"});
-  p.b.sex="F"; // deliberately adversarial: even if present it must not be used.
+  p.b.sex="F"; // A masked name does not override an explicitly recorded sex.
   p.b.name="hidden";family(["b","a"],["c"]);family(["d"],["b","e"]);
-  assert.deepEqual(names("a","b"),["дочь → родитель"]);assert.deepEqual(names("c","b"),["родитель"]);
+  assert.deepEqual(names("a","b"),["дочь → мать"]);assert.deepEqual(names("c","b"),["мать"]);
   marry("a","b");
-  assert(names("a","e").includes("супруг или супруга → брат"));
+  assert(names("a","e").includes("шурин (брат жены)"));
   assert.deepEqual(routes("a","z").groups,[]);
   assert.deepEqual(routes("no","a").groups,[]);
   assert.equal(names("b","b")[0],"один и тот же человек");
@@ -112,6 +112,8 @@ test("public owner and p91 have one confirmed relation and no duplicate hypothes
     {cwd,encoding:"utf8"}));
   assert.equal(model.people.p91.masked,true);
   const adj=graph(model.people,model.families);
+  assert.equal(model.people.p91.sex,"F");
+  assert.equal(label(model.people,find(adj,"p0","p91").groups.find(g=>g.confirmed).paths[0]),"четвероюродная сестра");
   for(const [x,y] of [["p0","p91"],["p91","p0"]]){
     const gs=find(adj,x,y).groups;
     assert(gs.some(g=>g.confirmed));
@@ -127,7 +129,7 @@ test("sibling paths across two distinct incomplete households are not erased",()
   assert.deepEqual(gs[0].paths[0].map(e=>e.to),["bridge","b"]);
 });
 
-test("third-generation collateral relations one generation apart, without inferring masked sex",()=>{
+test("third-generation collateral relations use recorded sex even for a masked name",()=>{
   const {p,family,routes,check}=fixture({a:"M",b:"M",x:"?",ay:"F",a2:"F",a3:"M",b2:"F",b3:"F",g:"M"});
   family(["x"],["a","ay"]);family(["a2"],["x"]);family(["a3"],["a2"]);
   family(["b2"],["b"]);family(["b3"],["b2"]);family(["g"],["a3","b3"],"hypothesis");
@@ -135,8 +137,10 @@ test("third-generation collateral relations one generation apart, without inferr
   check("ay","b","троюродный дядя","троюродная племянница");
   assert.equal(routes("a","b").groups[0].confirmed,false);
   p.b.sex="M"; p.b.masked=true;
+  check("a","b","троюродный дядя","троюродный племянник");
+  p.b.sex="";
   check("a","b","троюродный дядя или троюродная тётя","троюродный племянник");
-  p.b.masked=false; p.b.sex="F";
+  p.b.sex="F";
   check("a","b","троюродная тётя","троюродный племянник");
 });
 
@@ -180,3 +184,4 @@ test("relationship view puts the role under its owner, before and after swapping
   view.set("n","n");
   assert.equal(output.children[0].textContent,"Выбран один и тот же человек");
 });
+
