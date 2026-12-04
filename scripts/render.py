@@ -96,6 +96,8 @@ MASK_PART = rf"{LETTER}\*\*\*{LETTER}"
 MASKED_NAME = re.compile(rf"(?:Имя неизвестно|{MASK_PART}(?: {MASK_PART})?(?: /{MASK_PART}/)?)")
 XREF = re.compile(r"@[^@\s]+@")
 GRANDPARENT_XREFS = {"@I44@", "@I45@", "@I46@", "@I47@"}
+# Individually reviewed historical or deceased relatives in collateral branches.
+REVIEWED_OLDER_XREFS = {"@I26@", "@I95@", "@I97@", "@I98@"}
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
     "@H09@": {"DATE": "19 APR 1939", "PLAC": "город Ленинград республиканского подчинения, РСФСР, СССР"},
@@ -121,9 +123,9 @@ OWNER_BIRTH = {"DATE": "7 JUL 1999", "PLAC": "Москва"}
 APPROVED_BURIAL_PLACES = dict.fromkeys(("@I44@", "@I105@", "@I106@", "@I107@", "@I108@"), "деревня Лукьяново, Малоярославецкий район, Калужская область, Россия")
 PRIVATE_FAMILY_XREFS = {"@I49@", "@I50@", "@I51@", "@I53@", "@I54@", "@I57@", "@I94@"}
 REQUIRED_MASKED_XREFS = PRIVATE_FAMILY_XREFS | {
-    "@I01@", "@I02@", "@I04@", "@I05@", "@I08@", "@I12@", "@I22@",
-    "@I23@", "@I26@", "@I35@", "@I48@", "@I56@", "@I88@", "@I92@",
-    "@I95@", "@I96@", "@I97@", "@I98@", "@I99@", "@I100@", "@I101@",
+    "@I01@", "@I02@", "@I04@", "@I05@", "@I08@", "@I12@",
+    "@I23@", "@I48@", "@I56@", "@I88@", "@I92@",
+    "@I96@", "@I99@", "@I100@", "@I101@",
     "@I102@", "@I103@", "@I104@", "@I164@", "@I165@",
 }
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
@@ -303,7 +305,7 @@ def public_mode(node, key):
             raise ValueError(f"{key}: duplicate burial event")
 
     if mode == "GRANDPARENT":
-        if node.xref not in GRANDPARENT_XREFS and node.xref not in APPROVED_ADDITIONAL_BIRTHS:
+        if node.xref not in GRANDPARENT_XREFS | REVIEWED_OLDER_XREFS and node.xref not in APPROVED_ADDITIONAL_BIRTHS:
             raise ValueError(f"{key}: GRANDPARENT mode is not approved for this record")
         allowed |= {"BIRT", "DEAT"}
         if any(len(node.all(tag)) > 1 for tag in ("BIRT", "DEAT", "SEX", "_STATUS")):
