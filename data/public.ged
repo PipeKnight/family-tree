@@ -563,9 +563,14 @@
 3 GIVN Mariya Vladimirovna
 3 SURN Maslennikova
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS UNVERIFIED
+1 BIRT
+2 DATE 20 JUL 1915
+2 SOUR @S77@
+1 DEAT
+2 DATE 27 NOV 1987
+2 SOUR @S77@
 1 FAMC @F07@
 1 FAMS @F13@
 1 NAME Мария Владимировна /Глинских/
@@ -593,7 +598,8 @@
 2 SOUR @S77@
 2 SOUR @S15@
 3 NOTE Год около 1914 получен по возрасту в карточке 1930 г.; точная дата приведена по надписи на памятнике.
-1 DEAT Y
+1 DEAT
+2 DATE 4 MAY 1982
 2 SOUR @S77@
 1 RESI
 2 DATE 1930

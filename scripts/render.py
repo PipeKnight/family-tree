@@ -16,6 +16,12 @@ HISTORICAL_ESTIMATED_BIRTH = 1918
 # Intentionally conservative: a recent death, even when genuine, is not
 # needed for this historical-only public prototype.
 HISTORICAL_DEATH = 1975
+# Dates already visible in an explicitly approved and publicly posted headstone.
+# Match both dates for these exact IDs; this does not relax the general cutoff.
+PUBLISHED_HEADSTONE_DATES = {
+    "@I29@": ("20 JUL 1915", "27 NOV 1987"),
+    "@I30@": ("6 JUL 1913", "4 MAY 1982"),
+}
 
 
 @dataclass
@@ -410,7 +416,9 @@ def build_data(roots, public=False, bookmarks=None):
                     raise ValueError(f"{key}: ambiguous public event date")
             # A supplied nonhistorical death date is not waived by an old birth.
             if died["date"]:
-                eligible = historical_date(died["date"], HISTORICAL_DEATH)
+                eligible = historical_date(died["date"], HISTORICAL_DEATH) or (
+                    PUBLISHED_HEADSTONE_DATES.get(ref) == (born["date"], died["date"])
+                )
             else:
                 birth_date = born["date"]
                 # Conservative, fixed cutoffs for manually reviewed historical records.
