@@ -19,7 +19,7 @@ test("ancestors, unknown sex, both directions, cousins, incomplete parentage",()
   check("a","c","бабушка","внук");check("a","b","родитель","сын");check("a","d","дядя","племянник");check("a","e","двоюродная сестра","двоюродный брат");
   check("d","g","правнучка","прадедушка");
   assert.deepEqual(names("b","d"),["брат"]);
-  assert.deepEqual(names("a","f"),["сын двоюродной сестры"]);
+  assert.deepEqual(names("a","f"),["двоюродный племянник (сын двоюродной сестры)"]);
 });
 test("six directed named in-laws, marriage recorded, reverse independent",()=>{
   const {family,marry,check}=fixture({a:"M",w:"F",bw:"M",sw:"F",hw:"M",p:"?",h:"M",bh:"M",sh:"F",v:"F",q:"?",dad:"M",son:"M",wife:"F"});
@@ -125,4 +125,17 @@ test("sibling paths across two distinct incomplete households are not erased",()
   family([],["a","bridge"],"hypothesis");family([],["bridge","b"],"hypothesis");
   const gs=routes("a","b").groups;assert.deepEqual(gs.map(g=>g.confirmed),[false]);
   assert.deepEqual(gs[0].paths[0].map(e=>e.to),["bridge","b"]);
+});
+
+test("third-generation collateral relations one generation apart, without inferring masked sex",()=>{
+  const {p,family,routes,check}=fixture({a:"M",b:"M",x:"?",ay:"F",a2:"F",a3:"M",b2:"F",b3:"F",g:"M"});
+  family(["x"],["a","ay"]);family(["a2"],["x"]);family(["a3"],["a2"]);
+  family(["b2"],["b"]);family(["b3"],["b2"]);family(["g"],["a3","b3"],"hypothesis");
+  check("a","b","троюродный дядя","троюродный племянник");
+  check("ay","b","троюродный дядя","троюродная племянница");
+  assert.equal(routes("a","b").groups[0].confirmed,false);
+  p.b.sex="M"; p.b.masked=true;
+  check("a","b","троюродный дядя или троюродная тётя","троюродный племянник");
+  p.b.masked=false; p.b.sex="F";
+  check("a","b","троюродная тётя","троюродный племянник");
 });
