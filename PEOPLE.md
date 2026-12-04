@@ -38,6 +38,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Арина Ларионовна Масленникова | Arina Larionovna Maslennikova | Масленникова Арина Ларионовна |
 | Арина Хохлова | Arina Khokhlova |  |
 | Афанасья Максимовна Клюкина | Afanasya Maksimovna Klyukina | Клюкина Афанасья Максимовна |
+| Борис | Boris |  |
 | Борис Петрович Ломанов | Boris Petrovich Lomanov | Ломанов Борис Петрович |
 | Валентин Васильевич Лупашин | Valentin Vasilevich Lupashin | Лупашин Валентин Васильевич |
 | Валентин Павлович Масленников | Valentin Pavlovich Maslennikov | Масленников Валентин Павлович |
@@ -71,6 +72,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Евдокия Матвеева Масленикова | Evdokiya Matveeva Maslenikova | Масленикова Евдокия Матвеева |
 | Евдокия Минеевна Неустроева | Evdokiya Mineevna Neustroeva | Неустроева Евдокия Минеевна |
 | Евдокия Михеева | Evdokiya Mikheyeva |  |
+| Евдокия Тимофеевна | Evdokiya Timofeevna |  |
 | Егор Матвеев Маслеников | Egor Matveev Maslenikov | Маслеников Егор Матвеев |
 | Егор Осипович Лупашин | Egor Osipovich Lupashin | Лупашин Егор Осипович |
 | Екатерина Максимовна | Ekaterina Maksimovna |  |
@@ -148,7 +150,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Михаил Иванович Лупашин | Mikhail Ivanovich Lupashin | Лупашин Михаил Иванович |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
-| Наталья | Natalya |  |
+| Наталья Евдокимовна Барышникова | Natalya Evdokimovna Baryshnikova | Барышникова Наталья Евдокимовна |
 | Наталья Ивановна Лупашина | Natalya Ivanovna Lupashina | Лупашина Наталья Ивановна |
 | Нина Петровна Ломанова | Nina Petrovna Lomanova | Ломанова Нина Петровна |
 | Олимпиада Максимовна | Olimpiada Maksimovna |  |

@@ -621,7 +621,7 @@ const fs=require("node:fs"), vm=require("node:vm"), assert=require("node:assert/
 const html=fs.readFileSync(process.argv[1],"utf-8");
 const scripts=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)];
 const data=JSON.parse(scripts[0][1]), route=process.argv[2]||"/family-tree/";
-const datedId=Object.keys(data.people).find(i=>!data.people[i].masked&&data.people[i].birth.date&&data.people[i].death.date);
+const datedId=Object.keys(data.people).find(i=>!data.people[i].masked&&data.people[i].name!=="Галина Петровна Ломанова"&&data.people[i].birth.date&&data.people[i].death.date);
 const hintExample="Архивная запись <проверить>", maidenExample="Тестовая Девичья";
 assert(!/Не проверен[ао]/i.test(html));
 let legacyFamily;
@@ -749,13 +749,13 @@ for (const cw of [390,1280]){
     const livingGrandma=Object.keys(data.people).find(id=>data.people[id].name==="Валентина Ивановна Лупашина");
     assert(grandma && livingGrandma);
     assert.equal(data.people[grandma].deathRecorded,true);
-    assert.equal(data.people[grandma].death.date,"");
+    assert.equal(data.people[grandma].death.date,"2 NOV 2013");
     assert.deepEqual(byPerson(grandma).children.filter(n=>n.className==="node-date")
-      .map(n=>n.textContent),["23.12.1935 - н/д"]);
+      .map(n=>n.textContent),["23.12.1935 - 02.11.2013"]);
     assert.deepEqual(byPerson(livingGrandma).children.filter(n=>n.className==="node-date")
       .map(n=>n.textContent),["10.10.1939"]);
     byPerson(grandma).emit("click");
-    assert(get("detail-content").children.some(n=>n.textContent==="Смерть: дата неизвестна"));
+    assert(get("detail-content").children.some(n=>n.textContent==="Смерть: 2 ноября 2013"));
     byPerson(home).emit("click");
     const siblingLink=findKin(get("detail-content"),"siblings",sibling);
     assert(siblingLink);siblingLink.emit("click",{preventDefault(){}});
