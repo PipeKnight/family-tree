@@ -199,6 +199,8 @@ class RendererTests(unittest.TestCase):
         mask = "1 NAME З***я /П***а/\n1 _PUBLIC_MODE MASKED"
         name_only = "1 NAME Зоя /Примерова/\n2 ROMN Zoya /Primerova/\n3 TYPE Cyrillic transliteration\n3 GIVN Zoya\n3 SURN Primerova\n1 _PUBLIC_MODE NAMEONLY"
         self.assertTrue(self.build(self.example.replace(old, mask))["people"]["p6"]["masked"])
+        self.assertEqual(self.build(self.example.replace(old, mask))["people"]["p6"]["sex"], "")
+        self.assertEqual(self.build(self.example.replace(old, mask + "\n1 SEX F"))["people"]["p6"]["sex"], "F")
         self.assertEqual(self.build(self.example.replace(old, name_only))["people"]["p6"]["romanized"], ["Zoya Primerova"])
         for value in (
             mask.replace("З***я", "Зоя"),
@@ -207,7 +209,8 @@ class RendererTests(unittest.TestCase):
             mask.replace("П***а", "П***"),
             mask.replace("З***я", "З***яя"),
             mask.replace("П***а", "Пр***а"),
-            mask + "\n1 SEX F",
+            mask + "\n1 SEX private text",
+            mask + "\n1 SEX F\n1 SEX M",
             mask + "\n1 RESI Лукьяново",
             mask + "\n1 SOUR @S1@",
             mask + "\n1 _STATUS unrelated personal data",
@@ -379,7 +382,7 @@ class RendererTests(unittest.TestCase):
             record = records[ref]
             self.assertEqual(record.get("_PUBLIC_MODE"), "MASKED")
             self.assertFalse(record.first("NAME").children)
-            self.assertTrue({c.tag for c in record.children} <= {"NAME", "_PUBLIC", "_PUBLIC_MODE", "FAMC", "FAMS", "_STATUS"})
+            self.assertTrue({c.tag for c in record.children} <= {"NAME", "_PUBLIC", "_PUBLIC_MODE", "FAMC", "FAMS", "_STATUS", "SEX"})
             masks.append(renderer.display_name(record.get("NAME")))
             with self.subTest(ref=ref), self.assertRaisesRegex(ValueError, "must stay masked"):
                 self.build(self.example.replace("@DEMO6@",ref).replace(
@@ -437,11 +440,13 @@ class RendererTests(unittest.TestCase):
             self.assertRegex(generated,
                              r'<footer[^>]*>.*<a href="https://pipeknight\.github\.io/contacts/">Связаться со мной</a></footer>')
 
-    def test_graph_uses_recorded_sex_only_and_masks_have_no_sex(self):
+    def test_graph_uses_recorded_sex_in_masked_and_public_records(self):
         tree = self.build((ROOT / "data/public.ged").read_text())
         self.assertTrue(any(p["sex"] == "F" for p in tree["people"].values()))
         self.assertTrue(any(p["sex"] == "M" for p in tree["people"].values()))
-        self.assertTrue(all(not p["sex"] for p in tree["people"].values() if p["masked"]))
+        self.assertTrue(any(p["masked"] and p["sex"] == "F" for p in tree["people"].values()))
+        self.assertTrue(any(p["masked"] and p["sex"] == "M" for p in tree["people"].values()))
+
 
     @unittest.skipUnless(shutil.which("node"), "Node optional for JavaScript layout checks")
     def test_fixed_board_has_all_records_and_keeps_cyclic_links_distinct(self):
@@ -717,7 +722,7 @@ for (const cw of [390,1280]){
     const [sibling]=siblings;
     for (const id of [...relatives(home),sibling]){
       const p=data.people[id];
-      assert(p.masked);assert.equal(p.sex,"");assert.deepEqual(p.aliases,[]);assert.deepEqual(p.romanized,[]);
+      assert(p.masked);assert(["","F","M"].includes(p.sex));assert.deepEqual(p.aliases,[]);assert.deepEqual(p.romanized,[]);
       assert.deepEqual(p.birth,{date:"",place:""});assert.deepEqual(p.death,{date:"",place:""});
     }
     assert.deepEqual(byPerson(home).children.filter(n=>n.className==="node-date")

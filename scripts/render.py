@@ -282,6 +282,10 @@ def public_mode(node, key):
             raise ValueError(f"{key}: missing required OWNER field")
         return mode
     allowed = {"NAME", "FAMC", "FAMS", "_PUBLIC", "_PUBLIC_MODE", "_STATUS"}
+    if mode == "MASKED":
+        allowed.add("SEX")
+        if len(node.all("SEX")) > 1:
+            raise ValueError(f"{key}: duplicate MASKED sex")
     if mode in {"NAMEONLY", "GRANDPARENT"}:
         allowed |= {"SEX", "SOUR", "_IDENTITY", "_NAME_EVIDENCE"}
     if mode == "NAMEONLY":
@@ -433,7 +437,7 @@ def build_data(roots, public=False, bookmarks=None):
             "identityHint": IDENTITY_HINTS.get(node.get("_IDENTITY"), "") if mode != "MASKED" else "",
             "nameEvidence": "hypothesis" if mode != "MASKED" and node.get("_NAME_EVIDENCE") == "HYPOTHESIS" else "",
             # Never infer sex from a name, patronymic or family role.
-            "sex": node.get("SEX") if mode != "MASKED" and node.get("SEX") in {"F", "M"} else "",
+            "sex": node.get("SEX") if node.get("SEX") in {"F", "M"} else "",
             "birth": born,
             "death": died,
             "burial": buried if mode != "MASKED" else {"date": "", "place": ""},
