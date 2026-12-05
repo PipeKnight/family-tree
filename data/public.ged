@@ -5390,4 +5390,681 @@
 1 NOTE Отец владельца подтвердил, что Василий Сафронович Лупашин и Мария Никитична были родителями Валентина.
 1 NOTE Названы трое сыновей по старшинству: Валентин, Николай и Виктор. У младших отчества следуют из имени отца; их фамилии, даты и места в сообщении не указаны.
 1 NOTE Девичья фамилия Марии Никитичны не установлена. Сведения основаны на семейном свидетельстве, не на акте ЗАГС.
+0 @I374@ INDI
+1 NAME Василий Григорьев
+2 GIVN Василий Григорьев
+2 ROMN Vasiliy Grigoryev
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Grigoryev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5000@
+1 SOUR @S5001@
+1 DEAT
+2 DATE 1827
+2 SOUR @S5001@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5000@
+1 NOTE В 1816 году 58 лет; в ревизии 1834 года отмечена смерть в 1827 году.
+1 NOTE В том же дворе в 1816 году числится внучка Марфа Антонова, 9 лет; через кого идёт родство, не установлено.
+1 FAMS @F5000@
+1 FAMS @F5001@
+0 @I375@ INDI
+1 NAME Степанида
+2 GIVN Степанида
+2 ROMN Stepanida
+3 TYPE Cyrillic transliteration
+3 GIVN Stepanida
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5000@
+1 BIRT
+2 DATE ABT 1758
+2 SOUR @S5000@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5000@
+1 NOTE В 1816 году 58 лет, жена Василия Григорьева. Материнство детей Василия в записи отдельно не указано.
+1 FAMS @F5000@
+0 @I376@ INDI
+1 NAME Никон Васильев
+2 GIVN Никон Васильев
+2 ROMN Nikon Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Nikon Vasilyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5000@
+1 SOUR @S5001@
+1 SOUR @S5002@
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE ABT 1796
+2 SOUR @S5000@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5000@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5002@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE 20 лет в 1816, 38 в 1834, 54 в 1850 и 61 в 1858 году. Дворы № 10, 17, 18 и 16 соответственно.
+1 FAMC @F5001@
+1 FAMS @F5002@
+1 FAMS @F5003@
+0 @I377@ INDI
+1 NAME Дементий Васильев
+2 GIVN Дементий Васильев
+2 ROMN Dementiy Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Dementiy Vasilyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5000@
+1 SOUR @S5001@
+1 BIRT
+2 DATE ABT 1799
+2 SOUR @S5000@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5000@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 NOTE 17 лет в 1816 году, второй сын Василия Григорьева. В 1834 году отдельный двор № 18.
+1 FAMC @F5001@
+1 FAMS @F5004@
+0 @I378@ INDI
+1 NAME Лукерья Васильева
+2 GIVN Лукерья Васильева
+2 ROMN Lukerya Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Lukerya Vasilyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5000@
+1 BIRT
+2 DATE ABT 1801
+2 SOUR @S5000@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5000@
+1 NOTE 15 лет в 1816 году. В источнике «его же дочь Лукерья»; отчество следует из прямо указанного отца Василия.
+1 FAMC @F5001@
+0 @I379@ INDI
+1 NAME Прасковья Андреева
+2 GIVN Прасковья Андреева
+2 ROMN Praskovya Andreyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Andreyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5000@
+1 SOUR @S5001@
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE ABT 1794
+2 SOUR @S5000@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5000@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE Жена Никона: 22 года в 1816, 40 в 1834 и 63 в 1858 году. Отчество прямо названо в ревизии 1858 года.
+1 FAMS @F5002@
+0 @I380@ INDI
+1 NAME Иван Никонов
+2 GIVN Иван Никонов
+2 ROMN Ivan Nikonov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Nikonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5000@
+1 SOUR @S5001@
+1 SOUR @S5002@
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE ABT 1814
+2 SOUR @S5000@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5000@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE 2 года в 1816, 20 в 1834 и 42 в 1858 году. Чтение отметки об отсутствии в 1850 году уточняется.
+1 FAMC @F5003@
+1 FAMS @F5005@
+0 @I381@ INDI
+1 NAME Семён Никонов
+2 GIVN Семён Никонов
+2 ROMN Semyon Nikonov
+3 TYPE Cyrillic transliteration
+3 GIVN Semyon Nikonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5001@
+1 SOUR @S5002@
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE 1818
+2 SOUR @S5001@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5002@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE Второй сын Никона, год рождения прямо указан в ревизии 1834 года.
+1 FAMC @F5003@
+1 FAMS @F5006@
+1 FAMS @F5007@
+0 @I382@ INDI
+1 NAME Филипп Никонов
+2 GIVN Филипп Никонов
+2 ROMN Filipp Nikonov
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Nikonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5001@
+1 SOUR @S5002@
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE 1822
+2 SOUR @S5001@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5002@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE Третий сын Никона; в 1834 году прямо указан 1822 год рождения.
+1 FAMC @F5003@
+1 FAMS @F5008@
+1 FAMS @F5009@
+0 @I383@ INDI
+1 NAME Варвара Никонова
+2 GIVN Варвара Никонова
+2 ROMN Varvara Nikonova
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Nikonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5000@
+1 SOUR @S5001@
+1 BIRT
+2 DATE ABT 1813
+2 SOUR @S5000@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5000@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 NOTE Дочь Никона, 3 года в 1816 и 21 год в 1834 году. Отчество следует из прямо указанного отца.
+1 FAMC @F5003@
+0 @I384@ INDI
+1 NAME Александра Никонова
+2 GIVN Александра Никонова
+2 ROMN Aleksandra Nikonova
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Nikonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5001@
+1 BIRT
+2 DATE ABT 1816
+2 SOUR @S5001@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 NOTE Дочь Никона, 18 лет в 1834 году; отчество следует из записи о родстве.
+1 FAMC @F5003@
+0 @I385@ INDI
+1 NAME Марина Никонова
+2 GIVN Марина Никонова
+2 ROMN Marina Nikonova
+3 TYPE Cyrillic transliteration
+3 GIVN Marina Nikonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5001@
+1 BIRT
+2 DATE ABT 1820
+2 SOUR @S5001@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 NOTE Дочь Никона, 14 лет в 1834 году; отчество следует из записи о родстве.
+1 FAMC @F5003@
+0 @I386@ INDI
+1 NAME Ольга Никонова
+2 GIVN Ольга Никонова
+2 ROMN Olga Nikonova
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Nikonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5001@
+1 BIRT
+2 DATE ABT 1829
+2 SOUR @S5001@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 NOTE Дочь Никона, 5 лет в 1834 году; отчество следует из записи о родстве.
+1 FAMC @F5003@
+0 @I387@ INDI
+1 NAME Марья
+2 GIVN Марья
+2 ROMN Marya
+3 TYPE Cyrillic transliteration
+3 GIVN Marya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5000@
+1 BIRT
+2 DATE ABT 1795
+2 SOUR @S5000@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5000@
+1 NOTE 21 год в 1816 году; жена Дементия Васильева.
+1 FAMS @F5004@
+0 @I388@ INDI
+1 NAME Мавра
+2 GIVN Мавра
+2 ROMN Mavra
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5001@
+1 BIRT
+2 DATE ABT 1811
+2 SOUR @S5001@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5001@
+1 NOTE 23 года в 1834 году; жена Ивана Никонова.
+1 FAMS @F5005@
+0 @I389@ INDI
+1 NAME Ефим Филиппов
+2 GIVN Ефим Филиппов
+2 ROMN Efim Filippov
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Filippov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE 1851
+2 SOUR @S5003@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE Сын Филиппа, 6 лет в 1858 году; запись прямо указывает 1851 год рождения. Его отцовство по отношению к Сафрону Евфимовичу Лупашину не установлено.
+1 ASSO @I135@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5003@
+2 SOUR @S65@
+2 NOTE Возможно, Ефим Филиппов был отцом Сафрона: совпадают имя отца по отчеству, село и допустимый возраст (около 16–17 лет). Прямой записи нет; основной тест — метрика рождения Сафрона примерно за 1867–1869 годы.
+1 FAMC @F5009@
+0 @I390@ INDI
+1 NAME Никанор Семёнов
+2 GIVN Никанор Семёнов
+2 ROMN Nikanor Semyonov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikanor Semyonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5002@
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE 1846
+2 SOUR @S5002@
+1 DEAT
+2 DATE 1856
+2 SOUR @S5003@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5002@
+1 NOTE Сын Семёна, 4 года в 1850 году. В 1858 году отмечена смерть в 1856 году.
+1 FAMC @F5007@
+0 @I391@ INDI
+1 NAME Лукерья Егорова
+2 GIVN Лукерья Егорова
+2 ROMN Lukerya Yegorova
+3 TYPE Cyrillic transliteration
+3 GIVN Lukerya Yegorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE ABT 1816
+2 SOUR @S5003@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE 42 года в 1858 году; жена Семёна Никонова.
+1 FAMS @F5006@
+0 @I392@ INDI
+1 NAME Хавронья Данилова
+2 GIVN Хавронья Данилова
+2 ROMN Khavronya Danilova
+3 TYPE Cyrillic transliteration
+3 GIVN Khavronya Danilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE ABT 1826
+2 SOUR @S5003@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE 32 года в 1858 году; жена Филиппа Никонова. Материнство его детей напрямую не названо.
+1 FAMS @F5008@
+0 @I393@ INDI
+1 NAME Анна Филиппова
+2 GIVN Анна Филиппова
+2 ROMN Anna Filippova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Filippova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE ABT 1843
+2 SOUR @S5003@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE Дочь Филиппа, 15 лет в 1858 году; отчество следует из записи о родстве.
+1 FAMC @F5009@
+0 @I394@ INDI
+1 NAME Александра Филиппова
+2 GIVN Александра Филиппова
+2 ROMN Aleksandra Filippova
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Filippova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE ABT 1848
+2 SOUR @S5003@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE Дочь Филиппа, 10 лет в 1858 году; отчество следует из записи о родстве.
+1 FAMC @F5009@
+0 @I395@ INDI
+1 NAME Прасковья Семёнова
+2 GIVN Прасковья Семёнова
+2 ROMN Praskovya Semyonova
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Semyonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5003@
+1 SOUR @S5004@
+1 BIRT
+2 DATE ABT 1844
+2 SOUR @S5003@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 NOTE Дочь Семёна, 14 лет в 1858 году; отчество следует из записи о родстве.
+1 FAMC @F5007@
+0 @F5000@ FAM
+1 HUSB @I374@
+1 WIFE @I375@
+1 MARR Y
+2 SOUR @S5000@
+1 _STATUS CONFIRMED
+1 SOUR @S5000@
+0 @F5001@ FAM
+1 HUSB @I374@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I376@
+2 SOUR @S5000@
+2 SOUR @S5001@
+1 CHIL @I377@
+2 SOUR @S5000@
+2 SOUR @S5001@
+1 CHIL @I378@
+2 SOUR @S5000@
+1 _STATUS CONFIRMED
+1 SOUR @S5000@
+1 SOUR @S5001@
+0 @F5002@ FAM
+1 HUSB @I376@
+1 WIFE @I379@
+1 MARR Y
+2 SOUR @S5000@
+2 SOUR @S5001@
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 _STATUS CONFIRMED
+1 SOUR @S5000@
+1 SOUR @S5001@
+1 SOUR @S5003@
+1 SOUR @S5004@
+0 @F5003@ FAM
+1 HUSB @I376@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I380@
+2 SOUR @S5000@
+2 SOUR @S5001@
+2 SOUR @S5002@
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 CHIL @I381@
+2 SOUR @S5001@
+2 SOUR @S5002@
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 CHIL @I382@
+2 SOUR @S5001@
+2 SOUR @S5002@
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 CHIL @I383@
+2 SOUR @S5000@
+2 SOUR @S5001@
+1 CHIL @I384@
+2 SOUR @S5001@
+1 CHIL @I385@
+2 SOUR @S5001@
+1 CHIL @I386@
+2 SOUR @S5001@
+1 _STATUS CONFIRMED
+1 SOUR @S5000@
+1 SOUR @S5001@
+1 SOUR @S5002@
+1 SOUR @S5003@
+1 SOUR @S5004@
+0 @F5004@ FAM
+1 HUSB @I377@
+1 WIFE @I387@
+1 MARR Y
+2 SOUR @S5000@
+1 _STATUS CONFIRMED
+1 SOUR @S5000@
+0 @F5005@ FAM
+1 HUSB @I380@
+1 WIFE @I388@
+1 MARR Y
+2 SOUR @S5001@
+1 _STATUS CONFIRMED
+1 SOUR @S5001@
+0 @F5006@ FAM
+1 HUSB @I381@
+1 WIFE @I391@
+1 MARR Y
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 _STATUS CONFIRMED
+1 SOUR @S5003@
+1 SOUR @S5004@
+0 @F5007@ FAM
+1 HUSB @I381@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I390@
+2 SOUR @S5002@
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 CHIL @I395@
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 _STATUS CONFIRMED
+1 SOUR @S5002@
+1 SOUR @S5003@
+1 SOUR @S5004@
+0 @F5008@ FAM
+1 HUSB @I382@
+1 WIFE @I392@
+1 MARR Y
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 _STATUS CONFIRMED
+1 SOUR @S5003@
+1 SOUR @S5004@
+0 @F5009@ FAM
+1 HUSB @I382@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I389@
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 CHIL @I393@
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 CHIL @I394@
+2 SOUR @S5003@
+2 SOUR @S5004@
+1 _STATUS CONFIRMED
+1 SOUR @S5003@
+1 SOUR @S5004@
+0 @S5000@ SOUR
+1 TITL Ревизия удельных крестьян Базарной Кеньши, 1816
+1 NOTE ГАПО, ф. 60, оп. 4, д. 176, л. 24 об.–25, двор № 10. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48575&ItemType=5
+0 @S5001@ SOUR
+1 TITL Ревизия удельных крестьян Базарной Кеньши, 1834
+1 NOTE ГАПО, ф. 60, оп. 4, д. 229, л. 11 об.–12, дворы № 17–18. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48629&ItemType=5
+0 @S5002@ SOUR
+1 TITL Ревизия удельных крестьян Базарной Кеньши, 1850
+1 NOTE ГАПО, ф. 60, оп. 4, д. 316, л. 418 об.–420, двор № 18. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48760&ItemType=5
+0 @S5003@ SOUR
+1 TITL Ревизия удельных крестьян Базарной Кеньши, 1858
+1 NOTE ГАПО, ф. 60, оп. 4, д. 402, л. 501 об.–502, двор № 16, прежде № 18. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48845&ItemType=5
+0 @S5004@ SOUR
+1 TITL Ревизия государственных поселян из удельных Базарной Кеньши, 1858
+1 NOTE ГАПО, ф. 60, оп. 4, д. 405, л. 36 об.–37, двор № 16, прежде № 18. Параллельная запись, не независимое событие.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48848&ItemType=5
 0 TRLR
