@@ -128,7 +128,10 @@ def audit(roots, bookmarks=None):
             if not any(given_parts(people[father])):
                 report["unnamed_father"] += 1
                 continue
-            state = patronymic_state(person)
+            # Public redaction can intentionally omit the entire patronymic.
+            # Audit its actual presence only on the unredacted input.
+            state = ("masked" if bookmarks is not None and person.get("_PUBLIC_MODE") == "MASKED"
+                     else patronymic_state(person))
             report[state] += 1
             if state == "missing":
                 missing.append((child, father))

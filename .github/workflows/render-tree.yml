@@ -32,7 +32,7 @@ jobs:
           fi
           if [[ -f data/public.ged ]]; then
             python3 scripts/check_parent_ages.py --public data/public.ged
-            python3 scripts/check_patronymics.py --public data/public.ged
+            python3 scripts/check_patronymics.py --strict --public data/public.ged
             python3 scripts/check_sibling_hypotheses.py --public data/public.ged
             python3 scripts/render.py --public --site data/public.ged dist/index.html
             python3 scripts/render.py --public data/public.ged dist/offline/index.html
