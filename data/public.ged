@@ -822,27 +822,32 @@
 2 SOUR @S44@
 3 NOTE Базарная Кеньша и дата по прямому свидетельству семьи; стиль даты не установлен.
 0 @I40@ INDI
-1 NAME Людмила Федоровна /Масленникова/
-2 GIVN Людмила Федоровна
+1 NAME Людмила Фёдоровна /Масленникова/
+2 GIVN Людмила Фёдоровна
 2 SURN Масленникова
 2 ROMN Lyudmila Fedorovna /Maslennikova/
 3 TYPE Cyrillic transliteration
 3 GIVN Lyudmila Fedorovna
 3 SURN Maslennikova
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC_MODE GRANDPARENT
 1 SEX F
-1 _STATUS UNVERIFIED
+1 _STATUS CONFIRMED
 1 FAMC @F12@
 1 FAMS @F19@
-1 NAME Людмила Федоровна /Немыкина/
+1 NAME Людмила Фёдоровна /Немыкина/
 2 TYPE maiden
-2 GIVN Людмила Федоровна
+2 GIVN Людмила Фёдоровна
 2 SURN Немыкина
 2 ROMN Lyudmila Fedorovna /Nemykina/
 3 TYPE Cyrillic transliteration
 3 GIVN Lyudmila Fedorovna
 3 SURN Nemykina
+1 BIRT
+2 DATE 13 NOV 1942
+1 DEAT
+2 DATE 21 DEC 2025
+1 SOUR @S5022@
 0 @I41@ INDI
 1 NAME Валерий Валентинович /Масленников/
 2 GIVN Валерий Валентинович
@@ -852,11 +857,17 @@
 3 GIVN Valerii Valentinovich
 3 SURN Maslennikov
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC_MODE GRANDPARENT
 1 SEX M
-1 _STATUS UNVERIFIED
+1 _STATUS CONFIRMED
 1 FAMC @F13@
 1 FAMS @F19@
+1 BIRT
+2 DATE 5 SEP 1941
+1 DEAT
+2 DATE 25 FEB 2013
+1 SOUR @S5022@
+1 FAMC @F5017@
 0 @I42@ INDI
 1 NAME Галина Павловна /Масленникова/
 2 GIVN Галина Павловна
@@ -1238,6 +1249,7 @@
 1 HUSB @I41@
 1 CHIL @I53@
 1 _STATUS CONFIRMED
+1 SOUR @S5022@
 0 @F20@ FAM
 1 HUSB @I43@
 1 CHIL @I48@
@@ -2345,6 +2357,8 @@
 1 WIFE @I53@
 1 CHIL @I54@
 1 _STATUS CONFIRMED
+1 SOUR @S5022@
+1 CHIL @I433@
 0 @I93@ INDI
 1 NAME Лидия Филипповна /Фалькова/
 2 GIVN Лидия Филипповна
@@ -3950,6 +3964,7 @@
 1 _STATUS CONFIRMED
 1 FAMC @F13@
 1 FAMS @F81@
+1 FAMC @F5017@
 0 @I165@ INDI
 1 NAME О***а Г***а
 1 _PUBLIC Y
@@ -7110,4 +7125,86 @@
 1 TITL Лукьяново, консисторский экземпляр, 1904
 1 NOTE ГАКО, Ф-33, оп. 4, д. 560.
 1 NOTE https://archive.admoblkaluga.ru/gako/object/37173594
+0 @I433@ INDI
+1 NAME Е***а А***а /А***а/
+1 _PUBLIC_MODE MASKED
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F30@
+0 @I434@ INDI
+1 NAME Вера
+2 GIVN Вера
+2 ROMN Vera
+3 TYPE Cyrillic transliteration
+3 GIVN Vera
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F5017@
+1 SOUR @S5022@
+0 @I435@ INDI
+1 NAME Владимир
+2 GIVN Владимир
+2 ROMN Vladimir
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX M
+1 _STATUS CONFIRMED
+1 FAMC @F5017@
+1 SOUR @S5022@
+0 @I436@ INDI
+1 NAME Лидия
+2 GIVN Лидия
+2 ROMN Lidiya
+3 TYPE Cyrillic transliteration
+3 GIVN Lidiya
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F5017@
+1 SOUR @S5022@
+0 @I437@ INDI
+1 NAME Людмила
+2 GIVN Людмила
+2 ROMN Lyudmila
+3 TYPE Cyrillic transliteration
+3 GIVN Lyudmila
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F5017@
+1 SOUR @S5022@
+0 @I438@ INDI
+1 NAME Надежда
+2 GIVN Надежда
+2 ROMN Nadezhda
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F5017@
+1 SOUR @S5022@
+0 @F5017@ FAM
+1 CHIL @I434@
+1 CHIL @I435@
+1 CHIL @I41@
+1 CHIL @I436@
+1 CHIL @I437@
+1 CHIL @I438@
+1 CHIL @I164@
+1 _STATUS CONFIRMED
+1 SOUR @S5022@
+1 NOTE Семь братьев и сестёр перечислены по старшинству. Родители в этом списке не названы. Подтверждённое отцовство и материнство Валерия и Геннадия остаётся в отдельной записи.
+0 @S5022@ SOUR
+1 TITL Прямое семейное свидетельство от 4 декабря 2026 г.
+1 NOTE Уточнены даты жизни Валерия и Людмилы, состав ближайшей семьи и список братьев и сестёр Валерия по старшинству.
+1 NOTE Семейное сообщение, не актовая запись. Переписка не публикуется.
 0 TRLR
