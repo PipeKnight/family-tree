@@ -56,10 +56,10 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Валерий Валентинович Масленников | Valerii Valentinovich Maslennikov | Масленников Валерий Валентинович |
 | Варвара Федотова Масленикова | Varvara Fedotova Maslenikova | Масленикова Варвара Федотова |
 | Василей Павлов Сапожников | Vasiley Pavlov Sapozhnikov | Сапожников Василей Павлов |
-| Василий Антонович Лупашин | Vasilii Antonovich Lupashin | Лупашин Василий Антонович |
 | Василий Ефимов Маслеников | Vasily Efimov Maslenikov | Маслеников Василий Ефимов |
 | Василий Иванов Меринов | Vasilii Ivanov Merinov | Меринов Василий Иванов |
 | Василий Иванович Фальков | Vasiliy Ivanovich Falkov | Фальков Василий Иванович |
+| Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
 | Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
 | Васса Матвеева Масленикова | Vassa Matveeva Maslenikova | Масленикова Васса Матвеева |
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |

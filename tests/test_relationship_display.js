@@ -78,22 +78,35 @@ test("identical person/role paths count once, retaining the stronger evidence",(
   assert.equal(paths[0].path[0].status,"confirmed");
 });
 
-test("reported public URL: one visible route; the disclosure count equals distinct alternatives",()=>{
+test("public URLs reflect current links and show only one expanded route when connected",()=>{
   const peopleAndFamilies=JSON.parse(execFileSync(process.env.PYTHON||"python3",["-B","-c",
     'from pathlib import Path; import json; from scripts.render import build_data, parse; '+
     'p=Path("data/public.ged"); b=json.loads(p.with_name("public-ids.json").read_text(encoding="utf-8")); '+
     'print(json.dumps(build_data(parse(p.read_text(encoding="utf-8-sig")),public=True,bookmarks=b)))'],
     {cwd:root,encoding:"utf8"}));
   const {people,families}=peopleAndFamilies;
-  const {groups}=find(graph(people,families),"p91","p95");
-  const keys=new Set(groups.flatMap(g=>g.paths.map(p=>JSON.stringify(p.map(e=>[e.from,e.kind,e.to])))));
-  assert(keys.size>0);
-  const output=view(people,families,"p91","p95");
-  const [main,details]=output.children;
-  assert.equal(below(main,"ol").length,1);
-  assert.equal(below(main,"details").length,0);
-  assert.equal(below(output,"ol").length,keys.size);
-  assert.equal(below(output,"details").length,keys.size>1?1:0);
-  if(keys.size>1)assert.equal(details.children[0].textContent,`Альтернативные цепочки (${keys.size-1})`);
-  if(!groups.some(g=>g.confirmed))assert.equal(main.children[0].className,"badge hypothesis");
+  const familyGraph=graph(people,families);
+  function checkPair(a,b) {
+    const {groups}=find(familyGraph,a,b);
+    const keys=new Set(groups.flatMap(g=>g.paths.map(p=>JSON.stringify(p.map(e=>[e.from,e.kind,e.to])))));
+    const output=view(people,families,a,b);
+    if(!keys.size) {
+      assert.equal(below(output,"h3")[0].textContent,"Связь в этом древе не найдена");
+      assert.equal(below(output,"ol").length,0);
+      assert.equal(below(output,"details").length,0);
+      return false;
+    }
+    const [main,details]=output.children;
+    assert.equal(below(main,"ol").length,1);
+    assert.equal(below(main,"details").length,0);
+    assert.equal(below(output,"ol").length,keys.size);
+    assert.equal(below(output,"details").length,keys.size>1?1:0);
+    if(keys.size>1)assert.equal(details.children[0].textContent,`Альтернативные цепочки (${keys.size-1})`);
+    if(!groups.some(g=>g.confirmed))assert.equal(main.children[0].className,"badge hypothesis");
+    return true;
+  }
+  // Old shared ancestry can be revised as evidence changes; the original URL
+  // must still render the graph accurately, with or without a connecting path.
+  checkPair("p91","p95");
+  assert(checkPair("p41","p126"),"the documented Kensha household hypothesis is present");
 });
