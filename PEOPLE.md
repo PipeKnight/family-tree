@@ -211,7 +211,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Прасковья Матвеева Масленикова | Praskovya Matveeva Maslenikova | Масленикова Прасковья Матвеева |
 | Пётр | Pyotr |  |
 | Пётр Константинович Ломанов | Pyotr Konstantinovich Lomanov | Ломанов Пётр Константинович |
-| Пётр Павлович | Pyotr Pavlovich |  |
+| Пётр Павлович Масленников | Pyotr Pavlovich Maslennikov | Масленников Пётр Павлович |
 | Родион Васильев Щекалев | Rodion Vasilyev Shchekalev | Щекалев Родион Васильев |
 | Сава Иванов Маслеников | Sava Ivanov Maslenikov | Маслеников Сава Иванов |
 | Савелий Маслеников | Savelii Maslenikov |  |
