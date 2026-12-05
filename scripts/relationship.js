@@ -164,11 +164,20 @@ const FamilyRelationships = (() => {
   }
   // Collapse at the presentation boundary: routes are evidence, not distinct
   // kinship titles. Never let a shorter hypothesis displace a confirmed route.
-  function displayRoutes(people,groups) {
+  function displayRoutes(people,groups,recordedParents) {
     const routes=new Map(), key=p=>JSON.stringify(p.map(e=>[e.from,e.kind,e.to]));
     for(const g of groups)for(const path of g.paths){
       const k=key(path), back=reverse(path), otherKey=key(back);
-      const roles=[back,path].map(p=>label(people,p,{chainFallback:false}));
+      const roles=[back,path].map(p=>{
+        const title=label(people,p,{chainFallback:false});
+        if(!title||p.length!==2||p[0].kind!=="up"||p[1].kind!=="down"||!recordedParents)return title;
+        const left=recordedParents.get(p[0].from), right=recordedParents.get(p[1].to);
+        if(!left||!right)return title;
+        const shared=[...left].filter(id=>right.has(id));
+        if(shared.length!==1||shared[0]!==p[0].to)return title;
+        const sex=people[shared[0]]?.sex;
+        return title+(sex==="M"?" по отцу":sex==="F"?" по матери":"");
+      });
       const route={path,roles,uncertain:path.filter(e=>e.status!=="confirmed").length,
         named:roles.filter(Boolean).length,stable:k<otherKey?k:otherKey};
       const prev=routes.get(k);
@@ -186,6 +195,14 @@ if(typeof module!=="undefined" && module.exports)module.exports=FamilyRelationsh
 /* Mounted lazily only on the relationship route. No external requests. */
 function mountRelationship(panel, people, families, {personURL, publicMeta, onChange}) {
   const adjacency=FamilyRelationships.graph(people,families);
+  const recordedParents=new Map();
+  for(const family of Object.values(families)){
+    if(family.distinctParentage)continue;
+    for(const child of family.children){
+      if(!recordedParents.has(child))recordedParents.set(child,new Set());
+      for(const parent of family.partners)recordedParents.get(child).add(parent);
+    }
+  }
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;};
   const normalize=value=>value.toLocaleLowerCase("ru").normalize("NFC").replaceAll("ё","е").trim();
   const ids=Object.keys(people).sort((a,b)=>people[a].name.localeCompare(people[b].name,"ru")||a.localeCompare(b,"en",{numeric:true}));
@@ -263,7 +280,7 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
     const {groups,capped}=FamilyRelationships.find(adjacency,a,b);
     if(!groups.length){result.append(el("h3","Связь в этом древе не найдена"),el("p","Это не исключает родства: в записях может не хватать связей.","muted"));return;}
     if(a===b){result.append(el("h3","Выбран один и тот же человек"),personLink(a));return;}
-    const [main,...others]=FamilyRelationships.displayRoutes(people,groups);
+    const [main,...others]=FamilyRelationships.displayRoutes(people,groups,recordedParents);
     const badge=r=>el("span",r.uncertain?"Гипотеза: в цепочке есть неподтверждённые звенья":"Подтверждённая связь",
       "badge "+(r.uncertain?"hypothesis":"confirmed"));
     const section=el("section",null,"rel-result"),explanation=el("div",null,"rel-explanation");

@@ -564,6 +564,31 @@ assert.deepEqual([...kinFor("p").partners.get("r").qualifiers],["Жена"]);
 """
         subprocess.run(["node", "-e", script.replace("FUNCTION", kin)], check=True)
 
+    @unittest.skipUnless(shutil.which("node"), "Node optional for sibling card checks")
+    def test_sibling_card_explains_tentative_shared_father(self):
+        template = renderer.TEMPLATE.read_text()
+        kin = template[template.index("function kinFor("):template.index("function kinList(")]
+        script = """
+const assert=require("node:assert/strict");
+const families={
+  f1:{partners:["p"],children:["a","b"],status:"hypothesis"},
+};
+const people={
+  p:{asParent:["f1"],asChild:[],name:"Сафрон",sex:"M"},
+  a:{asParent:[],asChild:["f1"]},
+  b:{asParent:[],asChild:["f1"]},
+};
+FUNCTION
+for(const [a,b] of [["a","b"],["b","a"]]){
+  const kin=kinFor(a);
+  assert.deepEqual([...kin.siblings.keys()],[b]);
+  assert.deepEqual([...kin.siblings.get(b).statuses],["hypothesis"]);
+  assert.deepEqual([...kin.siblings.get(b).qualifiers],["Возможный общий отец: Сафрон"]);
+  assert.deepEqual([...kin.parents.keys()],["p"]);
+}
+"""
+        subprocess.run(["node", "-e", script.replace("FUNCTION", kin)], check=True)
+
     @unittest.skipUnless(shutil.which("node"), "Node optional for Russian date formatting")
     def test_russian_dates_keep_gedcom_precision_and_uncertainty(self):
         template = renderer.TEMPLATE.read_text()

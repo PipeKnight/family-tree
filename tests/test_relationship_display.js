@@ -66,7 +66,7 @@ test("primary evidence comes first, named roles remain directional, two alternat
   assert.equal(below(details,"details").length,1);
   assert.equal(below(details,"ol").length,2);
   assert.deepEqual(below(details,"span").filter(n=>n.className.startsWith("badge")).map(n=>n.className),["badge confirmed","badge hypothesis"]);
-  assert(below(details,"p").some(n=>n.textContent==="сестра"));
+  assert(below(details,"p").some(n=>n.textContent==="сестра по отцу"));
 });
 
 test("identical person/role paths count once, retaining the stronger evidence",()=>{
@@ -76,6 +76,18 @@ test("identical person/role paths count once, retaining the stronger evidence",(
   const paths=displayRoutes(people,groups);
   assert.equal(paths.length,1);
   assert.equal(paths[0].path[0].status,"confirmed");
+});
+
+test("one tentative common father is named without claiming a different mother",()=>{
+  const fs=[family(["safron"],["ivan","vasily"],"hypothesis")],people=peopleFor(fs);
+  const output=view(people,fs,"ivan","vasily"), [main]=output.children;
+  assert.equal(main.children[0].className,"badge hypothesis");
+  assert.deepEqual(main.children[1].children.map(c=>c.children[1].textContent),
+    ["брат по отцу","брат по отцу"]);
+  assert.deepEqual(routeIDs(below(main,"ol")[0]),["ivan","safron","vasily"]);
+  const both=[family(["safron","mother"],["ivan","vasily"],"hypothesis")];
+  const [whole]=view(peopleFor(both),both,"ivan","vasily").children;
+  assert.deepEqual(whole.children[1].children.map(c=>c.children[1].textContent),["брат","брат"]);
 });
 
 test("public URLs reflect current links and show only one expanded route when connected",()=>{
