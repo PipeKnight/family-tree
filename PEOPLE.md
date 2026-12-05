@@ -42,6 +42,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Анна Григорьева Меринова | Anna Grigoreva Merinova | Меринова Анна Григорьева |
 | Анна Григорьевна Меринова | Anna Grigorevna Merinova | Меринова Анна Григорьевна |
 | Анна Ефимова Масленикова | Anna Efimova Maslenikova | Масленикова Анна Ефимова |
+| Анна Ломанова | Anna Lomanova |  |
 | Анна Николаева Масленикова | Anna Nikolaeva Maslenikova | Масленикова Анна Николаева |
 | Анна Николаевна Масленикова | Anna Nikolaevna Maslenikova | Масленикова Анна Николаевна |
 | Анна Осиповна Масленикова | Anna Osipovna Maslenikova | Масленикова Анна Осиповна |
@@ -86,10 +87,10 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Григорий Степанов Горшков | Grigoriy Stepanov Gorshkov | Горшков Григорий Степанов |
 | Григорий Федотов | Grigorii Fedotov |  |
 | Давыд Ефимов Маслеников | Davyd Efimov Maslenikov | Маслеников Давыд Ефимов |
-| Дарья | Darya |  |
 | Дарья Васильева Щекалева | Darya Vasilyeva Shchekaleva | Щекалева Дарья Васильева |
 | Дарья Ефимова Масленикова | Darya Efimova Maslenikova | Масленикова Дарья Ефимова |
 | Дарья Иванова Меринова | Darya Ivanova Merinova | Меринова Дарья Иванова |
+| Дарья Ломанова | Darya Lomanova |  |
 | Дарья Семёнова | Darya Semyonova |  |
 | Дементий Васильев | Dementiy Vasilyev |  |
 | Евгений Игоревич Лупашин | Evgenii Igorevich Lupashin | Лупашин Евгений Игоревич |
@@ -146,10 +147,11 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Илья Савельев Маслеников | Ilya Savelev Maslenikov | Маслеников Илья Савельев |
 | Имя неизвестно Калинин | Name unknown Kalinin | Калинин Имя неизвестно |
 | Иоанн | Ioann |  |
+| Иоанн Ломанов | Ioann Lomanov |  |
 | Иов Матвеев Маслеников | Iov Matveev Maslenikov | Маслеников Иов Матвеев |
-| Ирина | Irina |  |
 | Ирина Васильева Сапожникова | Irina Vasilyeva Sapozhnikova | Сапожникова Ирина Васильева |
 | Ирина Ларионовна Масленникова | Irina Larionovna Maslennikova | Масленникова Ирина Ларионовна |
+| Ирина Ломанова | Irina Lomanova |  |
 | Ирина Михайлова Меринова | Irina Mikhailova Merinova | Меринова Ирина Михайлова |
 | Ирина Павлова Сапожникова | Irina Pavlova Sapozhnikova | Сапожникова Ирина Павлова |
 | Ирина Сергеевна Лупашина | Irina Sergeevna Lupashina | Лупашина Ирина Сергеевна |
@@ -201,8 +203,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Мария Павловна Масленникова | Mariya Pavlovna Maslennikova | Масленникова Мария Павловна |
 | Мария Степанова Барышникова | Maria Stepanova Baryshnikova | Барышникова Мария Степанова |
 | Мария Фёдоровна Меринова | Mariya Fyodorovna Merinova | Меринова Мария Фёдоровна |
-| Марфа | Marfa |  |
 | Марфа Карпова Жданова | Marfa Karpova Zhdanova | Жданова Марфа Карпова |
+| Марфа Ломанова | Marfa Lomanova |  |
 | Марья | Marya |  |
 | Марья Иванова Меринова | Marya Ivanova Merinova | Меринова Марья Иванова |
 | Марья Исаева | Marya Isaeva |  |
@@ -233,8 +235,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Наталья Ивановна Лупашина | Natalya Ivanovna Lupashina | Лупашина Наталья Ивановна |
 | Неонила Ефимова Масленикова | Neonila Efimova Maslenikova | Масленикова Неонила Ефимова |
 | Никанор Семёнов | Nikanor Semyonov |  |
-| Николай | Nikolai |  |
 | Николай Васильевич | Nikolai Vasilevich |  |
+| Николай Ломанов | Nikolai Lomanov |  |
 | Никон Васильев | Nikon Vasilyev |  |
 | Нина Петровна Ломанова | Nina Petrovna Lomanova | Ломанова Нина Петровна |
 | Олимпиада Максимовна | Olimpiada Maksimovna |  |
