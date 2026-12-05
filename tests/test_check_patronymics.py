@@ -80,7 +80,27 @@ class CheckPatronymicsTest(unittest.TestCase):
                                family("f2", "b", [("HUSB", "c")]))["ambiguous_father"], 1)
         self.assertEqual(audit(person("a", "Феодор", "1 SEX F\n"), child, dad)["ambiguous_father"], 1)
 
-    def test_cli_is_advisory_until_strict_and_public_links_only(self):
+    def test_cli_strict_public_blocks_gap_and_preserves_privacy(self):
+        father = person("a", "Феодор /Борисов/")
+        row = family("f", "b", [("HUSB", "a")])
+        with tempfile.TemporaryDirectory() as work:
+            path = Path(work) / "tree.ged"
+            path.with_name("tree-ids.json").write_text(json.dumps({
+                "people": {"@a@": "p1", "@b@": "p2"}, "redirects": {}}), encoding="utf-8")
+            for label, expected in (("Иван /Борисов/", 1), ("Иван Фёдорович /Борисов/", 0)):
+                with self.subTest(label=label):
+                    path.write_text(gedcom(father, person("b", label), row), encoding="utf-8")
+                    stdout = io.StringIO()
+                    with contextlib.redirect_stdout(stdout):
+                        self.assertEqual(checker.main([str(path), "--strict", "--public", "--json"]), expected)
+                    raw = stdout.getvalue()
+                    self.assertNotIn("Борисов", raw)
+                    report = json.loads(raw)
+                    self.assertEqual(report["missing"], expected)
+                    self.assertEqual([x["person"] for x in report["findings"]],
+                                     [checker.TREE_URL + "p2"] if expected else [])
+
+    def test_cli_is_advisory_and_does_not_require_unmasking(self):
         dad = person("a", "Г***й /Д***в/", masked=True)
         child = person("b", "И***н /Д***в/", masked=True)
         row = family("f", "b", [("HUSB", "a")])
@@ -89,7 +109,8 @@ class CheckPatronymicsTest(unittest.TestCase):
             path.write_text(gedcom(dad, child, row), encoding="utf-8-sig")
             bm = path.with_name("tree-ids.json")
             bm.write_text(json.dumps({"people": {"@a@": "p1", "@b@": "p2"}, "redirects": {}}), encoding="utf-8")
-            for flags, expected in (([], 0), (["--strict"], 1), (["--public"], 0)):
+            for flags, expected in (([], 0), (["--strict"], 1), (["--public"], 0),
+                                    (["--strict", "--public"], 0)):
                 stdout, stderr = io.StringIO(), io.StringIO()
                 with contextlib.redirect_stdout(stdout), contextlib.redirect_stderr(stderr):
                     rc = checker.main([str(path), "--json", *flags])
@@ -98,10 +119,12 @@ class CheckPatronymicsTest(unittest.TestCase):
                 for token in ("Г***й", "И***н", "@a@", "@b@", work):
                     self.assertNotIn(token, raw)
                 report = json.loads(raw)
-                self.assertEqual(report["missing"], 1)
-                if flags == ["--public"]:
-                    self.assertEqual(report["findings"][0]["person"], checker.TREE_URL + "p2")
+                if "--public" in flags:
+                    self.assertEqual(report["missing"], 0)
+                    self.assertEqual(report["masked"], 1)
+                    self.assertEqual(report["findings"], [])
                 else:
+                    self.assertEqual(report["missing"], 1)
                     self.assertNotIn("findings", report)
             bm.write_text("null", encoding="utf-8")
             stderr = io.StringIO()

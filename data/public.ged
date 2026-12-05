@@ -5236,11 +5236,12 @@
 1 SOUR @S2132219962@
 1 SOUR @S203780492175@
 0 @I171@ INDI
-1 NAME Борис
-2 GIVN Борис
-2 ROMN Boris
+1 NAME Борис Фёдорович
+2 GIVN Борис Фёдорович
+2 ROMN Boris Fyodorovich
 3 TYPE Cyrillic transliteration
-3 GIVN Boris
+3 GIVN Boris Fyodorovich
+2 NOTE Отчество приведено по документированному имени отца (Фёдор), не как буквальная транскрипция записи о рождении.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -5281,11 +5282,12 @@
 1 TITL ЦГА Москвы: Фёдор Ломанов в записи о крещении Алексея Щербакова, 1918
 1 NOTE Ф. 2132, оп. 2, д. 200, л. 17, скан 17, мужская запись № 28. Ильинская церковь села Черкизова Московского уезда. Феодор Константинов Ломанов, крестьянин села Лукьянова Ильинской волости Боровского уезда, указан восприемником. https://ya.ru/archive/catalog/e66588fb-fa76-4920-a205-c5b2685f8648/17
 0 @I172@ INDI
-1 NAME Наталия
-2 GIVN Наталия
-2 ROMN Nataliya
+1 NAME Наталия Фёдоровна
+2 GIVN Наталия Фёдоровна
+2 ROMN Nataliya Fyodorovna
 3 TYPE Cyrillic transliteration
-3 GIVN Nataliya
+3 GIVN Nataliya Fyodorovna
+2 NOTE Отчество приведено по документированному имени отца (Фёдор), не как буквальная транскрипция записи о рождении.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -5317,11 +5319,12 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S213222689@
 0 @I174@ INDI
-1 NAME Антонина
-2 GIVN Антонина
-2 ROMN Antonina
+1 NAME Антонина Ефимовна
+2 GIVN Антонина Ефимовна
+2 ROMN Antonina Efimovna
 3 TYPE Cyrillic transliteration
-3 GIVN Antonina
+3 GIVN Antonina Efimovna
+2 NOTE Отчество приведено по документированному имени отца (Ефим), не как буквальная транскрипция записи о рождении.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -6123,14 +6126,15 @@
 1 FAMS @F5010@
 1 _PUBLIC_MODE NAMEONLY
 0 @I398@ INDI
-1 NAME Дарья /Ломанова/
+1 NAME Дарья Константиновна /Ломанова/
 2 TYPE maiden
-2 GIVN Дарья
+2 GIVN Дарья Константиновна
 2 SURN Ломанова
-2 ROMN Darya /Lomanova/
+2 ROMN Darya Konstantinovna /Lomanova/
 3 TYPE Cyrillic transliteration
-3 GIVN Darya
+3 GIVN Darya Konstantinovna
 3 SURN Lomanova
+2 NOTE Отчество приведено по документированному имени отца (Константин), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6151,13 +6155,14 @@
 1 FAMC @F5010@
 1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I399@ INDI
-1 NAME Иоанн /Ломанов/
-2 GIVN Иоанн
+1 NAME Иоанн Константинович /Ломанов/
+2 GIVN Иоанн Константинович
 2 SURN Ломанов
-2 ROMN Ioann /Lomanov/
+2 ROMN Ioann Konstantinovich /Lomanov/
 3 TYPE Cyrillic transliteration
-3 GIVN Ioann
+3 GIVN Ioann Konstantinovich
 3 SURN Lomanov
+2 NOTE Отчество приведено по документированному имени отца (Константин), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
@@ -6204,14 +6209,15 @@
 2 NOTE В книге по старому стилю: 20 SEP 1900.
 1 FAMC @F5010@
 0 @I401@ INDI
-1 NAME Ирина /Ломанова/
+1 NAME Ирина Константиновна /Ломанова/
 2 TYPE maiden
-2 GIVN Ирина
+2 GIVN Ирина Константиновна
 2 SURN Ломанова
-2 ROMN Irina /Lomanova/
+2 ROMN Irina Konstantinovna /Lomanova/
 3 TYPE Cyrillic transliteration
-3 GIVN Irina
+3 GIVN Irina Konstantinovna
 3 SURN Lomanova
+2 NOTE Отчество приведено по документированному имени отца (Константин), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6232,14 +6238,15 @@
 1 FAMC @F5010@
 1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I402@ INDI
-1 NAME Марфа /Ломанова/
+1 NAME Марфа Константиновна /Ломанова/
 2 TYPE maiden
-2 GIVN Марфа
+2 GIVN Марфа Константиновна
 2 SURN Ломанова
-2 ROMN Marfa /Lomanova/
+2 ROMN Marfa Konstantinovna /Lomanova/
 3 TYPE Cyrillic transliteration
-3 GIVN Marfa
+3 GIVN Marfa Konstantinovna
 3 SURN Lomanova
+2 NOTE Отчество приведено по документированному имени отца (Константин), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6264,13 +6271,14 @@
 1 FAMC @F5010@
 1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I403@ INDI
-1 NAME Николай /Ломанов/
-2 GIVN Николай
+1 NAME Николай Константинович /Ломанов/
+2 GIVN Николай Константинович
 2 SURN Ломанов
-2 ROMN Nikolai /Lomanov/
+2 ROMN Nikolai Konstantinovich /Lomanov/
 3 TYPE Cyrillic transliteration
-3 GIVN Nikolai
+3 GIVN Nikolai Konstantinovich
 3 SURN Lomanov
+2 NOTE Отчество приведено по документированному имени отца (Константин), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
@@ -6291,14 +6299,15 @@
 1 FAMC @F5010@
 1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I404@ INDI
-1 NAME Анна /Ломанова/
+1 NAME Анна Константиновна /Ломанова/
 2 TYPE maiden
-2 GIVN Анна
+2 GIVN Анна Константиновна
 2 SURN Ломанова
-2 ROMN Anna /Lomanova/
+2 ROMN Anna Konstantinovna /Lomanova/
 3 TYPE Cyrillic transliteration
-3 GIVN Anna
+3 GIVN Anna Konstantinovna
 3 SURN Lomanova
+2 NOTE Отчество приведено по документированному имени отца (Константин), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6329,11 +6338,12 @@
 1 FAMC @F5010@
 1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I405@ INDI
-1 NAME Павел
-2 GIVN Павел
-2 ROMN Pavel
+1 NAME Павел Ефимович
+2 GIVN Павел Ефимович
+2 ROMN Pavel Efimovich
 3 TYPE Cyrillic transliteration
-3 GIVN Pavel
+3 GIVN Pavel Efimovich
+2 NOTE Отчество приведено по документированному имени отца (Ефим), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
@@ -6346,11 +6356,12 @@
 3 PAGE Кадр 37
 1 FAMC @F85@
 0 @I406@ INDI
-1 NAME Мария
-2 GIVN Мария
-2 ROMN Maria
+1 NAME Мария Ефимовна
+2 GIVN Мария Ефимовна
+2 ROMN Maria Efimovna
 3 TYPE Cyrillic transliteration
-3 GIVN Maria
+3 GIVN Maria Efimovna
+2 NOTE Отчество приведено по документированному имени отца (Ефим), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6363,11 +6374,12 @@
 3 PAGE Кадр 181
 1 FAMC @F85@
 0 @I407@ INDI
-1 NAME Евфросиния
-2 GIVN Евфросиния
-2 ROMN Evfrosiniya
+1 NAME Евфросиния Ефимовна
+2 GIVN Евфросиния Ефимовна
+2 ROMN Evfrosiniya Efimovna
 3 TYPE Cyrillic transliteration
-3 GIVN Evfrosiniya
+3 GIVN Evfrosiniya Efimovna
+2 NOTE Отчество приведено по документированному имени отца (Ефим), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6380,11 +6392,12 @@
 3 PAGE Кадр 279
 1 FAMC @F85@
 0 @I408@ INDI
-1 NAME Михаил
-2 GIVN Михаил
-2 ROMN Mikhail
+1 NAME Михаил Ефимович
+2 GIVN Михаил Ефимович
+2 ROMN Mikhail Efimovich
 3 TYPE Cyrillic transliteration
-3 GIVN Mikhail
+3 GIVN Mikhail Efimovich
+2 NOTE Отчество приведено по документированному имени отца (Ефим), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
@@ -6405,11 +6418,12 @@
 2 NOTE Дата в написании книги: 14 JUL 1918.
 1 FAMC @F85@
 0 @I409@ INDI
-1 NAME Марина
-2 GIVN Марина
-2 ROMN Marina
+1 NAME Марина Ефимовна
+2 GIVN Марина Ефимовна
+2 ROMN Marina Efimovna
 3 TYPE Cyrillic transliteration
-3 GIVN Marina
+3 GIVN Marina Efimovna
+2 NOTE Отчество приведено по документированному имени отца (Ефим), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6422,11 +6436,12 @@
 3 PAGE Кадр 118
 1 FAMC @F85@
 0 @I410@ INDI
-1 NAME Ольга
-2 GIVN Ольга
-2 ROMN Olga
+1 NAME Ольга Ефимовна
+2 GIVN Ольга Ефимовна
+2 ROMN Olga Efimovna
 3 TYPE Cyrillic transliteration
-3 GIVN Olga
+3 GIVN Olga Efimovna
+2 NOTE Отчество приведено по документированному имени отца (Ефим), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6514,13 +6529,14 @@
 1 FAMS @F5011@
 1 FAMS @F5012@
 0 @I413@ INDI
-1 NAME Елисавета /Горшкова/
-2 GIVN Елисавета
+1 NAME Елисавета Григорьевна /Горшкова/
+2 GIVN Елисавета Григорьевна
 2 SURN Горшкова
-2 ROMN Elisaveta /Gorshkova/
+2 ROMN Elisaveta Grigoryevna /Gorshkova/
 3 TYPE Cyrillic transliteration
-3 GIVN Elisaveta
+3 GIVN Elisaveta Grigoryevna
 3 SURN Gorshkova
+2 NOTE Отчество приведено по документированному имени отца (Григорий), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6544,13 +6560,14 @@
 2 NOTE В книге по старому стилю: 7 APR 1902.
 1 FAMC @F5011@
 0 @I414@ INDI
-1 NAME Александра /Горшкова/
-2 GIVN Александра
+1 NAME Александра Григорьевна /Горшкова/
+2 GIVN Александра Григорьевна
 2 SURN Горшкова
-2 ROMN Aleksandra /Gorshkova/
+2 ROMN Aleksandra Grigoryevna /Gorshkova/
 3 TYPE Cyrillic transliteration
-3 GIVN Aleksandra
+3 GIVN Aleksandra Grigoryevna
 3 SURN Gorshkova
+2 NOTE Отчество приведено по документированному имени отца (Григорий), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6570,13 +6587,14 @@
 2 NOTE В книге по старому стилю: 6 APR 1904.
 1 FAMC @F5011@
 0 @I415@ INDI
-1 NAME Анна /Горшкова/
-2 GIVN Анна
+1 NAME Анна Григорьевна /Горшкова/
+2 GIVN Анна Григорьевна
 2 SURN Горшкова
-2 ROMN Anna /Gorshkova/
+2 ROMN Anna Grigoryevna /Gorshkova/
 3 TYPE Cyrillic transliteration
-3 GIVN Anna
+3 GIVN Anna Grigoryevna
 3 SURN Gorshkova
+2 NOTE Отчество приведено по документированному имени отца (Григорий), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6596,13 +6614,14 @@
 2 NOTE В книге по старому стилю: 22 JAN 1906.
 1 FAMC @F5011@
 0 @I416@ INDI
-1 NAME Мария /Горшкова/
-2 GIVN Мария
+1 NAME Мария Григорьевна /Горшкова/
+2 GIVN Мария Григорьевна
 2 SURN Горшкова
-2 ROMN Maria /Gorshkova/
+2 ROMN Maria Grigoryevna /Gorshkova/
 3 TYPE Cyrillic transliteration
-3 GIVN Maria
+3 GIVN Maria Grigoryevna
 3 SURN Gorshkova
+2 NOTE Отчество приведено по документированному имени отца (Григорий), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6626,13 +6645,14 @@
 2 NOTE В книге по старому стилю: 26 MAR 1908.
 1 FAMC @F5011@
 0 @I417@ INDI
-1 NAME Зинаида /Горшкова/
-2 GIVN Зинаида
+1 NAME Зинаида Григорьевна /Горшкова/
+2 GIVN Зинаида Григорьевна
 2 SURN Горшкова
-2 ROMN Zinaida /Gorshkova/
+2 ROMN Zinaida Grigoryevna /Gorshkova/
 3 TYPE Cyrillic transliteration
-3 GIVN Zinaida
+3 GIVN Zinaida Grigoryevna
 3 SURN Gorshkova
+2 NOTE Отчество приведено по документированному имени отца (Григорий), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6660,13 +6680,14 @@
 2 DATE 8 FEB 1912
 1 FAMC @F5011@
 0 @I418@ INDI
-1 NAME Клавдия /Горшкова/
-2 GIVN Клавдия
+1 NAME Клавдия Григорьевна /Горшкова/
+2 GIVN Клавдия Григорьевна
 2 SURN Горшкова
-2 ROMN Klavdiya /Gorshkova/
+2 ROMN Klavdiya Grigoryevna /Gorshkova/
 3 TYPE Cyrillic transliteration
-3 GIVN Klavdiya
+3 GIVN Klavdiya Grigoryevna
 3 SURN Gorshkova
+2 NOTE Отчество приведено по документированному имени отца (Григорий), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6784,11 +6805,12 @@
 2 DATE 24 FEB 1917
 1 FAMS @F5014@
 0 @I424@ INDI
-1 NAME Анна
-2 GIVN Анна
-2 ROMN Anna
+1 NAME Анна Степановна
+2 GIVN Анна Степановна
+2 ROMN Anna Stepanovna
 3 TYPE Cyrillic transliteration
-3 GIVN Anna
+3 GIVN Anna Stepanovna
+2 NOTE Отчество приведено по документированному имени отца (Степан), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6801,11 +6823,12 @@
 3 PAGE Кадр 306
 1 FAMC @F5014@
 0 @I425@ INDI
-1 NAME Александр
-2 GIVN Александр
-2 ROMN Aleksandr
+1 NAME Александр Степанович
+2 GIVN Александр Степанович
+2 ROMN Aleksandr Stepanovich
 3 TYPE Cyrillic transliteration
-3 GIVN Aleksandr
+3 GIVN Aleksandr Stepanovich
+2 NOTE Отчество приведено по документированному имени отца (Степан), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
@@ -6858,11 +6881,12 @@
 1 FAMC @F5014@
 1 FAMS @F5016@
 0 @I428@ INDI
-1 NAME Иоанн
-2 GIVN Иоанн
-2 ROMN Ioann
+1 NAME Иоанн Степанович
+2 GIVN Иоанн Степанович
+2 ROMN Ioann Stepanovich
 3 TYPE Cyrillic transliteration
-3 GIVN Ioann
+3 GIVN Ioann Stepanovich
+2 NOTE Отчество приведено по документированному имени отца (Степан), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
@@ -6875,11 +6899,12 @@
 3 PAGE Кадр 90
 1 FAMC @F5014@
 0 @I429@ INDI
-1 NAME Александр
-2 GIVN Александр
-2 ROMN Aleksandr
+1 NAME Александр Степанович
+2 GIVN Александр Степанович
+2 ROMN Aleksandr Stepanovich
 3 TYPE Cyrillic transliteration
-3 GIVN Aleksandr
+3 GIVN Aleksandr Stepanovich
+2 NOTE Отчество приведено по документированному имени отца (Степан), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
@@ -6892,11 +6917,12 @@
 3 PAGE Кадр 329
 1 FAMC @F5014@
 0 @I430@ INDI
-1 NAME Серафима
-2 GIVN Серафима
-2 ROMN Serafima
+1 NAME Серафима Степановна
+2 GIVN Серафима Степановна
+2 ROMN Serafima Stepanovna
 3 TYPE Cyrillic transliteration
-3 GIVN Serafima
+3 GIVN Serafima Stepanovna
+2 NOTE Отчество приведено по документированному имени отца (Степан), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6909,11 +6935,12 @@
 3 PAGE Кадр 424
 1 FAMC @F5014@
 0 @I431@ INDI
-1 NAME Константин
-2 GIVN Константин
-2 ROMN Konstantin
+1 NAME Константин Афанасьевич
+2 GIVN Константин Афанасьевич
+2 ROMN Konstantin Afanasyevich
 3 TYPE Cyrillic transliteration
-3 GIVN Konstantin
+3 GIVN Konstantin Afanasyevich
+2 NOTE Отчество приведено по документированному имени отца (Афанасий), не как буквальная транскрипция записи о рождении.
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
