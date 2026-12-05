@@ -62,6 +62,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
 | Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
 | Васса Матвеева Масленикова | Vassa Matveeva Maslenikova | Масленикова Васса Матвеева |
+| Виктор Васильевич | Viktor Vasilevich |  |
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
 | Гаврил Титов | Gavril Titov |  |
 | Галина Павловна Масленникова | Galina Pavlovna Maslennikova | Масленникова Галина Павловна |
@@ -193,6 +194,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Наталья Евдокимовна Барышникова | Natalya Evdokimovna Baryshnikova | Барышникова Наталья Евдокимовна |
 | Наталья Ивановна Лупашина | Natalya Ivanovna Lupashina | Лупашина Наталья Ивановна |
 | Неонила Ефимова Масленикова | Neonila Efimova Maslenikova | Масленикова Неонила Ефимова |
+| Николай Васильевич | Nikolai Vasilevich |  |
 | Нина Петровна Ломанова | Nina Petrovna Lomanova | Ломанова Нина Петровна |
 | Олимпиада Максимовна | Olimpiada Maksimovna |  |
 | Ольга Павловна | Olga Pavlovna |  |
