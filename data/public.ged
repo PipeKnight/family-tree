@@ -6123,11 +6123,14 @@
 1 FAMS @F5010@
 1 _PUBLIC_MODE NAMEONLY
 0 @I398@ INDI
-1 NAME Дарья
+1 NAME Дарья /Ломанова/
+2 TYPE maiden
 2 GIVN Дарья
-2 ROMN Darya
+2 SURN Ломанова
+2 ROMN Darya /Lomanova/
 3 TYPE Cyrillic transliteration
 3 GIVN Darya
+3 SURN Lomanova
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6146,12 +6149,15 @@
 3 PAGE Л. 69 об.–70, кадр 90, жен. № 5
 2 NOTE В книге по старому стилю: 13 MAR 1894.
 1 FAMC @F5010@
+1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I399@ INDI
-1 NAME Иоанн
+1 NAME Иоанн /Ломанов/
 2 GIVN Иоанн
-2 ROMN Ioann
+2 SURN Ломанов
+2 ROMN Ioann /Lomanov/
 3 TYPE Cyrillic transliteration
 3 GIVN Ioann
+3 SURN Lomanov
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
@@ -6170,6 +6176,7 @@
 3 PAGE Л. 216 об.–217, кадр 254, муж. № 3
 2 NOTE В книге по старому стилю: 21 FEB 1898.
 1 FAMC @F5010@
+1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I400@ INDI
 1 NAME Сергий Константинович /Ломанов/
 2 GIVN Сергий Константинович
@@ -6197,11 +6204,14 @@
 2 NOTE В книге по старому стилю: 20 SEP 1900.
 1 FAMC @F5010@
 0 @I401@ INDI
-1 NAME Ирина
+1 NAME Ирина /Ломанова/
+2 TYPE maiden
 2 GIVN Ирина
-2 ROMN Irina
+2 SURN Ломанова
+2 ROMN Irina /Lomanova/
 3 TYPE Cyrillic transliteration
 3 GIVN Irina
+3 SURN Lomanova
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6220,12 +6230,16 @@
 3 PAGE Л. 40 об.–41, кадр 42, жен. № 13
 2 NOTE В книге по старому стилю: 3 APR 1903.
 1 FAMC @F5010@
+1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I402@ INDI
-1 NAME Марфа
+1 NAME Марфа /Ломанова/
+2 TYPE maiden
 2 GIVN Марфа
-2 ROMN Marfa
+2 SURN Ломанова
+2 ROMN Marfa /Lomanova/
 3 TYPE Cyrillic transliteration
 3 GIVN Marfa
+3 SURN Lomanova
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6248,12 +6262,15 @@
 3 PAGE Л. 670 об.–671, кадр 676
 2 NOTE В книге по старому стилю: 3 JUL 1904.
 1 FAMC @F5010@
+1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I403@ INDI
-1 NAME Николай
+1 NAME Николай /Ломанов/
 2 GIVN Николай
-2 ROMN Nikolai
+2 SURN Ломанов
+2 ROMN Nikolai /Lomanov/
 3 TYPE Cyrillic transliteration
 3 GIVN Nikolai
+3 SURN Lomanov
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
@@ -6272,12 +6289,16 @@
 3 PAGE Л. 361 об.–362, кадр 374, муж. № 15
 2 NOTE В книге по старому стилю: 6 JUN 1910.
 1 FAMC @F5010@
+1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I404@ INDI
-1 NAME Анна
+1 NAME Анна /Ломанова/
+2 TYPE maiden
 2 GIVN Анна
-2 ROMN Anna
+2 SURN Ломанова
+2 ROMN Anna /Lomanova/
 3 TYPE Cyrillic transliteration
 3 GIVN Anna
+3 SURN Lomanova
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6306,6 +6327,7 @@
 1 BURI
 2 DATE 23 JUL 1913
 1 FAMC @F5010@
+1 NOTE Фамилия при рождении приведена по документированной семье Ломановых; в фамильном поле самой записи о рождении может быть только имя ребёнка.
 0 @I405@ INDI
 1 NAME Павел
 2 GIVN Павел
