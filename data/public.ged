@@ -184,8 +184,11 @@
 1 SOUR @S13@
 1 SOUR @S14@
 1 BIRT
-2 DATE 1900
+2 DATE 6 OCT 1900
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 302 об.–303, кадр 347, муж. № 31
+2 NOTE В книге по старому стилю: 23 SEP 1900.
 1 EVEN
 2 TYPE В списке команды для формирования рабочих колонн
 2 DATE 16 MAR 1942
@@ -203,12 +206,17 @@
 3 PAGE Скан 63, строка № 9
 2 SOUR @S31023640@
 3 PAGE Л. 82, запись № 14, отметка об отправке на сборный пункт МГВК
-1 FAMC @F26@
 1 ASSO @I36@
 2 RELA Possible kinship
 2 _HYPOTHESIS KINSHIP
 1 FAMS @F60@
-1 FAMC @F86@
+1 CHR
+2 DATE 7 OCT 1900
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 302 об.–303, кадр 347, муж. № 31
+2 NOTE В книге по старому стилю: 24 SEP 1900.
+1 FAMC @F85@
 0 @H13@ INDI
 1 NAME Марина Аверьяновна /Ломанова/
 2 GIVN Марина Аверьяновна
@@ -222,9 +230,7 @@
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S13@
-1 FAMS @F26@
 1 FAMS @F85@
-1 FAMS @F86@
 1 SOUR @S212227154@
 1 SOUR @S203782242310@
 0 @H17@ INDI
@@ -741,14 +747,28 @@
 1 _STATUS CONFIRMED
 1 SOUR @S11@
 1 BIRT
-2 DATE 1907
+2 DATE 23 JAN 1907
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 214 об.–215, кадр 225, муж. № 3
+2 SOUR @S5015@
+3 PAGE Л. 661 об.–662, кадр 669, муж. № 3
+2 NOTE В книге по старому стилю: 10 JAN 1907.
 1 FAMS @F16@
 1 SOUR @S18@
 1 EVEN
 2 TYPE Пропал без вести на войне
 2 SOUR @S11@
 2 SOUR @S83@
+1 CHR
+2 DATE 24 JAN 1907
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 214 об.–215, кадр 225, муж. № 3
+2 SOUR @S5015@
+3 PAGE Л. 661 об.–662, кадр 669, муж. № 3
+2 NOTE В книге по старому стилю: 11 JAN 1907.
+1 FAMC @F5010@
 0 @I37@ INDI
 1 NAME Василий Сафронович /Лупашин/
 2 GIVN Василий Сафронович
@@ -1276,12 +1296,6 @@
 1 NOTE Головинский ОВК: https://obd-memorial.ru/html/info.htm?id=87356681
 1 NOTE Измайловский ОВК: https://obd-memorial.ru/html/info.htm?id=87109708
 1 NOTE Строка 64 и оборот письма 03.10.1946 называют жену Ксению Ивановну: https://obd-memorial.ru/html/info.htm?id=87109708&p=2
-0 @F26@ FAM
-1 _STATUS CONFIRMED
-1 WIFE @H13@
-1 CHIL @H12@
-1 SOUR @S13@
-1 _OTHER_PARENT UNKNOWN
 0 @S15@ SOUR
 1 TITL ГАСО: Раскулаченные. Свердловская область, карточка Павла Осиповича Масленникова
 1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/15466/
@@ -5179,21 +5193,28 @@
 3 SURN Lomanov
 1 SEX M
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 _STATUS CONFIRMED
 1 SOUR @S21491780@
 1 SOUR @S14454026@
-1 ASSO @I36@
-2 RELA Possible kinship
-2 _HYPOTHESIS KINSHIP
-2 SOUR @S21491780@
-2 SOUR @S11@
 1 FAMS @F84@
 1 SOUR @S2126223143@
 1 SOUR @S2037804402406@
 1 SOUR @S213220017@
 1 SOUR @S2132219962@
 1 SOUR @S203780492175@
+1 BIRT
+2 DATE 27 FEB 1892
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 1 об.–2, кадр 4, муж. № 2
+2 NOTE В книге по старому стилю: 15 FEB 1892.
+1 CHR
+2 DATE 28 FEB 1892
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 1 об.–2, кадр 4, муж. № 2
+2 NOTE В книге по старому стилю: 16 FEB 1892.
+1 FAMC @F5010@
 0 @S21491780@ SOUR
 1 TITL РГВИА, уведомление о приёме Фёдора Константиновича Ломанова, 1915 г.
 1 NOTE Картотека Бюро учёта потерь, ящик 4750-Л, № 21491780. https://gwar.mil.ru/heroes/chelovek_gospital21491780/
@@ -5239,7 +5260,12 @@
 1 CHIL @I171@
 1 CHIL @I172@
 1 _STATUS CONFIRMED
-1 MARR Y
+1 MARR
+2 DATE 19 APR 1912
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 21 об.–22, кадр 23, брак № 6
+2 NOTE В книге по старому стилю: 6 APR 1912.
 1 SOUR @S2126223143@
 2 PAGE Л. 143, мужская запись № 300
 1 SOUR @S2132219962@
@@ -5289,7 +5315,6 @@
 1 SOUR @S212227154@
 1 SOUR @S203782242310@
 1 _PUBLIC_MODE NAMEONLY
-1 FAMS @F86@
 1 SOUR @S213222689@
 0 @I174@ INDI
 1 NAME Антонина
@@ -5319,15 +5344,19 @@
 1 MARR Y
 1 SOUR @S212227154@
 1 SOUR @S203782242310@
-0 @F86@ FAM
-1 HUSB @I173@
-1 WIFE @H13@
 1 CHIL @H12@
-2 _INFERRED_COPARENT @I173@
-2 NOTE Марина — документально мать Сергея. В 1916 г. её законный муж и отец Антонины назван Ефимом Максимовым Ломановым из того же Лукьянова. Отчество Сергея согласуется с именем Ефима. Для подтверждения отцовства нужна запись о рождении Сергея около 1900 г. или прямой именной документ.
-2 SOUR @S13@
-2 SOUR @S212227154@
-1 _STATUS HYPOTHESIS
+1 CHIL @I405@
+1 CHIL @I406@
+1 CHIL @I407@
+1 CHIL @I408@
+1 CHIL @I409@
+1 CHIL @I410@
+1 SOUR @S5012@
+2 PAGE Л. 302 об.–303, кадр 347, муж. № 31
+1 SOUR @S5013@
+2 PAGE Кадры 37, 181, 279, 431
+1 SOUR @S5014@
+2 PAGE Кадры 118 и 234
 0 @S2132219962@ SOUR
 1 TITL ЦГА Москвы: рождение и крещение Наталии, дочери Фёдора Ломанова, 1917
 1 NOTE Ф. 2132, оп. 2, д. 199, скан 62, женская запись № 147, Ильинская церковь села Черкизова. https://ya.ru/archive/catalog/19875a8d-b1d2-4ec0-b985-ed9ea267ac6a/62
@@ -6067,4 +6096,969 @@
 1 TITL Ревизия государственных поселян из удельных Базарной Кеньши, 1858
 1 NOTE ГАПО, ф. 60, оп. 4, д. 405, л. 36 об.–37, двор № 16, прежде № 18. Параллельная запись, не независимое событие.
 1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48848&ItemType=5
+0 @I396@ INDI
+1 NAME Константин Тимофеев /Ломанов/
+2 GIVN Константин Тимофеев
+2 SURN Ломанов
+2 ROMN Konstantin Timofeev /Lomanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Konstantin Timofeev
+3 SURN Lomanov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+1 FAMS @F5010@
+1 _PUBLIC_MODE NAMEONLY
+0 @I397@ INDI
+1 NAME Татиана Иларионова
+2 GIVN Татиана Иларионова
+2 ROMN Tatiana Ilarionova
+3 TYPE Cyrillic transliteration
+3 GIVN Tatiana Ilarionova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+1 FAMS @F5010@
+1 _PUBLIC_MODE NAMEONLY
+0 @I398@ INDI
+1 NAME Дарья
+2 GIVN Дарья
+2 ROMN Darya
+3 TYPE Cyrillic transliteration
+3 GIVN Darya
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5012@
+2 PAGE Л. 69 об.–70, кадр 90, жен. № 5
+1 BIRT
+2 DATE 24 MAR 1894
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 69 об.–70, кадр 90, жен. № 5
+2 NOTE В книге по старому стилю: 12 MAR 1894.
+1 CHR
+2 DATE 25 MAR 1894
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 69 об.–70, кадр 90, жен. № 5
+2 NOTE В книге по старому стилю: 13 MAR 1894.
+1 FAMC @F5010@
+0 @I399@ INDI
+1 NAME Иоанн
+2 GIVN Иоанн
+2 ROMN Ioann
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5012@
+2 PAGE Л. 216 об.–217, кадр 254, муж. № 3
+1 BIRT
+2 DATE 4 MAR 1898
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 216 об.–217, кадр 254, муж. № 3
+2 NOTE В книге по старому стилю: 20 FEB 1898.
+1 CHR
+2 DATE 5 MAR 1898
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 216 об.–217, кадр 254, муж. № 3
+2 NOTE В книге по старому стилю: 21 FEB 1898.
+1 FAMC @F5010@
+0 @I400@ INDI
+1 NAME Сергий Константинович /Ломанов/
+2 GIVN Сергий Константинович
+2 SURN Ломанов
+2 ROMN Sergiy Konstantinovich /Lomanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergiy Konstantinovich
+3 SURN Lomanov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5012@
+2 PAGE Л. 301 об.–302, кадр 346, муж. № 30
+1 BIRT
+2 DATE 2 OCT 1900
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 301 об.–302, кадр 346, муж. № 30
+2 NOTE В книге по старому стилю: 19 SEP 1900.
+1 CHR
+2 DATE 3 OCT 1900
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 301 об.–302, кадр 346, муж. № 30
+2 NOTE В книге по старому стилю: 20 SEP 1900.
+1 FAMC @F5010@
+0 @I401@ INDI
+1 NAME Ирина
+2 GIVN Ирина
+2 ROMN Irina
+3 TYPE Cyrillic transliteration
+3 GIVN Irina
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Л. 40 об.–41, кадр 42, жен. № 13
+1 BIRT
+2 DATE 15 APR 1903
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 40 об.–41, кадр 42, жен. № 13
+2 NOTE В книге по старому стилю: 2 APR 1903.
+1 CHR
+2 DATE 16 APR 1903
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 40 об.–41, кадр 42, жен. № 13
+2 NOTE В книге по старому стилю: 3 APR 1903.
+1 FAMC @F5010@
+0 @I402@ INDI
+1 NAME Марфа
+2 GIVN Марфа
+2 ROMN Marfa
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Л. 84 об.–85, кадр 91, жен. № 14
+1 BIRT
+2 DATE 15 JUL 1904
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 84 об.–85, кадр 91, жен. № 14
+2 SOUR @S5021@
+3 PAGE Л. 670 об.–671, кадр 676
+2 NOTE В книге по старому стилю: 2 JUL 1904.
+1 CHR
+2 DATE 16 JUL 1904
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 84 об.–85, кадр 91, жен. № 14
+2 SOUR @S5021@
+3 PAGE Л. 670 об.–671, кадр 676
+2 NOTE В книге по старому стилю: 3 JUL 1904.
+1 FAMC @F5010@
+0 @I403@ INDI
+1 NAME Николай
+2 GIVN Николай
+2 ROMN Nikolai
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolai
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Л. 361 об.–362, кадр 374, муж. № 15
+1 BIRT
+2 DATE 18 JUN 1910
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 361 об.–362, кадр 374, муж. № 15
+2 NOTE В книге по старому стилю: 5 JUN 1910.
+1 CHR
+2 DATE 19 JUN 1910
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 361 об.–362, кадр 374, муж. № 15
+2 NOTE В книге по старому стилю: 6 JUN 1910.
+1 FAMC @F5010@
+0 @I404@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+2 PAGE Л. 61 об.–62, кадр 62, жен. № 19
+1 BIRT
+2 DATE 7 JUL 1913
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 61 об.–62, кадр 62, жен. № 19
+2 NOTE В книге по старому стилю: 24 JUN 1913.
+1 CHR
+2 DATE 8 JUL 1913
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 61 об.–62, кадр 62, жен. № 19
+2 NOTE В книге по старому стилю: 25 JUN 1913.
+1 DEAT
+2 DATE 22 JUL 1913
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 87 об.–88, кадр 88, жен. № 23
+2 SOUR @S5016@
+3 PAGE Л. 726 об.–727, кадр 734
+2 NOTE В книге по старому стилю: 9 JUL 1913.
+1 BURI
+2 DATE 23 JUL 1913
+1 FAMC @F5010@
+0 @I405@ INDI
+1 NAME Павел
+2 GIVN Павел
+2 ROMN Pavel
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Кадр 37
+1 BIRT
+2 DATE 1903
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 37
+1 FAMC @F85@
+0 @I406@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 ROMN Maria
+3 TYPE Cyrillic transliteration
+3 GIVN Maria
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Кадр 181
+1 BIRT
+2 DATE 1906
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 181
+1 FAMC @F85@
+0 @I407@ INDI
+1 NAME Евфросиния
+2 GIVN Евфросиния
+2 ROMN Evfrosiniya
+3 TYPE Cyrillic transliteration
+3 GIVN Evfrosiniya
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Кадр 279
+1 BIRT
+2 DATE 1908
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 279
+1 FAMC @F85@
+0 @I408@ INDI
+1 NAME Михаил
+2 GIVN Михаил
+2 ROMN Mikhail
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Кадр 431
+1 BIRT
+2 DATE 1911
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 431
+1 DEAT
+2 DATE 14 JUL 1918
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Кадр 300, муж. № 14
+2 SOUR @S5018@
+3 PAGE Дублет записи об умершем Михаиле
+2 NOTE Дата в написании книги: 14 JUL 1918.
+1 FAMC @F85@
+0 @I409@ INDI
+1 NAME Марина
+2 GIVN Марина
+2 ROMN Marina
+3 TYPE Cyrillic transliteration
+3 GIVN Marina
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+2 PAGE Кадр 118
+1 BIRT
+2 DATE 1914
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Кадр 118
+1 FAMC @F85@
+0 @I410@ INDI
+1 NAME Ольга
+2 GIVN Ольга
+2 ROMN Olga
+3 TYPE Cyrillic transliteration
+3 GIVN Olga
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+2 PAGE Л. 230 об.–231, кадр 234, жен. № 15
+1 BIRT
+2 DATE 12 JUL 1917
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 230 об.–231, кадр 234, жен. № 15
+2 NOTE В книге по старому стилю: 29 JUN 1917.
+1 DEAT
+2 DATE 16 JUL 1917
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 249 об.–250, кадр 253, жен. № 17
+2 NOTE В книге по старому стилю: 3 JUL 1917.
+1 FAMC @F85@
+0 @I411@ INDI
+1 NAME Григорий Степанов /Горшков/
+2 GIVN Григорий Степанов
+2 SURN Горшков
+2 ROMN Grigoriy Stepanov /Gorshkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Stepanov
+3 SURN Gorshkov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+2 PAGE Л. 94 об.–95, кадр 95, муж. № 29
+1 BIRT
+2 DATE 16 JAN 1878
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Л. 253 об.–254, кадр 257, муж. № 2
+2 NOTE В книге по старому стилю: 4 JAN 1878.
+1 CHR
+2 DATE 17 JAN 1878
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Л. 253 об.–254, кадр 257, муж. № 2
+2 NOTE В книге по старому стилю: 5 JAN 1878.
+1 DEAT
+2 DATE 12 NOV 1913
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 CAUS Чахотка
+2 SOUR @S5014@
+3 PAGE Л. 94 об.–95, кадр 95, муж. № 29
+2 SOUR @S5016@
+3 PAGE Л. 733 об.–734, кадр 741
+2 NOTE В книге по старому стилю: 30 OCT 1913.
+1 BURI
+2 DATE 13 NOV 1913
+1 FAMS @F5011@
+1 FAMC @F5013@
+0 @I412@ INDI
+1 NAME Наталия Евдокимова /Барышникова/
+2 GIVN Наталия Евдокимова
+2 SURN Барышникова
+2 ROMN Nataliya Evdokimova /Baryshnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Evdokimova
+3 SURN Baryshnikova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+2 PAGE Л. 237 об.–238, кадр 241, брак № 1
+1 NAME Наталия Евдокимова /Горшкова/
+2 TYPE aka
+2 GIVN Наталия Евдокимова
+2 SURN Горшкова
+2 ROMN Nataliya Evdokimova /Gorshkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Evdokimova
+3 SURN Gorshkova
+1 BIRT
+2 DATE ABT 1879
+2 SOUR @S5014@
+3 PAGE Л. 237 об.–238, кадр 241, брак № 1
+2 SOUR @S5017@
+3 PAGE Л. 370 об.–371, кадр 373
+1 NOTE 38 лет при втором венчании в 1917 г. Это оценка года рождения, не прочитанная запись о рождении.
+1 FAMS @F5011@
+1 FAMS @F5012@
+0 @I413@ INDI
+1 NAME Елисавета /Горшкова/
+2 GIVN Елисавета
+2 SURN Горшкова
+2 ROMN Elisaveta /Gorshkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Elisaveta
+3 SURN Gorshkova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Л. 3 об.–4, кадр 5, жен. № 9
+1 BIRT
+2 DATE 19 APR 1902
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 3 об.–4, кадр 5, жен. № 9
+2 SOUR @S5019@
+3 PAGE Л. 723 об.–724, кадр 668
+2 NOTE В книге по старому стилю: 6 APR 1902.
+1 CHR
+2 DATE 20 APR 1902
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 3 об.–4, кадр 5, жен. № 9
+2 SOUR @S5019@
+3 PAGE Л. 723 об.–724, кадр 668
+2 NOTE В книге по старому стилю: 7 APR 1902.
+1 FAMC @F5011@
+0 @I414@ INDI
+1 NAME Александра /Горшкова/
+2 GIVN Александра
+2 SURN Горшкова
+2 ROMN Aleksandra /Gorshkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra
+3 SURN Gorshkova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Л. 78 об.–79, кадр 85, жен. № 7
+1 BIRT
+2 DATE 18 APR 1904
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 78 об.–79, кадр 85, жен. № 7
+2 NOTE В книге по старому стилю: 5 APR 1904.
+1 CHR
+2 DATE 19 APR 1904
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 78 об.–79, кадр 85, жен. № 7
+2 NOTE В книге по старому стилю: 6 APR 1904.
+1 FAMC @F5011@
+0 @I415@ INDI
+1 NAME Анна /Горшкова/
+2 GIVN Анна
+2 SURN Горшкова
+2 ROMN Anna /Gorshkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+3 SURN Gorshkova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Л. 167 об.–168, кадр 178, жен. № 3
+1 BIRT
+2 DATE 3 FEB 1906
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 167 об.–168, кадр 178, жен. № 3
+2 NOTE В книге по старому стилю: 21 JAN 1906.
+1 CHR
+2 DATE 4 FEB 1906
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 167 об.–168, кадр 178, жен. № 3
+2 NOTE В книге по старому стилю: 22 JAN 1906.
+1 FAMC @F5011@
+0 @I416@ INDI
+1 NAME Мария /Горшкова/
+2 GIVN Мария
+2 SURN Горшкова
+2 ROMN Maria /Gorshkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Maria
+3 SURN Gorshkova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Л. 260 об.–261, кадр 271, жен. № 4
+1 BIRT
+2 DATE 7 APR 1908
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 260 об.–261, кадр 271, жен. № 4
+2 SOUR @S5020@
+3 PAGE Л. 639 об.–640, кадр 641
+2 NOTE В книге по старому стилю: 25 MAR 1908.
+1 CHR
+2 DATE 8 APR 1908
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 260 об.–261, кадр 271, жен. № 4
+2 SOUR @S5020@
+3 PAGE Л. 639 об.–640, кадр 641
+2 NOTE В книге по старому стилю: 26 MAR 1908.
+1 FAMC @F5011@
+0 @I417@ INDI
+1 NAME Зинаида /Горшкова/
+2 GIVN Зинаида
+2 SURN Горшкова
+2 ROMN Zinaida /Gorshkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida
+3 SURN Gorshkova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Кадр 381, жен. № 26
+1 BIRT
+2 DATE 19 OCT 1910
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 381, жен. № 26
+2 NOTE В книге по старому стилю: 6 OCT 1910.
+1 CHR
+2 DATE 20 OCT 1910
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 381, жен. № 26
+2 NOTE В книге по старому стилю: 7 OCT 1910.
+1 DEAT
+2 DATE 7 FEB 1912
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 27 об.–28, кадр 29, жен. № 1
+2 NOTE В книге по старому стилю: 25 JAN 1912.
+1 BURI
+2 DATE 8 FEB 1912
+1 FAMC @F5011@
+0 @I418@ INDI
+1 NAME Клавдия /Горшкова/
+2 GIVN Клавдия
+2 SURN Горшкова
+2 ROMN Klavdiya /Gorshkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya
+3 SURN Gorshkova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+2 PAGE Л. 5 об.–6, кадр 7, жен. № 8
+1 BIRT
+2 DATE 18 MAY 1912
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 5 об.–6, кадр 7, жен. № 8
+2 NOTE В книге по старому стилю: 5 MAY 1912.
+1 CHR
+2 DATE 19 MAY 1912
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 5 об.–6, кадр 7, жен. № 8
+2 NOTE В книге по старому стилю: 6 MAY 1912.
+1 DEAT
+2 DATE 15 JUL 1912
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 39 об.–40, кадр 40, жен. № 24
+2 NOTE В книге по старому стилю: 2 JUL 1912.
+1 BURI
+2 DATE 16 JUL 1912
+1 FAMC @F5011@
+0 @I419@ INDI
+1 NAME Степан Феодоров /Барышников/
+2 GIVN Степан Феодоров
+2 SURN Барышников
+2 ROMN Stepan Feodorov /Baryshnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Feodorov
+3 SURN Baryshnikov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+1 FAMS @F5012@
+1 FAMS @F5014@
+1 _PUBLIC_MODE NAMEONLY
+0 @I420@ INDI
+1 NAME Степан Яковлев /Горшков/
+2 GIVN Степан Яковлев
+2 SURN Горшков
+2 ROMN Stepan Yakovlev /Gorshkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Yakovlev
+3 SURN Gorshkov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+1 FAMS @F5013@
+1 _PUBLIC_MODE NAMEONLY
+0 @I421@ INDI
+1 NAME Ольга Стефанова
+2 GIVN Ольга Стефанова
+2 ROMN Olga Stefanova
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Stefanova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+1 FAMS @F5013@
+1 _PUBLIC_MODE NAMEONLY
+0 @I422@ INDI
+1 NAME Афанасий Степанов /Горшков/
+2 GIVN Афанасий Степанов
+2 SURN Горшков
+2 ROMN Afanasiy Stepanov /Gorshkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Stepanov
+3 SURN Gorshkov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5011@
+2 PAGE Л. 140 об.–141, кадр 153, муж. № 2
+1 BIRT
+2 DATE 28 JAN 1887
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE Л. 140 об.–141, кадр 153, муж. № 2
+2 NOTE В книге по старому стилю: 16 JAN 1887.
+1 CHR
+2 DATE 30 JAN 1887
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE Л. 140 об.–141, кадр 153, муж. № 2
+2 NOTE В книге по старому стилю: 18 JAN 1887.
+1 FAMC @F5013@
+1 FAMS @F5015@
+0 @I423@ INDI
+1 NAME Евдокия Тимофеева
+2 GIVN Евдокия Тимофеева
+2 ROMN Evdokiya Timofeeva
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Timofeeva
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5011@
+2 PAGE Л. 152 об.–153, кадр 165, венчание № 3
+1 DEAT
+2 DATE 22 FEB 1917
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 243 об.–244, кадр 247, жен. № 6
+2 SOUR @S5017@
+3 PAGE Л. 378 об.–379, кадр 381
+2 NOTE В книге по старому стилю: 9 FEB 1917.
+1 BURI
+2 DATE 24 FEB 1917
+1 FAMS @F5014@
+0 @I424@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5011@
+2 PAGE Кадр 306
+1 BIRT
+2 DATE 1891
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE Кадр 306
+1 FAMC @F5014@
+0 @I425@ INDI
+1 NAME Александр
+2 GIVN Александр
+2 ROMN Aleksandr
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5012@
+2 PAGE Кадр 47
+1 BIRT
+2 DATE 1893
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 47
+1 FAMC @F5014@
+0 @I426@ INDI
+1 NAME Варвара Степанова /Барышникова/
+2 GIVN Варвара Степанова
+2 SURN Барышникова
+2 ROMN Varvara Stepanova /Baryshnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Stepanova
+3 SURN Baryshnikova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5012@
+2 PAGE Кадр 97
+1 BIRT
+2 DATE 1894
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 97
+1 FAMC @F5014@
+1 FAMS @F5015@
+0 @I427@ INDI
+1 NAME Мария Степанова /Барышникова/
+2 GIVN Мария Степанова
+2 SURN Барышникова
+2 ROMN Maria Stepanova /Baryshnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Maria Stepanova
+3 SURN Baryshnikova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5012@
+2 PAGE Кадр 216
+1 BIRT
+2 DATE 1897
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 216
+1 FAMC @F5014@
+1 FAMS @F5016@
+0 @I428@ INDI
+1 NAME Иоанн
+2 GIVN Иоанн
+2 ROMN Ioann
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Кадр 90
+1 BIRT
+2 DATE 1904
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 90
+1 FAMC @F5014@
+0 @I429@ INDI
+1 NAME Александр
+2 GIVN Александр
+2 ROMN Aleksandr
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Кадр 329
+1 BIRT
+2 DATE 1909
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 329
+1 FAMC @F5014@
+0 @I430@ INDI
+1 NAME Серафима
+2 GIVN Серафима
+2 ROMN Serafima
+3 TYPE Cyrillic transliteration
+3 GIVN Serafima
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Кадр 424
+1 BIRT
+2 DATE 1911
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 424
+1 FAMC @F5014@
+0 @I431@ INDI
+1 NAME Константин
+2 GIVN Константин
+2 ROMN Konstantin
+3 TYPE Cyrillic transliteration
+3 GIVN Konstantin
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+2 PAGE Л. 273 об.–274, кадр 277, муж. № 28
+1 BIRT
+2 DATE 1918
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 273 об.–274, кадр 277, муж. № 28
+1 NOTE В графе даты рождения исправление; точную дату пока не переносим.
+1 FAMC @F5015@
+0 @I432@ INDI
+1 NAME Пётр Николаев /Шилов/
+2 GIVN Пётр Николаев
+2 SURN Шилов
+2 ROMN Pyotr Nikolaev /Shilov/
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Nikolaev
+3 SURN Shilov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+1 FAMS @F5016@
+1 _PUBLIC_MODE NAMEONLY
+0 @F5010@ FAM
+1 HUSB @I396@
+1 WIFE @I397@
+1 CHIL @I169@
+1 CHIL @I398@
+1 CHIL @I399@
+1 CHIL @I400@
+1 CHIL @I401@
+1 CHIL @I402@
+1 CHIL @I36@
+1 CHIL @I403@
+1 CHIL @I404@
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Л. 214 об.–215, кадр 225, муж. № 3
+0 @F5011@ FAM
+1 HUSB @I411@
+1 WIFE @I412@
+1 CHIL @I413@
+1 CHIL @I414@
+1 CHIL @I415@
+1 CHIL @I416@
+1 CHIL @I417@
+1 CHIL @I418@
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Л. 3 об.–4, кадр 5; л. 260 об.–261, кадр 271
+0 @F5012@ FAM
+1 HUSB @I419@
+1 WIFE @I412@
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+2 PAGE Л. 237 об.–238, кадр 241, брак № 1
+1 MARR
+2 DATE 25 APR 1917
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 237 об.–238, кадр 241, брак № 1
+2 SOUR @S5017@
+3 PAGE Л. 370 об.–371, кадр 373
+2 NOTE В книге по старому стилю: 12 APR 1917.
+0 @F5013@ FAM
+1 HUSB @I420@
+1 WIFE @I421@
+1 CHIL @I411@
+1 CHIL @I422@
+1 _STATUS CONFIRMED
+1 SOUR @S5010@
+2 PAGE Л. 253 об.–254, кадр 257, муж. № 2
+1 SOUR @S5011@
+2 PAGE Л. 140 об.–141, кадр 153, муж. № 2
+0 @F5014@ FAM
+1 HUSB @I419@
+1 WIFE @I423@
+1 CHIL @I424@
+1 CHIL @I425@
+1 CHIL @I426@
+1 CHIL @I427@
+1 CHIL @I428@
+1 CHIL @I429@
+1 CHIL @I430@
+1 _STATUS CONFIRMED
+1 SOUR @S5011@
+2 PAGE Л. 152 об.–153, кадр 165, венчание № 3
+1 MARR
+2 DATE 24 JAN 1887
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE Л. 152 об.–153, кадр 165, венчание № 3
+2 NOTE В книге по старому стилю: 12 JAN 1887.
+0 @F5015@ FAM
+1 HUSB @I422@
+1 WIFE @I426@
+1 CHIL @I431@
+1 _STATUS CONFIRMED
+1 SOUR @S5018@
+2 PAGE Л. 385 об.–386, кадр 393, брак № 1
+1 MARR
+2 DATE 7 JAN 1918
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5018@
+3 PAGE Л. 385 об.–386, кадр 393, брак № 1
+2 NOTE Дата в написании книги: 7 JAN 1918.
+0 @F5016@ FAM
+1 HUSB @I432@
+1 WIFE @I427@
+1 _STATUS CONFIRMED
+1 SOUR @S5014@
+2 PAGE Л. 280 об.–281, кадр 284, брак № 2
+1 MARR
+2 DATE 11 FEB 1918
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 280 об.–281, кадр 284, брак № 2
+2 NOTE Дата в написании книги: 11 FEB 1918.
+0 @S5010@ SOUR
+1 TITL Лукьяново, метрическая книга 1869–1881
+1 NOTE ГАКО, Ф-33, оп. 6, д. 1357.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/7772481
+0 @S5011@ SOUR
+1 TITL Лукьяново, метрическая книга 1882–1891
+1 NOTE ГАКО, Ф-33, оп. 6, д. 1358.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/7772512
+0 @S5012@ SOUR
+1 TITL Лукьяново, метрическая книга 1892–1901
+1 NOTE ГАКО, Ф-33, оп. 6, д. 1359.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/7772543
+0 @S5013@ SOUR
+1 TITL Лукьяново, метрическая книга 1902–1911
+1 NOTE ГАКО, Ф-33, оп. 6, д. 1360.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/7772574
+0 @S5014@ SOUR
+1 TITL Лукьяново, метрическая книга 1912–1919
+1 NOTE ГАКО, Ф-33, оп. 6, д. 1361.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/7772609
+0 @S5015@ SOUR
+1 TITL Лукьяново, консисторский экземпляр, 1907
+1 NOTE ГАКО, Ф-33, оп. 4, д. 566.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37175180
+0 @S5016@ SOUR
+1 TITL Лукьяново, консисторский экземпляр, 1913
+1 NOTE ГАКО, Ф-33, оп. 4, д. 578.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37214644
+0 @S5017@ SOUR
+1 TITL Лукьяново, консисторский экземпляр, 1917
+1 NOTE ГАКО, Ф-33, оп. 4, д. 589.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37216793
+0 @S5018@ SOUR
+1 TITL Лукьяново, консисторский экземпляр, 1918
+1 NOTE ГАКО, Ф-33, оп. 4, д. 591.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37218832
+0 @S5019@ SOUR
+1 TITL Лукьяново, консисторский экземпляр, 1902
+1 NOTE ГАКО, Ф-33, оп. 4, д. 556.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37171226
+0 @S5020@ SOUR
+1 TITL Лукьяново, консисторский экземпляр, 1908
+1 NOTE ГАКО, Ф-33, оп. 4, д. 568.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37176099
+0 @S5021@ SOUR
+1 TITL Лукьяново, консисторский экземпляр, 1904
+1 NOTE ГАКО, Ф-33, оп. 4, д. 560.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37173594
 0 TRLR
