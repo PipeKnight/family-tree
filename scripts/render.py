@@ -16,11 +16,13 @@ HISTORICAL_ESTIMATED_BIRTH = 1918
 # Intentionally conservative: a recent death, even when genuine, is not
 # needed for this historical-only public prototype.
 HISTORICAL_DEATH = 1975
-# Dates already visible in an explicitly approved and publicly posted headstone.
+# Reviewed dates transcribed from headstones for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
-PUBLISHED_HEADSTONE_DATES = {
+VETTED_HEADSTONE_DATES = {
     "@I29@": ("20 JUL 1915", "27 NOV 1987"),
     "@I30@": ("6 JUL 1913", "4 MAY 1982"),
+    "@I31@": ("17 NOV 1898", "11 AUG 1980"),
+    "@I32@": ("31 MAR 1908", "16 MAY 1987"),
 }
 
 
@@ -445,7 +447,7 @@ def build_data(roots, public=False, bookmarks=None):
             # A supplied nonhistorical death date is not waived by an old birth.
             if died["date"]:
                 eligible = historical_date(died["date"], HISTORICAL_DEATH) or (
-                    PUBLISHED_HEADSTONE_DATES.get(ref) == (born["date"], died["date"])
+                    VETTED_HEADSTONE_DATES.get(ref) == (born["date"], died["date"])
                 )
             else:
                 birth_date = born["date"]
