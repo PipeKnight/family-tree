@@ -433,7 +433,14 @@ function kinFor(id) {
         }
       }
     }
-    for(const sibling of f.children)add("siblings",sibling,f.status);
+    // A one-parent household supports a sibling link through that parent,
+    // but does not tell us whether the children's other parents were the same.
+    const shared=f.partners.length===1&&!f.distinctParentage?people[f.partners[0]]:null;
+    const confirmed=f.status==="confirmed";
+    const scope=shared?.sex==="M"?(confirmed?"Общий отец":"Возможный общий отец"):
+      shared?.sex==="F"?(confirmed?"Общая мать":"Возможная общая мать"):
+      (confirmed?"Общий родитель":"Возможный общий родитель");
+    for(const sibling of f.children)add("siblings",sibling,f.status,shared?scope+": "+shared.name:"");
   }
   for(const fid of people[id].asParent){
     const f=families[fid];
