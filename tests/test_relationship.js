@@ -42,6 +42,14 @@ test("public sex alone names target, never role, name, or co-parentage",()=>{
   assert.deepEqual(routes("no","a").groups,[]);
   assert.equal(names("b","b")[0],"один и тот же человек");
 });
+test("confirmed sibling group adds siblings without duplicating known-parent paths",()=>{
+  const {family,names,routes}=fixture({a:"M",b:"M",c:"F",mother:"F",father:"M"});
+  family(["father","mother"],["a","b"]);
+  family([],["a","b","c"]);
+  assert.deepEqual(names("a","b"),["брат"]);
+  assert.deepEqual(names("a","c"),["сестра"]);
+  assert.equal(routes("a","c").groups[0].paths[0][0].kind,"sib");
+});
 test("sibling group does not introduce a parent; statuses belong to edges",()=>{
   const {family,names,routes}=fixture({a:"M",b:"F",c:"?"});
   family([],["a","b"],"hypothesis");family([],["a","c"],"unverified");

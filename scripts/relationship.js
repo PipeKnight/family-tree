@@ -20,7 +20,7 @@ const FamilyRelationships = (() => {
       if(!ps.length) for(let i=0;i<cs.length;i++) for(const c of cs.slice(i+1)) pair(cs[i],c,"sib",f.status,household);
     }
     function redundantSibling(e){
-      if(e.kind!=="sib" || e.status==="confirmed")return false;
+      if(e.kind!=="sib")return false;
       // This shortcut says only that the two people are siblings. A shared
       // confirmed parent already supports that very same step. Drop it
       // before searching, so it cannot hide a genuinely different route.
