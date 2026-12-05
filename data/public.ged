@@ -867,7 +867,6 @@
 1 DEAT
 2 DATE 25 FEB 2013
 1 SOUR @S5022@
-1 FAMC @F5017@
 0 @I42@ INDI
 1 NAME Галина Павловна /Масленникова/
 2 GIVN Галина Павловна
@@ -1190,11 +1189,25 @@
 0 @F13@ FAM
 1 WIFE @I29@
 1 HUSB @I30@
-1 CHIL @I41@
 1 _STATUS CONFIRMED
+1 SOUR @S80@
+1 CHIL @I434@
+2 SOUR @S5023@
+1 CHIL @I435@
+2 SOUR @S5023@
+1 CHIL @I41@
+2 SOUR @S5023@
+1 CHIL @I436@
+2 SOUR @S5023@
+1 CHIL @I437@
+2 SOUR @S5023@
+1 CHIL @I438@
+2 SOUR @S5023@
 1 CHIL @I164@
 2 SOUR @S80@
-1 SOUR @S80@
+2 SOUR @S5023@
+1 SOUR @S5023@
+1 NOTE Дети перечислены по старшинству по семейному свидетельству.
 0 @F14@ FAM
 1 HUSB @I31@
 1 WIFE @I32@
@@ -3964,7 +3977,6 @@
 1 _STATUS CONFIRMED
 1 FAMC @F13@
 1 FAMS @F81@
-1 FAMC @F5017@
 0 @I165@ INDI
 1 NAME О***а Г***а
 1 _PUBLIC Y
@@ -7133,78 +7145,86 @@
 1 _STATUS CONFIRMED
 1 FAMC @F30@
 0 @I434@ INDI
-1 NAME Вера
-2 GIVN Вера
-2 ROMN Vera
+1 NAME Вера Валентиновна /Масленникова/
+2 GIVN Вера Валентиновна
+2 SURN Масленникова
+2 ROMN Vera Valentinovna /Maslennikova/
 3 TYPE Cyrillic transliteration
-3 GIVN Vera
+3 GIVN Vera Valentinovna
+3 SURN Maslennikova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS CONFIRMED
-1 FAMC @F5017@
+1 FAMC @F13@
 1 SOUR @S5022@
+1 SOUR @S5023@
 0 @I435@ INDI
-1 NAME Владимир
-2 GIVN Владимир
-2 ROMN Vladimir
+1 NAME Владимир Валентинович /Масленников/
+2 GIVN Владимир Валентинович
+2 SURN Масленников
+2 ROMN Vladimir Valentinovich /Maslennikov/
 3 TYPE Cyrillic transliteration
-3 GIVN Vladimir
+3 GIVN Vladimir Valentinovich
+3 SURN Maslennikov
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX M
 1 _STATUS CONFIRMED
-1 FAMC @F5017@
+1 FAMC @F13@
 1 SOUR @S5022@
+1 SOUR @S5023@
 0 @I436@ INDI
-1 NAME Лидия
-2 GIVN Лидия
-2 ROMN Lidiya
+1 NAME Лидия Валентиновна /Масленникова/
+2 GIVN Лидия Валентиновна
+2 SURN Масленникова
+2 ROMN Lidiya Valentinovna /Maslennikova/
 3 TYPE Cyrillic transliteration
-3 GIVN Lidiya
+3 GIVN Lidiya Valentinovna
+3 SURN Maslennikova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS CONFIRMED
-1 FAMC @F5017@
+1 FAMC @F13@
 1 SOUR @S5022@
+1 SOUR @S5023@
 0 @I437@ INDI
-1 NAME Людмила
-2 GIVN Людмила
-2 ROMN Lyudmila
+1 NAME Людмила Валентиновна /Масленникова/
+2 GIVN Людмила Валентиновна
+2 SURN Масленникова
+2 ROMN Lyudmila Valentinovna /Maslennikova/
 3 TYPE Cyrillic transliteration
-3 GIVN Lyudmila
+3 GIVN Lyudmila Valentinovna
+3 SURN Maslennikova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS CONFIRMED
-1 FAMC @F5017@
+1 FAMC @F13@
 1 SOUR @S5022@
+1 SOUR @S5023@
 0 @I438@ INDI
-1 NAME Надежда
-2 GIVN Надежда
-2 ROMN Nadezhda
+1 NAME Надежда Валентиновна /Масленникова/
+2 GIVN Надежда Валентиновна
+2 SURN Масленникова
+2 ROMN Nadezhda Valentinovna /Maslennikova/
 3 TYPE Cyrillic transliteration
-3 GIVN Nadezhda
+3 GIVN Nadezhda Valentinovna
+3 SURN Maslennikova
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS CONFIRMED
-1 FAMC @F5017@
+1 FAMC @F13@
 1 SOUR @S5022@
-0 @F5017@ FAM
-1 CHIL @I434@
-1 CHIL @I435@
-1 CHIL @I41@
-1 CHIL @I436@
-1 CHIL @I437@
-1 CHIL @I438@
-1 CHIL @I164@
-1 _STATUS CONFIRMED
-1 SOUR @S5022@
-1 NOTE Семь братьев и сестёр перечислены по старшинству. Родители в этом списке не названы. Подтверждённое отцовство и материнство Валерия и Геннадия остаётся в отдельной записи.
+1 SOUR @S5023@
 0 @S5022@ SOUR
 1 TITL Прямое семейное свидетельство от 4 декабря 2026 г.
 1 NOTE Уточнены даты жизни Валерия и Людмилы, состав ближайшей семьи и список братьев и сестёр Валерия по старшинству.
 1 NOTE Семейное сообщение, не актовая запись. Переписка не публикуется.
+0 @S5023@ SOUR
+1 TITL Семейное уточнение об общих родителях семерых Масленниковых
+1 NOTE Подтверждено, что Валентин Павлович Масленников и Мария Владимировна — родители всех семерых детей из семейного списка от 4 декабря 2026 года.
+1 NOTE Для пяти вновь названных детей отчество и фамилия даны по подтверждённому отцу и семье, а не по прочитанным именным актам.
 0 TRLR

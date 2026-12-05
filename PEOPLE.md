@@ -74,9 +74,9 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
 | Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
 | Васса Матвеева Масленикова | Vassa Matveeva Maslenikova | Масленикова Васса Матвеева |
-| Вера | Vera |  |
+| Вера Валентиновна Масленникова | Vera Valentinovna Maslennikova | Масленникова Вера Валентиновна |
 | Виктор Васильевич | Viktor Vasilevich |  |
-| Владимир | Vladimir |  |
+| Владимир Валентинович Масленников | Vladimir Valentinovich Maslennikov | Масленников Владимир Валентинович |
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
 | Гаврил Титов | Gavril Titov |  |
 | Галина Павловна Масленникова | Galina Pavlovna Maslennikova | Масленникова Галина Павловна |
@@ -171,7 +171,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Ларион Иванов Меринов | Larion Ivanov Merinov | Меринов Ларион Иванов |
 | Леонид Петрович Ломанов | Leonid Petrovich Lomanov | Ломанов Леонид Петрович |
 | Леонтий Ефимов Маслеников | Leonty Efimov Maslenikov | Маслеников Леонтий Ефимов |
-| Лидия | Lidiya |  |
+| Лидия Валентиновна Масленникова | Lidiya Valentinovna Maslennikova | Масленникова Лидия Валентиновна |
 | Лидия Ивановна Фалькова | Lidiya Ivanovna Falkova | Фалькова Лидия Ивановна |
 | Лидия Филипповна Отставнова | Lidiya Filippovna Otstavnova | Отставнова Лидия Филипповна |
 | Лидия Филипповна Фалькова | Lidiya Filippovna Falkova | Фалькова Лидия Филипповна |
@@ -179,7 +179,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Лука Аксенов Позняков | Luka Aksenov Poznyakov | Позняков Лука Аксенов |
 | Лукерья Васильева | Lukerya Vasilyeva |  |
 | Лукерья Егорова | Lukerya Yegorova |  |
-| Людмила | Lyudmila |  |
+| Людмила Валентиновна Масленникова | Lyudmila Valentinovna Maslennikova | Масленникова Людмила Валентиновна |
 | Людмила Фёдоровна Масленникова | Lyudmila Fedorovna Maslennikova | Масленникова Людмила Фёдоровна |
 | Людмила Фёдоровна Немыкина | Lyudmila Fedorovna Nemykina | Немыкина Людмила Фёдоровна |
 | Мавра | Mavra |  |
@@ -232,7 +232,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаило Сидоров Сапожников | Mikhailo Sidorov Sapozhnikov | Сапожников Михаило Сидоров |
-| Надежда | Nadezhda |  |
+| Надежда Валентиновна Масленникова | Nadezhda Valentinovna Maslennikova | Масленникова Надежда Валентиновна |
 | Наталия Евдокимова Барышникова | Nataliya Evdokimova Baryshnikova | Барышникова Наталия Евдокимова |
 | Наталия Евдокимова Горшкова | Nataliya Evdokimova Gorshkova | Горшкова Наталия Евдокимова |
 | Наталия Фёдоровна | Nataliya Fyodorovna |  |
