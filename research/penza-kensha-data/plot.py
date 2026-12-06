@@ -1,6 +1,7 @@
 """Reproduce the figures in the Bazarnaya Kensha article with Matplotlib."""
 from collections import Counter, defaultdict
 from pathlib import Path
+from statistics import linear_regression
 
 import matplotlib
 
@@ -136,15 +137,30 @@ def population():
 
     fig, axes = plt.subplots(2, 1, figsize=(9.5, 6), sharex=True)
     fig.text(0.055, 0.965, "Базарная Кеньша в опубликованных учётах", size=17, weight="bold", va="top")
-    fig.text(0.055, 0.91, "Каждая точка — отдельный источник со своим способом учёта.", size=10, va="top")
+    fig.text(0.055, 0.91, "Точки — опубликованные данные; прямые — линейный тренд (МНК).", size=10, va="top")
     for ax, values, label, colour in zip(
         axes, (people, homes), ("Жители", "Дворы или хозяйства"), (RUSSIAN, NEUTRAL)
     ):
         points = [(year, value) for year, value in zip(years, values) if value is not None]
-        ax.scatter(*zip(*points), s=66, c=colour, zorder=3)
+        x, y = zip(*points)
+        slope, intercept = linear_regression(x, y)
+        ends = (min(x), max(x))
+        ax.plot(ends, [slope * year + intercept for year in ends],
+                color=colour, linewidth=1.8, alpha=0.76, zorder=2)
+        ax.scatter(x, y, s=66, c=colour, zorder=3, edgecolors="white", linewidths=0.6)
         for year, value in points:
-            ax.annotate(f"{value:,}".replace(",", " "), (year, value), xytext=(0, 8),
-                        textcoords="offset points", ha="center", color=INK)
+            special = year == 1897 and values is people
+            if special:
+                ax.scatter([year], [value], s=130, facecolor="white", edgecolor=MORDVIN,
+                           linewidth=2, zorder=4)
+                ax.scatter([year], [value], s=28, c=MORDVIN, zorder=5)
+            caption = f"{value:,}".replace(",", " ")
+            if special:
+                caption += " · 1897"
+            ax.annotate(caption, (year, value), xytext=(0, 10),
+                        textcoords="offset points", ha="center", zorder=6,
+                        color=MORDVIN if special else INK, weight="bold" if special else "normal",
+                        bbox={"facecolor": "white", "edgecolor": "none", "pad": 1.2, "alpha": .90})
         ax.set_ylim(0, max(value for _, value in points) * 1.2)
         ax.set_ylabel(label)
         ax.tick_params(length=0)
@@ -153,7 +169,8 @@ def population():
     axes[-1].set_xticks(years)
     axes[-1].set_xlim(min(years) - 6, max(years) + 6)
     fig.subplots_adjust(left=0.14, right=0.96, top=0.83, bottom=0.16, hspace=0.22)
-    fig.text(0.055, 0.064, "Источники и страницы — в таблице численности. Указатель 1917 г. подсчитан отдельно.", size=9)
+    fig.text(0.055, 0.071, "1897: 1 574 человека наличного населения; причина низкого итога не установлена.", size=9)
+    fig.text(0.055, 0.044, "Методы учёта различались. В тренды не включены карточки 1917 г.; в 1897 г. нет числа дворов.", size=9)
     fig.savefig(DATA / "population.png", dpi=180)
     plt.close(fig)
 
