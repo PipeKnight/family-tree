@@ -47,12 +47,16 @@ h1{font-size:clamp(2rem,4vw,3rem);margin:.2rem 0}.eyebrow{letter-spacing:.1em}he
 main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
 .toolbar{justify-content:space-between;margin-bottom:.75rem}.toolset{gap:.15rem;background:#e6eaec;border-radius:.68rem;padding:.2rem}
 .toolset a{display:flex;align-items:center;border:0;border-radius:.5rem;color:inherit;text-decoration:none;padding:.48rem .7rem;min-height:44px}
-.toolbar-link{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);text-underline-offset:.18em}
 .toolset [aria-current=page]{background:#fff;box-shadow:0 1px 5px #182c3f20;color:#104b48;font-weight:720}
 #finder{margin-bottom:.8rem}#finder .fields{display:grid;grid-template-columns:2fr 1fr;gap:.65rem}
 #finder #results{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));max-height:14rem}
 .panel{padding:clamp(.8rem,2vw,1.35rem)}#tree-panel{padding:0;overflow:hidden}
 .graph-head{padding:.75rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.graph-heading{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap}
+.group-toggle{display:inline-flex;align-items:center;gap:.48rem;min-height:38px;margin:0;padding:0 .65rem;border:1px solid var(--line);border-radius:.5rem;background:var(--surface);font-size:.84rem;cursor:pointer}
+.group-toggle:hover{border-color:var(--accent)}
+.group-toggle input{width:1rem;height:1rem;min-height:0;padding:0;margin:0;accent-color:var(--accent);flex:none}
+@media(pointer:coarse){.group-toggle{min-height:44px}}
 .graph-head h2{font-size:1.13rem;margin:0}.graph-head p{margin:0;font-size:.84rem}.graph-tools button,.graph-tools select{min-height:38px;margin:0;line-height:1.15}
 .graph-tools select{width:auto}.graph-tools button{font-weight:680}.graph-tools .zoom{min-width:40px;text-align:center}
 #stage{height:clamp(27rem,62vh,42rem);overflow:auto;position:relative;overscroll-behavior:contain;border-block:1px solid var(--line);isolation:isolate;background-color:#fdfefe;background-image:radial-gradient(#d8e1e4 .9px,transparent 1px);background-size:20px 20px;cursor:grab}
@@ -72,7 +76,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .identity-hint,.maiden-name{overflow-wrap:anywhere}
 .node .question{font:800 11px/1 system-ui;position:absolute;bottom:-4px;right:-5px;background:#fff2db;color:#7a4316;border:1px solid #d5ab7d;border-radius:50%;padding:3px 4px}
 .graph-foot{padding:.55rem .9rem;display:flex;align-items:center;justify-content:space-between;gap:.35rem 1rem;flex-wrap:wrap}.graph-foot p,.line-key{font-size:.78rem;color:var(--muted);margin:0}.sample{width:24px;border-top:2px solid #448074}.sample.hyp{border-top:2px dashed #9b724e}
-@media(max-width:680px){#stage{height:clamp(26rem,61vh,34rem)}.graph-head{display:block}.graph-tools{margin-top:.55rem}.toolbar button,.graph-tools button,.graph-tools select{min-height:44px}.graph-tools{gap:.3rem}.graph-tools select{max-width:11rem}.graph-foot{display:block}.line-key{margin-bottom:.2rem}#finder .fields{grid-template-columns:1fr}}
+@media(max-width:680px){#stage{height:clamp(26rem,61vh,34rem)}.graph-head{display:block}.graph-tools{margin-top:.55rem}.toolbar button,.graph-tools button,.graph-tools select{min-height:44px}.graph-tools{gap:.3rem}.graph-tools button{padding-inline:.55rem}.graph-tools select{max-width:11rem}.graph-foot{display:block}.line-key{margin-bottom:.2rem}#finder .fields{grid-template-columns:1fr}}
 .graph-foot .touch-hint{display:none}
 @media(pointer:coarse){.graph-foot .mouse-hint{display:none}.graph-foot .touch-hint{display:block}}
 #stage-shell{position:relative}
@@ -129,7 +133,6 @@ __RELATIONSHIP_CSS__
 <a href="?view=list" id="list-mode">Список и карточки</a>
 <a href="?view=relationship" id="relationship-mode">Родство</a>
 </div>
-<a class="toolbar-link" id="kensha-research" href="https://github.com/PipeKnight/family-tree/blob/main/research/penza-kensha-origins.ru.md">Статья о Базарной Кеньше</a>
 <button type="button" id="search-toggle" aria-expanded="false" aria-controls="finder">Поиск по древу</button></div>
 <aside id="finder" aria-label="Поиск по древу" hidden>
 <div class="fields"><div><label for="query">Найти человека</label>
@@ -139,7 +142,8 @@ __RELATIONSHIP_CSS__
 <p id="count" class="muted" role="status"></p><ul id="results"></ul>
 </aside>
 <section class="panel" id="tree-panel" aria-label="Интерактивная схема древа">
-<div class="graph-head"><div><h2 id="graph-title" tabindex="-1">Семейные связи</h2><p id="graph-count" class="muted" aria-live="polite"></p></div>
+<div class="graph-head"><div class="graph-heading"><div><h2 id="graph-title" tabindex="-1">Семейные связи</h2><p id="graph-count" class="muted" aria-live="polite"></p></div>
+<label class="group-toggle"><input type="checkbox" id="show-all-groups" autocomplete="off" aria-controls="stage" aria-describedby="graph-count">Показать все отдельные группы</label></div>
 <div class="graph-tools" role="group" aria-label="Настройки схемы">
 <button type="button" id="smaller" class="zoom" aria-label="Уменьшить масштаб">−</button><button type="button" id="larger" class="zoom" aria-label="Увеличить масштаб">+</button>
 <output id="scale" aria-label="Масштаб">100%</output><button type="button" id="fit">Вместить</button><button type="button" id="home">К началу</button>
@@ -159,7 +163,7 @@ __RELATIONSHIP_CSS__
 <section class="panel" id="relationship-panel" aria-label="Определение родства" hidden></section>
 </main>
 __PUBLIC_NAME_INDEX__
-<footer class="site-footer"><a href="https://github.com/PipeKnight/family-tree">Исходный репозиторий на GitHub</a><a href="https://pipeknight.github.io/contacts/">Связаться со мной</a></footer>
+<footer class="site-footer"><a href="https://github.com/PipeKnight/family-tree">Исходный репозиторий на GitHub</a><a id="kensha-research" href="__KENSHA_ARTICLE_HREF__">Статья о Базарной Кеньше</a><a href="https://pipeknight.github.io/contacts/">Связаться со мной</a></footer>
 <script type="application/json" id="tree-data">__GEDCOM_DATA__</script>
 <script>
 "use strict";
@@ -355,6 +359,18 @@ function viewURL(view,id="",query="",branch=""){
 const leaves = ids.filter(id=>people[id].masked && people[id].asChild.length && !people[id].asParent.length);
 const broadest = groups.reduce((a,b)=>a.length>=b.length?a:b);
 const homePerson = Object.hasOwn(people,model.home) ? model.home : leaves.length === 1 ? leaves[0] : broadest.reduce((a,b)=>Number(people[b].asChild.length>0)+Number(people[b].asParent.length>0)>Number(people[a].asChild.length>0)+Number(people[a].asParent.length>0)?b:a);
+function boardGroupsWithMatchingSurnames(components,records,main){
+  // Match recorded surnames, not patronymics or masked labels. Treat standard
+  // Russian masculine/feminine forms as the same family name.
+  const key=value=>value.normalize("NFC").toLocaleLowerCase("ru").replace(/ё/g,"е")
+    .trim().replace(/\s+/g," ").replace(/[‐‑–]/g,"-").split("-").map(part=>
+      part.replace(/(ов|ев|ин)а$/u,"$1").replace(/([сц]к)ая$/u,"$1ий")).join("-");
+  const surnames=id=>records[id].masked?[]:(records[id].surnames??[]).map(key).filter(Boolean);
+  const known=new Set(components[main].flatMap(surnames));
+  return new Set(components.flatMap((members,i)=>
+    i===main||members.some(id=>surnames(id).some(s=>known.has(s)))?[i]:[]));
+}
+const matchingBoardGroups=boardGroupsWithMatchingSurnames(groups,people,groupByPerson.get(homePerson));
 let selected = null;
 let mode = "tree";
 
@@ -533,9 +549,9 @@ function fullProfile(id) {
   card.append(section,kinList(id));
   return card;
 }
-// Lay out the entire GEDCOM once. Selecting a person later only changes the
-// camera and their highlight. A disconnected record gets its own board area.
-function familyBoard() {
+// Lay out visible components. Selecting people within the current view only
+// moves the camera and highlight. Filters never alter the underlying graph.
+function familyBoard(visibleGroups=null) {
   // Leave room under two date lines, each of which can wrap.
   const GAP=184, ROW=240, PAD=44, TOP=65, HALF=26, BELOW_CARD=160;
   const familyMembers=f=>[...new Set([...f.partners,...f.children])];
@@ -945,7 +961,8 @@ function familyBoard() {
   place(mainTile,24,24,true);
   // One clearly labeled gallery for separate components. No visual or data
   // connections bridge component boxes.
-  const detached=parts.map((p,i)=>({p,i})).filter(({i})=>i!==main).sort((a,b)=>b.p.members.length-a.p.members.length||a.i-b.i);
+  const detached=parts.map((p,i)=>({p,i})).filter(({i})=>i!==main&&(!visibleGroups||visibleGroups.has(i)))
+    .sort((a,b)=>b.p.members.length-a.p.members.length||a.i-b.i);
   const startX=mainTile.w+118, shelfWidth=850;
   let x=startX,y=56,shelf=0,right=mainTile.w+24,bottom=mainTile.h+24;
   for(const {p,i} of detached){
@@ -961,7 +978,9 @@ const svgNS="http://www.w3.org/2000/svg";
 function svg(tag,attrs){const n=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n;}
 const stage=el("stage"),space=el("space"),world=el("world"),wires=el("wires"),dots=el("people");
 const detail=el("graph-details"), detailContent=el("detail-content");
-const diagram=familyBoard(), buttons=new Map();
+const groupToggle=el("show-all-groups"), buttons=new Map();
+const buildVisibleBoard=()=>familyBoard(groupToggle.checked?null:matchingBoardGroups);
+let diagram=buildVisibleBoard();
 let zoom=1, primed=false, activeCard=null, showDetail=false;
 const bound=(v,a,b)=>Math.max(a,Math.min(v,b));
 function sizeWorld(){
@@ -1001,6 +1020,7 @@ function magnify(value,sx=stage.clientWidth/2,sy=stage.clientHeight/2) {
   moveCamera(value,...cameraPoint(sx,sy),sx,sy);
 }
 function graph() {
+  buttons.clear();
   const regions=document.createDocumentFragment(), links=document.createDocumentFragment(), cards=document.createDocumentFragment();
   for(const z of diagram.regions){
     const box=create("div",undefined,"board-region"+(z.isMain?" primary-region":""));
@@ -1060,7 +1080,8 @@ function graph() {
     buttons.set(v.id,b);cards.append(b);
   }
   dots.replaceChildren(cards);
-  el("graph-count").textContent="На схеме: "+diagram.nodes.length;
+  const shown=diagram.nodes.length;
+  el("graph-count").textContent="На схеме: "+shown+(shown<ids.length?" из "+ids.length:"");
 }
 function boardSelection() {
   if(activeCard){activeCard.classList.remove("is-focus");activeCard.removeAttribute("aria-current");activeCard.setAttribute("aria-expanded","false");}
@@ -1082,6 +1103,28 @@ function boardSelection() {
   content.append(kinList(selected));
   detailContent.replaceChildren(content);detail.scrollTop=0;
 }
+function revealBoardGroup(id){
+  // A direct link or an explicit search selection must never open a blank
+  // card. Make the expanded filter state visible in the checkbox as well.
+  if(!id||diagram.position.has(id))return;
+  groupToggle.checked=true;
+  diagram=buildVisibleBoard();
+  if(primed){graph();sizeWorld();}
+}
+groupToggle.addEventListener("change",()=>{
+  const prior=diagram.position.get(selected);
+  diagram=buildVisibleBoard();
+  if(!primed)return;
+  graph();sizeWorld();
+  const next=diagram.position.get(selected);
+  if(selected&&!next){
+    selectPerson(homePerson,true,false);
+    focusCamera(homePerson,true);
+  }else{
+    boardSelection();
+    if(next&&prior&&(next.x!==prior.x||next.y!==prior.y))focusCamera(selected);
+  }
+});
 function finder(open){
   el("finder").hidden=!open;el("search-toggle").setAttribute("aria-expanded",String(open));
 }
@@ -1095,6 +1138,7 @@ function setMode(m){
   el(m+"-mode").setAttribute("aria-current","page");
   finder(m==="list");
   if(m==="tree"){
+    revealBoardGroup(selected);
     if(!primed){
       graph();primed=true;
       zoom=Math.min(1,Math.max(.82,stage.clientHeight*.82/424));
@@ -1221,6 +1265,7 @@ function selectPerson(id,updateHash,reveal=true) {
   selected=id;
   showDetail=reveal;
   if (mode === "tree") {
+    revealBoardGroup(id);
     if (updateHash && hashId() !== id) history.pushState(null,"","#" + id);
     listResults();navLinks();
     if(updateHash)finder(false);

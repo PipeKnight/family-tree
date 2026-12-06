@@ -25,6 +25,13 @@ python3 scripts/render.py --public data/public.ged dist/index.html
 python3 -m unittest discover -s tests -v
 ```
 
+For a local copy of the complete Pages site (including the Kensha article), install Pandoc and run:
+
+```sh
+python3 scripts/render.py --public --site data/public.ged dist/index.html
+python3 scripts/render_kensha_article.py dist
+```
+
 ## Updating the public tree
 
 Keep the full working GEDCOM outside this public repository. Commit only the reviewed public export at `data/public.ged`. The owner has opted to publish his name and birth details recorded in the family tree. His parents and sister appear only under masked names in the tree, with no dates or other personal details; they are excluded from the public name indexes. Other published people use their recorded Russian names and GEDCOM `ROMN` transliteration; unknown patronymics are left blank. Never add private notes, photographs, addresses, or contact details. Use stable GEDCOM IDs and cite publishable archival sources. The public renderer requires an explicit `1 _PUBLIC Y` marker on every individual, but CI is not a substitute for review: a rejected commit is still visible in Git history.
