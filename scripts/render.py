@@ -114,7 +114,6 @@ VLADIMIR_MASKED_XREFS = {"@I5701@", "@I5702@", "@I5703@", "@I5706@", "@I5707@", 
 # Only these interpretation phrases are individually approved for publication.
 # Keep general date, address and free-text restrictions in force.
 APPROVED_HEADSTONE_READINGS = {
-    ("@I166@", "BIRT"): "INT 1873 (возможно 1879)",
     ("@I105@", "BIRT"): "INT 1929 (возможно 1923)",
     ("@I105@", "DEAT"): "INT 1991 (чтение надгробия)",
     ("@I108@", "BIRT"): "INT 1939 (чтение надгробия)",
