@@ -454,6 +454,16 @@ class RendererTests(unittest.TestCase):
             self.assertRegex(generated,
                              r'<footer[^>]*>.*<a href="https://pipeknight\.github\.io/contacts/">Связаться со мной</a></footer>')
 
+    def test_historical_anna_is_public_without_invented_dates(self):
+        raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        data = renderer.build_data(renderer.parse(raw), public=True, bookmarks=bookmarks)
+        person = data["people"]["p162"]
+        self.assertFalse(person["masked"])
+        self.assertEqual(person["name"], "Анна Ивановна Лупашина")
+        for field in ("birth", "death"):
+            self.assertEqual(person[field], {"date": "", "place": ""})
+
     def test_graph_uses_recorded_sex_in_masked_and_public_records(self):
         tree = self.build((ROOT / "data/public.ged").read_text())
         self.assertTrue(any(p["sex"] == "F" for p in tree["people"].values()))

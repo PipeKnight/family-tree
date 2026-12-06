@@ -3777,11 +3777,18 @@
 2 DATE ABT 1918
 1 SOUR @S16@
 0 @I23@ INDI
-1 NAME А***а И***а /Л***а/
+1 NAME Анна Ивановна /Лупашина/
+2 GIVN Анна Ивановна
+2 SURN Лупашина
+2 ROMN Anna Ivanovna /Lupashina/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Ivanovna
+3 SURN Lupashina
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 FAMC @F04@
+1 SOUR @S16@
 0 @I26@ INDI
 1 NAME Александра Фёдоровна /Лупашина/
 2 GIVN Александра Фёдоровна

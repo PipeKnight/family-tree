@@ -41,6 +41,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Анна Григорьевна Горшкова | Anna Grigoryevna Gorshkova | Горшкова Анна Григорьевна |
 | Анна Григорьевна Меринова | Anna Grigorevna Merinova | Меринова Анна Григорьевна |
 | Анна Ефимова Масленикова | Anna Efimova Maslenikova | Масленикова Анна Ефимова |
+| Анна Ивановна Лупашина | Anna Ivanovna Lupashina | Лупашина Анна Ивановна |
 | Анна Константиновна Ломанова | Anna Konstantinovna Lomanova | Ломанова Анна Константиновна |
 | Анна Николаева Масленикова | Anna Nikolaeva Maslenikova | Масленикова Анна Николаева |
 | Анна Николаевна Масленикова | Anna Nikolaevna Maslenikova | Масленикова Анна Николаевна |
