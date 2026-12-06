@@ -116,7 +116,13 @@ LUKYANOVO_UNIONS_SOURCE = (
     "https://github.com/PipeKnight/family-tree/blob/main/"
     "research/lukyanovo-metrical-records.ru.md#горшковы-и-барышниковы"
 )
+LUKYANOVO_DAUGHTER_HISTORY = (
+    "Родной отец — Григорий Горшков. Степан Барышников стал отчимом после того, "
+    "как 25 апреля 1917 года обвенчался с её матерью Натальей Евдокимовной.",
+)
 REVIEWED_FAMILY_HISTORIES = {
+    "@H11@": ("Мария Григорьевна Ломанова", LUKYANOVO_DAUGHTER_HISTORY),
+    "@I167@": ("Елизавета Григорьевна Горшкова", LUKYANOVO_DAUGHTER_HISTORY),
     "@I166@": ("Наталья Евдокимовна Барышникова", (
         "В первом браке с Григорием Горшковым у Натальи родились шесть дочерей, "
         "в том числе Елизавета и Мария. Григорий умер 12 ноября 1913 года.",

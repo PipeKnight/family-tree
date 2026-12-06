@@ -24,20 +24,27 @@ class RendererTests(unittest.TestCase):
     def build(self, source=None, public=True):
         return renderer.build_data(renderer.parse(source or self.example), public)
 
-    def test_reviewed_lukyanovo_histories_are_scoped_to_four_public_cards(self):
+    def test_reviewed_lukyanovo_histories_are_scoped_to_six_public_cards(self):
         raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
         def snapshot(ged, public=True):
             return renderer.build_data(renderer.parse(ged), public, bookmarks=bookmarks)
 
         people = snapshot(raw)["people"]
-        expected = {"p181": "отчимом", "p331": "Дата их венчания пока не найдена",
+        expected = {"p7": "Степан Барышников стал отчимом", "p182": "Степан Барышников стал отчимом",
+                    "p181": "отчимом", "p331": "Дата их венчания пока не найдена",
                     "p339": "падчерицами", "p343": "уже после смерти Евдокии"}
         self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected))
         for key, wording in expected.items():
             history = people[key]["familyHistory"]
             self.assertIn(wording, " ".join(history["paragraphs"]))
             self.assertTrue(history["source"].endswith("#горшковы-и-барышниковы"))
+
+        graph = snapshot(raw)["families"]
+        for key in ("p7", "p182"):
+            self.assertIn("Родной отец — Григорий Горшков", people[key]["familyHistory"]["paragraphs"][0])
+            self.assertEqual({parent for fid in people[key]["asChild"]
+                              for parent in graph[fid]["partners"]}, {"p331", "p181"})
 
         private_render = snapshot(raw, public=False)["people"]
         self.assertEqual(private_render["p181"]["familyHistory"], people["p181"]["familyHistory"])
