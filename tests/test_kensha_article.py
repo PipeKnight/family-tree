@@ -73,10 +73,15 @@ class KenshaArticleTests(unittest.TestCase):
             source_ids = [a["id"] for name, a in tags[bibliography:]
                           if name == "h3" and a.get("id", "").startswith(source_prefix)]
             self.assertTrue(source_ids)
-            self.assertEqual(source_ids, [f"{source_prefix}{i}" for i in range(1, len(source_ids) + 1)])
+            # Keep citation numbers stable when a source moves to the research notes.
+            numbers = [int(source_id.removeprefix(source_prefix)) for source_id in source_ids]
+            self.assertEqual(numbers, sorted(set(numbers)))
             body_links = {a["href"] for name, a in tags[:bibliography] if name == "a"}
             citations = {href[1:] for href in body_links if href.startswith(f"#{source_prefix}")}
             self.assertEqual(citations, set(source_ids))
+            headings = {a.get("id") for name, a in tags if name in ("h2", "h3")}
+            self.assertIn("русские-мордва-эрзя-и-мокша-в-источниках", headings)
+            self.assertNotIn("происхождение-лупашиных", headings)
             project_url = "https://github.com/PipeKnight/family-tree/"
             self.assertFalse([href for href in body_links if href.startswith(("http://", "https://"))
                               and not href.startswith(project_url)])
