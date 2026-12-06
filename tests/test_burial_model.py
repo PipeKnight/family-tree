@@ -28,7 +28,12 @@ class BurialModelTests(unittest.TestCase):
             "p99": "INT 1981 (чтение надгробия)",
         }
         actual = {ref for ref, person in people.items() if person["burial"]["place"]}
-        self.assertEqual(actual, expected)
+        historical_deaths = {"p923": "2 MAY 1919", "p925": "11 AUG 1919"}
+        self.assertEqual(actual, expected | historical_deaths.keys())
+        historical_locality = "село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния"
+        for ref, death_date in historical_deaths.items():
+            self.assertEqual(people[ref]["burial"], {"date": "", "place": historical_locality})
+            self.assertEqual(people[ref]["death"], {"date": death_date, "place": historical_locality})
         for ref in expected:
             self.assertEqual(people[ref]["burial"], {"date":"", "place":"деревня Лукьяново, Малоярославецкий район, Калужская область, Россия"})
             death = {"date": death_dates.get(ref, ""), "place": ""}
@@ -41,7 +46,7 @@ class BurialModelTests(unittest.TestCase):
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
         people = render.build_data(render.parse(self.public), public=True, bookmarks=bookmarks)["people"]
         self.assertEqual(people["p181"]["name"], "Наталья Евдокимовна Барышникова")
-        self.assertEqual(people["p181"]["birth"], {"date": "INT 1873 (возможно 1879)", "place": ""})
+        self.assertEqual(people["p181"]["birth"], {"date": "22 AUG 1879", "place": ""})
         self.assertEqual(people["p181"]["death"]["date"], "1951")
         self.assertEqual(people["p7"]["birth"]["date"], "7 APR 1908")
         self.assertEqual(people["p96"]["birth"]["date"], "INT 1929 (возможно 1923)")
@@ -50,7 +55,7 @@ class BurialModelTests(unittest.TestCase):
 
     def test_unapproved_interpretation_text_never_renders(self):
         for changed in (
-            self.public.replace("INT 1873 (возможно 1879)", "INT 1873 (непроверенный адрес)"),
+            self.public.replace("INT 1929 (возможно 1923)", "INT 1929 (непроверенный адрес)"),
             self.public.replace("2-е число; месяц не читается", "личные сведения"),
         ):
             with self.subTest(changed=changed != self.public), self.assertRaises(ValueError):
