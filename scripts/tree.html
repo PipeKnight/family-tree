@@ -47,6 +47,7 @@ h1{font-size:clamp(2rem,4vw,3rem);margin:.2rem 0}.eyebrow{letter-spacing:.1em}he
 main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
 .toolbar{justify-content:space-between;margin-bottom:.75rem}.toolset{gap:.15rem;background:#e6eaec;border-radius:.68rem;padding:.2rem}
 .toolset a{display:flex;align-items:center;border:0;border-radius:.5rem;color:inherit;text-decoration:none;padding:.48rem .7rem;min-height:44px}
+.toolbar-link{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);text-underline-offset:.18em}
 .toolset [aria-current=page]{background:#fff;box-shadow:0 1px 5px #182c3f20;color:#104b48;font-weight:720}
 #finder{margin-bottom:.8rem}#finder .fields{display:grid;grid-template-columns:2fr 1fr;gap:.65rem}
 #finder #results{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));max-height:14rem}
@@ -123,7 +124,9 @@ __RELATIONSHIP_CSS__
 <a href="?view=tree" id="tree-mode" aria-current="page">Древо</a>
 <a href="?view=list" id="list-mode">Список и карточки</a>
 <a href="?view=relationship" id="relationship-mode">Родство</a>
-</div><button type="button" id="search-toggle" aria-expanded="false" aria-controls="finder">Поиск по древу</button></div>
+</div>
+<a class="toolbar-link" id="kensha-research" href="https://github.com/PipeKnight/family-tree/blob/main/research/penza-kensha-origins.ru.md">Статья о Базарной Кеньше</a>
+<button type="button" id="search-toggle" aria-expanded="false" aria-controls="finder">Поиск по древу</button></div>
 <aside id="finder" aria-label="Поиск по древу" hidden>
 <div class="fields"><div><label for="query">Найти человека</label>
 <input id="query" type="search" placeholder="Имя, фамилия или год" autocomplete="off"></div>

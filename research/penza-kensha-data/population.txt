@@ -1,0 +1,6 @@
+# Год|Способ учёта|Мужчины|Женщины|Дворы или хозяйства|Жители|Помета о населении|Локатор|Скан или набор
+1864|Список ЦСК|1032|1091|254|2123||с. 20–21, № 334|https://dl.liblermont.ru/DL/December_25/Spisok_naselennih_mest_Rossiyskoy_imperii_Penzenskaya_guberniya.pdf/download/Spisok_naselennih_mest_Rossiyskoy_imperii_Penzenskaya_guberniya.pdf#page=65
+1897|Первая всеобщая перепись населения|753|821||1574|1574 православных|изд. 1905, с. 144, Кеньша Базарная (Тресвятское)|https://elib.rgo.ru/bitstream/123456789/233447/1/18100434_Pervaya%20vseobschaya%20perepis%27%20naseleniya%201897.%20SPb.pdf#page=158
+1911|Земское обследование|||425|2389|13 общин с пометой «рус.»|с. 22–23, сумма 13 общин|1911-communities.txt
+1920|Перепись населения и сельскохозяйственная перепись|1281|1408|489|2689|прочерки в трёх графах «Национальные меньшинства»|изд. 1924, с. 1, Базарно-Кеньшенская волость, № 1|https://dl.liblermont.ru/DL/June_18/Povolostnie_i_alfavitnie_spiski_naselennih_mest_v_Penzenskoy_Gubernii.pdf/download/Povolostnie_i_alfavitnie_spiski_naselennih_mest_v_Penzenskoy_Gubernii.pdf#page=12
+1930|Сельскохозяйственный налоговый учёт|||597|2925|преобладающая народность «рус.»|изд. 1931, с. 113, Николо-Пестровский район, № 7017|https://www.istmat.org/files/uploads/59898/spisok_naselyonnyh_punktov_sredne-volzhskogo_kraya_1931.pdf#page=119
