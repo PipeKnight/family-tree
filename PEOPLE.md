@@ -114,8 +114,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Егор Осипович Лупашин | Egor Osipovich Lupashin | Лупашин Егор Осипович |
 | Егор Павлов Сапожников | Egor Pavlov Sapozhnikov | Сапожников Егор Павлов |
 | Екатерина Максимовна | Ekaterina Maksimovna |  |
-| Елизавета Григорьевна Барышникова | Elizaveta Grigorevna Baryshnikova | Барышникова Елизавета Григорьевна |
-| Елисавета Григорьевна Горшкова | Elisaveta Grigoryevna Gorshkova | Горшкова Елисавета Григорьевна |
+| Елизавета Григорьевна Барышникова |  | Барышникова Елизавета Григорьевна |
+| Елизавета Григорьевна Горшкова | Elizaveta Grigoryevna Gorshkova | Горшкова Елизавета Григорьевна |
 | Ефим Ефимов Маслеников | Efim Efimov Maslenikov | Маслеников Ефим Ефимов |
 | Ефим Ефимович Маслеников | Efim Efimovich Maslenikov | Маслеников Ефим Ефимович |
 | Ефим Иванов Маслеников | Efim Ivanov Maslenikov | Маслеников Ефим Иванов |
@@ -200,7 +200,6 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Марина Тимофеевна Масленикова | Marina Timofeevna Maslenikova | Масленикова Марина Тимофеевна |
 | Мария Владимировна Глинских | Mariya Vladimirovna Glinskikh | Глинских Мария Владимировна |
 | Мария Владимировна Масленникова | Mariya Vladimirovna Maslennikova | Масленникова Мария Владимировна |
-| Мария Григорьевна Барышникова | Mariya Grigorevna Baryshnikova | Барышникова Мария Григорьевна |
 | Мария Григорьевна Горшкова | Maria Grigoryevna Gorshkova | Горшкова Мария Григорьевна |
 | Мария Григорьевна Ломанова | Mariya Grigorevna Lomanova | Ломанова Мария Григорьевна |
 | Мария Ефимовна | Maria Efimovna |  |
@@ -234,8 +233,6 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаило Сидоров Сапожников | Mikhailo Sidorov Sapozhnikov | Сапожников Михаило Сидоров |
 | Надежда Валентиновна Масленникова | Nadezhda Valentinovna Maslennikova | Масленникова Надежда Валентиновна |
-| Наталия Евдокимова Барышникова | Nataliya Evdokimova Baryshnikova | Барышникова Наталия Евдокимова |
-| Наталия Евдокимова Горшкова | Nataliya Evdokimova Gorshkova | Горшкова Наталия Евдокимова |
 | Наталия Фёдоровна | Nataliya Fyodorovna |  |
 | Наталья Евдокимовна Барышникова | Natalya Evdokimovna Baryshnikova | Барышникова Наталья Евдокимовна |
 | Наталья Ивановна Лупашина | Natalya Ivanovna Lupashina | Лупашина Наталья Ивановна |

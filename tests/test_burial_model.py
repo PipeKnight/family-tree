@@ -43,7 +43,7 @@ class BurialModelTests(unittest.TestCase):
         self.assertEqual(people["p181"]["name"], "Наталья Евдокимовна Барышникова")
         self.assertEqual(people["p181"]["birth"], {"date": "INT 1873 (возможно 1879)", "place": ""})
         self.assertEqual(people["p181"]["death"]["date"], "1951")
-        self.assertEqual(people["p7"]["birth"]["date"], "INT 17 FEB 1913 (чтение надгробия)")
+        self.assertEqual(people["p7"]["birth"]["date"], "INT 7 APR 1908 (метрика; надгробие: 1913)")
         self.assertEqual(people["p96"]["birth"]["date"], "INT 1929 (возможно 1923)")
         self.assertEqual(people["p99"]["birth"]["date"], "INT 1939 (чтение надгробия)")
         self.assertEqual(people["p97"]["birth"]["date"], "5 JAN 1931")
