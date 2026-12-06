@@ -45,7 +45,7 @@ class KenshaArticleTests(unittest.TestCase):
                     self.assertEqual(sum(a.get("id") == "kensha-research" for _, a in tags), 1)
 
     @unittest.skipUnless(shutil.which("pandoc"), "pandoc required to build the article")
-    def test_markdown_and_reviewed_chart_assets(self):
+    def test_markdown_and_reviewed_image_assets(self):
         with tempfile.TemporaryDirectory() as tmp:
             subprocess.run([sys.executable, str(SCRIPT), tmp], check=True)
             route = Path(tmp) / "kensha"
@@ -55,17 +55,18 @@ class KenshaArticleTests(unittest.TestCase):
             self.assertNotIn("script", names)
             for tag in ("table", "strong", "ol", "nav"):
                 self.assertIn(tag, names)
-            assets = [
-                "1911-ethnography.png", "1917-surnames.png", "population.png", "revision-households.png",
-            ]
+            map_name = "bazarnaya-kensha-mikhailovskie-vyselki.png"
+            assets = ["1911-ethnography.png", "1917-surnames.png", map_name,
+                      "population.png", "revision-households.png"]
             images = [a for name, a in tags if name == "img"]
             self.assertEqual(sorted(a["src"] for a in images), [f"assets/{name}" for name in assets])
             self.assertTrue(all(a.get("alt") for a in images))
             for name in assets:
-                self.assertEqual((route / "assets" / name).read_bytes(),
-                                 (ROOT / "research" / "penza-kensha-data" / name).read_bytes())
+                source_dir = ROOT / "media" / "maps" if name == map_name else ROOT / "research" / "penza-kensha-data"
+                self.assertEqual((route / "assets" / name).read_bytes(), (source_dir / name).read_bytes())
             links = {a["href"] for name, a in tags if name == "a"}
             self.assertIn("../tree/", links)
+            self.assertIn(f"assets/{map_name}", links)
             self.assertIn("#выводы", links)
             self.assertIn("https://github.com/PipeKnight/family-tree/blob/main/requests/penza-1868-safron-baptism.md",
                           links)
