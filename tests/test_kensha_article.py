@@ -67,6 +67,19 @@ class KenshaArticleTests(unittest.TestCase):
             links = {a["href"] for name, a in tags if name == "a"}
             self.assertIn("../tree/", links)
             self.assertIn(f"assets/{map_name}", links)
+            (bibliography,) = [i for i, (name, a) in enumerate(tags)
+                               if name == "h2" and a.get("id") == "источники-и-материалы-подсчёта"]
+            source_prefix = "источник-"
+            source_ids = [a["id"] for name, a in tags[bibliography:]
+                          if name == "h3" and a.get("id", "").startswith(source_prefix)]
+            self.assertTrue(source_ids)
+            self.assertEqual(source_ids, [f"{source_prefix}{i}" for i in range(1, len(source_ids) + 1)])
+            body_links = {a["href"] for name, a in tags[:bibliography] if name == "a"}
+            citations = {href[1:] for href in body_links if href.startswith(f"#{source_prefix}")}
+            self.assertEqual(citations, set(source_ids))
+            project_url = "https://github.com/PipeKnight/family-tree/"
+            self.assertFalse([href for href in body_links if href.startswith(("http://", "https://"))
+                              and not href.startswith(project_url)])
             self.assertIn("#выводы", links)
             self.assertIn("https://github.com/PipeKnight/family-tree/blob/main/requests/penza-1868-safron-baptism.md",
                           links)
