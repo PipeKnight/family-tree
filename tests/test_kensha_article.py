@@ -1,0 +1,73 @@
+"""Check the article and the links from each viewer route."""
+from html.parser import HTMLParser
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPT = ROOT / "scripts" / "render_kensha_article.py"
+
+
+class Markup(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.tags = []
+        self.feed(path.read_text(encoding="utf-8"))
+
+    def handle_starttag(self, tag, attrs):
+        self.tags.append((tag, dict(attrs)))
+
+
+class KenshaArticleTests(unittest.TestCase):
+    def test_viewer_footer_links(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            cli = [sys.executable, str(ROOT / "scripts" / "render.py"), "--public"]
+            ged = str(ROOT / "data" / "public.ged")
+            subprocess.run(cli + ["--site", ged, str(out / "index.html")], check=True)
+            subprocess.run(cli + [ged, str(out / "offline.html")], check=True)
+            expected = {
+                "index.html": "kensha/",
+                "tree/index.html": "../kensha/",
+                "list/index.html": "../kensha/",
+                "relationship/index.html": "../kensha/",
+                "offline.html": "https://pipeknight.github.io/family-tree/kensha/",
+            }
+            for route, href in expected.items():
+                with self.subTest(route=route):
+                    tags = Markup(out / route).tags
+                    (footer,) = [i for i, (tag, _) in enumerate(tags) if tag == "footer"]
+                    self.assertEqual(tags[footer + 1][1]["href"], "https://github.com/PipeKnight/family-tree")
+                    self.assertEqual(tags[footer + 2], ("a", {"id": "kensha-research", "href": href}))
+                    self.assertEqual(sum(a.get("id") == "kensha-research" for _, a in tags), 1)
+
+    @unittest.skipUnless(shutil.which("pandoc"), "pandoc required to build the article")
+    def test_markdown_and_reviewed_chart_assets(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            subprocess.run([sys.executable, str(SCRIPT), tmp], check=True)
+            route = Path(tmp) / "kensha"
+            tags = Markup(route / "index.html").tags
+            names = [name for name, a in tags]
+            self.assertEqual(names.count("h1"), 1)
+            self.assertNotIn("script", names)
+            for tag in ("table", "strong", "ol", "nav"):
+                self.assertIn(tag, names)
+            assets = [
+                "1911-ethnography.png", "1917-surnames.png", "population.png", "revision-households.png",
+            ]
+            images = [a for name, a in tags if name == "img"]
+            self.assertEqual(sorted(a["src"] for a in images), [f"assets/{name}" for name in assets])
+            self.assertTrue(all(a.get("alt") for a in images))
+            for name in assets:
+                self.assertEqual((route / "assets" / name).read_bytes(),
+                                 (ROOT / "research" / "penza-kensha-data" / name).read_bytes())
+            links = {a["href"] for name, a in tags if name == "a"}
+            self.assertIn("../tree/", links)
+            self.assertIn("#выводы", links)
+            self.assertIn("https://github.com/PipeKnight/family-tree/blob/main/requests/penza-1868-safron-baptism.md",
+                          links)
+            self.assertIn("https://github.com/PipeKnight/family-tree/blob/main/research/penza-kensha-data/population.txt",
+                          links)

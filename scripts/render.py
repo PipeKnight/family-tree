@@ -758,7 +758,7 @@ def render_page(tree, output_path, page):
     )
     template = TEMPLATE.read_text(encoding="utf-8")
     placeholders = ("__GEDCOM_DATA__", "__PUBLIC_NAME_INDEX__", "__ROBOTS__",
-                    "__RELATIONSHIP_JS__", "__RELATIONSHIP_CSS__")
+                    "__RELATIONSHIP_JS__", "__RELATIONSHIP_CSS__", "__KENSHA_ARTICLE_HREF__")
     if any(template.count(placeholder) != 1 for placeholder in placeholders):
         raise ValueError("invalid template placeholder")
     index = ""
@@ -779,9 +779,14 @@ def render_page(tree, output_path, page):
             index = '<nav class="directory" id="name-index" aria-label="Именной указатель"><h2>Именной указатель / Name index</h2><ul>' + "".join(items) + "</ul></nav>"
     # Replace placeholders in one pass so values supplied by the GEDCOM
     # cannot themselves be interpreted as template markers.
+    article_href = {
+        "standalone": "https://pipeknight.github.io/family-tree/kensha/",
+        "landing": "kensha/",
+    }.get(page, "../kensha/")
     values = dict(zip(placeholders, (encoded, index, "index,follow" if index else "noindex,nofollow",
                                      TEMPLATE.with_name("relationship.js").read_text(encoding="utf-8"),
-                                     TEMPLATE.with_name("relationship.css").read_text(encoding="utf-8"))))
+                                     TEMPLATE.with_name("relationship.css").read_text(encoding="utf-8"),
+                                     article_href)))
     rendered = re.sub("|".join(map(re.escape, placeholders)), lambda match: values[match[0]], template)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(rendered, encoding="utf-8")
