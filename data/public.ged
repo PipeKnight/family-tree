@@ -7220,4 +7220,4046 @@
 1 NOTE Метрика фиксирует рождение Марии Горшковой 7 апреля 1908 года по новому стилю. Семья отозвала прежнее чтение надгробия и прочла на нём 1908 год, предположительно апрель. Число 7 известно из метрики.
 1 NOTE Венчание Наталии со Степаном Барышниковым в 1917 году объясняет её фамилию на надгробии. В метриках дочерей родовая фамилия Горшкова. Степан — второй муж Наталии, не отец дочерей.
 1 NOTE https://github.com/PipeKnight/family-tree/blob/main/research/lukyanovo-metrical-records.ru.md#семейное-подтверждение-6-декабря-2026-года
+0 @S5404@ SOUR
+1 TITL ГАПО: сельскохозяйственная перепись 1917 года, Базарная Кеньша, двор Сафрона Евфимова
+1 NOTE Ф. 158, оп. 3, д. 2622, именная позиция 001797, файл 00000120.JPG. Сафрон и жена по 49 лет, сыновья 5, 17 (предварительно), 21, 25, без имён.
+1 NOTE Карточка № 33. В графе «Общество» указано 4-е государственное общество.
+1 NOTE https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx?NodeId=166808&NodeType=9
+1 NOTE В переписи все четыре сына записаны без имён. У сыновей 25 и 21 года пометы об отсутствии и призыве. Соответствие Василия Сафроновича и Ивана Сафроновича конкретным строкам остаётся гипотезой.
+0 @I5400@ INDI
+1 NAME Ермил Петров
+2 GIVN Ермил Петров
+2 ROMN Ermil Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Ermil Petrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5403@
+1 SOUR @S5400@
+1 BIRT
+2 DATE ABT 1775
+2 SOUR @S5403@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5403@
+1 NOTE 41 год в 1816 году. Сын Петра Максимова. В графе выбытия за 1834 год указана ссылка на поселение в 1828 году. Имя подтверждается записью о его жене и отчеством сына Ильи.
+1 FAMS @F5401@
+1 FAMC @F5019@
+1 FAMS @F5020@
+0 @I5401@ INDI
+1 NAME Илья Петров
+2 GIVN Илья Петров
+2 ROMN Ilya Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Petrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5403@
+1 SOUR @S5400@
+1 BIRT
+2 DATE ABT 1778
+2 SOUR @S5403@
+1 DEAT
+2 DATE 1830
+2 SOUR @S5400@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5403@
+1 NOTE В 1816 году 38 лет, во дворе с сыновьями Павлом и Семёном. Назван сыном Петра Максимова в 1816 году и братом Ермила в 1834 году. В графе выбытия указана смерть в 1830 году.
+1 FAMC @F5400@
+1 FAMS @F5402@
+1 FAMS @F5021@
+0 @I5402@ INDI
+1 NAME Николай Петров
+2 GIVN Николай Петров
+2 ROMN Nikolay Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Petrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5403@
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1787
+2 SOUR @S5400@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5403@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 NOTE 29 лет в 1816 году и 47 лет в 1834 году. Сын Петра Максимова. В источнике назван вторым братом Ермила Петрова.
+1 FAMC @F5400@
+1 FAMS @F5403@
+0 @I5403@ INDI
+1 NAME Илья Ермилов
+2 GIVN Илья Ермилов
+2 ROMN Ilya Ermilov
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Ermilov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5403@
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1804
+2 SOUR @S5400@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5403@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE 12 лет в 1816, 30 в 1834, 46 в 1850 и 53 в 1858 году. Сын Ермила Петрова. В 1834 году записан во дворе № 1, в двух последующих ревизиях во дворе № 2.
+1 FAMC @F5401@
+1 FAMS @F5404@
+1 FAMS @F5405@
+1 FAMS @F5406@
+0 @I5404@ INDI
+1 NAME Матрёна
+2 GIVN Матрёна
+2 ROMN Matryona
+3 TYPE Cyrillic transliteration
+3 GIVN Matryona
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5400@
+1 BIRT
+2 DATE ABT 1806
+2 SOUR @S5400@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 NOTE 28 лет в 1834 году. Жена Ильи Ермилова. Имена матерей его детей требуют отдельной проверки.
+1 FAMS @F5404@
+0 @I5405@ INDI
+1 NAME Марфа Иванова
+2 GIVN Марфа Иванова
+2 ROMN Marfa Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5401@
+1 BIRT
+2 DATE ABT 1831
+2 SOUR @S5401@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 NOTE 19 лет в 1850 году. Вторая жена Ильи Ермилова. Дочери в той же записи названы дочерьми от первой жены.
+1 FAMS @F5405@
+0 @I5406@ INDI
+1 NAME Иван Ильин
+2 GIVN Иван Ильин
+2 ROMN Ivan Ilyin
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ilyin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1832
+2 SOUR @S5400@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 NOTE 2 года в 1834 и 18 лет в 1850 году. В 1858 году внесён с отметкой о выбытии.
+1 FAMC @F5406@
+0 @I5407@ INDI
+1 NAME Василий Ильин
+2 GIVN Василий Ильин
+2 ROMN Vasiliy Ilyin
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Ilyin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1834
+2 SOUR @S5401@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE Младенец в 1834 году, 16 лет в 1850 и 23 в 1858 году.
+1 FAMC @F5406@
+0 @I5408@ INDI
+1 NAME Платон Ильин
+2 GIVN Платон Ильин
+2 ROMN Platon Ilyin
+3 TYPE Cyrillic transliteration
+3 GIVN Platon Ilyin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE 1836
+2 SOUR @S5401@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE Год рождения прямо указан в ревизии 1850 года. 14 лет в 1850 и 21 в 1858 году.
+1 FAMC @F5406@
+0 @I5409@ INDI
+1 NAME Ефим Ильин
+2 GIVN Ефим Ильин
+2 ROMN Efim Ilyin
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Ilyin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE 1841
+2 SOUR @S5401@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE Год рождения прямо указан в ревизии 1850 года. 9 лет в 1850 и 16 в 1858 году.
+1 FAMC @F5406@
+0 @I5410@ INDI
+1 NAME Александра Ильина
+2 GIVN Александра Ильина
+2 ROMN Aleksandra Ilyina
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Ilyina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1844
+2 SOUR @S5402@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE 14 лет в 1858 году. Названа дочерью Ильи Ермилова от первой жены в ревизии 1850 года.
+1 FAMC @F5406@
+0 @I5411@ INDI
+1 NAME Марфа Ильина
+2 GIVN Марфа Ильина
+2 ROMN Marfa Ilyina
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Ilyina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1845
+2 SOUR @S5402@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE 13 лет в 1858 году. Названа дочерью Ильи Ермилова от первой жены в ревизии 1850 года.
+1 FAMC @F5406@
+0 @I5412@ INDI
+1 NAME Анна Ильина
+2 GIVN Анна Ильина
+2 ROMN Anna Ilyina
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Ilyina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1848
+2 SOUR @S5402@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE 10 лет в 1858 году. Названа дочерью Ильи Ермилова от первой жены в ревизии 1850 года.
+1 FAMC @F5406@
+0 @I5413@ INDI
+1 NAME Александр Николаев
+2 GIVN Александр Николаев
+2 ROMN Aleksandr Nikolayev
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Nikolayev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5403@
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 BIRT
+2 DATE ABT 1810
+2 SOUR @S5400@
+1 DEAT Y
+2 SOUR @S5401@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5403@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 NOTE 6 лет в 1816 и 24 года в 1834 году. В ревизии 1850 года отмечена смерть. Год требует сверки.
+1 FAMC @F5403@
+0 @I5414@ INDI
+1 NAME Дмитрий Николаев
+2 GIVN Дмитрий Николаев
+2 ROMN Dmitriy Nikolayev
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Nikolayev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5403@
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 BIRT
+2 DATE ABT 1813
+2 SOUR @S5400@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5403@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 NOTE 3 года в 1816 и 21 год в 1834 году. Сын Николая Петрова.
+1 FAMC @F5403@
+1 FAMS @F5203@
+1 FAMS @F5204@
+1 NOTE Двор дополнен детьми и женой по сказкам 1850 и 1858 годов.
+0 @I5415@ INDI
+1 NAME Иван Николаев
+2 GIVN Иван Николаев
+2 ROMN Ivan Nikolayev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Nikolayev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1817
+2 SOUR @S5400@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE 17 лет в 1834 году. Сын Николая Петрова.
+1 FAMC @F5403@
+1 FAMS @F5205@
+1 NOTE В сказке 1850 года названы сыновья Иван, Андрей и Фёдор.
+0 @I412@ INDI
+1 NAME Владимир Николаев
+2 GIVN Владимир Николаев
+2 ROMN Vladimir Nikolayev
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Nikolayev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1823
+2 SOUR @S5400@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE 11 лет в 1834 году. Сын Николая Петрова.
+1 FAMC @F5403@
+0 @I413@ INDI
+1 NAME Ефим Николаев
+2 GIVN Ефим Николаев
+2 ROMN Efim Nikolayev
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Nikolayev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1828
+2 SOUR @S5400@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5401@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE 6 лет в 1834, 22 в 1850 и 29 в 1858 году. Сын Николая Петрова, пятый по порядку в ревизии.
+1 FAMC @F5403@
+1 FAMS @F5017@
+1 FAMS @F5018@
+0 @I5416@ INDI
+1 NAME Акулина Васильева
+2 GIVN Акулина Васильева
+2 ROMN Akulina Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Akulina Vasilyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1832
+2 SOUR @S5402@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE 26 лет в 1858 году. Жена Ефима Николаева.
+1 FAMS @F5017@
+0 @I5417@ INDI
+1 NAME Василий Ефимов
+2 GIVN Василий Ефимов
+2 ROMN Vasiliy Efimov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Efimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5402@
+1 BIRT
+2 DATE 1856
+2 SOUR @S5402@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE Первый сын Ефима Николаева. Год рождения указан в ревизии 1858 года.
+1 FAMC @F5018@
+0 @I416@ INDI
+1 NAME Павел Ефимов
+2 GIVN Павел Ефимов
+2 ROMN Pavel Efimov
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Efimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5402@
+1 BIRT
+2 DATE 1857
+2 SOUR @S5402@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE Второй сын Ефима Николаева. Год рождения указан в ревизии 1858 года.
+1 FAMC @F5018@
+0 @I5418@ INDI
+1 NAME Анна Ефимова
+2 GIVN Анна Ефимова
+2 ROMN Anna Efimova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Efimova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5402@
+1 BIRT
+2 DATE ABT 1854
+2 SOUR @S5402@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5402@
+1 NOTE 4 года в 1858 году. Записана дочерью в семье Ефима Николаева.
+1 FAMC @F5018@
+0 @I5419@ INDI
+1 NAME Павел Ильин
+2 GIVN Павел Ильин
+2 ROMN Pavel Ilyin
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Ilyin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5403@
+1 SOUR @S5400@
+1 BIRT
+2 DATE ABT 1809
+2 SOUR @S5403@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5403@
+1 NOTE 7 лет в 1816 году. Сын Ильи Петрова. В графе выбытия указана сдача в рекруты.
+1 FAMC @F5402@
+0 @I5420@ INDI
+1 NAME Семён Ильин
+2 GIVN Семён Ильин
+2 ROMN Semyon Ilyin
+3 TYPE Cyrillic transliteration
+3 GIVN Semyon Ilyin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5403@
+1 SOUR @S5400@
+1 BIRT
+2 DATE ABT 1810
+2 SOUR @S5400@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5403@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 NOTE 6 лет в 1816 и 24 года в 1834 году. Записан сыном Ильи Петрова.
+1 FAMC @F5402@
+0 @I5421@ INDI
+1 NAME Варвара
+2 GIVN Варвара
+2 ROMN Varvara
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5400@
+1 BIRT
+2 DATE ABT 1756
+2 SOUR @S5400@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 NOTE 78 лет в 1834 году. Названа матерью Ермила Петрова.
+1 FAMS @F5019@
+0 @I5422@ INDI
+1 NAME Авдотья
+2 GIVN Авдотья
+2 ROMN Avdotya
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5400@
+1 BIRT
+2 DATE ABT 1776
+2 SOUR @S5400@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 NOTE 58 лет в 1834 году. Названа женой Ермила Петрова.
+1 FAMS @F5020@
+0 @I5423@ INDI
+1 NAME Афросинья
+2 GIVN Афросинья
+2 ROMN Afrosinya
+3 TYPE Cyrillic transliteration
+3 GIVN Afrosinya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5400@
+1 BIRT
+2 DATE ABT 1781
+2 SOUR @S5400@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 NOTE 53 года в 1834 году. Названа женой Ильи Петрова.
+1 FAMS @F5021@
+0 @I5424@ INDI
+1 NAME Вера Ильина
+2 GIVN Вера Ильина
+2 ROMN Vera Ilyina
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Ilyina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5400@
+1 BIRT
+2 DATE ABT 1824
+2 SOUR @S5400@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5400@
+1 NOTE 10 лет в 1834 году. Названа дочерью Ильи Петрова.
+1 FAMC @F5402@
+0 @I5425@ INDI
+1 NAME Пётр Максимов
+2 GIVN Пётр Максимов
+2 ROMN Pyotr Maksimov
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Maksimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5403@
+1 BIRT
+2 DATE ABT 1748
+2 SOUR @S5403@
+1 DEAT Y
+2 SOUR @S5403@
+1 NOTE В предыдущей ревизии 63 года. В сказке 1816 года отмечено, что он умер. Последняя цифра года требует отдельной сверки.
+1 FAMS @F5400@
+1 FAMS @F5019@
+0 @F5400@ FAM
+1 HUSB @I5425@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5401@
+2 SOUR @S5403@
+1 CHIL @I5402@
+2 SOUR @S5403@
+1 _STATUS CONFIRMED
+1 SOUR @S5403@
+1 NOTE В ревизии 1816 года Илья и Николай прямо записаны сыновьями Петра Максимова. В 1834 году записаны братьями Ермила Петрова.
+0 @F5401@ FAM
+1 HUSB @I5400@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5403@
+2 SOUR @S5403@
+2 SOUR @S5400@
+1 _STATUS CONFIRMED
+1 SOUR @S5403@
+1 SOUR @S5400@
+0 @F5402@ FAM
+1 HUSB @I5401@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5419@
+2 SOUR @S5403@
+2 SOUR @S5400@
+1 CHIL @I5420@
+2 SOUR @S5403@
+2 SOUR @S5400@
+1 CHIL @I5424@
+2 SOUR @S5400@
+1 _STATUS CONFIRMED
+1 SOUR @S5403@
+1 SOUR @S5400@
+0 @F5403@ FAM
+1 HUSB @I5402@
+1 CHIL @I5413@
+2 SOUR @S5403@
+2 SOUR @S5400@
+2 SOUR @S5401@
+1 CHIL @I5414@
+2 SOUR @S5403@
+2 SOUR @S5400@
+2 SOUR @S5401@
+1 CHIL @I5415@
+2 SOUR @S5400@
+2 SOUR @S5401@
+2 SOUR @S5402@
+1 CHIL @I412@
+2 SOUR @S5400@
+2 SOUR @S5401@
+2 SOUR @S5402@
+1 CHIL @I413@
+2 SOUR @S5400@
+2 SOUR @S5401@
+2 SOUR @S5402@
+1 _STATUS CONFIRMED
+1 SOUR @S5403@
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 SOUR @S5402@
+0 @F5404@ FAM
+1 HUSB @I5403@
+1 WIFE @I5404@
+1 MARR Y
+2 SOUR @S5400@
+1 _STATUS CONFIRMED
+1 SOUR @S5400@
+0 @F5405@ FAM
+1 HUSB @I5403@
+1 WIFE @I5405@
+1 MARR Y
+2 SOUR @S5401@
+1 _STATUS CONFIRMED
+1 SOUR @S5401@
+0 @F5406@ FAM
+1 HUSB @I5403@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5406@
+2 SOUR @S5400@
+2 SOUR @S5401@
+2 SOUR @S5402@
+1 CHIL @I5407@
+2 SOUR @S5400@
+2 SOUR @S5401@
+2 SOUR @S5402@
+1 CHIL @I5408@
+2 SOUR @S5401@
+2 SOUR @S5402@
+1 CHIL @I5409@
+2 SOUR @S5401@
+2 SOUR @S5402@
+1 CHIL @I5410@
+2 SOUR @S5401@
+2 SOUR @S5402@
+1 CHIL @I5411@
+2 SOUR @S5401@
+2 SOUR @S5402@
+1 CHIL @I5412@
+2 SOUR @S5401@
+2 SOUR @S5402@
+1 _STATUS CONFIRMED
+1 SOUR @S5400@
+1 SOUR @S5401@
+1 SOUR @S5402@
+1 NOTE У трёх дочерей указана первая жена Ильи. Имя их матери отдельно не установлено.
+0 @F5017@ FAM
+1 HUSB @I413@
+1 WIFE @I5416@
+1 MARR Y
+2 SOUR @S5402@
+1 _STATUS CONFIRMED
+1 SOUR @S5402@
+0 @F5018@ FAM
+1 HUSB @I413@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5417@
+2 SOUR @S5402@
+1 CHIL @I416@
+2 SOUR @S5402@
+1 CHIL @I5418@
+2 SOUR @S5402@
+1 _STATUS CONFIRMED
+1 SOUR @S5402@
+1 NOTE В ревизии одновременно записана жена Ефима. Материнство детей требует отдельной проверки.
+0 @F5019@ FAM
+1 HUSB @I5425@
+1 WIFE @I5421@
+1 CHIL @I5400@
+2 SOUR @S5403@
+2 SOUR @S5400@
+1 _STATUS CONFIRMED
+1 SOUR @S5403@
+1 SOUR @S5400@
+1 NOTE Пётр назван отцом Ермила в ревизии 1816 года, Варвара названа его матерью в ревизии 1834 года. Материнство Варвары по отношению к другим братьям не установлено.
+0 @F5020@ FAM
+1 HUSB @I5400@
+1 WIFE @I5422@
+1 MARR Y
+2 SOUR @S5400@
+1 _STATUS CONFIRMED
+1 SOUR @S5400@
+0 @F5021@ FAM
+1 HUSB @I5401@
+1 WIFE @I5423@
+1 MARR Y
+2 SOUR @S5400@
+1 _STATUS CONFIRMED
+1 SOUR @S5400@
+0 @S5403@ SOUR
+1 TITL Ревизия однодворцев Базарной Кеньши, 1816
+1 NOTE ГАПО, ф. 60, оп. 4, д. 176, л. 73 и 76 об., двор № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48575&ItemType=5
+0 @S5400@ SOUR
+1 TITL Ревизия однодворцев Базарной Кеньши, 1834
+1 NOTE ГАПО, ф. 60, оп. 4, д. 232, л. 192 об.–193, двор № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48632&ItemType=5
+0 @S5401@ SOUR
+1 TITL Ревизия Базарной Кеньши, 1850
+1 NOTE ГАПО, ф. 60, оп. 4, д. 316, л. 432 об.–434, дворы № 1–2. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48760&ItemType=5
+0 @S5402@ SOUR
+1 TITL Ревизия однодворцев Базарной Кеньши, 1858
+1 NOTE ГАПО, ф. 60, оп. 4, д. 405, л. 42 об.–46, дворы № 1–2. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48848&ItemType=5
+0 @I600@ INDI
+1 NAME Фёдор Герасимов
+2 GIVN Фёдор Герасимов
+2 ROMN Fyodor Gerasimov
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Gerasimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5202@
+1 FAMS @F5200@
+1 FAMS @F5201@
+0 @I601@ INDI
+1 NAME Аксинья Родионова
+2 GIVN Аксинья Родионова
+2 ROMN Aksinya Rodionova
+3 TYPE Cyrillic transliteration
+3 GIVN Aksinya Rodionova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5202@
+1 FAMS @F5200@
+0 @I602@ INDI
+1 NAME Никанор Фёдоров
+2 GIVN Никанор Фёдоров
+2 ROMN Nikanor Fyodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikanor Fyodorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5202@
+1 FAMC @F5201@
+0 @I603@ INDI
+1 NAME Иван Фёдоров
+2 GIVN Иван Фёдоров
+2 ROMN Ivan Fyodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fyodorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5202@
+1 FAMC @F5201@
+0 @I604@ INDI
+1 NAME Павел Панфилов
+2 GIVN Павел Панфилов
+2 ROMN Pavel Panfilov
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Panfilov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5200@
+1 SOUR @S5201@
+1 SOUR @S5202@
+1 FAMS @F5202@
+0 @I605@ INDI
+1 NAME Ефрем Павлов
+2 GIVN Ефрем Павлов
+2 ROMN Efrem Pavlov
+3 TYPE Cyrillic transliteration
+3 GIVN Efrem Pavlov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5200@
+1 SOUR @S5201@
+1 SOUR @S5202@
+1 FAMC @F5202@
+0 @I606@ INDI
+1 NAME Аксинья Семёнова
+2 GIVN Аксинья Семёнова
+2 ROMN Aksinya Semyonova
+3 TYPE Cyrillic transliteration
+3 GIVN Aksinya Semyonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5204@
+1 FAMS @F5203@
+0 @I607@ INDI
+1 NAME Иван Дмитриев
+2 GIVN Иван Дмитриев
+2 ROMN Ivan Dmitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dmitriev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5203@
+1 SOUR @S5204@
+1 FAMC @F5204@
+0 @I608@ INDI
+1 NAME Александр Дмитриев
+2 GIVN Александр Дмитриев
+2 ROMN Aleksandr Dmitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Dmitriev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5203@
+1 SOUR @S5204@
+1 FAMC @F5204@
+0 @I609@ INDI
+1 NAME Владимир Дмитриев
+2 GIVN Владимир Дмитриев
+2 ROMN Vladimir Dmitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Dmitriev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5203@
+1 SOUR @S5204@
+1 FAMC @F5204@
+0 @I610@ INDI
+1 NAME Никифор Дмитриев
+2 GIVN Никифор Дмитриев
+2 ROMN Nikifor Dmitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Dmitriev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5204@
+1 FAMC @F5204@
+0 @I611@ INDI
+1 NAME Варвара Дмитриева
+2 GIVN Варвара Дмитриева
+2 ROMN Varvara Dmitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Dmitrieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5204@
+1 FAMC @F5204@
+0 @I612@ INDI
+1 NAME Татьяна Дмитриева
+2 GIVN Татьяна Дмитриева
+2 ROMN Tatyana Dmitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Dmitrieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5204@
+1 FAMC @F5204@
+0 @I613@ INDI
+1 NAME Александра Дмитриева
+2 GIVN Александра Дмитриева
+2 ROMN Aleksandra Dmitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Dmitrieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5204@
+1 FAMC @F5204@
+0 @I614@ INDI
+1 NAME Ирина Дмитриева
+2 GIVN Ирина Дмитриева
+2 ROMN Irina Dmitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Dmitrieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5204@
+1 FAMC @F5204@
+0 @I615@ INDI
+1 NAME Иван Иванов
+2 GIVN Иван Иванов
+2 ROMN Ivan Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5203@
+1 FAMC @F5205@
+0 @I616@ INDI
+1 NAME Андрей Иванов
+2 GIVN Андрей Иванов
+2 ROMN Andrey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5203@
+1 FAMC @F5205@
+0 @I617@ INDI
+1 NAME Фёдор Иванов
+2 GIVN Фёдор Иванов
+2 ROMN Fyodor Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5203@
+1 FAMC @F5205@
+0 @I618@ INDI
+1 NAME Родион Иванов
+2 GIVN Родион Иванов
+2 ROMN Rodion Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Rodion Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5205@
+1 BIRT
+2 DATE ABT 1744
+2 SOUR @S5205@
+1 DEAT
+2 DATE 1799
+2 SOUR @S5205@
+1 FAMC @F5206@
+1 FAMC @F5207@
+1 FAMS @F5209@
+0 @I619@ INDI
+1 NAME Филипп
+2 GIVN Филипп
+2 ROMN Filipp
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5205@
+1 BIRT
+2 DATE ABT 1752
+2 SOUR @S5205@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5205@
+1 FAMC @F5206@
+0 @I620@ INDI
+1 NAME Максим
+2 GIVN Максим
+2 ROMN Maksim
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5205@
+1 BIRT
+2 DATE ABT 1760
+2 SOUR @S5205@
+1 FAMC @F5207@
+1 FAMS @F5208@
+0 @I621@ INDI
+1 NAME Тимофей Максимов
+2 GIVN Тимофей Максимов
+2 ROMN Timofey Maksimov
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Maksimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5205@
+1 FAMC @F5208@
+0 @I622@ INDI
+1 NAME Фёдор Родионов
+2 GIVN Фёдор Родионов
+2 ROMN Fyodor Rodionov
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Rodionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5205@
+1 SOUR @S5206@
+1 SOUR @S5207@
+1 BIRT
+2 DATE ABT 1775
+2 SOUR @S5205@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5205@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5206@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5207@
+1 FAMC @F5209@
+1 FAMS @F5210@
+0 @I623@ INDI
+1 NAME Тимофей Родионов
+2 GIVN Тимофей Родионов
+2 ROMN Timofey Rodionov
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Rodionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5205@
+1 SOUR @S5206@
+1 SOUR @S5207@
+1 BIRT
+2 DATE ABT 1785
+2 SOUR @S5205@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5205@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5206@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5207@
+1 FAMC @F5209@
+1 FAMS @F5211@
+0 @I624@ INDI
+1 NAME Илья Фёдоров
+2 GIVN Илья Фёдоров
+2 ROMN Ilya Fyodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Fyodorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5205@
+1 SOUR @S5206@
+1 SOUR @S5207@
+1 BIRT
+2 DATE ABT 1801
+2 SOUR @S5205@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5205@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5206@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5207@
+1 NOTE Имя в выписке: Илья. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5210@
+0 @I625@ INDI
+1 NAME Матвей Фёдоров
+2 GIVN Матвей Фёдоров
+2 ROMN Matvey Fyodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey Fyodorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5205@
+1 SOUR @S5206@
+1 SOUR @S5207@
+1 BIRT
+2 DATE ABT 1803
+2 SOUR @S5206@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5205@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5206@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5207@
+1 NOTE Возрасты в 1811, 1816 и 1834 годах расходятся, имя и имя отца совпадают. Имя в выписке: Матвей. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5210@
+0 @I626@ INDI
+1 NAME Павел Фёдоров
+2 GIVN Павел Фёдоров
+2 ROMN Pavel Fyodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Fyodorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5206@
+1 SOUR @S5207@
+1 BIRT
+2 DATE 1813
+2 SOUR @S5206@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5206@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5207@
+1 NOTE Имя в выписке: Павел. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5210@
+0 @I627@ INDI
+1 NAME Аполлон Тимофеев
+2 GIVN Аполлон Тимофеев
+2 ROMN Apollon Timofeev
+3 TYPE Cyrillic transliteration
+3 GIVN Apollon Timofeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5205@
+1 SOUR @S5206@
+1 SOUR @S5207@
+1 BIRT
+2 DATE ABT 1807
+2 SOUR @S5205@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5205@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5206@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5207@
+1 NOTE Имя в выписке: Аполлон. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5211@
+0 @I628@ INDI
+1 NAME Леонтий Тимофеев
+2 GIVN Леонтий Тимофеев
+2 ROMN Leontiy Timofeev
+3 TYPE Cyrillic transliteration
+3 GIVN Leontiy Timofeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5205@
+1 BIRT
+2 DATE ABT 1811
+2 SOUR @S5205@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5205@
+1 NOTE Имя в выписке: Леонтий. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5211@
+0 @I629@ INDI
+1 NAME Лев Тимофеев
+2 GIVN Лев Тимофеев
+2 ROMN Lev Timofeev
+3 TYPE Cyrillic transliteration
+3 GIVN Lev Timofeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5206@
+1 SOUR @S5207@
+1 BIRT
+2 DATE ABT 1811
+2 SOUR @S5206@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5206@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5207@
+1 NOTE Тождество с Леонтием из сказки 1811 года не установлено. Имя в выписке: Лев. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5211@
+0 @I630@ INDI
+1 NAME Иван Родионов
+2 GIVN Иван Родионов
+2 ROMN Ivan Rodionov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Rodionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5208@
+1 BIRT
+2 DATE ABT 1788
+2 SOUR @S5208@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5208@
+1 FAMS @F5212@
+1 FAMS @F5213@
+0 @I631@ INDI
+1 NAME Пелагея
+2 GIVN Пелагея
+2 ROMN Pelageya
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5208@
+1 FAMS @F5212@
+0 @I632@ INDI
+1 NAME Василий Иванов
+2 GIVN Василий Иванов
+2 ROMN Vasiliy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5208@
+1 BIRT
+2 DATE ABT 1808
+2 SOUR @S5208@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5208@
+1 NOTE Имя в выписке: Василий. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5213@
+0 @I633@ INDI
+1 NAME Тимофей Иванов
+2 GIVN Тимофей Иванов
+2 ROMN Timofey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5208@
+1 BIRT
+2 DATE ABT 1809
+2 SOUR @S5208@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5208@
+1 NOTE Имя в выписке: Тимофей. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5213@
+0 @I634@ INDI
+1 NAME Наталья Иванова
+2 GIVN Наталья Иванова
+2 ROMN Natalya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5208@
+1 FAMC @F5213@
+0 @I635@ INDI
+1 NAME Татьяна Иванова
+2 GIVN Татьяна Иванова
+2 ROMN Tatyana Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5208@
+1 FAMC @F5213@
+0 @I636@ INDI
+1 NAME Иван Родионов
+2 GIVN Иван Родионов
+2 ROMN Ivan Rodionov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Rodionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5209@
+1 BIRT
+2 DATE ABT 1785
+2 SOUR @S5209@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5209@
+1 FAMS @F5214@
+0 @I637@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5209@
+1 BIRT
+2 DATE ABT 1805
+2 SOUR @S5209@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5209@
+1 FAMC @F5214@
+0 @I638@ INDI
+1 NAME Пётр Ефимов
+2 GIVN Пётр Ефимов
+2 ROMN Pyotr Efimov
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Efimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5210@
+1 SOUR @S5211@
+1 BIRT
+2 DATE ABT 1815
+2 SOUR @S5210@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5210@
+1 FAMC @F5216@
+1 FAMC @F5217@
+1 FAMC @F5218@
+1 FAMC @F5219@
+0 @I639@ INDI
+1 NAME Александр Ефимов
+2 GIVN Александр Ефимов
+2 ROMN Aleksandr Efimov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Efimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5210@
+1 SOUR @S5211@
+1 SOUR @S5212@
+1 BIRT
+2 DATE ABT 1819
+2 SOUR @S5210@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5210@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5211@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5212@
+1 FAMS @F5215@
+1 FAMC @F5217@
+0 @I640@ INDI
+1 NAME Федосья Иванова
+2 GIVN Федосья Иванова
+2 ROMN Fedosya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosya Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5210@
+1 BIRT
+2 DATE ABT 1792
+2 SOUR @S5210@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5210@
+1 FAMS @F5216@
+0 @I641@ INDI
+1 NAME Арина
+2 GIVN Арина
+2 ROMN Arina
+3 TYPE Cyrillic transliteration
+3 GIVN Arina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5210@
+1 BIRT
+2 DATE ABT 1820
+2 SOUR @S5210@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5210@
+1 FAMC @F5218@
+0 @I642@ INDI
+1 NAME Акулина
+2 GIVN Акулина
+2 ROMN Akulina
+3 TYPE Cyrillic transliteration
+3 GIVN Akulina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5210@
+1 BIRT
+2 DATE ABT 1825
+2 SOUR @S5210@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5210@
+1 FAMC @F5219@
+0 @I643@ INDI
+1 NAME Фёдор Александров
+2 GIVN Фёдор Александров
+2 ROMN Fyodor Aleksandrov
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Aleksandrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5211@
+1 SOUR @S5212@
+1 BIRT
+2 DATE ABT 1839
+2 SOUR @S5211@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5211@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5212@
+1 NOTE Имя в выписке: Фёдор. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5215@
+0 @I644@ INDI
+1 NAME Степан Александров
+2 GIVN Степан Александров
+2 ROMN Stepan Aleksandrov
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Aleksandrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5211@
+1 BIRT
+2 DATE ABT 1849
+2 SOUR @S5211@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5211@
+1 NOTE Имя в выписке: Степан. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5215@
+0 @I645@ INDI
+1 NAME Григорий Степанов
+2 GIVN Григорий Степанов
+2 ROMN Grigoriy Stepanov
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Stepanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5213@
+1 SOUR @S5214@
+1 BIRT
+2 DATE ABT 1780
+2 SOUR @S5213@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5213@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5214@
+1 FAMS @F5220@
+1 FAMS @F5221@
+0 @I646@ INDI
+1 NAME Степан Григорьев
+2 GIVN Степан Григорьев
+2 ROMN Stepan Grigorev
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Grigorev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5213@
+1 SOUR @S5214@
+1 SOUR @S5215@
+1 BIRT
+2 DATE ABT 1825
+2 SOUR @S5213@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5213@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5214@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5215@
+1 FAMC @F5221@
+0 @I647@ INDI
+1 NAME Степанида
+2 GIVN Степанида
+2 ROMN Stepanida
+3 TYPE Cyrillic transliteration
+3 GIVN Stepanida
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5213@
+1 FAMS @F5220@
+0 @I648@ INDI
+1 NAME Варвара Григорьева
+2 GIVN Варвара Григорьева
+2 ROMN Varvara Grigoreva
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Grigoreva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5213@
+1 FAMC @F5221@
+0 @I649@ INDI
+1 NAME Дарья Григорьева
+2 GIVN Дарья Григорьева
+2 ROMN Darya Grigoreva
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Grigoreva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5213@
+1 FAMC @F5221@
+0 @I650@ INDI
+1 NAME Марья Григорьева
+2 GIVN Марья Григорьева
+2 ROMN Marya Grigoreva
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Grigoreva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5213@
+1 FAMC @F5221@
+0 @I651@ INDI
+1 NAME Имя неизвестно
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5213@
+1 FAMC @F5221@
+0 @I652@ INDI
+1 NAME Степан Фёдоров
+2 GIVN Степан Фёдоров
+2 ROMN Stepan Fyodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Fyodorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5213@
+1 SOUR @S5214@
+1 SOUR @S5215@
+1 BIRT
+2 DATE ABT 1800
+2 SOUR @S5213@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5213@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5214@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5215@
+1 NOTE Назван племянником Григория Степанова. Сторона родства и точный год рождения не установлены.
+1 FAMS @F5222@
+1 FAMS @F5223@
+0 @I653@ INDI
+1 NAME Имя неизвестно
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5213@
+1 BIRT
+2 DATE ABT 1804
+2 SOUR @S5213@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5213@
+1 NOTE Имя предварительно читается «Марфа».
+1 FAMS @F5222@
+0 @I654@ INDI
+1 NAME Варвара Степанова
+2 GIVN Варвара Степанова
+2 ROMN Varvara Stepanova
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Stepanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5213@
+1 BIRT
+2 DATE ABT 1827
+2 SOUR @S5213@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5213@
+1 NOTE Имя в выписке: Варвара. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5223@
+0 @I655@ INDI
+1 NAME Дмитрий Степанов
+2 GIVN Дмитрий Степанов
+2 ROMN Dmitriy Stepanov
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Stepanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5214@
+1 SOUR @S5215@
+1 BIRT
+2 DATE ABT 1849
+2 SOUR @S5214@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5214@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5215@
+1 NOTE Имя в выписке: Дмитрий. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5223@
+0 @I656@ INDI
+1 NAME Никифор Степанов
+2 GIVN Никифор Степанов
+2 ROMN Nikifor Stepanov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Stepanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5216@
+1 BIRT
+2 DATE ABT 1784
+2 SOUR @S5216@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5216@
+1 FAMS @F5224@
+0 @I657@ INDI
+1 NAME Егор Никифоров
+2 GIVN Егор Никифоров
+2 ROMN Egor Nikiforov
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Nikiforov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5216@
+1 BIRT
+2 DATE ABT 1818
+2 SOUR @S5216@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5216@
+1 NOTE Имя в выписке: Егор. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5224@
+0 @I658@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5217@
+1 BIRT
+2 DATE ABT 1774
+2 SOUR @S5217@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5217@
+1 FAMS @F5225@
+0 @I659@ INDI
+1 NAME Филипп
+2 GIVN Филипп
+2 ROMN Filipp
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5217@
+1 BIRT
+2 DATE ABT 1809
+2 SOUR @S5217@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5217@
+1 FAMC @F5225@
+0 @I660@ INDI
+1 NAME Лев Давыдов /Фокин/
+2 GIVN Лев Давыдов
+2 SURN Фокин
+2 ROMN Lev Davydov /Fokin/
+3 TYPE Cyrillic transliteration
+3 GIVN Lev Davydov
+3 SURN Fokin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5218@
+1 FAMC @F5226@
+0 @I661@ INDI
+1 NAME Иван Давыдов /Фокин/
+2 GIVN Иван Давыдов
+2 SURN Фокин
+2 ROMN Ivan Davydov /Fokin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Davydov
+3 SURN Fokin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5218@
+1 FAMC @F5226@
+0 @I662@ INDI
+1 NAME Яков
+2 GIVN Яков
+2 ROMN Yakov
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5218@
+1 FAMC @F5226@
+0 @I663@ INDI
+1 NAME Михаил /Шпанов/
+2 GIVN Михаил
+2 SURN Шпанов
+2 ROMN Mihail /Shpanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mihail
+3 SURN Shpanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5219@
+1 FAMS @F5227@
+0 @I664@ INDI
+1 NAME Степан Михайлов /Шпанов/
+2 GIVN Степан Михайлов
+2 SURN Шпанов
+2 ROMN Stepan Mihaylov /Shpanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Mihaylov
+3 SURN Shpanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5219@
+1 FAMC @F5227@
+0 @I665@ INDI
+1 NAME Михаил Михайлов /Шпанов/
+2 GIVN Михаил Михайлов
+2 SURN Шпанов
+2 ROMN Mihail Mihaylov /Shpanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mihail Mihaylov
+3 SURN Shpanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5219@
+1 FAMC @F5227@
+0 @I666@ INDI
+1 NAME Александр Михайлов /Шпанов/
+2 GIVN Александр Михайлов
+2 SURN Шпанов
+2 ROMN Aleksandr Mihaylov /Shpanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Mihaylov
+3 SURN Shpanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5219@
+1 FAMC @F5227@
+0 @I667@ INDI
+1 NAME Екатерина Михайлова /Шпанова/
+2 GIVN Екатерина Михайлова
+2 SURN Шпанова
+2 ROMN Ekaterina Mihaylova /Shpanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Mihaylova
+3 SURN Shpanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5219@
+1 FAMC @F5227@
+0 @I668@ INDI
+1 NAME Ананий Андреев
+2 GIVN Ананий Андреев
+2 ROMN Ananiy Andreev
+3 TYPE Cyrillic transliteration
+3 GIVN Ananiy Andreev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5220@
+1 BIRT
+2 DATE ABT 1810
+2 SOUR @S5220@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5220@
+1 FAMS @F5228@
+0 @I669@ INDI
+1 NAME Елисавета Андреева
+2 GIVN Елисавета Андреева
+2 ROMN Elisaveta Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Elisaveta Andreeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5220@
+1 BIRT
+2 DATE ABT 1807
+2 SOUR @S5220@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5220@
+1 FAMS @F5228@
+0 @I670@ INDI
+1 NAME Степан Семёнов
+2 GIVN Степан Семёнов
+2 ROMN Stepan Semyonov
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Semyonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5221@
+1 FAMS @F5229@
+1 FAMS @F5230@
+0 @I671@ INDI
+1 NAME Варвара Анисимова
+2 GIVN Варвара Анисимова
+2 ROMN Varvara Anisimova
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Anisimova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5221@
+1 BIRT
+2 DATE ABT 1847
+2 SOUR @S5221@
+1 RESI
+2 DATE 1873
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5221@
+1 FAMS @F5229@
+0 @I672@ INDI
+1 NAME Фёдор Степанов
+2 GIVN Фёдор Степанов
+2 ROMN Fyodor Stepanov
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Stepanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5221@
+1 FAMC @F5230@
+0 @I673@ INDI
+1 NAME Дмитрий Степанов
+2 GIVN Дмитрий Степанов
+2 ROMN Dmitriy Stepanov
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Stepanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5221@
+1 FAMC @F5230@
+0 @I674@ INDI
+1 NAME Алексей Степанов
+2 GIVN Алексей Степанов
+2 ROMN Aleksey Stepanov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Stepanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5221@
+1 FAMC @F5230@
+0 @I675@ INDI
+1 NAME Василий Иванов
+2 GIVN Василий Иванов
+2 ROMN Vasiliy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5222@
+1 BIRT
+2 DATE ABT 1854
+2 SOUR @S5222@
+1 RESI
+2 DATE 1874
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5222@
+1 FAMC @F5231@
+1 FAMC @F5232@
+0 @I676@ INDI
+1 NAME Марья Максимова
+2 GIVN Марья Максимова
+2 ROMN Marya Maksimova
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Maksimova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5222@
+1 FAMS @F5231@
+0 @I677@ INDI
+1 NAME Мавра
+2 GIVN Мавра
+2 ROMN Mavra
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5222@
+1 FAMC @F5232@
+0 @I678@ INDI
+1 NAME Иван
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5223@
+1 FAMS @F5233@
+0 @I679@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5223@
+1 FAMS @F5233@
+0 @I680@ INDI
+1 NAME Сергей Иванов
+2 GIVN Сергей Иванов
+2 ROMN Sergey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5223@
+1 FAMC @F5233@
+0 @I681@ INDI
+1 NAME Сергей Иванов
+2 GIVN Сергей Иванов
+2 ROMN Sergey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5224@
+1 FAMS @F5234@
+0 @I682@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5224@
+1 FAMS @F5234@
+0 @I683@ INDI
+1 NAME Сергей Иванов
+2 GIVN Сергей Иванов
+2 ROMN Sergey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5225@
+1 BIRT
+2 DATE ABT 1753
+2 SOUR @S5225@
+1 RESI
+2 DATE 1795
+2 PLAC село Николаевское (Чернозерье), Мокшанская округа, Пензенское наместничество
+2 SOUR @S5225@
+1 NOTE В 1795 году ему 42 года, в прежней графе 29 лет.
+1 FAMS @F5235@
+1 FAMS @F5236@
+0 @I684@ INDI
+1 NAME Анна Егорова
+2 GIVN Анна Егорова
+2 ROMN Anna Egorova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Egorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5225@
+1 FAMS @F5235@
+0 @I685@ INDI
+1 NAME Семён Сергеев
+2 GIVN Семён Сергеев
+2 ROMN Semyon Sergeev
+3 TYPE Cyrillic transliteration
+3 GIVN Semyon Sergeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5225@
+1 BIRT
+2 DATE ABT 1786
+2 SOUR @S5225@
+1 RESI
+2 DATE 1795
+2 PLAC село Николаевское (Чернозерье), Мокшанская округа, Пензенское наместничество
+2 SOUR @S5225@
+1 NOTE Имя в выписке: Семён. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5236@
+0 @I686@ INDI
+1 NAME Иван Андреев
+2 GIVN Иван Андреев
+2 ROMN Ivan Andreev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Andreev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5226@
+1 SOUR @S5227@
+1 BIRT
+2 DATE ABT 1759
+2 SOUR @S5226@
+1 DEAT
+2 DATE 1817
+2 SOUR @S5227@
+1 RESI
+2 DATE 1816
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5226@
+1 FAMS @F5237@
+0 @I687@ INDI
+1 NAME Сергей Иванов
+2 GIVN Сергей Иванов
+2 ROMN Sergey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5226@
+1 SOUR @S5227@
+1 BIRT
+2 DATE ABT 1793
+2 SOUR @S5226@
+1 RESI
+2 DATE 1816
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5226@
+1 RESI
+2 DATE 1834
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5227@
+1 FAMC @F5237@
+1 FAMS @F5238@
+1 FAMS @F5239@
+1 FAMS @F5240@
+0 @I688@ INDI
+1 NAME Варвара Сергеева
+2 GIVN Варвара Сергеева
+2 ROMN Varvara Sergeeva
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Sergeeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5226@
+1 BIRT
+2 DATE ABT 1814
+2 SOUR @S5226@
+1 RESI
+2 DATE 1816
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5226@
+1 NOTE Имя в выписке: Варвара. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5240@
+0 @I689@ INDI
+1 NAME Авдотья
+2 GIVN Авдотья
+2 ROMN Avdotya
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5227@
+1 BIRT
+2 DATE ABT 1812
+2 SOUR @S5227@
+1 RESI
+2 DATE 1834
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5227@
+1 FAMS @F5238@
+0 @I690@ INDI
+1 NAME Марья Сергеева
+2 GIVN Марья Сергеева
+2 ROMN Marya Sergeeva
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Sergeeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5227@
+1 BIRT
+2 DATE ABT 1817
+2 SOUR @S5227@
+1 RESI
+2 DATE 1834
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5227@
+1 NOTE Имя в выписке: Марья. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5239@
+0 @I691@ INDI
+1 NAME Василий Сергеев
+2 GIVN Василий Сергеев
+2 ROMN Vasiliy Sergeev
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Sergeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5227@
+1 BIRT
+2 DATE 1819
+2 SOUR @S5227@
+1 RESI
+2 DATE 1834
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5227@
+1 NOTE Имя в выписке: Василий. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5240@
+0 @I692@ INDI
+1 NAME Дмитрий Сергеев
+2 GIVN Дмитрий Сергеев
+2 ROMN Dmitriy Sergeev
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Sergeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5227@
+1 BIRT
+2 DATE 1831
+2 SOUR @S5227@
+1 RESI
+2 DATE 1834
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5227@
+1 NOTE Имя в выписке: Дмитрий. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5240@
+0 @I693@ INDI
+1 NAME Фёдор Сергеев
+2 GIVN Фёдор Сергеев
+2 ROMN Fyodor Sergeev
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Sergeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5227@
+1 BIRT
+2 DATE 1834
+2 SOUR @S5227@
+1 RESI
+2 DATE 1834
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5227@
+1 NOTE Имя в выписке: Фёдор. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5240@
+0 @I694@ INDI
+1 NAME Сергей Иванов
+2 GIVN Сергей Иванов
+2 ROMN Sergey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5228@
+1 BIRT
+2 DATE ABT 1761
+2 SOUR @S5228@
+1 RESI
+2 DATE 1816
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5228@
+1 FAMS @F5241@
+0 @I695@ INDI
+1 NAME Василий Сергеев
+2 GIVN Василий Сергеев
+2 ROMN Vasiliy Sergeev
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Sergeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5228@
+1 BIRT
+2 DATE ABT 1787
+2 SOUR @S5228@
+1 RESI
+2 DATE 1816
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5228@
+1 NOTE Имя в выписке: Василий. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5241@
+0 @I696@ INDI
+1 NAME Василий Сергеев
+2 GIVN Василий Сергеев
+2 ROMN Vasiliy Sergeev
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Sergeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5228@
+1 BIRT
+2 DATE ABT 1795
+2 SOUR @S5228@
+1 RESI
+2 DATE 1816
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5228@
+1 NOTE Имя в выписке: Василий. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5241@
+1 FAMS @F5242@
+0 @I697@ INDI
+1 NAME Фёдор Васильев
+2 GIVN Фёдор Васильев
+2 ROMN Fyodor Vasilev
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Vasilev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5228@
+1 BIRT
+2 DATE 1815
+2 SOUR @S5228@
+1 RESI
+2 DATE 1816
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5228@
+1 NOTE Имя в выписке: Фёдор. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5242@
+0 @I698@ INDI
+1 NAME Сергей Викторов
+2 GIVN Сергей Викторов
+2 ROMN Sergey Viktorov
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Viktorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5229@
+1 FAMS @F5243@
+0 @I699@ INDI
+1 NAME Иван Сергеев
+2 GIVN Иван Сергеев
+2 ROMN Ivan Sergeev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Sergeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5229@
+1 BIRT
+2 DATE ABT 1821
+2 SOUR @S5229@
+1 RESI
+2 DATE 1834
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5229@
+1 NOTE Имя в выписке: Иван. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5243@
+0 @I700@ INDI
+1 NAME Гаврила Сергеев
+2 GIVN Гаврила Сергеев
+2 ROMN Gavrila Sergeev
+3 TYPE Cyrillic transliteration
+3 GIVN Gavrila Sergeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5229@
+1 BIRT
+2 DATE ABT 1823
+2 SOUR @S5229@
+1 RESI
+2 DATE 1834
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5229@
+1 NOTE Имя в выписке: Гаврила. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5243@
+0 @I701@ INDI
+1 NAME Николай Сергеев
+2 GIVN Николай Сергеев
+2 ROMN Nikolay Sergeev
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Sergeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5229@
+1 BIRT
+2 DATE ABT 1827
+2 SOUR @S5229@
+1 RESI
+2 DATE 1834
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5229@
+1 NOTE Имя в выписке: Николай. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5243@
+0 @I702@ INDI
+1 NAME Иван Иванов /Лагуткин/
+2 GIVN Иван Иванов
+2 SURN Лагуткин
+2 ROMN Ivan Ivanov /Lagutkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanov
+3 SURN Lagutkin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5230@
+1 SOUR @S5231@
+1 BIRT
+2 DATE ABT 1819
+2 SOUR @S5230@
+1 DEAT Y
+2 SOUR @S5231@
+1 RESI
+2 DATE 1850
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5230@
+1 FAMS @F5244@
+1 FAMS @F5245@
+0 @I703@ INDI
+1 NAME Ефросинья Иванова
+2 GIVN Ефросинья Иванова
+2 ROMN Efrosinya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Efrosinya Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5230@
+1 SOUR @S5231@
+1 BIRT
+2 DATE ABT 1846
+2 SOUR @S5230@
+1 RESI
+2 DATE 1850
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5230@
+1 RESI
+2 DATE 1858
+2 PLAC село Никольское (Чернозерье), Мокшанский уезд, Пензенская губерния
+2 SOUR @S5231@
+1 NOTE Имя в выписке: Ефросинья. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5244@
+0 @I704@ INDI
+1 NAME Степан Иванов
+2 GIVN Степан Иванов
+2 ROMN Stepan Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5230@
+1 FAMC @F5245@
+0 @I705@ INDI
+1 NAME Иван Петров
+2 GIVN Иван Петров
+2 ROMN Ivan Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Petrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5232@
+1 BIRT
+2 DATE ABT 1825
+2 SOUR @S5232@
+1 RESI
+2 DATE 1870
+2 PLAC село Чернозерье, Мокшанский уезд, Пензенская губерния
+2 SOUR @S5232@
+1 FAMS @F5246@
+0 @I706@ INDI
+1 NAME Василий Иванов
+2 GIVN Василий Иванов
+2 ROMN Vasiliy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5232@
+1 BIRT
+2 DATE ABT 1867
+2 SOUR @S5232@
+1 RESI
+2 DATE 1870
+2 PLAC село Чернозерье, Мокшанский уезд, Пензенская губерния
+2 SOUR @S5232@
+1 NOTE Имя в выписке: Василий. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5246@
+0 @I707@ INDI
+1 NAME Василий Иванов /Кузнецов/
+2 GIVN Василий Иванов
+2 SURN Кузнецов
+2 ROMN Vasiliy Ivanov /Kuznetsov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Ivanov
+3 SURN Kuznetsov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5233@
+1 FAMS @F5247@
+0 @I708@ INDI
+1 NAME Екатерина Андреева
+2 GIVN Екатерина Андреева
+2 ROMN Ekaterina Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Andreeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5233@
+1 FAMS @F5247@
+0 @I709@ INDI
+1 NAME Карнила Васильев
+2 GIVN Карнила Васильев
+2 ROMN Karnila Vasilev
+3 TYPE Cyrillic transliteration
+3 GIVN Karnila Vasilev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5234@
+1 SOUR @S5235@
+1 BIRT
+2 DATE ABT 1746
+2 SOUR @S5234@
+1 RESI
+2 DATE 1811
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5234@
+1 RESI
+2 DATE 1816
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5235@
+1 NOTE Чтение имени Карнила предварительное.
+1 FAMS @F5248@
+0 @I710@ INDI
+1 NAME Александр Карнилов
+2 GIVN Александр Карнилов
+2 ROMN Aleksandr Karnilov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Karnilov
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5234@
+1 SOUR @S5235@
+1 FAMC @F5248@
+0 @I711@ INDI
+1 NAME Харлампий Карнилов
+2 GIVN Харлампий Карнилов
+2 ROMN Harlampiy Karnilov
+3 TYPE Cyrillic transliteration
+3 GIVN Harlampiy Karnilov
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5234@
+1 SOUR @S5235@
+1 BIRT
+2 DATE ABT 1773
+2 SOUR @S5234@
+1 RESI
+2 DATE 1811
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5234@
+1 RESI
+2 DATE 1816
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5235@
+1 FAMC @F5248@
+0 @I712@ INDI
+1 NAME Гаврила Карнилов
+2 GIVN Гаврила Карнилов
+2 ROMN Gavrila Karnilov
+3 TYPE Cyrillic transliteration
+3 GIVN Gavrila Karnilov
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5234@
+1 SOUR @S5235@
+1 BIRT
+2 DATE ABT 1777
+2 SOUR @S5234@
+1 RESI
+2 DATE 1811
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5234@
+1 RESI
+2 DATE 1816
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5235@
+1 FAMC @F5248@
+0 @I713@ INDI
+1 NAME Ефрем Афанасьев
+2 GIVN Ефрем Афанасьев
+2 ROMN Efrem Afanasev
+3 TYPE Cyrillic transliteration
+3 GIVN Efrem Afanasev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5236@
+1 FAMS @F5249@
+0 @I714@ INDI
+1 NAME Николай Ефремов
+2 GIVN Николай Ефремов
+2 ROMN Nikolay Efremov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Efremov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5236@
+1 SOUR @S5237@
+1 FAMC @F5249@
+1 FAMS @F5250@
+1 FAMS @F5251@
+0 @I715@ INDI
+1 NAME Кондратий Ефремов
+2 GIVN Кондратий Ефремов
+2 ROMN Kondratiy Efremov
+3 TYPE Cyrillic transliteration
+3 GIVN Kondratiy Efremov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5236@
+1 SOUR @S5237@
+1 FAMC @F5249@
+1 FAMS @F5252@
+0 @I716@ INDI
+1 NAME Авдотья Иванова
+2 GIVN Авдотья Иванова
+2 ROMN Avdotya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5236@
+1 SOUR @S5237@
+1 BIRT
+2 DATE ABT 1817
+2 SOUR @S5236@
+1 RESI
+2 DATE 1850
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5236@
+1 RESI
+2 DATE 1858
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5237@
+1 FAMS @F5250@
+0 @I717@ INDI
+1 NAME Яков Николаев
+2 GIVN Яков Николаев
+2 ROMN Yakov Nikolaev
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Nikolaev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5237@
+1 BIRT
+2 DATE ABT 1851
+2 SOUR @S5237@
+1 RESI
+2 DATE 1858
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5237@
+1 NOTE Имя в выписке: Яков. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5251@
+0 @I718@ INDI
+1 NAME Алексей Николаев
+2 GIVN Алексей Николаев
+2 ROMN Aleksey Nikolaev
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Nikolaev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5237@
+1 BIRT
+2 DATE ABT 1853
+2 SOUR @S5237@
+1 RESI
+2 DATE 1858
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5237@
+1 NOTE Имя в выписке: Алексей. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5251@
+0 @I719@ INDI
+1 NAME Пелагея Николаева
+2 GIVN Пелагея Николаева
+2 ROMN Pelageya Nikolaeva
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Nikolaeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5236@
+1 SOUR @S5237@
+1 BIRT
+2 DATE ABT 1848
+2 SOUR @S5236@
+1 RESI
+2 DATE 1850
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5236@
+1 RESI
+2 DATE 1858
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5237@
+1 NOTE Имя в выписке: Пелагея. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5251@
+0 @I720@ INDI
+1 NAME Осип Кондратьев
+2 GIVN Осип Кондратьев
+2 ROMN Osip Kondratyev
+3 TYPE Cyrillic transliteration
+3 GIVN Osip Kondratyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5237@
+1 FAMC @F5252@
+0 @I721@ INDI
+1 NAME Иван Кондратьев
+2 GIVN Иван Кондратьев
+2 ROMN Ivan Kondratyev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Kondratyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5237@
+1 FAMC @F5252@
+0 @I722@ INDI
+1 NAME Савостьян Фёдоров
+2 GIVN Савостьян Фёдоров
+2 ROMN Savostyan Fyodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Savostyan Fyodorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5238@
+1 SOUR @S5239@
+1 FAMS @F5253@
+0 @I723@ INDI
+1 NAME Иван Савостьянов
+2 GIVN Иван Савостьянов
+2 ROMN Ivan Savostyanov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Savostyanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5238@
+1 SOUR @S5239@
+1 FAMC @F5253@
+1 FAMS @F5254@
+1 FAMS @F5255@
+1 FAMS @F5256@
+0 @I724@ INDI
+1 NAME Екатерина Никифорова
+2 GIVN Екатерина Никифорова
+2 ROMN Ekaterina Nikiforova
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Nikiforova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5238@
+1 BIRT
+2 DATE ABT 1829
+2 SOUR @S5238@
+1 RESI
+2 DATE 1850
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5238@
+1 FAMS @F5254@
+0 @I725@ INDI
+1 NAME Имя неизвестно
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5239@
+1 FAMS @F5255@
+0 @I726@ INDI
+1 NAME Самсон Иванов
+2 GIVN Самсон Иванов
+2 ROMN Samson Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Samson Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5238@
+1 SOUR @S5239@
+1 BIRT
+2 DATE ABT 1846
+2 SOUR @S5238@
+1 RESI
+2 DATE 1850
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5238@
+1 RESI
+2 DATE 1858
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5239@
+1 NOTE Имя в выписке: Самсон. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5256@
+0 @I727@ INDI
+1 NAME Фёдор /Вострокопытов/
+2 GIVN Фёдор
+2 SURN Вострокопытов
+2 ROMN Fyodor /Vostrokopytov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor
+3 SURN Vostrokopytov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5241@
+1 FAMS @F5257@
+0 @I728@ INDI
+1 NAME Иван Фёдоров
+2 GIVN Иван Фёдоров
+2 ROMN Ivan Fyodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fyodorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5240@
+1 SOUR @S5241@
+1 BIRT
+2 DATE ABT 1845
+2 SOUR @S5240@
+1 RESI
+2 DATE 1850
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5240@
+1 RESI
+2 DATE 1858
+2 PLAC Ночка, Городищенский уезд, Пензенская губерния
+2 SOUR @S5241@
+1 NOTE Имя в выписке: Иван. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5257@
+0 @I729@ INDI
+1 NAME Игнатий Ефремов
+2 GIVN Игнатий Ефремов
+2 ROMN Ignatiy Efremov
+3 TYPE Cyrillic transliteration
+3 GIVN Ignatiy Efremov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5242@
+1 SOUR @S5243@
+1 FAMS @F5258@
+0 @I730@ INDI
+1 NAME Яков Игнатьев
+2 GIVN Яков Игнатьев
+2 ROMN Yakov Ignatev
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Ignatev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5242@
+1 SOUR @S5243@
+1 FAMC @F5258@
+0 @I731@ INDI
+1 NAME Сергей Игнатьев
+2 GIVN Сергей Игнатьев
+2 ROMN Sergey Ignatev
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Ignatev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5242@
+1 SOUR @S5243@
+1 FAMC @F5258@
+0 @I732@ INDI
+1 NAME Григорий Авдокимов
+2 GIVN Григорий Авдокимов
+2 ROMN Grigoriy Avdokimov
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Avdokimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5244@
+1 FAMC @F5259@
+1 FAMS @F5260@
+0 @I733@ INDI
+1 NAME Яков
+2 GIVN Яков
+2 ROMN Yakov
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5244@
+1 FAMC @F5259@
+0 @I734@ INDI
+1 NAME Фёдор Григорьев
+2 GIVN Фёдор Григорьев
+2 ROMN Fyodor Grigorev
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Grigorev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5244@
+1 FAMC @F5260@
+0 @I735@ INDI
+1 NAME Филипп Григорьев
+2 GIVN Филипп Григорьев
+2 ROMN Filipp Grigorev
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Grigorev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5244@
+1 FAMC @F5260@
+0 @I736@ INDI
+1 NAME Иван Григорьев
+2 GIVN Иван Григорьев
+2 ROMN Ivan Grigorev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Grigorev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5244@
+1 FAMC @F5260@
+0 @I737@ INDI
+1 NAME Егор
+2 GIVN Егор
+2 ROMN Egor
+3 TYPE Cyrillic transliteration
+3 GIVN Egor
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5245@
+1 FAMS @F5261@
+0 @I738@ INDI
+1 NAME Яков Егоров
+2 GIVN Яков Егоров
+2 ROMN Yakov Egorov
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Egorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5245@
+1 FAMC @F5261@
+0 @I739@ INDI
+1 NAME Елисей Степанов
+2 GIVN Елисей Степанов
+2 ROMN Elisey Stepanov
+3 TYPE Cyrillic transliteration
+3 GIVN Elisey Stepanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5246@
+1 FAMS @F5262@
+0 @I740@ INDI
+1 NAME Яков Елисеев
+2 GIVN Яков Елисеев
+2 ROMN Yakov Eliseev
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Eliseev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5246@
+1 FAMC @F5262@
+0 @I741@ INDI
+1 NAME Пётр Фёдоров
+2 GIVN Пётр Фёдоров
+2 ROMN Pyotr Fyodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Fyodorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5247@
+1 FAMS @F5263@
+0 @I742@ INDI
+1 NAME Иван Петров
+2 GIVN Иван Петров
+2 ROMN Ivan Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Petrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5247@
+1 BIRT
+2 DATE ABT 1835
+2 SOUR @S5247@
+1 NOTE Имя в выписке: Иван. Отчество восстановлено по прямо названному отцу.
+1 FAMC @F5263@
+0 @I743@ INDI
+1 NAME Василий Кирьянов
+2 GIVN Василий Кирьянов
+2 ROMN Vasiliy Kiryanov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Kiryanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5248@
+1 FAMS @F5264@
+0 @I744@ INDI
+1 NAME Иван Васильев
+2 GIVN Иван Васильев
+2 ROMN Ivan Vasilev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5248@
+1 FAMC @F5264@
+0 @F5200@ FAM
+1 HUSB @I600@
+1 WIFE @I601@
+1 MARR Y
+2 SOUR @S5202@
+1 _STATUS CONFIRMED
+1 SOUR @S5202@
+0 @F5201@ FAM
+1 HUSB @I600@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I602@
+2 SOUR @S5202@
+1 CHIL @I603@
+2 SOUR @S5202@
+1 _STATUS CONFIRMED
+1 SOUR @S5202@
+0 @F5202@ FAM
+1 HUSB @I604@
+1 CHIL @I605@
+2 SOUR @S5200@
+2 SOUR @S5201@
+2 SOUR @S5202@
+1 _STATUS CONFIRMED
+1 SOUR @S5200@
+1 SOUR @S5201@
+1 SOUR @S5202@
+1 NOTE Ефрем записан сыном Павла Панфилова. Он учитывается отдельно от Ефима Филиппова.
+0 @F5203@ FAM
+1 HUSB @I5414@
+1 WIFE @I606@
+1 MARR Y
+2 SOUR @S5204@
+1 _STATUS CONFIRMED
+1 SOUR @S5204@
+0 @F5204@ FAM
+1 HUSB @I5414@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I607@
+2 SOUR @S5203@
+2 SOUR @S5204@
+1 CHIL @I608@
+2 SOUR @S5203@
+2 SOUR @S5204@
+1 CHIL @I609@
+2 SOUR @S5203@
+2 SOUR @S5204@
+1 CHIL @I610@
+2 SOUR @S5204@
+1 CHIL @I611@
+2 SOUR @S5204@
+1 CHIL @I612@
+2 SOUR @S5204@
+1 CHIL @I613@
+2 SOUR @S5204@
+1 CHIL @I614@
+2 SOUR @S5204@
+1 _STATUS CONFIRMED
+1 SOUR @S5203@
+1 SOUR @S5204@
+1 NOTE Иван, Александр и Владимир записаны у Дмитрия в обеих ревизиях. У Ивана поздняя отметка о перечислении в городские купцы, ориентир № 19/1893.
+0 @F5205@ FAM
+1 HUSB @I5415@
+1 CHIL @I615@
+2 SOUR @S5203@
+1 CHIL @I616@
+2 SOUR @S5203@
+1 CHIL @I617@
+2 SOUR @S5203@
+1 _STATUS CONFIRMED
+1 SOUR @S5203@
+0 @F5206@ FAM
+1 CHIL @I618@
+2 SOUR @S5205@
+1 CHIL @I619@
+2 SOUR @S5205@
+1 _STATUS CONFIRMED
+1 SOUR @S5205@
+1 NOTE Родион, Филипп и Максим прямо названы братьями. Имена общих родителей не установлены.
+0 @F5207@ FAM
+1 CHIL @I618@
+2 SOUR @S5205@
+1 CHIL @I620@
+2 SOUR @S5205@
+1 _STATUS CONFIRMED
+1 SOUR @S5205@
+1 NOTE Родион, Филипп и Максим прямо названы братьями. Имена общих родителей не установлены.
+0 @F5208@ FAM
+1 HUSB @I620@
+1 CHIL @I621@
+2 SOUR @S5205@
+1 _STATUS CONFIRMED
+1 SOUR @S5205@
+1 NOTE Проданы в 1802 году вместе.
+0 @F5209@ FAM
+1 HUSB @I618@
+1 CHIL @I622@
+2 SOUR @S5205@
+1 CHIL @I623@
+2 SOUR @S5205@
+1 _STATUS CONFIRMED
+1 SOUR @S5205@
+0 @F5210@ FAM
+1 HUSB @I622@
+1 CHIL @I624@
+2 SOUR @S5206@
+2 SOUR @S5207@
+1 CHIL @I625@
+2 SOUR @S5206@
+2 SOUR @S5207@
+1 CHIL @I626@
+2 SOUR @S5206@
+2 SOUR @S5207@
+1 _STATUS CONFIRMED
+1 SOUR @S5206@
+1 SOUR @S5207@
+1 NOTE Двор поступил от Авдотьи Васильевой к Войновым по завещанию в 1829 году.
+0 @F5211@ FAM
+1 HUSB @I623@
+1 CHIL @I627@
+2 SOUR @S5205@
+2 SOUR @S5206@
+2 SOUR @S5207@
+1 CHIL @I628@
+2 SOUR @S5205@
+1 CHIL @I629@
+2 SOUR @S5206@
+2 SOUR @S5207@
+1 _STATUS CONFIRMED
+1 SOUR @S5205@
+1 SOUR @S5206@
+1 SOUR @S5207@
+1 NOTE В 1811 записаны Аполлон и Леонтий, в двух поздних ревизиях Аполлон и Лев. Двор поступил от Авдотьи Васильевой к Войновым по завещанию в 1829 году.
+0 @F5212@ FAM
+1 HUSB @I630@
+1 WIFE @I631@
+1 MARR Y
+2 SOUR @S5208@
+1 _STATUS CONFIRMED
+1 SOUR @S5208@
+0 @F5213@ FAM
+1 HUSB @I630@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I632@
+2 SOUR @S5208@
+1 CHIL @I633@
+2 SOUR @S5208@
+1 CHIL @I634@
+2 SOUR @S5208@
+1 CHIL @I635@
+2 SOUR @S5208@
+1 _STATUS CONFIRMED
+1 SOUR @S5208@
+0 @F5214@ FAM
+1 HUSB @I636@
+1 CHIL @I637@
+2 SOUR @S5209@
+1 _STATUS CONFIRMED
+1 SOUR @S5209@
+1 NOTE Имя шестилетнего сына не разобрано. Тождество отца с однодворцем Иваном Родионовым 1816 года не установлено.
+0 @F5215@ FAM
+1 HUSB @I639@
+1 CHIL @I643@
+2 SOUR @S5211@
+1 CHIL @I644@
+2 SOUR @S5211@
+1 _STATUS CONFIRMED
+1 SOUR @S5211@
+0 @F5216@ FAM
+1 WIFE @I640@
+1 CHIL @I638@
+2 SOUR @S5210@
+1 _STATUS CONFIRMED
+1 SOUR @S5210@
+1 NOTE Федосья прямо названа матерью Петра.
+0 @F5217@ FAM
+1 CHIL @I638@
+2 SOUR @S5210@
+1 CHIL @I639@
+2 SOUR @S5210@
+1 _STATUS CONFIRMED
+1 SOUR @S5210@
+1 NOTE Александр назван братом Петра, Арина и Акулина его сёстрами. Сторона родства отдельно не указана. При Петре в 1850 году записана ссылка на поселение в 1842 году.
+0 @F5218@ FAM
+1 CHIL @I638@
+2 SOUR @S5210@
+1 CHIL @I641@
+2 SOUR @S5210@
+1 _STATUS CONFIRMED
+1 SOUR @S5210@
+1 NOTE Александр назван братом Петра, Арина и Акулина его сёстрами. Сторона родства отдельно не указана. При Петре в 1850 году записана ссылка на поселение в 1842 году.
+0 @F5219@ FAM
+1 CHIL @I638@
+2 SOUR @S5210@
+1 CHIL @I642@
+2 SOUR @S5210@
+1 _STATUS CONFIRMED
+1 SOUR @S5210@
+1 NOTE Александр назван братом Петра, Арина и Акулина его сёстрами. Сторона родства отдельно не указана. При Петре в 1850 году записана ссылка на поселение в 1842 году.
+0 @F5220@ FAM
+1 HUSB @I645@
+1 WIFE @I647@
+1 MARR Y
+2 SOUR @S5213@
+1 _STATUS CONFIRMED
+1 SOUR @S5213@
+0 @F5221@ FAM
+1 HUSB @I645@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I646@
+2 SOUR @S5213@
+1 CHIL @I648@
+2 SOUR @S5213@
+1 CHIL @I649@
+2 SOUR @S5213@
+1 CHIL @I650@
+2 SOUR @S5213@
+1 CHIL @I651@
+2 SOUR @S5213@
+1 _STATUS CONFIRMED
+1 SOUR @S5213@
+1 NOTE Степан Фёдоров назван племянником Григория в ревизиях 1834 и 1850 годов. Сторона родства не указана. Имя одной из дочерей Григория предварительно читается «Мавра».
+0 @F5222@ FAM
+1 HUSB @I652@
+1 WIFE @I653@
+1 MARR Y
+2 SOUR @S5213@
+1 _STATUS CONFIRMED
+1 SOUR @S5213@
+1 NOTE Имя жены предварительно читается «Марфа».
+0 @F5223@ FAM
+1 HUSB @I652@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I654@
+2 SOUR @S5213@
+1 CHIL @I655@
+2 SOUR @S5214@
+2 SOUR @S5215@
+1 _STATUS CONFIRMED
+1 SOUR @S5213@
+1 SOUR @S5214@
+1 SOUR @S5215@
+1 NOTE Степан назван племянником Григория Степанова. Возрасты в трёх ревизиях расходятся. При Дмитрии записаны год и восемь лет в последовательных ревизиях.
+0 @F5224@ FAM
+1 HUSB @I656@
+1 CHIL @I657@
+2 SOUR @S5216@
+1 _STATUS CONFIRMED
+1 SOUR @S5216@
+0 @F5225@ FAM
+1 HUSB @I658@
+1 CHIL @I659@
+2 SOUR @S5217@
+1 _STATUS CONFIRMED
+1 SOUR @S5217@
+1 NOTE Филипп записан 25-летним сыном 60-летнего Антонова. Личное имя отца в рабочей выписке не установлено.
+0 @F5226@ FAM
+1 CHIL @I660@
+2 SOUR @S5218@
+1 CHIL @I661@
+2 SOUR @S5218@
+1 CHIL @I662@
+2 SOUR @S5218@
+1 _STATUS CONFIRMED
+1 SOUR @S5218@
+1 NOTE Лев и Иван получили общую долю в крестьянах от покойного брата Якова.
+0 @F5227@ FAM
+1 HUSB @I663@
+1 CHIL @I664@
+2 SOUR @S5219@
+1 CHIL @I665@
+2 SOUR @S5219@
+1 CHIL @I666@
+2 SOUR @S5219@
+1 CHIL @I667@
+2 SOUR @S5219@
+1 _STATUS CONFIRMED
+1 SOUR @S5219@
+1 NOTE В титуле названы четверо малолетних Михайловых детей Шпановых. Отчество Михаила и тождество с отдельными владельцами из других титулов требуют сверки.
+0 @F5228@ FAM
+1 HUSB @I668@
+1 WIFE @I669@
+1 MARR Y
+2 SOUR @S5220@
+1 _STATUS CONFIRMED
+1 SOUR @S5220@
+0 @F5229@ FAM
+1 HUSB @I670@
+1 WIFE @I671@
+1 MARR Y
+2 SOUR @S5221@
+1 _STATUS CONFIRMED
+1 SOUR @S5221@
+0 @F5230@ FAM
+1 HUSB @I670@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I672@
+2 SOUR @S5221@
+1 CHIL @I673@
+2 SOUR @S5221@
+1 CHIL @I674@
+2 SOUR @S5221@
+1 _STATUS CONFIRMED
+1 SOUR @S5221@
+0 @F5231@ FAM
+1 WIFE @I676@
+1 CHIL @I675@
+2 SOUR @S5222@
+1 _STATUS CONFIRMED
+1 SOUR @S5222@
+1 NOTE Марья Максимова прямо названа матерью Василия Иванова.
+0 @F5232@ FAM
+1 CHIL @I675@
+2 SOUR @S5222@
+1 CHIL @I677@
+2 SOUR @S5222@
+1 _STATUS CONFIRMED
+1 SOUR @S5222@
+1 NOTE Мавра прямо названа сестрой Василия. Её мать отдельно не указана.
+0 @F5233@ FAM
+1 HUSB @I678@
+1 WIFE @I679@
+1 MARR Y
+2 SOUR @S5223@
+1 CHIL @I680@
+2 SOUR @S5223@
+1 _STATUS CONFIRMED
+1 SOUR @S5223@
+1 NOTE На листе Сергей записан сыном Ивана и его жены Анны. Тождество с одноимёнными людьми из поздних сказок не установлено.
+0 @F5234@ FAM
+1 HUSB @I681@
+1 WIFE @I682@
+1 MARR Y
+2 SOUR @S5224@
+1 _STATUS CONFIRMED
+1 SOUR @S5224@
+1 NOTE Именование жены после «Анна» требует проверки. Прежний возраст Сергея расходится с возрастом Сергея Иванова в сказке 1795 года.
+0 @F5235@ FAM
+1 HUSB @I683@
+1 WIFE @I684@
+1 MARR Y
+2 SOUR @S5225@
+1 _STATUS CONFIRMED
+1 SOUR @S5225@
+0 @F5236@ FAM
+1 HUSB @I683@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I685@
+2 SOUR @S5225@
+1 _STATUS CONFIRMED
+1 SOUR @S5225@
+0 @F5237@ FAM
+1 HUSB @I686@
+1 CHIL @I687@
+2 SOUR @S5226@
+2 SOUR @S5227@
+1 _STATUS CONFIRMED
+1 SOUR @S5226@
+1 SOUR @S5227@
+0 @F5238@ FAM
+1 HUSB @I687@
+1 WIFE @I689@
+1 MARR Y
+2 SOUR @S5227@
+1 _STATUS CONFIRMED
+1 SOUR @S5227@
+0 @F5239@ FAM
+1 HUSB @I687@
+1 _OTHER_PARENT DISTINCT_UNION
+1 CHIL @I690@
+2 SOUR @S5227@
+1 _STATUS CONFIRMED
+1 SOUR @S5227@
+1 NOTE Марья прямо названа дочерью от первой жены.
+0 @F5240@ FAM
+1 HUSB @I687@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I688@
+2 SOUR @S5226@
+1 CHIL @I691@
+2 SOUR @S5227@
+1 CHIL @I692@
+2 SOUR @S5227@
+1 CHIL @I693@
+2 SOUR @S5227@
+1 _STATUS CONFIRMED
+1 SOUR @S5226@
+1 SOUR @S5227@
+1 NOTE Варвара названа в 1816 году. Годы рождения трёх сыновей прямо записаны в 1834 году. Связь со дворами Лупашиных не установлена.
+0 @F5241@ FAM
+1 HUSB @I694@
+1 CHIL @I695@
+2 SOUR @S5228@
+1 CHIL @I696@
+2 SOUR @S5228@
+1 _STATUS CONFIRMED
+1 SOUR @S5228@
+0 @F5242@ FAM
+1 HUSB @I696@
+1 CHIL @I697@
+2 SOUR @S5228@
+1 _STATUS CONFIRMED
+1 SOUR @S5228@
+0 @F5243@ FAM
+1 HUSB @I698@
+1 CHIL @I699@
+2 SOUR @S5229@
+1 CHIL @I700@
+2 SOUR @S5229@
+1 CHIL @I701@
+2 SOUR @S5229@
+1 _STATUS CONFIRMED
+1 SOUR @S5229@
+0 @F5244@ FAM
+1 HUSB @I702@
+1 _OTHER_PARENT DISTINCT_UNION
+1 CHIL @I703@
+2 SOUR @S5230@
+2 SOUR @S5231@
+1 _STATUS CONFIRMED
+1 SOUR @S5230@
+1 SOUR @S5231@
+1 NOTE Ефросинья записана дочерью от первой жены Ивана. Фамилия Лагуткин сверена в обеих ревизиях.
+0 @F5245@ FAM
+1 HUSB @I702@
+1 _OTHER_PARENT DISTINCT_UNION
+1 CHIL @I704@
+2 SOUR @S5230@
+1 _STATUS CONFIRMED
+1 SOUR @S5230@
+1 NOTE Степан записан сыном от второй жены Ивана.
+0 @F5246@ FAM
+1 HUSB @I705@
+1 CHIL @I706@
+2 SOUR @S5232@
+1 _STATUS CONFIRMED
+1 SOUR @S5232@
+0 @F5247@ FAM
+1 HUSB @I707@
+1 WIFE @I708@
+1 MARR Y
+2 SOUR @S5233@
+1 _STATUS CONFIRMED
+1 SOUR @S5233@
+0 @F5248@ FAM
+1 HUSB @I709@
+1 CHIL @I710@
+2 SOUR @S5234@
+2 SOUR @S5235@
+1 CHIL @I711@
+2 SOUR @S5234@
+2 SOUR @S5235@
+1 CHIL @I712@
+2 SOUR @S5234@
+2 SOUR @S5235@
+1 _STATUS CONFIRMED
+1 SOUR @S5234@
+1 SOUR @S5235@
+1 NOTE Имя отца предварительно читается «Карнила». Имена трёх сыновей, прежние возрасты двух младших, владелец и положение двора совпадают в обеих сказках.
+0 @F5249@ FAM
+1 HUSB @I713@
+1 CHIL @I714@
+2 SOUR @S5236@
+1 CHIL @I715@
+2 SOUR @S5236@
+1 _STATUS CONFIRMED
+1 SOUR @S5236@
+0 @F5250@ FAM
+1 HUSB @I714@
+1 WIFE @I716@
+1 MARR Y
+2 SOUR @S5236@
+2 SOUR @S5237@
+1 _STATUS CONFIRMED
+1 SOUR @S5236@
+1 SOUR @S5237@
+0 @F5251@ FAM
+1 HUSB @I714@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I717@
+2 SOUR @S5237@
+1 CHIL @I718@
+2 SOUR @S5237@
+1 CHIL @I719@
+2 SOUR @S5237@
+1 _STATUS CONFIRMED
+1 SOUR @S5237@
+1 NOTE Подворные карточки 1917 года сами по себе не подтверждают тождество Якова и Алексея с одноимёнными домохозяевами.
+0 @F5252@ FAM
+1 HUSB @I715@
+1 CHIL @I720@
+2 SOUR @S5237@
+1 CHIL @I721@
+2 SOUR @S5237@
+1 _STATUS CONFIRMED
+1 SOUR @S5237@
+0 @F5253@ FAM
+1 HUSB @I722@
+1 CHIL @I723@
+2 SOUR @S5238@
+2 SOUR @S5239@
+1 _STATUS CONFIRMED
+1 SOUR @S5238@
+1 SOUR @S5239@
+0 @F5254@ FAM
+1 HUSB @I723@
+1 WIFE @I724@
+1 MARR Y
+2 SOUR @S5238@
+1 _STATUS CONFIRMED
+1 SOUR @S5238@
+1 NOTE Екатерина названа женой в 1850 году. Номер брака в этой строке и материнство для Самсона не установлены.
+0 @F5255@ FAM
+1 HUSB @I723@
+1 WIFE @I725@
+1 MARR Y
+2 SOUR @S5239@
+1 _STATUS CONFIRMED
+1 SOUR @S5239@
+1 NOTE В записи 1858 года указана вторая жена Ивана. Имя в рабочей выписке не установлено.
+0 @F5256@ FAM
+1 HUSB @I723@
+1 _OTHER_PARENT DISTINCT_UNION
+1 CHIL @I726@
+2 SOUR @S5238@
+2 SOUR @S5239@
+1 _STATUS CONFIRMED
+1 SOUR @S5238@
+1 SOUR @S5239@
+1 NOTE Самсон прямо назван сыном от первой жены в 1858 году. Её имя в этой строке не названо. В 1850 году Самсону четыре года.
+0 @F5257@ FAM
+1 HUSB @I727@
+1 CHIL @I728@
+2 SOUR @S5241@
+1 _STATUS CONFIRMED
+1 SOUR @S5241@
+1 NOTE Имя отца читается в сказке 1858 года. Формулировка поздней приписки о Пензе и 1862 годе требует сверки.
+0 @F5258@ FAM
+1 HUSB @I729@
+1 CHIL @I730@
+2 SOUR @S5242@
+2 SOUR @S5243@
+1 CHIL @I731@
+2 SOUR @S5242@
+2 SOUR @S5243@
+1 _STATUS CONFIRMED
+1 SOUR @S5242@
+1 SOUR @S5243@
+0 @F5259@ FAM
+1 CHIL @I732@
+2 SOUR @S5244@
+1 CHIL @I733@
+2 SOUR @S5244@
+1 _STATUS CONFIRMED
+1 SOUR @S5244@
+1 NOTE Яков прямо записан братом Григория.
+0 @F5260@ FAM
+1 HUSB @I732@
+1 CHIL @I734@
+2 SOUR @S5244@
+1 CHIL @I735@
+2 SOUR @S5244@
+1 CHIL @I736@
+2 SOUR @S5244@
+1 _STATUS CONFIRMED
+1 SOUR @S5244@
+0 @F5261@ FAM
+1 HUSB @I737@
+1 CHIL @I738@
+2 SOUR @S5245@
+1 _STATUS CONFIRMED
+1 SOUR @S5245@
+0 @F5262@ FAM
+1 HUSB @I739@
+1 CHIL @I740@
+2 SOUR @S5246@
+1 _STATUS CONFIRMED
+1 SOUR @S5246@
+0 @F5263@ FAM
+1 HUSB @I741@
+1 CHIL @I742@
+2 SOUR @S5247@
+1 _STATUS CONFIRMED
+1 SOUR @S5247@
+1 NOTE Иван записан с пометой о рекрутчине в 1854 году.
+0 @F5264@ FAM
+1 HUSB @I743@
+1 CHIL @I744@
+2 SOUR @S5248@
+1 _STATUS CONFIRMED
+1 SOUR @S5248@
+0 @S5200@ SOUR
+1 TITL ГАПО. Базарная Кеньша, удельная сказка, 1834
+1 NOTE Ф. 60, оп. 4, д. 229, л. 7 об.–8. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48629&ItemType=5
+0 @S5201@ SOUR
+1 TITL ГАПО. Базарная Кеньша, удельная сказка, 1850
+1 NOTE Ф. 60, оп. 4, д. 316, л. 412 об.–414. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48760&ItemType=5
+0 @S5202@ SOUR
+1 TITL ГАПО. Базарная Кеньша, государственные поселяне из удельных, 1858
+1 NOTE Ф. 60, оп. 4, д. 405, л. 31 об.–32, двор № 7. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48848&ItemType=5
+1 NOTE Фёдор Герасимов, его жена Аксинья Родионова и записанные при Фёдоре сыновья Никанор и Иван. Фамилии Лупашин в этих строках нет.
+0 @S5203@ SOUR
+1 TITL ГАПО. Базарная Кеньша, двор однодворца Николая Петрова, 1850
+1 NOTE Ф. 60, оп. 4, д. 316, л. 432 об.–434, двор № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48760&ItemType=5
+0 @S5204@ SOUR
+1 TITL ГАПО. Базарная Кеньша, двор однодворца Николая Петрова, 1858
+1 NOTE Ф. 60, оп. 4, д. 405, л. 42 об.–43, двор № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48848&ItemType=5
+0 @S5205@ SOUR
+1 TITL ГАПО. Базарная Кеньша, двор Родиона Иванова, 1811
+1 NOTE Ф. 60, оп. 4, д. 148, л. 171–172, двор № 4. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48547&ItemType=5
+0 @S5206@ SOUR
+1 TITL ГАПО. Базарная Кеньша, двор Фёдора и Тимофея Родионовых, 1816
+1 NOTE Ф. 60, оп. 4, д. 177, л. 183 об.–184, двор № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48576&ItemType=5
+0 @S5207@ SOUR
+1 TITL ГАПО. Базарная Кеньша, дворы Фёдора и Тимофея Родионовых, 1834
+1 NOTE Ф. 60, оп. 4, д. 224, л. 596 об.–597 и 603 об.–604, дворы № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48624&ItemType=5
+0 @S5208@ SOUR
+1 TITL ГАПО. Базарная Кеньша, однодворцы, двор Ивана Родионова, 1816
+1 NOTE Ф. 60, оп. 4, д. 176, л. 77 и 79 об.–80. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48575&ItemType=5
+0 @S5209@ SOUR
+1 TITL ГАПО. Базарная Кеньша, сказка А. А. Фокиной, 1811
+1 NOTE Ф. 60, оп. 4, д. 147, л. 409. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48546&ItemType=5
+0 @S5210@ SOUR
+1 TITL ГАПО. Базарная Кеньша, братья Ефимовы, сказка Николая Фокина, 1834
+1 NOTE Ф. 60, оп. 4, д. 223, л. 571–573 об., двор № 3. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48623&ItemType=5
+0 @S5211@ SOUR
+1 TITL ГАПО. Базарная Кеньша, братья Ефимовы, 1850
+1 NOTE Ф. 60, оп. 4, д. 317, л. 112 об.–113, двор № 2. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48761&ItemType=5
+0 @S5212@ SOUR
+1 TITL ГАПО. Базарная Кеньша, двор Александра Ефимова, 1858
+1 NOTE Ф. 60, оп. 4, д. 410, л. 145 об.–146, двор № 2. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48853&ItemType=5
+0 @S5213@ SOUR
+1 TITL ГАПО. Базарная Кеньша, сказка Прасковьи Фокиной, 1834
+1 NOTE Ф. 60, оп. 4, д. 223, л. 583–585, двор № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48623&ItemType=5
+0 @S5214@ SOUR
+1 TITL ГАПО. Базарная Кеньша, сказка Прасковьи Фокиной, 1850
+1 NOTE Ф. 60, оп. 4, д. 317, л. 80 об.–81. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48761&ItemType=5
+0 @S5215@ SOUR
+1 TITL ГАПО. Базарная Кеньша, сказка Фокиных, 1858
+1 NOTE Ф. 60, оп. 4, д. 410, л. 131 об.–132. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48853&ItemType=5
+0 @S5216@ SOUR
+1 TITL ГАПО. Базарная Кеньша, сказка Е. Н. Будищевой, 1834
+1 NOTE Ф. 60, оп. 4, д. 224, л. 500 об.–501. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48624&ItemType=5
+0 @S5217@ SOUR
+1 TITL ГАПО. Базарная Кеньша, сказка Марьи Никитичны Козловой, 1834
+1 NOTE Ф. 60, оп. 4, д. 228, л. 280 об.–281, двор № 2. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48628&ItemType=5
+0 @S5218@ SOUR
+1 TITL ГАПО. Базарная Кеньша, документы о наследственной доле Фокиных, 1834
+1 NOTE Ф. 60, оп. 4, д. 223, л. 526–527. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48623&ItemType=5
+0 @S5219@ SOUR
+1 TITL ГАПО. Базарная Кеньша, сказка малолетних Шпановых, 1834
+1 NOTE Ф. 60, оп. 4, д. 225, л. 295. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48625&ItemType=5
+0 @S5220@ SOUR
+1 TITL ГАПО. Базарная Кеньша, дополнительная сказка о семье Анания Андреева, 1850
+1 NOTE Ф. 60, оп. 4, д. 316, л. 426–427 об.. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48760&ItemType=5
+1 NOTE На бланке 1850 год, рукописная помета датирована 1851 годом. Фамилия Анания предварительно читается «Курилов».
+0 @S5221@ SOUR
+1 TITL ГАПО. Базарная Кеньша, приписка семьи Степана Семёнова, 1873
+1 NOTE Ф. 60, оп. 4, д. 571, л. 423–424. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=49016&ItemType=5
+0 @S5222@ SOUR
+1 TITL ГАПО. Базарная Кеньша, приписка семьи бывшего кантониста, 1874
+1 NOTE Ф. 60, оп. 4, д. 577, л. 280–281. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=49022&ItemType=5
+0 @S5223@ SOUR
+1 TITL ГАПО. Николаевское (Чернозерье), сказка Апраксина, 1763
+1 NOTE Ф. 60, оп. 4, д. 59, л. 562 и 615 об.. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48451&ItemType=5
+1 NOTE Указатель группирует дело в ревизию 1762 года. На л. 615 об. возраст Сергея похож на 4 года.
+0 @S5224@ SOUR
+1 TITL ГАПО. Николаевское (Чернозерье), сказка Плещеева, 1782
+1 NOTE Ф. 60, оп. 4, д. 82, л. 1073 и 1118 об.. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48480&ItemType=5
+1 NOTE Сергей Иванов и его жена Анна. В прежней графе у обоих 45 лет, у Сергея помета о выбытии.
+0 @S5225@ SOUR
+1 TITL ГАПО. Никольское (Чернозерье), сказка Плещеева, 1795
+1 NOTE Ф. 60, оп. 4, д. 123, л. 425 и 480. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48521&ItemType=5
+0 @S5226@ SOUR
+1 TITL ГАПО. Никольское (Чернозерье), двор Ивана Андреева, 1816
+1 NOTE Ф. 60, оп. 4, д. 201, л. 250 об.–251, двор № 61. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48600&ItemType=5
+0 @S5227@ SOUR
+1 TITL ГАПО. Никольское (Чернозерье), двор Сергея Иванова, 1834
+1 NOTE Ф. 60, оп. 4, д. 258, л. 266 об., двор № 60, и л. 267, женский № 47. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48658&ItemType=5
+0 @S5228@ SOUR
+1 TITL ГАПО. Никольское (Чернозерье), второй двор Сергея Иванова, 1816
+1 NOTE Ф. 60, оп. 4, д. 201, л. 298 об., двор № 162. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48600&ItemType=5
+0 @S5229@ SOUR
+1 TITL ГАПО. Никольское (Чернозерье), двор Сергея Викторова, 1834
+1 NOTE Ф. 60, оп. 4, д. 258, л. 282 об.–283, двор № 112. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48658&ItemType=5
+0 @S5230@ SOUR
+1 TITL ГАПО. Никольское (Чернозерье), двор Ивана Лагуткина, 1850
+1 NOTE Ф. 60, оп. 4, д. 346, л. 725 об.–726, двор № 32. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48789&ItemType=5
+0 @S5231@ SOUR
+1 TITL ГАПО. Никольское (Чернозерье), двор Ивана Лагуткина, 1858
+1 NOTE Ф. 60, оп. 4, д. 470, л. 155 об.–156, двор № 34. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48913&ItemType=5
+0 @S5232@ SOUR
+1 TITL ГАПО. Чернозерье, приписка отставного лазаретного служителя, 1870
+1 NOTE Ф. 60, оп. 4, д. 478, л. 369–371. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48921&ItemType=5
+1 NOTE Фамилия Ивана Петрова предварительно читается «Вешкин».
+0 @S5233@ SOUR
+1 TITL ГАПО. Чернозерье, приписка Василия Иванова Кузнецова, 1874
+1 NOTE Ф. 60, оп. 4, д. 577, л. 402–404. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=49022&ItemType=5
+0 @S5234@ SOUR
+1 TITL ГАПО. Ночка, сказка Григория Даниловича Столыпина, 1811
+1 NOTE Ф. 60, оп. 4, д. 148, л. 251, первый двор дворовых людей. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48547&ItemType=5
+1 NOTE В ревизии сыновья названы Александр, Харлампий и Гаврила. Отчества в карточках выведены из предварительного чтения имени отца «Карнила».
+0 @S5235@ SOUR
+1 TITL ГАПО. Ночка, сказка Григория Даниловича Столыпина, 1816
+1 NOTE Ф. 60, оп. 4, д. 178, л. 43 об., первый двор дворовых людей. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48577&ItemType=5
+1 NOTE Повторяются Александр, Харлампий и Гаврила. Отчества в карточках выведены из предварительного чтения имени отца «Карнила».
+0 @S5236@ SOUR
+1 TITL ГАПО. Ночка, двор Ефрема Афанасьева, 1850
+1 NOTE Ф. 60, оп. 4, д. 318, л. 796 об.–797, двор № 26. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48762&ItemType=5
+0 @S5237@ SOUR
+1 TITL ГАПО. Ночка, дворы Кондратия и Николая Ефремовых, 1858
+1 NOTE Ф. 60, оп. 4, д. 409, л. 700 об.–701, дворы № 30 и 31. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48852&ItemType=5
+1 NOTE Осип и Иван названы сыновьями Кондратия. В карточках отчество приведено по имени отца.
+0 @S5238@ SOUR
+1 TITL ГАПО. Ночка, двор Савостьяна Фёдорова, 1850
+1 NOTE Ф. 60, оп. 4, д. 318, л. 803 об.–804, двор № 46. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48762&ItemType=5
+0 @S5239@ SOUR
+1 TITL ГАПО. Ночка, двор Савостьяна Фёдорова, 1858
+1 NOTE Ф. 60, оп. 4, д. 409, л. 706 об.–707, двор № 54. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48852&ItemType=5
+0 @S5240@ SOUR
+1 TITL ГАПО. Ночка, двор дворовых людей № 4, 1850
+1 NOTE Ф. 60, оп. 4, д. 318, л. 788 об.–789 об., двор дворовых № 4. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48762&ItemType=5
+0 @S5241@ SOUR
+1 TITL ГАПО. Ночка, двор Фёдора Вострокопытова, 1858
+1 NOTE Ф. 60, оп. 4, д. 409, л. 692 об., двор дворовых № 4. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48852&ItemType=5
+0 @S5242@ SOUR
+1 TITL ГАПО. Ночка, двор Игнатия Ефремова, 1850
+1 NOTE Ф. 60, оп. 4, д. 318, л. 798 об., двор № 33. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48762&ItemType=5
+0 @S5243@ SOUR
+1 TITL ГАПО. Ночка, двор Игнатия Ефремова, 1858
+1 NOTE Ф. 60, оп. 4, д. 409, л. 702 об., двор № 39. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48852&ItemType=5
+0 @S5244@ SOUR
+1 TITL ГАПО. Ночка, двор Григория Авдокимова, 1858
+1 NOTE Ф. 60, оп. 4, д. 409, л. 707 об., двор № 59. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48852&ItemType=5
+0 @S5245@ SOUR
+1 TITL ГАПО. Ночка, запись о Якове, сыне Егора, 1858
+1 NOTE Ф. 60, оп. 4, д. 409, л. 701. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48852&ItemType=5
+0 @S5246@ SOUR
+1 TITL ГАПО. Ночка, двор Елисея Степанова, 1858
+1 NOTE Ф. 60, оп. 4, д. 409, л. 694 об., крестьянский двор № 7. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48852&ItemType=5
+0 @S5247@ SOUR
+1 TITL ГАПО. Ночка, двор Петра Фёдорова, 1858
+1 NOTE Ф. 60, оп. 4, д. 409, л. 706 об., двор № 55. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48852&ItemType=5
+0 @S5248@ SOUR
+1 TITL ГАПО. Ночка, запись о сыне Василия Кирьянова, 1850
+1 NOTE Ф. 60, оп. 4, д. 318, л. 798 об., двор Родиона Матвеева. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48762&ItemType=5
 0 TRLR

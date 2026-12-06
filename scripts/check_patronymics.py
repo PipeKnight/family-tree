@@ -7,7 +7,9 @@
 
 Counts only by default; --public lists stable card URLs after public rendering
 checks. Reports advisory gaps, not naming errors. Never constructs a name or
-changes the GEDCOM. Exit 2 on invalid input; --strict exits 1 on missing names.
+changes the GEDCOM. People without recorded given names are counted separately.
+Exit 2 on invalid input; --strict exits 1 on missing patronymics for people
+with recorded given names.
 """
 import argparse
 from collections import defaultdict
@@ -30,7 +32,8 @@ PATRONYMIC = re.compile(
 )
 NON_CYRILLIC_PATRONYMIC_MARKERS = {"оглы", "кызы", "улы", "уулу", "кызы́"}
 UNKNOWN = {"", "?", "-", "—", "неизвестно", "имя неизвестно", "unknown", "н/д", "n/a", "не указано"}
-KINSHIP_COUNTS = ("recorded", "masked", "missing", "ambiguous_father", "unnamed_father", "unconfirmed_father")
+KINSHIP_COUNTS = ("recorded", "masked", "missing", "unnamed_person", "ambiguous_father",
+                   "unnamed_father", "unconfirmed_father")
 
 
 def given_parts(record):
@@ -132,6 +135,9 @@ def audit(roots, bookmarks=None):
             # Audit its actual presence only on the unredacted input.
             state = ("masked" if bookmarks is not None and person.get("_PUBLIC_MODE") == "MASKED"
                      else patronymic_state(person))
+            if state == "missing" and not any(given_parts(person)):
+                report["unnamed_person"] += 1
+                continue
             report[state] += 1
             if state == "missing":
                 missing.append((child, father))
@@ -170,7 +176,7 @@ def main(argv=None):
         print("Patronymics, where a named biological father is confirmed: " +
               ", ".join(f"{key}={report[key]}" for key in ("recorded", "masked", "missing")))
         print("Other people: " + ", ".join(f"{key}={report[key]}" for key in
-                                        ("ambiguous_father", "unnamed_father", "unconfirmed_father")))
+                                        ("unnamed_person", "ambiguous_father", "unnamed_father", "unconfirmed_father")))
         for finding in report.get("findings", []):
             print(f"Review patronymic: {finding['person']} (confirmed father: {finding['confirmed_father']})")
     return int(args.strict and report["missing"] > 0)
