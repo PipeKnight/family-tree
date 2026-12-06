@@ -8427,6 +8427,10 @@
 2 SOUR @S5207@
 1 FAMC @F5209@
 1 FAMS @F5211@
+1 DEAT
+2 DATE 1840
+2 SOUR @S5517@
+3 PAGE л. 416 (титул), двор № 6
 0 @I624@ INDI
 1 NAME Илья Фёдоров
 2 GIVN Илья Фёдоров
@@ -8538,6 +8542,12 @@
 2 SOUR @S5207@
 1 NOTE Имя в выписке: Аполлон. Отчество восстановлено по прямо названному отцу.
 1 FAMC @F5211@
+1 FAMS @F5526@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5517@
+3 PAGE л. 416 (титул), двор № 6
 0 @I628@ INDI
 1 NAME Леонтий Тимофеев
 2 GIVN Леонтий Тимофеев
@@ -8581,6 +8591,10 @@
 2 SOUR @S5207@
 1 NOTE Тождество с Леонтием из сказки 1811 года не установлено. Имя в выписке: Лев. Отчество восстановлено по прямо названному отцу.
 1 FAMC @F5211@
+1 DEAT
+2 DATE 1849
+2 SOUR @S5517@
+3 PAGE л. 416 (титул), двор № 6
 0 @I630@ INDI
 1 NAME Иван Родионов
 2 GIVN Иван Родионов
@@ -8878,6 +8892,11 @@
 2 SOUR @S5214@
 1 FAMS @F5220@
 1 FAMS @F5221@
+1 ASSO @I652@
+2 RELA Nephew
+2 SOUR @S5213@
+3 PAGE л. 583–585, двор № 1
+1 NOTE В сказке Прасковьи Фокиной Степан Фёдоров назван его племянником. Сторона родства не указана.
 0 @I646@ INDI
 1 NAME Степан Григорьев
 2 GIVN Степан Григорьев
@@ -8992,6 +9011,10 @@
 1 NOTE Назван племянником Григория Степанова. Сторона родства и точный год рождения не установлены.
 1 FAMS @F5222@
 1 FAMS @F5223@
+1 ASSO @I645@
+2 RELA Uncle
+2 SOUR @S5213@
+3 PAGE л. 583–585, двор № 1
 0 @I653@ INDI
 1 NAME Имя неизвестно
 1 SEX F
@@ -10600,6 +10623,9 @@
 1 SOUR @S5206@
 1 SOUR @S5207@
 1 NOTE В 1811 записаны Аполлон и Леонтий, в двух поздних ревизиях Аполлон и Лев. Двор поступил от Авдотьи Васильевой к Войновым по завещанию в 1829 году.
+1 SOUR @S5517@
+2 PAGE л. 416 (титул), двор № 6
+1 NOTE По выписке сказки М. Д. Шпанова двор поступил от Войновых по купчей 1841 года.
 0 @F5212@ FAM
 1 HUSB @I630@
 1 WIFE @I631@
@@ -11262,4 +11288,2030 @@
 1 TITL ГАПО. Ночка, запись о сыне Василия Кирьянова, 1850
 1 NOTE Ф. 60, оп. 4, д. 318, л. 798 об., двор Родиона Матвеева. Чтение цифровой копии.
 1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48762&ItemType=5
+0 @I800@ INDI
+1 NAME Ларион Родионов
+2 GIVN Ларион Родионов
+2 ROMN Larion Rodionov
+3 TYPE Cyrillic transliteration
+3 GIVN Larion Rodionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 SOUR @S5500@
+1 BIRT
+2 DATE ABT 1771
+2 SOUR @S5505@
+1 DEAT
+2 DATE 1839
+2 SOUR @S5500@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5505@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5512@
+1 NOTE В сказке М. С. Волковой 1811 года ему 41 год (ранее 25). В том же дворе прямо названы четверо сыновей: Василий, Дмитрий, Андрей и Александр.
+1 NOTE В 1834 году ему 63 года, в предыдущей ревизии 45. В ревизии 1850 года записан умершим. В той же записи названы его сыновья Василий и Александр.
+1 FAMS @F5500@
+0 @I801@ INDI
+1 NAME Василий Ларионов
+2 GIVN Василий Ларионов
+2 ROMN Vasiliy Larionov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Larionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 SOUR @S5500@
+1 BIRT
+2 DATE ABT 1793
+2 SOUR @S5505@
+1 DEAT
+2 DATE 1845
+2 SOUR @S5500@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5505@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5512@
+1 NOTE В сказке 1811 года Василию 19 лет (ранее 3 года), он назван сыном Лариона Родионова.
+1 NOTE В 1834 году записан первым сыном Лариона Родионова. В ревизии 1850 года записан сыном Лариона Родионова и указан умершим.
+1 FAMC @F5500@
+1 FAMS @F5518@
+0 @I802@ INDI
+1 NAME Александр Ларионов
+2 GIVN Александр Ларионов
+2 ROMN Aleksandr Larionov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Larionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 SOUR @S5500@
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1803
+2 SOUR @S5500@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5500@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5505@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5512@
+1 NOTE В сказке 1811 года Александр назван четвёртым сыном Лариона Родионова и записан рождённым после прежней ревизии.
+1 NOTE В 1834 году записан четвёртым сыном Лариона Родионова во дворе № 1 у Войновых. 47 лет в 1850 и 54 в 1858 году. Сын Лариона Родионова. Двор № 1 по девятой и № 22 по десятой ревизии.
+1 FAMC @F5500@
+1 FAMS @F5501@
+1 FAMS @F5502@
+0 @I803@ INDI
+1 NAME Настасья Артемьева
+2 GIVN Настасья Артемьева
+2 ROMN Nastasya Artemyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Nastasya Artemyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 SOUR @S5500@
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1809
+2 SOUR @S5500@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5500@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5505@
+1 NOTE В 1834 году также названа женой Александра Ларионова. 41 год в 1850 году. В источниках названа женой Александра Ларионова.
+1 FAMS @F5501@
+0 @I804@ INDI
+1 NAME Нил Александров
+2 GIVN Нил Александров
+2 ROMN Nil Aleksandrov
+3 TYPE Cyrillic transliteration
+3 GIVN Nil Aleksandrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 SOUR @S5500@
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1831
+2 SOUR @S5505@
+2 SOUR @S5500@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5500@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5505@
+1 NOTE В 1834 году записан трёхлетним сыном Александра Ларионова. 19 лет в 1850 и 26 в 1858 году. Первый сын Александра Ларионова в сказке 1858 года.
+1 FAMC @F5502@
+1 FAMS @F5503@
+1 FAMS @F5504@
+0 @I805@ INDI
+1 NAME Ефим Александров
+2 GIVN Ефим Александров
+2 ROMN Efim Aleksandrov
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Aleksandrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 SOUR @S5500@
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1833
+2 SOUR @S5505@
+2 SOUR @S5500@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5500@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5505@
+1 NOTE В 1834 году записан годовалым сыном Александра Ларионова. 17 лет в 1850 и 24 в 1858 году. Второй сын Александра Ларионова. Указаны двое его сыновей. Фамилии Лупашин в этих строках нет.
+1 FAMC @F5502@
+1 FAMS @F5505@
+0 @I806@ INDI
+1 NAME Семён Александров
+2 GIVN Семён Александров
+2 ROMN Semyon Aleksandrov
+3 TYPE Cyrillic transliteration
+3 GIVN Semyon Aleksandrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5500@
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1834
+2 SOUR @S5500@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5500@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 NOTE 16 лет в 1850 году. Третий сын Александра Ларионова в сказке 1858 года.
+1 FAMC @F5502@
+0 @I807@ INDI
+1 NAME Наталья Александрова
+2 GIVN Наталья Александрова
+2 ROMN Natalya Aleksandrova
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Aleksandrova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5500@
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1836
+2 SOUR @S5500@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5500@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 NOTE 14 лет в 1850 году. Дочь Александра Ларионова.
+1 FAMC @F5502@
+0 @I808@ INDI
+1 NAME Прасковья Александрова
+2 GIVN Прасковья Александрова
+2 ROMN Praskovya Aleksandrova
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Aleksandrova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5500@
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1846
+2 SOUR @S5500@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5500@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 NOTE 4 года в 1850 году. Дочь Александра Ларионова.
+1 FAMC @F5502@
+0 @I809@ INDI
+1 NAME Авдотья Андреева
+2 GIVN Авдотья Андреева
+2 ROMN Avdotya Andreyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Andreyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5500@
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1831
+2 SOUR @S5500@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5500@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 NOTE 19 лет в 1850 году. В источниках названа женой Нила Александрова.
+1 FAMS @F5503@
+0 @I810@ INDI
+1 NAME Матвей Нилов
+2 GIVN Матвей Нилов
+2 ROMN Matvey Nilov
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey Nilov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1855
+2 SOUR @S5501@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 NOTE 3 года в 1858 году. Сын Нила Александрова.
+1 FAMC @F5504@
+0 @I811@ INDI
+1 NAME Филипп Ефимов
+2 GIVN Филипп Ефимов
+2 ROMN Filipp Efimov
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Efimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1852
+2 SOUR @S5501@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 NOTE 6 лет в 1858 году. Записан сыном Ефима Александрова.
+1 FAMC @F5505@
+0 @I812@ INDI
+1 NAME Ферапонт Ефимов
+2 GIVN Ферапонт Ефимов
+2 ROMN Ferapont Efimov
+3 TYPE Cyrillic transliteration
+3 GIVN Ferapont Efimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5501@
+1 BIRT
+2 DATE ABT 1857
+2 SOUR @S5501@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5501@
+1 NOTE Полгода в 1858 году. Записан сыном Ефима Александрова.
+1 FAMC @F5505@
+0 @I813@ INDI
+1 NAME Афанасий Алексеев
+2 GIVN Афанасий Алексеев
+2 ROMN Afanasiy Alekseyev
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Alekseyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5502@
+1 SOUR @S5503@
+1 SOUR @S5504@
+1 BIRT
+2 DATE ABT 1790
+2 SOUR @S5502@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5502@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5503@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5504@
+1 NOTE 44 года в 1834 году. В источнике указан главой двора № 1 и отцом семерых детей.
+1 FAMS @F5506@
+1 FAMS @F5507@
+0 @I814@ INDI
+1 NAME Авдотья
+2 GIVN Авдотья
+2 ROMN Avdotya
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5502@
+1 BIRT
+2 DATE ABT 1791
+2 SOUR @S5502@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5502@
+1 NOTE 43 года в 1834 году. В источнике названа женой Афанасия Алексеева.
+1 FAMS @F5506@
+0 @I815@ INDI
+1 NAME Николай Афанасьев
+2 GIVN Николай Афанасьев
+2 ROMN Nikolay Afanasyev
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Afanasyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5502@
+1 SOUR @S5503@
+1 SOUR @S5504@
+1 BIRT
+2 DATE ABT 1819
+2 SOUR @S5502@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5502@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5503@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5504@
+1 NOTE 15 лет в 1834 году. Записан первым сыном Афанасия Алексеева.
+1 FAMC @F5507@
+0 @I816@ INDI
+1 NAME Егор Афанасьев
+2 GIVN Егор Афанасьев
+2 ROMN Yegor Afanasyev
+3 TYPE Cyrillic transliteration
+3 GIVN Yegor Afanasyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5502@
+1 SOUR @S5503@
+1 BIRT
+2 DATE ABT 1820
+2 SOUR @S5502@
+1 DEAT Y
+2 SOUR @S5503@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5502@
+1 NOTE 14 лет в 1834 году. Записан вторым сыном Афанасия Алексеева. В ревизии 1850 года указана смерть. Год требует сверки.
+1 FAMC @F5507@
+0 @I817@ INDI
+1 NAME Ефим Афанасьев
+2 GIVN Ефим Афанасьев
+2 ROMN Efim Afanasyev
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Afanasyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5502@
+1 SOUR @S5503@
+1 BIRT
+2 DATE ABT 1821
+2 SOUR @S5502@
+1 EVEN
+2 TYPE Сдача в рекруты
+2 DATE 1848
+2 SOUR @S5503@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5502@
+1 NOTE 13 лет в 1834 году. Записан третьим сыном Афанасия Алексеева. В ревизии 1850 года указано, что его сдали в рекруты в 1848 году.
+1 FAMC @F5507@
+0 @I818@ INDI
+1 NAME Катерина Афанасьева
+2 GIVN Катерина Афанасьева
+2 ROMN Katerina Afanasyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Katerina Afanasyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5502@
+1 BIRT
+2 DATE ABT 1815
+2 SOUR @S5502@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5502@
+1 NOTE 19 лет в 1834 году. Записана дочерью Афанасия Алексеева.
+1 FAMC @F5507@
+0 @I819@ INDI
+1 NAME Мавра Афанасьева
+2 GIVN Мавра Афанасьева
+2 ROMN Mavra Afanasyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Afanasyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5502@
+1 BIRT
+2 DATE ABT 1826
+2 SOUR @S5502@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5502@
+1 NOTE 8 лет в 1834 году. Записана дочерью Афанасия Алексеева.
+1 FAMC @F5507@
+0 @I820@ INDI
+1 NAME Пелагея Афанасьева
+2 GIVN Пелагея Афанасьева
+2 ROMN Pelageya Afanasyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Afanasyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5502@
+1 BIRT
+2 DATE ABT 1828
+2 SOUR @S5502@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5502@
+1 NOTE 6 лет в 1834 году. Записана дочерью Афанасия Алексеева.
+1 FAMC @F5507@
+0 @I821@ INDI
+1 NAME Анна Афанасьева
+2 GIVN Анна Афанасьева
+2 ROMN Anna Afanasyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Afanasyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5502@
+1 BIRT
+2 DATE ABT 1831
+2 SOUR @S5502@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5502@
+1 NOTE 3 года в 1834 году. Записана дочерью Афанасия Алексеева.
+1 FAMC @F5507@
+0 @I822@ INDI
+1 NAME Родион Сергеев
+2 GIVN Родион Сергеев
+2 ROMN Rodion Sergeyev
+3 TYPE Cyrillic transliteration
+3 GIVN Rodion Sergeyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5510@
+1 SOUR @S5509@
+1 SOUR @S5508@
+1 SOUR @S5506@
+1 BIRT
+2 DATE ABT 1767
+2 SOUR @S5510@
+2 SOUR @S5509@
+2 SOUR @S5508@
+2 SOUR @S5506@
+1 DEAT
+2 DATE 1839
+2 SOUR @S5506@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5508@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 EVEN
+2 TYPE Перевод по ревизии
+2 DATE 1811
+2 PLAC сельцо Аннино, Сердобский уезд, Саратовская губерния
+2 SOUR @S5510@
+1 EVEN
+2 TYPE Перевод из сельца Аннина
+2 DATE 1814
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 NOTE По сказке 1811 года возраст в предыдущую ревизию — 30. 50 лет в июльской ревизии 1816 года. 67 лет в 1834 году, 50 лет в прежней ревизии. По предыдущей ревизии 67 лет. В сказке 1850 года записан умершим. Никита прямо назван его сыном.
+1 FAMS @F5508@
+1 FAMS @F5514@
+0 @I823@ INDI
+1 NAME Никита Родионов
+2 GIVN Никита Родионов
+2 ROMN Nikita Rodionov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikita Rodionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5509@
+1 SOUR @S5508@
+1 SOUR @S5506@
+1 SOUR @S5507@
+1 BIRT
+2 DATE ABT 1798
+2 SOUR @S5509@
+2 SOUR @S5508@
+2 SOUR @S5506@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5506@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5507@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5508@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 EVEN
+2 TYPE Перевод из сельца Аннина
+2 DATE 1814
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 NOTE 19 лет в июльской ревизии 1816 года. 36 лет в 1834 году. 52 года в 1850 и 59 лет в 1858 году. Возраст 31 год в прежней графе 1850 года расходится с расчётом по двум текущим возрастам.
+1 FAMC @F5508@
+1 FAMS @F5509@
+1 FAMS @F5513@
+1 FAMS @F5517@
+0 @I824@ INDI
+1 NAME Афанасий Никитин
+2 GIVN Афанасий Никитин
+2 ROMN Afanasiy Nikitin
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Nikitin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5508@
+1 SOUR @S5506@
+1 BIRT
+2 DATE ABT 1822
+2 SOUR @S5508@
+2 SOUR @S5506@
+1 DEAT
+2 DATE 1836
+2 SOUR @S5506@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5508@
+1 NOTE 12 лет в 1834 году. В сказке 1850 года назван сыном Никиты Родионова и записан умершим. По предыдущей ревизии 12 лет.
+1 FAMC @F5509@
+0 @I825@ INDI
+1 NAME Давыд Никитин
+2 GIVN Давыд Никитин
+2 ROMN Davyd Nikitin
+3 TYPE Cyrillic transliteration
+3 GIVN Davyd Nikitin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5508@
+1 SOUR @S5506@
+1 SOUR @S5507@
+1 BIRT
+2 DATE ABT 1828
+2 SOUR @S5508@
+2 SOUR @S5506@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5506@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5507@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5508@
+1 NOTE 6 лет в 1834 году. Сын Никиты Родионова, 22 года в 1850 и 29 лет в 1858 году. В 1858 году у него назван сын Егор.
+1 FAMC @F5509@
+1 FAMS @F5512@
+0 @I826@ INDI
+1 NAME Ефим Никитин
+2 GIVN Ефим Никитин
+2 ROMN Efim Nikitin
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Nikitin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5506@
+1 SOUR @S5507@
+1 BIRT
+2 DATE ABT 1836
+2 SOUR @S5506@
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5506@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5507@
+1 NOTE Сын Никиты Родионова, 14 лет в 1850 и 21 год в 1858 году. В 1858 году названы его жена Дарья Андреева и сын Николай двух недель.
+1 FAMC @F5509@
+1 FAMS @F5510@
+1 FAMS @F5511@
+0 @I827@ INDI
+1 NAME Дарья Андреева
+2 GIVN Дарья Андреева
+2 ROMN Darya Andreyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Andreyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5507@
+1 BIRT
+2 DATE ABT 1838
+2 SOUR @S5507@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5507@
+1 NOTE В сказке 1858 года записана женой Ефима Никитина, 20 лет.
+1 FAMS @F5510@
+0 @I828@ INDI
+1 NAME Николай Ефимов
+2 GIVN Николай Ефимов
+2 ROMN Nikolay Efimov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Efimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5507@
+1 BIRT
+2 DATE 1858
+2 SOUR @S5507@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5507@
+1 NOTE Назван сыном Ефима Никитина. В сказке 1858 года указан возраст две недели.
+1 FAMC @F5511@
+0 @I829@ INDI
+1 NAME Егор Давыдов
+2 GIVN Егор Давыдов
+2 ROMN Yegor Davydov
+3 TYPE Cyrillic transliteration
+3 GIVN Yegor Davydov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5507@
+1 BIRT
+2 DATE ABT 1854
+2 SOUR @S5507@
+1 RESI
+2 DATE 1858
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5507@
+1 NOTE В 1858 году записан сыном Давыда Никитина, 4 лет.
+1 FAMC @F5512@
+0 @I830@ INDI
+1 NAME Гаврила Родионов
+2 GIVN Гаврила Родионов
+2 ROMN Gavrila Rodionov
+3 TYPE Cyrillic transliteration
+3 GIVN Gavrila Rodionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5509@
+1 SOUR @S5508@
+1 BIRT
+2 DATE ABT 1803
+2 SOUR @S5509@
+2 SOUR @S5508@
+1 EVEN
+2 TYPE Сдача в рекруты
+2 DATE 1825
+2 SOUR @S5508@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 EVEN
+2 TYPE Перевод из сельца Аннина
+2 DATE 1814
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 NOTE 13 лет в июльской ревизии 1816 года. В 1834 году назван вторым сыном Родиона Сергеева. В прежней ревизии 13 лет. В 1825 году сдан в рекруты.
+1 FAMC @F5508@
+0 @I831@ INDI
+1 NAME Анна Никитина
+2 GIVN Анна Никитина
+2 ROMN Anna Nikitina
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Nikitina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5508@
+1 BIRT
+2 DATE ABT 1818
+2 SOUR @S5508@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5508@
+1 NOTE 16 лет в 1834 году. В источнике прямо названа дочерью Никиты Родионова.
+1 FAMC @F5509@
+0 @I832@ INDI
+1 NAME Афросинья
+2 GIVN Афросинья
+2 ROMN Afrosinya
+3 TYPE Cyrillic transliteration
+3 GIVN Afrosinya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5508@
+1 BIRT
+2 DATE ABT 1801
+2 SOUR @S5508@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5508@
+1 NOTE 33 года в 1834 году. В источнике названа женой Никиты Родионова.
+1 FAMS @F5513@
+0 @I833@ INDI
+1 NAME Наталья
+2 GIVN Наталья
+2 ROMN Natalya
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5509@
+1 BIRT
+2 DATE ABT 1766
+2 SOUR @S5509@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 NOTE 50 лет в ревизии 1816 года. В июле 1816 года записана женой Родиона Сергеева.
+1 FAMS @F5514@
+0 @I834@ INDI
+1 NAME Ермил Родионов
+2 GIVN Ермил Родионов
+2 ROMN Ermil Rodionov
+3 TYPE Cyrillic transliteration
+3 GIVN Ermil Rodionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5511@
+1 SOUR @S5510@
+1 SOUR @S5509@
+1 BIRT
+2 DATE ABT 1788
+2 SOUR @S5511@
+2 SOUR @S5510@
+2 SOUR @S5509@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 EVEN
+2 TYPE Перевод по ревизии
+2 DATE 1811
+2 PLAC сельцо Аннино, Сердобский уезд, Саратовская губерния
+2 SOUR @S5510@
+1 EVEN
+2 TYPE Перевод из сельца Аннина
+2 DATE 1814
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 DEAT
+2 DATE 1825
+2 SOUR @S5511@
+1 NOTE Смерть в 1825 году указана в ревизии 1834 года. По сказке 1811 года возраст в предыдущую ревизию — 8. 28 лет в ревизии 1816 года. В июле 1816 года записан сыном Родиона Сергеева.
+1 FAMC @F5508@
+1 FAMS @F5515@
+1 FAMS @F5516@
+0 @I835@ INDI
+1 NAME Марфа
+2 GIVN Марфа
+2 ROMN Marfa
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5511@
+1 SOUR @S5509@
+1 BIRT
+2 DATE ABT 1791
+2 SOUR @S5511@
+2 SOUR @S5509@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5511@
+1 NOTE 42 года в сказке 1834 года, снова записана женой Ермила. 25 лет в ревизии 1816 года. В июле 1816 года записана женой Ермила Родионова.
+1 FAMS @F5515@
+0 @I836@ INDI
+1 NAME Иван Ермилов
+2 GIVN Иван Ермилов
+2 ROMN Ivan Ermilov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ermilov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5511@
+1 SOUR @S5509@
+1 BIRT
+2 DATE ABT 1808
+2 SOUR @S5511@
+2 SOUR @S5509@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 EVEN
+2 TYPE Перевод из сельца Аннина
+2 DATE 1814
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 EVEN
+2 TYPE Сдача в рекруты
+2 DATE 1829
+2 SOUR @S5511@
+1 NOTE По сказке 1834 года сдан в рекруты в 1829 году. 8 лет в ревизии 1816 года. Записан сыном Ермила. Имя уточнено по совпадающей записи 1834 года.
+1 FAMC @F5516@
+0 @I837@ INDI
+1 NAME Матвей Ермилов
+2 GIVN Матвей Ермилов
+2 ROMN Matvey Ermilov
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey Ermilov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5511@
+1 SOUR @S5509@
+1 BIRT
+2 DATE ABT 1813
+2 SOUR @S5511@
+2 SOUR @S5509@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 EVEN
+2 TYPE Перевод из сельца Аннина
+2 DATE 1814
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 DEAT
+2 DATE 1823
+2 SOUR @S5511@
+1 NOTE Смерть в 1823 году указана в ревизии 1834 года. 3 года в ревизии 1816 года. Записан сыном Ермила.
+1 FAMC @F5516@
+0 @I838@ INDI
+1 NAME Алексей Ермилов
+2 GIVN Алексей Ермилов
+2 ROMN Aleksey Ermilov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Ermilov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5511@
+1 SOUR @S5509@
+1 BIRT
+2 DATE ABT 1814
+2 SOUR @S5511@
+2 SOUR @S5509@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 EVEN
+2 TYPE Перевод из сельца Аннина
+2 DATE 1814
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5511@
+1 NOTE 19 лет в сказке 1834 года. 2 года в ревизии 1816 года. Записан сыном Ермила.
+1 FAMC @F5516@
+0 @I839@ INDI
+1 NAME Александра Ермилова
+2 GIVN Александра Ермилова
+2 ROMN Aleksandra Ermilova
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Ermilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5509@
+1 BIRT
+2 DATE ABT 1810
+2 SOUR @S5509@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 NOTE 6 лет в ревизии 1816 года. Записана дочерью Ермила.
+1 FAMC @F5516@
+0 @I840@ INDI
+1 NAME Стефанида Ермилова
+2 GIVN Стефанида Ермилова
+2 ROMN Stefanida Ermilova
+3 TYPE Cyrillic transliteration
+3 GIVN Stefanida Ermilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5509@
+1 BIRT
+2 DATE ABT 1811
+2 SOUR @S5509@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 NOTE 5 лет в ревизии 1816 года. Записана дочерью Ермила.
+1 FAMC @F5516@
+0 @I841@ INDI
+1 NAME Аграфенья
+2 GIVN Аграфенья
+2 ROMN Agrafenya
+3 TYPE Cyrillic transliteration
+3 GIVN Agrafenya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5509@
+1 BIRT
+2 DATE ABT 1798
+2 SOUR @S5509@
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5509@
+1 NOTE 18 лет в ревизии 1816 года. В июле 1816 года записана женой Никиты Родионова. Тождество с Афросиньей из сказки 1834 года требует отдельной проверки.
+1 FAMS @F5517@
+0 @I842@ INDI
+1 NAME Макар Родионов
+2 GIVN Макар Родионов
+2 ROMN Makar Rodionov
+3 TYPE Cyrillic transliteration
+3 GIVN Makar Rodionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5510@
+1 BIRT
+2 DATE ABT 1789
+2 SOUR @S5510@
+1 EVEN
+2 TYPE Перевод по ревизии
+2 DATE 1811
+2 PLAC сельцо Аннино, Сердобский уезд, Саратовская губерния
+2 SOUR @S5510@
+1 NOTE В сказке 1811 года записан сыном Родиона Сергеева, 6 лет по предыдущей ревизии. Дальнейшая судьба не установлена.
+1 FAMC @F5508@
+0 @I843@ INDI
+1 NAME Семён Ермилов
+2 GIVN Семён Ермилов
+2 ROMN Semyon Ermilov
+3 TYPE Cyrillic transliteration
+3 GIVN Semyon Ermilov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5511@
+1 BIRT
+2 DATE ABT 1820
+2 SOUR @S5511@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5511@
+1 NOTE 14 лет в ревизии 1834 года. Родство с Ермилом Родионовым указано в записи.
+1 FAMC @F5516@
+0 @I844@ INDI
+1 NAME Агрефена Ермилова
+2 GIVN Агрефена Ермилова
+2 ROMN Agrefena Ermilova
+3 TYPE Cyrillic transliteration
+3 GIVN Agrefena Ermilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5511@
+1 BIRT
+2 DATE ABT 1823
+2 SOUR @S5511@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5511@
+1 NOTE 11 лет в ревизии 1834 года. Родство с Ермилом Родионовым указано в записи.
+1 FAMC @F5516@
+0 @I845@ INDI
+1 NAME Пётр Васильев
+2 GIVN Пётр Васильев
+2 ROMN Pyotr Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Vasilyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 BIRT
+2 DATE ABT 1808
+2 SOUR @S5505@
+1 DEAT
+2 DATE 1818
+2 SOUR @S5505@
+1 NOTE Записан сыном Василия Ларионова. В прежней ревизии 8 лет.
+1 FAMC @F5518@
+0 @I846@ INDI
+1 NAME Дмитрий Ларионов
+2 GIVN Дмитрий Ларионов
+2 ROMN Dmitriy Larionov
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Larionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 BIRT
+2 DATE ABT 1796
+2 SOUR @S5505@
+1 DEAT
+2 DATE 1829
+2 SOUR @S5505@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5512@
+1 NOTE В сказке 1811 года Дмитрию 16 с половиной лет (ранее полгода), он назван сыном Лариона Родионова.
+1 NOTE Второй сын Лариона Родионова. В прежней ревизии 20 лет.
+1 FAMC @F5500@
+1 FAMS @F5519@
+1 FAMS @F5520@
+0 @I847@ INDI
+1 NAME Андрей Ларионов
+2 GIVN Андрей Ларионов
+2 ROMN Andrey Larionov
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Larionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 BIRT
+2 DATE ABT 1800
+2 SOUR @S5505@
+1 DEAT
+2 DATE 1817
+2 SOUR @S5505@
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5512@
+1 NOTE В сказке 1811 года Андрею 12 лет, он назван сыном Лариона Родионова.
+1 NOTE Третий сын Лариона Родионова. В прежней ревизии 16 лет.
+1 FAMC @F5500@
+0 @I848@ INDI
+1 NAME Василий Дмитриев
+2 GIVN Василий Дмитриев
+2 ROMN Vasiliy Dmitriyev
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Dmitriyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 BIRT
+2 DATE ABT 1820
+2 SOUR @S5505@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5505@
+1 NOTE В ревизии 1834 года назван сыном Дмитрия Ларионова, 14 лет.
+1 FAMC @F5519@
+0 @I849@ INDI
+1 NAME Настасья
+2 GIVN Настасья
+2 ROMN Nastasya
+3 TYPE Cyrillic transliteration
+3 GIVN Nastasya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5505@
+1 BIRT
+2 DATE ABT 1799
+2 SOUR @S5505@
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5505@
+1 NOTE В ревизии 1834 года записана женой Дмитрия Ларионова, 35 лет.
+1 FAMS @F5520@
+0 @F5500@ FAM
+1 HUSB @I800@
+1 CHIL @I801@
+2 SOUR @S5512@
+2 SOUR @S5505@
+2 SOUR @S5500@
+1 CHIL @I802@
+2 SOUR @S5512@
+2 SOUR @S5505@
+2 SOUR @S5500@
+1 CHIL @I846@
+2 SOUR @S5512@
+2 SOUR @S5505@
+1 CHIL @I847@
+2 SOUR @S5512@
+2 SOUR @S5505@
+1 _STATUS CONFIRMED
+1 SOUR @S5500@
+1 SOUR @S5505@
+1 SOUR @S5512@
+0 @F5501@ FAM
+1 HUSB @I802@
+1 WIFE @I803@
+1 MARR Y
+2 SOUR @S5505@
+2 SOUR @S5500@
+2 SOUR @S5501@
+1 _STATUS CONFIRMED
+1 SOUR @S5500@
+1 SOUR @S5501@
+1 SOUR @S5505@
+0 @F5502@ FAM
+1 HUSB @I802@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I804@
+2 SOUR @S5505@
+2 SOUR @S5500@
+2 SOUR @S5501@
+1 CHIL @I805@
+2 SOUR @S5505@
+2 SOUR @S5500@
+2 SOUR @S5501@
+1 CHIL @I806@
+2 SOUR @S5500@
+2 SOUR @S5501@
+1 CHIL @I807@
+2 SOUR @S5500@
+2 SOUR @S5501@
+1 CHIL @I808@
+2 SOUR @S5500@
+2 SOUR @S5501@
+1 _STATUS CONFIRMED
+1 SOUR @S5500@
+1 SOUR @S5501@
+1 SOUR @S5505@
+0 @F5503@ FAM
+1 HUSB @I804@
+1 WIFE @I809@
+1 MARR Y
+2 SOUR @S5500@
+2 SOUR @S5501@
+1 _STATUS CONFIRMED
+1 SOUR @S5500@
+1 SOUR @S5501@
+0 @F5504@ FAM
+1 HUSB @I804@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I810@
+2 SOUR @S5501@
+1 _STATUS CONFIRMED
+1 SOUR @S5501@
+0 @F5505@ FAM
+1 HUSB @I805@
+1 CHIL @I811@
+2 SOUR @S5501@
+1 CHIL @I812@
+2 SOUR @S5501@
+1 _STATUS CONFIRMED
+1 SOUR @S5501@
+0 @F5506@ FAM
+1 HUSB @I813@
+1 WIFE @I814@
+1 MARR Y
+2 SOUR @S5502@
+1 _STATUS CONFIRMED
+1 SOUR @S5502@
+0 @F5507@ FAM
+1 HUSB @I813@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I815@
+2 SOUR @S5502@
+1 CHIL @I816@
+2 SOUR @S5502@
+1 CHIL @I817@
+2 SOUR @S5502@
+1 CHIL @I818@
+2 SOUR @S5502@
+1 CHIL @I819@
+2 SOUR @S5502@
+1 CHIL @I820@
+2 SOUR @S5502@
+1 CHIL @I821@
+2 SOUR @S5502@
+1 _STATUS CONFIRMED
+1 SOUR @S5502@
+0 @F5508@ FAM
+1 HUSB @I822@
+1 CHIL @I823@
+2 SOUR @S5509@
+2 SOUR @S5508@
+2 SOUR @S5506@
+1 CHIL @I830@
+2 SOUR @S5509@
+2 SOUR @S5508@
+1 CHIL @I834@
+2 SOUR @S5510@
+2 SOUR @S5509@
+1 CHIL @I842@
+2 SOUR @S5510@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S5506@
+1 SOUR @S5508@
+1 SOUR @S5509@
+1 SOUR @S5510@
+0 @F5509@ FAM
+1 HUSB @I823@
+1 CHIL @I824@
+2 SOUR @S5508@
+2 SOUR @S5506@
+1 CHIL @I825@
+2 SOUR @S5508@
+2 SOUR @S5506@
+2 SOUR @S5507@
+1 CHIL @I826@
+2 SOUR @S5506@
+2 SOUR @S5507@
+1 CHIL @I831@
+2 SOUR @S5508@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S5506@
+1 SOUR @S5507@
+1 SOUR @S5508@
+0 @F5510@ FAM
+1 HUSB @I826@
+1 WIFE @I827@
+1 MARR Y
+2 SOUR @S5507@
+1 _STATUS CONFIRMED
+1 SOUR @S5507@
+0 @F5511@ FAM
+1 HUSB @I826@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I828@
+2 SOUR @S5507@
+1 _STATUS CONFIRMED
+1 SOUR @S5507@
+0 @F5512@ FAM
+1 HUSB @I825@
+1 CHIL @I829@
+2 SOUR @S5507@
+1 _STATUS CONFIRMED
+1 SOUR @S5507@
+0 @F5513@ FAM
+1 HUSB @I823@
+1 WIFE @I832@
+1 MARR Y
+2 SOUR @S5508@
+1 _STATUS CONFIRMED
+1 SOUR @S5508@
+0 @F5514@ FAM
+1 HUSB @I822@
+1 WIFE @I833@
+1 MARR Y
+2 SOUR @S5509@
+1 _STATUS CONFIRMED
+1 SOUR @S5509@
+0 @F5515@ FAM
+1 HUSB @I834@
+1 WIFE @I835@
+1 MARR Y
+2 SOUR @S5511@
+2 SOUR @S5509@
+1 _STATUS CONFIRMED
+1 SOUR @S5509@
+1 SOUR @S5511@
+0 @F5516@ FAM
+1 HUSB @I834@
+1 CHIL @I836@
+2 SOUR @S5511@
+2 SOUR @S5509@
+1 CHIL @I837@
+2 SOUR @S5511@
+2 SOUR @S5509@
+1 CHIL @I838@
+2 SOUR @S5511@
+2 SOUR @S5509@
+1 CHIL @I839@
+2 SOUR @S5509@
+1 CHIL @I840@
+2 SOUR @S5509@
+1 CHIL @I843@
+2 SOUR @S5511@
+1 CHIL @I844@
+2 SOUR @S5511@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S5509@
+1 SOUR @S5511@
+0 @F5517@ FAM
+1 HUSB @I823@
+1 WIFE @I841@
+1 MARR Y
+2 SOUR @S5509@
+1 _STATUS CONFIRMED
+1 SOUR @S5509@
+0 @F5518@ FAM
+1 HUSB @I801@
+1 CHIL @I845@
+2 SOUR @S5505@
+1 _STATUS CONFIRMED
+1 SOUR @S5505@
+0 @F5519@ FAM
+1 HUSB @I846@
+1 CHIL @I848@
+2 SOUR @S5505@
+1 _STATUS CONFIRMED
+1 SOUR @S5505@
+1 _OTHER_PARENT UNKNOWN
+0 @F5520@ FAM
+1 HUSB @I846@
+1 WIFE @I849@
+1 MARR Y
+2 SOUR @S5505@
+1 _STATUS CONFIRMED
+1 SOUR @S5505@
+0 @S5500@ SOUR
+1 TITL Ревизия крестьян Михаила Шпанова в Базарной Кеньше, 1850
+1 NOTE ГАПО, ф. 60, оп. 4, д. 317, л. 416 и 418 об.–419, двор № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48761&ItemType=5
+0 @S5501@ SOUR
+1 TITL Ревизия дворовых и крестьян Александра Шпанова в Базарной Кеньше, 1858
+1 NOTE ГАПО, ф. 60, оп. 4, д. 410, л. 443 и 451 об.–452, двор № 22, прежде № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48853&ItemType=5
+0 @S5502@ SOUR
+1 TITL Ревизия крестьян Николая Фокина в Базарной Кеньше, 1834
+1 NOTE ГАПО, ф. 60, оп. 4, д. 223, л. 571, 572 об.–573, двор № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48623&ItemType=5
+0 @S5503@ SOUR
+1 TITL Ревизия крестьян наследников Николая Фокина в Базарной Кеньше, 1850
+1 NOTE ГАПО, ф. 60, оп. 4, д. 317, л. 93 и 94 об.–95, двор № 2. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48761&ItemType=5
+0 @S5504@ SOUR
+1 TITL Ревизия двора Афанасия Алексеева в Базарной Кеньше, 1858
+1 NOTE ГАПО, ф. 60, оп. 4, д. 410, л. 142 об.–143. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48853&ItemType=5
+0 @S5505@ SOUR
+1 TITL Ревизия крестьян Сергея и Павла Войновых в Базарной Кеньше, 1834
+1 NOTE ГАПО, ф. 60, оп. 4, д. 224, л. 607 и 608 об.–609, двор № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48624&ItemType=5
+0 @S5506@ SOUR
+1 TITL Ревизия крестьян Ознобишина и Козловской в Базарной Кеньше, 1850
+1 NOTE ГАПО, ф. 60, оп. 4, д. 318, л. 208 и 215 об.–216, крестьянский двор № 14. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48762&ItemType=5
+0 @S5507@ SOUR
+1 TITL Ревизия двора Никиты Родионова в Базарной Кеньше, 1858
+1 NOTE ГАПО, ф. 60, оп. 4, д. 408, л. 231 и 246 об.–247, двор № 37. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48851&ItemType=5
+0 @S5508@ SOUR
+1 TITL Ревизия крестьян Семёна Ознобишина в Базарной Кеньше, 1834
+1 NOTE ГАПО, ф. 60, оп. 4, д. 231, л. 322 и 327 об.–328, крестьянский двор № 15. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48631&ItemType=5
+0 @S5509@ SOUR
+1 TITL Ревизия крестьян Семёна Ознобишина в Базарной Кеньше, 1816
+1 NOTE ГАПО, ф. 60, оп. 4, д. 175, л. 572 и 574 об.–576 об., крестьянский двор № 3. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48574&ItemType=5
+0 @S5510@ SOUR
+1 TITL Ревизия крестьян Ознобишиных в Базарной Кеньше, 1811
+1 NOTE ГАПО, ф. 60, оп. 4, д. 148, л. 146 и 152, крестьянский двор № 59. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48547&ItemType=5
+0 @S5511@ SOUR
+1 TITL Двор Ермила Родионова в ревизии Базарной Кеньши, 1834
+1 NOTE ГАПО, ф. 60, оп. 4, д. 231, л. 322 и 329 об.–330, крестьянский двор № 20. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48631&ItemType=5
+0 @S5512@ SOUR
+1 TITL ГАПО. Ревизская сказка М. С. Волковой по Базарной Кеньше, 1811
+1 NOTE ГАПО, ф. 60, оп. 4, д. 148, л. 169, двор № 1. Чтение цифровой копии.
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48547&ItemType=5
+0 @S5513@ SOUR
+1 TITL Базарная Кеньша, сказка Авдотьи Ивашевой, семья Фрола Романова, 1811
+1 NOTE ГАПО, ф. 60, оп. 4, д. 148. л. 170 и далее, двор № 6.
+1 NOTE Чтение опубликованных Н. Торопцевой фрагментов оригинала. Отметка о переводе в 1803 году.
+1 NOTE https://toropceva.com/o-tom-kak-poiski-po-vetke-romanychevyh-menya-v-saratovskuyu-guberniyu-priveli.html
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemType=5&ItemId=48547
+0 @S5514@ SOUR
+1 TITL Базарная Кеньша, сказка Авдотьи Ивашевой, семья Фрола Романова, 1816
+1 NOTE ГАПО, ф. 60, оп. 4, д. 177. л. 182 и далее, двор № 3.
+1 NOTE Именная выписка Н. Торопцевой. Изображение записей этого двора в публикации отсутствует.
+1 NOTE https://toropceva.com/o-tom-kak-poiski-po-vetke-romanychevyh-menya-v-saratovskuyu-guberniyu-priveli.html
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemType=5&ItemId=48576
+0 @S5515@ SOUR
+1 TITL Базарная Кеньша, сказка Сергея Войнова, семья Фрола Романова, 1834
+1 NOTE ГАПО, ф. 60, оп. 4, д. 224. л. 595 и далее, крестьянский двор № 2.
+1 NOTE Именная выписка Н. Торопцевой. Изображение записей этого двора в публикации отсутствует.
+1 NOTE https://toropceva.com/o-tom-kak-poiski-po-vetke-romanychevyh-menya-v-saratovskuyu-guberniyu-priveli.html
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemType=5&ItemId=48624
+0 @S5516@ SOUR
+1 TITL Базарная Кеньша, сказка Михаила Шпанова, семья Фрола Романова, 1850
+1 NOTE ГАПО, ф. 60, оп. 4, д. 317. л. 416 (титул), двор № 2.
+1 NOTE Сверен опубликованный снимок строк двора № 2. Сведения о купчей из выписки по той же сказке.
+1 NOTE https://toropceva.com/moj-roman-kotoryj-dal-svoim-potomkam-familiyu.html
+1 NOTE https://toropceva.com/devyataya-revizskaya-skazka-krepostnyh-krestyan-po-selu-bazarnaya-kensha-mihaila-dmitrievicha-shpanova.html
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemType=5&ItemId=48761
+0 @S5517@ SOUR
+1 TITL Базарная Кеньша, сказка Михаила Шпанова, семья Тимофея Родионова, 1850
+1 NOTE ГАПО, ф. 60, оп. 4, д. 317. л. 416 (титул), двор № 6.
+1 NOTE Именная выписка Н. Торопцевой. В числе дворов, купленных у Войновых в 1841 году.
+1 NOTE https://toropceva.com/devyataya-revizskaya-skazka-krepostnyh-krestyan-po-selu-bazarnaya-kensha-mihaila-dmitrievicha-shpanova.html
+1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemType=5&ItemId=48761
+0 @I850@ INDI
+1 NAME Фрол Романов
+2 GIVN Фрол Романов
+2 ROMN Frol Romanov
+3 TYPE Cyrillic transliteration
+3 GIVN Frol Romanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5513@
+2 PAGE л. 170 и далее, двор № 6
+1 SOUR @S5514@
+2 PAGE л. 182 и далее, двор № 3
+1 SOUR @S5515@
+2 PAGE л. 595 и далее, крестьянский двор № 2
+1 BIRT
+2 DATE ABT 1764
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 DEAT
+2 DATE 1839
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 EVEN
+2 TYPE Перевод по ревизии
+2 DATE 1803
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5515@
+3 PAGE л. 595 и далее, крестьянский двор № 2
+1 NOTE В 1811 году 47 лет. Переведён Ивашевой из деревни Веденяпина Петровского уезда Саратовской губернии. В сказке Шпанова указана смерть. Романов — отчество в записи.
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+1 FAMS @F5521@
+0 @I851@ INDI
+1 NAME Нефед Фролов
+2 GIVN Нефед Фролов
+2 ROMN Nefed Frolov
+3 TYPE Cyrillic transliteration
+3 GIVN Nefed Frolov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5513@
+2 PAGE л. 170 и далее, двор № 6
+1 SOUR @S5514@
+2 PAGE л. 182 и далее, двор № 3
+1 SOUR @S5515@
+2 PAGE л. 595 и далее, крестьянский двор № 2
+1 BIRT
+2 DATE ABT 1787
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 DEAT
+2 DATE 1840
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 EVEN
+2 TYPE Перевод по ревизии
+2 DATE 1803
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5515@
+3 PAGE л. 595 и далее, крестьянский двор № 2
+1 NOTE В 1811 году 24 года, записан сыном Фрола Романова. В сказке 1850 года указаны его смерть и трое сыновей.
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+1 FAMC @F5521@
+1 FAMS @F5522@
+1 FAMS @F5523@
+0 @I852@ INDI
+1 NAME Василий Фролов
+2 GIVN Василий Фролов
+2 ROMN Vasiliy Frolov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Frolov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5513@
+2 PAGE л. 170 и далее, двор № 6
+1 SOUR @S5514@
+2 PAGE л. 182 и далее, двор № 3
+1 BIRT
+2 DATE ABT 1795
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 EVEN
+2 TYPE Перевод по ревизии
+2 DATE 1803
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 NOTE В 1811 году 16 лет и 5 месяцев, в 1816 году 20 лет и 5 месяцев. Одноимённая строка в выписке за 1834 год требует сверки с оригиналом.
+1 FAMC @F5521@
+1 FAMS @F5524@
+0 @I853@ INDI
+1 NAME Аким Нефедов
+2 GIVN Аким Нефедов
+2 ROMN Akim Nefedov
+3 TYPE Cyrillic transliteration
+3 GIVN Akim Nefedov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5513@
+2 PAGE л. 170 и далее, двор № 6
+1 BIRT
+2 DATE ABT 1811
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 RESI
+2 DATE 1811
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 NOTE В 1811 году записан сыном Нефеда, 2 месяца. В выписке 1816 года Аким назван шестимесячным. Тождество двух записей не установлено.
+1 FAMC @F5522@
+0 @I854@ INDI
+1 NAME Улита Фролова
+2 GIVN Улита Фролова
+2 ROMN Ulita Frolova
+3 TYPE Cyrillic transliteration
+3 GIVN Ulita Frolova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5514@
+2 PAGE л. 182 и далее, двор № 3
+1 BIRT
+2 DATE ABT 1793
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 NOTE В выписке 23 года, названа дочерью Фрола.
+1 FAMC @F5521@
+0 @I855@ INDI
+1 NAME Катерина Фролова
+2 GIVN Катерина Фролова
+2 ROMN Katerina Frolova
+3 TYPE Cyrillic transliteration
+3 GIVN Katerina Frolova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5514@
+2 PAGE л. 182 и далее, двор № 3
+1 BIRT
+2 DATE ABT 1799
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 NOTE В выписке 17 лет, названа дочерью Фрола.
+1 FAMC @F5521@
+0 @I856@ INDI
+1 NAME Марья Фролова
+2 GIVN Марья Фролова
+2 ROMN Marya Frolova
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Frolova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5514@
+2 PAGE л. 182 и далее, двор № 3
+1 BIRT
+2 DATE ABT 1802
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 RESI
+2 DATE 1816
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 NOTE В выписке 14 лет, названа дочерью Фрола.
+1 FAMC @F5521@
+0 @I857@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5514@
+1 FAMS @F5524@
+0 @I858@ INDI
+1 NAME Пётр Нефедов
+2 GIVN Пётр Нефедов
+2 ROMN Pyotr Nefedov
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Nefedov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5515@
+2 PAGE л. 595 и далее, крестьянский двор № 2
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+1 BIRT
+2 DATE ABT 1816
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5515@
+3 PAGE л. 595 и далее, крестьянский двор № 2
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 NOTE Сын Нефеда Фролова. В выписке за 1834 год 15 лет, на снимке 1850 года 34 года.
+1 FAMC @F5522@
+0 @I859@ INDI
+1 NAME Иван Нефедов
+2 GIVN Иван Нефедов
+2 ROMN Ivan Nefedov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Nefedov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5515@
+2 PAGE л. 595 и далее, крестьянский двор № 2
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+1 BIRT
+2 DATE ABT 1828
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 RESI
+2 DATE 1834
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5515@
+3 PAGE л. 595 и далее, крестьянский двор № 2
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 NOTE Сын Нефеда Фролова. В выписке за 1834 год 6 лет, на снимке 1850 года 22 года.
+1 FAMC @F5522@
+1 FAMS @F5525@
+0 @I860@ INDI
+1 NAME Ефрем Нефедов
+2 GIVN Ефрем Нефедов
+2 ROMN Efrem Nefedov
+3 TYPE Cyrillic transliteration
+3 GIVN Efrem Nefedov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+1 BIRT
+2 DATE ABT 1832
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 NOTE Сын Нефеда Фролова, 18 лет. Положение строки Ефрема в выписке за 1834 год требует сверки.
+1 FAMC @F5522@
+0 @I861@ INDI
+1 NAME Настасья Тимофеева
+2 GIVN Настасья Тимофеева
+2 ROMN Nastasya Timofeeva
+3 TYPE Cyrillic transliteration
+3 GIVN Nastasya Timofeeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+1 BIRT
+2 DATE ABT 1780
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 NOTE В 1850 году записана женой Нефеда Фролова, 70 лет. В выписках 1816 и 1834 годов у его жены то же имя, но другой возраст и нет отчества.
+1 FAMS @F5523@
+0 @I862@ INDI
+1 NAME Анна Иванова
+2 GIVN Анна Иванова
+2 ROMN Anna Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+1 BIRT
+2 DATE ABT 1830
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 NOTE В 1850 году записана женой Ивана Нефедова, 20 лет.
+1 FAMS @F5525@
+0 @I863@ INDI
+1 NAME Анна Нефедова
+2 GIVN Анна Нефедова
+2 ROMN Anna Nefedova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Nefedova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5515@
+1 FAMC @F5522@
+0 @I864@ INDI
+1 NAME Дарья Аполлонова
+2 GIVN Дарья Аполлонова
+2 ROMN Darya Apollonova
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Apollonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5517@
+2 PAGE л. 416 (титул), двор № 6
+1 BIRT
+2 DATE ABT 1843
+2 SOUR @S5517@
+3 PAGE л. 416 (титул), двор № 6
+1 RESI
+2 DATE 1850
+2 PLAC село Базарная Кеньша (Всесвятское), Городищенский уезд, Пензенская губерния
+2 SOUR @S5517@
+3 PAGE л. 416 (титул), двор № 6
+1 NOTE В выписке записана семилетней дочерью Аполлона Тимофеева.
+1 FAMC @F5526@
+0 @F5521@ FAM
+1 HUSB @I850@
+1 CHIL @I851@
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 CHIL @I852@
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 CHIL @I854@
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 CHIL @I855@
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 CHIL @I856@
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 _STATUS CONFIRMED
+1 SOUR @S5513@
+2 PAGE л. 170 и далее, двор № 6
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+1 SOUR @S5514@
+2 PAGE л. 182 и далее, двор № 3
+0 @F5522@ FAM
+1 HUSB @I851@
+1 CHIL @I853@
+2 SOUR @S5513@
+3 PAGE л. 170 и далее, двор № 6
+1 CHIL @I858@
+2 SOUR @S5515@
+3 PAGE л. 595 и далее, крестьянский двор № 2
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 CHIL @I859@
+2 SOUR @S5515@
+3 PAGE л. 595 и далее, крестьянский двор № 2
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 CHIL @I860@
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 CHIL @I863@
+2 SOUR @S5515@
+3 PAGE л. 595 и далее, крестьянский двор № 2
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S5513@
+2 PAGE л. 170 и далее, двор № 6
+1 SOUR @S5515@
+2 PAGE л. 595 и далее, крестьянский двор № 2
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+0 @F5523@ FAM
+1 HUSB @I851@
+1 WIFE @I861@
+1 MARR Y
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 _STATUS CONFIRMED
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+0 @F5524@ FAM
+1 HUSB @I852@
+1 WIFE @I857@
+1 MARR Y
+2 SOUR @S5514@
+3 PAGE л. 182 и далее, двор № 3
+1 _STATUS CONFIRMED
+1 SOUR @S5514@
+2 PAGE л. 182 и далее, двор № 3
+0 @F5525@ FAM
+1 HUSB @I859@
+1 WIFE @I862@
+1 MARR Y
+2 SOUR @S5516@
+3 PAGE л. 416 (титул), двор № 2
+1 _STATUS CONFIRMED
+1 SOUR @S5516@
+2 PAGE л. 416 (титул), двор № 2
+0 @F5526@ FAM
+1 HUSB @I627@
+1 CHIL @I864@
+2 SOUR @S5517@
+3 PAGE л. 416 (титул), двор № 6
+1 _STATUS CONFIRMED
+1 SOUR @S5517@
+2 PAGE л. 416 (титул), двор № 6
 0 TRLR
