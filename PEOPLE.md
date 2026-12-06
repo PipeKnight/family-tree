@@ -132,6 +132,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Василий Фролов | Vasiliy Frolov |  |
 | Василиса Федорова | Vasilisa Fedorova |  |
 | Васса Матвеева Масленикова | Vassa Matveeva Maslenikova | Масленикова Васса Матвеева |
+| Вениамин Александрович Сидоров |  | Сидоров Вениамин Александрович |
 | Вера Валентиновна Масленникова | Vera Valentinovna Maslennikova | Масленникова Вера Валентиновна |
 | Вера Ильина | Vera Ilyina |  |
 | Виктор Васильевич | Viktor Vasilevich |  |
