@@ -1,6 +1,6 @@
 # Именная выборка по Базарной Кеньше. Все шифры относятся к ГАПО, ф. 60, оп. 4.
 # Семья (условное название по именам)|Год|Владелец или совладельцы по сказке|Листы и двор|Ссылка на дело
-# Три строки о Фроле Романове взяты из публикации Н. Торопцевой, см. источник 18.
+# Именные строки семьи Фрола Романова сверены по опубликованным снимкам 1811 и 1850 годов и выпискам 1816 и 1834 годов. Двор Тимофея Родионова в 1850 году сверён по выписке. См. источники 18 и 19.
 Ларион Родионов, Александр и Ефим|1811|М. С. Волкова|д. 148, л. 169–170|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48547&ItemType=5
 Ларион Родионов, Александр и Ефим|1834|С. Н. и П. Н. Войновы|д. 224, л. 607, 608 об.–609, двор № 1|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48624&ItemType=5
 Ларион Родионов, Александр и Ефим|1850|М. Д. Шпанов|д. 317, л. 416, 418 об.–419, двор № 1|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48761&ItemType=5
@@ -15,9 +15,11 @@
 Тимофей Родионов с семьёй|1811|Авдотья Ивашева|д. 148, л. 170–172, двор № 4 (общий с братом)|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48547&ItemType=5
 Тимофей Родионов с семьёй|1816|Авдотья Ивашева|д. 177, л. 182–185, двор № 1 (общий с братом)|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48576&ItemType=5
 Тимофей Родионов с семьёй|1834|П. Н. Войнов|д. 224, л. 602, 603 об.–604, крестьянский двор № 1|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48624&ItemType=5
+Тимофей Родионов с семьёй|1850|М. Д. Шпанов|д. 317, л. 416 (титул), двор № 6|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48761&ItemType=5
 Афанасий Алексеев с семьёй|1834|Н. А. Фокин|д. 223, л. 571–573 об., двор № 1|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48623&ItemType=5
 Пётр и Александр Ефимовы|1834|Н. А. Фокин|д. 223, л. 571–573 об., двор № 3|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48623&ItemType=5
 Григорий Степанов и Степан Фёдоров|1834|П. Д. Фокина|д. 223, л. 583–585, двор № 1|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48623&ItemType=5
 Фрол Романов и Нефёд Фролов|1811|Авдотья Ивашева|д. 148, титул л. 170, крестьянская запись № 6|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48547&ItemType=5
 Фрол Романов и Нефёд Фролов|1816|Авдотья Ивашева|д. 177, титул л. 182, крестьянская запись № 3|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48576&ItemType=5
 Фрол Романов и Нефёд Фролов|1834|С. Н. Войнов|д. 224, титул л. 595, крестьянская запись № 2|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48624&ItemType=5
+Фрол Романов и Нефёд Фролов|1850|М. Д. Шпанов|д. 317, л. 416 (титул), двор № 2|https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48761&ItemType=5

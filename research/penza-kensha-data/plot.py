@@ -125,6 +125,7 @@ def surnames():
 
 def population():
     rows = [line.split("|") for line in data_lines("population.txt")]
+    rows = [row for row in rows if int(row[0]) <= 1930]
     years = [int(year) for year, *_ in rows]
     people = [int(row[5]) for row in rows]
     homes = [int(row[4]) if row[4] else None for row in rows]
@@ -165,7 +166,7 @@ def revision_households():
         households[household][year] = owner
 
     years = sorted({year for records in households.values() for year in records})
-    assert len(households) == 8 and sum(map(len, households.values())) == 20
+    assert len(households) == 8 and sum(map(len, households.values())) == 22
     colours = {
         "Волков": "#e9e2f4",
         "Войнов": "#f8e4ba",
