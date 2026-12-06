@@ -3,10 +3,12 @@ local repo = 'https://github.com/PipeKnight/family-tree/blob/main/'
 local map_path = '../media/maps/bazarnaya-kensha-mikhailovskie-vyselki.png'
 local map_name = 'bazarnaya-kensha-mikhailovskie-vyselki.png'
 local charts = {
-  ['population.png'] = true,
-  ['1911-ethnography.png'] = true,
-  ['1917-surnames.png'] = true,
-  ['revision-households.png'] = true,
+  ['penza-kensha-data/population.png'] = 'population.png',
+  ['penza-kensha-data/1911-ethnography.png'] = '1911-ethnography.png',
+  ['penza-kensha-data/1917-surnames.png'] = '1917-surnames.png',
+  ['penza-kensha-data/revision-households.png'] = 'revision-households.png',
+  ['penza-surnames/kensha-1917.png'] = 'kensha-1917.png',
+  ['penza-surnames/chernozerye-1917.png'] = 'chernozerye-1917.png',
 }
 function Link(link)
   local target = link.target
@@ -34,12 +36,12 @@ function Link(link)
   return link
 end
 function Image(image)
-  local name = image.src:match('^penza%-kensha%-data/([%w%-]+%.png)$')
+  local name = charts[image.src]
   if image.src == map_path then
     name = map_name
     image.attributes.width = '844'
     image.attributes.height = '552'
-  elseif not name or not charts[name] then
+  elseif not name then
     error('Kensha article image must be a reviewed local asset: ' .. image.src)
   end
   image.src = 'assets/' .. name

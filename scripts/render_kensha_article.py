@@ -11,7 +11,12 @@ RESEARCH = ROOT / "research"
 SOURCE = RESEARCH / "penza-kensha-origins.ru.md"
 CHARTS = ("population.png", "1911-ethnography.png", "1917-surnames.png", "revision-households.png")
 HISTORICAL_MAP = ROOT / "media" / "maps" / "bazarnaya-kensha-mikhailovskie-vyselki.png"
-REVIEWED_IMAGES = tuple(RESEARCH / "penza-kensha-data" / name for name in CHARTS) + (HISTORICAL_MAP,)
+REVIEWED_IMAGES = (
+    *(RESEARCH / "penza-kensha-data" / name for name in CHARTS),
+    RESEARCH / "penza-surnames" / "kensha-1917.png",
+    RESEARCH / "penza-surnames" / "chernozerye-1917.png",
+    HISTORICAL_MAP,
+)
 
 
 def main():

@@ -56,13 +56,19 @@ class KenshaArticleTests(unittest.TestCase):
             for tag in ("table", "strong", "ol", "nav"):
                 self.assertIn(tag, names)
             map_name = "bazarnaya-kensha-mikhailovskie-vyselki.png"
-            assets = ["1911-ethnography.png", "1917-surnames.png", map_name,
-                      "population.png", "revision-households.png"]
+            research = ROOT / "research"
+            assets = {
+                "1911-ethnography.png": research / "penza-kensha-data",
+                "population.png": research / "penza-kensha-data",
+                "revision-households.png": research / "penza-kensha-data",
+                "kensha-1917.png": research / "penza-surnames",
+                "chernozerye-1917.png": research / "penza-surnames",
+                map_name: ROOT / "media" / "maps",
+            }
             images = [a for name, a in tags if name == "img"]
-            self.assertEqual(sorted(a["src"] for a in images), [f"assets/{name}" for name in assets])
+            self.assertEqual(sorted(a["src"] for a in images), [f"assets/{name}" for name in sorted(assets)])
             self.assertTrue(all(a.get("alt") for a in images))
-            for name in assets:
-                source_dir = ROOT / "media" / "maps" if name == map_name else ROOT / "research" / "penza-kensha-data"
+            for name, source_dir in assets.items():
                 self.assertEqual((route / "assets" / name).read_bytes(), (source_dir / name).read_bytes())
             links = {a["href"] for name, a in tags if name == "a"}
             self.assertIn("../tree/", links)
@@ -90,3 +96,5 @@ class KenshaArticleTests(unittest.TestCase):
                           links)
             self.assertIn("https://github.com/PipeKnight/family-tree/blob/main/research/penza-kensha-data/population.txt",
                           links)
+            for filename in ("1917-counts.txt", "chernozerye-1917-index.txt"):
+                self.assertIn(f"{project_url}blob/main/research/penza-surnames/{filename}", links)
