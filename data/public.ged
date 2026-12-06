@@ -13530,4 +13530,99 @@
 1 _STATUS CONFIRMED
 1 SOUR @S2037804402407@
 2 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+0 @S5601@ SOUR
+1 TITL ГАПО: именной указатель сельскохозяйственной и поземельной переписи 1917 года, Базарная Кеньша
+1 NOTE Ф. 158, оп. 3, д. 2622, позиции 001792–001798. Имена и селение по выписке из тематического указателя; номера кадров по журналу предыдущего просмотра.
+1 NOTE Именной указатель не устанавливает место рождения или семейную связь между отдельными позициями.
+1 NOTE https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx
+1 NOTE https://ais.arhivpnz.ru/Pages/FundsList/FundsList.aspx?NodeId=33661&NodeType=5
+1 NOTE Михаил Осипович Лупашин: 001795, 00000128.JPG; Анна Фаддеевна Лупашина: 001798, 00000124.JPG.
+0 @S5602@ SOUR
+1 TITL ГАПО: тематический указатель сельскохозяйственной переписи 1917 года, Чернозерье Мокшанского уезда
+1 NOTE Ф. 158, оп. 3, д. 3688. Имена по тематическому указателю и семейной схеме; номера кадров по журналу предыдущего просмотра.
+1 NOTE Д. 3688 относится к Чернозерской волости; не смешивать с д. 3681 или 3579. Перепись не устанавливает место рождения или родство между отдельными дворами.
+1 NOTE https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx
+1 NOTE https://ais.arhivpnz.ru/Pages/FundsList/FundsList.aspx?NodeId=54645&NodeType=5
+1 NOTE Василий Алексеевич Лупашин: 00000359.jpg.
+1 NOTE Гаврил Сергеевич Лупашин: 00000228.jpg.
+1 NOTE Григорий Петрович Лупашин: 00000298.jpg.
+1 NOTE Фёдор Петрович Лупашин: 00000297.jpg.
+0 @I5501@ INDI
+1 NAME Михаил Осипович /Лупашин/
+2 GIVN Михаил Осипович
+2 SURN Лупашин
+2 ROMN Mikhail Osipovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Osipovich
+3 SURN Lupashin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5601@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5502@ INDI
+1 NAME Анна Фаддеевна /Лупашина/
+2 GIVN Анна Фаддеевна
+2 SURN Лупашина
+2 ROMN Anna Faddeevna /Lupashina/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Faddeevna
+3 SURN Lupashina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5601@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5503@ INDI
+1 NAME Василий Алексеевич /Лупашин/
+2 GIVN Василий Алексеевич
+2 SURN Лупашин
+2 ROMN Vasily Alexeyevich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasily Alexeyevich
+3 SURN Lupashin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5602@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5504@ INDI
+1 NAME Гаврил Сергеевич /Лупашин/
+2 GIVN Гаврил Сергеевич
+2 SURN Лупашин
+2 ROMN Gavril Sergeyevich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Gavril Sergeyevich
+3 SURN Lupashin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5602@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5505@ INDI
+1 NAME Григорий Петрович /Лупашин/
+2 GIVN Григорий Петрович
+2 SURN Лупашин
+2 ROMN Grigory Petrovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigory Petrovich
+3 SURN Lupashin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5602@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5506@ INDI
+1 NAME Фёдор Петрович /Лупашин/
+2 GIVN Фёдор Петрович
+2 SURN Лупашин
+2 ROMN Fyodor Petrovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Petrovich
+3 SURN Lupashin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5602@
+1 _PUBLIC_MODE NAMEONLY
 0 TRLR
