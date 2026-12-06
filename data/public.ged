@@ -13314,4 +13314,220 @@
 1 _STATUS CONFIRMED
 1 SOUR @S5517@
 2 PAGE л. 416 (титул), двор № 6
+0 @S2037804402407@ SOUR
+1 TITL Сказка Ивана Григорьева о жителях села Всесвятского, май 1719 года
+1 NOTE РГАДА, ф. 350, оп. 1, д. 310, л. 516–516 об. Засурский стан Пензенского уезда.
+1 NOTE Прочитаны снимки оригинала DSCN7065 и DSCN7066. Крестьяне владения поручика Семёна Яковлевича Ознобишина.
+1 NOTE В сказке сыновья Яков, Яков и Осип указаны по имени. Притяжательные отчества в карточках выведены из прямо названных в сказке отцов.
+1 NOTE https://disk.yandex.ru/d/hL8Pd6XPSf0KQg
+1 NOTE https://forum.vgd.ru/post/5410/148376/p4861803.htm#pp4861803
+0 @I5426@ INDI
+1 NAME Иван Григорьев
+2 GIVN Иван Григорьев
+2 ROMN Ivan Grigoryev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Grigoryev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5528@
+1 FAMS @F5527@
+0 @I5427@ INDI
+1 NAME Наталья Иванова
+2 GIVN Наталья Иванова
+2 ROMN Natalya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5527@
+0 @F5527@ FAM
+1 HUSB @I5426@
+1 WIFE @I5427@
+1 MARR Y
+2 SOUR @S2037804402407@
+3 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+0 @I5428@ INDI
+1 NAME Яков Иванов
+2 GIVN Яков Иванов
+2 ROMN Yakov Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMC @F5528@
+0 @F5528@ FAM
+1 HUSB @I5426@
+1 CHIL @I5428@
+2 SOUR @S2037804402407@
+3 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+0 @I5429@ INDI
+1 NAME Самсон
+2 GIVN Самсон
+2 ROMN Samson
+3 TYPE Cyrillic transliteration
+3 GIVN Samson
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5529@
+0 @I5430@ INDI
+1 NAME Афросинья Федорова
+2 GIVN Афросинья Федорова
+2 ROMN Afrosinya Fedorova
+3 TYPE Cyrillic transliteration
+3 GIVN Afrosinya Fedorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5529@
+0 @F5529@ FAM
+1 HUSB @I5429@
+1 WIFE @I5430@
+1 MARR Y
+2 SOUR @S2037804402407@
+3 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+0 @I5431@ INDI
+1 NAME Григорий Степанов
+2 GIVN Григорий Степанов
+2 ROMN Grigory Stepanov
+3 TYPE Cyrillic transliteration
+3 GIVN Grigory Stepanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5530@
+0 @I5432@ INDI
+1 NAME Яков Григорьев
+2 GIVN Яков Григорьев
+2 ROMN Yakov Grigoryev
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Grigoryev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMC @F5530@
+0 @F5530@ FAM
+1 HUSB @I5431@
+1 CHIL @I5432@
+2 SOUR @S2037804402407@
+3 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+0 @I5433@ INDI
+1 NAME Понкрат Спиридонов
+2 GIVN Понкрат Спиридонов
+2 ROMN Ponkrat Spiridonov
+3 TYPE Cyrillic transliteration
+3 GIVN Ponkrat Spiridonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5531@
+0 @I5434@ INDI
+1 NAME Дарья Сергеева
+2 GIVN Дарья Сергеева
+2 ROMN Darya Sergeeva
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Sergeeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5531@
+0 @F5531@ FAM
+1 HUSB @I5433@
+1 WIFE @I5434@
+1 MARR Y
+2 SOUR @S2037804402407@
+3 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+0 @I5435@ INDI
+1 NAME Матвей Леонтьев
+2 GIVN Матвей Леонтьев
+2 ROMN Matvey Leontyev
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey Leontyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5533@
+1 FAMS @F5532@
+0 @I5436@ INDI
+1 NAME Василиса Федорова
+2 GIVN Василиса Федорова
+2 ROMN Vasilisa Fedorova
+3 TYPE Cyrillic transliteration
+3 GIVN Vasilisa Fedorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5532@
+0 @F5532@ FAM
+1 HUSB @I5435@
+1 WIFE @I5436@
+1 MARR Y
+2 SOUR @S2037804402407@
+3 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+0 @I5437@ INDI
+1 NAME Осип Матвеев
+2 GIVN Осип Матвеев
+2 ROMN Osip Matveyev
+3 TYPE Cyrillic transliteration
+3 GIVN Osip Matveyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMC @F5533@
+0 @F5533@ FAM
+1 HUSB @I5435@
+1 CHIL @I5437@
+2 SOUR @S2037804402407@
+3 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516–516 об., сказка старосты Ивана Григорьева
 0 TRLR
