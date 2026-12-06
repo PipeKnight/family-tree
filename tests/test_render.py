@@ -24,6 +24,26 @@ class RendererTests(unittest.TestCase):
     def build(self, source=None, public=True):
         return renderer.build_data(renderer.parse(source or self.example), public)
 
+    def test_reviewed_lukyanovo_histories_are_scoped_to_four_public_cards(self):
+        raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        def snapshot(ged, public=True):
+            return renderer.build_data(renderer.parse(ged), public, bookmarks=bookmarks)
+
+        people = snapshot(raw)["people"]
+        expected = {"p181": "отчимом", "p331": "Дата их венчания пока не найдена",
+                    "p339": "падчерицами", "p343": "уже после смерти Евдокии"}
+        self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected))
+        for key, wording in expected.items():
+            history = people[key]["familyHistory"]
+            self.assertIn(wording, " ".join(history["paragraphs"]))
+            self.assertTrue(history["source"].endswith("#горшковы-и-барышниковы"))
+
+        private_render = snapshot(raw, public=False)["people"]
+        self.assertEqual(private_render["p181"]["familyHistory"], people["p181"]["familyHistory"])
+        restricted = raw.replace("0 @I411@ INDI\n", "0 @I411@ INDI\n1 RESN PRIVACY\n")
+        self.assertNotIn("familyHistory", snapshot(restricted, public=False)["people"]["p331"])
+
     def test_opt_in_associations_are_bidirectional_not_kinship(self):
         for kind, text in renderer.ASSOCIATION_KINDS.items():
             link = lambda person: f"1 ASSO @{person}@\n2 RELA {text}\n2 _HYPOTHESIS {kind}\n"

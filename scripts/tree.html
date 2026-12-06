@@ -90,6 +90,10 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 #detail-content h3{margin:.5rem 0 .25rem;font-size:1.04rem;overflow-wrap:anywhere}
 #detail-content p{font-size:.84rem;margin:.28rem 0;overflow-wrap:anywhere}
 #show-profile{font-size:.85rem;margin:.5rem 0 0;width:100%}
+.family-history{margin:.8rem 0;padding:.65rem .75rem;border:1px solid var(--line);border-radius:.5rem;font-size:.86rem;line-height:1.45}
+.family-history h4{font-size:.9rem;margin:0 0 .35rem}
+.family-history p{margin:.35rem 0}
+.family-history a{font-size:.8rem}
 .kin-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.15rem;align-items:start}
 .kin-group{min-width:0}.kin-group h4{font-size:.85rem;line-height:1.4;margin:0 0 .35rem;font-weight:720}
 .kin-group ul{margin:0;padding:0;list-style:none;display:grid;gap:.22rem}
@@ -494,6 +498,16 @@ function kinList(id){
   }
   return host;
 }
+function appendFamilyHistory(host,p){
+  if(p.masked||!p.familyHistory?.paragraphs?.length)return;
+  const section=create("section",undefined,"family-history");
+  section.append(create("h4","История семьи"));
+  for(const paragraph of p.familyHistory.paragraphs)section.append(create("p",paragraph));
+  const source=create("a","Выписки из метрик ГАКО");
+  source.setAttribute("href",p.familyHistory.source);
+  section.append(source);
+  host.append(section);
+}
 function fullProfile(id) {
   const p = people[id], card = create("article",undefined,"full-profile");
   const section=create("div",undefined,"person");
@@ -505,6 +519,7 @@ function fullProfile(id) {
   appendEvidenceHint(section,p,"p");
   appendNameVariants(section,p);
   eventRows(section,p);
+  appendFamilyHistory(section,p);
   const onTree=create("a","Показать на древе","profile-tree-link");
   onTree.setAttribute("href",viewURL("tree",id));
   if(!site)onTree.addEventListener("click",ev=>{
@@ -1060,6 +1075,7 @@ function boardSelection() {
     appendNameVariants(content,p);
   }
   if(!diagram.regions[diagram.position.get(selected).region].isMain)content.append(create("p","Связь с основным древом не установлена.","muted"));
+  appendFamilyHistory(content,p);
   content.append(kinList(selected));
   detailContent.replaceChildren(content);detail.scrollTop=0;
 }

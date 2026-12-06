@@ -7,6 +7,29 @@ from pathlib import Path
 
 @unittest.skipUnless(shutil.which("node"), "Node required for card UI tests")
 class CardEventTests(unittest.TestCase):
+    def test_family_history_is_shared_by_both_cards_and_not_shown_for_masked_people(self):
+        template = (Path(__file__).resolve().parents[1] / "scripts/tree.html").read_text(encoding="utf-8")
+        self.assertIn("appendFamilyHistory(section,p);", template)
+        self.assertIn("appendFamilyHistory(content,p);", template)
+        funcs = template[template.index("function appendFamilyHistory"):template.index("function fullProfile")]
+        js = r"""
+const assert=require("node:assert/strict");
+const create=(tag,text,klass)=>({tag,text,klass,children:[],
+  append(...nodes){this.children.push(...nodes)},setAttribute(key,value){this[key]=value}});
+FUNCTIONS
+const host=create("div"), history={paragraphs:["Первый брак","Второй брак"],source:"https://example.com/record"};
+appendFamilyHistory(host,{masked:true,familyHistory:history});
+appendFamilyHistory(host,{});
+assert.equal(host.children.length,0);
+appendFamilyHistory(host,{familyHistory:history});
+const [section]=host.children;
+assert.equal(section.klass,"family-history");
+assert.deepEqual(section.children.map(node=>node.text),[
+  "История семьи","Первый брак","Второй брак","Выписки из метрик ГАКО"]);
+assert.equal(section.children[3].href,history.source);
+"""
+        subprocess.run(["node", "-"], input=js.replace("FUNCTIONS", funcs), text=True, check=True)
+
     def test_death_and_burial_do_not_substitute_for_each_other(self):
         template = (Path(__file__).resolve().parents[1] / "scripts/tree.html").read_text(encoding="utf-8")
         # Use the same event rendering shared by the tree detail and list profile.
