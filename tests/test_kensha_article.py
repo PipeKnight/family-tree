@@ -61,6 +61,7 @@ class KenshaArticleTests(unittest.TestCase):
                 "1911-ethnography.png": research / "penza-kensha-data",
                 "population.png": research / "penza-kensha-data",
                 "revision-households.png": research / "penza-kensha-data",
+                "kensha-1897-1900.png": research / "penza-surnames",
                 "kensha-1917.png": research / "penza-surnames",
                 "chernozerye-1917.png": research / "penza-surnames",
                 map_name: ROOT / "media" / "maps",
@@ -96,5 +97,5 @@ class KenshaArticleTests(unittest.TestCase):
                           links)
             self.assertIn("https://github.com/PipeKnight/family-tree/blob/main/research/penza-kensha-data/population.txt",
                           links)
-            for filename in ("1917-counts.txt", "chernozerye-1917-index.txt"):
+            for filename in ("1917-counts.txt", "chernozerye-1917-index.txt", "kensha-1897-1900.tsv"):
                 self.assertIn(f"{project_url}blob/main/research/penza-surnames/{filename}", links)

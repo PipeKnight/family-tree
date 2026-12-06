@@ -13,6 +13,7 @@ CHARTS = ("population.png", "1911-ethnography.png", "1917-surnames.png", "revisi
 HISTORICAL_MAP = ROOT / "media" / "maps" / "bazarnaya-kensha-mikhailovskie-vyselki.png"
 REVIEWED_IMAGES = (
     *(RESEARCH / "penza-kensha-data" / name for name in CHARTS),
+    RESEARCH / "penza-surnames" / "kensha-1897-1900.png",
     RESEARCH / "penza-surnames" / "kensha-1917.png",
     RESEARCH / "penza-surnames" / "chernozerye-1917.png",
     HISTORICAL_MAP,

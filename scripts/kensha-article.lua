@@ -7,6 +7,7 @@ local charts = {
   ['penza-kensha-data/1911-ethnography.png'] = '1911-ethnography.png',
   ['penza-kensha-data/1917-surnames.png'] = '1917-surnames.png',
   ['penza-kensha-data/revision-households.png'] = 'revision-households.png',
+  ['penza-surnames/kensha-1897-1900.png'] = 'kensha-1897-1900.png',
   ['penza-surnames/kensha-1917.png'] = 'kensha-1917.png',
   ['penza-surnames/chernozerye-1917.png'] = 'chernozerye-1917.png',
 }
