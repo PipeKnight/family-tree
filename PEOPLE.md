@@ -82,6 +82,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Анна Павловна Масленникова | Anna Pavlovna Maslennikova | Масленникова Анна Павловна |
 | Анна Петрова | Anna Petrova |  |
 | Анна Степановна | Anna Stepanovna |  |
+| Анна Фаддеевна Лупашина | Anna Faddeevna Lupashina | Лупашина Анна Фаддеевна |
 | Анна Филиппова | Anna Filippova |  |
 | Антон Иванович Лупашин | Anton Ivanovich Lupashin | Лупашин Антон Иванович |
 | Антонина Ефимовна | Antonina Efimovna |  |
@@ -113,6 +114,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Варвара Степанова Барышникова | Varvara Stepanova Baryshnikova | Барышникова Варвара Степанова |
 | Варвара Федотова Масленикова | Varvara Fedotova Maslenikova | Масленикова Варвара Федотова |
 | Василей Павлов Сапожников | Vasiley Pavlov Sapozhnikov | Сапожников Василей Павлов |
+| Василий Алексеевич Лупашин | Vasily Alexeyevich Lupashin | Лупашин Василий Алексеевич |
 | Василий Григорьев | Vasiliy Grigoryev |  |
 | Василий Дмитриев | Vasiliy Dmitriyev |  |
 | Василий Ефимов | Vasiliy Efimov |  |
@@ -137,6 +139,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Владимир Дмитриев | Vladimir Dmitriev |  |
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
 | Владимир Николаев | Vladimir Nikolayev |  |
+| Гаврил Сергеевич Лупашин | Gavril Sergeyevich Lupashin | Лупашин Гаврил Сергеевич |
 | Гаврил Титов | Gavril Titov |  |
 | Гаврила Карнилов | Gavrila Karnilov |  |
 | Гаврила Родионов | Gavrila Rodionov |  |
@@ -149,6 +152,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Григорий Авдокимов | Grigoriy Avdokimov |  |
 | Григорий Ефимов Маслеников | Grigory Efimov Maslenikov | Маслеников Григорий Ефимов |
 | Григорий Матвеев Маслеников | Grigory Matveev Maslenikov | Маслеников Григорий Матвеев |
+| Григорий Петрович Лупашин | Grigory Petrovich Lupashin | Лупашин Григорий Петрович |
 | Григорий Степанов | Grigoriy Stepanov |  |
 | Григорий Степанов | Grigory Stepanov |  |
 | Григорий Степанов Горшков | Grigoriy Stepanov Gorshkov | Горшков Григорий Степанов |
@@ -373,6 +377,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Михаил Иванович Лупашин | Mikhail Ivanovich Lupashin | Лупашин Михаил Иванович |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Михаил Михайлов Шпанов | Mihail Mihaylov Shpanov | Шпанов Михаил Михайлов |
+| Михаил Осипович Лупашин | Mikhail Osipovich Lupashin | Лупашин Михаил Осипович |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаил Шпанов | Mihail Shpanov |  |
 | Михаило Сидоров Сапожников | Mikhailo Sidorov Sapozhnikov | Сапожников Михаило Сидоров |
@@ -525,6 +530,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Фёдор Иванович Меринов | Fyodor Ivanovich Merinov | Меринов Фёдор Иванович |
 | Фёдор Константинович Ломанов | Fyodor Konstantinovich Lomanov | Ломанов Фёдор Константинович |
 | Фёдор Немыкин | Fyodor Nemykin |  |
+| Фёдор Петрович Лупашин | Fyodor Petrovich Lupashin | Лупашин Фёдор Петрович |
 | Фёдор Родионов | Fyodor Rodionov |  |
 | Фёдор Сергеев | Fyodor Sergeev |  |
 | Фёдор Сергеевич Лупашин | Fyodor Sergeevich Lupashin | Лупашин Фёдор Сергеевич |
