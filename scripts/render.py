@@ -103,7 +103,6 @@ REVIEWED_OLDER_XREFS = {"@I40@", "@I41@", "@I26@", "@I95@", "@I97@", "@I98@", "@
 # Only these interpretation phrases are individually approved for publication.
 # Keep general date, address and free-text restrictions in force.
 APPROVED_HEADSTONE_READINGS = {
-    ("@H11@", "BIRT"): "INT 7 APR 1908 (метрика; надгробие: 1913)",
     ("@I166@", "BIRT"): "INT 1873 (возможно 1879)",
     ("@I105@", "BIRT"): "INT 1929 (возможно 1923)",
     ("@I105@", "DEAT"): "INT 1991 (чтение надгробия)",
