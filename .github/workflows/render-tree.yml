@@ -67,10 +67,8 @@ jobs:
           install -D -m 0644 dist/tree/index.html "$site_dir/tree/index.html"
           install -D -m 0644 dist/list/index.html "$site_dir/list/index.html"
           install -D -m 0644 dist/relationship/index.html "$site_dir/relationship/index.html"
-          install -D -m 0644 dist/kensha/index.html "$site_dir/kensha/index.html"
-          for chart in population 1911-ethnography 1917-surnames revision-households; do
-            install -D -m 0644 "dist/kensha/assets/$chart.png" "$site_dir/kensha/assets/$chart.png"
-          done
+          # Use the same reviewed article asset allowlist as the tested build.
+          python3 scripts/render_kensha_article.py "$site_dir"
           printf 'path=%s\n' "$site_dir" >> "$GITHUB_OUTPUT"
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
