@@ -518,6 +518,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Минодора Фёдорова Сапожникова | Minodora Fyodorova Sapozhnikova | Сапожникова Минодора Фёдорова |
 | Мирон Ефимов Маслеников | Miron Efimov Maslenikov | Маслеников Мирон Ефимов |
 | Михаил Васильевич Фальков | Mikhail Vasilyevich Falkov | Фальков Михаил Васильевич |
+| Михаил Егоров Храбсков | Mikhail Yegorov Khrabskov | Храбсков Михаил Егоров |
+| Михаил Егорович Храбсков | Mikhail Yegorovich Khrabskov | Храбсков Михаил Егорович |
 | Михаил Ефимович | Mikhail Efimovich |  |
 | Михаил Иванович Лупашин | Mikhail Ivanovich Lupashin | Лупашин Михаил Иванович |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
@@ -546,6 +548,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Нефед Фролов | Nefed Frolov |  |
 | Никанор Семёнов | Nikanor Semyonov |  |
 | Никанор Фёдоров | Nikanor Fyodorov |  |
+| Никита Иванов Храбсков | Nikita Ivanov Khrabskov | Храбсков Никита Иванов |
+| Никита Иванович Храбсков | Nikita Ivanovich Khrabskov | Храбсков Никита Иванович |
 | Никита Родионов | Nikita Rodionov |  |
 | Никифор Дмитриев | Nikifor Dmitriev |  |
 | Никифор Степанов | Nikifor Stepanov |  |
@@ -631,6 +635,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Самсон | Samson |  |
 | Самсон Васильев Сапожников | Samson Vasilyev Sapozhnikov | Сапожников Самсон Васильев |
 | Самсон Иванов | Samson Ivanov |  |
+| Самсон Леонтьев Храбсков | Samson Leontyev Khrabskov | Храбсков Самсон Леонтьев |
+| Самсон Леонтьевич Храбсков | Samson Leontyevich Khrabskov | Храбсков Самсон Леонтьевич |
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
 | Светлана Отставнова | Svetlana Otstavnova |  |
 | Семён Александров | Semyon Aleksandrov |  |
