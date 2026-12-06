@@ -100,6 +100,17 @@ XREF = re.compile(r"@[^@\s]+@")
 GRANDPARENT_XREFS = {"@I44@", "@I45@", "@I46@", "@I47@"}
 # Individually reviewed historical or deceased relatives in collateral branches.
 REVIEWED_OLDER_XREFS = {"@I40@", "@I41@", "@I26@", "@I95@", "@I97@", "@I98@", "@H11@", "@I105@", "@I106@", "@I108@", "@I166@"}
+# Reviewed by graph generation, using the existing grandparent-generation anchor.
+VLADIMIR_OLDER_XREFS = {
+    "@I38@", "@I39@", "@I5704@", "@I5705@", "@I5708@", "@I5710@",
+    "@I5711@", "@I5712@", "@I5714@", "@I5715@", "@I5716@", "@I5717@",
+    "@I5718@", "@I5719@", "@I5721@", "@I5723@", "@I5724@", "@I5725@",
+    "@I5726@", "@I5727@", "@I5728@", "@I5729@", "@I5730@", "@I5731@",
+    "@I5732@", "@I5733@", "@I5734@", "@I5735@", "@I5736@", "@I5737@",
+    "@I5738@", "@I5739@", "@I5740@", "@I5741@", "@I5742@", "@I5743@",
+    "@I5745@", "@I5746@",
+}
+VLADIMIR_MASKED_XREFS = {"@I5701@", "@I5702@", "@I5703@", "@I5706@", "@I5707@", "@I5709@", "@I5713@", "@I5720@", "@I5722@", "@I5744@"}
 # Only these interpretation phrases are individually approved for publication.
 # Keep general date, address and free-text restrictions in force.
 APPROVED_HEADSTONE_READINGS = {
@@ -309,7 +320,7 @@ def public_mode(node, key):
     if node.all("RESN"):
         raise ValueError(f"{key}: restricted individual cannot be rendered publicly")
     modes = node.all("_PUBLIC_MODE")
-    if node.xref in REQUIRED_MASKED_XREFS and (len(modes) != 1 or modes[0].value != "MASKED"):
+    if node.xref in REQUIRED_MASKED_XREFS | VLADIMIR_MASKED_XREFS and (len(modes) != 1 or modes[0].value != "MASKED"):
         raise ValueError(f"{key}: this family member must stay masked")
     if not modes:
         return "DATED"
@@ -362,7 +373,7 @@ def public_mode(node, key):
             raise ValueError(f"{key}: duplicate burial event")
 
     if mode == "GRANDPARENT":
-        if node.xref not in GRANDPARENT_XREFS | REVIEWED_OLDER_XREFS and node.xref not in APPROVED_ADDITIONAL_BIRTHS:
+        if node.xref not in GRANDPARENT_XREFS | REVIEWED_OLDER_XREFS | VLADIMIR_OLDER_XREFS and node.xref not in APPROVED_ADDITIONAL_BIRTHS:
             raise ValueError(f"{key}: GRANDPARENT mode is not approved for this record")
         allowed |= {"BIRT", "DEAT"}
         if any(len(node.all(tag)) > 1 for tag in ("BIRT", "DEAT", "SEX", "_STATUS")):
