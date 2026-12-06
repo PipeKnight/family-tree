@@ -810,6 +810,7 @@
 1 SOUR @S265@
 1 SOUR @S266@
 0 @I38@ INDI
+1 DEAT Y
 1 NAME Сергей Андреевич /Иванов/
 2 GIVN Сергей Андреевич
 2 SURN Иванов
@@ -818,13 +819,16 @@
 3 GIVN Sergei Andreevich
 3 SURN Ivanov
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
-1 SEX M
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS UNVERIFIED
+1 SEX M
 1 FAMS @F18@
 1 FAMS @F5701@
 1 SOUR @S5698@
 0 @I39@ INDI
+1 DEAT
+2 DATE 2003
+2 PLAC Новосибирск, Россия
 1 NAME Александра Антоновна /Лупашина/
 2 GIVN Александра Антоновна
 2 SURN Лупашина
@@ -832,22 +836,17 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Aleksandra Antonovna
 3 SURN Lupashina
-1 _PUBLIC Y
-1 SEX F
-1 FAMC @F11@
-1 FAMS @F18@
-1 _STATUS CONFIRMED
-1 FAMS @F24@
 1 BIRT
 2 DATE 12 APR 1910
 2 PLAC село Базарная Кеньша (Всесвятское), Базарно-Кеньшинская волость, Городищенский уезд, Пензенская губерния
-2 SOUR @S44@
-3 NOTE Базарная Кеньша и дата по прямому свидетельству семьи; стиль даты не установлен.
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 _STATUS CONFIRMED
+1 SEX F
+1 FAMC @F11@
+1 FAMS @F18@
+1 FAMS @F24@
 1 SOUR @S5698@
-1 NOTE В древе Владимира при рождении указано только «Пенза», без точного места и даты; это не подтверждает ни город, ни село. Карточка ссылается на автоматический импорт из другого семейного древа.
-2 SOUR @S5698@
-1 NOTE 2003 — год смерти по семейным сведениям; совпадает с пользовательским древом, независимый документ пока не найден.
-2 SOUR @S5698@
 0 @I40@ INDI
 1 NAME Людмила Фёдоровна /Масленникова/
 2 GIVN Людмила Фёдоровна
@@ -13674,18 +13673,33 @@
 1 _STATUS HYPOTHESIS
 1 FAMC @F5707@
 0 @I5704@ INDI
-1 NAME Ф***р А***ч /К***в/
+1 NAME Фёдор Александрович /Келдушев/
+2 GIVN Фёдор Александрович
+2 SURN Келдушев
+1 BIRT
+2 DATE 21 JUN 1920
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5709@
+1 SOUR @S5698@
 0 @I5705@ INDI
-1 NAME Т***а /П***я/
+1 NAME Татьяна /Покровская/
+2 GIVN Татьяна
+2 SURN Покровская
+1 NAME Татьяна /Келдушева/
+2 TYPE maiden
+2 GIVN Татьяна
+2 SURN Келдушева
+1 BIRT
+2 DATE 28 MAY 1936
+2 PLAC Томск
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5708@
 1 FAMC @F5709@
+1 SOUR @S5698@
 0 @I5706@ INDI
 1 NAME С***й /Л***н/
 1 _PUBLIC Y
@@ -13700,13 +13714,18 @@
 1 _STATUS HYPOTHESIS
 1 FAMC @F5706@
 0 @I5708@ INDI
-1 NAME В***р /О***й/
+1 NAME Владимир /Обозный/
+2 GIVN Владимир
+2 SURN Обозный
+1 BIRT
+2 DATE 1938
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5702@
 1 FAMS @F5703@
 1 FAMC @F5705@
+1 SOUR @S5698@
 0 @I5709@ INDI
 1 NAME И***а /П***я/
 1 _PUBLIC Y
@@ -13715,25 +13734,42 @@
 1 FAMS @F5706@
 1 FAMC @F5708@
 0 @I5710@ INDI
-1 NAME С***й И***ч /П***й/
+1 NAME Сергей Иванович /Покровский/
+2 GIVN Сергей Иванович
+2 SURN Покровский
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5710@
 1 FAMC @F5711@
+1 SOUR @S5698@
 0 @I5711@ INDI
-1 NAME Д***й /П***й/
+1 NAME Дмитрий /Покровский/
+2 GIVN Дмитрий
+2 SURN Покровский
+1 BIRT
+2 DATE 30 APR 1936
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5708@
 1 FAMC @F5710@
+1 SOUR @S5698@
 0 @I5712@ INDI
-1 NAME А***а Г***а /П***я/
+1 NAME Анна Григорьевна /Покровская/
+2 GIVN Анна Григорьевна
+2 SURN Покровская
+1 NAME Анна Григорьевна /Ритт/
+2 TYPE maiden
+2 GIVN Анна Григорьевна
+2 SURN Ритт
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5710@
+1 SOUR @S5698@
 0 @I5713@ INDI
 1 NAME А***й В***ч /С***в/
 1 _PUBLIC Y
@@ -13744,42 +13780,73 @@
 1 NAME Вениамин Александрович /Сидоров/
 2 GIVN Вениамин Александрович
 2 SURN Сидоров
+1 BIRT
+2 DATE 19 OCT 1930
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
-1 SOUR @S5698@
 1 FAMS @F5704@
+1 SOUR @S5698@
 0 @I5715@ INDI
-1 NAME И***а К***а /З***а/
+1 NAME Ирина Кирилловна /Замараева/
+2 GIVN Ирина Кирилловна
+2 SURN Замараева
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5709@
+1 SOUR @S5698@
 0 @I5716@ INDI
-1 NAME Н***я /К***в/
+1 NAME Наталья /Кнутарев/
+2 GIVN Наталья
+2 SURN Кнутарев
+1 NAME Наталья /Александрова/
+2 TYPE maiden
+2 GIVN Наталья
+2 SURN Александрова
+1 BIRT
+2 DATE 1930
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5717@
+1 SOUR @S5698@
 0 @I5717@ INDI
-1 NAME Е***й /Г***р/
+1 NAME Енакентий /Геблер/
+2 GIVN Енакентий
+2 SURN Геблер
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5719@
+1 SOUR @S5698@
 0 @I5718@ INDI
-1 NAME В***й /Г***в/
+1 NAME Василий /Гриднев/
+2 GIVN Василий
+2 SURN Гриднев
+1 BIRT
+2 PLAC Алтай
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5721@
+1 SOUR @S5698@
 0 @I5719@ INDI
-1 NAME В***р /Г***в/
+1 NAME Владимир /Гриднев/
+2 GIVN Владимир
+2 SURN Гриднев
+1 BIRT
+2 DATE 1919
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5720@
 1 FAMC @F5721@
+1 SOUR @S5698@
 0 @I5720@ INDI
 1 NAME В***р /Г***в/
 1 _PUBLIC Y
@@ -13787,12 +13854,21 @@
 1 _STATUS HYPOTHESIS
 1 FAMC @F5722@
 0 @I5721@ INDI
-1 NAME И***ь /Г***в/
+1 NAME Игорь /Гриднев/
+2 GIVN Игорь
+2 SURN Гриднев
+1 BIRT
+2 DATE 7 NOV 1919
+2 PLAC Томск
+1 DEAT
+2 DATE 1975
+2 PLAC Кемерово
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5720@
 1 FAMS @F5722@
+1 SOUR @S5698@
 0 @I5722@ INDI
 1 NAME Имя неизвестно
 1 _PUBLIC Y
@@ -13800,140 +13876,282 @@
 1 _STATUS HYPOTHESIS
 1 FAMC @F5722@
 0 @I5723@ INDI
-1 NAME А***й /К***в/
+1 NAME Аркадий /Кнутарев/
+2 GIVN Аркадий
+2 SURN Кнутарев
+1 BIRT
+2 DATE 1927
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5716@
 1 FAMS @F5717@
+1 SOUR @S5698@
 0 @I5724@ INDI
-1 NAME С***й /К***в/
+1 NAME Сергей /Кнутарев/
+2 GIVN Сергей
+2 SURN Кнутарев
+1 BIRT
+2 DATE 26 JUN 1897
+1 DEAT
+2 DATE 22 NOV 1985
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5716@
+1 SOUR @S5698@
 0 @I5725@ INDI
-1 NAME Г***а /Ш***а/
+1 NAME Галина /Шахнозарова/
+2 GIVN Галина
+2 SURN Шахнозарова
+1 NAME Галина /Кнутарева/
+2 TYPE maiden
+2 GIVN Галина
+2 SURN Кнутарева
+1 BIRT
+2 DATE 1921
+2 PLAC Киев, Украина
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5716@
 1 FAMS @F5718@
+1 SOUR @S5698@
 0 @I5726@ INDI
-1 NAME А***а /П***я/
+1 NAME Анна /Покровская/
+2 GIVN Анна
+2 SURN Покровская
+1 BIRT
+2 DATE 1903
+1 DEAT
+2 DATE 1909
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5711@
+1 SOUR @S5698@
 0 @I5727@ INDI
-1 NAME В***а /П***я/
+1 NAME Валентина /Покровская/
+2 GIVN Валентина
+2 SURN Покровская
+1 BIRT
+2 DATE 1891
+1 DEAT
+2 DATE 1970
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5711@
+1 SOUR @S5698@
 0 @I5728@ INDI
-1 NAME Е***а /К***а/
+1 NAME Елизавета /Кнутарева/
+2 GIVN Елизавета
+2 SURN Кнутарева
+1 NAME Елизавета /Покровская/
+2 TYPE maiden
+2 GIVN Елизавета
+2 SURN Покровская
+1 BIRT
+2 DATE 14 SEP 1900
+1 DEAT
+2 DATE 10 OCT 1954
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5711@
 1 FAMS @F5716@
+1 SOUR @S5698@
 0 @I5729@ INDI
-1 NAME Н***а /П***я/
+1 NAME Надежда /Покровская/
+2 GIVN Надежда
+2 SURN Покровская
+1 BIRT
+2 DATE 9 MAY 1893
+1 DEAT
+2 DATE 28 OCT 1981
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5711@
+1 SOUR @S5698@
 0 @I5730@ INDI
-1 NAME Т***а /Г***а/
+1 NAME Татьяна /Гриднева/
+2 GIVN Татьяна
+2 SURN Гриднева
+1 NAME Татьяна /Покровская/
+2 TYPE maiden
+2 GIVN Татьяна
+2 SURN Покровская
+1 BIRT
+2 DATE JAN 1898
+1 DEAT
+2 DATE 1970
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5711@
 1 FAMS @F5719@
 1 FAMS @F5720@
+1 SOUR @S5698@
 0 @I5731@ INDI
-1 NAME А***й /П***й/
+1 NAME Андрей /Покровский/
+2 GIVN Андрей
+2 SURN Покровский
+1 BIRT
+2 DATE 1894
+1 DEAT
+2 DATE 1938
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5711@
 1 FAMS @F5715@
+1 SOUR @S5698@
 0 @I5732@ INDI
-1 NAME В***й /П***й/
+1 NAME Виталий /Покровский/
+2 GIVN Виталий
+2 SURN Покровский
+1 BIRT
+2 DATE 1925
+1 DEAT
+2 DATE 1943
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5710@
+1 SOUR @S5698@
 0 @I5733@ INDI
-1 NAME И***н /П***й/
+1 NAME Иван /Покровский/
+2 GIVN Иван
+2 SURN Покровский
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5711@
 1 FAMC @F5712@
+1 SOUR @S5698@
 0 @I5734@ INDI
-1 NAME И***н /П***й/
+1 NAME Иван /Покровский/
+2 GIVN Иван
+2 SURN Покровский
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5712@
 1 FAMC @F5713@
+1 SOUR @S5698@
 0 @I5735@ INDI
-1 NAME И***й /П***й/
+1 NAME Иннокентий /Покровский/
+2 GIVN Иннокентий
+2 SURN Покровский
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5712@
 1 FAMS @F5714@
+1 SOUR @S5698@
 0 @I5736@ INDI
-1 NAME С***й /П***й/
+1 NAME Сергей /Покровский/
+2 GIVN Сергей
+2 SURN Покровский
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5712@
+1 SOUR @S5698@
 0 @I5737@ INDI
-1 NAME С***й /П***й/
+1 NAME Сергей /Покровский/
+2 GIVN Сергей
+2 SURN Покровский
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5713@
+1 SOUR @S5698@
 0 @I5738@ INDI
-1 NAME Ю***й /П***й/
+1 NAME Юрий /Покровский/
+2 GIVN Юрий
+2 SURN Покровский
+1 BIRT
+2 DATE 1921
+1 DEAT
+2 DATE 26 MAR 1945
+2 PLAC Левице, Чехословакия
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMC @F5715@
+1 SOUR @S5698@
 0 @I5739@ INDI
-1 NAME В***а /С***х/
+1 NAME Вера /Савиных/
+2 GIVN Вера
+2 SURN Савиных
+1 BIRT
+2 DATE 6 MAR 1922
+2 PLAC Томск
+1 DEAT Y
+2 PLAC Кемерово
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5722@
+1 SOUR @S5698@
 0 @I5740@ INDI
-1 NAME В***а П***а /П***я/
+1 NAME Валентина Петровна /Покровкая/
+2 GIVN Валентина Петровна
+2 SURN Покровкая
+1 NAME Валентина Петровна /Черепанова/
+2 TYPE maiden
+2 GIVN Валентина Петровна
+2 SURN Черепанова
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5711@
+1 SOUR @S5698@
 0 @I5741@ INDI
-1 NAME А***с А***ч /Ш***в/
+1 NAME Армаис Арутюнович /Шахназаров/
+2 GIVN Армаис Арутюнович
+2 SURN Шахназаров
+1 BIRT
+2 DATE 1920
+1 DEAT
+2 DATE 1999
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5718@
+1 SOUR @S5698@
 0 @I5742@ INDI
-1 NAME А***н
+1 NAME Антон
+2 GIVN Антон
+1 BIRT
+2 PLAC Украина
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5705@
+1 SOUR @S5698@
 0 @I5743@ INDI
-1 NAME М***я Г***а
+1 NAME Мария Григорьевна
+2 GIVN Мария Григорьевна
+1 BIRT
+2 PLAC СССР
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5705@
+1 SOUR @S5698@
 0 @I5744@ INDI
 1 NAME В***р
 1 _PUBLIC Y
@@ -13941,17 +14159,24 @@
 1 _STATUS HYPOTHESIS
 1 FAMC @F5718@
 0 @I5745@ INDI
-1 NAME З***а /П***я/
+1 NAME Зинаида /Покровская/
+2 GIVN Зинаида
+2 SURN Покровская
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5715@
+1 SOUR @S5698@
 0 @I5746@ INDI
-1 NAME Имя неизвестно
+1 NAME Неизвестно /Покровская/
+2 SURN Покровская
+1 DEAT Y
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE GRANDPARENT
 1 _STATUS HYPOTHESIS
 1 FAMS @F5714@
+1 SOUR @S5698@
 0 @F5701@ FAM
 1 _STATUS HYPOTHESIS
 1 _OTHER_PARENT UNKNOWN

@@ -24,6 +24,39 @@ class RendererTests(unittest.TestCase):
     def build(self, source=None, public=True):
         return renderer.build_data(renderer.parse(source or self.example), public)
 
+    def test_vladimir_branch_publication_follows_generation(self):
+        raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        tree = renderer.build_data(renderer.parse(raw), public=True, bookmarks=bookmarks)
+        people, families = tree["people"], tree["families"]
+        public_ids = bookmarks["people"]
+        # Irina is the pre-existing grandparent-level anchor for this branch.
+        levels = {public_ids["@H09@"]: 2}
+        queue = list(levels)
+        for key in queue:
+            def add(other, level):
+                if other in levels:
+                    self.assertEqual(levels[other], level)
+                else:
+                    levels[other] = level
+                    queue.append(other)
+            for family_id in people[key]["asParent"]:
+                family = families[family_id]
+                for partner in family["partners"]:
+                    add(partner, levels[key])
+                for child in family["children"]:
+                    add(child, levels[key] - 1)
+            for family_id in people[key]["asChild"]:
+                for parent in families[family_id]["partners"]:
+                    add(parent, levels[key] + 1)
+        imported = [public_ids[f"@I{n}@"] for n in range(5701, 5747)]
+        self.assertEqual(len(imported), 46)
+        for key in imported:
+            self.assertEqual(people[key]["masked"], levels[key] <= 1, key)
+            if levels[key] <= 1:
+                self.assertFalse(people[key]["birth"]["date"], key)
+                self.assertFalse(people[key]["birth"]["place"], key)
+
     def test_reviewed_lukyanovo_histories_are_scoped_to_six_public_cards(self):
         raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
