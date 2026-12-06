@@ -765,6 +765,13 @@ for (const cw of [390,1280]){
   const relatives=id=>data.people[id].asChild.flatMap(f=>data.families[f].partners);
   const [mum,dad]=relatives(home), grandparents=relatives(dad);
   const grandmother=grandparents.find(id=>data.people[id].sex==="F");
+  // The full-board interaction checks deliberately opt into all detached records.
+  const toggle=get("show-all-groups");
+  assert(!toggle.checked);
+  const initiallyVisible=get("people").children.length;
+  assert(initiallyVisible>0&&initiallyVisible<Object.keys(data.people).length);
+  assert.equal(get("graph-count").textContent,"На схеме: "+initiallyVisible+" из "+Object.keys(data.people).length);
+  toggle.checked=true;toggle.emit("change");
   const cards=get("people").children, edges=get("wires").children;
   const coords=()=>cards.map(n=>[n.dataset.person,n.style.left,n.style.top]);
   const snapshot=coords(), byPerson=id=>cards.find(n=>n.dataset.person===id);

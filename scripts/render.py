@@ -520,6 +520,17 @@ def build_data(roots, public=False, bookmarks=None):
             "asChild": [],
             "asParent": [],
         }
+        if mode != "MASKED":
+            # Use explicit native GEDCOM surnames (including recorded aliases);
+            # never guess a surname from the last word of a display label.
+            surnames = []
+            for record in node.all("NAME"):
+                slash_parts = record.value.split("/")
+                surname = (record.get("SURN") or (slash_parts[1] if len(slash_parts) >= 3 else "")).strip()
+                if surname and surname not in surnames:
+                    surnames.append(surname)
+            if surnames:
+                tree["people"][key]["surnames"] = surnames
         history = REVIEWED_FAMILY_HISTORIES.get(ref)
         if history and mode != "MASKED" and not node.all("RESN") and names and names[0] == history[0]:
             tree["people"][key]["familyHistory"] = {
