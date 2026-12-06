@@ -19,9 +19,9 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Аксинья Семёнова | Aksinya Semyonova |  |
 | Акулина | Akulina |  |
 | Акулина Васильева | Akulina Vasilyeva |  |
-| Александр | Aleksandr |  |
 | Александр Дмитриев | Aleksandr Dmitriev |  |
 | Александр Ефимов | Aleksandr Efimov |  |
+| Александр Карнилов | Aleksandr Karnilov |  |
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
 | Александр Михайлов Шпанов | Aleksandr Mihaylov Shpanov | Шпанов Александр Михайлов |
 | Александр Николаев | Aleksandr Nikolayev |  |
@@ -119,7 +119,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
 | Владимир Николаев | Vladimir Nikolayev |  |
 | Гаврил Титов | Gavril Titov |  |
-| Гаврила | Gavrila |  |
+| Гаврила Карнилов | Gavrila Karnilov |  |
 | Гаврила Сергеев | Gavrila Sergeev |  |
 | Галина Павловна Масленникова | Galina Pavlovna Maslennikova | Масленникова Галина Павловна |
 | Галина Петровна Ломанова | Galina Petrovna Lomanova | Ломанова Галина Петровна |
@@ -202,6 +202,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Иван Иванович Лупашин | Ivan Ivanovich Lupashin | Лупашин Иван Иванович |
 | Иван Ильин | Ivan Ilyin |  |
 | Иван Ильин Маслеников | Ivan Ilin Maslenikov | Маслеников Иван Ильин |
+| Иван Кондратьев | Ivan Kondratyev |  |
 | Иван Максимов Масленников | Ivan Maksimov Maslennikov | Масленников Иван Максимов |
 | Иван Николаев | Ivan Nikolayev |  |
 | Иван Никонов | Ivan Nikonov |  |
@@ -351,9 +352,9 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Ольга Никонова | Olga Nikonova |  |
 | Ольга Павловна | Olga Pavlovna |  |
 | Ольга Стефанова | Olga Stefanova |  |
-| Осип | Osip |  |
 | Осип Ефимов Маслеников | Osip Efimov Maslenikov | Маслеников Осип Ефимов |
 | Осип Ефимович Маслеников | Osip Efimovich Maslenikov | Маслеников Осип Ефимович |
+| Осип Кондратьев | Osip Kondratyev |  |
 | Осип Фёдорович Лупашин | Osip Fyodorovich Lupashin | Лупашин Осип Фёдорович |
 | Офимья Ефимова Масленикова | Ofimya Efimova Maslenikova | Масленикова Офимья Ефимова |
 | Офимья Михайлова | Ofimya Mikhaylova |  |
@@ -458,7 +459,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Фёдор Сергеевич Лупашин | Fyodor Sergeevich Lupashin | Лупашин Фёдор Сергеевич |
 | Фёдор Степанов | Fyodor Stepanov |  |
 | Хавронья Данилова | Khavronya Danilova |  |
-| Харлампий | Harlampiy |  |
+| Харлампий Карнилов | Harlampiy Karnilov |  |
 | Юрий Филиппович Отставнов | Yuri Filippovich Otstavnov | Отставнов Юрий Филиппович |
 | Яков | Yakov |  |
 | Яков Егоров | Yakov Egorov |  |

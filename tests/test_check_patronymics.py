@@ -87,7 +87,8 @@ class CheckPatronymicsTest(unittest.TestCase):
             path = Path(work) / "tree.ged"
             path.with_name("tree-ids.json").write_text(json.dumps({
                 "people": {"@a@": "p1", "@b@": "p2"}, "redirects": {}}), encoding="utf-8")
-            for label, expected in (("Иван /Борисов/", 1), ("Иван Фёдорович /Борисов/", 0)):
+            for label, expected in (("Иван /Борисов/", 1), ("Иван Фёдорович /Борисов/", 0),
+                                    ("Имя неизвестно", 0)):
                 with self.subTest(label=label):
                     path.write_text(gedcom(father, person("b", label), row), encoding="utf-8")
                     stdout = io.StringIO()
@@ -97,6 +98,7 @@ class CheckPatronymicsTest(unittest.TestCase):
                     self.assertNotIn("Борисов", raw)
                     report = json.loads(raw)
                     self.assertEqual(report["missing"], expected)
+                    self.assertEqual(report["unnamed_person"], int(label == "Имя неизвестно"))
                     self.assertEqual([x["person"] for x in report["findings"]],
                                      [checker.TREE_URL + "p2"] if expected else [])
 

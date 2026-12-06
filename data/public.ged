@@ -9941,11 +9941,12 @@
 1 NOTE Чтение имени Карнила предварительное.
 1 FAMS @F5248@
 0 @I710@ INDI
-1 NAME Александр
-2 GIVN Александр
-2 ROMN Aleksandr
+1 NAME Александр Карнилов
+2 GIVN Александр Карнилов
+2 ROMN Aleksandr Karnilov
 3 TYPE Cyrillic transliteration
-3 GIVN Aleksandr
+3 GIVN Aleksandr Karnilov
+1 _NAME_EVIDENCE HYPOTHESIS
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -9954,11 +9955,12 @@
 1 SOUR @S5235@
 1 FAMC @F5248@
 0 @I711@ INDI
-1 NAME Харлампий
-2 GIVN Харлампий
-2 ROMN Harlampiy
+1 NAME Харлампий Карнилов
+2 GIVN Харлампий Карнилов
+2 ROMN Harlampiy Karnilov
 3 TYPE Cyrillic transliteration
-3 GIVN Harlampiy
+3 GIVN Harlampiy Karnilov
+1 _NAME_EVIDENCE HYPOTHESIS
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -9977,11 +9979,12 @@
 2 SOUR @S5235@
 1 FAMC @F5248@
 0 @I712@ INDI
-1 NAME Гаврила
-2 GIVN Гаврила
-2 ROMN Gavrila
+1 NAME Гаврила Карнилов
+2 GIVN Гаврила Карнилов
+2 ROMN Gavrila Karnilov
 3 TYPE Cyrillic transliteration
-3 GIVN Gavrila
+3 GIVN Gavrila Karnilov
+1 _NAME_EVIDENCE HYPOTHESIS
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -10126,11 +10129,11 @@
 1 NOTE Имя в выписке: Пелагея. Отчество восстановлено по прямо названному отцу.
 1 FAMC @F5251@
 0 @I720@ INDI
-1 NAME Осип
-2 GIVN Осип
-2 ROMN Osip
+1 NAME Осип Кондратьев
+2 GIVN Осип Кондратьев
+2 ROMN Osip Kondratyev
 3 TYPE Cyrillic transliteration
-3 GIVN Osip
+3 GIVN Osip Kondratyev
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -10138,11 +10141,11 @@
 1 SOUR @S5237@
 1 FAMC @F5252@
 0 @I721@ INDI
-1 NAME Иван
-2 GIVN Иван
-2 ROMN Ivan
+1 NAME Иван Кондратьев
+2 GIVN Иван Кондратьев
+2 ROMN Ivan Kondratyev
 3 TYPE Cyrillic transliteration
-3 GIVN Ivan
+3 GIVN Ivan Kondratyev
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -11200,10 +11203,12 @@
 1 TITL ГАПО. Ночка, сказка Григория Даниловича Столыпина, 1811
 1 NOTE Ф. 60, оп. 4, д. 148, л. 251, первый двор дворовых людей. Чтение цифровой копии.
 1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48547&ItemType=5
+1 NOTE В ревизии сыновья названы Александр, Харлампий и Гаврила. Отчества в карточках выведены из предварительного чтения имени отца «Карнила».
 0 @S5235@ SOUR
 1 TITL ГАПО. Ночка, сказка Григория Даниловича Столыпина, 1816
 1 NOTE Ф. 60, оп. 4, д. 178, л. 43 об., первый двор дворовых людей. Чтение цифровой копии.
 1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48577&ItemType=5
+1 NOTE Повторяются Александр, Харлампий и Гаврила. Отчества в карточках выведены из предварительного чтения имени отца «Карнила».
 0 @S5236@ SOUR
 1 TITL ГАПО. Ночка, двор Ефрема Афанасьева, 1850
 1 NOTE Ф. 60, оп. 4, д. 318, л. 796 об.–797, двор № 26. Чтение цифровой копии.
@@ -11212,6 +11217,7 @@
 1 TITL ГАПО. Ночка, дворы Кондратия и Николая Ефремовых, 1858
 1 NOTE Ф. 60, оп. 4, д. 409, л. 700 об.–701, дворы № 30 и 31. Чтение цифровой копии.
 1 NOTE https://ais.arhivpnz.ru/Pages/StorageFiles/StorageFilesList.aspx?ItemId=48852&ItemType=5
+1 NOTE Осип и Иван названы сыновьями Кондратия. В карточках отчество приведено по имени отца.
 0 @S5238@ SOUR
 1 TITL ГАПО. Ночка, двор Савостьяна Фёдорова, 1850
 1 NOTE Ф. 60, оп. 4, д. 318, л. 803 об.–804, двор № 46. Чтение цифровой копии.
