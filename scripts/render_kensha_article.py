@@ -10,6 +10,8 @@ SCRIPT_DIR = ROOT / "scripts"
 RESEARCH = ROOT / "research"
 SOURCE = RESEARCH / "penza-kensha-origins.ru.md"
 CHARTS = ("population.png", "1911-ethnography.png", "1917-surnames.png", "revision-households.png")
+HISTORICAL_MAP = ROOT / "media" / "maps" / "bazarnaya-kensha-mikhailovskie-vyselki.png"
+REVIEWED_IMAGES = tuple(RESEARCH / "penza-kensha-data" / name for name in CHARTS) + (HISTORICAL_MAP,)
 
 
 def main():
@@ -29,11 +31,10 @@ def main():
         "--lua-filter", str(SCRIPT_DIR / "kensha-article.lua"),
         "--output", str(route / "index.html"), str(SOURCE),
     ], check=True)
-    for name in CHARTS:
-        source = RESEARCH / "penza-kensha-data" / name
+    for source in REVIEWED_IMAGES:
         if source.is_symlink() or not source.is_file():
-            raise ValueError(f"Unreviewed or missing chart asset: {name}")
-        shutil.copyfile(source, assets / name)
+            raise ValueError(f"Unreviewed or missing article asset: {source.name}")
+        shutil.copyfile(source, assets / source.name)
 
 
 if __name__ == "__main__":
