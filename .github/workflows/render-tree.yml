@@ -42,7 +42,7 @@ jobs:
             python3 scripts/render.py --demo --site data/example.ged dist/index.html
             python3 scripts/render.py --demo data/example.ged dist/offline/index.html
           fi
-      - name: Render and test the public Kensha article and surname index
+      - name: Render and test the public article and surname indexes
         shell: bash
         run: |
           if ! command -v pandoc >/dev/null; then
@@ -68,9 +68,10 @@ jobs:
           install -D -m 0644 dist/list/index.html "$site_dir/list/index.html"
           install -D -m 0644 dist/relationship/index.html "$site_dir/relationship/index.html"
           install -D -m 0644 dist/ancestors/index.html "$site_dir/ancestors/index.html"
-          # Rebuild the public article, surname index and sitemap in the release directory.
+          # Rebuild the public article, surname indexes and sitemap in the release directory.
           python3 scripts/render_kensha_article.py "$site_dir"
           test -s "$site_dir/kensha/familii-1917/index.html"
+          test -s "$site_dir/chernozerye/familii-1917/index.html"
           test -s "$site_dir/sitemap.xml"
           printf 'path=%s\n' "$site_dir" >> "$GITHUB_OUTPUT"
       - name: Upload Pages artifact

@@ -148,4 +148,31 @@ class KenshaArticleTests(unittest.TestCase):
             sitemap = ET.parse(out / "sitemap.xml").getroot()
             self.assertEqual(sitemap.tag, "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset")
             self.assertEqual([node.text for node in sitemap.findall(".//{*}loc")],
-                             [article_url, index_url])
+                             [article_url, index_url,
+                              "https://pipeknight.github.io/family-tree/chernozerye/familii-1917/"])
+
+            cherno = out / "chernozerye" / "familii-1917" / "index.html"
+            ctags = Markup(cherno).tags
+            curl = "https://pipeknight.github.io/family-tree/chernozerye/familii-1917/"
+            self.assertIn(("link", {"rel": "canonical", "href": curl}), ctags)
+            self.assertFalse(any(name == "script" for name, _ in ctags))
+            cids = [a["id"] for _, a in ctags if "id" in a]
+            self.assertEqual(len(cids), len(set(cids)))
+            self.assertEqual(sum(name == "tr" and "id" in a for name, a in ctags), 180)
+            self.assertLessEqual({a["href"][1:] for name, a in ctags
+                                  if name == "a" and a["href"].startswith("#")}, set(cids))
+            article_tags = Markup(out / "kensha" / "index.html").tags
+            self.assertTrue(any(a.get("href") == "../chernozerye/familii-1917/"
+                                for _, a in article_tags))
+            self.assertTrue(any(a.get("href") == "../../chernozerye/familii-1917/"
+                                for _, a in tags))
+            self.assertIn("чернозерье-поляны", {a.get("id") for _, a in article_tags})
+            cards = [a["href"] for name, a in ctags if name == "a" and "ThemeCatalog.aspx" in a["href"]]
+            self.assertEqual(len(cards), len(set(cards)))
+            self.assertEqual(len(cards), 485)
+            cherno_body = cherno.read_text(encoding="utf-8")
+            self.assertIn("180 групп фамилий в 485 карточках", cherno_body)
+            self.assertIn('д. 3689: <a href="https://ais.arhivpnz.ru/Pages/ThemeCatalog/'
+                          'ThemeCatalog.aspx?NodeId=262564&amp;NodeType=9"' , cherno_body)
+            self.assertIn("Бирюков / Бирюкова", cherno_body)
+            self.assertIn("Фёдор Сергеевич Лупашин", cherno_body)

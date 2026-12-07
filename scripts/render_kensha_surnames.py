@@ -11,6 +11,7 @@ POSITIONS = ROOT / "research" / "penza-kensha-data" / "1917-index.txt"
 ARTICLE = "https://pipeknight.github.io/family-tree/kensha/"
 ROUTE = "familii-1917"
 INDEX = f"{ARTICLE}{ROUTE}/"
+CHERNOZERYE = "https://pipeknight.github.io/family-tree/chernozerye/familii-1917/"
 FILES = ((940, 1549, 2621), (1550, 2092, 2622), (2216, 2216, 2624))
 
 
@@ -62,6 +63,10 @@ def number(value):
     return f"{value:,}".replace(",", " ")
 
 
+def surname_styles():
+    return Path(__file__).with_name("surname-index.css").read_text(encoding="utf-8")
+
+
 def render_surnames(site_dir):
     if POSITIONS.is_symlink() or not POSITIONS.is_file():
         raise ValueError("Missing or linked public source for the Kensha surname index")
@@ -109,12 +114,13 @@ def render_surnames(site_dir):
         alphabet=" ".join(alphabet),
         rows="\n".join(rows),
         canonical=INDEX,
+        styles=surname_styles(),
     ), encoding="utf-8")
 
 
 def render_sitemap(site_dir):
     root = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
-    for canonical in (ARTICLE, INDEX):
+    for canonical in (ARTICLE, INDEX, CHERNOZERYE):
         ET.SubElement(ET.SubElement(root, "url"), "loc").text = canonical
     ET.indent(root)
     ET.ElementTree(root).write(site_dir / "sitemap.xml", encoding="utf-8", xml_declaration=True)

@@ -22,6 +22,10 @@ function Link(link)
     link.target = 'familii-1917/' .. target:sub(#index_url + 1)
     return link
   end
+  if target == 'https://pipeknight.github.io/family-tree/chernozerye/familii-1917/' then
+    link.target = '../chernozerye/familii-1917/'
+    return link
+  end
   if target == map_path then
     link.target = 'assets/' .. map_name
     return link
