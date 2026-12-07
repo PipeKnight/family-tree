@@ -123,6 +123,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
  #show-profile{width:auto}
 }
 __RELATIONSHIP_CSS__
+__ANCESTORS_CSS__
 </style>
 </head>
 <body>
@@ -130,6 +131,7 @@ __RELATIONSHIP_CSS__
 <main>
 <div class="toolbar"><div class="toolset" role="group" aria-label="Вид древа">
 <a href="?view=tree" id="tree-mode" aria-current="page">Древо</a>
+<a href="?view=ancestors" id="ancestors-mode">Прямые предки</a>
 <a href="?view=list" id="list-mode">Список и карточки</a>
 <a href="?view=relationship" id="relationship-mode">Родство</a>
 </div>
@@ -160,6 +162,19 @@ __RELATIONSHIP_CSS__
 <span class="badge confirmed">Подтверждено</span>
 <span class="badge hypothesis">? Гипотеза</span></div>
 </section>
+<section class="panel" id="ancestors-panel" aria-labelledby="anc-title" hidden>
+<div class="anc-controls">
+  <div><h2 id="anc-title" tabindex="-1">Прямые предки</h2><p id="anc-root" class="muted"></p><a id="anc-open-tree" href="?view=tree">Показать на общем древе</a></div>
+  <label class="anc-depth">Глубина<select id="anc-depth"><option value="99">Все поколения</option><option value="2">2 поколения предков</option><option value="4">4 поколения предков</option><option value="6">6 поколений предков</option></select></label>
+  <div class="anc-zoom" role="group" aria-label="Масштаб">
+    <button id="anc-minus" type="button" aria-label="Уменьшить масштаб">−</button><output id="anc-scale" aria-label="Масштаб"></output><button id="anc-plus" type="button" aria-label="Увеличить масштаб">+</button><button id="anc-fit" type="button">Вместить</button><button id="anc-home" type="button">К началу</button>
+  </div>
+</div>
+<div class="anc-bands" aria-hidden="true"><div>Отцовская линия</div><div>Материнская линия</div></div>
+<p id="anc-count" class="muted" role="status"></p>
+<div id="anc-board" tabindex="0" role="region" aria-label="Схема предков. Нажмите на карточку, чтобы построить древо от этого человека."><div id="anc-space"><svg id="anc-svg" xmlns="http://www.w3.org/2000/svg"></svg></div></div>
+<div class="anc-footer"><span><i></i> Подтверждена <i class="anc-dashed"></i> ? Гипотеза</span><span>Цвет фона обозначает ветвь. Нажмите на карточку, чтобы сменить точку отсчёта.</span></div>
+</section>
 <section class="panel" id="relationship-panel" aria-label="Определение родства" hidden></section>
 </main>
 __PUBLIC_NAME_INDEX__
@@ -168,6 +183,7 @@ __PUBLIC_NAME_INDEX__
 <script>
 "use strict";
 __RELATIONSHIP_JS__
+__ANCESTORS_JS__
 const model = JSON.parse(document.getElementById("tree-data").textContent);
 const people = model.people, families = model.families;
 const el = id => document.getElementById(id);
@@ -1138,9 +1154,11 @@ function finder(open){
 function setMode(m){
   mode=m;el("tree-panel").hidden=m!=="tree";el("list-panel").hidden=m!=="list";
   el("relationship-panel").hidden=m!=="relationship";
-  el("search-toggle").hidden=m!=="tree";
+  el("ancestors-panel").hidden=m!=="ancestors";
+  el("search-toggle").hidden=m!=="tree" && m!=="ancestors";
   el("relationship-mode").removeAttribute("aria-current");
-  if(m==="relationship" && el("name-index"))el("name-index").hidden=true;
+  if((m==="relationship"||m==="ancestors") && el("name-index"))el("name-index").hidden=true;
+  el("ancestors-mode").removeAttribute("aria-current");
   el("tree-mode").removeAttribute("aria-current");el("list-mode").removeAttribute("aria-current");
   el(m+"-mode").setAttribute("aria-current","page");
   finder(m==="list");
@@ -1160,12 +1178,13 @@ function setMode(m){
   listResults();
 }
 function navLinks(){
-  const treeTarget=mode==="tree" ? selected || homePerson : (!params().has("q") && !params().has("branch") && Object.hasOwn(people,hashId()) ? hashId() : homePerson);
+  const treeTarget=mode==="tree"||mode==="ancestors" ? selected || homePerson : (!params().has("q") && !params().has("branch") && Object.hasOwn(people,hashId()) ? hashId() : homePerson);
   el("tree-mode").setAttribute("href",viewURL("tree",treeTarget));
+  el("ancestors-mode").setAttribute("href",viewURL("ancestors",selected||homePerson));
   el("list-mode").setAttribute("href",viewURL("list"));
   el("relationship-mode").setAttribute("href",viewURL("relationship"));
 }
-for(const name of ["tree","list","relationship"]){
+for(const name of ["tree","ancestors","list","relationship"]){
   if(!site && location.protocol!=="file:")el(name+"-mode").onclick=ev=>{
     if(!openNormally(ev)||mode===name)return;
     ev.preventDefault();history.pushState(null,"",el(name+"-mode").getAttribute("href"));applyRoute();
@@ -1271,6 +1290,13 @@ function selectPerson(id,updateHash,reveal=true) {
   if (!Object.hasOwn(people,id)) return;
   selected=id;
   showDetail=reveal;
+  if(mode==="ancestors"){
+    if(updateHash && hashId()!==id)history.pushState(null,"","#"+id);
+    el("query").value="";el("branch").value="";
+    finder(false);listResults();navLinks();ancestorTool.set(id);
+    if(updateHash)el("anc-title").focus({preventScroll:true});
+    return;
+  }
   if (mode === "tree") {
     revealBoardGroup(id);
     if (updateHash && hashId() !== id) history.pushState(null,"","#" + id);
@@ -1287,9 +1313,19 @@ function selectPerson(id,updateHash,reveal=true) {
     if(updateHash)el("profile").querySelector("h2").focus();
   }
 }
-let relationshipTool;
+let relationshipTool, ancestorTool;
 function applyRoute(){
   const p=params();
+  if(model.page==="ancestors" || (!site && p.get("view")==="ancestors")){
+    const requested=hashId(), id=Object.hasOwn(people,requested)?requested:
+      (Object.hasOwn(model.redirects||{},requested)?model.redirects[requested]:homePerson);
+    selected=id;showDetail=false;el("query").value="";el("branch").value="";
+    setMode("ancestors");navLinks();
+    ancestorTool ??= mountAncestors(people,model.ancestorLinks||{},homePerson,{
+      onSelect:id=>selectPerson(id,true), treeURL:id=>viewURL("tree",id), lifeSpan:boardLifeSpan
+    });
+    ancestorTool.set(id);return;
+  }
   if(model.page==="relationship" || (!site && p.get("view")==="relationship")){
     selected=null;showDetail=false;setMode("relationship");navLinks();
     relationshipTool ??= mountRelationship(el("relationship-panel"),people,families,{

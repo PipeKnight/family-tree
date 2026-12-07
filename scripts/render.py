@@ -438,7 +438,7 @@ def public_mode(node, key):
 def display_name(value):
     return " ".join(value.replace("/", " ").split())
 
-def build_data(roots, public=False, bookmarks=None):
+def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     if bookmarks is not None:
         if not isinstance(bookmarks, dict) or set(bookmarks) != {"people", "redirects"}:
             raise ValueError("invalid public bookmark table")
@@ -615,6 +615,7 @@ def build_data(roots, public=False, bookmarks=None):
         for event in person_node.all("ADOP"):
             distinct_memberships.update((person_ref, link.value) for link in event.all("FAMC"))
 
+    ancestor_links = {}
     biological_parents = {}
     possible_biological_parents = {}
     birth_children = {}
@@ -675,6 +676,15 @@ def build_data(roots, public=False, bookmarks=None):
             if distinct:
                 tree["families"][key]["distinctParentage"] = True
             else:
+                if include_ancestors:
+                    for part in node.children:
+                        role = {"HUSB": -1, "WIFE": 1, "_PARTNER": 0}.get(part.tag)
+                        if role is not None:
+                            ancestor_links.setdefault(child, []).append({
+                                "id": aliases[part.value],
+                                "role": role,
+                                "status": tree["families"][key]["status"],
+                            })
                 parent_map = (biological_parents if tree["families"][key]["status"] == "confirmed"
                               else possible_biological_parents)
                 parent_map.setdefault(child, set()).update(partners)
@@ -774,22 +784,28 @@ def build_data(roots, public=False, bookmarks=None):
         if any(not tree["people"][parent]["masked"]
                for parent in tree["families"][person["asChild"][0]]["partners"]):
             raise ValueError(f"{owner}: public OWNER parents must stay masked")
+    if include_ancestors:
+        tree["ancestorLinks"] = ancestor_links
     return tree
 
 
 def render_page(tree, output_path, page):
     # JSON goes in a non-executable script block. Escape raw-text terminators,
     # including a literal closing script tag, before embedding it.
-    encoded = json.dumps({**tree, "page": page}, ensure_ascii=False, separators=(",", ":")).translate(
+    payload = {**tree, "page": page}
+    if page not in {"ancestors", "standalone"}:
+        payload.pop("ancestorLinks", None)
+    encoded = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).translate(
         str.maketrans({"<": "\\u003c", ">": "\\u003e", "&": "\\u0026", "\u2028": "\\u2028", "\u2029": "\\u2029"})
     )
     template = TEMPLATE.read_text(encoding="utf-8")
     placeholders = ("__GEDCOM_DATA__", "__PUBLIC_NAME_INDEX__", "__ROBOTS__",
-                    "__RELATIONSHIP_JS__", "__RELATIONSHIP_CSS__", "__KENSHA_ARTICLE_HREF__")
+                    "__RELATIONSHIP_JS__", "__RELATIONSHIP_CSS__", "__KENSHA_ARTICLE_HREF__",
+                    "__ANCESTORS_JS__", "__ANCESTORS_CSS__")
     if any(template.count(placeholder) != 1 for placeholder in placeholders):
         raise ValueError("invalid template placeholder")
     index = ""
-    if tree["mode"] == "public":
+    if tree["mode"] == "public" and page != "ancestors":
         items = []
         for key, person in sorted(tree["people"].items(), key=lambda item: item[1]["name"].casefold()):
             if person["masked"]:
@@ -813,7 +829,9 @@ def render_page(tree, output_path, page):
     values = dict(zip(placeholders, (encoded, index, "index,follow" if index else "noindex,nofollow",
                                      TEMPLATE.with_name("relationship.js").read_text(encoding="utf-8"),
                                      TEMPLATE.with_name("relationship.css").read_text(encoding="utf-8"),
-                                     article_href)))
+                                     article_href,
+                                     TEMPLATE.with_name("ancestors.js").read_text(encoding="utf-8"),
+                                     TEMPLATE.with_name("ancestors.css").read_text(encoding="utf-8"))))
     rendered = re.sub("|".join(map(re.escape, placeholders)), lambda match: values[match[0]], template)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(rendered, encoding="utf-8")
@@ -822,13 +840,15 @@ def render_page(tree, output_path, page):
 def render(input_path, output_path, public=False, demo=False, site=False):
     bookmark_path = input_path.with_name(f"{input_path.stem}-ids.json")
     bookmarks = json.loads(bookmark_path.read_text(encoding="utf-8")) if public and bookmark_path.is_file() else None
-    tree = build_data(parse(input_path.read_text(encoding="utf-8-sig")), public=public, bookmarks=bookmarks)
+    tree = build_data(parse(input_path.read_text(encoding="utf-8-sig")), public=public,
+                      bookmarks=bookmarks, include_ancestors=True)
     tree["mode"] = "demo" if demo else "public" if public else "local"
     if site:
         if output_path.name != "index.html":
             raise ValueError("--site requires an index.html output")
         for path, page in ((output_path, "landing"), (output_path.parent / "tree/index.html", "tree"),
                            (output_path.parent / "list/index.html", "list"),
+                           (output_path.parent / "ancestors/index.html", "ancestors"),
                            (output_path.parent / "relationship/index.html", "relationship")):
             if path.resolve() == input_path.resolve():
                 raise ValueError("input and output must be different files")
