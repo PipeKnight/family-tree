@@ -1113,6 +1113,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Nina Petrovna
 3 SURN Lomanova
+1 NAME Нина Петровна /Ломанова/
+2 TYPE maiden
+2 GIVN Нина Петровна
+2 SURN Ломанова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 FAMC @F16@
@@ -2271,7 +2276,10 @@
 1 SOUR @S75@
 1 SOUR @S53@
 0 @I83@ INDI
-1 NAME Екатерина Максимовна
+1 NAME Екатерина Максимовна /Масленникова/
+2 TYPE maiden
+2 SURN Масленникова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Екатерина Максимовна
 2 ROMN Ekaterina Maksimovna
 3 TYPE Cyrillic transliteration
@@ -2292,7 +2300,10 @@
 2 SOUR @S81@
 2 NOTE В метрике день читается предположительно как 13 ноября по старому стилю; точный день пока не установлен.
 0 @I84@ INDI
-1 NAME Олимпиада Максимовна
+1 NAME Олимпиада Максимовна /Масленникова/
+2 TYPE maiden
+2 SURN Масленникова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Олимпиада Максимовна
 2 ROMN Olimpiada Maksimovna
 3 TYPE Cyrillic transliteration
@@ -2311,6 +2322,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Afanasya Maksimovna
 3 SURN Klyukina
+1 NAME Афанасья Максимовна /Масленникова/
+2 TYPE maiden
+2 GIVN Афанасья Максимовна
+2 SURN Масленникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S32@
@@ -2939,6 +2955,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Darya Efimova
 3 SURN Maslenikova
+1 NAME Дарья Ефимова /Масленикова/
+2 TYPE maiden
+2 GIVN Дарья Ефимова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S58@
@@ -2955,6 +2976,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Anna Efimova
 3 SURN Maslenikova
+1 NAME Анна Ефимова /Масленикова/
+2 TYPE maiden
+2 GIVN Анна Ефимова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S58@
@@ -2971,6 +2997,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Ofimya Efimova
 3 SURN Maslenikova
+1 NAME Офимья Ефимова /Масленикова/
+2 TYPE maiden
+2 GIVN Офимья Ефимова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S58@
@@ -3306,6 +3337,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Evdokiya Matveeva
 3 SURN Maslenikova
+1 NAME Евдокия Матвеева /Масленикова/
+2 TYPE maiden
+2 GIVN Евдокия Матвеева
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S67@
@@ -3322,6 +3358,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Praskovya Matveeva
 3 SURN Maslenikova
+1 NAME Прасковья Матвеева /Масленикова/
+2 TYPE maiden
+2 GIVN Прасковья Матвеева
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S67@
@@ -3340,6 +3381,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Marina Matveeva
 3 SURN Maslenikova
+1 NAME Марина Матвеева /Масленикова/
+2 TYPE maiden
+2 GIVN Марина Матвеева
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S67@
@@ -3356,6 +3402,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Vassa Matveeva
 3 SURN Maslenikova
+1 NAME Васса Матвеева /Масленикова/
+2 TYPE maiden
+2 GIVN Васса Матвеева
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S67@
@@ -3430,6 +3481,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Marya Fyodorova
 3 SURN Merinova
+1 NAME Марья Фёдорова /Меринова/
+2 TYPE maiden
+2 GIVN Марья Фёдорова
+2 SURN Меринова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -3448,6 +3504,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Minodora Fyodorova
 3 SURN Merinova
+1 NAME Минодора Фёдорова /Меринова/
+2 TYPE maiden
+2 GIVN Минодора Фёдорова
+2 SURN Меринова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -3555,6 +3616,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Marya Ivanova
 3 SURN Merinova
+1 NAME Марья Иванова /Меринова/
+2 TYPE maiden
+2 GIVN Марья Иванова
+2 SURN Меринова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -3572,6 +3638,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Darya Ivanova
 3 SURN Merinova
+1 NAME Дарья Иванова /Меринова/
+2 TYPE maiden
+2 GIVN Дарья Иванова
+2 SURN Меринова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -3680,6 +3751,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Melanya Egorova
 3 SURN Maslenikova
+1 NAME Меланья Егорова /Масленикова/
+2 TYPE maiden
+2 GIVN Меланья Егорова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -3698,6 +3774,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Agafya Egorova
 3 SURN Maslenikova
+1 NAME Агафья Егорова /Масленикова/
+2 TYPE maiden
+2 GIVN Агафья Егорова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -3716,6 +3797,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Ksenya Egorova
 3 SURN Maslenikova
+1 NAME Ксенья Егорова /Масленикова/
+2 TYPE maiden
+2 GIVN Ксенья Егорова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -4139,6 +4225,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Natalya Evdokimovna
 3 SURN Baryshnikova
+1 NAME Наталья Евдокимовна /Волкова/
+2 TYPE maiden
+2 GIVN Наталья Евдокимовна
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 _PUBLIC_MODE GRANDPARENT
 1 SEX F
@@ -4349,6 +4440,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Mariamna Sidorova
 3 SURN Sapozhnikova
+1 NAME Мариамна Сидорова /Сапожникова/
+2 TYPE maiden
+2 GIVN Мариамна Сидорова
+2 SURN Сапожникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -4629,6 +4725,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Irina Pavlova
 3 SURN Sapozhnikova
+1 NAME Ирина Павлова /Сапожникова/
+2 TYPE maiden
+2 GIVN Ирина Павлова
+2 SURN Сапожникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -4736,6 +4837,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Agafya Vasilyeva
 3 SURN Sapozhnikova
+1 NAME Агафья Васильева /Сапожникова/
+2 TYPE maiden
+2 GIVN Агафья Васильева
+2 SURN Сапожникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -4753,6 +4859,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Irina Vasilyeva
 3 SURN Sapozhnikova
+1 NAME Ирина Васильева /Сапожникова/
+2 TYPE maiden
+2 GIVN Ирина Васильева
+2 SURN Сапожникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -4770,6 +4881,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Akilina Vasilyeva
 3 SURN Sapozhnikova
+1 NAME Акилина Васильева /Сапожникова/
+2 TYPE maiden
+2 GIVN Акилина Васильева
+2 SURN Сапожникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -4896,6 +5012,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Darya Vasilyeva
 3 SURN Shchekaleva
+1 NAME Дарья Васильева /Щекалева/
+2 TYPE maiden
+2 GIVN Дарья Васильева
+2 SURN Щекалева
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -4933,6 +5054,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Ulyana Vasilyeva
 3 SURN Shchekaleva
+1 NAME Ульяна Васильева /Щекалева/
+2 TYPE maiden
+2 GIVN Ульяна Васильева
+2 SURN Щекалева
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -4950,6 +5076,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Evdokeya Vasilyeva
 3 SURN Shchekaleva
+1 NAME Евдокея Васильева /Щекалева/
+2 TYPE maiden
+2 GIVN Евдокея Васильева
+2 SURN Щекалева
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -4967,6 +5098,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Matrena Vasilyeva
 3 SURN Shchekaleva
+1 NAME Матрена Васильева /Щекалева/
+2 TYPE maiden
+2 GIVN Матрена Васильева
+2 SURN Щекалева
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -4984,6 +5120,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Tatyana Vasilyeva
 3 SURN Shchekaleva
+1 NAME Татьяна Васильева /Щекалева/
+2 TYPE maiden
+2 GIVN Татьяна Васильева
+2 SURN Щекалева
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -5036,6 +5177,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Anisya Stepanova
 3 SURN Maslenikova
+1 NAME Анисья Степанова /Масленикова/
+2 TYPE maiden
+2 GIVN Анисья Степанова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -5143,6 +5289,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Stepanida Ivanova
 3 SURN Maslenikova
+1 NAME Степанида Иванова /Масленикова/
+2 TYPE maiden
+2 GIVN Степанида Иванова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 BIRT
 2 DATE ABT 1779
@@ -5243,6 +5394,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Ksenya Efimova
 3 SURN Maslenikova
+1 NAME Ксенья Ефимова /Масленикова/
+2 TYPE maiden
+2 GIVN Ксенья Ефимова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -5260,6 +5416,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Neonila Efimova
 3 SURN Maslenikova
+1 NAME Неонила Ефимова /Масленикова/
+2 TYPE maiden
+2 GIVN Неонила Ефимова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -5277,6 +5438,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Stepanida Efimova
 3 SURN Maslenikova
+1 NAME Степанида Ефимова /Масленикова/
+2 TYPE maiden
+2 GIVN Степанида Ефимова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -5392,7 +5558,9 @@
 1 SOUR @S2132219962@
 1 SOUR @S203780492175@
 0 @I171@ INDI
-1 NAME Борис Фёдорович
+1 NAME Борис Фёдорович /Ломанов/
+2 SURN Ломанов
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Борис Фёдорович
 2 ROMN Boris Fyodorovich
 3 TYPE Cyrillic transliteration
@@ -5438,7 +5606,10 @@
 1 TITL ЦГА Москвы: Фёдор Ломанов в записи о крещении Алексея Щербакова, 1918
 1 NOTE Ф. 2132, оп. 2, д. 200, л. 17, скан 17, мужская запись № 28. Ильинская церковь села Черкизова Московского уезда. Феодор Константинов Ломанов, крестьянин села Лукьянова Ильинской волости Боровского уезда, указан восприемником. https://ya.ru/archive/catalog/e66588fb-fa76-4920-a205-c5b2685f8648/17
 0 @I172@ INDI
-1 NAME Наталия Фёдоровна
+1 NAME Наталия Фёдоровна /Ломанова/
+2 TYPE maiden
+2 SURN Ломанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Наталия Фёдоровна
 2 ROMN Nataliya Fyodorovna
 3 TYPE Cyrillic transliteration
@@ -5476,7 +5647,10 @@
 1 SOUR @S213222689@
 1 SOUR @S5289@
 0 @I174@ INDI
-1 NAME Антонина Ефимовна
+1 NAME Антонина Ефимовна /Ломанова/
+2 TYPE maiden
+2 SURN Ломанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Антонина Ефимовна
 2 ROMN Antonina Efimovna
 3 TYPE Cyrillic transliteration
@@ -5554,7 +5728,9 @@
 1 NOTE Отец Валентина Васильевича и его мать пока не установлены; связь с Василием сохранена как гипотеза.
 1 NOTE Последующее прямое семейное подтверждение родителей Валентина приведено в S266.
 0 @I372@ INDI
-1 NAME Николай Васильевич
+1 NAME Николай Васильевич /Лупашин/
+2 SURN Лупашин
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Николай Васильевич
 2 ROMN Nikolai Vasilevich
 3 TYPE Cyrillic transliteration
@@ -5566,7 +5742,9 @@
 1 FAMC @F17@
 1 SOUR @S266@
 0 @I373@ INDI
-1 NAME Виктор Васильевич
+1 NAME Виктор Васильевич /Лупашин/
+2 SURN Лупашин
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Виктор Васильевич
 2 ROMN Viktor Vasilevich
 3 TYPE Cyrillic transliteration
@@ -6548,7 +6726,9 @@
 2 PAGE Л. 699 об.–700, кадр 707, жен. № 19
 1 NOTE Восприемник Иван Петров Сурков. Восприемница в приходском экземпляре читается как Дарья Иванова, в консисторском как Варвара Иванова.
 0 @I405@ INDI
-1 NAME Павел Ефимович
+1 NAME Павел Ефимович /Ломанов/
+2 SURN Ломанов
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Павел Ефимович
 2 ROMN Pavel Efimovich
 3 TYPE Cyrillic transliteration
@@ -6586,6 +6766,11 @@
 3 GIVN Mariya Efimovna
 3 SURN Lomanova
 2 NOTE Имя и фамилия записаны в акте о смерти брата. Отчество следует из метрики её рождения.
+1 NAME Мария Ефимовна /Ломанова/
+2 TYPE maiden
+2 GIVN Мария Ефимовна
+2 SURN Ломанова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6612,7 +6797,10 @@
 1 SOUR @S5289@
 2 PAGE Л. 339, кадр 335, смерть № 153
 0 @I407@ INDI
-1 NAME Евфросиния Ефимовна
+1 NAME Евфросиния Ефимовна /Ломанова/
+2 TYPE maiden
+2 SURN Ломанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Евфросиния Ефимовна
 2 ROMN Evfrosiniya Efimovna
 3 TYPE Cyrillic transliteration
@@ -6641,7 +6829,9 @@
 3 PAGE Кадр 649, жен. № 20
 2 NOTE В книге по старому стилю: 21 SEP 1908.
 0 @I408@ INDI
-1 NAME Михаил Ефимович
+1 NAME Михаил Ефимович /Ломанов/
+2 SURN Ломанов
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Михаил Ефимович
 2 ROMN Mikhail Efimovich
 3 TYPE Cyrillic transliteration
@@ -6676,7 +6866,10 @@
 1 BURI
 2 DATE 15 JUL 1918
 0 @I409@ INDI
-1 NAME Марина Ефимовна
+1 NAME Марина Ефимовна /Ломанова/
+2 TYPE maiden
+2 SURN Ломанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Марина Ефимовна
 2 ROMN Marina Efimovna
 3 TYPE Cyrillic transliteration
@@ -6710,7 +6903,10 @@
 1 BURI
 2 DATE 18 JUN 1915
 0 @I410@ INDI
-1 NAME Ольга Ефимовна
+1 NAME Ольга Ефимовна /Ломанова/
+2 TYPE maiden
+2 SURN Ломанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Ольга Ефимовна
 2 ROMN Olga Efimovna
 3 TYPE Cyrillic transliteration
@@ -6791,6 +6987,11 @@
 3 GIVN Aleksandra Grigoryevna
 3 SURN Gorshkova
 2 NOTE Отчество приведено по документированному имени отца (Григорий), не как буквальная транскрипция записи о рождении.
+1 NAME Александра Григорьевна /Горшкова/
+2 TYPE maiden
+2 GIVN Александра Григорьевна
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6833,6 +7034,11 @@
 3 GIVN Anna Grigoryevna
 3 SURN Gorshkova
 2 NOTE Отчество приведено по документированному имени отца (Григорий), не как буквальная транскрипция записи о рождении.
+1 NAME Анна Григорьевна /Горшкова/
+2 TYPE maiden
+2 GIVN Анна Григорьевна
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6875,6 +7081,11 @@
 3 GIVN Zinaida Grigoryevna
 3 SURN Gorshkova
 2 NOTE Отчество приведено по документированному имени отца (Григорий), не как буквальная транскрипция записи о рождении.
+1 NAME Зинаида Григорьевна /Горшкова/
+2 TYPE maiden
+2 GIVN Зинаида Григорьевна
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -6915,6 +7126,11 @@
 3 GIVN Klavdiya Grigoryevna
 3 SURN Gorshkova
 2 NOTE Отчество приведено по документированному имени отца (Григорий), не как буквальная транскрипция записи о рождении.
+1 NAME Клавдия Григорьевна /Горшкова/
+2 TYPE maiden
+2 GIVN Клавдия Григорьевна
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -7043,7 +7259,10 @@
 2 DATE 24 FEB 1917
 1 FAMS @F5014@
 0 @I424@ INDI
-1 NAME Анна Степановна
+1 NAME Анна Степановна /Барышникова/
+2 TYPE maiden
+2 SURN Барышникова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Анна Степановна
 2 ROMN Anna Stepanovna
 3 TYPE Cyrillic transliteration
@@ -7072,7 +7291,9 @@
 3 PAGE Л. 313 об.–314, кадр 316, жен. № 26
 2 NOTE В книге по старому стилю: 17 NOV 1891.
 0 @I425@ INDI
-1 NAME Александр Степанович
+1 NAME Александр Степанович /Барышников/
+2 SURN Барышников
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Александр Степанович
 2 ROMN Aleksandr Stepanovich
 3 TYPE Cyrillic transliteration
@@ -7115,6 +7336,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Varvara Stepanova
 3 SURN Baryshnikova
+1 NAME Варвара Степанова /Барышникова/
+2 TYPE maiden
+2 GIVN Варвара Степанова
+2 SURN Барышникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -7146,6 +7372,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Maria Stepanova
 3 SURN Baryshnikova
+1 NAME Мария Степанова /Барышникова/
+2 TYPE maiden
+2 GIVN Мария Степанова
+2 SURN Барышникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -7178,7 +7409,9 @@
 1 SOUR @S5293@
 2 PAGE Кадр 85, нижняя левая запись о рождении
 0 @I428@ INDI
-1 NAME Иоанн Степанович
+1 NAME Иоанн Степанович /Барышников/
+2 SURN Барышников
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Иоанн Степанович
 2 ROMN Ioann Stepanovich
 3 TYPE Cyrillic transliteration
@@ -7207,7 +7440,9 @@
 3 PAGE Л. 669 об.–670, кадр 675, муж. № 14
 2 NOTE В книге по старому стилю: 17 JUN 1904.
 0 @I429@ INDI
-1 NAME Александр Степанович
+1 NAME Александр Степанович /Барышников/
+2 SURN Барышников
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Александр Степанович
 2 ROMN Aleksandr Stepanovich
 3 TYPE Cyrillic transliteration
@@ -7240,7 +7475,10 @@
 1 BURI
 2 DATE 15 APR 1910
 0 @I430@ INDI
-1 NAME Серафима Степановна
+1 NAME Серафима Степановна /Барышникова/
+2 TYPE maiden
+2 SURN Барышникова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Серафима Степановна
 2 ROMN Serafima Stepanovna
 3 TYPE Cyrillic transliteration
@@ -7278,7 +7516,9 @@
 1 BURI
 2 DATE 21 AUG 1911
 0 @I431@ INDI
-1 NAME Константин Афанасьевич
+1 NAME Константин Афанасьевич /Горшков/
+2 SURN Горшков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Константин Афанасьевич
 2 ROMN Konstantin Afanasyevich
 3 TYPE Cyrillic transliteration
@@ -7562,6 +7802,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Vera Valentinovna
 3 SURN Maslennikova
+1 NAME Вера Валентиновна /Масленникова/
+2 TYPE maiden
+2 GIVN Вера Валентиновна
+2 SURN Масленникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
@@ -7592,6 +7837,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Lidiya Valentinovna
 3 SURN Maslennikova
+1 NAME Лидия Валентиновна /Масленникова/
+2 TYPE maiden
+2 GIVN Лидия Валентиновна
+2 SURN Масленникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
@@ -7607,6 +7857,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Lyudmila Valentinovna
 3 SURN Maslennikova
+1 NAME Людмила Валентиновна /Масленникова/
+2 TYPE maiden
+2 GIVN Людмила Валентиновна
+2 SURN Масленникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
@@ -7622,6 +7877,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Nadezhda Valentinovna
 3 SURN Maslennikova
+1 NAME Надежда Валентиновна /Масленникова/
+2 TYPE maiden
+2 GIVN Надежда Валентиновна
+2 SURN Масленникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SEX F
@@ -9699,6 +9959,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Ekaterina Mihaylova
 3 SURN Shpanova
+1 NAME Екатерина Михайлова /Шпанова/
+2 TYPE maiden
+2 GIVN Екатерина Михайлова
+2 SURN Шпанова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -10293,7 +10558,10 @@
 1 FAMS @F5244@
 1 FAMS @F5245@
 0 @I703@ INDI
-1 NAME Ефросинья Иванова
+1 NAME Ефросинья Иванова /Лагуткина/
+2 TYPE maiden
+2 SURN Лагуткина
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Ефросинья Иванова
 2 ROMN Efrosinya Ivanova
 3 TYPE Cyrillic transliteration
@@ -10317,7 +10585,9 @@
 1 NOTE Имя в выписке: Ефросинья. Отчество восстановлено по прямо названному отцу.
 1 FAMC @F5244@
 0 @I704@ INDI
-1 NAME Степан Иванов
+1 NAME Степан Иванов /Лагуткин/
+2 SURN Лагуткин
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Степан Иванов
 2 ROMN Stepan Ivanov
 3 TYPE Cyrillic transliteration
@@ -10722,7 +10992,9 @@
 1 SOUR @S5241@
 1 FAMS @F5257@
 0 @I728@ INDI
-1 NAME Иван Фёдоров
+1 NAME Иван Фёдоров /Вострокопытов/
+2 SURN Вострокопытов
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Иван Фёдоров
 2 ROMN Ivan Fyodorov
 3 TYPE Cyrillic transliteration
@@ -14727,7 +14999,9 @@
 1 CHIL @I5720@
 1 CHIL @I5722@
 0 @I5747@ INDI
-1 NAME Борис Григорьевич
+1 NAME Борис Григорьевич /Горшков/
+2 SURN Горшков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Борис Григорьевич
 2 ROMN Boris Grigoryevich
 3 TYPE Cyrillic transliteration
@@ -14796,7 +15070,9 @@
 2 DATE 1 JUN 1908
 1 FAMC @F5014@
 0 @I5749@ INDI
-1 NAME Пётр Степанович
+1 NAME Пётр Степанович /Горшков/
+2 SURN Горшков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Пётр Степанович
 2 ROMN Pyotr Stepanovich
 3 TYPE Cyrillic transliteration
@@ -14903,7 +15179,9 @@
 3 PAGE Л. 752 об.–753, кадр 757, жен. № 28
 2 NOTE Оценка по возрасту в записи о смерти.
 0 @I5752@ INDI
-1 NAME Константин Тимофеевич
+1 NAME Константин Тимофеевич /Ломанов/
+2 SURN Ломанов
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Константин Тимофеевич
 2 ROMN Konstantin Timofeyevich
 3 TYPE Cyrillic transliteration
@@ -14942,7 +15220,10 @@
 3 PAGE Л. 1 об.–2, кадр 4, муж. № 2
 2 NOTE Возраст, отчество и приход совпадают; фамилия в записи о крещении отсутствует.
 0 @I5753@ INDI
-1 NAME Акилина Тимофеевна
+1 NAME Акилина Тимофеевна /Ломанова/
+2 TYPE maiden
+2 SURN Ломанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Акилина Тимофеевна
 2 ROMN Akilina Timofeyevna
 3 TYPE Cyrillic transliteration
@@ -15006,7 +15287,10 @@
 2 SOUR @S5265@
 3 PAGE Л. 702 об.–703, кадр 706, брак № 2
 0 @I5438@ INDI
-1 NAME Агриппина Тимофеевна
+1 NAME Агриппина Тимофеевна /Ломанова/
+2 TYPE maiden
+2 SURN Ломанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Агриппина Тимофеевна
 2 ROMN Agrippina Timofeyevna
 3 TYPE Cyrillic transliteration
@@ -15035,7 +15319,10 @@
 2 NOTE В книге по старому стилю: 17 JUN 1878.
 1 FAMC @F5265@
 0 @I5439@ INDI
-1 NAME Евдокия Тимофеевна
+1 NAME Евдокия Тимофеевна /Ломанова/
+2 TYPE maiden
+2 SURN Ломанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Евдокия Тимофеевна
 2 ROMN Evdokiya Timofeyevna
 3 TYPE Cyrillic transliteration
@@ -15101,7 +15388,10 @@
 2 DATE 18 OCT 1918
 1 FAMS @F5266@
 0 @I5442@ INDI
-1 NAME Ирина Ивановна
+1 NAME Ирина Ивановна /Суркова/
+2 TYPE maiden
+2 SURN Суркова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Ирина Ивановна
 2 ROMN Irina Ivanovna
 3 TYPE Cyrillic transliteration
@@ -15162,7 +15452,9 @@
 1 SOUR @S5012@
 1 FAMS @F5267@
 0 @I5445@ INDI
-1 NAME Лаврентий Евфимиевич
+1 NAME Лаврентий Евфимиевич /Шибанов/
+2 SURN Шибанов
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Лаврентий Евфимиевич
 2 ROMN Lavrentiy Evfimievich
 3 TYPE Cyrillic transliteration
@@ -15348,7 +15640,10 @@
 1 NOTE ГАКО, Ф-33, оп. 4, д. 388.
 1 NOTE https://archive.admoblkaluga.ru/gako/object/38362400
 0 @I5446@ INDI
-1 NAME Ирина Степановна
+1 NAME Ирина Степановна /Горшкова/
+2 TYPE maiden
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Ирина Степановна
 2 ROMN Irina Stepanovna
 3 TYPE Cyrillic transliteration
@@ -15378,7 +15673,9 @@
 2 NOTE В книге по старому стилю: 13 APR 1880.
 1 FAMC @F5013@
 0 @I5447@ INDI
-1 NAME Константин Степанович
+1 NAME Константин Степанович /Горшков/
+2 SURN Горшков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Константин Степанович
 2 ROMN Konstantin Stepanovich
 3 TYPE Cyrillic transliteration
@@ -15417,7 +15714,9 @@
 2 DATE 23 JAN 1886
 1 FAMC @F5013@
 0 @I5448@ INDI
-1 NAME Тимофей Степанович
+1 NAME Тимофей Степанович /Горшков/
+2 SURN Горшков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Тимофей Степанович
 2 ROMN Timofey Stepanovich
 3 TYPE Cyrillic transliteration
@@ -15458,7 +15757,9 @@
 2 DATE 15 SEP 1889
 1 FAMC @F5013@
 0 @I5449@ INDI
-1 NAME Стефан Степанович
+1 NAME Стефан Степанович /Барышников/
+2 SURN Барышников
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Стефан Степанович
 2 ROMN Stefan Stepanovich
 3 TYPE Cyrillic transliteration
@@ -15652,7 +15953,9 @@
 1 SOUR @S5259@
 1 FAMS @F5270@
 0 @I5458@ INDI
-1 NAME Алексей Васильевич
+1 NAME Алексей Васильевич /Горшков/
+2 SURN Горшков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Алексей Васильевич
 2 ROMN Aleksey Vasilyevich
 3 TYPE Cyrillic transliteration
@@ -15752,7 +16055,10 @@
 1 NOTE ГАКО, Ф-33, оп. 4, д. 400.
 1 NOTE https://archive.admoblkaluga.ru/gako/object/38386995
 0 @I5460@ INDI
-1 NAME Фекла Степановна
+1 NAME Фекла Степановна /Горшкова/
+2 TYPE maiden
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Фекла Степановна
 2 ROMN Fekla Stepanovna
 3 TYPE Cyrillic transliteration
@@ -16049,7 +16355,9 @@
 3 PAGE Л. 221 об.–222, кадр 259, жен. № 15
 2 NOTE В записи о крещении Анны Ксения названа законной женой Василия. Дата и место венчания неизвестны.
 0 @I5459@ INDI
-1 NAME Иоаким Степанович
+1 NAME Иоаким Степанович /Барышников/
+2 SURN Барышников
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Иоаким Степанович
 2 ROMN Ioakim Stepanovich
 3 TYPE Cyrillic transliteration
@@ -16079,7 +16387,9 @@
 2 NOTE В книге по старому стилю: 8 SEP 1890.
 1 FAMC @F5014@
 0 @I5461@ INDI
-1 NAME Иоанн Гаврилович
+1 NAME Иоанн Гаврилович /Кулагин/
+2 SURN Кулагин
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Иоанн Гаврилович
 2 ROMN Ioann Gavrilovich
 3 TYPE Cyrillic transliteration
@@ -16150,7 +16460,10 @@
 2 NOTE В книге по старому стилю: 15 OCT 1891.
 1 FAMC @F5273@
 0 @I5463@ INDI
-1 NAME Ксения Васильевна
+1 NAME Ксения Васильевна /Горшкова/
+2 TYPE maiden
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Ксения Васильевна
 2 ROMN Kseniya Vasilyevna
 3 TYPE Cyrillic transliteration
@@ -16180,7 +16493,9 @@
 2 NOTE В книге по старому стилю: 9 APR 1892.
 1 FAMC @F5270@
 0 @I5464@ INDI
-1 NAME Пётр Евфимиевич
+1 NAME Пётр Евфимиевич /Шибанов/
+2 SURN Шибанов
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Пётр Евфимиевич
 2 ROMN Pyotr Yefimiyevich
 3 TYPE Cyrillic transliteration
@@ -16210,7 +16525,10 @@
 2 NOTE В книге по старому стилю: 9 JUN 1892.
 1 FAMC @F5267@
 0 @I5465@ INDI
-1 NAME Агния Васильевна
+1 NAME Агния Васильевна /Горшкова/
+2 TYPE maiden
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Агния Васильевна
 2 ROMN Agniya Vasilyevna
 3 TYPE Cyrillic transliteration
@@ -16249,7 +16567,10 @@
 2 DATE 23 JUN 1895
 1 FAMC @F5270@
 0 @I5466@ INDI
-1 NAME Пелагея Ивановна
+1 NAME Пелагея Ивановна /Суркова/
+2 TYPE maiden
+2 SURN Суркова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Пелагея Ивановна
 2 ROMN Pelageya Ivanovna
 3 TYPE Cyrillic transliteration
@@ -16273,7 +16594,10 @@
 2 NOTE В книге по старому стилю: 7 OCT 1895.
 1 FAMC @F5266@
 0 @I5467@ INDI
-1 NAME Пелагея Васильевна
+1 NAME Пелагея Васильевна /Горшкова/
+2 TYPE maiden
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Пелагея Васильевна
 2 ROMN Pelageya Vasilyevna
 3 TYPE Cyrillic transliteration
@@ -16297,7 +16621,9 @@
 2 NOTE В книге по старому стилю: 4 MAY 1896.
 1 FAMC @F5270@
 0 @I5468@ INDI
-1 NAME Гавриил Иванович
+1 NAME Гавриил Иванович /Сурков/
+2 SURN Сурков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Гавриил Иванович
 2 ROMN Gavriil Ivanovich
 3 TYPE Cyrillic transliteration
@@ -16327,7 +16653,10 @@
 2 NOTE В книге по старому стилю: 3 APR 1897.
 1 FAMC @F5266@
 0 @I5469@ INDI
-1 NAME Пелагея Евфимиевна
+1 NAME Пелагея Евфимиевна /Шибанова/
+2 TYPE maiden
+2 SURN Шибанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Пелагея Евфимиевна
 2 ROMN Pelageya Yefimiyevna
 3 TYPE Cyrillic transliteration
@@ -16357,7 +16686,10 @@
 2 NOTE В книге по старому стилю: 8 OCT 1897.
 1 FAMC @F5267@
 0 @I5470@ INDI
-1 NAME Анна Васильевна
+1 NAME Анна Васильевна /Барышникова/
+2 TYPE maiden
+2 SURN Барышникова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Анна Васильевна
 2 ROMN Anna Vasilyevna
 3 TYPE Cyrillic transliteration
@@ -16390,7 +16722,9 @@
 2 DATE 11 AUG 1898
 1 FAMC @F5275@
 0 @I5471@ INDI
-1 NAME Андрей Иванович
+1 NAME Андрей Иванович /Сурков/
+2 SURN Сурков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Андрей Иванович
 2 ROMN Andrey Ivanovich
 3 TYPE Cyrillic transliteration
@@ -16414,7 +16748,10 @@
 2 NOTE В книге по старому стилю: 13 AUG 1898.
 1 FAMC @F5266@
 0 @I5472@ INDI
-1 NAME Гликерия Васильевна
+1 NAME Гликерия Васильевна /Горшкова/
+2 TYPE maiden
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Гликерия Васильевна
 2 ROMN Glikeriya Vasilyevna
 3 TYPE Cyrillic transliteration
@@ -16438,7 +16775,9 @@
 2 NOTE В книге по старому стилю: 11 MAY 1900.
 1 FAMC @F5270@
 0 @I5473@ INDI
-1 NAME Александр Степанович
+1 NAME Александр Степанович /Барышников/
+2 SURN Барышников
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Александр Степанович
 2 ROMN Aleksandr Stepanovich
 3 TYPE Cyrillic transliteration
@@ -16479,7 +16818,9 @@
 2 DATE 26 DEC 1903
 1 FAMC @F5014@
 0 @I5474@ INDI
-1 NAME Василий Васильевич
+1 NAME Василий Васильевич /Барышников/
+2 SURN Барышников
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Василий Васильевич
 2 ROMN Vasiliy Vasilyevich
 3 TYPE Cyrillic transliteration
@@ -16514,7 +16855,10 @@
 2 DATE 26 DEC 1903
 1 FAMC @F5275@
 0 @I5475@ INDI
-1 NAME Антонина Ивановна
+1 NAME Антонина Ивановна /Суркова/
+2 TYPE maiden
+2 SURN Суркова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Антонина Ивановна
 2 ROMN Antonina Ivanovna
 3 TYPE Cyrillic transliteration
@@ -16555,7 +16899,9 @@
 2 DATE 23 JAN 1902
 1 FAMC @F5266@
 0 @I5476@ INDI
-1 NAME Евсевий Гаврилович
+1 NAME Евсевий Гаврилович /Кулагин/
+2 SURN Кулагин
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Евсевий Гаврилович
 2 ROMN Evseviy Gavrilovich
 3 TYPE Cyrillic transliteration
@@ -16585,7 +16931,9 @@
 2 NOTE В книге по старому стилю: 13 OCT 1901.
 1 FAMC @F5272@
 0 @I5477@ INDI
-1 NAME Гавриил Евфимиевич
+1 NAME Гавриил Евфимиевич /Шибанов/
+2 SURN Шибанов
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Гавриил Евфимиевич
 2 ROMN Gavriil Yefimiyevich
 3 TYPE Cyrillic transliteration
@@ -16615,7 +16963,9 @@
 2 NOTE В книге по старому стилю: 13 JUL 1902.
 1 FAMC @F5267@
 0 @I5478@ INDI
-1 NAME Сергий Васильевич
+1 NAME Сергий Васильевич /Горшков/
+2 SURN Горшков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Сергий Васильевич
 2 ROMN Sergiy Vasilyevich
 3 TYPE Cyrillic transliteration
@@ -16645,7 +16995,9 @@
 2 NOTE В книге по старому стилю: 22 SEP 1902.
 1 FAMC @F5270@
 0 @I5479@ INDI
-1 NAME Иоанн Иванович
+1 NAME Иоанн Иванович /Сурков/
+2 SURN Сурков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Иоанн Иванович
 2 ROMN Ioann Ivanovich
 3 TYPE Cyrillic transliteration
@@ -16693,6 +17045,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Aleksandra Ivanovna
 3 SURN Surkova
+1 NAME Александра Ивановна /Суркова/
+2 TYPE maiden
+2 GIVN Александра Ивановна
+2 SURN Суркова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -16718,7 +17075,9 @@
 2 NOTE В книге по старому стилю: 19 APR 1904.
 1 FAMC @F5266@
 0 @I5481@ INDI
-1 NAME Алексей Евфимиевич
+1 NAME Алексей Евфимиевич /Шибанов/
+2 SURN Шибанов
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Алексей Евфимиевич
 2 ROMN Aleksey Yefimiyevich
 3 TYPE Cyrillic transliteration
@@ -17165,7 +17524,9 @@
 3 PAGE Л. 988 об., кадр 997, двор № 40
 1 FAMS @F5285@
 0 @I5490@ INDI
-1 NAME Иоанн Григорьевич
+1 NAME Иоанн Григорьевич /Горшков/
+2 SURN Горшков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Иоанн Григорьевич
 2 ROMN Ioann Grigorievich
 3 TYPE Cyrillic transliteration
@@ -17230,7 +17591,9 @@
 2 NOTE В книге по старому стилю: 19 OCT 1909.
 1 FAMC @F5276@
 0 @I5494@ INDI
-1 NAME Николай Сергиевич
+1 NAME Николай Сергиевич /Кулагин/
+2 SURN Кулагин
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Николай Сергиевич
 2 ROMN Nikolay Sergievich
 3 TYPE Cyrillic transliteration
@@ -17271,7 +17634,9 @@
 1 BURI
 2 DATE 12 JUL 1910
 0 @I5495@ INDI
-1 NAME Михаил Сергиевич
+1 NAME Михаил Сергиевич /Кулагин/
+2 SURN Кулагин
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Михаил Сергиевич
 2 ROMN Mikhail Sergievich
 3 TYPE Cyrillic transliteration
@@ -17312,7 +17677,10 @@
 1 BURI
 2 DATE 15 JUN 1910
 0 @I5496@ INDI
-1 NAME Пелагея Сергиевна
+1 NAME Пелагея Сергиевна /Кулагина/
+2 TYPE maiden
+2 SURN Кулагина
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Пелагея Сергиевна
 2 ROMN Pelageya Sergievna
 3 TYPE Cyrillic transliteration
@@ -17342,7 +17710,9 @@
 2 NOTE В книге по старому стилю: 2 OCT 1910.
 1 FAMC @F5277@
 0 @I5499@ INDI
-1 NAME Серафим Андреевич
+1 NAME Серафим Андреевич /Волков/
+2 SURN Волков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Серафим Андреевич
 2 ROMN Serafim Andreevich
 3 TYPE Cyrillic transliteration
@@ -17371,7 +17741,10 @@
 2 NOTE В книге по старому стилю: 19 JUL 1909.
 1 FAMC @F5278@
 0 @I5755@ INDI
-1 NAME Ирина Евфимиевна
+1 NAME Ирина Евфимиевна /Шибанова/
+2 TYPE maiden
+2 SURN Шибанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Ирина Евфимиевна
 2 ROMN Irina Evfimievna
 3 TYPE Cyrillic transliteration
@@ -17401,7 +17774,10 @@
 2 NOTE В книге по старому стилю: 11 APR 1905.
 1 FAMC @F5267@
 0 @I5756@ INDI
-1 NAME Матрона Евфимиевна
+1 NAME Матрона Евфимиевна /Шибанова/
+2 TYPE maiden
+2 SURN Шибанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Матрона Евфимиевна
 2 ROMN Matrona Evfimievna
 3 TYPE Cyrillic transliteration
@@ -17442,7 +17818,10 @@
 1 BURI
 2 DATE 4 JUL 1907
 0 @I5757@ INDI
-1 NAME Анастасия Евфимиевна
+1 NAME Анастасия Евфимиевна /Шибанова/
+2 TYPE maiden
+2 SURN Шибанова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Анастасия Евфимиевна
 2 ROMN Anastasia Evfimievna
 3 TYPE Cyrillic transliteration
@@ -17472,7 +17851,9 @@
 2 NOTE В книге по старому стилю: 3 APR 1909.
 1 FAMC @F5267@
 0 @I5758@ INDI
-1 NAME Пётр Иванович
+1 NAME Пётр Иванович /Сурков/
+2 SURN Сурков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Пётр Иванович
 2 ROMN Pyotr Ivanovich
 3 TYPE Cyrillic transliteration
@@ -17502,7 +17883,10 @@
 2 NOTE В книге по старому стилю: 26 JAN 1907.
 1 FAMC @F5266@
 0 @I5759@ INDI
-1 NAME Анна Ивановна
+1 NAME Анна Ивановна /Суркова/
+2 TYPE maiden
+2 SURN Суркова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Анна Ивановна
 2 ROMN Anna Ivanovna
 3 TYPE Cyrillic transliteration
@@ -17532,7 +17916,10 @@
 2 NOTE В книге по старому стилю: 26 JAN 1907.
 1 FAMC @F5266@
 0 @I5760@ INDI
-1 NAME Валентина Ивановна
+1 NAME Валентина Ивановна /Суркова/
+2 TYPE maiden
+2 SURN Суркова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Валентина Ивановна
 2 ROMN Valentina Ivanovna
 3 TYPE Cyrillic transliteration
@@ -17571,7 +17958,9 @@
 1 BURI
 2 DATE 21 MAR 1909
 0 @I5507@ INDI
-1 NAME Константин Иванович
+1 NAME Константин Иванович /Сурков/
+2 SURN Сурков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Константин Иванович
 2 ROMN Konstantin Ivanovich
 3 TYPE Cyrillic transliteration
@@ -17612,7 +18001,9 @@
 1 BURI
 2 DATE 30 JUL 1910
 0 @I5508@ INDI
-1 NAME Сергий Иванович
+1 NAME Сергий Иванович /Сурков/
+2 SURN Сурков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Сергий Иванович
 2 ROMN Sergiy Ivanovich
 3 TYPE Cyrillic transliteration
@@ -17658,6 +18049,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Zinaida Ivanovna
 3 SURN Surkova
+1 NAME Зинаида Ивановна /Суркова/
+2 TYPE maiden
+2 GIVN Зинаида Ивановна
+2 SURN Суркова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -17677,7 +18073,10 @@
 2 NOTE В книге по старому стилю: 22 SEP 1912.
 1 FAMC @F5266@
 0 @I5510@ INDI
-1 NAME Пелагея Васильевна
+1 NAME Пелагея Васильевна /Барышникова/
+2 TYPE maiden
+2 SURN Барышникова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Пелагея Васильевна
 2 ROMN Pelageya Vasilyevna
 3 TYPE Cyrillic transliteration
@@ -17707,7 +18106,9 @@
 2 NOTE В книге по старому стилю: 21 SEP 1906.
 1 FAMC @F5275@
 0 @I5511@ INDI
-1 NAME Павел Васильевич
+1 NAME Павел Васильевич /Барышников/
+2 SURN Барышников
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Павел Васильевич
 2 ROMN Pavel Vasilyevich
 3 TYPE Cyrillic transliteration
@@ -17742,7 +18143,10 @@
 1 BURI
 2 DATE 31 JAN 1910
 0 @I5512@ INDI
-1 NAME Александра Васильевна
+1 NAME Александра Васильевна /Барышникова/
+2 TYPE maiden
+2 SURN Барышникова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Александра Васильевна
 2 ROMN Aleksandra Vasilyevna
 3 TYPE Cyrillic transliteration
@@ -17772,7 +18176,9 @@
 2 NOTE В книге по старому стилю: 30 OCT 1910.
 1 FAMC @F5275@
 0 @I5513@ INDI
-1 NAME Димитрий Васильевич
+1 NAME Димитрий Васильевич /Барышников/
+2 SURN Барышников
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Димитрий Васильевич
 2 ROMN Dimitriy Vasilyevich
 3 TYPE Cyrillic transliteration
@@ -17838,7 +18244,9 @@
 1 BURI
 2 DATE 25 FEB 1918
 0 @I5515@ INDI
-1 NAME Евгений Васильевич
+1 NAME Евгений Васильевич /Горшков/
+2 SURN Горшков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Евгений Васильевич
 2 ROMN Evgeniy Vasilyevich
 3 TYPE Cyrillic transliteration
@@ -17868,7 +18276,10 @@
 2 NOTE В книге по старому стилю: 7 OCT 1906.
 1 FAMC @F5270@
 0 @I5518@ INDI
-1 NAME Анна Ивановна
+1 NAME Анна Ивановна /Кулагина/
+2 TYPE maiden
+2 SURN Кулагина
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Анна Ивановна
 2 ROMN Anna Ivanovna
 3 TYPE Cyrillic transliteration
@@ -17892,7 +18303,10 @@
 2 NOTE В книге по старому стилю: 30 JAN 1914.
 1 FAMC @F5279@
 0 @I5519@ INDI
-1 NAME Татиана Ивановна
+1 NAME Татиана Ивановна /Кулагина/
+2 TYPE maiden
+2 SURN Кулагина
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Татиана Ивановна
 2 ROMN Tatiana Ivanovna
 3 TYPE Cyrillic transliteration
@@ -17916,7 +18330,10 @@
 2 NOTE В книге по старому стилю: 3 JAN 1916.
 1 FAMC @F5279@
 0 @I5520@ INDI
-1 NAME Мария Ивановна
+1 NAME Мария Ивановна /Кулагина/
+2 TYPE maiden
+2 SURN Кулагина
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Мария Ивановна
 2 ROMN Mariya Ivanovna
 3 TYPE Cyrillic transliteration
@@ -17945,7 +18362,9 @@
 1 FAMC @F5279@
 1 NOTE В приходском экземпляре отчество отца выглядит как Ермилов, в консисторском как Иаковлев. Остальные имена, даты и восприемники совпадают.
 0 @I5523@ INDI
-1 NAME Пётр Алексеевич
+1 NAME Пётр Алексеевич /Кулагин/
+2 SURN Кулагин
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Пётр Алексеевич
 2 ROMN Pyotr Alekseevich
 3 TYPE Cyrillic transliteration
@@ -17976,6 +18395,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Valentina Alekseevna
 3 SURN Kulagina
+1 NAME Валентина Алексеевна /Кулагина/
+2 TYPE maiden
+2 GIVN Валентина Алексеевна
+2 SURN Кулагина
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -17993,7 +18417,9 @@
 2 SOUR @S5274@
 3 PAGE Л. 367, кадр 371, акт о смерти
 0 @I5527@ INDI
-1 NAME Александр Сергиевич
+1 NAME Александр Сергиевич /Шибанов/
+2 SURN Шибанов
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Александр Сергиевич
 2 ROMN Aleksandr Sergievich
 3 TYPE Cyrillic transliteration
@@ -18017,7 +18443,10 @@
 2 NOTE В книге по старому стилю: 23 APR 1916.
 1 FAMC @F5281@
 0 @I5530@ INDI
-1 NAME Серафима Антоновна
+1 NAME Серафима Антоновна /Егорова/
+2 TYPE maiden
+2 SURN Егорова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Серафима Антоновна
 2 ROMN Serafima Antonovna
 3 TYPE Cyrillic transliteration
@@ -18048,6 +18477,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Valentina Pavlovna
 3 SURN Egorova
+1 NAME Валентина Павловна /Егорова/
+2 TYPE maiden
+2 GIVN Валентина Павловна
+2 SURN Егорова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -18055,7 +18489,9 @@
 1 SOUR @S5274@
 1 FAMC @F5283@
 0 @I5531@ INDI
-1 NAME Алексей Антонович
+1 NAME Алексей Антонович /Егоров/
+2 SURN Егоров
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Алексей Антонович
 2 ROMN Aleksey Antonovich
 3 TYPE Cyrillic transliteration
@@ -18308,7 +18744,10 @@
 1 PUBL ГАКО, Ф-33, оп. 4, д. 576
 1 NOTE https://archive.admoblkaluga.ru/gako/object/37214170
 0 @I5542@ INDI
-1 NAME Наталия Евдокимовна
+1 NAME Наталия Евдокимовна /Волкова/
+2 TYPE maiden
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Наталия Евдокимовна
 2 ROMN Nataliya Evdokimovna
 3 TYPE Cyrillic transliteration
@@ -18338,7 +18777,10 @@
 1 SOUR @S5283@
 2 PAGE Л. 535 об.–536, кадр 538, жен. № 9
 0 @I5543@ INDI
-1 NAME Елисавета Евдокимовна
+1 NAME Елисавета Евдокимовна /Волкова/
+2 TYPE maiden
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Елисавета Евдокимовна
 2 ROMN Elisaveta Evdokimovna
 3 TYPE Cyrillic transliteration
@@ -18362,7 +18804,10 @@
 2 NOTE В книге по старому стилю: 26 AUG 1872.
 1 FAMC @F5287@
 0 @I5544@ INDI
-1 NAME Мария Евдокимовна
+1 NAME Мария Евдокимовна /Волкова/
+2 TYPE maiden
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Мария Евдокимовна
 2 ROMN Mariya Evdokimovna
 3 TYPE Cyrillic transliteration
@@ -18428,7 +18873,9 @@
 1 FAMS @F5294@
 1 NOTE У Петра 1898 г. отец Козьма и восприемник Алексей названы Евдокимовыми Волковыми из Рыловой. Козьма из Рыловой также поручитель на венчании Наталии Евдокимовой.
 0 @I5540@ INDI
-1 NAME Евдоким Васильев
+1 NAME Евдоким Васильев /Волков/
+2 SURN Волков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Евдоким Васильев
 2 ROMN Evdokim Vasilyev
 3 TYPE Cyrillic transliteration
@@ -18871,7 +19318,10 @@
 2 PAGE Л. 117 об.–118, кадр 133, жен. № 31
 1 FAMS @F5295@
 0 @I5559@ INDI
-1 NAME Анна Евдокимовна
+1 NAME Анна Евдокимовна /Волкова/
+2 TYPE maiden
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Анна Евдокимовна
 2 ROMN Anna Evdokimovna
 3 TYPE Cyrillic transliteration
@@ -18906,7 +19356,9 @@
 1 _OTHER_PARENT UNKNOWN
 1 NOTE Отец назван в записи о смерти. Именной записи о крещении пока нет.
 0 @I5560@ INDI
-1 NAME Пётр Евдокимович
+1 NAME Пётр Евдокимович /Волков/
+2 SURN Волков
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Пётр Евдокимович
 2 ROMN Pyotr Evdokimovich
 3 TYPE Cyrillic transliteration
@@ -19426,6 +19878,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Mariya Lavrentyevna
 3 SURN Gorshkova
+1 NAME Мария Лаврентьевна /Горшкова/
+2 TYPE maiden
+2 GIVN Мария Лаврентьевна
+2 SURN Горшкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -19451,7 +19908,10 @@
 1 PUBL ГАКО, Ф-33, оп. 6, д. 1373, гражданские акты, подшитые к метрикам Рыбина
 1 NOTE https://archive.admoblkaluga.ru/gako/object/7772993
 0 @I5580@ INDI
-1 NAME Анна Евдокимовна
+1 NAME Анна Евдокимовна /Волкова/
+2 TYPE maiden
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Анна Евдокимовна
 2 ROMN Anna Evdokimovna
 3 TYPE Cyrillic transliteration
@@ -19582,6 +20042,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Sofiya Kozminichna
 3 SURN Volkova
+1 NAME София Козьминична /Волкова/
+2 TYPE maiden
+2 GIVN София Козьминична
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -19684,6 +20149,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Ekaterina Alekseevna
 3 SURN Volkova
+1 NAME Екатерина Алексеевна /Волкова/
+2 TYPE maiden
+2 GIVN Екатерина Алексеевна
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -19714,6 +20184,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Vera Stepanovna
 3 SURN Baryshnikova
+1 NAME Вера Степановна /Барышникова/
+2 TYPE maiden
+2 GIVN Вера Степановна
+2 SURN Барышникова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -19780,6 +20255,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Mariya Kozminichna
 3 SURN Volkova
+1 NAME Мария Козьминична /Волкова/
+2 TYPE maiden
+2 GIVN Мария Козьминична
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -19806,6 +20286,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Zinaida Andreyevna
 3 SURN Volkova
+1 NAME Зинаида Андреевна /Волкова/
+2 TYPE maiden
+2 GIVN Зинаида Андреевна
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -19832,6 +20317,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Darya Alekseyevna
 3 SURN Volkova
+1 NAME Дарья Алексеевна /Волкова/
+2 TYPE maiden
+2 GIVN Дарья Алексеевна
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -19884,6 +20374,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Vera Kozminichna
 3 SURN Volkova
+1 NAME Вера Козьминична /Волкова/
+2 TYPE maiden
+2 GIVN Вера Козьминична
+2 SURN Волкова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED

@@ -85,7 +85,7 @@ function mountAncestors(people, links, owner, {onOpen, onHome, onClose, lifeSpan
     const depth=generation(n), all=[];flatten(n,PAD,depth,all);
     dims={w:Math.max(n.total+PAD*2+85,405),h:TOP+(depth+1)*ROW,rootX:n.x,rootY:n.y};
     cards.clear();view.replaceChildren();view.setAttribute("viewBox","0 0 "+dims.w+" "+dims.h);
-    view.setAttribute("role","group");view.setAttribute("aria-label","Предки: "+people[root].name);
+    view.setAttribute("role","group");view.setAttribute("aria-label","Предки: "+labelName(people[root]));
     const only=new Set(all.slice(1).map(a=>a.id));
     const left=new Set(all.filter(a=>a.branch==="left").map(a=>a.id));
     const right=new Set(all.filter(a=>a.branch==="right").map(a=>a.id));
@@ -107,12 +107,12 @@ function mountAncestors(people, links, owner, {onOpen, onHome, onClose, lifeSpan
     }
     for(const a of all){
       const p=people[a.id], palette=fills[a.branch], isRoot=!a.depth;
-      const tentative=a.status!=="confirmed"||displayStatus(p.status)==="hypothesis"||p.nameEvidence==="hypothesis";
+      const tentative=a.status!=="confirmed"||displayStatus(p.status)==="hypothesis"||(p.nameEvidence==="hypothesis"||p.surnameEvidence==="hypothesis");
       const g=s("g",{class:"anc-card",role:"button",tabindex:0,"data-person":a.id,"data-role":a.role,
         "data-depth":a.depth,"data-branch":a.branch,"data-status":a.status,
         "aria-controls":"graph-details","aria-expanded":"false",
-        "aria-label":p.name+(tentative?"; гипотеза":"")});
-      g.append(s("title",{},p.name+" · "+(isRoot?"Точка отсчёта":["Отец","Роль не указана","Мать"][a.role+1])+
+        "aria-label":labelName(p)+(tentative?"; гипотеза":"")});
+      g.append(s("title",{},labelName(p)+" · "+(isRoot?"Точка отсчёта":["Отец","Роль не указана","Мать"][a.role+1])+
         (a.status==="confirmed"?"":" · Гипотеза")+" · открыть карточку"));
       g.append(s("rect",{x:a.x-W/2,y:a.y-H/2,width:W,height:H,rx:11,
         class:"anc-box",fill:isRoot?"#dcebf6":"#fff",stroke:isRoot?"#4d7897":palette[1],"stroke-width":1.5}));
@@ -122,7 +122,7 @@ function mountAncestors(people, links, owner, {onOpen, onHome, onClose, lifeSpan
       }
       const role=isRoot?"ТОЧКА ОТСЧЁТА":a.role===-1?"ОТЕЦ":a.role===1?"МАТЬ":"РОЛЬ НЕ УКАЗАНА";
       g.append(svgText(a.x,a.y-18,role,{"font-weight":"800","font-size":10,fill:colors[a.branch]}));
-      label(g,a.x,a.y-1,p.name);
+      label(g,a.x,a.y-1,labelName(p));
       const dates=lifeSpan(p);
       if(dates&&!p.masked&&(p.birth.date||p.death.date))g.append(svgText(a.x,a.y+29,dates,{"font-size":10,fill:"#536776"}));
       g.addEventListener("click",()=>onOpen(a.id));

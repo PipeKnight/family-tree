@@ -235,7 +235,7 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 
 
-def public_name_parts(name, key, *, romanized=False, maiden=False):
+def public_name_parts(name, key, *, romanized=False, maiden=False, surname_evidence=False):
     """Check that optional components do not carry extra identifying data."""
     match = PLAIN_NAME.fullmatch(name.value)
     if not match:
@@ -249,6 +249,8 @@ def public_name_parts(name, key, *, romanized=False, maiden=False):
         if not match["surname"]:
             raise ValueError(f"{key}: a maiden name must specify a surname")
         expected["TYPE"] = "maiden"
+    if match["surname"] and not romanized and surname_evidence:
+        expected["_NAME_EVIDENCE"] = "HYPOTHESIS"
     seen = set()
     for part in name.children:
         if part.tag == "ROMN" and not romanized and part.tag not in seen:
@@ -401,7 +403,9 @@ def public_mode(node, key):
             if mode == "MASKED" and item.children:
                 raise ValueError(f"{key}: unsupported name field in MASKED person")
             if mode in {"NAMEONLY", "GRANDPARENT"}:
-                public_name_parts(item, key, maiden=item is not names[0] or item.get("TYPE") == "maiden")
+                public_name_parts(item, key,
+                                  maiden=item is not names[0] or item.get("TYPE") == "maiden",
+                                  surname_evidence=True)
         elif item.tag == "ASSO":
             association_kind(item, minimized=True)
         elif item.tag == "BURI":
@@ -437,6 +441,85 @@ def public_mode(node, key):
 
 def display_name(value):
     return " ".join(value.replace("/", " ").split())
+
+
+def recorded_surname(record):
+    parts = record.value.split("/")
+    return (record.get("SURN") or (parts[1] if len(parts) >= 3 else "")).strip()
+
+
+def comparable_surname(surname):
+    """Compare already recorded Russian surname forms; do not generate a spouse's name."""
+    key = surname.casefold().replace("ё", "е")
+    for ending, replacement in (("ова", "ов"), ("ева", "ев"), ("ина", "ин"),
+                                ("ская", "ский"), ("цкая", "цкий"), ("ая", "ый"), ("яя", "ий")):
+        if key.endswith(ending):
+            return key[:-len(ending)] + replacement
+    return key
+
+
+def attach_display_names(tree, people, aliases):
+    people_by_id = {key: people[ref] for ref, key in aliases.items() if ref in people}
+    for key, person in tree["people"].items():
+        if person["masked"]:
+            continue
+        records = [name for name in people_by_id[key].all("NAME") if name.value.strip()]
+        inferred = {recorded_surname(record) for record in records
+                    if record.get("_NAME_EVIDENCE") == "HYPOTHESIS" and recorded_surname(record)}
+        if inferred:
+            person["surnameEvidence"] = "hypothesis"
+        if not records:
+            continue
+        primary = records[0]
+        if primary.get("_NAME_EVIDENCE") == "HYPOTHESIS" and recorded_surname(primary):
+            person["displayName"] = person["name"] + " ?"
+        if person["sex"] != "F":
+            continue
+
+        def marked(values):
+            return " / ".join(value + " ?" if value in inferred else value for value in values)
+
+        def forms(types):
+            return list(dict.fromkeys(recorded_surname(record) for record in records
+                                      if record.get("TYPE").strip().casefold() in types
+                                      and recorded_surname(record)))
+
+        maiden = forms({"maiden"})
+        married = forms({"married"})
+        primary_surname = recorded_surname(primary)
+        unions = [tree["families"][fid] for fid in person["asParent"]
+                  if tree["families"][fid]["status"] == "confirmed"]
+        documented_marriage = any(union["marriageRecorded"] for union in unions)
+        partner_names = {comparable_surname(surname) for union in unions for partner in union["partners"]
+                         if partner != key and not tree["people"][partner]["masked"]
+                         and tree["people"][partner]["sex"] == "M"
+                         for surname in tree["people"][partner].get("surnames", [])}
+        # Legacy records often put the surname used in a union in the primary
+        # NAME. Reuse it only when recorded for this woman and corroborated by
+        # a documented marriage or a separately recorded maiden name.
+        if (not married and primary_surname and not primary.get("TYPE")
+                and primary_surname not in maiden and (documented_marriage or maiden)
+                and comparable_surname(primary_surname) in partner_names):
+            married = [primary_surname]
+
+        given = " ".join(primary.value.split("/", 1)[0].split())
+        if not given:
+            continue
+        if married:
+            label = f"{given} {marked(married)} ({marked(maiden) or 'н/д'})"
+        elif maiden and primary_surname and primary_surname not in maiden and not primary.get("TYPE"):
+            # Preserve a separately recorded surname even when its origin is
+            # unclear (e.g. a surname used in a will but no marriage found).
+            label = f"{given} {marked([primary_surname])} ({marked(maiden)})"
+        elif documented_marriage and maiden:
+            label = f"{given} н/д ({marked(maiden)})"
+        elif maiden and not primary_surname:
+            label = f"{given} {marked(maiden)}"
+        else:
+            continue
+        if label != person["name"]:
+            person["displayName"] = label
+
 
 def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     if bookmarks is not None:
@@ -526,7 +609,7 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
         ))
         tree["people"][key] = {
             "name": names[0] if names else "Имя неизвестно",
-            "aliases": names[1:],
+            "aliases": [name for name in dict.fromkeys(names[1:]) if name != names[0]],
             "maidenNames": [display_name(n.value) for n in node.all("NAME")
                             if n.value and n.get("TYPE") == "maiden"] if mode != "MASKED" else [],
             "romanized": romanized,
@@ -547,8 +630,7 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
             # never guess a surname from the last word of a display label.
             surnames = []
             for record in node.all("NAME"):
-                slash_parts = record.value.split("/")
-                surname = (record.get("SURN") or (slash_parts[1] if len(slash_parts) >= 3 else "")).strip()
+                surname = recorded_surname(record)
                 if surname and surname not in surnames:
                     surnames.append(surname)
             if surnames:
@@ -784,6 +866,7 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
         if any(not tree["people"][parent]["masked"]
                for parent in tree["families"][person["asChild"][0]]["partners"]):
             raise ValueError(f"{owner}: public OWNER parents must stay masked")
+    attach_display_names(tree, people, aliases)
     if include_ancestors:
         tree["ancestorLinks"] = ancestor_links
     return tree
@@ -810,11 +893,13 @@ def render_page(tree, output_path, page):
         for key, person in sorted(tree["people"].items(), key=lambda item: item[1]["name"].casefold()):
             if person["masked"]:
                 continue
-            names = escape(person["name"], quote=True)
+            names = escape(person.get("displayName", person["name"]), quote=True)
             variants = " · ".join(person["romanized"])
             if variants:
                 names += f' <span class="muted" lang="en">({escape(variants, quote=True)})</span>'
             identity = person["identityHint"] or ("Отчество: гипотеза" if person["nameEvidence"] else "")
+            if person.get("surnameEvidence"):
+                identity = " · ".join(filter(None, (identity, "Фамилия: гипотеза")))
             if identity:
                 names += f' <span class="identity-hint muted">({escape(identity, quote=True)})</span>'
             items.append(f'<li><a href="#{key}">{names}</a></li>')

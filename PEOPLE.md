@@ -2,9 +2,9 @@
 
 [Interactive tree / Древо](https://pipeknight.github.io/family-tree/)
 
-Names are shown as recorded. Appearance here does not establish a relationship.
+Names marked ? include a surname inferred from family evidence. Appearance here does not establish a relationship.
 
-Имена приведены по источникам. Наличие имени в списке не подтверждает родство.
+Знаком ? отмечены имена с предположительной фамилией, восстановленной по семейным связям. Наличие имени в списке не подтверждает родство.
 
 | Русское имя | Latin transliteration | Фамилия, имя, отчество |
 | --- | --- | --- |
@@ -16,13 +16,13 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Агафия Никитина | Agafiya Nikitina |  |
 | Агафья Васильева Сапожникова | Agafya Vasilyeva Sapozhnikova | Сапожникова Агафья Васильева |
 | Агафья Егорова Масленикова | Agafya Egorova Maslenikova | Масленикова Агафья Егорова |
-| Агния Васильевна | Agniya Vasilyevna |  |
+| Агния Васильевна Горшкова ? | Agniya Vasilyevna ? | Горшкова Агния Васильевна ? |
 | Аграфенья | Agrafenya |  |
 | Агрефена Ермилова | Agrefena Ermilova |  |
-| Агриппина Тимофеевна | Agrippina Timofeyevna |  |
+| Агриппина Тимофеевна Ломанова ? | Agrippina Timofeyevna ? | Ломанова Агриппина Тимофеевна ? |
 | Акилина Артемонова | Akilina Artemonova |  |
 | Акилина Васильева Сапожникова | Akilina Vasilyeva Sapozhnikova | Сапожникова Акилина Васильева |
-| Акилина Тимофеевна | Akilina Timofeyevna |  |
+| Акилина Тимофеевна Ломанова ? | Akilina Timofeyevna ? | Ломанова Акилина Тимофеевна ? |
 | Аким Нефедов | Akim Nefedov |  |
 | Аксинья Родионова | Aksinya Rodionova |  |
 | Аксинья Семёнова | Aksinya Semyonova |  |
@@ -37,12 +37,12 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
 | Александр Михайлов Шпанов | Aleksandr Mihaylov Shpanov | Шпанов Александр Михайлов |
 | Александр Николаев | Aleksandr Nikolayev |  |
-| Александр Сергиевич | Aleksandr Sergievich |  |
-| Александр Степанович | Aleksandr Stepanovich |  |
+| Александр Сергиевич Шибанов ? | Aleksandr Sergievich ? | Шибанов Александр Сергиевич ? |
+| Александр Степанович Барышников ? | Aleksandr Stepanovich ? | Барышников Александр Степанович ? |
 | Александр Филиппович Отставнов | Aleksandr Filippovich Otstavnov | Отставнов Александр Филиппович |
 | Александра Андреева | Aleksandra Andreeva |  |
 | Александра Антоновна Лупашина | Aleksandra Antonovna Lupashina | Лупашина Александра Антоновна |
-| Александра Васильевна | Aleksandra Vasilyevna |  |
+| Александра Васильевна Барышникова ? | Aleksandra Vasilyevna ? | Барышникова Александра Васильевна ? |
 | Александра Григорьевна Горшкова | Aleksandra Grigoryevna Gorshkova | Горшкова Александра Григорьевна |
 | Александра Дмитриева | Aleksandra Dmitrieva |  |
 | Александра Ермилова | Aleksandra Ermilova |  |
@@ -57,11 +57,11 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Александра Петровна Щербакова | Aleksandra Petrovna Shcherbakova | Щербакова Александра Петровна |
 | Александра Филиппова | Aleksandra Filippova |  |
 | Александра Фёдоровна Лупашина | Aleksandra Fyodorovna Lupashina | Лупашина Александра Фёдоровна |
-| Алексей Антонович | Aleksey Antonovich |  |
-| Алексей Васильевич | Aleksey Vasilyevich |  |
+| Алексей Антонович Егоров ? | Aleksey Antonovich ? | Егоров Алексей Антонович ? |
+| Алексей Васильевич Горшков ? | Aleksey Vasilyevich ? | Горшков Алексей Васильевич ? |
 | Алексей Евдокимов Волков |  | Волков Алексей Евдокимов |
 | Алексей Евдокимович Волков | Aleksey Evdokimovich Volkov | Волков Алексей Евдокимович |
-| Алексей Евфимиевич | Aleksey Yefimiyevich |  |
+| Алексей Евфимиевич Шибанов ? | Aleksey Yefimiyevich ? | Шибанов Алексей Евфимиевич ? |
 | Алексей Ермилов | Aleksey Ermilov |  |
 | Алексей Иванов Кулагин | Aleksey Ivanov Kulagin | Кулагин Алексей Иванов |
 | Алексей Николаев | Aleksey Nikolaev |  |
@@ -69,7 +69,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Алексей Феодоров | Aleksey Feodorov |  |
 | Ананий Андреев | Ananiy Andreev |  |
 | Анастасия Евсеева Солдатова | Anastasiya Evseyeva Soldatova | Солдатова Анастасия Евсеева |
-| Анастасия Евфимиевна | Anastasia Evfimievna |  |
+| Анастасия Евфимиевна Шибанова ? | Anastasia Evfimievna ? | Шибанова Анастасия Евфимиевна ? |
 | Анастасия Ивановна Отставнова | Anastasiya Ivanovna Otstavnova | Отставнова Анастасия Ивановна |
 | Анастасия Ивановна Самсонова | Anastasiya Ivanovna Samsonova | Самсонова Анастасия Ивановна |
 | Анастасия Стефанова Масленикова | Anastasiya Stefanova Maslenikova | Масленикова Анастасия Стефанова |
@@ -77,8 +77,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Анастасия Яковлева | Anastasia Yakovleva |  |
 | Андрей Евдокимов Волков | Andrey Evdokimov Volkov | Волков Андрей Евдокимов |
 | Андрей Иванов | Andrey Ivanov |  |
-| Андрей Иванович | Andrey Ivanovich |  |
 | Андрей Иванович Лупашин | Andrei Ivanovich Lupashin | Лупашин Андрей Иванович |
+| Андрей Иванович Сурков ? | Andrey Ivanovich ? | Сурков Андрей Иванович ? |
 | Андрей Ларионов | Andrey Larionov |  |
 | Андрей Покровский |  |  |
 | Андрей Сидоров Сапожников | Andrey Sidorov Sapozhnikov | Сапожников Андрей Сидоров |
@@ -91,19 +91,20 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Анисья Степанова Масленикова | Anisya Stepanova Maslenikova | Масленикова Анисья Степанова |
 | Анна | Anna |  |
 | Анна Афанасьева | Anna Afanasyeva |  |
-| Анна Васильевна | Anna Vasilyevna |  |
+| Анна Васильевна Барышникова ? | Anna Vasilyevna ? | Барышникова Анна Васильевна ? |
 | Анна Григорьева Меринова | Anna Grigoreva Merinova | Меринова Анна Григорьева |
 | Анна Григорьевна Горшкова | Anna Grigoryevna Gorshkova | Горшкова Анна Григорьевна |
 | Анна Григорьевна Меринова | Anna Grigorevna Merinova | Меринова Анна Григорьевна |
 | Анна Григорьевна Покровская |  | Покровская Анна Григорьевна |
 | Анна Григорьевна Ритт |  | Ритт Анна Григорьевна |
-| Анна Евдокимовна | Anna Evdokimovna |  |
+| Анна Евдокимовна Волкова ? | Anna Evdokimovna ? | Волкова Анна Евдокимовна ? |
 | Анна Егорова | Anna Egorova |  |
 | Анна Ефимова | Anna Efimova |  |
 | Анна Ефимова Масленикова | Anna Efimova Maslenikova | Масленикова Анна Ефимова |
 | Анна Иванова | Anna Ivanova |  |
-| Анна Ивановна | Anna Ivanovna |  |
+| Анна Ивановна Кулагина ? | Anna Ivanovna ? | Кулагина Анна Ивановна ? |
 | Анна Ивановна Лупашина | Anna Ivanovna Lupashina | Лупашина Анна Ивановна |
+| Анна Ивановна Суркова ? | Anna Ivanovna ? | Суркова Анна Ивановна ? |
 | Анна Ильина | Anna Ilyina |  |
 | Анна Константиновна Ломанова | Anna Konstantinovna Lomanova | Ломанова Анна Константиновна |
 | Анна Нефедова | Anna Nefedova |  |
@@ -114,14 +115,14 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Анна Павловна Масленникова | Anna Pavlovna Maslennikova | Масленникова Анна Павловна |
 | Анна Петрова | Anna Petrova |  |
 | Анна Покровская |  |  |
-| Анна Степановна | Anna Stepanovna |  |
+| Анна Степановна Барышникова ? | Anna Stepanovna ? | Барышникова Анна Степановна ? |
 | Анна Фаддеевна Лупашина | Anna Faddeevna Lupashina | Лупашина Анна Фаддеевна |
 | Анна Филиппова | Anna Filippova |  |
 | Антон |  |  |
 | Антон Евдокимов Егоров | Anton Evdokimov Egorov | Егоров Антон Евдокимов |
 | Антон Иванович Лупашин | Anton Ivanovich Lupashin | Лупашин Антон Иванович |
-| Антонина Ефимовна | Antonina Efimovna |  |
-| Антонина Ивановна | Antonina Ivanovna |  |
+| Антонина Ефимовна Ломанова ? | Antonina Efimovna ? | Ломанова Антонина Ефимовна ? |
+| Антонина Ивановна Суркова ? | Antonina Ivanovna ? | Суркова Антонина Ивановна ? |
 | Аполлон Тимофеев | Apollon Timofeev |  |
 | Арина | Arina |  |
 | Арина Ларионовна Масленникова | Arina Larionovna Maslennikova | Масленникова Арина Ларионовна |
@@ -132,19 +133,20 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Афанасий Никитин | Afanasiy Nikitin |  |
 | Афанасий Степанов Горшков | Afanasiy Stepanov Gorshkov | Горшков Афанасий Степанов |
 | Афанасья Максимовна Клюкина | Afanasya Maksimovna Klyukina | Клюкина Афанасья Максимовна |
+| Афанасья Максимовна Масленникова ? |  | Масленникова Афанасья Максимовна ? |
 | Афросинья | Afrosinya |  |
 | Афросинья Федорова | Afrosinya Fedorova |  |
-| Борис Григорьевич | Boris Grigoryevich |  |
+| Борис Григорьевич Горшков ? | Boris Grigoryevich ? | Горшков Борис Григорьевич ? |
 | Борис Петрович Ломанов | Boris Petrovich Lomanov | Ломанов Борис Петрович |
 | Борис Степанович Барышников | Boris Stepanovich Baryshnikov | Барышников Борис Степанович |
-| Борис Фёдорович | Boris Fyodorovich |  |
+| Борис Фёдорович Ломанов ? | Boris Fyodorovich ? | Ломанов Борис Фёдорович ? |
 | Валентин Васильевич Лупашин | Valentin Vasilevich Lupashin | Лупашин Валентин Васильевич |
 | Валентин Павлович Масленников | Valentin Pavlovich Maslennikov | Масленников Валентин Павлович |
 | Валентин Петрович Ломанов | Valentin Petrovich Lomanov | Ломанов Валентин Петрович |
 | Валентина Алексеевна Кулагина | Valentina Alekseevna Kulagina | Кулагина Валентина Алексеевна |
-| Валентина Ивановна | Valentina Ivanovna |  |
 | Валентина Ивановна Лупашина | Valentina Ivanovna Lupashina | Лупашина Валентина Ивановна |
 | Валентина Ивановна Масленникова | Valentina Ivanovna Maslennikova | Масленникова Валентина Ивановна |
+| Валентина Ивановна Суркова ? | Valentina Ivanovna ? | Суркова Валентина Ивановна ? |
 | Валентина Павловна Егорова | Valentina Pavlovna Egorova | Егорова Валентина Павловна |
 | Валентина Петровна Покровкая |  | Покровкая Валентина Петровна |
 | Валентина Петровна Черепанова |  | Черепанова Валентина Петровна |
@@ -161,7 +163,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Варвара Федотова Масленикова | Varvara Fedotova Maslenikova | Масленикова Варвара Федотова |
 | Василей Павлов Сапожников | Vasiley Pavlov Sapozhnikov | Сапожников Василей Павлов |
 | Василий Алексеевич Лупашин | Vasily Alexeyevich Lupashin | Лупашин Василий Алексеевич |
-| Василий Васильевич | Vasiliy Vasilyevich |  |
+| Василий Васильевич Барышников ? | Vasiliy Vasilyevich ? | Барышников Василий Васильевич ? |
 | Василий Григорьев | Vasiliy Grigoryev |  |
 | Василий Гриднев |  |  |
 | Василий Дмитриев | Vasiliy Dmitriyev |  |
@@ -190,7 +192,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Вера Козьминична Волкова | Vera Kozminichna Volkova | Волкова Вера Козьминична |
 | Вера Савиных |  |  |
 | Вера Степановна Барышникова | Vera Stepanovna Baryshnikova | Барышникова Вера Степановна |
-| Виктор Васильевич | Viktor Vasilevich |  |
+| Виктор Васильевич Лупашин ? | Viktor Vasilevich ? | Лупашин Виктор Васильевич ? |
 | Виталий Покровский |  |  |
 | Владимир Валентинович Масленников | Vladimir Valentinovich Maslennikov | Масленников Владимир Валентинович |
 | Владимир Гриднев |  |  |
@@ -198,8 +200,8 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
 | Владимир Николаев | Vladimir Nikolayev |  |
 | Владимир Обозный |  |  |
-| Гавриил Евфимиевич | Gavriil Yefimiyevich |  |
-| Гавриил Иванович | Gavriil Ivanovich |  |
+| Гавриил Евфимиевич Шибанов ? | Gavriil Yefimiyevich ? | Шибанов Гавриил Евфимиевич ? |
+| Гавриил Иванович Сурков ? | Gavriil Ivanovich ? | Сурков Гавриил Иванович ? |
 | Гавриил Яковлев Кулагин | Gavriil Yakovlev Kulagin | Кулагин Гавриил Яковлев |
 | Гаврил Сергеевич Лупашин | Gavril Sergeyevich Lupashin | Лупашин Гаврил Сергеевич |
 | Гаврил Титов | Gavril Titov |  |
@@ -213,7 +215,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Геннадий Валентинович Масленников | Gennadiy Valentinovich Maslennikov | Масленников Геннадий Валентинович |
 | Глафира Семеновна Лупашина | Glafira Semenovna Lupashina | Лупашина Глафира Семеновна |
 | Глафира Семеновна Хохлова | Glafira Semenovna Khokhlova | Хохлова Глафира Семеновна |
-| Гликерия Васильевна | Glikeriya Vasilyevna |  |
+| Гликерия Васильевна Горшкова ? | Glikeriya Vasilyevna ? | Горшкова Гликерия Васильевна ? |
 | Григорий Авдокимов | Grigoriy Avdokimov |  |
 | Григорий Ефимов Маслеников | Grigory Efimov Maslenikov | Маслеников Григорий Ефимов |
 | Григорий Иларионов | Grigoriy Ilarionov |  |
@@ -239,19 +241,19 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Дарья Сидорова | Darya Sidorova |  |
 | Дементий Васильев | Dementiy Vasilyev |  |
 | Димитрий Алексеевич Волков | Dimitriy Alekseyevich Volkov | Волков Димитрий Алексеевич |
-| Димитрий Васильевич | Dimitriy Vasilyevich |  |
+| Димитрий Васильевич Барышников ? | Dimitriy Vasilyevich ? | Барышников Димитрий Васильевич ? |
 | Димитрий Тимофеев Ломанов | Dimitriy Timofeyev Lomanov | Ломанов Димитрий Тимофеев |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
 | Дмитрий Покровский |  |  |
 | Дмитрий Сергеев | Dmitriy Sergeev |  |
 | Дмитрий Степанов | Dmitriy Stepanov |  |
-| Евгений Васильевич | Evgeniy Vasilyevich |  |
+| Евгений Васильевич Горшков ? | Evgeniy Vasilyevich ? | Горшков Евгений Васильевич ? |
 | Евгений Игоревич Лупашин | Evgenii Igorevich Lupashin | Лупашин Евгений Игоревич |
 | Евгения Филиппова Полякова | Evgeniya Filippova Polyakova | Полякова Евгения Филиппова |
 | Евдокея Васильева Щекалева | Evdokeya Vasilyeva Shchekaleva | Щекалева Евдокея Васильева |
 | Евдокея Фёдорова | Evdokeya Fyodorova |  |
-| Евдоким Васильев | Evdokim Vasilyev |  |
+| Евдоким Васильев Волков ? | Evdokim Vasilyev ? | Волков Евдоким Васильев ? |
 | Евдокия Алексеева | Evdokiya Alekseeva |  |
 | Евдокия Ефимова Меринова | Evdokiya Efimova Merinova | Меринова Евдокия Ефимова |
 | Евдокия Ефремова | Yevdokiya Yefremova |  |
@@ -262,14 +264,14 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Евдокия Петрова | Evdokiya Petrova |  |
 | Евдокия Тимофеева | Evdokiya Timofeeva |  |
 | Евдокия Тимофеевна | Evdokiya Timofeevna |  |
-| Евдокия Тимофеевна | Evdokiya Timofeyevna |  |
+| Евдокия Тимофеевна Ломанова ? | Evdokiya Timofeyevna ? | Ломанова Евдокия Тимофеевна ? |
 | Евдокия Устиновна | Evdokiya Ustinovna |  |
 | Евдокия Фёдорова | Evdokiya Fyodorova |  |
-| Евсевий Гаврилович | Evseviy Gavrilovich |  |
+| Евсевий Гаврилович Кулагин ? | Evseviy Gavrilovich ? | Кулагин Евсевий Гаврилович ? |
 | Евфим |  |  |
 | Евфимий Максимов Шибанов | Evfimiy Maksimov Shibanov | Шибанов Евфимий Максимов |
 | Евфимий Сергиев | Evfimiy Sergiev |  |
-| Евфросиния Ефимовна | Evfrosiniya Efimovna |  |
+| Евфросиния Ефимовна Ломанова ? | Evfrosiniya Efimovna ? | Ломанова Евфросиния Ефимовна ? |
 | Евфросиния Карповна | Evfrosiniya Karpovna |  |
 | Евфросиния Нилова | Evfrosiniya Nilova |  |
 | Егор | Egor |  |
@@ -282,7 +284,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Екатерина Алексеевна Волкова | Ekaterina Alekseevna Volkova | Волкова Екатерина Алексеевна |
 | Екатерина Андреева | Ekaterina Andreeva |  |
 | Екатерина Карпова | Ekaterina Karpova |  |
-| Екатерина Максимовна | Ekaterina Maksimovna |  |
+| Екатерина Максимовна Масленникова ? | Ekaterina Maksimovna ? | Масленникова Екатерина Максимовна ? |
 | Екатерина Михайлова Шпанова | Ekaterina Mihaylova Shpanova | Шпанова Екатерина Михайлова |
 | Екатерина Никифорова | Ekaterina Nikiforova |  |
 | Елеазар Симеонович | Eleazar Simeonovich |  |
@@ -295,7 +297,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Елизавета Кнутарева |  |  |
 | Елизавета Покровская |  |  |
 | Елисавета Андреева | Elisaveta Andreeva |  |
-| Елисавета Евдокимовна | Elisaveta Evdokimovna |  |
+| Елисавета Евдокимовна Волкова ? | Elisaveta Evdokimovna ? | Волкова Елисавета Евдокимовна ? |
 | Елисей Степанов | Elisey Stepanov |  |
 | Енакентий Геблер |  |  |
 | Ермил Петров | Ermil Petrov |  |
@@ -317,7 +319,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Ефрем Афанасьев | Efrem Afanasev |  |
 | Ефрем Нефедов | Efrem Nefedov |  |
 | Ефрем Павлов | Efrem Pavlov |  |
-| Ефросинья Иванова | Efrosinya Ivanova |  |
+| Ефросинья Иванова Лагуткина ? | Efrosinya Ivanova ? | Лагуткина Ефросинья Иванова ? |
 | Зинаида Андреевна Волкова | Zinaida Andreyevna Volkova | Волкова Зинаида Андреевна |
 | Зинаида Григорьевна Горшкова | Zinaida Grigoryevna Gorshkova | Горшкова Зинаида Григорьевна |
 | Зинаида Ивановна Суркова | Zinaida Ivanovna Surkova | Суркова Зинаида Ивановна |
@@ -363,6 +365,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Иван Степанов | Ivan Stepanov |  |
 | Иван Феодорович Лупашин | Ivan Feodorovich Lupashin | Лупашин Иван Феодорович |
 | Иван Фёдоров | Ivan Fyodorov |  |
+| Иван Фёдоров Вострокопытов ? | Ivan Fyodorov ? | Вострокопытов Иван Фёдоров ? |
 | Иван Фёдоров Меринов | Ivan Fyodorov Merinov | Меринов Иван Фёдоров |
 | Иван Фёдорович Лупашин | Ivan Fyodorovich Lupashin | Лупашин Иван Фёдорович |
 | Иван Фёдорович Меринов | Ivan Fyodorovich Merinov | Меринов Иван Фёдорович |
@@ -381,19 +384,19 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Имя неизвестно |  |  |
 | Имя неизвестно Калинин | Name unknown Kalinin | Калинин Имя неизвестно |
 | Иннокентий Покровский |  |  |
-| Иоаким Степанович | Ioakim Stepanovich |  |
+| Иоаким Степанович Барышников ? | Ioakim Stepanovich ? | Барышников Иоаким Степанович ? |
 | Иоанн Алексеевич | Ioann Alekseevich |  |
-| Иоанн Гаврилович | Ioann Gavrilovich |  |
-| Иоанн Григорьевич | Ioann Grigorievich |  |
-| Иоанн Иванович | Ioann Ivanovich |  |
+| Иоанн Гаврилович Кулагин ? | Ioann Gavrilovich ? | Кулагин Иоанн Гаврилович ? |
+| Иоанн Григорьевич Горшков ? | Ioann Grigorievich ? | Горшков Иоанн Григорьевич ? |
+| Иоанн Иванович Сурков ? | Ioann Ivanovich ? | Сурков Иоанн Иванович ? |
 | Иоанн Константинович Ломанов | Ioann Konstantinovich Lomanov | Ломанов Иоанн Константинович |
-| Иоанн Степанович | Ioann Stepanovich |  |
+| Иоанн Степанович Барышников ? | Ioann Stepanovich ? | Барышников Иоанн Степанович ? |
 | Иов Матвеев Маслеников | Iov Matveev Maslenikov | Маслеников Иов Матвеев |
 | Ирина Васильева Сапожникова | Irina Vasilyeva Sapozhnikova | Сапожникова Ирина Васильева |
 | Ирина Дмитриева | Irina Dmitrieva |  |
-| Ирина Евфимиевна | Irina Evfimievna |  |
+| Ирина Евфимиевна Шибанова ? | Irina Evfimievna ? | Шибанова Ирина Евфимиевна ? |
 | Ирина Иванова | Irina Ivanova |  |
-| Ирина Ивановна | Irina Ivanovna |  |
+| Ирина Ивановна Суркова ? | Irina Ivanovna ? | Суркова Ирина Ивановна ? |
 | Ирина Кирилловна Замараева |  | Замараева Ирина Кирилловна |
 | Ирина Константиновна Ломанова | Irina Konstantinovna Lomanova | Ломанова Ирина Константиновна |
 | Ирина Ларионовна Масленникова | Irina Larionovna Maslennikova | Масленникова Ирина Ларионовна |
@@ -402,7 +405,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Ирина Сергеевна Лупашина | Irina Sergeevna Lupashina | Лупашина Ирина Сергеевна |
 | Ирина Симеоновна | Irina Simeonovna |  |
 | Ирина Степанова | Irina Stepanova |  |
-| Ирина Степановна | Irina Stepanovna |  |
+| Ирина Степановна Горшкова ? | Irina Stepanovna ? | Горшкова Ирина Степановна ? |
 | Карнила Васильев | Karnila Vasilev |  |
 | Карп Семёнов | Karp Semyonov |  |
 | Катерина Афанасьева | Katerina Afanasyeva |  |
@@ -413,14 +416,14 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Козьма Евдокимов Волков |  | Волков Козьма Евдокимов |
 | Козьма Евдокимович Волков | Kozma Evdokimovich Volkov | Волков Козьма Евдокимович |
 | Кондратий Ефремов | Kondratiy Efremov |  |
-| Константин Афанасьевич | Konstantin Afanasyevich |  |
+| Константин Афанасьевич Горшков ? | Konstantin Afanasyevich ? | Горшков Константин Афанасьевич ? |
 | Константин Григорьевич Маслеников | Konstantin Grigoryevich Maslenikov | Маслеников Константин Григорьевич |
-| Константин Иванович | Konstantin Ivanovich |  |
+| Константин Иванович Сурков ? | Konstantin Ivanovich ? | Сурков Константин Иванович ? |
 | Константин Осипов Масленников | Konstantin Osipov Maslennikov | Масленников Константин Осипов |
-| Константин Степанович | Konstantin Stepanovich |  |
+| Константин Степанович Горшков ? | Konstantin Stepanovich ? | Горшков Константин Степанович ? |
 | Константин Тимофеев Ломанов | Konstantin Timofeev Lomanov | Ломанов Константин Тимофеев |
-| Константин Тимофеевич | Konstantin Timofeyevich |  |
-| Ксения Васильевна | Kseniya Vasilyevna |  |
+| Константин Тимофеевич Ломанов ? | Konstantin Timofeyevich ? | Ломанов Константин Тимофеевич ? |
+| Ксения Васильевна Горшкова ? | Kseniya Vasilyevna ? | Горшкова Ксения Васильевна ? |
 | Ксения Димитриева | Kseniya Dimitrieva |  |
 | Ксения Ивановна Ломанова | Kseniya Ivanovna Lomanova | Ломанова Ксения Ивановна |
 | Ксения Иларионова | Kseniya Ilarionova |  |
@@ -429,7 +432,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Ксенья Егорова Масленикова | Ksenya Egorova Maslenikova | Масленикова Ксенья Егорова |
 | Ксенья Ефимова Масленикова | Ksenya Efimova Maslenikova | Масленикова Ксенья Ефимова |
 | Лаврентий Горшков | Lavrentiy Gorshkov |  |
-| Лаврентий Евфимиевич | Lavrentiy Evfimievich |  |
+| Лаврентий Евфимиевич Шибанов ? | Lavrentiy Evfimievich ? | Шибанов Лаврентий Евфимиевич ? |
 | Ларион Иванов Меринов | Larion Ivanov Merinov | Меринов Ларион Иванов |
 | Ларион Родионов | Larion Rodionov |  |
 | Лев Давыдов Фокин | Lev Davydov Fokin | Фокин Лев Давыдов |
@@ -464,7 +467,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Максим Фёдорович Масленников | Maksim Fyodorovich Maslennikov | Масленников Максим Фёдорович |
 | Мариамна Сидорова Сапожникова | Mariamna Sidorova Sapozhnikova | Сапожникова Мариамна Сидорова |
 | Марина Аверьяновна Ломанова | Marina Averyanovna Lomanova | Ломанова Марина Аверьяновна |
-| Марина Ефимовна | Marina Efimovna |  |
+| Марина Ефимовна Ломанова ? | Marina Efimovna ? | Ломанова Марина Ефимовна ? |
 | Марина Матвеева Масленикова | Marina Matveeva Maslenikova | Масленикова Марина Матвеева |
 | Марина Никонова | Marina Nikonova |  |
 | Марина Тимофеева Масленикова | Marina Timofeeva Maslenikova | Масленикова Марина Тимофеева |
@@ -477,9 +480,9 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Мария Григорьевна Горшкова | Maria Grigoryevna Gorshkova | Горшкова Мария Григорьевна |
 | Мария Григорьевна Ломанова | Mariya Grigorevna Lomanova | Ломанова Мария Григорьевна |
 | Мария Евдокимова Петропавлова | Mariya Evdokimova Petropavlova | Петропавлова Мария Евдокимова |
-| Мария Евдокимовна | Mariya Evdokimovna |  |
+| Мария Евдокимовна Волкова ? | Mariya Evdokimovna ? | Волкова Мария Евдокимовна ? |
 | Мария Ефимовна Ломанова | Mariya Efimovna Lomanova | Ломанова Мария Ефимовна |
-| Мария Ивановна | Mariya Ivanovna |  |
+| Мария Ивановна Кулагина ? | Mariya Ivanovna ? | Кулагина Мария Ивановна ? |
 | Мария Козьминична Волкова | Mariya Kozminichna Volkova | Волкова Мария Козьминична |
 | Мария Лаврентьевна Горшкова | Mariya Lavrentyevna Gorshkova | Горшкова Мария Лаврентьевна |
 | Мария Никитична | Mariya Nikitichna |  |
@@ -510,7 +513,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Матрена Андреевна Лупашина | Matrena Andreevna Lupashina | Лупашина Матрена Андреевна |
 | Матрена Васильева Щекалева | Matrena Vasilyeva Shchekaleva | Щекалева Матрена Васильева |
 | Матрена Никитина | Matrena Nikitina |  |
-| Матрона Евфимиевна | Matrona Evfimievna |  |
+| Матрона Евфимиевна Шибанова ? | Matrona Evfimievna ? | Шибанова Матрона Евфимиевна ? |
 | Матрона Михайлова | Matrona Mikhailova |  |
 | Матрёна | Matryona |  |
 | Матрёна Андреевна Лупашина | Matryona Andreevna Lupashina | Лупашина Матрёна Андреевна |
@@ -523,12 +526,12 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Михаил Васильевич Фальков | Mikhail Vasilyevich Falkov | Фальков Михаил Васильевич |
 | Михаил Егоров Храбсков | Mikhail Yegorov Khrabskov | Храбсков Михаил Егоров |
 | Михаил Егорович Храбсков | Mikhail Yegorovich Khrabskov | Храбсков Михаил Егорович |
-| Михаил Ефимович | Mikhail Efimovich |  |
+| Михаил Ефимович Ломанов ? | Mikhail Efimovich ? | Ломанов Михаил Ефимович ? |
 | Михаил Иванович Лупашин | Mikhail Ivanovich Lupashin | Лупашин Михаил Иванович |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Михаил Михайлов Шпанов | Mihail Mihaylov Shpanov | Шпанов Михаил Михайлов |
 | Михаил Осипович Лупашин | Mikhail Osipovich Lupashin | Лупашин Михаил Осипович |
-| Михаил Сергиевич | Mikhail Sergievich |  |
+| Михаил Сергиевич Кулагин ? | Mikhail Sergievich ? | Кулагин Михаил Сергиевич ? |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаил Шпанов | Mihail Shpanov |  |
 | Михаило Сидоров Сапожников | Mikhailo Sidorov Sapozhnikov | Сапожников Михаило Сидоров |
@@ -537,12 +540,13 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Настасья | Nastasya |  |
 | Настасья Артемьева | Nastasya Artemyeva |  |
 | Настасья Тимофеева | Nastasya Timofeeva |  |
-| Наталия Евдокимовна | Nataliya Evdokimovna |  |
-| Наталия Фёдоровна | Nataliya Fyodorovna |  |
+| Наталия Евдокимовна Волкова ? | Nataliya Evdokimovna ? | Волкова Наталия Евдокимовна ? |
+| Наталия Фёдоровна Ломанова ? | Nataliya Fyodorovna ? | Ломанова Наталия Фёдоровна ? |
 | Наталья | Natalya |  |
 | Наталья Александрова |  |  |
 | Наталья Александрова | Natalya Aleksandrova |  |
 | Наталья Евдокимовна Барышникова | Natalya Evdokimovna Baryshnikova | Барышникова Наталья Евдокимовна |
+| Наталья Евдокимовна Волкова ? |  | Волкова Наталья Евдокимовна ? |
 | Наталья Иванова | Natalya Ivanova |  |
 | Наталья Ивановна Лупашина | Natalya Ivanovna Lupashina | Лупашина Наталья Ивановна |
 | Наталья Кнутарев |  |  |
@@ -558,18 +562,18 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Никифор Степанов | Nikifor Stepanov |  |
 | Николай Алексеевич | Nikolay Alekseyevich |  |
 | Николай Афанасьев | Nikolay Afanasyev |  |
-| Николай Васильевич | Nikolai Vasilevich |  |
+| Николай Васильевич Лупашин ? | Nikolai Vasilevich ? | Лупашин Николай Васильевич ? |
 | Николай Ефимов | Nikolay Efimov |  |
 | Николай Ефремов | Nikolay Efremov |  |
 | Николай Петров | Nikolay Petrov |  |
 | Николай Петрович Иванов | Nikolay Petrovich Ivanov | Иванов Николай Петрович |
 | Николай Сергеев | Nikolay Sergeev |  |
-| Николай Сергиевич | Nikolay Sergievich |  |
+| Николай Сергиевич Кулагин ? | Nikolay Sergievich ? | Кулагин Николай Сергиевич ? |
 | Никон Васильев | Nikon Vasilyev |  |
 | Нил Александров | Nil Aleksandrov |  |
 | Нина Петровна Ломанова | Nina Petrovna Lomanova | Ломанова Нина Петровна |
-| Олимпиада Максимовна | Olimpiada Maksimovna |  |
-| Ольга Ефимовна | Olga Efimovna |  |
+| Олимпиада Максимовна Масленникова ? | Olimpiada Maksimovna ? | Масленникова Олимпиада Максимовна ? |
+| Ольга Ефимовна Ломанова ? | Olga Efimovna ? | Ломанова Ольга Ефимовна ? |
 | Ольга Никонова | Olga Nikonova |  |
 | Ольга Павловна | Olga Pavlovna |  |
 | Ольга Стефанова | Olga Stefanova |  |
@@ -581,9 +585,9 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Офимья Ефимова Масленикова | Ofimya Efimova Maslenikova | Масленикова Офимья Ефимова |
 | Офимья Михайлова | Ofimya Mikhaylova |  |
 | Павел Антонов Егоров | Pavel Antonov Egorov | Егоров Павел Антонов |
-| Павел Васильевич | Pavel Vasilyevich |  |
+| Павел Васильевич Барышников ? | Pavel Vasilyevich ? | Барышников Павел Васильевич ? |
 | Павел Ефимов | Pavel Efimov |  |
-| Павел Ефимович | Pavel Efimovich |  |
+| Павел Ефимович Ломанов ? | Pavel Efimovich ? | Ломанов Павел Ефимович ? |
 | Павел Ильин | Pavel Ilyin |  |
 | Павел Осипович Масленников | Pavel Osipovich Maslennikov | Масленников Павел Осипович |
 | Павел Панфилов | Pavel Panfilov |  |
@@ -596,14 +600,15 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Пелагея | Pelageya |  |
 | Пелагея Андреевна Лупашина | Pelageya Andreevna Lupashina | Лупашина Пелагея Андреевна |
 | Пелагея Афанасьева | Pelageya Afanasyeva |  |
-| Пелагея Васильевна | Pelageya Vasilyevna |  |
+| Пелагея Васильевна Барышникова ? | Pelageya Vasilyevna ? | Барышникова Пелагея Васильевна ? |
+| Пелагея Васильевна Горшкова ? | Pelageya Vasilyevna ? | Горшкова Пелагея Васильевна ? |
 | Пелагея Гаврилова Титова | Pelageya Gavrilova Titova | Титова Пелагея Гаврилова |
 | Пелагея Гавриловна Титова | Pelageya Gavrilovna Titova | Титова Пелагея Гавриловна |
 | Пелагея Евдокимова | Pelageya Evdokimova |  |
-| Пелагея Евфимиевна | Pelageya Yefimiyevna |  |
-| Пелагея Ивановна | Pelageya Ivanovna |  |
+| Пелагея Евфимиевна Шибанова ? | Pelageya Yefimiyevna ? | Шибанова Пелагея Евфимиевна ? |
+| Пелагея Ивановна Суркова ? | Pelageya Ivanovna ? | Суркова Пелагея Ивановна ? |
 | Пелагея Николаева | Pelageya Nikolaeva |  |
-| Пелагея Сергиевна | Pelageya Sergievna |  |
+| Пелагея Сергиевна Кулагина ? | Pelageya Sergievna ? | Кулагина Пелагея Сергиевна ? |
 | Пелагея Фёдорова Меринова | Pelageya Fyodorova Merinova | Меринова Пелагея Фёдорова |
 | Пелагея Фёдоровна Меринова | Pelageya Fyodorovna Merinova | Меринова Пелагея Фёдоровна |
 | Платон Ильин | Platon Ilyin |  |
@@ -613,12 +618,12 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Прасковья Матвеева Масленикова | Praskovya Matveeva Maslenikova | Масленикова Прасковья Матвеева |
 | Прасковья Семёнова | Praskovya Semyonova |  |
 | Пётр | Pyotr |  |
-| Пётр Алексеевич | Pyotr Alekseevich |  |
+| Пётр Алексеевич Кулагин ? | Pyotr Alekseevich ? | Кулагин Пётр Алексеевич ? |
 | Пётр Васильев | Pyotr Vasilyev |  |
-| Пётр Евдокимович | Pyotr Evdokimovich |  |
-| Пётр Евфимиевич | Pyotr Yefimiyevich |  |
+| Пётр Евдокимович Волков ? | Pyotr Evdokimovich ? | Волков Пётр Евдокимович ? |
+| Пётр Евфимиевич Шибанов ? | Pyotr Yefimiyevich ? | Шибанов Пётр Евфимиевич ? |
 | Пётр Ефимов | Pyotr Efimov |  |
-| Пётр Иванович | Pyotr Ivanovich |  |
+| Пётр Иванович Сурков ? | Pyotr Ivanovich ? | Сурков Пётр Иванович ? |
 | Пётр Козьмич Волков | Pyotr Kozmich Volkov | Волков Пётр Козьмич |
 | Пётр Константинович Ломанов | Pyotr Konstantinovich Lomanov | Ломанов Пётр Константинович |
 | Пётр Максимов | Pyotr Maksimov |  |
@@ -626,7 +631,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Пётр Николаев Иванов | Pyotr Nikolaev Ivanov | Иванов Пётр Николаев |
 | Пётр Павлович Масленников | Pyotr Pavlovich Maslennikov | Масленников Пётр Павлович |
 | Пётр Симеонович | Pyotr Simeonovich |  |
-| Пётр Степанович | Pyotr Stepanovich |  |
+| Пётр Степанович Горшков ? | Pyotr Stepanovich ? | Горшков Пётр Степанович ? |
 | Пётр Филиппов Сурков | Pyotr Filippov Surkov | Сурков Пётр Филиппов |
 | Пётр Фёдоров | Pyotr Fyodorov |  |
 | Родион Васильев Щекалев | Rodion Vasilyev Shchekalev | Щекалев Родион Васильев |
@@ -647,10 +652,10 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Семён Ильин | Semyon Ilyin |  |
 | Семён Никонов | Semyon Nikonov |  |
 | Семён Сергеев | Semyon Sergeev |  |
-| Серафим Андреевич | Serafim Andreevich |  |
+| Серафим Андреевич Волков ? | Serafim Andreevich ? | Волков Серафим Андреевич ? |
 | Серафим Ефимович Ломанов | Serafim Efimovich Lomanov | Ломанов Серафим Ефимович |
-| Серафима Антоновна | Serafima Antonovna |  |
-| Серафима Степановна | Serafima Stepanovna |  |
+| Серафима Антоновна Егорова ? | Serafima Antonovna ? | Егорова Серафима Антоновна ? |
+| Серафима Степановна Барышникова ? | Serafima Stepanovna ? | Барышникова Серафима Степановна ? |
 | Сергей Андреевич Иванов | Sergei Andreevich Ivanov | Иванов Сергей Андреевич |
 | Сергей Викторов | Sergey Viktorov |  |
 | Сергей Ефимович Ломанов | Sergei Efimovich Lomanov | Ломанов Сергей Ефимович |
@@ -663,9 +668,9 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Сергей Покровский |  |  |
 | Сергий Андреевич Волков | Sergiy Andreevich Volkov | Волков Сергий Андреевич |
 | Сергий Васильев Шибанов | Sergiy Vasiliev Shibanov | Шибанов Сергий Васильев |
-| Сергий Васильевич | Sergiy Vasilyevich |  |
+| Сергий Васильевич Горшков ? | Sergiy Vasilyevich ? | Горшков Сергий Васильевич ? |
 | Сергий Гаврилов Кулагин | Sergiy Gavrilov Kulagin | Кулагин Сергий Гаврилов |
-| Сергий Иванович | Sergiy Ivanovich |  |
+| Сергий Иванович Сурков ? | Sergiy Ivanovich ? | Сурков Сергий Иванович ? |
 | Сергий Иларионов | Sergiy Ilarionov |  |
 | Сергий Константинович Ломанов | Sergiy Konstantinovich Lomanov | Ломанов Сергий Константинович |
 | Сидор Михайлов Щекалев | Sidor Mikhaylov Shchekalev | Щекалев Сидор Михайлов |
@@ -674,7 +679,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | София Козьминична Волкова | Sofiya Kozminichna Volkova | Волкова София Козьминична |
 | Степан Александров | Stepan Aleksandrov |  |
 | Степан Григорьев | Stepan Grigorev |  |
-| Степан Иванов | Stepan Ivanov |  |
+| Степан Иванов Лагуткин ? | Stepan Ivanov ? | Лагуткин Степан Иванов ? |
 | Степан Матвеев Маслеников | Stepan Matveev Maslenikov | Маслеников Степан Матвеев |
 | Степан Михайлов Шпанов | Stepan Mihaylov Shpanov | Шпанов Степан Михайлов |
 | Степан Семёнов | Stepan Semyonov |  |
@@ -685,12 +690,12 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Степанида | Stepanida |  |
 | Степанида Ефимова Масленикова | Stepanida Efimova Maslenikova | Масленикова Степанида Ефимова |
 | Степанида Иванова Масленикова | Stepanida Ivanova Maslenikova | Масленикова Степанида Иванова |
-| Стефан Степанович | Stefan Stepanovich |  |
+| Стефан Степанович Барышников ? | Stefan Stepanovich ? | Барышников Стефан Степанович ? |
 | Стефанида Андреева | Stefanida Andreeva |  |
 | Стефанида Ермилова | Stefanida Ermilova |  |
 | Таисия Отставнова | Taisiya Otstavnova |  |
 | Татиана Иванова | Tatiana Ivanova |  |
-| Татиана Ивановна | Tatiana Ivanovna |  |
+| Татиана Ивановна Кулагина ? | Tatiana Ivanovna ? | Кулагина Татиана Ивановна ? |
 | Татиана Иларионова | Tatiana Ilarionova |  |
 | Татьяна Андреева | Tatyana Andreeva |  |
 | Татьяна Васильева Щекалева | Tatyana Vasilyeva Shchekaleva | Щекалева Татьяна Васильева |
@@ -705,7 +710,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Тимофей Константинович Ломанов | Timofei Konstantinovich Lomanov | Ломанов Тимофей Константинович |
 | Тимофей Максимов | Timofey Maksimov |  |
 | Тимофей Родионов | Timofey Rodionov |  |
-| Тимофей Степанович | Timofey Stepanovich |  |
+| Тимофей Степанович Горшков ? | Timofey Stepanovich ? | Горшков Тимофей Степанович ? |
 | Улита Фролова | Ulita Frolova |  |
 | Ульяна Васильева Щекалева | Ulyana Vasilyeva Shchekaleva | Щекалева Ульяна Васильева |
 | Ульяна Кирилова | Ulyana Kirilova |  |
@@ -714,7 +719,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Федосья Иванова | Fedosya Ivanova |  |
 | Федот Стефанов Маслеников | Fedot Stefanov Maslenikov | Маслеников Федот Стефанов |
 | Фекла Иеротеева | Fekla Ieroteeva |  |
-| Фекла Степановна | Fekla Stepanovna |  |
+| Фекла Степановна Горшкова ? | Fekla Stepanovna ? | Горшкова Фекла Степановна ? |
 | Ферапонт Ефимов | Ferapont Efimov |  |
 | Филип Фёдоров Меринов | Filip Fyodorov Merinov | Меринов Филип Фёдоров |
 | Филипп | Filipp |  |
