@@ -511,7 +511,14 @@ function kinList(id){
         ev.preventDefault();selectPerson(rel.id,true);
         if(mode==="tree")detailContent.querySelector("h3").focus({preventScroll:true});
       });
-      item.append(link);list.append(item);
+      item.append(link);
+      if(rel.details){
+        item.append(create("p",rel.details.summary));
+        const source=create("a","Обоснование и что проверить");
+        source.setAttribute("href",rel.details.source);
+        item.append(source);
+      }
+      list.append(item);
     }
     section.append(list);host.append(section);
   }

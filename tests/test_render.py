@@ -94,6 +94,31 @@ class RendererTests(unittest.TestCase):
             self.assertEqual(data["people"]["p6"].pop("researchLinks"), [{"id":"p1", "kind":kind}])
             self.assertEqual(data, original)
 
+    def test_reviewed_cousin_hypothesis_on_both_cards_only(self):
+        raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        build = lambda text: renderer.build_data(renderer.parse(text), True, bookmarks=bookmarks)
+        tree = build(raw)
+        for src, dst in (("p30", "p126"), ("p126", "p30")):
+            links = [link for link in tree["people"][src]["researchLinks"] if link["id"] == dst]
+            self.assertEqual(len(links), 1)
+            self.assertEqual(links[0]["kind"], "KINSHIP")
+            self.assertIn("двоюродными братьями", links[0]["details"]["summary"])
+            self.assertIn("penza-two-villages-1917.ru.md#", links[0]["details"]["source"])
+        self.assertEqual({p for p, row in tree["people"].items()
+                          if any("details" in link for link in row.get("researchLinks", []))},
+                         {"p30", "p126"})
+        start = raw.index("1 ASSO @I135@\n", raw.index("0 @I24@ INDI\n"))
+        end = raw.index("\n1 ", start+1) + 1
+        without_link = build(raw[:start]+raw[end:])
+        self.assertEqual(tree["families"], without_link["families"])
+        for p in tree["people"]:
+            for key in ("asChild", "asParent"):
+                self.assertEqual(tree["people"][p][key], without_link["people"][p][key])
+        html = (ROOT / "scripts/tree.html").read_text(encoding="utf-8")
+        self.assertIn('create("p",rel.details.summary)', html)
+        self.assertIn("Обоснование и что проверить", html)
+
     def test_opt_in_associations_fail_closed(self):
         link = "1 ASSO @DEMO6@\n2 RELA Possible identity match\n2 _HYPOTHESIS IDENTITY\n"
         for path in (link.replace("DEMO6","DEMO1"), link.replace("DEMO6","ABSENT"),
