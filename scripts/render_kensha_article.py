@@ -5,6 +5,8 @@ from pathlib import Path
 import shutil
 import subprocess
 
+from render_kensha_surnames import render_sitemap, render_surnames
+
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT_DIR = ROOT / "scripts"
 RESEARCH = ROOT / "research"
@@ -41,6 +43,8 @@ def main():
         if source.is_symlink() or not source.is_file():
             raise ValueError(f"Unreviewed or missing article asset: {source.name}")
         shutil.copyfile(source, assets / source.name)
+    render_surnames(args.site_dir)
+    render_sitemap(args.site_dir)
 
 
 if __name__ == "__main__":

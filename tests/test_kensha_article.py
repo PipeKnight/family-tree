@@ -6,6 +6,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "render_kensha_article.py"
@@ -73,6 +74,16 @@ class KenshaArticleTests(unittest.TestCase):
                 self.assertEqual((route / "assets" / name).read_bytes(), (source_dir / name).read_bytes())
             links = {a["href"] for name, a in tags if name == "a"}
             self.assertIn("../tree/", links)
+            self.assertIn("familii-1917/", links)
+            self.assertIn("#почему-в-1897-году-получилось-1-574-жителя", links)
+            self.assertNotIn("https://pipeknight.github.io/family-tree/kensha/", links)
+            canonical = "https://pipeknight.github.io/family-tree/kensha/"
+            self.assertEqual([a["href"] for name, a in tags if name == "link" and a.get("rel") == "canonical"],
+                             [canonical])
+            self.assertTrue(any(a.get("name") == "description" for name, a in tags if name == "meta"))
+            self.assertIn(("meta", {"property": "og:url", "content": canonical}), tags)
+            self.assertTrue(any(a.get("itemtype") == "https://schema.org/Article"
+                                for name, a in tags if name == "article"))
             self.assertIn(f"assets/{map_name}", links)
             (bibliography,) = [i for i, (name, a) in enumerate(tags)
                                if name == "h2" and a.get("id") == "источники-и-материалы-подсчёта"]
@@ -99,3 +110,42 @@ class KenshaArticleTests(unittest.TestCase):
                           links)
             for filename in ("1917-counts.txt", "chernozerye-1917-index.txt", "kensha-1897-1900.tsv"):
                 self.assertIn(f"{project_url}blob/main/research/penza-surnames/{filename}", links)
+
+    @unittest.skipUnless(shutil.which("pandoc"), "pandoc required to build the article")
+    def test_surname_page_and_sitemap(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            subprocess.run([sys.executable, str(SCRIPT), tmp], check=True)
+            index = out / "kensha" / "familii-1917" / "index.html"
+            article_url = "https://pipeknight.github.io/family-tree/kensha/"
+            index_url = f"{article_url}familii-1917/"
+            tags = Markup(index).tags
+            self.assertEqual(sum(name == "h1" for name, _ in tags), 1)
+            self.assertFalse(any(name == "script" for name, _ in tags))
+            self.assertIn(("link", {"rel": "canonical", "href": index_url}), tags)
+            ids = [a["id"] for _, a in tags if "id" in a]
+            self.assertEqual(len(ids), len(set(ids)))
+            rows = {a["id"] for name, a in tags if name == "tr" and "id" in a}
+            expected = {
+                "фамилия-" + line.split()[0].casefold()
+                for line in (ROOT / "research" / "penza-kensha-data" / "1917-index.txt")
+                .read_text(encoding="utf-8").splitlines()
+                if line.strip() and not line.startswith(("#", "—"))
+            }
+            self.assertEqual(rows, expected)
+            self.assertEqual(len(rows), 211)
+            self.assertTrue({"фамилия-абрамов", "фамилия-юрихин",
+                             "фамилия-лупашин", "фамилия-колчев", "фамилия-савенков"} <= rows)
+            self.assertLessEqual({a["href"][1:] for name, a in tags
+                                  if name == "a" and a["href"].startswith("#")}, set(ids))
+            body = index.read_text(encoding="utf-8")
+            self.assertIn("д. 2621 — 25, д. 2622 — 516, д. 2624 — 1", body)
+            self.assertIn("211 групп фамилий", body)
+            self.assertIn("в 541 именных карточках с фамилией, всего 542 карточки", body)
+            self.assertIn("001792–001798", body)
+            self.assertIn("Лупашин / Лупашина", body)
+            self.assertIn("учтён в другом дворе", body)
+            sitemap = ET.parse(out / "sitemap.xml").getroot()
+            self.assertEqual(sitemap.tag, "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset")
+            self.assertEqual([node.text for node in sitemap.findall(".//{*}loc")],
+                             [article_url, index_url])
