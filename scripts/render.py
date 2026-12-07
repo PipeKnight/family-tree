@@ -264,6 +264,18 @@ def public_name_parts(name, key, *, romanized=False, maiden=False):
 
 ASSOCIATION_KINDS = {"IDENTITY": "Possible identity match", "KINSHIP": "Possible kinship"}
 
+# Only this reviewed historical hypothesis may show an explanation. Never
+# export arbitrary ASSO notes (including notes from the encrypted tree).
+REVIEWED_RESEARCH_LINKS = {
+    frozenset({"@I24@", "@I135@"}): {
+        "summary": 'Рабочая гипотеза: отцы Антона и Сафрона могли быть братьями. В таком случае Антон и Сафрон были бы двоюродными братьями.',
+        "source": (
+            "https://github.com/PipeKnight/family-tree/blob/main/"
+            "research/penza-two-villages-1917.ru.md#связь-между-дворами-антона-и-сафрона"
+        ),
+    },
+}
+
 
 def association_kind(node, *, minimized=False):
     """Validate opt-in cross-references; never project free-text/sources."""
@@ -573,6 +585,11 @@ def build_data(roots, public=False, bookmarks=None):
             for src, dst in ((ref, other), (other, ref)):
                 links = tree["people"][aliases[src]].setdefault("researchLinks", [])
                 entry = {"id": aliases[dst], "kind": kind}
+                if kind == "KINSHIP" and all(people[x].get("_PUBLIC_MODE") in {"", "DATED"}
+                                             for x in (ref, other)):
+                    details = REVIEWED_RESEARCH_LINKS.get(frozenset({ref, other}))
+                    if details is not None:
+                        entry["details"] = details
                 if entry not in links:
                     links.append(entry)
 
