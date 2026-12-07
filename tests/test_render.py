@@ -219,7 +219,9 @@ class RendererTests(unittest.TestCase):
         src = re.sub(r"1 BIRT\n(?:2 [^\n]+\n)+", "", src, count=1)
         src = src.replace("0 TRLR", "0 @PUBLIC@ SOUR\n1 TITL Архивная выписка\n0 TRLR")
         p = self.build(src)["people"]["p1"]
-        self.assertEqual(p["displayName"], "Варвара Вымышленная / Первая (Девичья)")
+        self.assertEqual(p["displayName"], "Варвара Вымышленная (Девичья)")
+        self.assertIn("Варвара Первая", p["aliases"])
+        self.assertIn("Первая", p["surnames"])
         self.assertNotIn("surnameEvidence", p)
         for bad in (src.replace("2 SOUR @PUBLIC@\n", ""),
                     src.replace("2 SOUR @PUBLIC@", "2 SOUR @MISSING@"),

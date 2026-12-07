@@ -72,6 +72,9 @@ class AncestorsTests(unittest.TestCase):
             page, data = payload(dist / "ancestors/index.html")
             self.assertEqual(data["page"], "ancestors")
             self.assertIn("ancestorLinks", data)
+            natalia = data["people"]["p181"]
+            self.assertEqual(natalia["displayName"], "Наталья Евдокимовна Барышникова (Волкова ?)")
+            self.assertIn("Наталия Евдокимова Горшкова", natalia["aliases"])
             self.assertIn('content="noindex,nofollow"', page)
             self.assertNotIn('id="name-index"', page)
             self.assertNotIn("Показать гипотезы", page)
