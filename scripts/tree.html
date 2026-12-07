@@ -81,6 +81,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 @media(pointer:coarse){.graph-foot .mouse-hint{display:none}.graph-foot .touch-hint{display:block}}
 #stage-shell{position:relative}
 .n-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.n-name--long-dual{-webkit-line-clamp:3}
 .node-date{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
 #stage{scrollbar-width:none;touch-action:none}
 #stage::-webkit-scrollbar{display:none}
@@ -1092,7 +1093,9 @@ function graph() {
     const chip=create("span",letters,"chip");chip.setAttribute("aria-hidden","true");
     const tentative=displayStatus(p.status)==="hypothesis" || p.surnameEvidence==="hypothesis";
     if(tentative)chip.append(create("span","?","question"));
-    b.append(chip,create("span",labelName(p),"n-name"));
+    const label=labelName(p);
+    const labelClass=label.length>38&&label.includes("(")?"n-name n-name--long-dual":"n-name";
+    b.append(chip,create("span",label,labelClass));
     const dates=lifeEvents(p).filter(event=>event.date).map(({label,date})=>label+": "+date);
     const lifespan=boardLifeSpan(p);
     if(lifespan){

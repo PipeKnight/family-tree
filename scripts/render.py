@@ -577,7 +577,9 @@ def attach_display_names(tree, people, families, aliases):
         probable_married = "" if married else likely_married_surname(
             key, tree, people_by_id, families_by_id, records, maiden)
         if married:
-            label = f"{given} {marked(married)} ({marked(maiden) or 'н/д'})"
+            # The primary recorded surname is first when available. Older
+            # married forms remain named aliases for the card and search.
+            label = f"{given} {marked(married[:1])} ({marked(maiden) or 'н/д'})"
         elif probable_married:
             person["surnameEvidence"] = "hypothesis"
             label = f"{given} {probable_married} ? ({marked(maiden) or 'н/д'})"
