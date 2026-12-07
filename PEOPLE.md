@@ -361,6 +361,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Иван Сергеев | Ivan Sergeev |  |
 | Иван Сергеевич Лупошин | Ivan Sergeevich Luposhin | Лупошин Иван Сергеевич |
 | Иван Степанов | Ivan Stepanov |  |
+| Иван Феодорович Лупашин | Ivan Feodorovich Lupashin | Лупашин Иван Феодорович |
 | Иван Фёдоров | Ivan Fyodorov |  |
 | Иван Фёдоров Меринов | Ivan Fyodorov Merinov | Меринов Иван Фёдоров |
 | Иван Фёдорович Лупашин | Ivan Fyodorovich Lupashin | Лупашин Иван Фёдорович |
@@ -454,6 +455,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Макар Иванович Лупашин | Makar Ivanovich Lupashin | Лупашин Макар Иванович |
 | Макар Родионов | Makar Rodionov |  |
 | Макар Фёдоров Меринов | Makar Fyodorov Merinov | Меринов Макар Фёдоров |
+| Макарий Иванов Лупашин | Makarii Ivanov Lupashin | Лупашин Макарий Иванов |
 | Максим | Maksim |  |
 | Максим Данилов Лаптев | Maksim Danilov Laptev | Лаптев Максим Данилов |
 | Максим Иванов Меринов | Maksim Ivanov Merinov | Меринов Максим Иванов |
