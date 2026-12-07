@@ -13,6 +13,15 @@ local charts = {
 }
 function Link(link)
   local target = link.target
+  if target == 'https://pipeknight.github.io/family-tree/kensha/' then
+    -- Give readers of the GitHub source a link to Pages; omit the self-link on Pages.
+    return {}
+  end
+  local index_url = 'https://pipeknight.github.io/family-tree/kensha/familii-1917/'
+  if target == index_url or target:sub(1, #index_url + 1) == index_url .. '#' then
+    link.target = 'familii-1917/' .. target:sub(#index_url + 1)
+    return link
+  end
   if target == map_path then
     link.target = 'assets/' .. map_name
     return link
