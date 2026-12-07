@@ -40,16 +40,37 @@ const segments=e=>e.runs.flatMap(a=>a.slice(1).map((b,i)=>[a[i],b]));
 for(const [e,child,other] of [[maternal,"p52","p53"],[paternal,"p53","p52"]]){
   const target=d.position.get(child), wrong=d.position.get(other);
   assert.deepEqual(e.arrows,[{x:target.x,y:target.y-6,child}]);
-  assert(e.paths.some(p=>p.includes(" Q")),"readable rounded turns");
+  if(e.joint.x===target.x){
+    assert(segments(e).some(([[x,y],[u,v]])=>x===target.x&&u===x&&
+      Math.min(y,v)===e.joint.y&&Math.max(y,v)===target.y-6),
+      "an aligned parent and child have an uninterrupted straight stem");
+  }else{
+    assert(e.paths.some(p=>p.includes(" Q")),"readable rounded turns when the child is offset");
+  }
   assert(Math.abs(e.joint.x-wrong.x)>=8,"a grandparent trunk must not continue down another parent's column");
   const wires=segments(e);
   assert(!wires.some(([[x,y],[u,v]])=>x===u&&x===wrong.x&&Math.max(y,v)>=wrong.y-18),
     "a foreign wire touched the wrong child's entry");
   assert(wires.some(([[x,y],[u,v]])=>x===u&&x===target.x&&Math.max(y,v)===target.y-6));
 }
-const mRail=segments(maternal).filter(([[x,y],[u,v]])=>y===v&&y>maternal.joint.y)[0][0][1];
-const pRail=segments(paternal).filter(([[x,y],[u,v]])=>y===v&&y>paternal.joint.y)[0][0][1];
-assert.notEqual(mRail,pRail,"unrelated families may not share a bus track");
+const rail=e=>segments(e).find(([[x,y],[u,v]])=>y===v&&y>e.joint.y)?.[0][1];
+const mRail=rail(maternal),pRail=rail(paternal);
+if(mRail!==undefined&&pRail!==undefined)
+  assert.notEqual(mRail,pRail,"unrelated families may not share a bus track");
+const bridge=d.edges.find(e=>e.siblingsOnly&&families[e.fid]?.children.includes("p1091"));
+assert(bridge&&bridge.paths.length,"hypothetical sibling bridge must be drawn on the board");
+assert.equal(bridge.status,"hypothesis");
+assert.deepEqual(new Set(families[bridge.fid].children),new Set(["p387","p1091"]));
+assert.deepEqual(families[bridge.fid].partners,[]);
+assert.deepEqual(bridge.arrows,[]);
+assert.equal(d.position.get("p94").region,d.position.get("p51").region);
+const rel=require("./scripts/relationship.js"), adjacency=rel.graph(people,families);
+for(const [a,b,name] of [["p30","p126","двоюродный брат"],["p94","p51","четвероюродный брат"]]){
+  const paths=rel.find(adjacency,a,b).groups;
+  assert(paths.length&&!paths.some(g=>g.confirmed),"the bridge must never pass as confirmed");
+  assert(paths.some(g=>g.paths.some(p=>p.some(e=>e.kind==="sib"&&e.status==="hypothesis")&&
+    rel.label(people,p)===name)));
+}
 for(const e of d.edges){
   for(const a of e.arrows)assert(Math.abs(a.x-d.position.get(a.child).x)<=18);
   if(e.siblingsOnly){assert.equal(e.arrows.length,0);assert.equal(e.joint,null);}
