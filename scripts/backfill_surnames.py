@@ -14,6 +14,9 @@ SURNAME = re.compile(r"[А-ЯЁа-яё]+(?:-[А-ЯЁа-яё]+)*")
 NAME = re.compile(r"([^/?*]+?)(?: /([^/?*]*)/)?")
 BIRTH = {"birth", "maiden", "nee", "née"}
 UNKNOWN = {"неизвестно", "имя неизвестно", "н д", "unknown", "нет данных", "-"}
+# Reviewed only for this documented paternal group; not a global alias map.
+# GASO, f. 6, op. 1, d. 68, fol. 557, entry 56; see docs/surname-backfill.ru.md.
+REVIEWED_PATERNAL_SPELLINGS = {"@I129@": frozenset({"маслеников", "масленников"})}
 
 
 @dataclass(frozen=True)
@@ -25,6 +28,11 @@ class Edit:
 
 def key(value):
     return value.casefold().replace("ё", "е")
+
+
+def equivalent_spelling(first, second, reviewed):
+    a, b = key(first), key(second)
+    return a == b or (a in reviewed and b in reviewed)
 
 
 def gendered(name, sex):
@@ -144,12 +152,18 @@ def find_edits(roots):
             continue
         base = source[0]
         feminine = gendered(base, "F")
-        if any((key(n) != key(base) if n else not feminine or key(original) != key(feminine))
+        reviewed = REVIEWED_PATERNAL_SPELLINGS.get(father, ())
+        if any((not equivalent_spelling(n, base, reviewed) if n else not feminine or key(original) != key(feminine))
                for n, original in seen):
             stats["conflicting_family_surnames"] += 1
             continue
         for ref in members:
             value = base if people[ref].get("SEX") == "M" else feminine
+            if value and reviewed and people[ref].get("SEX") == "F":
+                _, existing = name_parts(people[ref].all("NAME")[0])
+                existing_base = gendered(existing, "M")
+                if existing_base and equivalent_spelling(existing_base, base, reviewed):
+                    value = existing
             if not known[ref] and value and (edit := editable(people[ref], value)):
                 proposals[ref].append(edit)
     edits = {}

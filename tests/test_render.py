@@ -169,18 +169,64 @@ class RendererTests(unittest.TestCase):
                 (source, None),
                 (source.replace(woman, woman + maiden), "Варвара Вымышленная (Девичья)"),
                 (wed, "Варвара Вымышленная (н/д)"),
-                (wed.replace(woman, maiden), "Варвара н/д (Девичья)"),
+                (wed.replace(woman, maiden).replace("/Вымышленный/", "/Иванов/"), "Варвара Иванова ? (Девичья)"),
                 (source.replace(woman, maiden), None),
                 (source.replace(woman, "1 NAME Варвара\n" + maiden), "Варвара Девичья"),
                 (wed.replace(woman, maiden + "1 NAME Варвара /Засвидетельствованная/\n2 TYPE married\n"),
                  "Варвара Засвидетельствованная (Девичья)"),
-                (wed.replace(woman, "1 NAME Варвара\n"), None)):
+                (wed.replace(woman, "1 NAME Варвара\n").replace("/Вымышленный/", "/Иванов/"), "Варвара Иванова ? (н/д)")):
             with self.subTest(expected=expected):
                 public = self.build(src)["people"]["p1"]
                 private = self.build(src, public=False)["people"]["p1"]
                 self.assertEqual(public.get("displayName"), expected)
                 self.assertEqual(private.get("displayName"), expected)
         self.assertEqual(self.build(wed)["people"]["p1"]["name"], "Варвара Вымышленная")
+
+    def test_probable_married_name_requires_single_historical_confirmed_marriage(self):
+        woman = "1 NAME Варвара /Девичья/\n2 TYPE maiden\n1 SEX F\n"
+        husband = "1 NAME Мирон /Иванов/\n1 SEX M\n"
+        event = "0 @DF1@ FAM\n1 MARR\n2 DATE 1871\n"
+        source = self.example.replace("1 NAME Варвара /Вымышленная/\n", woman)
+        source = source.replace("1 NAME Мирон /Вымышленный/\n", husband)
+        wed = source.replace("0 @DF1@ FAM\n", event)
+        for public in (True, False):
+            p = self.build(wed, public)["people"]["p1"]
+            self.assertEqual(p["displayName"], "Варвара Иванова ? (Девичья)")
+            self.assertEqual(p["name"], "Варвара Девичья")
+            self.assertEqual(p["surnames"], ["Девичья"])
+            self.assertEqual(p["surnameEvidence"], "hypothesis")
+        spouse2 = ("0 @SECOND@ INDI\n1 NAME Алексей /Петров/\n1 SEX M\n1 BIRT\n2 DATE 1846\n"
+                   "1 _PUBLIC Y\n1 _STATUS CONFIRMED\n0 @SECONDWED@ FAM\n1 _STATUS CONFIRMED\n"
+                   "1 HUSB @SECOND@\n1 WIFE @DEMO1@\n1 MARR\n2 DATE 1880\n")
+        for blocked in (
+                wed.replace("2 DATE 1871\n1 HUSB", "2 DATE 1950\n1 HUSB"),
+                wed.replace("2 DATE 1871\n1 HUSB", "2 DATE 1871\n2 _STATUS HYPOTHESIS\n1 HUSB"),
+                wed.replace(husband, husband + "1 NAME Мирон /Петров/\n"),
+                wed.replace(husband, husband.replace("\n1 SEX", "\n2 _NAME_EVIDENCE HYPOTHESIS\n1 SEX")),
+                wed.replace("/Иванов/", "/Коваль/"),
+                wed.replace("0 TRLR", spouse2 + "0 TRLR")):
+            with self.subTest():
+                self.assertEqual(self.build(blocked)["people"]["p1"]["displayName"], "Варвара н/д (Девичья)")
+        masked = wed.replace(woman, "1 NAME В***а /Д***я/\n1 SEX F\n1 _PUBLIC_MODE MASKED\n")
+        masked = re.sub(r"1 BIRT\n(?:2 [^\n]+\n)+", "", masked, count=1)
+        self.assertNotIn("displayName", self.build(masked)["people"]["p1"])
+
+    def test_minimized_documented_married_alternative_preserves_primary(self):
+        woman = "1 NAME Варвара /Вымышленная/\n"
+        extra = ("1 NAME Варвара /Девичья/\n2 TYPE maiden\n"
+                 "1 NAME Варвара /Первая/\n2 TYPE married\n2 SOUR @PUBLIC@\n")
+        src = self.example.replace(woman, woman + extra + "1 SEX F\n1 _PUBLIC_MODE NAMEONLY\n")
+        src = re.sub(r"1 BIRT\n(?:2 [^\n]+\n)+", "", src, count=1)
+        src = src.replace("0 TRLR", "0 @PUBLIC@ SOUR\n1 TITL Архивная выписка\n0 TRLR")
+        p = self.build(src)["people"]["p1"]
+        self.assertEqual(p["displayName"], "Варвара Вымышленная / Первая (Девичья)")
+        self.assertNotIn("surnameEvidence", p)
+        for bad in (src.replace("2 SOUR @PUBLIC@\n", ""),
+                    src.replace("2 SOUR @PUBLIC@", "2 SOUR @MISSING@"),
+                    src.replace("2 SOUR @PUBLIC@\n", "2 SOUR @PUBLIC@\n3 NOTE Скрытое\n"),
+                    src.replace("2 TYPE married\n", "2 TYPE married\n2 _NAME_EVIDENCE HYPOTHESIS\n")):
+            with self.assertRaises(ValueError):
+                self.build(bad)
 
     def test_inferred_surname_marker_is_scoped_and_never_added_to_masked_name(self):
         woman = "1 NAME Варвара /Вымышленная/\n"
