@@ -67,6 +67,7 @@ jobs:
           install -D -m 0644 dist/tree/index.html "$site_dir/tree/index.html"
           install -D -m 0644 dist/list/index.html "$site_dir/list/index.html"
           install -D -m 0644 dist/relationship/index.html "$site_dir/relationship/index.html"
+          install -D -m 0644 dist/ancestors/index.html "$site_dir/ancestors/index.html"
           # Use the same reviewed article asset allowlist as the tested build.
           python3 scripts/render_kensha_article.py "$site_dir"
           printf 'path=%s\n' "$site_dir" >> "$GITHUB_OUTPUT"
