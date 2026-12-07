@@ -163,17 +163,16 @@ __ANCESTORS_CSS__
 <span class="badge hypothesis">? Гипотеза</span></div>
 </section>
 <section class="panel" id="ancestors-panel" aria-labelledby="anc-title" hidden>
-<div class="anc-controls">
-  <div><h2 id="anc-title" tabindex="-1">Прямые предки</h2><p id="anc-root" class="muted"></p><a id="anc-open-tree" href="?view=tree">Показать на общем древе</a></div>
-  <label class="anc-depth">Глубина<select id="anc-depth"><option value="99">Все поколения</option><option value="2">2 поколения предков</option><option value="4">4 поколения предков</option><option value="6">6 поколений предков</option></select></label>
-  <div class="anc-zoom" role="group" aria-label="Масштаб">
-    <button id="anc-minus" type="button" aria-label="Уменьшить масштаб">−</button><output id="anc-scale" aria-label="Масштаб"></output><button id="anc-plus" type="button" aria-label="Увеличить масштаб">+</button><button id="anc-fit" type="button">Вместить</button><button id="anc-home" type="button">К началу</button>
+<div class="graph-head">
+  <div><h2 id="anc-title" tabindex="-1">Прямые предки</h2><p id="anc-count" class="muted" role="status"></p></div>
+  <div class="graph-tools" role="group" aria-label="Масштаб">
+    <button id="anc-minus" class="zoom" type="button" aria-label="Уменьшить масштаб">−</button><button id="anc-plus" class="zoom" type="button" aria-label="Увеличить масштаб">+</button><output id="anc-scale" aria-label="Масштаб"></output><button id="anc-fit" type="button">Вместить</button><button id="anc-home" type="button">К началу</button>
   </div>
 </div>
 <div class="anc-bands" aria-hidden="true"><div>Отцовская линия</div><div>Материнская линия</div></div>
-<p id="anc-count" class="muted" role="status"></p>
-<div id="anc-board" tabindex="0" role="region" aria-label="Схема предков. Нажмите на карточку, чтобы построить древо от этого человека."><div id="anc-space"><svg id="anc-svg" xmlns="http://www.w3.org/2000/svg"></svg></div></div>
-<div class="anc-footer"><span><i></i> Подтверждена <i class="anc-dashed"></i> ? Гипотеза</span><span>Цвет фона обозначает ветвь. Нажмите на карточку, чтобы сменить точку отсчёта.</span></div>
+<div id="anc-shell"><div id="anc-board" tabindex="0" role="region" aria-label="Схема предков. Выберите человека, чтобы открыть карточку."><div id="anc-space"><svg id="anc-svg" xmlns="http://www.w3.org/2000/svg"></svg></div></div></div>
+<div class="graph-foot"><div class="line-key" aria-label="Обозначения связей"><span class="sample"></span>Подтверждена <span class="sample hyp"></span>? Гипотеза</div>
+<p class="mouse-hint">Выберите человека, чтобы открыть карточку. Перетаскивание и масштаб не меняют схему.</p><p class="touch-hint">Коснитесь узла для карточки. Сдвигайте схему пальцем и меняйте масштаб кнопками.</p></div>
 </section>
 <section class="panel" id="relationship-panel" aria-label="Определение родства" hidden></section>
 </main>
@@ -500,15 +499,17 @@ function kinList(id){
     const list=create("ul");section.append(list);
     for(const rel of [...kin[key].values()].sort((a,b)=>compare(name(a.id),name(b.id)))){
       const item=create("li"), link=create("a",undefined,"kin-link");
-      link.setAttribute("href",mode==="list"?viewURL("list",rel.id):"#"+rel.id);
+      link.setAttribute("href",mode==="list"?viewURL("list",rel.id):mode==="ancestors"?viewURL("ancestors",rel.id):"#"+rel.id);
       link.append(create("strong",name(rel.id)));
       const statuses=[...new Set([...rel.statuses].map(displayStatus))];
       const status=statuses.map(s=>statusText[s]).join(" / ");
       link.append(create("small",[...rel.qualifiers,status].join(" · "),"kin-"+(statuses.length===1?statuses[0]:"mixed")));
       link.addEventListener("click",ev=>{
         if(!openNormally(ev))return;
-        ev.preventDefault();selectPerson(rel.id,true);
-        if(mode==="tree")detailContent.querySelector("h3").focus({preventScroll:true});
+        ev.preventDefault();
+        if(mode==="ancestors")openAncestorCard(rel.id);
+        else selectPerson(rel.id,true);
+        if(mode==="tree"||mode==="ancestors")detailContent.querySelector("h3").focus({preventScroll:true});
       });
       item.append(link);list.append(item);
     }
@@ -520,12 +521,14 @@ function kinList(id){
     for(const rel of people[id].researchLinks){
       const label=labels[rel.kind];if(!label)continue;
       const item=create("li"),link=create("a",undefined,"kin-link");
-      link.setAttribute("href",mode==="list"?viewURL("list",rel.id):"#"+rel.id);
+      link.setAttribute("href",mode==="list"?viewURL("list",rel.id):mode==="ancestors"?viewURL("ancestors",rel.id):"#"+rel.id);
       link.append(create("strong",name(rel.id)),create("small",label+" · "+statusText.hypothesis,"kin-hypothesis"));
       link.addEventListener("click",ev=>{
         if(!openNormally(ev))return;
-        ev.preventDefault();selectPerson(rel.id,true);
-        if(mode==="tree")detailContent.querySelector("h3").focus({preventScroll:true});
+        ev.preventDefault();
+        if(mode==="ancestors")openAncestorCard(rel.id);
+        else selectPerson(rel.id,true);
+        if(mode==="tree"||mode==="ancestors")detailContent.querySelector("h3").focus({preventScroll:true});
       });
       item.append(link);
       if(rel.details){
@@ -1113,7 +1116,10 @@ function boardSelection() {
   activeCard.classList.add("is-focus");activeCard.setAttribute("aria-current","true");activeCard.setAttribute("aria-expanded",String(showDetail));
   detail.hidden=!showDetail;
   if(!showDetail)return;
-  const p=people[selected], content=document.createDocumentFragment();
+  renderBoardDetail(selected);
+}
+function renderBoardDetail(id){
+  const p=people[id], content=document.createDocumentFragment();
   const heading=create("h3",p.name);heading.tabIndex=-1;content.append(heading);
   if(!p.masked){
     content.append(badge(p.status));
@@ -1121,9 +1127,9 @@ function boardSelection() {
     eventRows(content,p);
     appendNameVariants(content,p);
   }
-  if(!diagram.regions[diagram.position.get(selected).region].isMain)content.append(create("p","Связь с основным древом не установлена.","muted"));
+  if(groupByPerson.get(id)!==groupByPerson.get(homePerson))content.append(create("p","Связь с основным древом не установлена.","muted"));
   appendFamilyHistory(content,p);
-  content.append(kinList(selected));
+  content.append(kinList(id));
   detailContent.replaceChildren(content);detail.scrollTop=0;
 }
 function revealBoardGroup(id){
@@ -1152,7 +1158,10 @@ function finder(open){
   el("finder").hidden=!open;el("search-toggle").setAttribute("aria-expanded",String(open));
 }
 function setMode(m){
-  mode=m;el("tree-panel").hidden=m!=="tree";el("list-panel").hidden=m!=="list";
+  mode=m;
+  detail.hidden=true;
+  if(m==="tree"||m==="ancestors")el(m==="tree"?"stage-shell":"anc-shell").append(detail);
+  el("tree-panel").hidden=m!=="tree";el("list-panel").hidden=m!=="list";
   el("relationship-panel").hidden=m!=="relationship";
   el("ancestors-panel").hidden=m!=="ancestors";
   el("search-toggle").hidden=m!=="tree" && m!=="ancestors";
@@ -1191,7 +1200,15 @@ for(const name of ["tree","ancestors","list","relationship"]){
   };
 }
 el("search-toggle").onclick=()=>{const open=el("finder").hidden;finder(open);if(open)el("query").focus();};
-el("close-details").onclick=()=>{showDetail=false;boardSelection();activeCard.focus({preventScroll:true});};
+el("close-details").onclick=()=>{
+  showDetail=false;
+  if(mode==="ancestors"){
+    detail.hidden=true;ancestorTool.mark(null);
+    const target=ancestorTool.card(selected)||el("anc-board");target.focus({preventScroll:true});
+  }else{
+    boardSelection();activeCard?.focus({preventScroll:true});
+  }
+};
 el("show-profile").onclick=()=>{
   if(site){location.assign(viewURL("list",selected));return;}
   history.pushState(null,"",viewURL("list",selected));applyRoute();
@@ -1293,7 +1310,7 @@ function selectPerson(id,updateHash,reveal=true) {
   if(mode==="ancestors"){
     if(updateHash && hashId()!==id)history.pushState(null,"","#"+id);
     el("query").value="";el("branch").value="";
-    finder(false);listResults();navLinks();ancestorTool.set(id);
+    finder(false);listResults();navLinks();detail.hidden=true;showDetail=false;ancestorTool.set(id);
     if(updateHash)el("anc-title").focus({preventScroll:true});
     return;
   }
@@ -1314,6 +1331,12 @@ function selectPerson(id,updateHash,reveal=true) {
   }
 }
 let relationshipTool, ancestorTool;
+function openAncestorCard(id) {
+  if(!Object.hasOwn(people,id))return;
+  selected=id;showDetail=true;
+  ancestorTool.mark(id);navLinks();
+  renderBoardDetail(id);detail.hidden=false;
+}
 function applyRoute(){
   const p=params();
   if(model.page==="ancestors" || (!site && p.get("view")==="ancestors")){
@@ -1322,7 +1345,8 @@ function applyRoute(){
     selected=id;showDetail=false;el("query").value="";el("branch").value="";
     setMode("ancestors");navLinks();
     ancestorTool ??= mountAncestors(people,model.ancestorLinks||{},homePerson,{
-      onSelect:id=>selectPerson(id,true), treeURL:id=>viewURL("tree",id), lifeSpan:boardLifeSpan
+      onOpen:openAncestorCard, onHome:()=>selectPerson(homePerson,true,false),
+      onClose:()=>{if(showDetail)el("close-details").click();}, lifeSpan:boardLifeSpan
     });
     ancestorTool.set(id);return;
   }
