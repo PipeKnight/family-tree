@@ -235,7 +235,7 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 
 
-def public_name_parts(name, key, *, romanized=False, maiden=False, surname_evidence=False):
+def public_name_parts(name, key, *, romanized=False, name_type='', surname_evidence=False, source_refs=()):
     """Check that optional components do not carry extra identifying data."""
     match = PLAIN_NAME.fullmatch(name.value)
     if not match:
@@ -245,23 +245,28 @@ def public_name_parts(name, key, *, romanized=False, maiden=False, surname_evide
         expected["SURN"] = match["surname"]
     if romanized:
         expected["TYPE"] = "Cyrillic transliteration"
-    if maiden:
+    if name_type:
         if not match["surname"]:
-            raise ValueError(f"{key}: a maiden name must specify a surname")
-        expected["TYPE"] = "maiden"
+            raise ValueError(f"{key}: a typed name must specify a surname")
+        expected["TYPE"] = name_type
     if match["surname"] and not romanized and surname_evidence:
         expected["_NAME_EVIDENCE"] = "HYPOTHESIS"
     seen = set()
     for part in name.children:
         if part.tag == "ROMN" and not romanized and part.tag not in seen:
             public_name_parts(part, key, romanized=True)
+        elif (name_type == "married" and part.tag == "SOUR" and part.tag not in seen
+              and not part.children and part.value in source_refs and XREF.fullmatch(part.value)):
+            pass
         elif part.tag not in expected or part.tag in seen or part.children or part.value != expected[part.tag]:
             raise ValueError(f"{key}: invalid or unsupported NAMEONLY name component")
         seen.add(part.tag)
     if romanized and seen != expected.keys():
         raise ValueError(f"{key}: ROMN requires a TYPE and mirrored name components")
-    if maiden and "TYPE" not in seen:
-        raise ValueError(f"{key}: additional GRANDPARENT name must be typed maiden")
+    if name_type and "TYPE" not in seen:
+        raise ValueError(f"{key}: additional name must be explicitly typed")
+    if name_type == "married" and "SOUR" not in seen:
+        raise ValueError(f"{key}: a published married name requires a source")
 
 
 ASSOCIATION_KINDS = {"IDENTITY": "Possible identity match", "KINSHIP": "Possible kinship"}
@@ -325,7 +330,7 @@ def vetted_burial_event(event, key):
                 raise ValueError(f"{key}: public burial date is in the future")
 
 
-def public_mode(node, key):
+def public_mode(node, key, source_refs=()):
     """Check all person fields for minimized records, not just output fields."""
     approvals = node.all("_PUBLIC")
     if len(approvals) != 1 or approvals[0].value != "Y" or approvals[0].children:
@@ -393,7 +398,12 @@ def public_mode(node, key):
             raise ValueError(f"{key}: duplicate GRANDPARENT field")
     names = node.all("NAME")
     mask_or_name = MASKED_NAME if mode == "MASKED" else PLAIN_NAME
-    if not 1 <= len(names) <= (2 if mode in {"NAMEONLY", "GRANDPARENT"} else 1) or not mask_or_name.fullmatch(names[0].value):
+    minimized = mode in {"NAMEONLY", "GRANDPARENT"}
+    married_names = [name for name in names if name.get("TYPE") == "married"]
+    if minimized and (len(married_names) > 1 or (married_names and node.get("SEX") != "F")):
+        raise ValueError(f"{key}: unsupported married name in {mode} person")
+    limit = (2 + bool(married_names and married_names[0] is not names[0])) if minimized else 1
+    if not 1 <= len(names) <= limit or not mask_or_name.fullmatch(names[0].value):
         raise ValueError(f"{key}: invalid {mode} name")
     dates = {}
     for item in node.children:
@@ -403,9 +413,11 @@ def public_mode(node, key):
             if mode == "MASKED" and item.children:
                 raise ValueError(f"{key}: unsupported name field in MASKED person")
             if mode in {"NAMEONLY", "GRANDPARENT"}:
-                public_name_parts(item, key,
-                                  maiden=item is not names[0] or item.get("TYPE") == "maiden",
-                                  surname_evidence=True)
+                name_type = item.get("TYPE")
+                if item is not names[0] and name_type not in {"maiden", "married"}:
+                    raise ValueError(f"{key}: unsupported alternate name in {mode} person")
+                public_name_parts(item, key, name_type=name_type if name_type in {"maiden", "married"} else "",
+                                  surname_evidence=name_type != "married", source_refs=source_refs)
         elif item.tag == "ASSO":
             association_kind(item, minimized=True)
         elif item.tag == "BURI":
@@ -458,8 +470,63 @@ def comparable_surname(surname):
     return key
 
 
-def attach_display_names(tree, people, aliases):
-    people_by_id = {key: people[ref] for ref, key in aliases.items() if ref in people}
+def feminine_married_form(surname):
+    """Only inflect common, unambiguous single Cyrillic surname forms."""
+    if not re.fullmatch(r"[А-ЯЁ][а-яё]{2,}", surname):
+        return ""
+    if surname.endswith(("ов", "ев", "ёв", "ин", "ын")):
+        return surname + "а"
+    if surname.endswith(("ский", "цкий")):
+        return surname[:-2] + "ая"
+    return ""
+
+
+def likely_married_surname(key, tree, people_by_id, families_by_id, records, maiden):
+    woman = tree["people"][key]
+    first = people_by_id[key]
+    if (woman["masked"] or first.all("RESN")
+            or woman["name"] == "Имя неизвестно"):
+        return ""
+    # Don't override another surname borne by the woman, even if its role is unclear.
+    if any(recorded_surname(name) and recorded_surname(name) not in maiden for name in records):
+        return ""
+    if len({comparable_surname(value) for value in maiden}) > 1:
+        return ""
+    marriages = [fid for fid in woman["asParent"] if tree["families"][fid]["marriageRecorded"]]
+    if len(marriages) != 1:
+        return ""
+    fid = marriages[0]
+    union = tree["families"][fid]
+    if union["status"] != "confirmed":
+        return ""
+    husband_id = next(partner for partner in union["partners"] if partner != key)
+    husband = tree["people"][husband_id]
+    second = people_by_id[husband_id]
+    if (husband["masked"] or husband["sex"] != "M" or husband["status"] != "confirmed"
+            or second.all("RESN")):
+        return ""
+    events = families_by_id[fid].all("MARR")
+    if len(events) != 1 or events[0].get("_STATUS") not in {"", "CONFIRMED"}:
+        return ""
+    event_date = events[0].get("DATE")
+    if event_date:
+        if not historical_date(event_date, 1940):
+            return ""
+    elif not all(historical_date(p["birth"]["date"], HISTORICAL_BIRTH)
+                 or historical_date(p["death"]["date"], HISTORICAL_DEATH) for p in (woman, husband)):
+        return ""
+    names = [(recorded_surname(name), name) for name in second.all("NAME") if recorded_surname(name)]
+    if not names or len({value for value, _ in names}) != 1:
+        return ""
+    if any(name.get("_NAME_EVIDENCE") or name.get("_STATUS") not in {"", "CONFIRMED"}
+           for _, name in names):
+        return ""
+    return feminine_married_form(names[0][0])
+
+
+def attach_display_names(tree, people, families, aliases):
+    people_by_id = {aliases[ref]: node for ref, node in people.items()}
+    families_by_id = {aliases[ref]: node for ref, node in families.items()}
     for key, person in tree["people"].items():
         if person["masked"]:
             continue
@@ -497,16 +564,23 @@ def attach_display_names(tree, people, aliases):
         # Legacy records often put the surname used in a union in the primary
         # NAME. Reuse it only when recorded for this woman and corroborated by
         # a documented marriage or a separately recorded maiden name.
-        if (not married and primary_surname and not primary.get("TYPE")
-                and primary_surname not in maiden and (documented_marriage or maiden)
+        if (primary_surname and not primary.get("TYPE") and primary_surname not in maiden
+                and (documented_marriage or maiden)
                 and comparable_surname(primary_surname) in partner_names):
-            married = [primary_surname]
+            married = list(dict.fromkeys([primary_surname, *married]))
+        elif married and primary_surname and primary_surname not in maiden and not primary.get("TYPE"):
+            married = list(dict.fromkeys([primary_surname, *married]))
 
         given = " ".join(primary.value.split("/", 1)[0].split())
         if not given:
             continue
+        probable_married = "" if married else likely_married_surname(
+            key, tree, people_by_id, families_by_id, records, maiden)
         if married:
             label = f"{given} {marked(married)} ({marked(maiden) or 'н/д'})"
+        elif probable_married:
+            person["surnameEvidence"] = "hypothesis"
+            label = f"{given} {probable_married} ? ({marked(maiden) or 'н/д'})"
         elif maiden and primary_surname and primary_surname not in maiden and not primary.get("TYPE"):
             # Preserve a separately recorded surname even when its origin is
             # unclear (e.g. a surname used in a will but no marriage found).
@@ -566,10 +640,11 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     tree = {"people": {}, "families": {}}
     if redirects:
         tree["redirects"] = redirects
+    source_refs = {root.xref for root in roots if root.tag == "SOUR" and not root.all("RESN")}
     for ref, node in people.items():
         key = aliases[ref]
         born, died, buried = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT", "BURI"))
-        mode = public_mode(node, key) if public else node.get("_PUBLIC_MODE") or "DATED"
+        mode = public_mode(node, key, source_refs) if public else node.get("_PUBLIC_MODE") or "DATED"
         death_detail = node.first("DEAT").get("_DATE_DETAIL")
         if death_detail and mode != "MASKED" and (
                 not public or death_detail == APPROVED_DATE_DETAILS.get((ref, "DEAT"))):
@@ -866,7 +941,7 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
         if any(not tree["people"][parent]["masked"]
                for parent in tree["families"][person["asChild"][0]]["partners"]):
             raise ValueError(f"{owner}: public OWNER parents must stay masked")
-    attach_display_names(tree, people, aliases)
+    attach_display_names(tree, people, families, aliases)
     if include_ancestors:
         tree["ancestorLinks"] = ancestor_links
     return tree

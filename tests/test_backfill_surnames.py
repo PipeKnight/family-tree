@@ -81,6 +81,29 @@ class BackfillTests(unittest.TestCase):
         self.assertEqual(set(edits), {"@I991@"})
         self.assertEqual(find_edits(parse(rewrite(raw, edits)))[0], {})
 
+    def test_reviewed_spellings_are_local_and_preserve_existing_form(self):
+        def sample(father):
+            return ged(person(father, "M", "Федот /Маслеников/"),
+                       person("I991", "M", "Максим /Масленников/"),
+                       person("I992", "F", "Варвара /Масленникова/"),
+                       person("I993", "M", "Пётр"),
+                       family("F990", father, "I991", "I992", "I993"))
+        raw = sample("I129")
+        edits, _ = find_edits(parse(raw))
+        self.assertEqual(edits["@I992@"].surname, "Масленникова")
+        self.assertEqual(edits["@I993@"].surname, "Маслеников")
+        self.assertIn("1 NAME Максим /Масленников/", rewrite(raw, edits))
+        self.assertEqual(find_edits(parse(sample("I990")))[0], {})
+
+    def test_unverified_similar_lupashin_spellings_do_not_bypass_conflicts(self):
+        for other in ("Лупошин", "Лукашин"):
+            with self.subTest(other=other):
+                raw = ged(person("I990", "M", "Пётр /Лупашин/"),
+                          person("I991", "M", f"Иван /{other}/"),
+                          person("I992", "F", "Анна"),
+                          family("F990", "I990", "I991", "I992"))
+                self.assertEqual(find_edits(parse(raw)), ({}, {"conflicting_family_surnames": 1}))
+
     def test_gendered_names(self):
         self.assertEqual(gendered("Потоцкая", "M"), "Потоцкий")
         self.assertEqual(gendered("Масленников-Шевченко", "F"), "Масленникова-Шевченко")

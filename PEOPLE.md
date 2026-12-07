@@ -540,6 +540,7 @@ Names marked ? include a surname inferred from family evidence. Appearance here 
 | Настасья | Nastasya |  |
 | Настасья Артемьева | Nastasya Artemyeva |  |
 | Настасья Тимофеева | Nastasya Timofeeva |  |
+| Наталия Евдокимова Горшкова |  | Горшкова Наталия Евдокимова |
 | Наталия Евдокимовна Волкова ? | Nataliya Evdokimovna ? | Волкова Наталия Евдокимовна ? |
 | Наталия Фёдоровна Ломанова ? | Nataliya Fyodorovna ? | Ломанова Наталия Фёдоровна ? |
 | Наталья | Natalya |  |

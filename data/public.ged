@@ -3287,6 +3287,11 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Varvara Fedotova
 3 SURN Maslenikova
+1 NAME Варвара Федотова /Масленикова/
+2 TYPE maiden
+2 GIVN Варвара Федотова
+2 SURN Масленикова
+2 _NAME_EVIDENCE HYPOTHESIS
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S66@
@@ -4230,6 +4235,11 @@
 2 GIVN Наталья Евдокимовна
 2 SURN Волкова
 2 _NAME_EVIDENCE HYPOTHESIS
+1 NAME Наталия Евдокимова /Горшкова/
+2 TYPE married
+2 GIVN Наталия Евдокимова
+2 SURN Горшкова
+2 SOUR @S5014@
 1 _PUBLIC Y
 1 _PUBLIC_MODE GRANDPARENT
 1 SEX F
