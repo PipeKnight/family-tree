@@ -88,6 +88,15 @@ const FamilyRelationships = (() => {
     if(key==="sib mate" && mid==="F" && g==="M")return "зять (муж сестры)";
     if(key==="mate up" && mid==="M")return choice(g,"свёкор (отец мужа)","свекровь (мать мужа)","родитель мужа");
     if(key==="mate up" && mid==="F")return choice(g,"тесть (отец жены)","тёща (мать жены)","родитель жены");
+    // A single sibling bridge can name a cousin relationship without inventing
+    // a common parent record. Use the existing chain and its evidence status.
+    if(/^(?:up )+sib(?: down)+$/.test(k)){
+      const ups=path.filter(e=>e.kind==="up").length;
+      const downs=path.filter(e=>e.kind==="down").length;
+      const prefix=cousins[ups+1];
+      if(ups===downs && prefix)
+        return choice(g,prefix+"ый брат",prefix+"ая сестра",prefix+"ый брат или "+prefix+"ая сестра");
+    }
     if(key==="up sib")return choice(g,"дядя","тётя","брат или сестра родителя");
     if(key==="sib down")return choice(g,"племянник","племянница","ребёнок брата или сестры");
     if(steps.length===1)return step(people,steps[0]);

@@ -266,6 +266,7 @@ Names are shown as recorded. Appearance here does not establish a relationship.
 | Евдокия Устиновна | Evdokiya Ustinovna |  |
 | Евдокия Фёдорова | Evdokiya Fyodorova |  |
 | Евсевий Гаврилович | Evseviy Gavrilovich |  |
+| Евфим |  |  |
 | Евфимий Максимов Шибанов | Evfimiy Maksimov Shibanov | Шибанов Евфимий Максимов |
 | Евфимий Сергиев | Evfimiy Sergiev |  |
 | Евфросиния Ефимовна | Evfrosiniya Efimovna |  |
