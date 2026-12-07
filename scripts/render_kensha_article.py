@@ -5,6 +5,7 @@ from pathlib import Path
 import shutil
 import subprocess
 
+from render_chernozerye_surnames import render_chernozerye
 from render_kensha_surnames import render_sitemap, render_surnames
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,6 +45,7 @@ def main():
             raise ValueError(f"Unreviewed or missing article asset: {source.name}")
         shutil.copyfile(source, assets / source.name)
     render_surnames(args.site_dir)
+    render_chernozerye(args.site_dir)
     render_sitemap(args.site_dir)
 
 
