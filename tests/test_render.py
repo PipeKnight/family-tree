@@ -158,6 +158,61 @@ class RendererTests(unittest.TestCase):
                 source = self.example.replace("0 @DF1@ FAM\n", "0 @DF1@ FAM\n" + event)
                 self.assertIs(self.build(source)["families"]["f1"]["marriageRecorded"], expected)
 
+    def test_womens_display_names_keep_recorded_and_missing_surnames_distinct(self):
+        woman = "1 NAME Варвара /Вымышленная/\n"
+        maiden = "1 NAME Варвара /Девичья/\n2 TYPE maiden\n"
+        recorded_union = "0 @DF1@ FAM\n1 MARR Y\n"
+        source = self.example.replace(woman, woman + "1 SEX F\n")
+        source = source.replace("1 NAME Мирон /Вымышленный/\n", "1 NAME Мирон /Вымышленный/\n1 SEX M\n")
+        wed = source.replace("0 @DF1@ FAM\n", recorded_union)
+        for src, expected in (
+                (source, None),
+                (source.replace(woman, woman + maiden), "Варвара Вымышленная (Девичья)"),
+                (wed, "Варвара Вымышленная (н/д)"),
+                (wed.replace(woman, maiden), "Варвара н/д (Девичья)"),
+                (source.replace(woman, maiden), None),
+                (source.replace(woman, "1 NAME Варвара\n" + maiden), "Варвара Девичья"),
+                (wed.replace(woman, maiden + "1 NAME Варвара /Засвидетельствованная/\n2 TYPE married\n"),
+                 "Варвара Засвидетельствованная (Девичья)"),
+                (wed.replace(woman, "1 NAME Варвара\n"), None)):
+            with self.subTest(expected=expected):
+                public = self.build(src)["people"]["p1"]
+                private = self.build(src, public=False)["people"]["p1"]
+                self.assertEqual(public.get("displayName"), expected)
+                self.assertEqual(private.get("displayName"), expected)
+        self.assertEqual(self.build(wed)["people"]["p1"]["name"], "Варвара Вымышленная")
+
+    def test_inferred_surname_marker_is_scoped_and_never_added_to_masked_name(self):
+        woman = "1 NAME Варвара /Вымышленная/\n"
+        inferred = "1 NAME Варвара /Девичья/\n2 TYPE maiden\n2 _NAME_EVIDENCE HYPOTHESIS\n"
+        source = self.example.replace(woman, woman + inferred + "1 SEX F\n")
+        source = source.replace("1 NAME Мирон /Вымышленный/\n", "1 NAME Мирон /Вымышленный/\n1 SEX M\n")
+        person_start = source.index("0 @DEMO1@ INDI")
+        person_end = source.index("0 @DEMO2@ INDI")
+        restricted = source[person_start:person_end]
+        restricted = re.sub(r"1 BIRT\n(?:2 [^\n]+\n)+", "", restricted)
+        minimized = source[:person_start] + restricted.replace("1 _PUBLIC Y\n", "1 _PUBLIC Y\n1 _PUBLIC_MODE NAMEONLY\n") + source[person_end:]
+        person = self.build(minimized)["people"]["p1"]
+        self.assertEqual(person["surnameEvidence"], "hypothesis")
+        self.assertEqual(person["displayName"], "Варвара Вымышленная (Девичья ?)")
+        with self.assertRaises(ValueError):
+            self.build(minimized.replace("2 _NAME_EVIDENCE HYPOTHESIS", "2 _NAME_EVIDENCE OTHER"))
+        masked = minimized.replace(woman + inferred, "1 NAME В***а /В***я/\n").replace(
+            "1 _PUBLIC_MODE NAMEONLY", "1 _PUBLIC_MODE MASKED")
+        person = self.build(masked)["people"]["p1"]
+        self.assertNotIn("surnameEvidence", person)
+        self.assertNotIn("displayName", person)
+        self.assertEqual(person["maidenNames"], [])
+
+    def test_maria_has_combined_display_name_in_live_data(self):
+        raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        tree = renderer.build_data(renderer.parse(raw), public=True, bookmarks=bookmarks)
+        maria = tree["people"][bookmarks["people"]["@H11@"]]
+        self.assertEqual(maria["displayName"], "Мария Григорьевна Ломанова (Горшкова)")
+        self.assertEqual(maria["name"], "Мария Григорьевна Ломанова")
+        self.assertFalse(any("displayName" in p for p in tree["people"].values() if p["masked"]))
+
     def test_public_gate_rejects_unreviewed_or_recent_records(self):
         for changed in (
             self.example.replace("1 _PUBLIC Y\n", "", 1),
@@ -657,7 +712,7 @@ assert.deepEqual([...siblings.get("c").qualifiers],["Возможно, чере�
 assert.deepEqual([...kinFor("p").partners.get("q").qualifiers],["Партнёр по семейной записи"]);
 assert.deepEqual([...kinFor("p").partners.get("r").qualifiers],["Жена"]);
 """
-        subprocess.run(["node", "-e", script.replace("FUNCTION", kin)], check=True)
+        subprocess.run(["node", "-e", script.replace("FUNCTION", 'const labelName=p=>p.displayName||p.name; const name=id=>labelName(people[id]);\n'+kin)], check=True)
 
     @unittest.skipUnless(shutil.which("node"), "Node optional for sibling card checks")
     def test_sibling_card_explains_tentative_shared_father(self):
@@ -682,7 +737,7 @@ for(const [a,b] of [["a","b"],["b","a"]]){
   assert.deepEqual([...kin.parents.keys()],["p"]);
 }
 """
-        subprocess.run(["node", "-e", script.replace("FUNCTION", kin)], check=True)
+        subprocess.run(["node", "-e", script.replace("FUNCTION", 'const labelName=p=>p.displayName||p.name; const name=id=>labelName(people[id]);\n'+kin)], check=True)
 
     @unittest.skipUnless(shutil.which("node"), "Node optional for Russian date formatting")
     def test_russian_dates_keep_gedcom_precision_and_uncertainty(self):
@@ -741,6 +796,7 @@ const fs=require("node:fs"), vm=require("node:vm"), assert=require("node:assert/
 const html=fs.readFileSync(process.argv[1],"utf-8");
 const scripts=[...html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)];
 const data=JSON.parse(scripts[0][1]), route=process.argv[2]||"/family-tree/";
+const shown=id=>data.people[id].displayName||data.people[id].name;
 const datedId=Object.keys(data.people).find(i=>!data.people[i].masked&&data.people[i].name!=="Галина Петровна Ломанова"&&data.people[i].birth.date&&data.people[i].death.date);
 const hintExample="Архивная запись <проверить>", maidenExample="Тестовая Девичья";
 assert(!/Не проверен[ао]/i.test(html));
@@ -791,9 +847,9 @@ for (const cw of [390,1280]){
     assert.equal(location.search,oldURL.search);
     if(data.page==="list"){
       assert(active().includes(redirect));
-      assert.equal(profile.children[0].querySelector("h2").textContent,data.people[redirect].name);
+      assert.equal(profile.children[0].querySelector("h2").textContent,shown(redirect));
     }else{
-      assert.equal(get("detail-content").querySelector("h3").textContent,data.people[redirect].name);
+      assert.equal(get("detail-content").querySelector("h3").textContent,shown(redirect));
     }
     continue;
   }
@@ -855,6 +911,10 @@ for (const cw of [390,1280]){
     continue;
   }
   if(data.home){
+    const maria=Object.keys(data.people).find(id=>data.people[id].name==="Мария Григорьевна Ломанова");
+    assert(maria);
+    assert.equal(byPerson(maria).children.find(n=>n.className==="n-name").textContent,
+      "Мария Григорьевна Ломанова (Горшкова)");
     const owner=data.people[data.home];
     assert(!owner.masked);
     assert(relatives(home).every(id=>data.people[id].masked));
@@ -887,7 +947,7 @@ for (const cw of [390,1280]){
     const siblingLink=findKin(get("detail-content"),"siblings",sibling);
     assert(siblingLink);siblingLink.emit("click",{preventDefault(){}});
     assert.equal(location.hash,"#"+sibling);
-    assert.equal(get("detail-content").querySelector("h3").textContent,data.people[sibling].name);
+    assert.equal(get("detail-content").querySelector("h3").textContent,shown(sibling));
     assert(!get("detail-content").children.some(n=>/^(Рождение|Смерть):/.test(n.textContent||"")));
     byPerson(home).emit("click");
     click("show-profile");
@@ -923,13 +983,13 @@ for (const cw of [390,1280]){
   assert(dNode.getAttribute("aria-label").includes(deathLabel));
   click("search-toggle");
   get("query").value=localDate(dated.death.date);get("query").emit("input");
-  const summary=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===dated.name&&dateLabels(b).includes(deathLabel));
+  const summary=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===shown(datedId)&&dateLabels(b).includes(deathLabel));
   assert(summary);assert.deepEqual(dateLabels(summary),[birthLabel,deathLabel]);
   assert(summary.children.some(n=>n.className==="sr-only"&&n.textContent==="Гипотеза"));
   const maidenLabel="Девичье имя: "+maidenExample;
   assert(summary.children.some(n=>n.className==="maiden-name"&&n.textContent===maidenLabel));
   get("query").value=maidenExample;get("query").emit("input");
-  const maidenHit=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===dated.name);
+  const maidenHit=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===shown(datedId));
   assert(maidenHit);
   const hint=hintExample+" · Отчество указано предположительно";
   assert(maidenHit.children.some(n=>n.className==="identity-hint"&&n.textContent===hint));
@@ -961,31 +1021,31 @@ for (const cw of [390,1280]){
   byPerson(datedId).emit("click");
   const hintLink=findKin(get("detail-content"),"research",peer);
   assert.equal(hintLink.querySelector("small").textContent,"Возможное совпадение записей · ? Гипотеза");
-  go(hintLink);assert.equal(h3(),data.people[peer].name);fixed();
+  go(hintLink);assert.equal(h3(),shown(peer));fixed();
   click("show-profile");go(findKin(profile.children[0],"research",datedId));
-  assert.equal(profile.querySelector("h2").textContent,data.people[datedId].name);
+  assert.equal(profile.querySelector("h2").textContent,shown(datedId));
   click("tree-mode");byPerson(grandmother).emit("click");
   go(findKin(get("detail-content"),"children",dad));
-  assert.equal(h3(),data.people[dad].name);assert.equal(location.hash,"#"+dad);
+  assert.equal(h3(),shown(dad));assert.equal(location.hash,"#"+dad);
   assert(!get("graph-details").hidden&&get("list-panel").hidden);assert.equal(get("scale").textContent,scale);fixed();
   go(findKin(get("detail-content"),"parents",grandmother));
-  assert.equal(h3(),data.people[grandmother].name);fixed();
+  assert.equal(h3(),shown(grandmother));fixed();
   const otherGp=grandparents.find(g=>g!==grandmother);
   go(findKin(get("detail-content"),"partners",otherGp));
-  assert.equal(h3(),data.people[otherGp].name);fixed();
+  assert.equal(h3(),shown(otherGp));fixed();
   click("show-profile");go(findKin(profile.children[0],"children",dad));
-  assert.equal(get("profile").querySelector("h2").textContent,data.people[dad].name);
+  assert.equal(get("profile").querySelector("h2").textContent,shown(dad));
   assert(!get("list-panel").hidden&&get("tree-panel").hidden);click("tree-mode");
-  assert.equal(h3(),data.people[dad].name);assert.equal(get("scale").textContent,scale);fixed();
+  assert.equal(h3(),shown(dad));assert.equal(get("scale").textContent,scale);fixed();
   // Both click directions use the actual published sibling group, independent of order.
   const sample=Object.values(data.families).find(f=>f.children.length>=2);
   const [a,b]=sample.children;byPerson(a).emit("click");go(findKin(get("detail-content"),"siblings",b));
-  assert.equal(h3(),data.people[b].name);go(findKin(get("detail-content"),"siblings",a));fixed();
+  assert.equal(h3(),shown(b));go(findKin(get("detail-content"),"siblings",a));fixed();
   location.hash="#"+home;listeners.popstate();assert.equal(byPerson(home).getAttribute("aria-current"),"true");fixed();
   const island=Object.keys(data.people).find(id=>!data.people[id].asChild.length&&!data.people[id].asParent.length);
   click("search-toggle");get("query").value=data.people[island].name;get("query").emit("input");
   assert(get("results").children.length);
-  const result=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===data.people[island].name);
+  const result=get("results").children.map(li=>li.children[0]).find(b=>b.children[0].textContent===shown(island));
   assert(result);result.emit("click");
   assert.equal(location.hash,"#"+island);assert.equal(get("scale").textContent,scale);fixed();
   click("fit");assert.notEqual(scale,get("scale").textContent);fixed();

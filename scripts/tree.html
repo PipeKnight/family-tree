@@ -201,7 +201,8 @@ const badge = status => {
   const uiStatus=displayStatus(status);
   return create("span",statusText[uiStatus],"badge "+uiStatus);
 };
-const name = id => people[id].name;
+const labelName = person => person.displayName || person.name;
+const name = id => labelName(people[id]);
 const normalize = text => text.toLowerCase().normalize("NFC").replaceAll("ё","е").trim();
 const russianMonths = {
   JAN:["январь","января","январём"], FEB:["февраль","февраля","февралём"], MAR:["март","марта","мартом"],
@@ -288,7 +289,8 @@ function lifeEvents(person) {
 function evidenceHint(person) {
   if (person.masked) return "";
   return [typeof person.identityHint==="string"?person.identityHint.trim():"",
-          person.nameEvidence==="hypothesis"?"Отчество указано предположительно":""].filter(Boolean).join(" · ");
+          person.nameEvidence==="hypothesis"?"Отчество указано предположительно":"",
+          person.surnameEvidence==="hypothesis"?"Фамилия указана предположительно":""].filter(Boolean).join(" · ");
 }
 function appendEvidenceHint(host,person,tag) {
   const hint=evidenceHint(person);
@@ -394,9 +396,9 @@ function personButton(id) {
   const person = people[id];
   const button = create("button");
   button.type = "button";
-  button.append(create("strong",person.name));
-  if (displayStatus(person.status)==="hypothesis") {
-    if(!person.name.includes("?")) {
+  button.append(create("strong",labelName(person)));
+  if (displayStatus(person.status)==="hypothesis" || person.surnameEvidence==="hypothesis") {
+    if(!labelName(person).includes("?")) {
       const marker=create("span"," ?");marker.setAttribute("aria-hidden","true");button.append(marker);
     }
     button.append(create("span","Гипотеза","sr-only"));
@@ -466,7 +468,7 @@ function kinFor(id) {
           if(!people[id].asChild.some(g=>families[g].children.includes(sibling)))
             add("siblings",sibling,status,
               f.otherParentScope==="UNKNOWN"||other.otherParentScope==="UNKNOWN"?
-                (status==="confirmed"?"Общий родитель: ":"Возможный общий родитель: ")+people[parent].name:
+                (status==="confirmed"?"Общий родитель: ":"Возможный общий родитель: ")+name(parent):
                 status==="confirmed"?"Через общего родителя":"Возможно, через общего родителя");
         }
       }
@@ -478,7 +480,7 @@ function kinFor(id) {
     const scope=shared?.sex==="M"?(confirmed?"Общий отец":"Возможный общий отец"):
       shared?.sex==="F"?(confirmed?"Общая мать":"Возможная общая мать"):
       (confirmed?"Общий родитель":"Возможный общий родитель");
-    for(const sibling of f.children)add("siblings",sibling,f.status,shared?scope+": "+shared.name:"");
+    for(const sibling of f.children)add("siblings",sibling,f.status,shared?scope+": "+labelName(shared):"");
   }
   for(const fid of people[id].asParent){
     const f=families[fid];
@@ -558,7 +560,7 @@ function fullProfile(id) {
   const section=create("div",undefined,"person");
   card.dataset.person=id;
   section.append(create("p","Карточка человека","eyebrow"));
-  const heading = create("h2",p.name,"person-name"); heading.tabIndex = -1;
+  const heading = create("h2",labelName(p),"person-name"); heading.tabIndex = -1;
   section.append(heading);
   if (!p.masked) section.append(badge(p.status));
   appendEvidenceHint(section,p,"p");
@@ -1067,7 +1069,7 @@ function graph() {
       const parent=people[e.sharedParent],certain=status==="confirmed";
       const role=parent.sex==="F"?(certain?"Общая мать":"Возможная общая мать"):
         parent.sex==="M"?(certain?"Общий отец":"Возможный общий отец"):(certain?"Общий родитель":"Возможный общий родитель");
-      const explanation=role+": "+parent.name+". Эта связь не означает, что второй родитель у них тоже общий.";
+      const explanation=role+": "+labelName(parent)+". Эта связь не означает, что второй родитель у них тоже общий.";
       const title=svg("title",{});title.textContent=explanation;g.append(title);
       for(const id of e.scopeChildren)sharedByChild.set(id,explanation);
     }
@@ -1088,9 +1090,9 @@ function graph() {
     const words=p.name.replaceAll("?","").trim().split(/\s+/).filter(Boolean);
     const letters=words.length?[words[0],...(words.length>1?[words[words.length-1]]:[])].map(w=>Array.from(w)[0]).join(""):"?";
     const chip=create("span",letters,"chip");chip.setAttribute("aria-hidden","true");
-    const tentative=displayStatus(p.status)==="hypothesis";
+    const tentative=displayStatus(p.status)==="hypothesis" || p.surnameEvidence==="hypothesis";
     if(tentative)chip.append(create("span","?","question"));
-    b.append(chip,create("span",p.name,"n-name"));
+    b.append(chip,create("span",labelName(p),"n-name"));
     const dates=lifeEvents(p).filter(event=>event.date).map(({label,date})=>label+": "+date);
     const lifespan=boardLifeSpan(p);
     if(lifespan){
@@ -1101,7 +1103,7 @@ function graph() {
     b.setAttribute("aria-controls","graph-details");b.setAttribute("aria-expanded","false");
     const shared=sharedByChild.get(v.id);
     if(shared)b.setAttribute("title",shared);
-    b.setAttribute("aria-label",[p.name+(tentative?", гипотеза":""),evidenceHint(p),...dates,shared,"Открыть сведения"].filter(Boolean).join(". "));
+    b.setAttribute("aria-label",[labelName(p)+(tentative?", гипотеза":""),evidenceHint(p),...dates,shared,"Открыть сведения"].filter(Boolean).join(". "));
     b.addEventListener("click",()=>selectPerson(v.id,true));
     buttons.set(v.id,b);cards.append(b);
   }
@@ -1120,7 +1122,7 @@ function boardSelection() {
 }
 function renderBoardDetail(id){
   const p=people[id], content=document.createDocumentFragment();
-  const heading=create("h3",p.name);heading.tabIndex=-1;content.append(heading);
+  const heading=create("h3",labelName(p));heading.tabIndex=-1;content.append(heading);
   if(!p.masked){
     content.append(badge(p.status));
     appendEvidenceHint(content,p,"p");

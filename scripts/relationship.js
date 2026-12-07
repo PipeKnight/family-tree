@@ -243,7 +243,7 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
         const p=people[id],opt=el("div",null,"rel-option");opt.id=inp.id+"-opt-"+j;opt.setAttribute("role","option");opt.setAttribute("aria-selected","false");
         const evidence=p.status==="confirmed"?"":"? Гипотеза";
         const metadata=p.masked?[evidence,id]:[publicMeta(p),p.identityHint,evidence,id];
-        opt.append(el("strong",p.name),el("small",metadata.filter(Boolean).join(" · ")));
+        opt.append(el("strong",p.displayName||p.name),el("small",metadata.filter(Boolean).join(" · ")));
         opt.addEventListener("pointerdown",e=>e.preventDefault());
         opt.addEventListener("click",()=>accept(i,id));list.append(opt);
       }
@@ -259,7 +259,7 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
       if(ev.key==="ArrowDown"||ev.key==="ArrowUp"){ev.preventDefault();if(list.hidden)open(Boolean(pair[i]));mark(active===-1?(ev.key==="ArrowUp"?matches.length-1:0):active+(ev.key==="ArrowDown"?1:-1));}
       if(ev.key==="Enter"&&!list.hidden&&matches.length){ev.preventDefault();accept(i,matches[Math.max(0,active)]);}
     });
-    return {wrap,set(id){inp.value=id?people[id].name:"";close();}};
+    return {wrap,set(id){inp.value=id?(people[id].displayName||people[id].name):"";close();}};
   }
   pickers.push(makePicker(0,"Первый человек"),makePicker(1,"Второй человек"));
   const swap=el("button",null,"rel-swap");swap.type="button";
@@ -267,7 +267,7 @@ function mountRelationship(panel, people, families, {personURL, publicMeta, onCh
   swap.setAttribute("aria-label","Поменять людей местами");swap.title="Поменять людей местами";
   swap.onclick=()=>{set(pair[1],pair[0]);onChange(...pair);};
   pickerRow.append(pickers[0].wrap,swap,pickers[1].wrap);
-  function personLink(id){const a=el("a",people[id].name);a.href=personURL(id);return a;}
+  function personLink(id){const a=el("a",people[id].displayName||people[id].name);a.href=personURL(id);return a;}
   function chain(a,path){
     const ol=el("ol",null,"rel-chain"),first=el("li");first.append(personLink(a));ol.append(first);
     for(const e of path){

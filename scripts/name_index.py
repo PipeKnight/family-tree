@@ -12,12 +12,19 @@ def names_index(path):
     for person in records:
         if person.tag != "INDI" or person.get("_PUBLIC_MODE") == "MASKED":
             continue
-        for name in person.all("NAME"):
+        labels = person.all("NAME")
+        attested = {" ".join(n.value.replace("/", " ").split()) for n in labels
+                    if n.get("_NAME_EVIDENCE") != "HYPOTHESIS"}
+        for name in labels:
             given, sep, rest = name.value.partition("/")
             surname = rest.partition("/")[0].strip() if sep else ""
             cyrillic = " ".join(name.value.replace("/", " ").split())
             latin = " ".join(name.first("ROMN").value.replace("/", " ").split())
             reverse = f"{surname} {given.strip()}" if surname and len(given.split()) > 1 else ""
+            if name.get("_NAME_EVIDENCE") == "HYPOTHESIS":
+                if cyrillic in attested:
+                    continue
+                cyrillic, latin, reverse = (f"{part} ?" if part else "" for part in (cyrillic, latin, reverse))
             if cyrillic:
                 names.add((cyrillic, latin, reverse))
     lines = [
@@ -25,9 +32,9 @@ def names_index(path):
         "",
         "[Interactive tree / Древо](https://pipeknight.github.io/family-tree/)",
         "",
-        "Names are shown as recorded. Appearance here does not establish a relationship.",
+        "Names marked ? include a surname inferred from family evidence. Appearance here does not establish a relationship.",
         "",
-        "Имена приведены по источникам. Наличие имени в списке не подтверждает родство.",
+        "Знаком ? отмечены имена с предположительной фамилией, восстановленной по семейным связям. Наличие имени в списке не подтверждает родство.",
         "",
         "| Русское имя | Latin transliteration | Фамилия, имя, отчество |",
         "| --- | --- | --- |",
