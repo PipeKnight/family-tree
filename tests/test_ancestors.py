@@ -75,5 +75,10 @@ class AncestorsTests(unittest.TestCase):
             self.assertIn('content="noindex,nofollow"', page)
             self.assertNotIn('id="name-index"', page)
             self.assertNotIn("Показать гипотезы", page)
+            for removed in ("anc-root", "anc-open-tree", "anc-depth"):
+                self.assertNotIn(f'id="{removed}"', page)
+            self.assertIn('id="anc-shell"', page)
+            self.assertEqual(page.count('id="graph-details"'), 1)
+            self.assertEqual(page.count('id="detail-content"'), 1)
             self.assertNotIn("ancestorLinks", payload(dist / "tree/index.html")[1])
             self.assertEqual(payload(dist / "offline.html")[1]["ancestorLinks"], data["ancestorLinks"])

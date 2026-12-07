@@ -1,16 +1,13 @@
-.anc-controls,.anc-zoom{display:flex;align-items:flex-end;gap:.45rem 1rem;flex-wrap:wrap}
-.anc-controls h2{margin:0}.anc-controls p{margin:.16rem 0}.anc-controls a{color:var(--accent);font-size:.84rem}
-.anc-depth{font-size:.83rem;color:var(--muted);margin:0}.anc-depth select{display:block;width:auto;min-height:36px;margin:.2rem 0 0;padding:.3rem .6rem}
-.anc-zoom{margin-left:auto;align-items:center;gap:.4rem}.anc-zoom button{font-size:.86rem;min-height:36px;padding:.3rem .6rem}.anc-zoom output{min-width:42px;text-align:center;color:var(--muted);font-size:.8rem}
-.anc-bands{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.85rem}
+#ancestors-panel{padding:0;overflow:hidden}
+.anc-bands{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:0 1rem .5rem}
 .anc-bands div{font-weight:750;border-radius:.5rem;text-align:center;padding:.3rem;font-size:.9rem}
 .anc-bands div:first-child{background:#e2f0fb;color:#235d87}.anc-bands div:last-child{background:#f3e7f2;color:#784677}
-#anc-count{font-size:.85rem;margin:.5rem 0}
-#anc-board{height:clamp(340px,66vh,1050px);overflow:auto;border:1px solid #d9e3eb;border-radius:.65rem;background:#fbfcfd radial-gradient(#dbe4ec 1px, transparent 1px) 0 0/19px 19px}
-#anc-space{position:relative;margin:0 auto}#anc-svg{display:block;font-family:system-ui,sans-serif}
-#anc-svg .anc-card{cursor:pointer;outline:none}#anc-svg .anc-card:focus .anc-box,#anc-svg .anc-card:hover .anc-box{stroke:#56408a;stroke-width:3}
+#anc-shell{position:relative}
+#anc-board{height:clamp(27rem,62vh,42rem);overflow:auto;overscroll-behavior:contain;border-block:1px solid var(--line);background:#fbfcfd radial-gradient(#dbe4ec 1px, transparent 1px) 0 0/19px 19px;cursor:grab;user-select:none;scrollbar-width:none}
+#anc-board.dragging,#anc-board.dragging .anc-card{cursor:grabbing}
+#anc-space{position:relative}#anc-svg{position:absolute;display:block;font-family:system-ui,sans-serif}
+#anc-svg .anc-card{cursor:pointer;outline:none}
+#anc-svg .anc-card:focus-visible .anc-box,#anc-svg .anc-card:hover .anc-box,#anc-svg .anc-card.is-focus .anc-box{stroke:#56408a;stroke-width:3}
 #anc-svg .anc-card text{pointer-events:none}
 #anc-svg .anc-wire--hypothesis{stroke:#ad692c;stroke-dasharray:6 4}
-.anc-footer{display:flex;justify-content:space-between;gap:.35rem 1rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin-top:.6rem}
-.anc-footer i{display:inline-block;width:19px;border-top:2px solid #405968;margin:0 .2rem .2rem .5rem}.anc-footer i:first-child{margin-left:0}.anc-footer .anc-dashed{border-top:2px dashed #ad692c}
-@media(max-width:700px){.anc-zoom{margin-left:0}.anc-bands div{font-size:.78rem}#anc-board{height:58vh}}
+@media(max-width:680px){.anc-bands div{font-size:.78rem}#anc-board{height:clamp(26rem,61vh,34rem)}}
