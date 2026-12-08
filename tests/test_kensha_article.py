@@ -1,6 +1,8 @@
 """Check the article and the links from each viewer route."""
+from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -143,6 +145,23 @@ class KenshaArticleTests(unittest.TestCase):
             self.assertIn("211 групп фамилий", body)
             self.assertIn("в 541 именных карточках с фамилией, всего 542 карточки", body)
             self.assertIn("001792–001798", body)
+            link_matches = re.findall(
+                r'<a href="https://ais\.arhivpnz\.ru/Pages/ThemeCatalog/'
+                r'ThemeCatalog\.aspx\?NodeId=([0-9]+)&amp;NodeType=9">([0-9]{6})</a>',
+                body,
+            )
+            pairs = {(position, node) for node, position in link_matches}
+            self.assertEqual(len(pairs), 542)
+            self.assertEqual(len({position for position, _ in pairs}), 542)
+            self.assertEqual(len({node for _, node in pairs}), 542)
+            self.assertEqual(Counter(position for _, position in link_matches),
+                             {position: 2 if 1792 <= int(position) <= 1798 else 1
+                              for position, _ in pairs})
+            self.assertTrue({("001550", "167082"), ("001603", "167078"),
+                             ("001792", "166799"), ("001793", "166801"),
+                             ("001794", "166817"), ("001795", "166816"),
+                             ("001796", "166790"), ("001797", "166808"),
+                             ("001798", "166812"), ("002216", "167532")} <= pairs)
             self.assertIn("Лупашин / Лупашина", body)
             self.assertIn("учтён в другом дворе", body)
             sitemap = ET.parse(out / "sitemap.xml").getroot()

@@ -8,6 +8,8 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 POSITIONS = ROOT / "research" / "penza-kensha-data" / "1917-index.txt"
+CARD_IDS = POSITIONS.with_name("1917-card-ids.tsv")
+CARD_URL = "https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx?NodeId={}&amp;NodeType=9"
 ARTICLE = "https://pipeknight.github.io/family-tree/kensha/"
 ROUTE = "familii-1917"
 INDEX = f"{ARTICLE}{ROUTE}/"
@@ -47,16 +49,27 @@ def load_positions(source):
     return groups
 
 
-def format_positions(positions):
-    runs = []
-    for value in positions:
-        if runs and runs[-1][-1] + 1 == value:
-            runs[-1].append(value)
-        else:
-            runs.append([value])
-    return ", ".join(
-        f"{run[0]:06}" if len(run) == 1 else f"{run[0]:06}–{run[-1]:06}" for run in runs
-    )
+def load_card_ids(source, expected_positions):
+    cards, used = {}, set()
+    if source.is_symlink() or not source.is_file():
+        raise ValueError("Missing or linked AIS card map")
+    for line in source.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if not re.fullmatch(r"[0-9]{6}\t[1-9][0-9]*", line):
+            raise ValueError(f"Invalid AIS card mapping: {line!r}")
+        position, card = map(int, line.split("\t"))
+        if position in cards or card in used:
+            raise ValueError(f"Duplicate AIS position or card: {line!r}")
+        cards[position] = card
+        used.add(card)
+    if cards.keys() != set(expected_positions):
+        raise ValueError("AIS card map does not cover exactly the published positions")
+    return cards
+
+
+def position_link(position, cards):
+    return f'<a href="{CARD_URL.format(cards[position])}">{position:06}</a>'
 
 
 def number(value):
@@ -73,6 +86,7 @@ def render_surnames(site_dir):
     groups = load_positions(POSITIONS)
     unnamed = groups.pop("—", [])
     all_positions = [position for xs in groups.values() for position in xs] + unnamed
+    cards = load_card_ids(CARD_IDS, all_positions)
     totals = Counter(map(file_for, all_positions))
     rows = []
     last_letter = None
@@ -93,7 +107,7 @@ def render_surnames(site_dir):
         for position in positions:
             by_file.setdefault(file_for(position), []).append(position)
         locations = "; ".join(
-            f"д. {file}: {format_positions(values)}" for file, values in sorted(by_file.items())
+            f"д. {file}: {", ".join(position_link(value, cards) for value in values)}" for file, values in sorted(by_file.items())
         )
         rows.append(
             f'<tr id="{escape(anchor, quote=True)}"><th scope="row">{prefix}{rendered_name}</th>'
@@ -110,7 +124,8 @@ def render_surnames(site_dir):
         named=number(len(all_positions) - len(unnamed)),
         groups=number(len(groups)),
         archive_totals=figures,
-        missing=format_positions(unnamed),
+        missing=position_link(unnamed[0], cards),
+        **{f"card_{position}": position_link(position, cards) for position in groups["Лупашин"]},
         alphabet=" ".join(alphabet),
         rows="\n".join(rows),
         canonical=INDEX,
