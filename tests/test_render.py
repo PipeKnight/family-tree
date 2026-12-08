@@ -11,6 +11,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "render.py"
 FIXTURE = ROOT / "data" / "example.ged"
+sys.path.insert(0, str(SCRIPT.parent))
 spec = importlib.util.spec_from_file_location("tree_renderer", SCRIPT)
 renderer = importlib.util.module_from_spec(spec)
 sys.modules[spec.name] = renderer
@@ -626,6 +627,31 @@ class RendererTests(unittest.TestCase):
         self.assertIn('name="robots" content="index,follow"', result)
         self.assertIn('name="robots" content="noindex,nofollow"', demo)
         self.assertNotIn('id="name-index"', demo)
+
+    def test_recent_and_name_indexes_hide_uncertainty_markers_only(self):
+        tree = self.build()
+        tree["mode"] = "public"
+        tree["people"]["p1"].update(displayName="Варвара Иванова ? (Девичья ?)",
+                                    identityHint="Полезное уточнение", nameEvidence="hypothesis",
+                                    surnameEvidence="hypothesis")
+        tree["people"]["p2"].update(nameEvidence="hypothesis", surnameEvidence="hypothesis")
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp, "index.html")
+            renderer.render_page(tree, out, "landing", recent=["p1"])
+            result = out.read_text(encoding="utf-8")
+        recent = re.search(r'<nav [^>]+id="recently-added"[^>]*>.*?</nav>', result)
+        directory = re.search(r'<nav [^>]+id="name-index"[^>]*>.*?</nav>', result)
+        self.assertIsNotNone(recent)
+        self.assertIsNotNone(directory)
+        self.assertLess(recent.start(), directory.start())
+        self.assertEqual(re.findall(r'href="([^"]+)"', recent[0]), ["#p1"])
+        for nav in (recent[0], directory[0]):
+            self.assertIn("Варвара Иванова (Девичья)", nav)
+            self.assertNotIn("?", nav)
+            self.assertNotIn("гипотеза", nav)
+        self.assertIn("Полезное уточнение", directory[0])
+        self.assertIn('"displayName":"Варвара Иванова ? (Девичья ?)"', result)
+        self.assertIn('"surnameEvidence":"hypothesis"', result)
 
     def test_cli_build_is_deterministic_with_no_external_assets(self):
         with tempfile.TemporaryDirectory() as tmp:

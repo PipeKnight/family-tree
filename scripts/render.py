@@ -9,6 +9,11 @@ from pathlib import Path
 import re
 import sys
 
+if __package__:
+    from .recent_people import first_public_appearances, recently_added
+else:
+    from recent_people import first_public_appearances, recently_added
+
 LINE = re.compile(r"(\d+) (?:(@[^@\s]+@) )?([A-Za-z0-9_]+)(?: (.*))?")
 TEMPLATE = Path(__file__).with_name("tree.html")
 HISTORICAL_BIRTH = 1921
@@ -949,7 +954,24 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     return tree
 
 
-def render_page(tree, output_path, page):
+def index_name(value):
+    """Names remain searchable without inline uncertainty punctuation."""
+    label = " ".join(value.replace("?", "").split())
+    return label.replace("( ", "(").replace(" )", ")")
+
+
+def directory_entry(key, person, *, include_hint=True):
+    names = escape(index_name(person.get("displayName", person["name"])), quote=True)
+    variants = " · ".join(filter(None, map(index_name, person["romanized"])))
+    if variants:
+        names += f' <span class="muted" lang="en">({escape(variants, quote=True)})</span>'
+    if include_hint and person["identityHint"]:
+        hint = escape(person["identityHint"], quote=True)
+        names += f' <span class="identity-hint muted">({hint})</span>'
+    return f'<li><a href="#{key}">{names}</a></li>'
+
+
+def render_page(tree, output_path, page, recent=()):
     # JSON goes in a non-executable script block. Escape raw-text terminators,
     # including a literal closing script tag, before embedding it.
     payload = {**tree, "page": page}
@@ -970,18 +992,13 @@ def render_page(tree, output_path, page):
         for key, person in sorted(tree["people"].items(), key=lambda item: item[1]["name"].casefold()):
             if person["masked"]:
                 continue
-            names = escape(person.get("displayName", person["name"]), quote=True)
-            variants = " · ".join(person["romanized"])
-            if variants:
-                names += f' <span class="muted" lang="en">({escape(variants, quote=True)})</span>'
-            identity = person["identityHint"] or ("Отчество: гипотеза" if person["nameEvidence"] else "")
-            if person.get("surnameEvidence"):
-                identity = " · ".join(filter(None, (identity, "Фамилия: гипотеза")))
-            if identity:
-                names += f' <span class="identity-hint muted">({escape(identity, quote=True)})</span>'
-            items.append(f'<li><a href="#{key}">{names}</a></li>')
+            items.append(directory_entry(key, person))
         if items:
             index = '<nav class="directory" id="name-index" aria-label="Именной указатель"><h2>Именной указатель / Name index</h2><ul>' + "".join(items) + "</ul></nav>"
+        if recent:
+            latest = "".join(directory_entry(key, tree["people"][key], include_hint=False) for key in recent)
+            index = ('<nav class="directory" id="recently-added" aria-label="Недавно добавлены">'
+                     '<h2>Недавно добавлены / Recently added</h2><ul>' + latest + '</ul></nav>' + index)
     # Replace placeholders in one pass so values supplied by the GEDCOM
     # cannot themselves be interpreted as template markers.
     article_href = {
@@ -1005,6 +1022,9 @@ def render(input_path, output_path, public=False, demo=False, site=False):
     tree = build_data(parse(input_path.read_text(encoding="utf-8-sig")), public=public,
                       bookmarks=bookmarks, include_ancestors=True)
     tree["mode"] = "demo" if demo else "public" if public else "local"
+    recent = []
+    if tree["mode"] == "public" and bookmarks:
+        recent = recently_added(tree, first_public_appearances(input_path.resolve(), bookmarks["people"]))
     if site:
         if output_path.name != "index.html":
             raise ValueError("--site requires an index.html output")
@@ -1014,9 +1034,9 @@ def render(input_path, output_path, public=False, demo=False, site=False):
                            (output_path.parent / "relationship/index.html", "relationship")):
             if path.resolve() == input_path.resolve():
                 raise ValueError("input and output must be different files")
-            render_page(tree, path, page)
+            render_page(tree, path, page, recent)
     else:
-        render_page(tree, output_path, "standalone")
+        render_page(tree, output_path, "standalone", recent)
     return len(tree["people"]), len(tree["families"])
 
 
