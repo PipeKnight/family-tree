@@ -21009,4 +21009,159 @@
 1 NOTE Оп. 179522, д. 17, кадр 00000041, строка 13. «Лупашин Вас. Саф.», 1897 г. р., тот же сборный пункт.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=18421129
 1 NOTE Возможное совпадение с Василием Сафроновичем из семейного древа. В списках нет имён родных.
+0 @I5785@ INDI
+1 NAME Филипп Иванович /Нмыкин/
+2 GIVN Филипп Иванович
+2 SURN Нмыкин
+2 ROMN Filipp Ivanovich /Nmykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Ivanovich
+3 SURN Nmykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5787@
+1 FAMS @F5732@
+0 @I5786@ INDI
+1 NAME Алексей Филиппович /Немыкин/
+2 GIVN Алексей Филиппович
+2 SURN Немыкин
+2 ROMN Aleksey Filippovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Filippovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5787@
+1 BIRT
+2 DATE 1919
+2 PLAC деревня Мышланка
+2 SOUR @S5787@
+3 PAGE Карточка 93069, графы даты и места рождения
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE 8 AUG 1941
+2 SOUR @S5787@
+3 PAGE Карточка 93069, графы причины и даты выбытия
+1 FAMC @F5732@
+0 @F5732@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5785@
+1 CHIL @I5786@
+2 SOUR @S5787@
+3 PAGE Карточка 93069, Филипп Иванович прямо назван отцом Алексея
+1 SOUR @S5787@
+0 @I5787@ INDI
+1 NAME Фёдор Иванович /Неустроев/
+2 GIVN Фёдор Иванович
+2 SURN Неустроев
+2 ROMN Fyodor Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Ivanovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5788@
+1 FAMS @F5733@
+0 @I5788@ INDI
+1 NAME Наталия /Неустроева/
+2 GIVN Наталия
+2 SURN Неустроева
+2 ROMN Nataliya /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5788@
+2 PAGE Л. 188, строка 2
+1 BIRT
+2 DATE 1907
+2 SOUR @S5788@
+3 PAGE Л. 188, строка 2, графа рождения
+1 RESI
+2 DATE FROM 1943 TO 1945
+2 PLAC посёлок Горбуниха, Сузунский район, Новосибирская область
+2 SOUR @S5788@
+3 PAGE Л. 188, шапка и строка 2
+1 FAMS @F5733@
+0 @F5733@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5787@
+1 WIFE @I5788@
+1 SOUR @S5788@
+2 PAGE Л. 188, строки 1–2, жена главы двора
+1 NOTE Супружество зафиксировано в похозяйственной книге. Дата и место регистрации неизвестны.
+0 @I5789@ INDI
+1 NAME Иван Иванович /Неустроев/
+2 GIVN Иван Иванович
+2 SURN Неустроев
+2 ROMN Ivan Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5789@
+2 PAGE Л. 23, строка 1
+1 BIRT
+2 DATE 1904
+2 SOUR @S5789@
+3 PAGE Л. 23, строка 1, графа рождения
+3 NOTE На листе указан 1904 год. В тексте карточки «Сузунского Мемориала» приведено 1896 (1904).
+1 RESI
+2 DATE FROM 1940 TO 1942
+2 PLAC село Битки, Сузунский район, Новосибирская область
+2 SOUR @S5789@
+3 PAGE Л. 23, шапка и строка 1
+1 NOTE Глава двора артели «Коммунист». В Битках учтён также одноимённый Иван Иванович из двора артели «Красный боец».
+1 FAMS @F5734@
+0 @I5790@ INDI
+1 NAME Анастасия /Неустроева/
+2 GIVN Анастасия
+2 SURN Неустроева
+2 ROMN Anastasiya /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5789@
+2 PAGE Л. 23, строка 2
+1 BIRT
+2 DATE 1897
+2 SOUR @S5789@
+3 PAGE Л. 23, строка 2, графа рождения
+1 RESI
+2 DATE FROM 1940 TO 1942
+2 PLAC село Битки, Сузунский район, Новосибирская область
+2 SOUR @S5789@
+3 PAGE Л. 23, шапка и строка 2
+1 FAMS @F5734@
+0 @F5734@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5789@
+1 WIFE @I5790@
+1 SOUR @S5789@
+2 PAGE Л. 23, строки 1–2, жена главы двора
+1 NOTE Супружество зафиксировано в похозяйственной книге. Дата и место регистрации неизвестны.
+0 @S5787@ SOUR
+1 TITL Карельская база защитников Отечества, Алексей Филиппович Немыкин
+1 NOTE Опубликованная карточка № 93069. Источником назван ЦАМО, архивный шифр не приведён. Оригинал донесения не сверялся.
+1 NOTE https://www.obd-pobeda.karelia.ru/soldier/detailed/93069
+0 @S5788@ SOUR
+1 TITL Сузунский архив: подворный учёт Горбунихи, 1943–1945
+1 NOTE Ф. 40, оп. 3, д. 44, л. 188. Похозяйственная книга Битковского сельсовета. Цифровой образ на вкладке «Исторический документ». В шапке указан пос. Горбуниха, артель «Майская Искра».
+1 NOTE https://suzun-spr.ru/residents/neustroev_F_IVAN-4385/
+0 @S5789@ SOUR
+1 TITL Сузунский архив: похозяйственная книга Битков, 1940–1942
+1 NOTE Ф. 40, оп. 3, д. 38, л. 23. Похозяйственная книга с. Битки, артель «Коммунист». Цифровой образ на вкладке «Исторический документ».
+1 NOTE https://suzun-spr.ru/residents/neustroev_IV_IV-4378/
 0 TRLR
