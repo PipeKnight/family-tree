@@ -429,8 +429,7 @@ function listResults() {
     el("profile").replaceChildren(...displayed.map(fullProfile));
     el("profiles-title").textContent=filtered?"Результаты поиска":"Карточка человека";
     el("list-panel").hidden=!displayed.length;
-    const directory=el("name-index");
-    if(directory)directory.hidden=filtered;
+    showDirectories(!filtered);
     el("count").textContent=filtered?(visible.length?"Найдено: "+visible.length:"Совпадений нет"):"";
     return;
   }
@@ -1171,7 +1170,7 @@ function setMode(m){
   el("ancestors-panel").hidden=m!=="ancestors";
   el("search-toggle").hidden=m!=="tree" && m!=="ancestors";
   el("relationship-mode").removeAttribute("aria-current");
-  if((m==="relationship"||m==="ancestors") && el("name-index"))el("name-index").hidden=true;
+  if(m==="relationship"||m==="ancestors")showDirectories(false);
   el("ancestors-mode").removeAttribute("aria-current");
   el("tree-mode").removeAttribute("aria-current");el("list-mode").removeAttribute("aria-current");
   el(m+"-mode").setAttribute("aria-current","page");
@@ -1186,8 +1185,7 @@ function setMode(m){
     boardSelection();sizeWorld();
     if(selected)focusCamera(selected,!showDetail);
     else fitBoard();
-    const directory=el("name-index");
-    if(directory)directory.hidden=false;
+    showDirectories(true);
   }
   listResults();
 }
@@ -1400,8 +1398,14 @@ function changedFilters(){
 for (const type of ["hashchange","popstate"]) window.addEventListener(type,applyRoute);
 el("query").addEventListener("input",changedFilters);
 el("branch").addEventListener("change",changedFilters);
-const directory = el("name-index");
-if (directory) directory.addEventListener("click", event => {
+const directoryIds = ["recently-added", "name-index"];
+function showDirectories(visible){
+  for(const id of directoryIds){
+    const directory=el(id);
+    if(directory)directory.hidden=!visible;
+  }
+}
+for(const id of directoryIds) el(id)?.addEventListener("click", event => {
   const link = event.target.closest("a");
   if (link && openNormally(event)) {
     event.preventDefault();
