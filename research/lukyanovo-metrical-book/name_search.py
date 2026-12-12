@@ -162,10 +162,10 @@ class SearchName:
     patronymic_basis: str = ""
     surname_basis: str = ""
 
-    def display(self):
+    def search_forms(self):
         forms = dict.fromkeys(form for form in (self.search_name, self.modern_search_name)
                               if form and form != self.as_written)
-        return self.as_written + "\nПоиск · " + " / ".join(forms) if forms else self.as_written
+        return " / ".join(forms)
 
 
 def written_name(written, *, child_in_civil_birth=False):
