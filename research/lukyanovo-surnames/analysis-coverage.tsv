@@ -1,0 +1,457 @@
+year	section	church_status	church_rows	church_village_count	civil_status	civil_rows	civil_village_count	early_cases
+1774	births	catalogue_only			no_transcription			Ф-79/1/1
+1774	marriages	catalogue_only			no_transcription			Ф-79/1/1
+1774	deaths	catalogue_only			no_transcription			Ф-79/1/1
+1775	births	catalogue_only			no_transcription			Ф-79/1/1
+1775	marriages	catalogue_only			no_transcription			Ф-79/1/1
+1775	deaths	catalogue_only			no_transcription			Ф-79/1/1
+1776	births	catalogue_only			no_transcription			Ф-79/1/2
+1776	marriages	catalogue_only			no_transcription			Ф-79/1/2
+1776	deaths	catalogue_only			no_transcription			Ф-79/1/2
+1777	births	source_not_located			no_transcription			
+1777	marriages	source_not_located			no_transcription			
+1777	deaths	source_not_located			no_transcription			
+1778	births	catalogue_only			no_transcription			Ф-79/1/3
+1778	marriages	catalogue_only			no_transcription			Ф-79/1/3
+1778	deaths	catalogue_only			no_transcription			Ф-79/1/3
+1779	births	catalogue_only			no_transcription			Ф-79/1/4
+1779	marriages	catalogue_only			no_transcription			Ф-79/1/4
+1779	deaths	catalogue_only			no_transcription			Ф-79/1/4
+1780	births	catalogue_only			no_transcription			Ф-79/1/5
+1780	marriages	catalogue_only			no_transcription			Ф-79/1/5
+1780	deaths	catalogue_only			no_transcription			Ф-79/1/5
+1781	births	catalogue_only			no_transcription			Ф-79/1/6
+1781	marriages	catalogue_only			no_transcription			Ф-79/1/6
+1781	deaths	catalogue_only			no_transcription			Ф-79/1/6
+1782	births	catalogue_only			no_transcription			Ф-79/1/7
+1782	marriages	catalogue_only			no_transcription			Ф-79/1/7
+1782	deaths	catalogue_only			no_transcription			Ф-79/1/7
+1783	births	catalogue_only			no_transcription			Ф-79/1/8
+1783	marriages	catalogue_only			no_transcription			Ф-79/1/8
+1783	deaths	catalogue_only			no_transcription			Ф-79/1/8
+1784	births	catalogue_only			no_transcription			Ф-79/1/10
+1784	marriages	catalogue_only			no_transcription			Ф-79/1/10
+1784	deaths	catalogue_only			no_transcription			Ф-79/1/10
+1785	births	source_not_located			no_transcription			
+1785	marriages	source_not_located			no_transcription			
+1785	deaths	source_not_located			no_transcription			
+1786	births	catalogue_only			no_transcription			Ф-79/2/1
+1786	marriages	catalogue_only			no_transcription			Ф-79/2/1
+1786	deaths	catalogue_only			no_transcription			Ф-79/2/1
+1787	births	catalogue_only			no_transcription			Ф-79/1/11
+1787	marriages	catalogue_only			no_transcription			Ф-79/1/11
+1787	deaths	catalogue_only			no_transcription			Ф-79/1/11
+1788	births	catalogue_only			no_transcription			Ф-79/1/12
+1788	marriages	catalogue_only			no_transcription			Ф-79/1/12
+1788	deaths	catalogue_only			no_transcription			Ф-79/1/12
+1789	births	catalogue_only			no_transcription			Ф-79/1/13
+1789	marriages	catalogue_only			no_transcription			Ф-79/1/13
+1789	deaths	catalogue_only			no_transcription			Ф-79/1/13
+1790	births	catalogue_only			no_transcription			Ф-79/1/15
+1790	marriages	catalogue_only			no_transcription			Ф-79/1/15
+1790	deaths	catalogue_only			no_transcription			Ф-79/1/15
+1791	births	catalogue_only			no_transcription			Ф-79/1/16
+1791	marriages	catalogue_only			no_transcription			Ф-79/1/16
+1791	deaths	catalogue_only			no_transcription			Ф-79/1/16
+1792	births	catalogue_only			no_transcription			Ф-79/1/17
+1792	marriages	catalogue_only			no_transcription			Ф-79/1/17
+1792	deaths	catalogue_only			no_transcription			Ф-79/1/17
+1793	births	source_not_located			no_transcription			
+1793	marriages	source_not_located			no_transcription			
+1793	deaths	source_not_located			no_transcription			
+1794	births	source_not_located			no_transcription			
+1794	marriages	source_not_located			no_transcription			
+1794	deaths	source_not_located			no_transcription			
+1795	births	source_not_located			no_transcription			
+1795	marriages	source_not_located			no_transcription			
+1795	deaths	source_not_located			no_transcription			
+1796	births	catalogue_only			no_transcription			Ф-79/1/18
+1796	marriages	catalogue_only			no_transcription			Ф-79/1/18
+1796	deaths	catalogue_only			no_transcription			Ф-79/1/18
+1797	births	catalogue_only			no_transcription			Ф-79/1/19
+1797	marriages	catalogue_only			no_transcription			Ф-79/1/19
+1797	deaths	catalogue_only			no_transcription			Ф-79/1/19
+1798	births	catalogue_only			no_transcription			Ф-79/1/20
+1798	marriages	catalogue_only			no_transcription			Ф-79/1/20
+1798	deaths	catalogue_only			no_transcription			Ф-79/1/20
+1799	births	catalogue_only			no_transcription			Ф-79/1/22
+1799	marriages	catalogue_only			no_transcription			Ф-79/1/22
+1799	deaths	catalogue_only			no_transcription			Ф-79/1/22
+1800	births	source_not_located			no_transcription			
+1800	marriages	source_not_located			no_transcription			
+1800	deaths	source_not_located			no_transcription			
+1801	births	catalogue_only			no_transcription			Ф-79/1/23
+1801	marriages	catalogue_only			no_transcription			Ф-79/1/23
+1801	deaths	catalogue_only			no_transcription			Ф-79/1/23
+1802	births	catalogue_only			no_transcription			Ф-79/1/25
+1802	marriages	catalogue_only			no_transcription			Ф-79/1/25
+1802	deaths	catalogue_only			no_transcription			Ф-79/1/25
+1803	births	catalogue_only			no_transcription			Ф-79/1/26
+1803	marriages	catalogue_only			no_transcription			Ф-79/1/26
+1803	deaths	catalogue_only			no_transcription			Ф-79/1/26
+1804	births	catalogue_only			no_transcription			Ф-79/1/27
+1804	marriages	catalogue_only			no_transcription			Ф-79/1/27
+1804	deaths	catalogue_only			no_transcription			Ф-79/1/27
+1805	births	catalogue_only			no_transcription			Ф-79/1/28
+1805	marriages	catalogue_only			no_transcription			Ф-79/1/28
+1805	deaths	catalogue_only			no_transcription			Ф-79/1/28
+1806	births	catalogue_only			no_transcription			Ф-79/1/30
+1806	marriages	catalogue_only			no_transcription			Ф-79/1/30
+1806	deaths	catalogue_only			no_transcription			Ф-79/1/30
+1807	births	catalogue_only			no_transcription			Ф-79/1/31
+1807	marriages	catalogue_only			no_transcription			Ф-79/1/31
+1807	deaths	catalogue_only			no_transcription			Ф-79/1/31
+1808	births	catalogue_only			no_transcription			Ф-79/1/32
+1808	marriages	catalogue_only			no_transcription			Ф-79/1/32
+1808	deaths	catalogue_only			no_transcription			Ф-79/1/32
+1809	births	catalogue_only			no_transcription			Ф-79/1/34
+1809	marriages	catalogue_only			no_transcription			Ф-79/1/34
+1809	deaths	catalogue_only			no_transcription			Ф-79/1/34
+1810	births	catalogue_only			no_transcription			Ф-79/1/35
+1810	marriages	catalogue_only			no_transcription			Ф-79/1/35
+1810	deaths	catalogue_only			no_transcription			Ф-79/1/35
+1811	births	catalogue_only			no_transcription			Ф-79/1/36
+1811	marriages	catalogue_only			no_transcription			Ф-79/1/36
+1811	deaths	catalogue_only			no_transcription			Ф-79/1/36
+1812	births	catalogue_only			no_transcription			Ф-79/1/37
+1812	marriages	catalogue_only			no_transcription			Ф-79/1/37
+1812	deaths	catalogue_only			no_transcription			Ф-79/1/37
+1813	births	catalogue_only			no_transcription			Ф-79/1/38
+1813	marriages	catalogue_only			no_transcription			Ф-79/1/38
+1813	deaths	catalogue_only			no_transcription			Ф-79/1/38
+1814	births	catalogue_only			no_transcription			Ф-79/1/39
+1814	marriages	catalogue_only			no_transcription			Ф-79/1/39
+1814	deaths	catalogue_only			no_transcription			Ф-79/1/39
+1815	births	catalogue_only			no_transcription			Ф-79/1/40
+1815	marriages	catalogue_only			no_transcription			Ф-79/1/40
+1815	deaths	catalogue_only			no_transcription			Ф-79/1/40
+1816	births	catalogue_only			no_transcription			Ф-79/2/43
+1816	marriages	catalogue_only			no_transcription			Ф-79/2/43
+1816	deaths	catalogue_only			no_transcription			Ф-79/2/43
+1817	births	catalogue_only			no_transcription			Ф-79/1/42
+1817	marriages	catalogue_only			no_transcription			Ф-79/1/42
+1817	deaths	catalogue_only			no_transcription			Ф-79/1/42
+1818	births	catalogue_only			no_transcription			Ф-79/1/43
+1818	marriages	catalogue_only			no_transcription			Ф-79/1/43
+1818	deaths	catalogue_only			no_transcription			Ф-79/1/43
+1819	births	catalogue_only			no_transcription			Ф-79/1/44
+1819	marriages	catalogue_only			no_transcription			Ф-79/1/44
+1819	deaths	catalogue_only			no_transcription			Ф-79/1/44
+1820	births	catalogue_only			no_transcription			Ф-79/1/45
+1820	marriages	catalogue_only			no_transcription			Ф-79/1/45
+1820	deaths	catalogue_only			no_transcription			Ф-79/1/45
+1821	births	catalogue_only			no_transcription			Ф-79/1/46
+1821	marriages	catalogue_only			no_transcription			Ф-79/1/46
+1821	deaths	catalogue_only			no_transcription			Ф-79/1/46
+1822	births	catalogue_only			no_transcription			Ф-79/1/47
+1822	marriages	catalogue_only			no_transcription			Ф-79/1/47
+1822	deaths	catalogue_only			no_transcription			Ф-79/1/47
+1823	births	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/52
+1823	marriages	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/52
+1823	deaths	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/52
+1824	births	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/53
+1824	marriages	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/53
+1824	deaths	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/53
+1825	births	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/54
+1825	marriages	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/54
+1825	deaths	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/54
+1826	births	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/56
+1826	marriages	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/56
+1826	deaths	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/56
+1827	births	catalogue_only			no_transcription			Ф-79/1/49
+1827	marriages	catalogue_only			no_transcription			Ф-79/1/49
+1827	deaths	catalogue_only			no_transcription			Ф-79/1/49
+1828	births	catalogue_only			no_transcription			Ф-79/1/49
+1828	marriages	catalogue_only			no_transcription			Ф-79/1/49
+1828	deaths	catalogue_only			no_transcription			Ф-79/1/49
+1829	births	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/59
+1829	marriages	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/59
+1829	deaths	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/59
+1830	births	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/60
+1830	marriages	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/60
+1830	deaths	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/60
+1831	births	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/62
+1831	marriages	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/62
+1831	deaths	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/62
+1832	births	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/64
+1832	marriages	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/64
+1832	deaths	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/64
+1833	births	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/66
+1833	marriages	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/66
+1833	deaths	catalogue_only			no_transcription			Ф-79/1/49 · Ф-79/1/66
+1834	births	catalogue_only			no_transcription			Ф-79/1/67
+1834	marriages	catalogue_only			no_transcription			Ф-79/1/67
+1834	deaths	catalogue_only			no_transcription			Ф-79/1/67
+1835	births	catalogue_only			no_transcription			Ф-79/1/68
+1835	marriages	catalogue_only			no_transcription			Ф-79/1/68
+1835	deaths	catalogue_only			no_transcription			Ф-79/1/68
+1836	births	catalogue_only			no_transcription			Ф-79/1/69
+1836	marriages	catalogue_only			no_transcription			Ф-79/1/69
+1836	deaths	catalogue_only			no_transcription			Ф-79/1/69
+1837	births	catalogue_only			no_transcription			Ф-79/1/71
+1837	marriages	catalogue_only			no_transcription			Ф-79/1/71
+1837	deaths	catalogue_only			no_transcription			Ф-79/1/71
+1838	births	catalogue_only			no_transcription			Ф-79/1/74
+1838	marriages	catalogue_only			no_transcription			Ф-79/1/74
+1838	deaths	catalogue_only			no_transcription			Ф-79/1/74
+1839	births	catalogue_only			no_transcription			Ф-79/1/79
+1839	marriages	catalogue_only			no_transcription			Ф-79/1/79
+1839	deaths	catalogue_only			no_transcription			Ф-79/1/79
+1840	births	catalogue_only			no_transcription			Ф-79/1/83
+1840	marriages	catalogue_only			no_transcription			Ф-79/1/83
+1840	deaths	catalogue_only			no_transcription			Ф-79/1/83
+1841	births	catalogue_only			no_transcription			Ф-79/1/88
+1841	marriages	catalogue_only			no_transcription			Ф-79/1/88
+1841	deaths	catalogue_only			no_transcription			Ф-79/1/88
+1842	births	catalogue_only			no_transcription			Ф-79/1/88 · Ф-79/1/93
+1842	marriages	catalogue_only			no_transcription			Ф-79/1/88 · Ф-79/1/93
+1842	deaths	catalogue_only			no_transcription			Ф-79/1/88 · Ф-79/1/93
+1843	births	catalogue_only			no_transcription			Ф-79/1/97
+1843	marriages	catalogue_only			no_transcription			Ф-79/1/97
+1843	deaths	catalogue_only			no_transcription			Ф-79/1/97
+1844	births	catalogue_only			no_transcription			Ф-79/1/100 · Ф-79/1/101
+1844	marriages	catalogue_only			no_transcription			Ф-79/1/100 · Ф-79/1/101
+1844	deaths	catalogue_only			no_transcription			Ф-79/1/100 · Ф-79/1/101
+1845	births	catalogue_only			no_transcription			Ф-79/1/101
+1845	marriages	catalogue_only			no_transcription			Ф-79/1/101
+1845	deaths	catalogue_only			no_transcription			Ф-79/1/101
+1846	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/107
+1846	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/107
+1846	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/107
+1847	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/110
+1847	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/110
+1847	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/110
+1848	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/114
+1848	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/114
+1848	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/114
+1849	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/116
+1849	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/116
+1849	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/116
+1850	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/120
+1850	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/120
+1850	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/120
+1851	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/122
+1851	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/122
+1851	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/122
+1852	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/125
+1852	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/125
+1852	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/125
+1853	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/128
+1853	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/128
+1853	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/128
+1854	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/2/1479
+1854	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/2/1479
+1854	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/2/1479
+1855	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/132
+1855	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/132
+1855	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/132
+1856	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/135
+1856	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/135
+1856	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/135
+1857	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/136
+1857	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/136
+1857	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/136
+1858	births	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/138
+1858	marriages	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/138
+1858	deaths	catalogue_only			no_transcription			Ф-79/1/101 · Ф-79/1/138
+1859	births	catalogue_only			no_transcription			Ф-273/1/218 · Ф-79/1/101
+1859	marriages	catalogue_only			no_transcription			Ф-273/1/218 · Ф-79/1/101
+1859	deaths	catalogue_only			no_transcription			Ф-273/1/218 · Ф-79/1/101
+1860	births	catalogue_only			no_transcription			Ф-273/1/220 · Ф-273/1/222
+1860	marriages	catalogue_only			no_transcription			Ф-273/1/220 · Ф-273/1/222
+1860	deaths	catalogue_only			no_transcription			Ф-273/1/220 · Ф-273/1/222
+1861	births	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/223
+1861	marriages	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/223
+1861	deaths	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/223
+1862	births	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/227
+1862	marriages	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/227
+1862	deaths	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/227
+1863	births	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/232
+1863	marriages	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/232
+1863	deaths	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/232
+1864	births	transcribed_first_pass	55	9	no_transcription			
+1864	marriages	transcribed_first_pass	17	4	no_transcription			
+1864	deaths	transcribed_first_pass	53	8	no_transcription			
+1865	births	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/236
+1865	marriages	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/236
+1865	deaths	catalogue_only			no_transcription			Ф-273/1/222 · Ф-273/1/236
+1866	births	transcribed_first_pass	52	11	no_transcription			
+1866	marriages	transcribed_first_pass	12	1	no_transcription			
+1866	deaths	transcribed_first_pass	27	3	no_transcription			
+1867	births	transcribed_first_pass	48	7	no_transcription			
+1867	marriages	transcribed_first_pass	12	2	no_transcription			
+1867	deaths	transcribed_first_pass	46	6	no_transcription			
+1868	births	transcribed_first_pass	64	14	no_transcription			
+1868	marriages	transcribed_first_pass	10	1	no_transcription			
+1868	deaths	transcribed_first_pass	41	9	no_transcription			
+1869	births	transcribed_first_pass	58	11	no_transcription			
+1869	marriages	transcribed_first_pass	18	6	no_transcription			
+1869	deaths	transcribed_first_pass	33	10	no_transcription			
+1870	births	transcribed_first_pass	47	9	no_transcription			
+1870	marriages	transcribed_first_pass	21	4	no_transcription			
+1870	deaths	transcribed_first_pass	28	7	no_transcription			
+1871	births	transcribed_first_pass	68	16	no_transcription			
+1871	marriages	transcribed_first_pass	6	1	no_transcription			
+1871	deaths	transcribed_first_pass	42	6	no_transcription			
+1872	births	transcribed_first_pass	48	11	no_transcription			
+1872	marriages	transcribed_first_pass	10	2	no_transcription			
+1872	deaths	transcribed_first_pass	69	10	no_transcription			
+1873	births	transcribed_first_pass	70	12	no_transcription			
+1873	marriages	transcribed_first_pass	9	2	no_transcription			
+1873	deaths	transcribed_first_pass	35	3	no_transcription			
+1874	births	transcribed_first_pass	53	7	no_transcription			
+1874	marriages	transcribed_first_pass	11	2	no_transcription			
+1874	deaths	transcribed_first_pass	44	9	no_transcription			
+1875	births	transcribed_first_pass	68	8	no_transcription			
+1875	marriages	transcribed_first_pass	8	1	no_transcription			
+1875	deaths	transcribed_first_pass	38	12	no_transcription			
+1876	births	transcribed_first_pass	58	11	no_transcription			
+1876	marriages	transcribed_first_pass	7	1	no_transcription			
+1876	deaths	transcribed_first_pass	26	6	no_transcription			
+1877	births	transcribed_first_pass	62	9	no_transcription			
+1877	marriages	transcribed_first_pass	5	2	no_transcription			
+1877	deaths	transcribed_first_pass	33	8	no_transcription			
+1878	births	transcribed_first_pass	42	7	no_transcription			
+1878	marriages	transcribed_first_pass	6	1	no_transcription			
+1878	deaths	transcribed_first_pass	34	3	no_transcription			
+1879	births	transcribed_first_pass	55	9	no_transcription			
+1879	marriages	transcribed_first_pass	7	2	no_transcription			
+1879	deaths	transcribed_first_pass	56	13	no_transcription			
+1880	births	transcribed_first_pass	61	9	no_transcription			
+1880	marriages	transcribed_first_pass	8	1	no_transcription			
+1880	deaths	transcribed_first_pass	40	5	no_transcription			
+1881	births	transcribed_first_pass	48	5	no_transcription			
+1881	marriages	transcribed_first_pass	10	1	no_transcription			
+1881	deaths	transcribed_first_pass	44	5	no_transcription			
+1882	births	transcribed_first_pass	60	8	no_transcription			
+1882	marriages	transcribed_first_pass	12	1	no_transcription			
+1882	deaths	transcribed_first_pass	68	6	no_transcription			
+1883	births	transcribed_first_pass	57	8	no_transcription			
+1883	marriages	transcribed_first_pass	10	3	no_transcription			
+1883	deaths	transcribed_first_pass	38	1	no_transcription			
+1884	births	transcribed_first_pass	46	7	no_transcription			
+1884	marriages	transcribed_first_pass	8	2	no_transcription			
+1884	deaths	transcribed_first_pass	56	6	no_transcription			
+1885	births	transcribed_first_pass	51	10	no_transcription			
+1885	marriages	transcribed_first_pass	3	0	no_transcription			
+1885	deaths	transcribed_first_pass	146	2	no_transcription			
+1886	births	transcribed_first_pass	45	6	no_transcription			
+1886	marriages	transcribed_first_pass	5	0	no_transcription			
+1886	deaths	transcribed_first_pass	174	8	no_transcription			
+1887	births	transcribed_first_pass	51	8	no_transcription			
+1887	marriages	transcribed_first_pass	19	5	no_transcription			
+1887	deaths	transcribed_first_pass	121	6	no_transcription			
+1888	births	transcribed_first_pass	54	6	no_transcription			
+1888	marriages	transcribed_first_pass	11	5	no_transcription			
+1888	deaths	partial	107	2	no_transcription			
+1889	births	transcribed_first_pass	56	9	no_transcription			
+1889	marriages	transcribed_first_pass	7	2	no_transcription			
+1889	deaths	transcribed_first_pass	130	8	no_transcription			
+1890	births	transcribed_first_pass	67	10	no_transcription			
+1890	marriages	transcribed_first_pass	13	4	no_transcription			
+1890	deaths	transcribed_first_pass	69	7	no_transcription			
+1891	births	transcribed_first_pass	53	13	no_transcription			
+1891	marriages	transcribed_first_pass	14	3	no_transcription			
+1891	deaths	transcribed_first_pass	97	21	no_transcription			
+1892	births	transcribed_first_pass	58	14	no_transcription			
+1892	marriages	transcribed_first_pass	9	1	no_transcription			
+1892	deaths	transcribed_first_pass	98	20	no_transcription			
+1893	births	transcribed_first_pass	66	14	no_transcription			
+1893	marriages	transcribed_first_pass	14	6	no_transcription			
+1893	deaths	transcribed_first_pass	84	10	no_transcription			
+1894	births	transcribed_first_pass	59	12	no_transcription			
+1894	marriages	transcribed_first_pass	7	0	no_transcription			
+1894	deaths	transcribed_first_pass	99	17	no_transcription			
+1895	births	transcribed_first_pass	62	13	no_transcription			
+1895	marriages	transcribed_first_pass	9	1	no_transcription			
+1895	deaths	transcribed_first_pass	113	27	no_transcription			
+1896	births	transcribed_first_pass	62	13	no_transcription			
+1896	marriages	transcribed_first_pass	15	4	no_transcription			
+1896	deaths	transcribed_first_pass	67	14	no_transcription			
+1897	births	transcribed_first_pass	61	13	no_transcription			
+1897	marriages	transcribed_first_pass	8	2	no_transcription			
+1897	deaths	transcribed_first_pass	140	32	no_transcription			
+1898	births	transcribed_first_pass	63	9	no_transcription			
+1898	marriages	transcribed_first_pass	6	2	no_transcription			
+1898	deaths	transcribed_first_pass	83	20	no_transcription			
+1899	births	transcribed_first_pass	62	10	no_transcription			
+1899	marriages	transcribed_first_pass	18	4	no_transcription			
+1899	deaths	transcribed_first_pass	109	26	no_transcription			
+1900	births	transcribed_first_pass	66	12	no_transcription			
+1900	marriages	transcribed_first_pass	10	2	no_transcription			
+1900	deaths	transcribed_first_pass	67	13	no_transcription			
+1901	births	transcribed_first_pass	72	21	no_transcription			
+1901	marriages	transcribed_first_pass	13	5	no_transcription			
+1901	deaths	transcribed_first_pass	116	26	no_transcription			
+1902	births	transcribed_first_pass	51	10	no_transcription			
+1902	marriages	transcribed_first_pass	11	1	no_transcription			
+1902	deaths	transcribed_first_pass	94	21	no_transcription			
+1903	births	transcribed_first_pass	73	14	no_transcription			
+1903	marriages	transcribed_first_pass	8	2	no_transcription			
+1903	deaths	transcribed_first_pass	90	19	no_transcription			
+1904	births	transcribed_first_pass	64	11	no_transcription			
+1904	marriages	transcribed_first_pass	3	0	no_transcription			
+1904	deaths	transcribed_first_pass	51	9	no_transcription			
+1905	births	transcribed_first_pass	66	12	no_transcription			
+1905	marriages	transcribed_first_pass	11	3	no_transcription			
+1905	deaths	transcribed_first_pass	92	21	no_transcription			
+1906	births	transcribed_first_pass	64	11	no_transcription			
+1906	marriages	transcribed_first_pass	18	5	no_transcription			
+1906	deaths	transcribed_first_pass	70	13	no_transcription			
+1907	births	transcribed_first_pass	68	14	no_transcription			
+1907	marriages	transcribed_first_pass	9	4	no_transcription			
+1907	deaths	transcribed_first_pass	50	12	no_transcription			
+1908	births	transcribed_first_pass	60	7	no_transcription			
+1908	marriages	transcribed_first_pass	6	2	no_transcription			
+1908	deaths	transcribed_first_pass	62	7	no_transcription			
+1909	births	transcribed_first_pass	69	15	no_transcription			
+1909	marriages	transcribed_first_pass	7	1	no_transcription			
+1909	deaths	transcribed_first_pass	108	14	no_transcription			
+1910	births	transcribed_first_pass	64	13	no_transcription			
+1910	marriages	transcribed_first_pass	7	0	no_transcription			
+1910	deaths	transcribed_first_pass	74	13	no_transcription			
+1911	births	transcribed_first_pass	64	9	no_transcription			
+1911	marriages	transcribed_first_pass	5	0	no_transcription			
+1911	deaths	transcribed_first_pass	58	10	no_transcription			
+1912	births	transcribed_first_pass	61	11	no_transcription			
+1912	marriages	transcribed_first_pass	13	3	no_transcription			
+1912	deaths	transcribed_first_pass	85	14	no_transcription			
+1913	births	transcribed_first_pass	52	5	no_transcription			
+1913	marriages	transcribed_first_pass	12	3	no_transcription			
+1913	deaths	transcribed_first_pass	71	9	no_transcription			
+1914	births	transcribed_first_pass	69	10	no_transcription			
+1914	marriages	transcribed_first_pass	5	0	no_transcription			
+1914	deaths	transcribed_first_pass	61	7	no_transcription			
+1915	births	transcribed_first_pass	61	5	no_transcription			
+1915	marriages	zero_recorded	0	0	no_transcription			
+1915	deaths	transcribed_first_pass	47	6	no_transcription			
+1916	births	transcribed_first_pass	46	8	no_transcription			
+1916	marriages	transcribed_first_pass	1	1	no_transcription			
+1916	deaths	transcribed_first_pass	41	1	no_transcription			
+1917	births	transcribed_first_pass	38	4	no_transcription			
+1917	marriages	transcribed_first_pass	4	1	no_transcription			
+1917	deaths	transcribed_first_pass	48	9	no_transcription			
+1918	births	transcribed_first_pass	61	9	no_transcription			
+1918	marriages	transcribed_first_pass	15	4	no_transcription			
+1918	deaths	transcribed_first_pass	52	9	no_transcription			
+1919	births	partial	8	1	partial	8	8	
+1919	marriages	partial	4	0	no_transcription			
+1919	deaths	partial	15	0	partial	16	15	
+1920	births	outside_corpus			partial	1	0	
+1920	marriages	outside_corpus			partial	1	1	
+1920	deaths	outside_corpus			no_transcription			
+1921	births	outside_corpus			partial	9	8	
+1921	marriages	outside_corpus			no_transcription			
+1921	deaths	outside_corpus			partial	11	9	
+1922	births	outside_corpus			partial	6	5	
+1922	marriages	outside_corpus			partial	5	5	
+1922	deaths	outside_corpus			partial	12	11	
+1923	births	outside_corpus			partial	10	9	
+1923	marriages	outside_corpus			partial	4	4	
+1923	deaths	outside_corpus			partial	5	5	
+1924	births	outside_corpus			partial	12	11	
+1924	marriages	outside_corpus			partial	6	6	
+1924	deaths	outside_corpus			partial	8	7	
+1925	births	outside_corpus			partial	7	7	
+1925	marriages	outside_corpus			no_transcription			
+1925	deaths	outside_corpus			no_transcription			

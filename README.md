@@ -13,6 +13,7 @@ A historical record may identify someone without establishing how they connect t
 ## Research records
 
 - [Source index (Russian)](SOURCES.ru.md): documents, catalogue entries, search leads, and what each establishes.
+- [Lukyanovo parish registers by year (Russian)](research/lukyanovo-metrical-book/README.ru.md).
 - [Archive request queue (Russian)](requests/README.ru.md): one draft per request, with filing details and status.
 - [Media index](media/README.md): maps and provenance, with room for portraits and grave photographs.
 
