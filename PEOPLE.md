@@ -821,6 +821,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Татиана Иванова | Tatiana Ivanova |  |
 | Татиана Ивановна Кулагина | Tatiana Ivanovna | Кулагина Татиана Ивановна |
 | Татиана Иларионова | Tatiana Ilarionova |  |
+| Татьяна | Tatyana |  |
 | Татьяна Андреева | Tatyana Andreeva |  |
 | Татьяна Васильева Щекалева | Tatyana Vasilyeva Shchekaleva | Щекалева Татьяна Васильева |
 | Татьяна Гриднева |  |  |
