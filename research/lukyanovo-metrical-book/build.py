@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 import csv
 import re
+import sys
 from pathlib import Path
+
+from name_search import write_index
 
 
 BOOK = Path(__file__).resolve().parent
@@ -88,6 +91,31 @@ def date_ru(value):
     return value
 
 
+AGE_FORMS = (
+    ("год", "года", "лет"),
+    ("месяц", "месяца", "месяцев"),
+    ("неделя", "недели", "недель"),
+    ("день", "дня", "дней"),
+)
+
+
+def age_at_death(age, unit):
+    for forms in AGE_FORMS:
+        if unit in forms and re.fullmatch(r"[0-9]+", age):
+            number = int(age)
+            last_digit = number % 10
+            if 11 <= number % 100 <= 14:
+                unit = forms[2]
+            elif last_digit == 1:
+                unit = forms[0]
+            elif 2 <= last_digit <= 4:
+                unit = forms[1]
+            else:
+                unit = forms[2]
+            break
+    return " ".join(filter(None, (age, unit)))
+
+
 def person_at_marriage(row, role):
     name = row[f"{role}_as_written"]
     locality = row[f"{role}_locality"]
@@ -96,39 +124,48 @@ def person_at_marriage(row, role):
     return ", ".join(filter(None, (name, locality, f"возраст {age}" if age else "", f"брак № {order}" if order else "")))
 
 
-def event_row(section, row, cases):
+def search_column(aliases, *roles):
+    lines = []
+    for role, label in roles:
+        item = aliases.get(role)
+        if item and (forms := item.search_forms()):
+            lines.append(f"{label} · {forms}" if label else forms)
+    return "\n".join(lines)
+
+
+def event_row(section, row, cases, aliases):
     number = f"№ {row['act_no']}"
     if sex := {"M": "муж.", "F": "жен."}.get(row.get("sex")):
         number = f"{sex} {number}"
     source = references(row, cases)
     if section == "births":
+        forms = search_column(aliases, ("child", ""), ("father", "Отец"), ("mother", "Мать"))
         return (
-            number, date_ru(row["birth_os"]), date_ru(row["baptism_os"]), row["child_as_written"],
+            number, date_ru(row["birth_os"]), date_ru(row["baptism_os"]), row["child_as_written"], forms,
             row["locality_as_written"], row["father_as_written"], row["mother_as_written"],
             row["godparents_as_written"], source, row["notes"],
         )
     if section == "marriages":
+        forms = search_column(aliases, ("groom", "Жених"), ("bride", "Невеста"))
         return (
-            number, date_ru(row["date_os"]), person_at_marriage(row, "groom"),
-            person_at_marriage(row, "bride"), source,
-            ". ".join(filter(None, (row.get("witnesses_as_written"), row["notes"]))),
+            number, date_ru(row["date_os"]), person_at_marriage(row, "groom"), person_at_marriage(row, "bride"),
+            forms, source, ". ".join(filter(None, (row.get("witnesses_as_written"), row["notes"]))),
         )
-    age = " ".join(filter(None, (row["age"], row["age_unit"])))
     return (
         number, date_ru(row["death_os"]), date_ru(row["burial_os"]), row["deceased_as_written"],
-        row["locality_as_written"], row["relative_as_written"], age, row["cause_as_written"],
-        source, row["notes"],
+        search_column(aliases, ("deceased", "")), row["locality_as_written"], row["relative_as_written"],
+        age_at_death(row["age"], row["age_unit"]), row["cause_as_written"], source, row["notes"],
     )
 
 
 HEADERS = {
-    "births": ("Запись", "Рождение", "Крещение", "Ребёнок", "Селение", "Отец", "Мать", "Восприемники", "Источник", "Примечание"),
-    "marriages": ("Запись", "Венчание", "Жених", "Невеста", "Источник", "Поручители и примечания"),
-    "deaths": ("Запись", "Смерть", "Погребение", "Умерший", "Селение", "Родство по записи", "Возраст", "Причина", "Источник", "Примечание"),
+    "births": ("Запись", "Рождение", "Крещение", "Ребёнок", "Полное имя для поиска", "Селение", "Отец", "Мать", "Восприемники", "Источник", "Примечание"),
+    "marriages": ("Запись", "Венчание", "Жених", "Невеста", "Полное имя для поиска", "Источник", "Поручители и примечания"),
+    "deaths": ("Запись", "Смерть", "Погребение", "Умерший", "Полное имя для поиска", "Селение", "Родство по записи", "Возраст на момент смерти", "Причина", "Источник", "Примечание"),
 }
 
 
-def chapter(year, files, records, cases):
+def chapter(year, files, records, cases, search_names):
     links = [
         f"[{heading}](#{heading.lower().replace(' ', '-')})"
         for section, heading in SECTIONS if section in records
@@ -143,7 +180,8 @@ def chapter(year, files, records, cases):
         "",
         " · ".join(["[Оглавление по годам](README.ru.md)", *links]),
         "",
-        f"Рабочая поимённая выписка по всему приходу. {dates} Знак вопроса отмечает неуверенное чтение.",
+        f"Рабочая поимённая выписка по всему приходу. {dates} Знак вопроса отмечает неуверенное чтение. "
+        "Колонка «Полное имя для поиска» даёт редакционные варианты имени. [Именной указатель и правила](README.ru.md#поиск-по-именам).",
         "",
     ]
     if year in COVERAGE:
@@ -155,16 +193,30 @@ def chapter(year, files, records, cases):
     for section, heading in SECTIONS:
         if section not in records:
             continue
-        lines += ["", f"## {heading}", "", f"[Скачать таблицу TSV](../lukyanovo-surnames/{files[section].name})", ""]
-        lines += list(markdown_table(
-            HEADERS[section], [event_row(section, row, cases) for row in records[section]],
-        ))
+        lines += ["", f"## {heading}", ""]
+        if section == "deaths":
+            lines += ["В разделе записаны умершие всех возрастов. Возраст на момент смерти приведён в единицах, указанных в выписке.", ""]
+        lines += [f"[Скачать таблицу TSV](../lukyanovo-surnames/{files[section].name})", ""]
+        rows = []
+        roles = ("child", "father", "mother") if section == "births" else (
+            ("groom", "bride") if section == "marriages" else ("deceased",)
+        )
+        for line, row in enumerate(records[section], 2):
+            aliases = {role: search_names[key] for role in roles
+                       if (key := (files[section].name, line, role)) in search_names}
+            rows.append(event_row(section, row, cases, aliases))
+        lines += list(markdown_table(HEADERS[section], rows))
     if year in ADDITIONS:
         lines += ["", "## Другие записи книги", "", ADDITIONS[year]]
     write(BOOK / f"{year}.ru.md", lines)
 
 
 def build():
+    # The index and chapters use the same local transcriptions and archive locators.
+    sys.path.insert(0, str(TABLES))
+    from build_summary import records as source_records
+
+    search_names = write_index(BOOK / "name-search.tsv", source_records())
     cases_by_year = {
         int(row["year"]): {
             kind: (row[f"{kind}_code"], row[f"{kind}_id"])
@@ -183,6 +235,26 @@ def build():
         "",
         "Главы и оглавление собираются из поимённых таблиц командой `python3 research/lukyanovo-metrical-book/build.py`.",
         "",
+        "## Поиск по именам",
+        "",
+        "[Скачать именной указатель TSV](name-search.tsv). В нём собраны выписанные рождения, браки и смерти по приходу и ранние гражданские акты. "
+        "Ищите по столбцам `as_written`, `search_name` и `modern_search_name`. "
+        "По `source_file`, `source_line` и архивному шифру можно вернуться к записи. Восприемники, поручители и родственники "
+        "попадают в указатель по доступной выписке. Сложные фрагменты сохраняются целиком.",
+        "",
+        "Колонка «Полное имя для поиска» в главе даёт редакционные формы рядом с исходной выпиской. "
+        "Если восстанавливается лишь часть имени, в колонке приводится доступная форма. "
+        "Если в записи ясно назван отец, по нему может быть восстановлено отчество и предложен поисковый вариант фамилии. "
+        "Фамилия по отцу остаётся гипотезой. Современная форма отчества также помогает найти запись. "
+        "У Марии из женской записи № 4 за 1908 год ищутся «Мария Григорьева Горшкова» и «Мария Григорьевна Горшкова». "
+        "В самой графе о ребёнке записано «Мария». [Глава 1908 года](1908.ru.md#рождения-и-крещения).",
+        "",
+        "Основание указано отдельно для отчества и фамилии. `recorded` означает, что часть имени есть в выписке. "
+        "`from_named_father` указывает на редакционную форму по имени отца. "
+        "`father_surname_search_hypothesis` помечает фамилию для поиска. При сомнительном чтении и недостатке сведений часть имени остаётся пустой. "
+        "Два слова в старой записи могут означать имя с отчеством или имя с фамилией, поэтому исходное сочетание сохраняется без разбора. "
+        "Указатель описывает упоминания в записях, один человек может встречаться несколько раз.",
+        "",
         "## Оглавление по годам",
         "",
     ]
@@ -192,7 +264,7 @@ def build():
         records = {section: list(read_tsv(path)) for section, path in files.items() if path.exists()}
         label = str(year)
         if records:
-            chapter(year, files, records, cases_by_year[year])
+            chapter(year, files, records, cases_by_year[year], search_names)
             label = f"[{year}]({year}.ru.md)"
             detail = COVERAGE.get(year, "Первичная выписка с пометками о сверке")
         elif year in early_years:
