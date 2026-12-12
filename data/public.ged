@@ -1175,6 +1175,7 @@
 2 DATE INT 1981 (чтение надгробия)
 1 SOUR @S90@
 1 SOUR @S91@
+1 FAMS @F5737@
 0 @I109@ INDI
 1 NAME Александра Петровна /Щербакова/
 2 GIVN Александра Петровна
@@ -24833,4 +24834,57 @@
 0 @S5315@ SOUR
 1 TITL Семейное свидетельство о лукьяновской ветви, 12 декабря 2026 года
 1 NOTE Устный семейный рассказ. Имена, формы фамилий и новые родственные связи требуют документальной сверки.
+0 @I5906@ INDI
+1 NAME Татьяна
+2 GIVN Татьяна
+2 ROMN Tatyana
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5316@
+1 _STATUS HYPOTHESIS
+1 FAMS @F5737@
+0 @I5907@ INDI
+1 NAME Н***я /Б***а/
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS HYPOTHESIS
+1 FAMC @F5737@
+1 FAMS @F5738@
+0 @I5908@ INDI
+1 NAME С***й /Б***в/
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS HYPOTHESIS
+1 FAMS @F5738@
+0 @I5909@ INDI
+1 NAME А***н /Б***в/
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS HYPOTHESIS
+1 FAMC @F5738@
+0 @I5910@ INDI
+1 NAME Т***я /Б***а/
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS HYPOTHESIS
+1 FAMC @F5738@
+0 @F5737@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I108@
+1 WIFE @I5906@
+1 CHIL @I5907@
+1 MARR Y
+2 SOUR @S5316@
+0 @F5738@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I5908@
+1 WIFE @I5907@
+1 CHIL @I5909@
+1 CHIL @I5910@
+1 MARR Y
+0 @S5316@ SOUR
+1 TITL Семейное свидетельство о лукьяновской ветви, 12 декабря 2026 года
+1 NOTE Устный семейный рассказ. Сведения о браке требуют документальной сверки.
 0 TRLR
