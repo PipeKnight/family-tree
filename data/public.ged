@@ -7222,12 +7222,16 @@
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
 2 SOUR @S5014@
 3 PAGE Л. 5 об.–6, кадр 7, жен. № 8
+2 SOUR @S5275@
+3 PAGE Л. 679а об.–680, кадр 716, жен. № 8
 2 NOTE В книге по старому стилю: 5 MAY 1912.
 1 CHR
 2 DATE 19 MAY 1912
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
 2 SOUR @S5014@
 3 PAGE Л. 5 об.–6, кадр 7, жен. № 8
+2 SOUR @S5275@
+3 PAGE Л. 679а об.–680, кадр 716, жен. № 8
 2 NOTE В книге по старому стилю: 6 MAY 1912.
 1 DEAT
 2 DATE 15 JUL 1912
@@ -7685,6 +7689,8 @@
 1 CHIL @H11@
 1 CHIL @I417@
 1 CHIL @I418@
+2 SOUR @S5275@
+3 PAGE Л. 679а об.–680, кадр 716, жен. № 8
 1 CHIL @I5747@
 2 SOUR @S5012@
 3 PAGE Л. 298 об.–299, кадр 343, муж. № 21
@@ -22454,15 +22460,17 @@
 1 PUBL ГАКО, Ф-33, оп. 4, д. 258
 1 NOTE https://archive.admoblkaluga.ru/gako/object/37394579
 0 @I5834@ INDI
-1 NAME Андрей Ильин /Павлинов/
+1 NAME Андрей Ильин /Васильев/
 2 GIVN Андрей Ильин
-2 SURN Павлинов
+2 SURN Васильев
 2 SOUR @S5012@
 3 PAGE Л. 303 об.–304, кадр 348, 1900, муж. № 35
-2 ROMN Andrey Ilyin /Pavlinov/
+2 SOUR @S5308@
+3 PAGE Л. 675 об.–676, кадр 679, 1904, муж. № 21
+2 ROMN Andrey Ilyin /Vasilyev/
 3 TYPE Cyrillic transliteration
 3 GIVN Andrey Ilyin
-3 SURN Pavlinov
+3 SURN Vasilyev
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22627,6 +22635,9 @@
 1 CHIL @I5839@
 2 SOUR @S5012@
 3 PAGE Л. 303 об.–304, кадр 348, 1900, муж. № 35
+1 CHIL @I5855@
+2 SOUR @S5308@
+3 PAGE Л. 675 об.–676, кадр 679, 1904, муж. № 21
 1 MARR
 2 DATE 19 JAN 1877
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
@@ -23017,6 +23028,9 @@
 1 SOUR @S5020@
 1 _STATUS CONFIRMED
 1 FAMS @F5312@
+1 SOUR @S5012@
+1 SOUR @S5019@
+1 FAMS @F5315@
 0 @I5854@ INDI
 1 NAME Михаил
 2 GIVN Михаил
@@ -23115,8 +23129,495 @@
 2 SOUR @S5020@
 3 PAGE Л. 643 об.–644, кадр 645, 1908, муж. № 17
 1 NOTE В обоих экземплярах назвали только мать.
+1 _OTHER_PARENT UNKNOWN
 0 @S5307@ SOUR
 1 TITL ГАКО. Метрическая книга Лукьянова за 1895 год, консисторский экземпляр
 1 PUBL ГАКО, Ф-33, оп. 4, д. 412
 1 NOTE https://archive.admoblkaluga.ru/gako/object/38392516
+0 @I5855@ INDI
+1 NAME Александр
+2 GIVN Александр
+2 SOUR @S5308@
+3 PAGE Л. 675 об.–676, кадр 679, 1904, муж. № 21
+2 ROMN Aleksandr
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5309@
+1 BIRT
+2 DATE 9 SEP 1904
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5308@
+3 PAGE Л. 675 об.–676, кадр 679, 1904, муж. № 21
+2 NOTE В метрике 27 августа по старому стилю.
+1 CHR
+2 DATE 10 SEP 1904
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5308@
+3 PAGE Л. 675 об.–676, кадр 679, 1904, муж. № 21
+1 DEAT
+2 DATE 20 NOV 1904
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5308@
+3 PAGE Л. 702 об.–703, кадр 706, 1904, муж. № 21
+2 NOTE В метрике 7 ноября ст. ст., возраст 2 месяца, причина «от рвоты».
+1 BURI
+2 DATE 21 NOV 1904
+0 @S5308@ SOUR
+1 TITL ГАКО. Метрическая книга Лукьянова за 1904 год, консисторский экземпляр
+1 PUBL ГАКО, Ф-33, оп. 4, д. 560
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37173594
+0 @I5856@ INDI
+1 NAME Димитрий Феодоров /Брицын/
+2 GIVN Димитрий Феодоров
+2 SURN Брицын
+2 ROMN Dimitriy Feodorov /Britsyn/
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy Feodorov
+3 SURN Britsyn
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5019@
+1 SOUR @S5013@
+1 FAMS @F5313@
+0 @I5857@ INDI
+1 NAME Анисия Алексеева
+2 GIVN Анисия Алексеева
+2 ROMN Anisiya Alekseeva
+3 TYPE Cyrillic transliteration
+3 GIVN Anisiya Alekseeva
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5019@
+1 SOUR @S5013@
+1 FAMS @F5313@
+0 @I5858@ INDI
+1 NAME Дарья
+2 GIVN Дарья
+2 SOUR @S5019@
+3 PAGE Кадр 667, 1902, жен. № 6
+2 ROMN Darya
+3 TYPE Cyrillic transliteration
+3 GIVN Darya
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5313@
+1 BIRT
+2 DATE 29 MAR 1902
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5019@
+3 PAGE Кадр 667, 1902, жен. № 6
+1 CHR
+2 DATE 30 MAR 1902
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5019@
+3 PAGE Кадр 667, 1902, жен. № 6
+1 DEAT
+2 DATE 8 JUL 1902
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5019@
+3 PAGE Кадр 691, 1902, жен. № 34
+2 NOTE Возраст 3 месяца, «от поноса».
+1 BURI
+2 DATE 9 JUL 1902
+0 @I5859@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 SOUR @S5013@
+3 PAGE Кадр 324, 1909, жен. № 25
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5313@
+1 BIRT
+2 DATE 17 AUG 1909
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 324, 1909, жен. № 25
+1 CHR
+2 DATE 18 AUG 1909
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 324, 1909, жен. № 25
+0 @F5313@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5856@
+1 WIFE @I5857@
+1 CHIL @I5858@
+2 SOUR @S5019@
+3 PAGE Кадр 667, 1902, жен. № 6
+1 CHIL @I5859@
+2 SOUR @S5013@
+3 PAGE Кадр 324, 1909, жен. № 25
+1 NOTE Оба ребёнка прямо названы детьми этой пары. Родство с семьёй Никиты Петрова Брицына остаётся открытым.
+0 @I5860@ INDI
+1 NAME Никита Петров /Брицын/
+2 GIVN Никита Петров
+2 SURN Брицын
+2 ROMN Nikita Petrov /Britsyn/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikita Petrov
+3 SURN Britsyn
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5013@
+1 SOUR @S5269@
+1 SOUR @S5309@
+1 FAMS @F5314@
+0 @I5861@ INDI
+1 NAME Александра Петрова
+2 GIVN Александра Петрова
+2 ROMN Aleksandra Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Petrova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5013@
+1 SOUR @S5269@
+1 SOUR @S5309@
+1 FAMS @F5314@
+0 @I5862@ INDI
+1 NAME Пётр
+2 GIVN Пётр
+2 SOUR @S5013@
+3 PAGE Кадр 375, 1910, муж. № 17
+2 SOUR @S5269@
+3 PAGE Кадр 713, 1910, муж. № 17
+2 ROMN Pyotr
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5314@
+1 BIRT
+2 DATE 25 JUN 1910
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 375, 1910, муж. № 17
+2 SOUR @S5269@
+3 PAGE Кадр 713, 1910, муж. № 17
+1 CHR
+2 DATE 26 JUN 1910
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 375, 1910, муж. № 17
+2 SOUR @S5269@
+3 PAGE Кадр 713, 1910, муж. № 17
+1 DEAT
+2 DATE 10 JUL 1910
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 407, 1910, муж. № 27
+2 NOTE Возраст 2 недели.
+1 BURI
+2 DATE 11 JUL 1910
+0 @I5863@ INDI
+1 NAME Сергей /Брицын/
+2 GIVN Сергей
+2 SURN Брицын
+2 ROMN Sergey /Britsyn/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey
+3 SURN Britsyn
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5309@
+1 FAMC @F5314@
+0 @F5314@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5860@
+1 WIFE @I5861@
+1 CHIL @I5862@
+2 SOUR @S5013@
+3 PAGE Кадр 375, 1910, муж. № 17
+2 SOUR @S5269@
+3 PAGE Кадр 713, 1910, муж. № 17
+1 CHIL @I5863@
+2 SOUR @S5309@
+3 PAGE Л. 134 и об., кадры 135–136, 1922, № 222
+1 NOTE Те же имена родителей и фамилия отца в метрике 1910 г. и акте 1922 г.
+0 @I5864@ INDI
+1 NAME Исидор Андреев /Губанов/
+2 GIVN Исидор Андреев
+2 SURN Губанов
+2 SOUR @S5012@
+3 PAGE Кадр 376, 1901, жен. № 6
+2 SOUR @S5013@
+3 PAGE Кадр 9, 1902, жен. № 18
+2 SOUR @S5019@
+3 PAGE Кадр 672, 1902, жен. № 18
+2 SOUR @S5013@
+3 PAGE Кадр 298, 1908, муж. № 12
+2 SOUR @S5020@
+3 PAGE Кадр 667, 1908, муж. № 12
+2 ROMN Isidor Andreev /Gubanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Isidor Andreev
+3 SURN Gubanov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5315@
+1 SOUR @S5012@
+2 PAGE Кадр 376, 1901, жен. № 6
+1 SOUR @S5013@
+2 PAGE Кадр 9, 1902, жен. № 18
+1 SOUR @S5019@
+2 PAGE Кадр 672, 1902, жен. № 18
+1 SOUR @S5013@
+2 PAGE Кадр 298, 1908, муж. № 12
+1 SOUR @S5020@
+2 PAGE Кадр 667, 1908, муж. № 12
+1 DEAT
+2 DATE 20 APR 1908
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 298, 1908, муж. № 12
+2 SOUR @S5020@
+3 PAGE Кадр 667, 1908, муж. № 12
+2 NOTE Возраст 36 лет, «от чахотки».
+1 BURI
+2 DATE 22 APR 1908
+0 @I5865@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 SOUR @S5012@
+3 PAGE Кадр 376, 1901, жен. № 6
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5315@
+1 BIRT
+2 DATE 5 APR 1901
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 376, 1901, жен. № 6
+1 CHR
+2 DATE 6 APR 1901
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 376, 1901, жен. № 6
+1 DEAT
+2 DATE 19 JUN 1901
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5264@
+3 PAGE Кадр 117, 1901, жен. № 27
+2 NOTE Возраст 2 месяца, «от рвоты».
+1 BURI
+2 DATE 20 JUN 1901
+0 @I5866@ INDI
+1 NAME Васса
+2 GIVN Васса
+2 SOUR @S5013@
+3 PAGE Кадр 9, 1902, жен. № 18
+2 SOUR @S5019@
+3 PAGE Кадр 672, 1902, жен. № 18
+2 ROMN Vassa
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5315@
+1 BIRT
+2 DATE 22 AUG 1902
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 9, 1902, жен. № 18
+2 SOUR @S5019@
+3 PAGE Кадр 672, 1902, жен. № 18
+1 CHR
+2 DATE 23 AUG 1902
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 9, 1902, жен. № 18
+2 SOUR @S5019@
+3 PAGE Кадр 672, 1902, жен. № 18
+0 @F5315@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5864@
+1 WIFE @I5853@
+1 CHIL @I5865@
+2 SOUR @S5012@
+3 PAGE Кадр 376, 1901, жен. № 6
+1 CHIL @I5866@
+2 SOUR @S5013@
+3 PAGE Кадр 9, 1902, жен. № 18
+2 SOUR @S5019@
+3 PAGE Кадр 672, 1902, жен. № 18
+1 NOTE В обеих метриках Исидор и Евдокия названы законными супругами.
+0 @I5867@ INDI
+1 NAME Димитрий Потапов /Петров/
+2 GIVN Димитрий Потапов
+2 SURN Петров
+2 ROMN Dimitriy Potapov /Petrov/
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy Potapov
+3 SURN Petrov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5012@
+1 SOUR @S5016@
+1 SOUR @S5014@
+1 FAMS @F5316@
+1 FAMS @F5317@
+0 @I5868@ INDI
+1 NAME Акилина Михайлова
+2 GIVN Акилина Михайлова
+2 ROMN Akilina Mikhailova
+3 TYPE Cyrillic transliteration
+3 GIVN Akilina Mikhailova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5012@
+1 SOUR @S5016@
+1 SOUR @S5014@
+1 FAMS @F5316@
+0 @I5869@ INDI
+1 NAME Александр
+2 GIVN Александр
+2 SOUR @S5016@
+3 PAGE Кадр 702, 1913, муж. № 7
+2 ROMN Aleksandr
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5316@
+1 BIRT
+2 DATE 20 APR 1913
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5016@
+3 PAGE Кадр 702, 1913, муж. № 7
+1 CHR
+2 DATE 21 APR 1913
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5016@
+3 PAGE Кадр 702, 1913, муж. № 7
+1 DEAT
+2 DATE 10 JUL 1913
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Кадр 87, 1913, муж. № 13
+2 NOTE Возраст 3 месяца, «от поноса».
+1 BURI
+2 DATE 11 JUL 1913
+0 @I5870@ INDI
+1 NAME Анастасия
+2 GIVN Анастасия
+2 SOUR @S5014@
+3 PAGE Кадр 362, 1917, жен. № 6
+2 ROMN Anastasiya
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5316@
+1 BIRT
+2 DATE 21 APR 1917
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Кадр 362, 1917, жен. № 6
+1 CHR
+2 DATE 22 APR 1917
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Кадр 362, 1917, жен. № 6
+1 DEAT
+2 DATE 19 JUL 1917
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Кадр 386, 1917, жен. № 19
+2 NOTE Возраст 3 месяца, «от поноса».
+1 BURI
+2 DATE 20 JUL 1917
+0 @F5316@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5867@
+1 WIFE @I5868@
+1 CHIL @I5869@
+2 SOUR @S5016@
+3 PAGE Кадр 702, 1913, муж. № 7
+1 CHIL @I5870@
+2 SOUR @S5014@
+3 PAGE Кадр 362, 1917, жен. № 6
+1 MARR
+2 DATE 14 JUL 1901
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 393, 1901, № 12
+2 NOTE Второй брак жениха, 31 год. Первый брак невесты, 20 лет.
+0 @I5871@ INDI
+1 NAME Евфросиния Иванова
+2 GIVN Евфросиния Иванова
+2 ROMN Evfrosiniya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Evfrosiniya Ivanova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5012@
+1 FAMS @F5317@
+0 @I5872@ INDI
+1 NAME Ксения
+2 GIVN Ксения
+2 SOUR @S5012@
+3 PAGE Кадр 337, 1900, жен. № 1
+2 ROMN Kseniya
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5317@
+1 BIRT
+2 DATE 26 JAN 1900
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 337, 1900, жен. № 1
+2 NOTE В основной графе 14 января ст. ст. Поздняя приписка содержит 13 января, её значение не установлено.
+1 CHR
+2 DATE 27 JAN 1900
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 337, 1900, жен. № 1
+0 @F5317@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5867@
+1 WIFE @I5871@
+1 CHIL @I5872@
+2 SOUR @S5012@
+3 PAGE Кадр 337, 1900, жен. № 1
+1 NOTE В метрике Ксении родители названы законными супругами.
+0 @S5309@ SOUR
+1 TITL ГАКО. Ильинская волость, актовые книги за 1922 год
+1 PUBL ГАКО, Р-1862, оп. 2, д. 148
+1 NOTE https://archive.admoblkaluga.ru/gako/object/234833613
 0 TRLR
