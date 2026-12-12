@@ -4261,6 +4261,7 @@
 1 SOUR @S5277@
 1 SOUR @S5278@
 1 FAMC @F5287@
+1 FAMS @F5736@
 0 @I167@ INDI
 1 NAME Елизавета Григорьевна /Горшкова/
 2 TYPE maiden
@@ -4276,7 +4277,7 @@
 1 _STATUS CONFIRMED
 1 FAMC @F5011@
 1 SOUR @S85@
-1 FAMS @F83@
+1 FAMS @F5732@
 1 SOUR @S89@
 1 NAME Елизавета Григорьевна /Барышникова/
 2 TYPE aka
@@ -4301,6 +4302,17 @@
 3 PAGE Л. 723 об.–724, кадр 668
 2 NOTE В книге по старому стилю: 7 APR 1902.
 1 SOUR @S5025@
+1 NAME Елизавета /Кайкова/
+2 TYPE aka
+2 GIVN Елизавета
+2 SURN Кайкова
+2 ROMN Elizaveta /Kaikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Elizaveta
+3 SURN Kaikova
+2 _NAME_EVIDENCE HYPOTHESIS
+2 SOUR @S5315@
+2 NOTE Семейная форма имени. Когда и на каком основании употреблялась фамилия Кайкова, пока не установлено.
 0 @S85@ SOUR
 1 TITL Семейное свидетельство о двух сёстрах, получено 4 декабря 2026 года
 1 NOTE Мать владельца уточнила: Лиза (Елизавета) была сестрой Марии Григорьевны, а их мать звали Наташа (Наталья). Это семейное свидетельство, не актовая запись.
@@ -4312,29 +4324,11 @@
 1 NOTE Табличка Марии Григорьевны Ломановой: надёжно читаются имя, 1992 год смерти и число 2. Месяц смерти неразборчив. При повторном осмотре семья прочитала 1908 год и предположительно IV (апрель); день с надгробия не установлен.
 1 NOTE Мать Марии и Елизаветы названа семьёй и опознана на могиле: Барышникова Наталья Евдокимовна, предположительно 1873 года рождения. Владелец подтвердил 1951 год смерти; год рождения может быть 1879, см. S91. Не установлено, что Барышникова — девичья фамилия.
 1 NOTE Источник и снимки: https://github.com/PipeKnight/family-tree/blob/main/media/graves/lukyanovo-cemetery.ru.md
-0 @I168@ INDI
-1 NAME Имя неизвестно /Калинин/
-2 GIVN Имя неизвестно
-2 SURN Калинин
-2 ROMN Name unknown /Kalinin/
-3 TYPE Cyrillic transliteration
-3 GIVN Name unknown
-3 SURN Kalinin
-1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
-1 SEX M
-1 _STATUS HYPOTHESIS
-1 FAMS @F83@
-1 SOUR @S89@
-0 @F83@ FAM
-1 HUSB @I168@
-1 WIFE @I167@
-1 _STATUS HYPOTHESIS
-1 SOUR @S89@
 0 @S89@ SOUR
 1 TITL Семейное уточнение о сёстрах Барышниковых, 4 декабря 2026 года
 1 NOTE Владелец назвал девичью фамилию Марии Григорьевны Ломановой и полное имя её сестры Елизаветы Григорьевны: обе известны семье как Барышниковы до замужества. В метриках родовая фамилия Горшкова; Барышникова — семейный вариант, употребление этой фамилии самими сёстрами документально не установлено.
 1 NOTE Калинин — вероятная фамилия мужа Елизаветы по уточнению владельца. Имя мужа, документ о браке и послебрачная фамилия Елизаветы не установлены. Потомки Калинины могли получить фамилию позже.
+1 NOTE Позднее семейное уточнение относит фамилию Калинин к супругу дочери Елизаветы (@S5315@).
 0 @S90@ SOUR
 1 TITL Предварительные чтения надгробий Лукьянова, внесены по указанию владельца 4 декабря 2026 года
 1 NOTE Прежнее чтение даты рождения Марии было ошибочным. При повторном осмотре семья прочитала 1908 год и предположительно апрель. В дате смерти уверенно 2-е число и 1992 год, месяц не читается.
@@ -24744,4 +24738,99 @@
 1 CHIL @I5898@
 2 SOUR @S5313@
 3 PAGE Кадр 411, муж. № 29
+0 @I5899@ INDI
+1 NAME Антонина
+2 GIVN Антонина
+2 ROMN Antonina
+3 TYPE Cyrillic transliteration
+3 GIVN Antonina
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5315@
+1 _STATUS HYPOTHESIS
+1 FAMC @F5732@
+1 FAMS @F5733@
+0 @I5900@ INDI
+1 NAME Николай Фёдорович /Калинин/
+2 GIVN Николай Фёдорович
+2 SURN Калинин
+2 ROMN Nikolay Fyodorovich /Kalinin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Fyodorovich
+3 SURN Kalinin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5315@
+1 _STATUS HYPOTHESIS
+1 FAMS @F5733@
+0 @I5901@ INDI
+1 NAME Т***а
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS HYPOTHESIS
+1 FAMC @F5733@
+1 FAMS @F5734@
+1 FAMS @F5735@
+0 @I5902@ INDI
+1 NAME Б***с
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS HYPOTHESIS
+1 FAMS @F5734@
+0 @I5903@ INDI
+1 NAME Д***й
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS HYPOTHESIS
+1 FAMC @F5735@
+0 @I5904@ INDI
+1 NAME К***л
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS HYPOTHESIS
+1 FAMC @F5735@
+0 @I5905@ INDI
+1 NAME Андрей
+2 GIVN Андрей
+2 ROMN Andrey
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5315@
+1 _STATUS HYPOTHESIS
+1 FAMC @F5736@
+0 @F5732@ FAM
+1 _STATUS HYPOTHESIS
+1 WIFE @I167@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5899@
+2 SOUR @S5315@
+0 @F5733@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I5900@
+1 WIFE @I5899@
+1 CHIL @I5901@
+1 MARR Y
+2 SOUR @S5315@
+0 @F5734@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I5902@
+1 WIFE @I5901@
+1 MARR Y
+0 @F5735@ FAM
+1 _STATUS HYPOTHESIS
+1 WIFE @I5901@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5903@
+1 CHIL @I5904@
+0 @F5736@ FAM
+1 _STATUS HYPOTHESIS
+1 WIFE @I166@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5905@
+2 SOUR @S5315@
+0 @S5315@ SOUR
+1 TITL Семейное свидетельство о лукьяновской ветви, 12 декабря 2026 года
+1 NOTE Устный семейный рассказ. Имена, формы фамилий и новые родственные связи требуют документальной сверки.
 0 TRLR

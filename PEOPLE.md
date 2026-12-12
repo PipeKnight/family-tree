@@ -92,6 +92,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анастасия Стефановна Масленикова | Anastasiya Stefanovna Maslenikova | Масленикова Анастасия Стефановна |
 | Анастасия Фомова Солдатова | Anastasiya Fomova Soldatova | Солдатова Анастасия Фомова |
 | Анастасия Яковлева | Anastasia Yakovleva |  |
+| Андрей | Andrey |  |
 | Андрей Евдокимов Волков | Andrey Evdokimov Volkov | Волков Андрей Евдокимов |
 | Андрей Иванов | Andrey Ivanov |  |
 | Андрей Иванович Лупашин | Andrei Ivanovich Lupashin | Лупашин Андрей Иванович |
@@ -144,6 +145,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Антон Евдокимов Егоров | Anton Evdokimov Egorov | Егоров Антон Евдокимов |
 | Антон Иванович Лупашин | Anton Ivanovich Lupashin | Лупашин Антон Иванович |
 | Антон Яковлев | Anton Yakovlev |  |
+| Антонина | Antonina |  |
 | Антонина Ефимовна Ломанова | Antonina Efimovna | Ломанова Антонина Ефимовна |
 | Антонина Ивановна Суркова | Antonina Ivanovna | Суркова Антонина Ивановна |
 | Аполлон Тимофеев | Apollon Timofeev |  |
@@ -355,6 +357,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елена Феодоровна | Elena Feodorovna |  |
 | Елизавета Григорьевна Барышникова |  | Барышникова Елизавета Григорьевна |
 | Елизавета Григорьевна Горшкова | Elizaveta Grigoryevna Gorshkova | Горшкова Елизавета Григорьевна |
+| Елизавета Кайкова | Elizaveta Kaikova |  |
 | Елизавета Кнутарева |  |  |
 | Елизавета Покровская |  |  |
 | Елисавета Андреева | Elisaveta Andreeva |  |
@@ -449,7 +452,6 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Илья Савельев Маслеников | Ilya Savelev Maslenikov | Маслеников Илья Савельев |
 | Илья Фёдоров | Ilya Fyodorov |  |
 | Имя неизвестно |  |  |
-| Имя неизвестно Калинин | Name unknown Kalinin | Калинин Имя неизвестно |
 | Иннокентий Покровский |  |  |
 | Иоаким | Ioakim |  |
 | Иоаким Иванов | Ioakim Ivanov |  |
@@ -669,6 +671,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Петрович Иванов | Nikolay Petrovich Ivanov | Иванов Николай Петрович |
 | Николай Сергеев | Nikolay Sergeev |  |
 | Николай Сергиевич Кулагин | Nikolay Sergievich | Кулагин Николай Сергиевич |
+| Николай Фёдорович Калинин | Nikolay Fyodorovich Kalinin | Калинин Николай Фёдорович |
 | Никон Васильев | Nikon Vasilyev |  |
 | Нил Александров | Nil Aleksandrov |  |
 | Нина Петровна Ломанова | Nina Petrovna Lomanova | Ломанова Нина Петровна |
