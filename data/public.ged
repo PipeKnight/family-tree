@@ -22193,6 +22193,13 @@
 2 ROMN Yakov
 3 TYPE Cyrillic transliteration
 3 GIVN Yakov
+1 NAME Яков Иванов
+2 TYPE aka
+2 GIVN Яков Иванов
+2 ROMN Yakov Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22213,6 +22220,13 @@
 2 ROMN Evsey
 3 TYPE Cyrillic transliteration
 3 GIVN Evsey
+1 NAME Евсей Иванов
+2 TYPE aka
+2 GIVN Евсей Иванов
+2 ROMN Evsey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Evsey Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22233,6 +22247,13 @@
 2 ROMN Georgiy
 3 TYPE Cyrillic transliteration
 3 GIVN Georgiy
+1 NAME Георгий Иванов
+2 TYPE aka
+2 GIVN Георгий Иванов
+2 ROMN Georgiy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22261,6 +22282,13 @@
 2 ROMN Agrippina
 3 TYPE Cyrillic transliteration
 3 GIVN Agrippina
+1 NAME Агриппина Иванова
+2 TYPE aka
+2 GIVN Агриппина Иванова
+2 ROMN Agrippina Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Agrippina Ivanova
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22281,6 +22309,13 @@
 2 ROMN Ioakim
 3 TYPE Cyrillic transliteration
 3 GIVN Ioakim
+1 NAME Иоаким Иванов
+2 TYPE aka
+2 GIVN Иоаким Иванов
+2 ROMN Ioakim Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Ioakim Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22301,6 +22336,13 @@
 2 ROMN Grigoriy
 3 TYPE Cyrillic transliteration
 3 GIVN Grigoriy
+1 NAME Григорий Иванов
+2 TYPE aka
+2 GIVN Григорий Иванов
+2 ROMN Grigoriy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22329,6 +22371,13 @@
 2 ROMN Mariya
 3 TYPE Cyrillic transliteration
 3 GIVN Mariya
+1 NAME Мария Иванова
+2 TYPE aka
+2 GIVN Мария Иванова
+2 ROMN Mariya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Ivanova
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22349,6 +22398,13 @@
 2 ROMN Afanasiy
 3 TYPE Cyrillic transliteration
 3 GIVN Afanasiy
+1 NAME Афанасий Иванов
+2 TYPE aka
+2 GIVN Афанасий Иванов
+2 ROMN Afanasiy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22377,6 +22433,13 @@
 2 ROMN Nadezhda
 3 TYPE Cyrillic transliteration
 3 GIVN Nadezhda
+1 NAME Надежда Иванова
+2 TYPE aka
+2 GIVN Надежда Иванова
+2 ROMN Nadezhda Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Ivanova
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22397,6 +22460,13 @@
 2 ROMN Stefan
 3 TYPE Cyrillic transliteration
 3 GIVN Stefan
+1 NAME Стефан Иванов
+2 TYPE aka
+2 GIVN Стефан Иванов
+2 ROMN Stefan Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22555,6 +22625,13 @@
 2 ROMN Vasiliy
 3 TYPE Cyrillic transliteration
 3 GIVN Vasiliy
+1 NAME Василий Андреев
+2 TYPE aka
+2 GIVN Василий Андреев
+2 ROMN Vasiliy Andreev
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Andreev
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22578,6 +22655,13 @@
 2 ROMN Pelagiya
 3 TYPE Cyrillic transliteration
 3 GIVN Pelagiya
+1 NAME Пелагия Андреева
+2 TYPE aka
+2 GIVN Пелагия Андреева
+2 ROMN Pelagiya Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Andreeva
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22603,6 +22687,13 @@
 2 ROMN Aleksey
 3 TYPE Cyrillic transliteration
 3 GIVN Aleksey
+1 NAME Алексей Андреев
+2 TYPE aka
+2 GIVN Алексей Андреев
+2 ROMN Aleksey Andreev
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Andreev
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22630,6 +22721,13 @@
 2 ROMN Dimitriy
 3 TYPE Cyrillic transliteration
 3 GIVN Dimitriy
+1 NAME Димитрий Андреев
+2 TYPE aka
+2 GIVN Димитрий Андреев
+2 ROMN Dimitriy Andreev
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy Andreev
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22755,6 +22853,13 @@
 2 ROMN Tikhon
 3 TYPE Cyrillic transliteration
 3 GIVN Tikhon
+1 NAME Тихон Иванов
+2 TYPE aka
+2 GIVN Тихон Иванов
+2 ROMN Tikhon Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Tikhon Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22778,6 +22883,13 @@
 2 ROMN Anna
 3 TYPE Cyrillic transliteration
 3 GIVN Anna
+1 NAME Анна Иванова
+2 TYPE aka
+2 GIVN Анна Иванова
+2 ROMN Anna Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Ivanova
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22803,6 +22915,13 @@
 2 ROMN Pelagiya
 3 TYPE Cyrillic transliteration
 3 GIVN Pelagiya
+1 NAME Пелагия Иванова
+2 TYPE aka
+2 GIVN Пелагия Иванова
+2 ROMN Pelagiya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Ivanova
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22832,6 +22951,13 @@
 2 ROMN Evmenida
 3 TYPE Cyrillic transliteration
 3 GIVN Evmenida
+1 NAME Евменида Иванова
+2 TYPE aka
+2 GIVN Евменида Иванова
+2 ROMN Evmenida Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Evmenida Ivanova
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22859,6 +22985,13 @@
 2 ROMN Feodor
 3 TYPE Cyrillic transliteration
 3 GIVN Feodor
+1 NAME Феодор Иванов
+2 TYPE aka
+2 GIVN Феодор Иванов
+2 ROMN Feodor Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22894,6 +23027,13 @@
 2 ROMN Ioann
 3 TYPE Cyrillic transliteration
 3 GIVN Ioann
+1 NAME Иоанн Иванов
+2 TYPE aka
+2 GIVN Иоанн Иванов
+2 ROMN Ioann Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22923,6 +23063,13 @@
 2 ROMN Nikolay
 3 TYPE Cyrillic transliteration
 3 GIVN Nikolay
+1 NAME Николай Иванов
+2 TYPE aka
+2 GIVN Николай Иванов
+2 ROMN Nikolay Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22958,6 +23105,13 @@
 2 ROMN Nikolay
 3 TYPE Cyrillic transliteration
 3 GIVN Nikolay
+1 NAME Николай Иванов
+2 TYPE aka
+2 GIVN Николай Иванов
+2 ROMN Nikolay Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -22981,6 +23135,13 @@
 2 ROMN Feodor
 3 TYPE Cyrillic transliteration
 3 GIVN Feodor
+1 NAME Феодор Иванов
+2 TYPE aka
+2 GIVN Феодор Иванов
+2 ROMN Feodor Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23006,6 +23167,13 @@
 2 ROMN Dimitriy
 3 TYPE Cyrillic transliteration
 3 GIVN Dimitriy
+1 NAME Димитрий Иванов
+2 TYPE aka
+2 GIVN Димитрий Иванов
+2 ROMN Dimitriy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23035,6 +23203,13 @@
 2 ROMN Zinaida
 3 TYPE Cyrillic transliteration
 3 GIVN Zinaida
+1 NAME Зинаида Иванова
+2 TYPE aka
+2 GIVN Зинаида Иванова
+2 ROMN Zinaida Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida Ivanova
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23185,6 +23360,13 @@
 2 ROMN Aleksandr
 3 TYPE Cyrillic transliteration
 3 GIVN Aleksandr
+1 NAME Александр Андреев
+2 TYPE aka
+2 GIVN Александр Андреев
+2 ROMN Aleksandr Andreev
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Andreev
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23248,6 +23430,13 @@
 2 ROMN Darya
 3 TYPE Cyrillic transliteration
 3 GIVN Darya
+1 NAME Дарья Димитриева
+2 TYPE aka
+2 GIVN Дарья Димитриева
+2 ROMN Darya Dimitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Dimitrieva
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23278,6 +23467,13 @@
 2 ROMN Mariya
 3 TYPE Cyrillic transliteration
 3 GIVN Mariya
+1 NAME Мария Димитриева
+2 TYPE aka
+2 GIVN Мария Димитриева
+2 ROMN Mariya Dimitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Dimitrieva
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23343,6 +23539,13 @@
 2 ROMN Pyotr
 3 TYPE Cyrillic transliteration
 3 GIVN Pyotr
+1 NAME Пётр Никитин
+2 TYPE aka
+2 GIVN Пётр Никитин
+2 ROMN Pyotr Nikitin
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Nikitin
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23370,12 +23573,12 @@
 1 BURI
 2 DATE 11 JUL 1910
 0 @I5863@ INDI
-1 NAME Сергей /Брицын/
-2 GIVN Сергей
+1 NAME Сергей Никитин /Брицын/
+2 GIVN Сергей Никитин
 2 SURN Брицын
-2 ROMN Sergey /Britsyn/
+2 ROMN Sergey Nikitin /Britsyn/
 3 TYPE Cyrillic transliteration
-3 GIVN Sergey
+3 GIVN Sergey Nikitin
 3 SURN Britsyn
 1 SEX M
 1 _PUBLIC Y
@@ -23446,6 +23649,13 @@
 2 ROMN Mariya
 3 TYPE Cyrillic transliteration
 3 GIVN Mariya
+1 NAME Мария Исидорова
+2 TYPE aka
+2 GIVN Мария Исидорова
+2 ROMN Mariya Isidorova
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Isidorova
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23478,6 +23688,13 @@
 2 ROMN Vassa
 3 TYPE Cyrillic transliteration
 3 GIVN Vassa
+1 NAME Васса Исидорова
+2 TYPE aka
+2 GIVN Васса Исидорова
+2 ROMN Vassa Isidorova
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa Isidorova
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23548,6 +23765,13 @@
 2 ROMN Aleksandr
 3 TYPE Cyrillic transliteration
 3 GIVN Aleksandr
+1 NAME Александр Димитриев
+2 TYPE aka
+2 GIVN Александр Димитриев
+2 ROMN Aleksandr Dimitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Dimitriev
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23578,6 +23802,13 @@
 2 ROMN Anastasiya
 3 TYPE Cyrillic transliteration
 3 GIVN Anastasiya
+1 NAME Анастасия Димитриева
+2 TYPE aka
+2 GIVN Анастасия Димитриева
+2 ROMN Anastasiya Dimitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Dimitrieva
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23636,6 +23867,13 @@
 2 ROMN Kseniya
 3 TYPE Cyrillic transliteration
 3 GIVN Kseniya
+1 NAME Ксения Димитриева
+2 TYPE aka
+2 GIVN Ксения Димитриева
+2 ROMN Kseniya Dimitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Dimitrieva
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23761,6 +23999,13 @@
 2 ROMN Feodosiya
 3 TYPE Cyrillic transliteration
 3 GIVN Feodosiya
+1 NAME Феодосия Евфимиева
+2 TYPE aka
+2 GIVN Феодосия Евфимиева
+2 ROMN Feodosiya Evfimieva
+3 TYPE Cyrillic transliteration
+3 GIVN Feodosiya Evfimieva
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23827,6 +24072,13 @@
 2 ROMN Georgiy
 3 TYPE Cyrillic transliteration
 3 GIVN Georgiy
+1 NAME Георгий Иванов
+2 TYPE aka
+2 GIVN Георгий Иванов
+2 ROMN Georgiy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23851,6 +24103,13 @@
 2 ROMN Georgiy
 3 TYPE Cyrillic transliteration
 3 GIVN Georgiy
+1 NAME Георгий Иванов
+2 TYPE aka
+2 GIVN Георгий Иванов
+2 ROMN Georgiy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy Ivanov
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX M
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
@@ -23887,6 +24146,13 @@
 2 ROMN Kseniya
 3 TYPE Cyrillic transliteration
 3 GIVN Kseniya
+1 NAME Ксения Иванова
+2 TYPE aka
+2 GIVN Ксения Иванова
+2 ROMN Kseniya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Ivanova
+2 NOTE Редакционная форма отчества по имени отца, указанного в источнике.
 1 SEX F
 1 _PUBLIC Y
 1 _STATUS CONFIRMED
