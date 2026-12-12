@@ -7806,6 +7806,8 @@
 2 SOUR @S5011@
 3 PAGE Л. 152 об.–153, кадр 165, венчание № 3
 2 NOTE В книге по старому стилю: 12 JAN 1887.
+1 SOUR @S5314@
+2 PAGE Кадр 208, венчание № 3
 0 @F5015@ FAM
 1 HUSB @I422@
 1 WIFE @I426@
@@ -15677,6 +15679,8 @@
 1 CHIL @I5509@
 2 SOUR @S5014@
 3 PAGE Л. 10 об.–11, кадр 12, жен. № 21
+2 SOUR @S5275@
+3 PAGE Кадр 721, 1912, жен. № 21
 1 _STATUS CONFIRMED
 1 SOUR @S5011@
 2 PAGE Л. 215 об.–216, кадр 238, брак № 5
@@ -18204,12 +18208,16 @@
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
 2 SOUR @S5014@
 3 PAGE Л. 10 об.–11, кадр 12, жен. № 21
+2 SOUR @S5275@
+3 PAGE Кадр 721, 1912, жен. № 21
 2 NOTE В книге по старому стилю: 21 SEP 1912.
 1 CHR
 2 DATE 5 OCT 1912
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
 2 SOUR @S5014@
 3 PAGE Л. 10 об.–11, кадр 12, жен. № 21
+2 SOUR @S5275@
+3 PAGE Кадр 721, 1912, жен. № 21
 2 NOTE В книге по старому стилю: 22 SEP 1912.
 1 FAMC @F5266@
 0 @I5510@ INDI
@@ -22676,6 +22684,9 @@
 2 SOUR @S5010@
 3 PAGE Л. 243 об.–244, кадр 247, 1877, венчание № 1
 2 NOTE В книге 7 января ст. ст., оба первым браком.
+1 CHIL @I5882@
+2 SOUR @S5012@
+3 PAGE Л. 227 об.–228, кадр 265, 1898, жен. № 34
 0 @S5304@ SOUR
 1 TITL ГАКО. Метрическая книга Лукьянова за 1902 год, консисторский экземпляр
 1 PUBL ГАКО, Ф-33, оп. 4, д. 556
@@ -23912,4 +23923,559 @@
 3 PAGE Кадр 17, 1882, № 4
 2 NOTE Жених из Лукьянова, 18 лет, невеста из деревни Сергеевой, 19 лет. Оба первым браком.
 1 NOTE В венчании и рождениях обоих Георгиев даны Иван Ермилов и Васса Феодорова. В рождении Ксении Иван Ермилов назван Сурковым.
+0 @S5311@ SOUR
+1 TITL Лукьяново, консисторская метрическая книга 1899 года
+1 PUBL ГАКО, Ф-33, оп. 4, д. 419
+1 NOTE https://archive.admoblkaluga.ru/gako/object/38395374
+0 @S5312@ SOUR
+1 TITL Лукьяново, консисторская метрическая книга 1896 года
+1 PUBL ГАКО, Ф-33, оп. 4, д. 413
+1 NOTE https://archive.admoblkaluga.ru/gako/object/38392677
+0 @S5313@ SOUR
+1 TITL Лукьяново, консисторская метрическая книга 1874 года
+1 PUBL ГАКО, Ф-33, оп. 6, д. 648
+1 NOTE https://archive.admoblkaluga.ru/gako/object/97031523
+0 @S5314@ SOUR
+1 TITL Лукьяново, консисторская метрическая книга 1887 года
+1 PUBL ГАКО, Ф-33, оп. 4, д. 396
+1 NOTE https://archive.admoblkaluga.ru/gako/object/38369325
+0 @I5882@ INDI
+1 NAME Лукия Андреевна
+2 GIVN Лукия Андреевна
+2 SOUR @S5012@
+3 PAGE Л. 227 об.–228, кадр 265, 1898, жен. № 34
+2 ROMN Lukiya Andreevna
+3 TYPE Cyrillic transliteration
+3 GIVN Lukiya Andreevna
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5309@
+1 BIRT
+2 DATE 23 DEC 1898
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 227 об.–228, кадр 265, 1898, жен. № 34
+1 CHR
+2 DATE 24 DEC 1898
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 227 об.–228, кадр 265, 1898, жен. № 34
+1 DEAT
+2 DATE 21 JAN 1900
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 312 об.–313, кадр 359, 1900, жен. № 2
+2 NOTE Возраст 1 год.
+1 BURI
+2 DATE 22 JAN 1900
+0 @I5883@ INDI
+1 NAME Николай Петров /Иванов/
+2 GIVN Николай Петров
+2 SURN Иванов
+2 ROMN Nikolay Petrov /Ivanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Petrov
+3 SURN Ivanov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5012@
+1 SOUR @S5279@
+1 SOUR @S5311@
+1 FAMS @F5320@
+0 @I5884@ INDI
+1 NAME Варвара Евлампиева
+2 GIVN Варвара Евлампиева
+2 ROMN Varvara Evlampieva
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Evlampieva
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5012@
+1 SOUR @S5279@
+1 SOUR @S5311@
+1 FAMS @F5320@
+0 @I5885@ INDI
+1 NAME Пётр Николаевич
+2 GIVN Пётр Николаевич
+2 SOUR @S5307@
+3 PAGE Кадр 708, муж. № 3
+2 ROMN Pyotr Nikolaevich
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Nikolaevich
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5320@
+1 BIRT
+2 DATE 25 JAN 1895
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5307@
+3 PAGE Кадр 708, муж. № 3
+1 CHR
+2 DATE 26 JAN 1895
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5307@
+3 PAGE Кадр 708, муж. № 3
+1 DEAT
+2 DATE 21 JUL 1895
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5307@
+3 PAGE Кадр 733, муж. № 27
+2 NOTE Возраст 6 месяцев.
+1 BURI
+2 DATE 22 JUL 1895
+0 @I5886@ INDI
+1 NAME Пётр Николаевич
+2 GIVN Пётр Николаевич
+2 SOUR @S5312@
+3 PAGE Кадр 377, муж. № 17
+2 ROMN Pyotr Nikolaevich
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Nikolaevich
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5320@
+1 BIRT
+2 DATE 11 JUL 1896
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5312@
+3 PAGE Кадр 377, муж. № 17
+1 CHR
+2 DATE 12 JUL 1896
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5312@
+3 PAGE Кадр 377, муж. № 17
+0 @I5887@ INDI
+1 NAME Домника Николаевна
+2 GIVN Домника Николаевна
+2 SOUR @S5012@
+3 PAGE Л. 251 об.–252, кадр 296, 1899, жен. № 1
+2 SOUR @S5311@
+3 PAGE Л. 137 об.–138, кадр 138, жен. № 1
+2 ROMN Domnika Nikolaevna
+3 TYPE Cyrillic transliteration
+3 GIVN Domnika Nikolaevna
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5320@
+1 BIRT
+2 DATE 16 JAN 1899
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 251 об.–252, кадр 296, 1899, жен. № 1
+2 SOUR @S5311@
+3 PAGE Л. 137 об.–138, кадр 138, жен. № 1
+1 CHR
+2 DATE 17 JAN 1899
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 251 об.–252, кадр 296, 1899, жен. № 1
+2 SOUR @S5311@
+3 PAGE Л. 137 об.–138, кадр 138, жен. № 1
+1 DEAT
+2 DATE 30 MAR 1900
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 314 об.–315, кадр 361, 1900, жен. № 10
+2 NOTE Возраст 1 год.
+1 BURI
+2 DATE 31 MAR 1900
+0 @I5888@ INDI
+1 NAME Пелагия Николаевна
+2 GIVN Пелагия Николаевна
+2 SOUR @S5012@
+3 PAGE Кадр 378, 1901, жен. № 11
+2 ROMN Pelagiya Nikolaevna
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Nikolaevna
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5320@
+1 BIRT
+2 DATE 12 MAY 1901
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 378, 1901, жен. № 11
+1 CHR
+2 DATE 13 MAY 1901
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 378, 1901, жен. № 11
+1 DEAT
+2 DATE 12 AUG 1901
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 406, 1901, жен. № 41
+2 SOUR @S5264@
+3 PAGE Кадр 121, жен. № 41
+2 NOTE Возраст 3 месяца в обоих экземплярах.
+1 BURI
+2 DATE 13 AUG 1901
+0 @I5889@ INDI
+1 NAME Евфросиния Николаевна
+2 GIVN Евфросиния Николаевна
+2 SOUR @S5013@
+3 PAGE Кадр 48, 1903, жен. № 34
+2 SOUR @S5265@
+3 PAGE Кадр 699, жен. № 34
+2 ROMN Evfrosiniya Nikolaevna
+3 TYPE Cyrillic transliteration
+3 GIVN Evfrosiniya Nikolaevna
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5320@
+1 BIRT
+2 DATE 2 OCT 1903
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 48, 1903, жен. № 34
+2 SOUR @S5265@
+3 PAGE Кадр 699, жен. № 34
+1 CHR
+2 DATE 3 OCT 1903
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 48, 1903, жен. № 34
+2 SOUR @S5265@
+3 PAGE Кадр 699, жен. № 34
+1 DEAT
+2 DATE 27 JUL 1905
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5266@
+3 PAGE Кадр 772, жен. № 36
+2 NOTE Возраст 1 год.
+1 BURI
+2 DATE 28 JUL 1905
+0 @I5890@ INDI
+1 NAME Сергий Николаевич
+2 GIVN Сергий Николаевич
+2 SOUR @S5013@
+3 PAGE Кадр 135, 1905, муж. № 14
+2 SOUR @S5266@
+3 PAGE Кадр 743, муж. № 14
+2 ROMN Sergiy Nikolaevich
+3 TYPE Cyrillic transliteration
+3 GIVN Sergiy Nikolaevich
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5320@
+1 BIRT
+2 DATE 12 JUL 1905
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 135, 1905, муж. № 14
+2 SOUR @S5266@
+3 PAGE Кадр 743, муж. № 14
+1 CHR
+2 DATE 13 JUL 1905
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 135, 1905, муж. № 14
+2 SOUR @S5266@
+3 PAGE Кадр 743, муж. № 14
+1 DEAT
+2 DATE 14 SEP 1906
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5267@
+3 PAGE Кадр 881, муж. № 18
+2 NOTE Возраст 1 год.
+1 BURI
+2 DATE 15 SEP 1906
+0 @I5891@ INDI
+1 NAME Мария Николаевна
+2 GIVN Мария Николаевна
+2 SOUR @S5013@
+3 PAGE Кадр 236, 1907, жен. № 24
+2 SOUR @S5015@
+3 PAGE Кадр 680, жен. № 24
+2 ROMN Mariya Nikolaevna
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Nikolaevna
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5320@
+1 BIRT
+2 DATE 27 JUL 1907
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 236, 1907, жен. № 24
+2 SOUR @S5015@
+3 PAGE Кадр 680, жен. № 24
+1 CHR
+2 DATE 28 JUL 1907
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 236, 1907, жен. № 24
+2 SOUR @S5015@
+3 PAGE Кадр 680, жен. № 24
+0 @F5320@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5883@
+1 WIFE @I5884@
+1 CHIL @I5885@
+2 SOUR @S5307@
+3 PAGE Кадр 708, муж. № 3
+1 CHIL @I5886@
+2 SOUR @S5312@
+3 PAGE Кадр 377, муж. № 17
+1 CHIL @I5887@
+2 SOUR @S5012@
+3 PAGE Л. 251 об.–252, кадр 296, 1899, жен. № 1
+2 SOUR @S5311@
+3 PAGE Л. 137 об.–138, кадр 138, жен. № 1
+1 CHIL @I5888@
+2 SOUR @S5012@
+3 PAGE Кадр 378, 1901, жен. № 11
+1 CHIL @I5889@
+2 SOUR @S5013@
+3 PAGE Кадр 48, 1903, жен. № 34
+2 SOUR @S5265@
+3 PAGE Кадр 699, жен. № 34
+1 CHIL @I5890@
+2 SOUR @S5013@
+3 PAGE Кадр 135, 1905, муж. № 14
+2 SOUR @S5266@
+3 PAGE Кадр 743, муж. № 14
+1 CHIL @I5891@
+2 SOUR @S5013@
+3 PAGE Кадр 236, 1907, жен. № 24
+2 SOUR @S5015@
+3 PAGE Кадр 680, жен. № 24
+1 MARR
+2 DATE 16 JUN 1893
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 64, 1893, венчание № 13
+2 SOUR @S5279@
+3 PAGE Кадр 88, венчание № 13
+2 NOTE Оба первым браком. Жених из Лукьянова, 18 лет, невеста из деревни Сергиевки, 19 лет.
+0 @I5892@ INDI
+1 NAME Феодор Григорьев /Барышников/
+2 GIVN Феодор Григорьев
+2 SURN Барышников
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+2 SOUR @S5013@
+3 PAGE Кадр 252, 1907, муж. № 5
+2 SOUR @S5015@
+3 PAGE Кадр 699, муж. № 5
+2 ROMN Feodor Grigoryev /Baryshnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Grigoryev
+3 SURN Baryshnikov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5321@
+1 SOUR @S5273@
+2 PAGE Л. 985 об., кадр 994, двор № 19
+1 SOUR @S5013@
+2 PAGE Кадр 252, 1907, муж. № 5
+1 SOUR @S5015@
+2 PAGE Кадр 699, муж. № 5
+1 BIRT
+2 DATE ABT 1833
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+2 NOTE Возраст 29 по ведомости.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+2 NOTE Возраст 29 по ведомости.
+1 DEAT
+2 DATE 18 MAR 1907
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Кадр 252, 1907, муж. № 5
+2 SOUR @S5015@
+3 PAGE Кадр 699, муж. № 5
+2 NOTE Возраст 75 лет.
+1 BURI
+2 DATE 21 MAR 1907
+0 @I5893@ INDI
+1 NAME Параскева Иванова
+2 GIVN Параскева Иванова
+2 ROMN Paraskeva Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Paraskeva Ivanova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5273@
+1 SOUR @S5010@
+1 SOUR @S5287@
+1 FAMS @F5321@
+0 @I5894@ INDI
+1 NAME Алексей Феодорович
+2 GIVN Алексей Феодорович
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+2 ROMN Aleksey Feodorovich
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Feodorovich
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5321@
+1 BIRT
+2 DATE ABT 1856
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+2 NOTE Возраст 6 по ведомости.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+2 NOTE Возраст 6 по ведомости.
+0 @I5895@ INDI
+1 NAME Евфросиния Феодоровна
+2 GIVN Евфросиния Феодоровна
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+2 ROMN Evfrosiniya Feodorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Evfrosiniya Feodorovna
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5321@
+1 BIRT
+2 DATE ABT 1860
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+2 NOTE Возраст 2 по ведомости.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+2 NOTE Возраст 2 по ведомости.
+0 @I5896@ INDI
+1 NAME Стефан Феодорович
+2 GIVN Стефан Феодорович
+2 SOUR @S5010@
+3 PAGE Кадр 4, 1869, муж. № 4
+2 SOUR @S5287@
+3 PAGE Кадр 224, муж. № 4
+2 ROMN Stefan Feodorovich
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan Feodorovich
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5321@
+1 BIRT
+2 DATE 15 JAN 1869
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Кадр 4, 1869, муж. № 4
+2 SOUR @S5287@
+3 PAGE Кадр 224, муж. № 4
+1 CHR
+2 DATE 16 JAN 1869
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Кадр 4, 1869, муж. № 4
+2 SOUR @S5287@
+3 PAGE Кадр 224, муж. № 4
+1 ASSO @I419@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+3 PAGE Кадр 4, 1869, муж. № 4
+2 SOUR @S5287@
+3 PAGE Кадр 224, муж. № 4
+2 SOUR @S5011@
+3 PAGE Кадр 165, 1887, венчание № 3
+2 SOUR @S5014@
+3 PAGE Кадр 241, 1917, венчание № 1
+1 NOTE Предполагаемое тождество со Степаном Феодоровым Барышниковым по совпадению имени, села, отца и возраста в обоих браках. Степан Николаев из Лукьянова назван восприемником в 1869 году и поручителем по жениху в 1887 году. Фамилия отца установлена по смерти 1907 года. В акте 1874 года назван также тёзка Феодор Григорьев с другой женой. Требуется документ, прямо называющий родителей взрослого Степана.
+0 @I5897@ INDI
+1 NAME Елена Феодоровна
+2 GIVN Елена Феодоровна
+2 SOUR @S5010@
+3 PAGE Кадр 65, 1871, жен. № 13
+2 ROMN Elena Feodorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Feodorovna
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5321@
+1 BIRT
+2 DATE 26 MAY 1871
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Кадр 65, 1871, жен. № 13
+1 CHR
+2 DATE 27 MAY 1871
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Кадр 65, 1871, жен. № 13
+1 DEAT
+2 DATE 7 AUG 1871
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Кадр 82, 1871, жен. № 12
+2 NOTE Возраст 2 месяца.
+1 BURI
+2 DATE 9 AUG 1871
+0 @I5898@ INDI
+1 NAME Евсий Феодорович
+2 GIVN Евсий Феодорович
+2 SOUR @S5313@
+3 PAGE Кадр 411, муж. № 29
+2 ROMN Evsiy Feodorovich
+3 TYPE Cyrillic transliteration
+3 GIVN Evsiy Feodorovich
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5321@
+1 BIRT
+2 DATE 31 DEC 1874
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5313@
+3 PAGE Кадр 411, муж. № 29
+1 CHR
+2 DATE 3 JAN 1875
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5313@
+3 PAGE Кадр 411, муж. № 29
+0 @F5321@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5892@
+1 WIFE @I5893@
+1 CHIL @I5894@
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+1 CHIL @I5895@
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 19
+1 CHIL @I5896@
+2 SOUR @S5010@
+3 PAGE Кадр 4, 1869, муж. № 4
+2 SOUR @S5287@
+3 PAGE Кадр 224, муж. № 4
+1 CHIL @I5897@
+2 SOUR @S5010@
+3 PAGE Кадр 65, 1871, жен. № 13
+1 CHIL @I5898@
+2 SOUR @S5313@
+3 PAGE Кадр 411, муж. № 29
 0 TRLR

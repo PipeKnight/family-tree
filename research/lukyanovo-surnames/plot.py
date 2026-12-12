@@ -87,26 +87,26 @@ def plot_confession(rows, year, description, source):
     )
 
 
-def plot_household_sizes(rows):
+def plot_household_sizes(rows, year, source):
     numbers = [int(row["двор"]) for row in rows]
     totals = [int(row["всего"]) for row in rows]
-    labels = ["№ 21 · двор Анны Лаврентьевой" if number == 21 else str(number) for number in numbers]
-    figure, axis = plt.subplots(figsize=(8, 11.6))
-    figure.subplots_adjust(left=0.30, right=0.93, top=0.85, bottom=0.13)
-    header(figure, "Лукьяново, 1862. Жители по дворам", "244 жителя в 32 дворах по исповедной ведомости")
-    colors = [TEAL if number == 21 else BLUE for number in numbers]
+    highlighted = 21 if year == 1862 else None
+    labels = ["№ 21 · двор Анны Лаврентьевой" if number == highlighted else str(number) for number in numbers]
+    figure, axis = plt.subplots(figsize=(8, max(6, 2 + 0.30 * len(numbers))))
+    figure.subplots_adjust(left=0.30 if highlighted else 0.13, right=0.93, top=0.83, bottom=0.15)
+    header(figure, f"Лукьяново, {year}. Жители по дворам",
+           f"Исповедная ведомость · {sum(totals)} человек, дворы № 1–{len(numbers)}")
+    colors = [TEAL if number == highlighted else BLUE for number in numbers]
     bars = axis.barh(labels, totals, height=0.64, color=colors)
     axis.bar_label(bars, padding=4, color=INK, fontsize=9)
-    style(axis, max(totals) + 2, "Число жителей в дворе")
-    for boundary in (3, 6, 9, 17):
-        axis.axhline(boundary - 0.5, color=GRID, linewidth=1)
-    for tick in axis.get_yticklabels():
-        if tick.get_text().startswith("№ 21"):
-            tick.set_weight("bold")
-            tick.set_color(TEAL)
-    finish(figure, "1862-household-sizes.png",
-           "ГАКО, Ф-273, оп. 1, д. 226, л. 983–987, кадры 991–995.\n"
-           "В дворе № 21 записаны Максим Димитриев и Тимофей Васильев.")
+    style(axis, max(totals) * 1.15, "Число жителей в дворе")
+    if highlighted:
+        for boundary in (3, 6, 9, 17):
+            axis.axhline(boundary - 0.5, color=GRID, linewidth=1)
+        label = axis.get_yticklabels()[numbers.index(highlighted)]
+        label.set_weight("bold")
+        label.set_color(TEAL)
+    finish(figure, f"{year}-household-sizes.png", source)
 
 
 def plot_overview(rows):
@@ -231,11 +231,19 @@ def main():
     plot_confession(
         read_tsv("confession-1862.tsv"),
         1862,
-        "В исповедной ведомости 244 человека в 32 дворах",
+        "В исповедной ведомости 243 человека в 32 дворах",
         "ГАКО, Ф-273, оп. 1, д. 226, л. 983–987, кадры 991–995.\n"
         "В пределах села, до заголовка сельца Стрелева.",
     )
-    plot_household_sizes(read_tsv("confession-1862-by-household.tsv"))
+    household_sources = {
+        1778: "ГАКО, Ф-79, оп. 4, д. 1, л. 125–126 об., кадры 131–133.\n"
+              "Принадлежность следующих двух дворов к селу уточняется.",
+        1786: "ГАКО, Ф-79, оп. 4, д. 5, л. 134–135 об., кадры 144–146.",
+        1862: "ГАКО, Ф-273, оп. 1, д. 226, л. 983–987, кадры 991–995.\n"
+              "В дворе № 21 записаны Максим Димитриев и Тимофей Васильев.",
+    }
+    for year, source in household_sources.items():
+        plot_household_sizes(read_tsv(f"confession-{year}-by-household.tsv"), year, source)
 
 
 if __name__ == "__main__":
