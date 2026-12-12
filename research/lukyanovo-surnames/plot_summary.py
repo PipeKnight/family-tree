@@ -72,7 +72,7 @@ def surnames(village):
         graph = [(name, count) for name, count in ranked if count >= 3]
         chart_rows.extend((section, name, count) for name, count in ranked)
         surname_caption = {
-            'births': 'Число детей с фамилией ребёнка или прямо названной фамилией отца',
+            'births': 'Число рождений с прямо указанной фамилией ребёнка или родителя',
             'marriages': 'Число браков с этой фамилией у жителя села',
             'deaths': 'Число умерших с фамилией в собственной записи или семейной графе',
         }[section]

@@ -117,8 +117,12 @@ def surname_indexes(section, row, series, record_id):
             return {'surname': surname, 'surname_from': 'child'}
         if record_id == 'church-1906-births-F9':
             return {'surname': 'Ломонов', 'surname_from': 'father_parish_correction'}
-        surname = last_name(first_present(row, 'father_as_written', 'father'), 3)
-        return {'surname': surname, 'surname_from': 'father' if surname else ''}
+        father = first_present(row, 'father_as_written', 'father')
+        if father:
+            surname = last_name(father, 3)
+            return {'surname': surname, 'surname_from': 'father' if surname else ''}
+        surname = last_name(first_present(row, 'mother_as_written', 'mother'), 3)
+        return {'surname': surname, 'surname_from': 'mother' if surname else ''}
     surname = last_name(first_present(row, 'deceased_as_written', 'deceased'), 2 if series == 'civil' else 3)
     if surname:
         return {'surname': surname, 'surname_from': 'deceased'}
