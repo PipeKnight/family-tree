@@ -31,7 +31,11 @@ class BurialModelTests(unittest.TestCase):
         historical_deaths = {
             "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
         }
-        self.assertEqual(actual, expected | historical_deaths.keys())
+        self.assertEqual(actual, expected | historical_deaths.keys() | {"p1185"})
+        self.assertEqual(people["p1185"]["burial"], {"date": "", "place": "Лукьяновское кладбище, Калужская губерния"})
+        self.assertEqual(people["p1185"]["death"], {
+            "date": "20 AUG 1922", "place": "село Лукьяново, Ленинская волость, Боровский уезд, Калужская губерния",
+        })
         historical_locality = "село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния"
         for ref, death_date in historical_deaths.items():
             self.assertEqual(people[ref]["burial"], {"date": "", "place": historical_locality})

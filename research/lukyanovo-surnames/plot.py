@@ -87,6 +87,28 @@ def plot_confession(rows, year, description, source):
     )
 
 
+def plot_household_sizes(rows):
+    numbers = [int(row["двор"]) for row in rows]
+    totals = [int(row["всего"]) for row in rows]
+    labels = ["№ 21 · двор Анны Лаврентьевой" if number == 21 else str(number) for number in numbers]
+    figure, axis = plt.subplots(figsize=(8, 11.6))
+    figure.subplots_adjust(left=0.30, right=0.93, top=0.85, bottom=0.13)
+    header(figure, "Лукьяново, 1862. Жители по дворам", "244 жителя в 32 дворах по исповедной ведомости")
+    colors = [TEAL if number == 21 else BLUE for number in numbers]
+    bars = axis.barh(labels, totals, height=0.64, color=colors)
+    axis.bar_label(bars, padding=4, color=INK, fontsize=9)
+    style(axis, max(totals) + 2, "Число жителей в дворе")
+    for boundary in (3, 6, 9, 17):
+        axis.axhline(boundary - 0.5, color=GRID, linewidth=1)
+    for tick in axis.get_yticklabels():
+        if tick.get_text().startswith("№ 21"):
+            tick.set_weight("bold")
+            tick.set_color(TEAL)
+    finish(figure, "1862-household-sizes.png",
+           "ГАКО, Ф-273, оп. 1, д. 226, л. 983–987, кадры 991–995.\n"
+           "В дворе № 21 записаны Максим Димитриев и Тимофей Васильев.")
+
+
 def plot_overview(rows):
     by_year = {}
     totals = Counter()
@@ -213,6 +235,7 @@ def main():
         "ГАКО, Ф-273, оп. 1, д. 226, л. 983–987, кадры 991–995.\n"
         "В пределах села, до заголовка сельца Стрелева.",
     )
+    plot_household_sizes(read_tsv("confession-1862-by-household.tsv"))
 
 
 if __name__ == "__main__":

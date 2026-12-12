@@ -438,7 +438,7 @@ year	section	church_status	church_rows	church_village_count	civil_status	civil_r
 1919	marriages	partial	4	0	no_transcription			
 1919	deaths	partial	15	0	partial	16	15	
 1920	births	outside_corpus			partial	1	0	
-1920	marriages	outside_corpus			no_transcription			
+1920	marriages	outside_corpus			partial	1	1	
 1920	deaths	outside_corpus			no_transcription			
 1921	births	outside_corpus			partial	9	8	
 1921	marriages	outside_corpus			no_transcription			
