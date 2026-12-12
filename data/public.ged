@@ -21679,4 +21679,144 @@
 1 TITL ГАКО. Метрическая книга Феодоровской церкви Лукьянова за 1866 год
 1 PUBL ГАКО, Ф-33, оп. 4, д. 245
 1 NOTE https://archive.admoblkaluga.ru/gako/object/37391156
+0 @I5810@ INDI
+1 NAME Николай Павлов /Шибанов/
+2 GIVN Николай Павлов
+2 SURN Шибанов
+2 ROMN Nikolay Pavlov /Shibanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Pavlov
+3 SURN Shibanov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5303@
+1 BIRT
+2 DATE ABT 1875
+2 SOUR @S5014@
+3 PAGE Кадр 146, муж. № 21
+2 SOUR @S5302@
+3 PAGE Л. 247 об.–248, кадр 255, муж. № 21
+2 NOTE Возраст при смерти — 39 лет.
+1 RESI
+2 DATE 1909
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 319 об.–320, кадр 330, муж. № 29
+2 SOUR @S5268@
+3 PAGE Л. 877 об.–878, кадр 888, муж. № 29
+1 DEAT
+2 DATE 17 SEP 1914
+2 SOUR @S5014@
+3 PAGE Кадр 146, муж. № 21
+2 SOUR @S5302@
+3 PAGE Л. 247 об.–248, кадр 255, муж. № 21
+2 NOTE 4 сентября ст. ст. Причина «от чахотки». День погребения указан в тех же актах.
+1 BURI
+2 DATE 19 SEP 1914
+0 @I5811@ INDI
+1 NAME Анна Адрианова /Шибанова/
+2 GIVN Анна Адрианова
+2 SURN Шибанова
+2 ROMN Anna Adrianova /Shibanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Adrianova
+3 SURN Shibanova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5303@
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5014@
+1 SOUR @S5271@
+0 @I5812@ INDI
+1 NAME Павел Николаев
+2 GIVN Павел Николаев
+2 ROMN Pavel Nikolaev
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Nikolaev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5303@
+1 BIRT
+2 DATE 23 DEC 1909
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 319 об.–320, кадр 330, муж. № 29
+2 SOUR @S5268@
+3 PAGE Л. 877 об.–878, кадр 888, муж. № 29
+1 CHR
+2 DATE 24 DEC 1909
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 319 об.–320, кадр 330, муж. № 29
+2 SOUR @S5268@
+3 PAGE Л. 877 об.–878, кадр 888, муж. № 29
+1 DEAT
+2 DATE 21 JUN 1910
+2 SOUR @S5013@
+3 PAGE Кадр 406, муж. № 22
+2 SOUR @S5269@
+3 PAGE Кадр 740, муж. № 22
+2 NOTE 8 июня ст. ст. День погребения указан в тех же актах.
+1 BURI
+2 DATE 22 JUN 1910
+0 @I5813@ INDI
+1 NAME Александр Николаев
+2 GIVN Александр Николаев
+2 ROMN Aleksandr Nikolaev
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Nikolaev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5303@
+1 BIRT
+2 DATE AUG 1914
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 117 об.–118, кадр 120, муж. № 21
+2 SOUR @S5302@
+3 PAGE Л. 223 об.–224, кадр 231, муж. № 21
+2 NOTE Приходской экземпляр: 16 августа ст. ст. Консисторский экземпляр: 6 августа ст. ст.
+1 CHR
+2 DATE AUG 1914
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5014@
+3 PAGE Л. 117 об.–118, кадр 120, муж. № 21
+2 SOUR @S5302@
+3 PAGE Л. 223 об.–224, кадр 231, муж. № 21
+2 NOTE Приходской экземпляр: 17 августа ст. ст. Консисторский экземпляр: 7 августа ст. ст.
+1 DEAT
+2 DATE 12 FEB 1915
+2 SOUR @S5014@
+3 PAGE Л. 173 об.–174, кадр 176, муж. № 7
+2 SOUR @S5271@
+3 PAGE Л. 190 об.–191, кадр 197, муж. № 7
+2 NOTE 30 января ст. ст. Причина «от кашля». День погребения указан в тех же актах.
+1 BURI
+2 DATE 13 FEB 1915
+0 @F5303@ FAM
+1 HUSB @I5810@
+1 WIFE @I5811@
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Л. 319 об.–320, кадр 330, муж. № 29
+1 SOUR @S5014@
+2 PAGE Л. 117 об.–118, кадр 120, муж. № 21
+1 CHIL @I5812@
+2 SOUR @S5013@
+3 PAGE Л. 319 об.–320, кадр 330, муж. № 29
+2 SOUR @S5268@
+3 PAGE Л. 877 об.–878, кадр 888, муж. № 29
+1 CHIL @I5813@
+2 SOUR @S5014@
+3 PAGE Л. 117 об.–118, кадр 120, муж. № 21
+2 SOUR @S5302@
+3 PAGE Л. 223 об.–224, кадр 231, муж. № 21
+0 @S5302@ SOUR
+1 TITL ГАКО. Метрическая книга Лукьянова за 1914 год, консисторский экземпляр
+1 PUBL ГАКО, Ф-33, оп. 4, д. 581
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37215426
 0 TRLR

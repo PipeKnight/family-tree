@@ -109,7 +109,8 @@ def event_row(section, row, cases):
     if section == "marriages":
         return (
             number, date_ru(row["date_os"]), person_at_marriage(row, "groom"),
-            person_at_marriage(row, "bride"), source, row["notes"],
+            person_at_marriage(row, "bride"), source,
+            ". ".join(filter(None, (row.get("witnesses_as_written"), row["notes"]))),
         )
     age = " ".join(filter(None, (row["age"], row["age_unit"])))
     return (
@@ -197,6 +198,8 @@ def build():
             detail = f"{early_years[year]}. Образы по этим шифрам в кабинете не найдены"
         elif year < 1920:
             detail = "Год отсутствует в тематическом указателе"
+        elif year == 1920:
+            detail = "[Сохранившийся участок гражданских рождений](civil.ru.md#1920)"
         elif year == 1921:
             detail = "[Рождения и смерти в гражданской книге](civil.ru.md#1921)"
         elif year == 1922:
@@ -204,9 +207,9 @@ def build():
         elif year == 1923:
             detail = "[Гражданские акты Ленинской волости, выписки в работе](civil.ru.md#1923)"
         elif year == 1924:
-            detail = "[Гражданские акты Ленинской волости за январь и февраль](civil.ru.md#1924)"
+            detail = "[Гражданские акты Ленинской и Абрамовской волостей](civil.ru.md#1924)"
         else:
-            detail = "Переходный период, см. ранние акты ЗАГС и книги Рыбина в журнале"
+            detail = "[Рождения Абрамовской волости и проверка соседних книг](civil.ru.md#1925)"
         counts = [
             f"[{len(records[section])}](../lukyanovo-surnames/{files[section].name})" if section in records else None
             for section, _ in SECTIONS

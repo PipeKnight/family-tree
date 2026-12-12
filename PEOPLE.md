@@ -36,6 +36,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Ларионов | Aleksandr Larionov |  |
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
 | Александр Михайлов Шпанов | Aleksandr Mihaylov Shpanov | Шпанов Александр Михайлов |
+| Александр Николаев | Aleksandr Nikolaev |  |
 | Александр Николаев | Aleksandr Nikolayev |  |
 | Александр Сергиевич Шибанов | Aleksandr Sergievich | Шибанов Александр Сергиевич |
 | Александр Степанович Барышников | Aleksandr Stepanovich | Барышников Александр Степанович |
@@ -93,6 +94,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анисья Спиридоновна Меринова | Anisya Spiridonovna Merinova | Меринова Анисья Спиридоновна |
 | Анисья Степанова Масленикова | Anisya Stepanova Maslenikova | Масленикова Анисья Степанова |
 | Анна | Anna |  |
+| Анна Адрианова Шибанова | Anna Adrianova Shibanova | Шибанова Анна Адрианова |
 | Анна Афанасьева | Anna Afanasyeva |  |
 | Анна Васильевна Барышникова | Anna Vasilyevna | Барышникова Анна Васильевна |
 | Анна Григорьева Меринова | Anna Grigoreva Merinova | Меринова Анна Григорьева |
@@ -582,6 +584,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Васильевич Лупашин | Nikolai Vasilevich | Лупашин Николай Васильевич |
 | Николай Ефимов | Nikolay Efimov |  |
 | Николай Ефремов | Nikolay Efremov |  |
+| Николай Павлов Шибанов | Nikolay Pavlov Shibanov | Шибанов Николай Павлов |
 | Николай Петров | Nikolay Petrov |  |
 | Николай Петрович Иванов | Nikolay Petrovich Ivanov | Иванов Николай Петрович |
 | Николай Сергеев | Nikolay Sergeev |  |
@@ -606,6 +609,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Павел Ефимов | Pavel Efimov |  |
 | Павел Ефимович Ломанов | Pavel Efimovich | Ломанов Павел Ефимович |
 | Павел Ильин | Pavel Ilyin |  |
+| Павел Николаев | Pavel Nikolaev |  |
 | Павел Осипович Масленников | Pavel Osipovich Maslennikov | Масленников Павел Осипович |
 | Павел Панфилов | Pavel Panfilov |  |
 | Павел Фомин Сапожников | Pavel Fomin Sapozhnikov | Сапожников Павел Фомин |
