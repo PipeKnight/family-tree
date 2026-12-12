@@ -21408,4 +21408,275 @@
 1 TITL ГАКО. Метрическая книга Феодоровской церкви Лукьянова за 1864 год
 1 PUBL ГАКО, Ф-33, оп. 4, д. 229
 1 NOTE https://archive.admoblkaluga.ru/gako/object/37386646
+0 @I5799@ INDI
+1 NAME Парамон Кирилов
+2 GIVN Парамон Кирилов
+2 ROMN Paramon Kirilov
+3 TYPE Cyrillic transliteration
+3 GIVN Paramon Kirilov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5301@
+1 BIRT
+2 DATE ABT 1794
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+2 NOTE Возраст в исповедной ведомости 1862 года — 68.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+0 @I5800@ INDI
+1 NAME Феодор Парамонов
+2 GIVN Феодор Парамонов
+2 ROMN Feodor Paramonov
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Paramonov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5301@
+1 FAMS @F5302@
+1 BIRT
+2 DATE ABT 1827
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+2 NOTE Возраст в исповедной ведомости 1862 года — 35.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+0 @I5801@ INDI
+1 NAME Трофим Парамонов
+2 GIVN Трофим Парамонов
+2 ROMN Trofim Paramonov
+3 TYPE Cyrillic transliteration
+3 GIVN Trofim Paramonov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5301@
+1 BIRT
+2 DATE ABT 1836
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+2 NOTE Возраст в исповедной ведомости 1862 года — 26.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+0 @I5802@ INDI
+1 NAME Ирина Маркова
+2 GIVN Ирина Маркова
+2 ROMN Irina Markova
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Markova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5302@
+1 BIRT
+2 DATE ABT 1827
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+2 NOTE Возраст в исповедной ведомости 1862 года — 35.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+0 @I5803@ INDI
+1 NAME Тимофей Феодоров
+2 GIVN Тимофей Феодоров
+2 ROMN Timofey Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Feodorov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5302@
+1 BIRT
+2 DATE ABT 1848
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+2 NOTE Возраст в исповедной ведомости 1862 года — 14.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+0 @I5804@ INDI
+1 NAME Дорофей Феодоров
+2 GIVN Дорофей Феодоров
+2 ROMN Dorofey Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Dorofey Feodorov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5302@
+1 BIRT
+2 DATE ABT 1854
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+2 NOTE Возраст в исповедной ведомости 1862 года — 8.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+0 @I5805@ INDI
+1 NAME Анисим Феодоров
+2 GIVN Анисим Феодоров
+2 ROMN Anisim Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Anisim Feodorov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5302@
+1 BIRT
+2 DATE ABT 1857
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+2 NOTE Возраст в исповедной ведомости 1862 года — 5.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+0 @I5806@ INDI
+1 NAME Дарья Феодорова
+2 GIVN Дарья Феодорова
+2 ROMN Darya Feodorova
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Feodorova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5302@
+1 BIRT
+2 DATE ABT 1861
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+2 NOTE Возраст в исповедной ведомости 1862 года — 1.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+0 @I5807@ INDI
+1 NAME Митрофан Феодоров
+2 GIVN Митрофан Феодоров
+2 ROMN Mitrofan Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Mitrofan Feodorov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5302@
+1 BIRT
+2 DATE 8 JUN 1864
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5300@
+3 PAGE Л. 624 об.–625, кадр 628, рождение муж. № 21
+1 CHR
+2 DATE 9 JUN 1864
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5300@
+3 PAGE Л. 624 об.–625, кадр 628, рождение муж. № 21
+1 DEAT
+2 DATE 21 APR 1866
+2 SOUR @S5301@
+3 PAGE Л. 829 об.–830, кадр 832, смерть муж. № 7
+2 NOTE В записи указаны причина «от кашля» и день погребения.
+1 BURI
+2 DATE 23 APR 1866
+0 @I5808@ INDI
+1 NAME Кирилл Феодоров
+2 GIVN Кирилл Феодоров
+2 ROMN Kirill Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Kirill Feodorov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5302@
+1 BIRT
+2 DATE 15 JUN 1872
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Л. 87 об.–88, кадр 91, рождение муж. № 13
+1 CHR
+2 DATE 16 JUN 1872
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Л. 87 об.–88, кадр 91, рождение муж. № 13
+0 @I5809@ INDI
+1 NAME Тимофей Феодоров
+2 GIVN Тимофей Феодоров
+2 ROMN Timofey Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Feodorov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5302@
+1 BIRT
+2 DATE 15 JUN 1872
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Л. 87 об.–88, кадр 91, рождение муж. № 14
+1 CHR
+2 DATE 16 JUN 1872
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Л. 87 об.–88, кадр 91, рождение муж. № 14
+0 @F5301@ FAM
+1 HUSB @I5799@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 22
+1 CHIL @I5800@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+1 CHIL @I5801@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+0 @F5302@ FAM
+1 HUSB @I5800@
+1 WIFE @I5802@
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 22
+1 CHIL @I5803@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+1 CHIL @I5804@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+1 CHIL @I5805@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+1 CHIL @I5806@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 22
+1 CHIL @I5807@
+2 SOUR @S5300@
+3 PAGE Л. 624 об.–625, кадр 628, рождение муж. № 21
+1 CHIL @I5808@
+2 SOUR @S5010@
+3 PAGE Л. 87 об.–88, кадр 91, рождение муж. № 13
+1 CHIL @I5809@
+2 SOUR @S5010@
+3 PAGE Л. 87 об.–88, кадр 91, рождение муж. № 14
+0 @S5301@ SOUR
+1 TITL ГАКО. Метрическая книга Феодоровской церкви Лукьянова за 1866 год
+1 PUBL ГАКО, Ф-33, оп. 4, д. 245
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37391156
 0 TRLR
