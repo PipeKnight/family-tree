@@ -61,6 +61,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александра Петровна Щербакова | Aleksandra Petrovna Shcherbakova | Щербакова Александра Петровна |
 | Александра Филиппова | Aleksandra Filippova |  |
 | Александра Фёдоровна Лупашина | Aleksandra Fyodorovna Lupashina | Лупашина Александра Фёдоровна |
+| Алексей | Aleksey |  |
 | Алексей Антонович Егоров | Aleksey Antonovich | Егоров Алексей Антонович |
 | Алексей Васильевич Горшков | Aleksey Vasilyevich | Горшков Алексей Васильевич |
 | Алексей Евдокимов Волков |  | Волков Алексей Евдокимов |
@@ -84,6 +85,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Андрей Иванов | Andrey Ivanov |  |
 | Андрей Иванович Лупашин | Andrei Ivanovich Lupashin | Лупашин Андрей Иванович |
 | Андрей Иванович Сурков | Andrey Ivanovich | Сурков Андрей Иванович |
+| Андрей Ильин Павлинов | Andrey Ilyin Pavlinov | Павлинов Андрей Ильин |
 | Андрей Ларионов | Andrey Larionov |  |
 | Андрей Покровский |  |  |
 | Андрей Сидоров Сапожников | Andrey Sidorov Sapozhnikov | Сапожников Андрей Сидоров |
@@ -172,6 +174,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Варвара Степанова Барышникова | Varvara Stepanova Baryshnikova | Барышникова Варвара Степанова |
 | Варвара Федотова Масленикова | Varvara Fedotova Maslenikova | Масленикова Варвара Федотова |
 | Василей Павлов Сапожников | Vasiley Pavlov Sapozhnikov | Сапожников Василей Павлов |
+| Василий | Vasiliy |  |
 | Василий Алексеевич Лупашин | Vasily Alexeyevich Lupashin | Лупашин Василий Алексеевич |
 | Василий Васильевич Барышников | Vasiliy Vasilyevich | Барышников Василий Васильевич |
 | Василий Григорьев | Vasiliy Grigoryev |  |
@@ -256,6 +259,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дарья Сидорова | Darya Sidorova |  |
 | Дарья Феодорова | Darya Feodorova |  |
 | Дементий Васильев | Dementiy Vasilyev |  |
+| Димитрий | Dimitriy |  |
 | Димитрий Алексеевич Волков | Dimitriy Alekseyevich Volkov | Волков Димитрий Алексеевич |
 | Димитрий Васильевич Барышников | Dimitriy Vasilyevich | Барышников Димитрий Васильевич |
 | Димитрий Тимофеев Ломанов | Dimitriy Timofeyev Lomanov | Ломанов Димитрий Тимофеев |
@@ -573,6 +577,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Настасья Тимофеева | Nastasya Timofeeva |  |
 | Наталия Евдокимова Горшкова |  | Горшкова Наталия Евдокимова |
 | Наталия Евдокимовна Волкова | Nataliya Evdokimovna | Волкова Наталия Евдокимовна |
+| Наталия Миронова | Nataliya Mironova |  |
 | Наталия Фёдоровна Ломанова | Nataliya Fyodorovna | Ломанова Наталия Фёдоровна |
 | Наталья | Natalya |  |
 | Наталья Александрова |  |  |

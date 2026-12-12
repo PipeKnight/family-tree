@@ -145,7 +145,7 @@ year	month_as_written	series	cause_group	records
 1889	12	church	удушья	1
 1890	1	church	простуды	1
 1890	4	church	оспы	1
-1890	7	church	кашля	1
+1890	7	church	кашля	2
 1890	11	church	по старости лет	1
 1890	11	church	простуды	1
 1890	12	church	простуды	1
@@ -306,6 +306,7 @@ year	month_as_written	series	cause_group	records
 1901	3	church	скарлатины	2
 1901	4	church	воспаления в лёгких	1
 1901	4	church	поноса	1
+1901	5	church	кашля	1
 1901	5	church	по старости лет	1
 1901	5	church	поноса	1
 1901	6	church	поноса	1
@@ -320,6 +321,7 @@ year	month_as_written	series	cause_group	records
 1901	10	church	кашля	1
 1901	12	church	кори	1
 1901	12	church	поноса	1
+1902	1	church	кашля	1
 1902	1	church	поноса	1
 1902	1	church	рвоты	1
 1902	2	church	кашля	1
@@ -328,7 +330,7 @@ year	month_as_written	series	cause_group	records
 1902	5	church	простуды	1
 1902	6	church	по старости лет	1
 1902	6	church	поноса	1
-1902	6	church	рвоты	1
+1902	6	church	рвоты	2
 1902	7	church	поноса	1
 1902	10	church	горячки	1
 1902	10	church	кашля	1
