@@ -66,7 +66,7 @@ def plot_births(rows, year, description, source):
     finish(figure, f"{year}-birth-surnames.png", source)
 
 
-def plot_confession(rows):
+def plot_confession(rows, year, description, source):
     groups = [row["группа"] for row in rows]
     totals = [int(row["мужчины"]) + int(row["женщины"]) for row in rows]
     households = [int(row["дворы"]) for row in rows]
@@ -74,21 +74,16 @@ def plot_confession(rows):
         ncols=2, figsize=(10, 5), gridspec_kw={"width_ratios": [1.35, 1]}
     )
     figure.subplots_adjust(left=0.34, right=0.94, top=0.78, bottom=0.24, wspace=0.38)
-    header(
-        figure,
-        "Лукьяново, 1862",
-        f"В исповедной ведомости {sum(totals)} человека в {sum(households)} дворах",
-    )
+    header(figure, f"Лукьяново, {year}", description)
     people.bar_label(people.barh(groups, totals, color=BLUE), padding=4, color=INK)
     homes.bar_label(homes.barh(groups, households, color=TEAL), padding=4, color=INK)
-    style(people, 145, "Люди")
-    style(homes, 19, "Дворы")
+    style(people, max(totals) * 1.18, "Люди")
+    style(homes, max(households) * 1.25, "Дворы")
     homes.tick_params(axis="y", labelleft=False)
     finish(
         figure,
-        "1862-confession-households.png",
-        "ГАКО, ф. Ф-273, оп. 1, д. 226, л. 983–987, кадры 991–995.\n"
-        "В пределах села. Группы подписаны по заголовкам ведомости.",
+        f"{year}-confession-households.png",
+        source,
     )
 
 
@@ -197,7 +192,20 @@ def main():
         "Вкладка и выцветшие строки ограничивают полноту подсчёта.",
     )
     plot_overview(births)
-    plot_confession(read_tsv("confession-1862.tsv"))
+    plot_confession(
+        read_tsv("confession-1786.tsv"),
+        1786,
+        "122 человека в 13 дворах начального раздела исповедной ведомости",
+        "ГАКО, Ф-79, оп. 4, д. 5, л. 134–135 об., кадры 144–146.\n"
+        "Дворы № 1–13, до первого явно обозначенного соседнего селения.",
+    )
+    plot_confession(
+        read_tsv("confession-1862.tsv"),
+        1862,
+        "В исповедной ведомости 244 человека в 32 дворах",
+        "ГАКО, Ф-273, оп. 1, д. 226, л. 983–987, кадры 991–995.\n"
+        "В пределах села, до заголовка сельца Стрелева.",
+    )
 
 
 if __name__ == "__main__":

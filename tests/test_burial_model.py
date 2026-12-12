@@ -28,7 +28,9 @@ class BurialModelTests(unittest.TestCase):
             "p99": "INT 1981 (чтение надгробия)",
         }
         actual = {ref for ref, person in people.items() if person["burial"]["place"]}
-        historical_deaths = {"p923": "2 MAY 1919", "p925": "11 AUG 1919"}
+        historical_deaths = {
+            "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
+        }
         self.assertEqual(actual, expected | historical_deaths.keys())
         historical_locality = "село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния"
         for ref, death_date in historical_deaths.items():
