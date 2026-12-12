@@ -279,6 +279,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евдокия Фёдорова | Evdokiya Fyodorova |  |
 | Евсевий Гаврилович Кулагин | Evseviy Gavrilovich | Кулагин Евсевий Гаврилович |
 | Евфим |  |  |
+| Евфимий Максимов Ломонов | Evfimiy Maksimov Lomonov | Ломонов Евфимий Максимов |
 | Евфимий Максимов Шибанов | Evfimiy Maksimov Shibanov | Шибанов Евфимий Максимов |
 | Евфимий Сергиев | Evfimiy Sergiev |  |
 | Евфросиния Ефимовна Ломанова | Evfrosiniya Efimovna | Ломанова Евфросиния Ефимовна |
@@ -473,7 +474,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Макарий Иванов Лупашин | Makarii Ivanov Lupashin | Лупашин Макарий Иванов |
 | Максим | Maksim |  |
 | Максим Данилов Лаптев | Maksim Danilov Laptev | Лаптев Максим Данилов |
-| Максим Димитриев | Maksim Dimitriev |  |
+| Максим Димитриев Ломонов | Maksim Dimitriev Lomonov | Ломонов Максим Димитриев |
 | Максим Иванов Меринов | Maksim Ivanov Merinov | Меринов Максим Иванов |
 | Максим Ломанов | Maksim Lomanov |  |
 | Максим Федотов Масленников | Maksim Fedotov Maslennikov | Масленников Максим Федотов |
