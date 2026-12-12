@@ -21208,4 +21208,204 @@
 1 CHIL @I5790@
 2 SOUR @S5010@
 3 PAGE Л. 208 об.–209, кадр 212, муж. № 15
+0 @I5791@ INDI
+1 NAME Яков Васильев
+2 GIVN Яков Васильев
+2 ROMN Yakov Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Vasilyev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5299@
+1 BIRT
+2 DATE ABT 1820
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+2 NOTE Возраст в исповедной ведомости 1862 года — 42.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+0 @I5792@ INDI
+1 NAME Мария Максимова
+2 GIVN Мария Максимова
+2 ROMN Mariya Maksimova
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Maksimova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5299@
+1 BIRT
+2 DATE ABT 1823
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+2 NOTE Возраст в исповедной ведомости 1862 года — 39.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+0 @I5793@ INDI
+1 NAME Стефан Яковлев
+2 GIVN Стефан Яковлев
+2 ROMN Stefan Yakovlev
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan Yakovlev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5299@
+1 BIRT
+2 DATE ABT 1850
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+2 NOTE Возраст в исповедной ведомости 1862 года — 12.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+1 ASSO @I420@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+3 PAGE Л. 16 об.–17, кадр 19, брак № 7
+2 NOTE Имя, возраст и село согласуются. Венчание не называет обоих родителей.
+0 @I5794@ INDI
+1 NAME Антон Яковлев
+2 GIVN Антон Яковлев
+2 ROMN Anton Yakovlev
+3 TYPE Cyrillic transliteration
+3 GIVN Anton Yakovlev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5299@
+1 BIRT
+2 DATE ABT 1852
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+2 NOTE Возраст в исповедной ведомости 1862 года — 10.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+0 @I5795@ INDI
+1 NAME Сергий Яковлев
+2 GIVN Сергий Яковлев
+2 ROMN Sergiy Yakovlev
+3 TYPE Cyrillic transliteration
+3 GIVN Sergiy Yakovlev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5299@
+1 BIRT
+2 DATE ABT 1860
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+2 NOTE Возраст в исповедной ведомости 1862 года — 2.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+0 @I5796@ INDI
+1 NAME Василий Яковлев
+2 GIVN Василий Яковлев
+2 ROMN Vasiliy Yakovlev
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Yakovlev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5299@
+1 BIRT
+2 DATE 14 JAN 1864
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5300@
+3 PAGE Л. 618 об.–619, кадр 622, муж. № 5
+1 CHR
+2 DATE 15 JAN 1864
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5300@
+3 PAGE Л. 618 об.–619, кадр 622, муж. № 5
+1 ASSO @I5456@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5011@
+3 PAGE Л. 40 об.–41, кадр 45, брак № 5
+2 NOTE Имя, отчество, возраст и село согласуются. Фамилия в метрике рождения отсутствует.
+0 @I5797@ INDI
+1 NAME Никанор Васильев
+2 GIVN Никанор Васильев
+2 ROMN Nikanor Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Nikanor Vasilyev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5300@
+1 BIRT
+2 DATE ABT 1825
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+2 NOTE Возраст в исповедной ведомости 1862 года — 37.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+0 @I5798@ INDI
+1 NAME Марина Евсеева
+2 GIVN Марина Евсеева
+2 ROMN Marina Evseeva
+3 TYPE Cyrillic transliteration
+3 GIVN Marina Evseeva
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5300@
+1 BIRT
+2 DATE ABT 1825
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+2 NOTE Возраст в исповедной ведомости 1862 года — 37.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+0 @F5299@ FAM
+1 HUSB @I5791@
+1 WIFE @I5792@
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE Л. 985 об., кадр 994, двор № 20
+1 CHIL @I5793@
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+1 CHIL @I5794@
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+1 CHIL @I5795@
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 20
+1 CHIL @I5796@
+2 SOUR @S5300@
+3 PAGE Л. 618 об.–619, кадр 622, муж. № 5
+0 @F5300@ FAM
+1 HUSB @I5797@
+1 WIFE @I5798@
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE Л. 985 об., кадр 994, двор № 20
+0 @S5300@ SOUR
+1 TITL ГАКО. Метрическая книга Феодоровской церкви Лукьянова за 1864 год
+1 PUBL ГАКО, Ф-33, оп. 4, д. 229
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37386646
 0 TRLR

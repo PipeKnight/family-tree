@@ -123,6 +123,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Антон |  |  |
 | Антон Евдокимов Егоров | Anton Evdokimov Egorov | Егоров Антон Евдокимов |
 | Антон Иванович Лупашин | Anton Ivanovich Lupashin | Лупашин Антон Иванович |
+| Антон Яковлев | Anton Yakovlev |  |
 | Антонина Ефимовна Ломанова | Antonina Efimovna | Ломанова Антонина Ефимовна |
 | Антонина Ивановна Суркова | Antonina Ivanovna | Суркова Антонина Ивановна |
 | Аполлон Тимофеев | Apollon Timofeev |  |
@@ -185,6 +186,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Степанович Барышников | Vasiliy Stepanovich Baryshnikov | Барышников Василий Степанович |
 | Василий Феодоров Барышников | Vasiliy Feodorov Baryshnikov | Барышников Василий Феодоров |
 | Василий Фролов | Vasiliy Frolov |  |
+| Василий Яковлев | Vasiliy Yakovlev |  |
 | Василий Яковлев Горшков | Vasiliy Yakovlev Gorshkov | Горшков Василий Яковлев |
 | Василиса Федорова | Vasilisa Fedorova |  |
 | Васса Матвеева Масленикова | Vassa Matveeva Maslenikova | Масленикова Васса Матвеева |
@@ -472,6 +474,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Максим Фёдорович Масленников | Maksim Fyodorovich Maslennikov | Масленников Максим Фёдорович |
 | Мариамна Сидорова Сапожникова | Mariamna Sidorova Sapozhnikova | Сапожникова Мариамна Сидорова |
 | Марина Аверьяновна Ломанова | Marina Averyanovna Lomanova | Ломанова Марина Аверьяновна |
+| Марина Евсеева | Marina Evseeva |  |
 | Марина Ефимовна Ломанова | Marina Efimovna | Ломанова Марина Ефимовна |
 | Марина Матвеева Масленикова | Marina Matveeva Maslenikova | Масленикова Марина Матвеева |
 | Марина Никонова | Marina Nikonova |  |
@@ -490,6 +493,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Ивановна Кулагина | Mariya Ivanovna | Кулагина Мария Ивановна |
 | Мария Козьминична Волкова | Mariya Kozminichna Volkova | Волкова Мария Козьминична |
 | Мария Лаврентьевна Горбанова | Mariya Lavrentyevna Gorbanova | Горбанова Мария Лаврентьевна |
+| Мария Максимова | Mariya Maksimova |  |
 | Мария Никитична | Mariya Nikitichna |  |
 | Мария Павловна Масленникова | Mariya Pavlovna Maslennikova | Масленникова Мария Павловна |
 | Мария Степанова Барышникова | Maria Stepanova Baryshnikova | Барышникова Мария Степанова |
@@ -559,6 +563,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Неизвестно Покровская |  |  |
 | Неонила Ефимова Масленикова | Neonila Efimova Maslenikova | Масленикова Неонила Ефимова |
 | Нефед Фролов | Nefed Frolov |  |
+| Никанор Васильев | Nikanor Vasilyev |  |
 | Никанор Семёнов | Nikanor Semyonov |  |
 | Никанор Фёдоров | Nikanor Fyodorov |  |
 | Никита Иванов Храбсков | Nikita Ivanov Khrabskov | Храбсков Никита Иванов |
@@ -679,6 +684,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергий Иванович Сурков | Sergiy Ivanovich | Сурков Сергий Иванович |
 | Сергий Иларионов | Sergiy Ilarionov |  |
 | Сергий Константинович Ломанов | Sergiy Konstantinovich Lomanov | Ломанов Сергий Константинович |
+| Сергий Яковлев | Sergiy Yakovlev |  |
 | Сидор Михайлов Щекалев | Sidor Mikhaylov Shchekalev | Щекалев Сидор Михайлов |
 | Сидор Павлов Сапожников | Sidor Pavlov Sapozhnikov | Сапожников Сидор Павлов |
 | Симеон Антонов | Simeon Antonov |  |
@@ -698,6 +704,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Степанида Иванова Масленикова | Stepanida Ivanova Maslenikova | Масленикова Степанида Иванова |
 | Стефан Максимов | Stefan Maksimov |  |
 | Стефан Степанович Барышников | Stefan Stepanovich | Барышников Стефан Степанович |
+| Стефан Яковлев | Stefan Yakovlev |  |
 | Стефанида Андреева | Stefanida Andreeva |  |
 | Стефанида Ермилова | Stefanida Ermilova |  |
 | Таисия Отставнова | Taisiya Otstavnova |  |
@@ -762,6 +769,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Юрий Покровский |  |  |
 | Юрий Филиппович Отставнов | Yuri Filippovich Otstavnov | Отставнов Юрий Филиппович |
 | Яков | Yakov |  |
+| Яков Васильев | Yakov Vasilyev |  |
 | Яков Григорьев | Yakov Grigoryev |  |
 | Яков Егоров | Yakov Egorov |  |
 | Яков Елисеев | Yakov Eliseev |  |
