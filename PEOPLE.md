@@ -207,6 +207,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василиса Федорова | Vasilisa Fedorova |  |
 | Васса | Vassa |  |
 | Васса Матвеева Масленикова | Vassa Matveeva Maslenikova | Масленикова Васса Матвеева |
+| Васса Феодорова | Vassa Feodorova |  |
 | Вениамин Александрович Сидоров |  | Сидоров Вениамин Александрович |
 | Вера Валентиновна Масленникова | Vera Valentinovna Maslennikova | Масленникова Вера Валентиновна |
 | Вера Васильева | Vera Vasilyeva |  |
@@ -374,6 +375,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Давыдов Фокин | Ivan Davydov Fokin | Фокин Иван Давыдов |
 | Иван Дмитриев | Ivan Dmitriev |  |
 | Иван Ермилов | Ivan Ermilov |  |
+| Иван Ермилов Сурков | Ivan Ermilov Surkov | Сурков Иван Ермилов |
 | Иван Ефимов Меринов | Ivan Efimov Merinov | Меринов Иван Ефимов |
 | Иван Ефимович Меринов | Ivan Efimovich Merinov | Меринов Иван Ефимович |
 | Иван Иванов | Ivan Ivanov |  |
@@ -802,6 +804,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фекла Степановна Горшкова | Fekla Stepanovna | Горшкова Фекла Степановна |
 | Феодор | Feodor |  |
 | Феодор Парамонов | Feodor Paramonov |  |
+| Феодосия | Feodosiya |  |
 | Ферапонт Ефимов | Ferapont Efimov |  |
 | Филип Фёдоров Меринов | Filip Fyodorov Merinov | Меринов Филип Фёдоров |
 | Филипп | Filipp |  |

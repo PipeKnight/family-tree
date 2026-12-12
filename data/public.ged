@@ -15730,6 +15730,11 @@
 1 _STATUS CONFIRMED
 1 SOUR @S5012@
 2 PAGE Л. 299 об.–300, кадр 344, муж. № 24
+1 CHIL @I5876@
+2 SOUR @S5012@
+3 PAGE Кадр 220, 1897, жен. № 21
+2 SOUR @S5250@
+3 PAGE Л. 188 об.–189, кадр 197, 1897, жен. № 21
 0 @S5250@ SOUR
 1 TITL Лукьяново, консисторский экземпляр за 1897 год
 1 NOTE ГАКО, Ф-33, оп. 4, д. 415.
@@ -23735,4 +23740,176 @@
 2 NOTE Возраст по акту «1/2 года». Родители не названы.
 1 BURI
 2 PLAC Лукьяновское кладбище, Калужская губерния
+0 @I5876@ INDI
+1 NAME Феодосия
+2 GIVN Феодосия
+2 SOUR @S5012@
+3 PAGE Кадр 220, 1897, жен. № 21
+2 SOUR @S5250@
+3 PAGE Л. 188 об.–189, кадр 197, 1897, жен. № 21
+2 ROMN Feodosiya
+3 TYPE Cyrillic transliteration
+3 GIVN Feodosiya
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5267@
+1 BIRT
+2 DATE 8 JUN 1897
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 220, 1897, жен. № 21
+2 SOUR @S5250@
+3 PAGE Л. 188 об.–189, кадр 197, 1897, жен. № 21
+1 CHR
+2 DATE 9 JUN 1897
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 220, 1897, жен. № 21
+2 SOUR @S5250@
+3 PAGE Л. 188 об.–189, кадр 197, 1897, жен. № 21
+1 DEAT
+2 DATE 11 JUN 1897
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 235, 1897, жен. № 30
+2 SOUR @S5250@
+3 PAGE Кадр 216, 1897, жен. № 30
+2 NOTE Возраст 3 дня. Причина «по слаборожденности».
+1 BURI
+2 DATE 12 JUN 1897
+0 @I5877@ INDI
+1 NAME Иван Ермилов /Сурков/
+2 GIVN Иван Ермилов
+2 SURN Сурков
+2 ROMN Ivan Ermilov /Surkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ermilov
+3 SURN Surkov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5319@
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5011@
+1 SOUR @S5012@
+1 SOUR @S5250@
+0 @I5878@ INDI
+1 NAME Васса Феодорова
+2 GIVN Васса Феодорова
+2 ROMN Vassa Feodorova
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa Feodorova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5319@
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5011@
+1 SOUR @S5012@
+1 SOUR @S5250@
+0 @I5879@ INDI
+1 NAME Георгий
+2 GIVN Георгий
+2 SOUR @S5011@
+3 PAGE Кадр 35, 1883, муж. № 5
+2 ROMN Georgiy
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5319@
+1 BIRT
+2 DATE 14 APR 1883
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE Кадр 35, 1883, муж. № 5
+1 CHR
+2 DATE 16 APR 1883
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE Кадр 35, 1883, муж. № 5
+0 @I5880@ INDI
+1 NAME Георгий
+2 GIVN Георгий
+2 SOUR @S5012@
+3 PAGE Л. 180 об.–181, кадр 218, 1897, муж. № 10
+2 SOUR @S5250@
+3 PAGE Кадр 195, 1897, муж. № 10
+2 ROMN Georgiy
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5319@
+1 BIRT
+2 DATE 17 APR 1897
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 180 об.–181, кадр 218, 1897, муж. № 10
+2 SOUR @S5250@
+3 PAGE Кадр 195, 1897, муж. № 10
+1 CHR
+2 DATE 18 APR 1897
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 180 об.–181, кадр 218, 1897, муж. № 10
+2 SOUR @S5250@
+3 PAGE Кадр 195, 1897, муж. № 10
+1 DEAT
+2 DATE 31 DEC 1897
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Л. 213 об.–214, кадр 251, 1897, муж. № 56
+2 SOUR @S5250@
+3 PAGE Кадр 230, 1897, муж. № 56
+2 NOTE Возраст в акте 9 месяцев, по датам 8 месяцев 14 дней. Причина «от простуды».
+1 BURI
+2 DATE 1 JAN 1898
+0 @I5881@ INDI
+1 NAME Ксения
+2 GIVN Ксения
+2 SOUR @S5012@
+3 PAGE Кадр 337, 1900, жен. № 3
+2 ROMN Kseniya
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5319@
+1 BIRT
+2 DATE 28 JAN 1900
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 337, 1900, жен. № 3
+1 CHR
+2 DATE 29 JAN 1900
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5012@
+3 PAGE Кадр 337, 1900, жен. № 3
+0 @F5319@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5877@
+1 WIFE @I5878@
+1 CHIL @I5879@
+2 SOUR @S5011@
+3 PAGE Кадр 35, 1883, муж. № 5
+1 CHIL @I5880@
+2 SOUR @S5012@
+3 PAGE Л. 180 об.–181, кадр 218, 1897, муж. № 10
+2 SOUR @S5250@
+3 PAGE Кадр 195, 1897, муж. № 10
+1 CHIL @I5881@
+2 SOUR @S5012@
+3 PAGE Кадр 337, 1900, жен. № 3
+1 MARR
+2 DATE 7 FEB 1882
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE Кадр 17, 1882, № 4
+2 NOTE Жених из Лукьянова, 18 лет, невеста из деревни Сергеевой, 19 лет. Оба первым браком.
+1 NOTE В венчании и рождениях обоих Георгиев даны Иван Ермилов и Васса Феодорова. В рождении Ксении Иван Ермилов назван Сурковым.
 0 TRLR
