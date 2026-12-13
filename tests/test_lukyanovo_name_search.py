@@ -18,7 +18,7 @@ with patch.dict(sys.modules, {"name_search": names}):
 
 class LukyanovoNameSearchTests(unittest.TestCase):
     def test_maria_search_forms_keep_name_and_evidence(self):
-        maria = names.child_name("Мария", "Григорий Степанов Горшков", "F")
+        maria = names.child_name("Мария", "Григорий Степанов Горшков", "F", "Имя восприемницы сверено по дублету.")
         self.assertEqual(maria.as_written, "Мария")
         self.assertEqual(maria.search_name, "Мария Григорьева Горшкова")
         self.assertEqual(maria.modern_search_name, "Мария Григорьевна Горшкова")
