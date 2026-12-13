@@ -66,7 +66,7 @@ class RendererTests(unittest.TestCase):
 
         people = snapshot(raw)["people"]
         expected = {"p7": "Степан Барышников стал отчимом", "p182": "Степан Барышников стал отчимом",
-                    "p181": "отчимом", "p331": "Дата их венчания пока не найдена",
+                    "p181": "отчимом", "p331": "обвенчались 22 января 1897 года",
                     "p339": "падчерицами", "p343": "уже после смерти Евдокии"}
         self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected))
         for key, wording in expected.items():

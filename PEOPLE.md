@@ -281,6 +281,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дарья Семёнова | Darya Semyonova |  |
 | Дарья Сергеева | Darya Sergeeva |  |
 | Дарья Сидорова | Darya Sidorova |  |
+| Дарья Тимофеевна | Darya Timofeyevna |  |
 | Дарья Феодорова | Darya Feodorova |  |
 | Дементий Васильев | Dementiy Vasilyev |  |
 | Димитрий | Dimitriy |  |
