@@ -855,6 +855,20 @@
 
 [Ссылки на карточки, контрольные записи и ограничения по каждой базе](research/bitki-tagil-open-sources.ru.md#охват-и-ограничения). [Военные документы Первой мировой по Уралу](research/bitki-tagil-open-sources.ru.md#глинских) · [Что проверялось по сибирским однофамильцам](research/bitki-tagil-open-sources.ru.md#битки-и-первая-мировая).
 
+### Неустроевы в книгах Битковского сельсовета
+
+[Сопоставление пяти разворотов и карточек](research/bitki-tagil-open-sources.ru.md#четыре-двора-неустроевых-по-книгам-битковского-сельсовета). Архив Сузунского района, ф. 40, оп. 3. Ссылки открывают карточки с изображением в разделе «Исторический документ». Состав двора, родство с главой и годы сверены по сканам. Сведения из графы родственников и точные даты жизни бойцов взяты из именных карточек. Принадлежность Евдокии Минеевны к этим семьям не доказана.
+
+- [Д. 36, л. 91](https://suzun-spr.ru/residents/neustroev_ivan-2587/) и [д. 45, л. 202](https://suzun-spr.ru/residents/neustroev_mikhail-2589/). Иван, Меланья и шестеро детей главы. В карточке сына Михаила Меланья названа его матерью. [Д. 38, л. 23](https://suzun-spr.ru/residents/neustroev_IV_IV-4378/) — второй Иван, жена Анастасия и другой сын Михаил. Оба двора в Битках.
+- [Д. 42, л. 79](https://suzun-spr.ru/residents/neustroev_nikolay-2590/). Тихон, его жена Анна и дети главы в Караканском. Карточка Николая называет отца. [Д. 44, л. 188](https://suzun-spr.ru/residents/neustroev_F_IVAN-4385/) — семья Фёдора Ивановича в Горбунихе. Разночтение 1908/1910, к отцу Людмилы не относится.
+- Смежные сельсоветы, проверка однофамильцев. [Сузун, ф. 60](https://suzun-spr.ru/residents/neustroev_INN_DM-4380/), [Шарчино, ф. 67, д. 14](https://suzun-spr.ru/residents/neustroev-4384/) и [д. 2](https://suzun-spr.ru/residents/neustroev_VAS_DM-4387/), [Шигаево, ф. 66](https://suzun-spr.ru/residents/neustroev_dmitry-2401/). [Иван](https://suzun-spr.ru/residents/neustroev_IV_NIK-4379/) и [Михаил](https://suzun-spr.ru/residents/neustroev_mixa_niko-7989/) Никандровичи — один разворот Первомайского, ф. 67, оп. 3, д. 12, л. 22 об.–23.
+
+### Сузунский мемориал и районная печать
+
+- Указатель Первой мировой. [Василий](https://suzun-spr.ru/residents/neustroev_vas_step-8498/), [Дмитрий](https://suzun-spr.ru/residents/neustroev_dmi_step-8496/), [Логин](https://suzun-spr.ru/residents/neustroev_log_fe-8495/), [Михаил](https://suzun-spr.ru/residents/neustroev_mixa_ustin-8494/) — Битковская волость. [Мефодий](https://suzun-spr.ru/residents/neustroev_m_step-8308/) — Шарчино. У [Григория](https://suzun-spr.ru/residents/neustroev_gri-8497/) волость расходится со [сведениями РГВИА, 16196/1/39](https://gwar.mil.ru/heroes/chelovek_donesenie10225601/). У [Василия Логиновича](https://suzun-spr.ru/residents/neustroev_VAS_LOG-4372/) отец не установлен.
+- [«Посёлок трудовой доблести»](https://suzungazeta.ru/suzuncy-vsjo-dlja-fronta-vsjo-dlja-pobedy/) пересказывает наградной протокол с именем Лукерьи Евгеньевны Немыкиной. [Рассказ о Петре Александровиче](https://suzungazeta.ru/pamjat-o-nashih-gerojah/) и [карточка Петра](https://suzun-spr.ru/residents/neustroev_p_alex-5223/) относятся к Сузуну. [Поиск в районной газете](research/bitki-tagil-open-sources.ru.md#сузунский-мемориал-и-районная-газета) не устанавливает связи с Евдокией.
+- [Каталог областной библиотеки](https://elibrary.ngonb.ru/catalog/periodica_nso/7118/), [№ 128](https://suzungazeta.ru/24-dekabrja-1942-g-rajonnaja-gazeta-bolshevistskaja-pravda/) и [№ 129](https://suzungazeta.ru/26-dekabrja-1942-g-rajonnaja-gazeta-bolshevistskaja-pravda/) «Большевистской правды» за 1942 г. Проверены описания, вложения не открылись.
+
 ### Гражданская война. Авдеевка
 
 - [Список потерь РККА, 1926, с. 371](https://istmat.org/files/uploads/32420/spisok_poter_rkka.pdf#page=370). Фёдор Фёдорович Немыкин из Авдеевки Корочанского уезда погиб 11–16 января 1919 г. Исключён как отец Людмилы. Родство с Никитой не установлено. На [с. 373](https://istmat.org/files/uploads/32420/spisok_poter_rkka.pdf#page=372) проверены Неустроевы, прямой привязки к Биткам нет.

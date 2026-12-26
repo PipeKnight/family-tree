@@ -21,9 +21,11 @@ HISTORICAL_ESTIMATED_BIRTH = 1918
 # Intentionally conservative: a recent death, even when genuine, is not
 # needed for this historical-only public prototype.
 HISTORICAL_DEATH = 1975
-# Reviewed dates transcribed from headstones for named historical profiles.
+# Reviewed dates transcribed from headstones and the Suzun memorial for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
-VETTED_HEADSTONE_DATES = {
+VETTED_HISTORICAL_DATES = {
+    "@I5928@": ("1 FEB 1925", "25 AUG 2012"),
+    "@I5938@": ("14 DEC 1922", "26 JAN 1995"),
     "@I29@": ("20 JUL 1915", "27 NOV 1987"),
     "@I30@": ("6 JUL 1913", "4 MAY 1982"),
     "@I31@": ("17 NOV 1898", "11 AUG 1980"),
@@ -165,6 +167,17 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Bitki rural council registers: year only, individually reviewed.
+    "@I5929@": {"DATE": "1927"},
+    "@I5930@": {"DATE": "1929"},
+    "@I5931@": {"DATE": "1938"},
+    "@I5932@": {"DATE": "1941"},
+    "@I5940@": {"DATE": "1925"},
+    "@I5941@": {"DATE": "1928"},
+    "@I5944@": {"DATE": "1936"},
+    "@I5947@": {"DATE": "1932"},
+    "@I5948@": {"DATE": "1935"},
+    "@I5949@": {"DATE": "1941"},
     "@H09@": {"DATE": "19 APR 1939", "PLAC": "город Ленинград республиканского подчинения, РСФСР, СССР"},
     "@I93@": {"DATE": "23 SEP 1953", "PLAC": "рабочий посёлок Никольская Пестравка, Николо-Пестравский район, Пензенская область, РСФСР, СССР"},
 }
@@ -671,7 +684,7 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
             # A supplied nonhistorical death date is not waived by an old birth.
             if died["date"]:
                 eligible = historical_date(died["date"], HISTORICAL_DEATH) or (
-                    VETTED_HEADSTONE_DATES.get(ref) == (born["date"], died["date"])
+                    VETTED_HISTORICAL_DATES.get(ref) == (born["date"], died["date"])
                 )
             else:
                 birth_date = born["date"]

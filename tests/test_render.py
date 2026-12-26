@@ -494,6 +494,22 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
 
+    def test_suzun_public_dates_are_record_specific(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        new = ("0 @I5932@ INDI\n1 NAME Зоя /Примерова/\n1 _PUBLIC_MODE GRANDPARENT"
+               "\n1 BIRT\n2 DATE 1941")
+        fixture = self.example.replace(old, new)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["birth"]["date"], "1941")
+        for changed in ("1942", "1 FEB 1941", "1941\n2 PLAC Битки", "1941\n1 DEAT Y"):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(fixture.replace("1941", changed))
+        pair = ("0 @I5928@ INDI\n1 NAME Пример /Примеров/\n1 BIRT\n2 DATE 1 FEB 1925"
+                "\n1 DEAT\n2 DATE 25 AUG 2012")
+        fixture = self.example.replace(old, pair)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "25 AUG 2012")
+        with self.assertRaises(ValueError):
+            self.build(fixture.replace("25 AUG 2012", "25 AUG 2011"))
+
     def test_public_bookmarks_preserve_existing_ids_and_validate_redirects(self):
         records = renderer.parse(self.owner_fixture())
         ids = {person.xref: "p0" if person.xref == renderer.OWNER_XREF else f"p{i + 60}"

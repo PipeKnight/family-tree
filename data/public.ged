@@ -25707,4 +25707,630 @@
 1 _STATUS CONFIRMED
 1 SOUR @S5319@
 1 NOTE Василий прямо назван братом Андрея. Родители и степень полнородности неизвестны.
+0 @S5321@ SOUR
+1 TITL Битковский сельсовет. Неустроевы, с. Битки. Иван Иванович и Меланья Егоровна, 1940–1942
+1 PUBL Муниципальный архив Сузунского района, ф. 40, оп. 3, д. 36, л. 91 по подписи. Похозяйственная книга, цифровой образ и именная карточка Сузунского мемориала.
+1 NOTE https://suzun-spr.ru/residents/neustroev_ivan-2587/
+0 @S5322@ SOUR
+1 TITL Битковский сельсовет. Неустроевы, с. Битки. Михаил Иванович и его семья, 1943–1945
+1 PUBL Муниципальный архив Сузунского района, ф. 40, оп. 3, д. 45, л. 202 по подписи. Похозяйственная книга, цифровой образ и именная карточка Сузунского мемориала.
+1 NOTE https://suzun-spr.ru/residents/neustroev_mikhail-2589/
+0 @S5323@ SOUR
+1 TITL Битковский сельсовет. Неустроевы, с. Битки. Иван Иванович и Анастасия, 1940–1942
+1 PUBL Муниципальный архив Сузунского района, ф. 40, оп. 3, д. 38, л. 23 по подписи. Похозяйственная книга, цифровой образ и именная карточка Сузунского мемориала.
+1 NOTE https://suzun-spr.ru/residents/neustroev_IV_IV-4378/
+0 @S5324@ SOUR
+1 TITL Битковский сельсовет. Неустроевы, пос. Караканский. Тихон Савостьянович и его семья, 1940–1942
+1 PUBL Муниципальный архив Сузунского района, ф. 40, оп. 3, д. 42, л. 79 по подписи. Похозяйственная книга, цифровой образ и именная карточка Сузунского мемориала.
+1 NOTE https://suzun-spr.ru/residents/neustroev_nikolay-2590/
+0 @S5325@ SOUR
+1 TITL Битковский сельсовет. Неустроевы, пос. Горбуниха. Фёдор Иванович и его семья, 1943–1945
+1 PUBL Муниципальный архив Сузунского района, ф. 40, оп. 3, д. 44, л. 188 по подписи. Похозяйственная книга, цифровой образ и именная карточка Сузунского мемориала.
+1 NOTE https://suzun-spr.ru/residents/neustroev_F_IVAN-4385/
+0 @I5925@ INDI
+1 NAME Иван Иванович /Неустроев/
+2 GIVN Иван Иванович
+2 SURN Неустроев
+2 ROMN Ivan Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5321@
+2 PAGE Д. 36, л. 91, строка 1
+1 SOUR @S5322@
+2 PAGE Д. 45, л. 202, строка 1
+1 FAMS @F5747@
+1 FAMS @F5748@
+1 BIRT
+2 DATE 1902
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 1
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 1
+1 NOTE В обеих книгах 1902. В карточке № 2587 — 1906 (1902). В селе был второй двор с одноимённым главой.
+0 @I5926@ INDI
+1 NAME Меланья Егоровна /Неустроева/
+2 GIVN Меланья Егоровна
+2 SURN Неустроева
+2 ROMN Melanya Egorovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Melanya Egorovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5321@
+2 PAGE Д. 36, л. 91, строка 2
+1 SOUR @S5322@
+2 PAGE Д. 45, л. 202, строка 2
+1 FAMS @F5747@
+1 BIRT
+2 DATE 1903
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 2
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 2
+1 NOTE Карточка № 2587 называет её женой Ивана, № 2589 — матерью Михаила. Девичья фамилия неизвестна.
+0 @I5927@ INDI
+1 NAME Екатерина Ивановна /Неустроева/
+2 GIVN Екатерина Ивановна
+2 SURN Неустроева
+2 ROMN Ekaterina Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Ivanovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5321@
+2 PAGE Д. 36, л. 91, строка 4
+1 SOUR @S5322@
+2 PAGE Д. 45, л. 202, строка 3
+1 FAMC @F5748@
+1 BIRT
+2 DATE 1921
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 4
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 3
+0 @I5928@ INDI
+1 NAME Михаил Иванович /Неустроев/
+2 GIVN Михаил Иванович
+2 SURN Неустроев
+2 ROMN Mikhail Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5321@
+2 PAGE Д. 36, л. 91, строка 5
+1 SOUR @S5322@
+2 PAGE Д. 45, л. 202, строка 4
+1 FAMC @F5747@
+1 BIRT
+2 DATE 1 FEB 1925
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 5
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 4
+1 DEAT
+2 DATE 25 AUG 2012
+2 SOUR @S5322@
+3 PAGE Именная карточка, дата выбытия
+1 NOTE В обоих списках 1925. Точные даты жизни по карточке № 2589. В д. 45 отмечено выбытие в РККА 14 марта 1943 г.
+0 @I5929@ INDI
+1 NAME Николай Иванович /Неустроев/
+2 GIVN Николай Иванович
+2 SURN Неустроев
+2 ROMN Nikolay Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5321@
+1 SOUR @S5322@
+1 FAMC @F5748@
+1 BIRT
+2 DATE 1927
+0 @I5930@ INDI
+1 NAME Антонида Ивановна /Неустроева/
+2 GIVN Антонида Ивановна
+2 SURN Неустроева
+2 ROMN Antonida Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Antonida Ivanovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5321@
+1 SOUR @S5322@
+1 FAMC @F5748@
+1 BIRT
+2 DATE 1929
+0 @I5931@ INDI
+1 NAME Александр Иванович /Неустроев/
+2 GIVN Александр Иванович
+2 SURN Неустроев
+2 ROMN Aleksandr Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ivanovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5321@
+1 SOUR @S5322@
+1 FAMC @F5748@
+1 BIRT
+2 DATE 1938
+0 @I5932@ INDI
+1 NAME Галина Ивановна /Неустроева/
+2 GIVN Галина Ивановна
+2 SURN Неустроева
+2 ROMN Galina Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina Ivanovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5321@
+1 SOUR @S5322@
+1 FAMC @F5748@
+1 BIRT
+2 DATE 1941
+0 @I5933@ INDI
+1 NAME Иван Иванович /Неустроев/
+2 GIVN Иван Иванович
+2 SURN Неустроев
+2 ROMN Ivan Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5323@
+2 PAGE Д. 38, л. 23, строка 1
+1 FAMS @F5749@
+1 FAMS @F5750@
+1 BIRT
+2 DATE 1904
+2 SOUR @S5323@
+3 PAGE Д. 38, л. 23, строка 1
+1 DEAT
+2 DATE 10 MAY 1942
+2 SOUR @S5323@
+3 PAGE Именная карточка, дата выбытия
+1 NOTE В книге 1904. В карточке № 4378 — 1896 (1904). Дата гибели по карточке.
+0 @I5934@ INDI
+1 NAME Анастасия /Неустроева/
+2 GIVN Анастасия
+2 SURN Неустроева
+2 ROMN Anastasiya /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5323@
+2 PAGE Д. 38, л. 23, строка 2
+1 FAMS @F5749@
+1 BIRT
+2 DATE 1897
+2 SOUR @S5323@
+3 PAGE Д. 38, л. 23, строка 2
+1 NOTE Отчество «Ос…» читается неполно.
+0 @I5935@ INDI
+1 NAME Михаил Иванович /Неустроев/
+2 GIVN Михаил Иванович
+2 SURN Неустроев
+2 ROMN Mikhail Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5323@
+1 FAMC @F5750@
+0 @I5936@ INDI
+1 NAME Тихон Савостьянович /Неустроев/
+2 GIVN Тихон Савостьянович
+2 SURN Неустроев
+2 ROMN Tikhon Savostyanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Tikhon Savostyanovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5324@
+2 PAGE Д. 42, л. 79, строка 1
+1 FAMS @F5751@
+1 FAMS @F5752@
+1 BIRT
+2 DATE 1886
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 1
+1 NOTE Отчество по карточке Николая № 2590. В заголовке листа сходное написание.
+0 @I5937@ INDI
+1 NAME Анна /Неустроева/
+2 GIVN Анна
+2 SURN Неустроева
+2 ROMN Anna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5324@
+1 FAMS @F5751@
+0 @I5938@ INDI
+1 NAME Николай Тихонович /Неустроев/
+2 GIVN Николай Тихонович
+2 SURN Неустроев
+2 ROMN Nikolay Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Tikhonovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5324@
+2 PAGE Д. 42, л. 79, строка 5
+1 FAMC @F5752@
+1 BIRT
+2 DATE 14 DEC 1922
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 5
+1 DEAT
+2 DATE 26 JAN 1995
+2 SOUR @S5324@
+3 PAGE Именная карточка, дата выбытия
+1 NOTE Даты по карточке № 2590. В карточке назван отец Тихон Савостьянович. Строка в книге зачёркнута.
+0 @I5939@ INDI
+1 NAME Ефрем Тихонович /Неустроев/
+2 GIVN Ефрем Тихонович
+2 SURN Неустроев
+2 ROMN Efrem Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Efrem Tikhonovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5324@
+2 PAGE Д. 42, л. 79, строка 4
+1 FAMC @F5752@
+1 BIRT
+2 DATE 1917
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 4
+0 @I5940@ INDI
+1 NAME Сергей Тихонович /Неустроев/
+2 GIVN Сергей Тихонович
+2 SURN Неустроев
+2 ROMN Sergey Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Tikhonovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5324@
+1 FAMC @F5752@
+1 BIRT
+2 DATE 1925
+0 @I5941@ INDI
+1 NAME Пётр Тихонович /Неустроев/
+2 GIVN Пётр Тихонович
+2 SURN Неустроев
+2 ROMN Pyotr Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Tikhonovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5324@
+1 FAMC @F5752@
+1 BIRT
+2 DATE 1928
+0 @I5942@ INDI
+1 NAME Андр Тихонович /Неустроев/
+2 GIVN Андр Тихонович
+2 SURN Неустроев
+2 ROMN Andr Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Andr Tikhonovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5324@
+2 PAGE Д. 42, л. 79, строка 3
+1 FAMC @F5752@
+1 BIRT
+2 DATE 1913
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 3
+1 NOTE Строка зачёркнута. Имя в книге сокращено, чтение неуверенное.
+0 @I5943@ INDI
+1 NAME Лида Тихоновна /Неустроева/
+2 GIVN Лида Тихоновна
+2 SURN Неустроева
+2 ROMN Lida Tikhonovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Lida Tikhonovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5324@
+1 FAMC @F5752@
+0 @I5944@ INDI
+1 NAME Теодора Тихоновна /Неустроева/
+2 GIVN Теодора Тихоновна
+2 SURN Неустроева
+2 ROMN Teodora Tikhonovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Teodora Tikhonovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5324@
+1 FAMC @F5752@
+1 BIRT
+2 DATE 1936
+0 @I5945@ INDI
+1 NAME Фёдор Иванович /Неустроев/
+2 GIVN Фёдор Иванович
+2 SURN Неустроев
+2 ROMN Fyodor Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Ivanovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5325@
+2 PAGE Д. 44, л. 188, строка 1
+1 FAMS @F5753@
+1 FAMS @F5754@
+1 BIRT
+2 DATE 1910
+2 SOUR @S5325@
+3 PAGE Д. 44, л. 188, строка 1
+1 NOTE В книге 1910, в карточке 1908. В карточке пропал без вести в январе 1942 г. Присутствие имени в списке семьи 1943–1945 гг. не устанавливает возвращение.
+0 @I5946@ INDI
+1 NAME Наталия /Неустроева/
+2 GIVN Наталия
+2 SURN Неустроева
+2 ROMN Nataliya /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5325@
+2 PAGE Д. 44, л. 188, строка 2
+1 FAMS @F5753@
+1 BIRT
+2 DATE 1907
+2 SOUR @S5325@
+3 PAGE Д. 44, л. 188, строка 2
+1 NOTE Имя читается предположительно. Отчество сокращено, полное написание не установлено.
+0 @I5947@ INDI
+1 NAME Валент Фёдоровна /Неустроева/
+2 GIVN Валент Фёдоровна
+2 SURN Неустроева
+2 ROMN Valent Fyodorovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Valent Fyodorovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5325@
+1 FAMC @F5754@
+1 BIRT
+2 DATE 1932
+0 @I5948@ INDI
+1 NAME Мария Фёдоровна /Неустроева/
+2 GIVN Мария Фёдоровна
+2 SURN Неустроева
+2 ROMN Mariya Fyodorovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Fyodorovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5325@
+1 FAMC @F5754@
+1 BIRT
+2 DATE 1935
+0 @I5949@ INDI
+1 NAME Михаил Фёдорович /Неустроев/
+2 GIVN Михаил Фёдорович
+2 SURN Неустроев
+2 ROMN Mikhail Fyodorovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Fyodorovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5325@
+1 FAMC @F5754@
+1 BIRT
+2 DATE 1941
+0 @F5747@ FAM
+1 HUSB @I5925@
+1 WIFE @I5926@
+1 MARR Y
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 2
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 2
+1 CHIL @I5928@
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 5
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 4
+2 SOUR @S5322@
+3 PAGE Карточка № 2589, Меланья Егоровна прямо названа матерью Михаила
+1 _STATUS CONFIRMED
+1 SOUR @S5321@
+2 PAGE Д. 36, л. 91, строка 2
+1 SOUR @S5322@
+2 PAGE Д. 45, л. 202, строка 2
+0 @F5748@ FAM
+1 HUSB @I5925@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5927@
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 4
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 3
+1 CHIL @I5929@
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 6
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 5
+1 CHIL @I5930@
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 7
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 6
+1 CHIL @I5931@
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 8
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 7
+1 CHIL @I5932@
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 9
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 8
+1 _STATUS CONFIRMED
+1 SOUR @S5321@
+2 PAGE Д. 36, л. 91, строка 1
+1 SOUR @S5322@
+2 PAGE Д. 45, л. 202, строка 1
+1 NOTE В графе родства с главой записаны дети. Имя матери для этих строк не установлено.
+0 @F5749@ FAM
+1 HUSB @I5933@
+1 WIFE @I5934@
+1 MARR Y
+2 SOUR @S5323@
+3 PAGE Д. 38, л. 23, строка 2
+1 _STATUS CONFIRMED
+1 SOUR @S5323@
+2 PAGE Д. 38, л. 23, строка 2
+0 @F5750@ FAM
+1 HUSB @I5933@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5935@
+2 SOUR @S5323@
+3 PAGE Д. 38, л. 23, строка 3
+1 _STATUS CONFIRMED
+1 SOUR @S5323@
+2 PAGE Д. 38, л. 23, строка 1
+1 NOTE В графе родства с главой записаны дети. Имя матери для этих строк не установлено.
+0 @F5751@ FAM
+1 HUSB @I5936@
+1 WIFE @I5937@
+1 MARR Y
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 2
+1 _STATUS CONFIRMED
+1 SOUR @S5324@
+2 PAGE Д. 42, л. 79, строка 2
+0 @F5752@ FAM
+1 HUSB @I5936@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5938@
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 5
+2 SOUR @S5324@
+3 PAGE Карточка № 2590, графа «ФИО родственника», отец
+1 CHIL @I5939@
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 4
+1 CHIL @I5940@
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 6
+1 CHIL @I5941@
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 7
+1 CHIL @I5942@
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 3
+1 CHIL @I5943@
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 8
+1 CHIL @I5944@
+2 SOUR @S5324@
+3 PAGE Д. 42, л. 79, строка 9
+1 _STATUS CONFIRMED
+1 SOUR @S5324@
+2 PAGE Д. 42, л. 79, строка 1
+1 NOTE В графе родства с главой записаны дети. Имя матери для этих строк не установлено.
+0 @F5753@ FAM
+1 HUSB @I5945@
+1 WIFE @I5946@
+1 MARR Y
+2 SOUR @S5325@
+3 PAGE Д. 44, л. 188, строка 2
+1 _STATUS CONFIRMED
+1 SOUR @S5325@
+2 PAGE Д. 44, л. 188, строка 2
+0 @F5754@ FAM
+1 HUSB @I5945@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5947@
+2 SOUR @S5325@
+3 PAGE Д. 44, л. 188, строка 3
+1 CHIL @I5948@
+2 SOUR @S5325@
+3 PAGE Д. 44, л. 188, строка 4
+1 CHIL @I5949@
+2 SOUR @S5325@
+3 PAGE Д. 44, л. 188, строка 5
+1 _STATUS CONFIRMED
+1 SOUR @S5325@
+2 PAGE Д. 44, л. 188, строка 1
+1 NOTE В графе родства с главой записаны дети. Имя матери для этих строк не установлено.
 0 TRLR
