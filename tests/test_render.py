@@ -114,6 +114,12 @@ class RendererTests(unittest.TestCase):
         self.assertEqual([e["date"] for e in fyodor["militaryEvents"]], ["15 AUG 1941", "3 OCT 1941"])
         self.assertIn("91661972", fyodor["militaryEvents"][1]["source"])
         self.assertEqual(people["p1238"]["militaryEvents"][1]["date"], "SEP 1945")
+        ivan = people["p1273"]["militaryEvents"]
+        self.assertEqual([e["date"] for e in ivan], ["SEP 1941", "15 MAR 1943", "19 MAR 1948"])
+        self.assertIn("52975426", ivan[1]["source"])
+        self.assertIn("Коровьего Ручья", ivan[1]["detail"])
+        self.assertIn("66821271", ivan[2]["source"])
+        self.assertIn("39 лет", people["p1238"]["militaryEvents"][0]["detail"])
         departure, award = people["p1235"]["militaryEvents"]
         self.assertEqual(departure["date"], "18 JUL 1941")
         self.assertEqual(award["status"], "hypothesis")

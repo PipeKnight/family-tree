@@ -25994,9 +25994,12 @@
 2 _MILITARY Y
 2 TYPE Призыв
 2 DATE 14 MAR 1943
-2 _PUBLIC_DETAIL Сузунский РВК. Дата по районной карточке совпадает с выбытием в РККА по книге. В указателе пересылки стоит 15 марта.
+2 _PUBLIC_DETAIL Сузунский РВК. Выбыл по книге 14 марта. В списке от 15 марта под № 33 названы Битки и возраст матери 39 лет.
 2 SOUR @S5322@
 3 PAGE Именная карточка № 2589 и д. 45, л. 202, строка 4
+2 SOUR @S5353@
+3 PAGE Кадр 3, № 33. В списке 15 марта, в графе о семье указана мать 39 лет.
+2 NOTE Возраст согласуется с 1903 г. р. Меланьи Егоровны. Имя матери даёт карточка № 2589.
 1 EVEN
 2 _MILITARY Y
 2 TYPE Демобилизация
@@ -27030,6 +27033,112 @@
 2 SOUR @S5321@
 3 PAGE Д. 36, л. 91, строка 3, помета «выбыла умерла»
 1 NOTE Родство с главой двора и отчество требуют проверки. Не отождествлена с Анной из Караканского.
+0 @I5963@ INDI
+1 NAME Иван Дмитриевич /Неустроев/
+2 GIVN Иван Дмитриевич
+2 SURN Неустроев
+2 ROMN Ivan Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dmitrievich
+3 SURN Neustroev
+2 SOUR @S5349@
+3 PAGE Кадр 7, графа 1
+1 NAME Иван Дмитриевич /Неуструев/
+2 TYPE aka
+2 GIVN Иван Дмитриевич
+2 SURN Неуструев
+2 ROMN Ivan Dmitrievich /Neustruev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dmitrievich
+3 SURN Neustruev
+2 SOUR @S5350@
+3 PAGE Л. 188, кадр 11, третья запись
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5349@
+2 PAGE Графы 1, 6–10. В обоих документах совпадают жена, год рождения и РВК.
+1 SOUR @S5350@
+2 PAGE Кадр 11, третья запись
+1 SOUR @S5351@
+2 PAGE С. 326, правая колонка
+1 FAMS @F5762@
+1 BIRT
+2 DATE 1910
+2 PLAC село Битковское, Битковская волость, Барнаульский уезд, Томская губерния
+2 SOUR @S5349@
+3 PAGE Графы 6–7, с. Битки
+2 SOUR @S5351@
+3 PAGE С. 326, с. Битки
+2 SOUR @S5346@
+3 PAGE Первое село в перечне Битковской волости на 1911 г.
+1 DEAT
+2 DATE 15 MAR 1943
+2 SOUR @S5350@
+3 PAGE Л. 188, третья запись, убит в бою за деревню Слободу
+2 SOUR @S5351@
+3 PAGE С. 326, правая колонка
+1 BURI
+2 PLAC юго-восточнее деревни Слободы, Старорусский район, Ленинградская область, РСФСР, СССР
+1 SOUR @S5350@
+2 PAGE Л. 188, первичное захоронение в 1,5 км к юго-востоку от Слободы
+1 NOTE Книга памяти указывает деревню Коровий Ручей Тосненского района. Перенос могилы не установлен.
+1 SOUR @S5351@
+2 PAGE С. 326, другое место захоронения
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призыв
+2 DATE SEP 1941
+2 _PUBLIC_DETAIL Октябрьский РВК Новосибирска. В ходатайстве о розыске указана полевая почта 1425, часть 22.
+2 SOUR @S5349@
+3 PAGE Графы 2 и 8
+1 EVEN
+2 _MILITARY Y
+2 TYPE Гибель в бою за Слободу
+2 DATE 15 MAR 1943
+2 _PUBLIC_DETAIL Стрелок 872-го полка 282-й дивизии. В списке потерь фамилия Неуструев. В Книге памяти совпадает дата гибели, но указано захоронение у Коровьего Ручья.
+2 SOUR @S5350@
+3 PAGE Л. 188, кадр 11
+2 SOUR @S5351@
+3 PAGE С. 326
+1 EVEN
+2 _MILITARY Y
+2 TYPE Ходатайство о розыске
+2 DATE 19 MAR 1948
+2 _PUBLIC_DETAIL В ходатайстве указано прекращение связи в июне 1943 г., в учёте пропавших без вести стоит сентябрь. Обе даты расходятся с донесением о гибели.
+2 SOUR @S5349@
+3 PAGE Графы 9–12 и дата под подписью
+1 NOTE В карточке военкомата стоит выбытие 08.02.1942. Личность по ней отдельно не установлена.
+1 SOUR @S5352@
+2 PAGE Запись с другим сроком выбытия, без имени жены
+0 @I5964@ INDI
+1 NAME Просковья Фёдоровна /Неустроева/
+2 GIVN Просковья Фёдоровна
+2 SURN Неустроева
+2 ROMN Proskovya Fyodorovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Proskovya Fyodorovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5349@
+1 SOUR @S5350@
+1 FAMS @F5762@
+0 @F5762@ FAM
+1 HUSB @I5963@
+1 WIFE @I5964@
+1 MARR Y
+2 SOUR @S5349@
+3 PAGE Графа 9, жена Просковья Федоровна
+2 SOUR @S5350@
+3 PAGE Л. 188, третья запись, жена, фамилия через «у» (Неуструева)
+1 _STATUS CONFIRMED
+1 SOUR @S5349@
+2 PAGE Ходатайство, графа 9
+1 SOUR @S5350@
+2 PAGE Список потерь, кадр 11, последняя графа
 0 @F5761@ FAM
 1 HUSB @I5960@
 1 WIFE @I5961@
@@ -27055,4 +27164,28 @@
 1 NOTE https://pamyat-naroda.ru/heroes/podvig-chelovek_kartoteka1506713373/
 1 NOTE https://pamyat-naroda.ru/heroes/podvig-nagrada_kartoteka1506713374/
 1 NOTE https://poisk.re/awards/cards/1506713373
+0 @S5349@ SOUR
+1 TITL Ходатайство Октябрьского РВК Новосибирска о розыске Ивана Дмитриевича Неустроева
+1 PUBL ЦАМО, ф. 58, оп. 977521, д. 198. Подпись 19.03.1948, донесение № 18369 от 03.04.1948. Цифровой образ, кадр 7 из 21.
+1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_dopolnitelnoe_donesenie66821271/
+1 NOTE https://obd-memorial.ru/html/info.htm?id=66821271
+0 @S5350@ SOUR
+1 TITL Именной список безвозвратных потерь 872-го стрелкового полка 282-й стрелковой дивизии, 14–22 марта 1943 г.
+1 PUBL ЦАМО, ф. 58, оп. 18001, д. 270, л. 188, кадр 11 из 55, приложение к № 15137с. Цифровой образ.
+1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie52975426/
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52975426
+0 @S5351@ SOUR
+1 TITL Книга памяти. Новосибирская область. Том 8. Иван Дмитриевич Неустроев
+1 PUBL С. 326, правая колонка. Цифровой образ печатной книги, кадр 327 из 705.
+1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_pechatnoi_knigi_pamyati405086366/
+1 NOTE https://obd-memorial.ru/html/info.htm?id=405086366
+0 @S5352@ SOUR
+1 TITL Иван Дмитриевич Неустроев. Записи из военкоматов. Возможный тёзка
+1 PUBL «Память народа», № 1081690588, указатель без изображения.
+1 NOTE https://pamyat-naroda.ru/heroes/sm-person_rvk1081690588/
+0 @S5353@ SOUR
+1 TITL Именной список призывников 1925 г. р. Сузунского РВК. Михаил Иванович Неустроев
+1 PUBL ЦАМО, ф. 8224, оп. 81012, д. 13. Список от 15 марта 1943 г., кадр 3 из 3, № 33. Цифровой образ.
+1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1992555343/
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1992555343
 0 TRLR

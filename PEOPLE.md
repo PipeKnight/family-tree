@@ -428,6 +428,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Григорьев | Ivan Grigoryev |  |
 | Иван Давыдов Фокин | Ivan Davydov Fokin | Фокин Иван Давыдов |
 | Иван Дмитриев | Ivan Dmitriev |  |
+| Иван Дмитриевич Неустроев | Ivan Dmitrievich Neustroev | Неустроев Иван Дмитриевич |
+| Иван Дмитриевич Неуструев | Ivan Dmitrievich Neustruev | Неуструев Иван Дмитриевич |
 | Иван Ермилов | Ivan Ermilov |  |
 | Иван Ермилов Сурков | Ivan Ermilov Surkov | Сурков Иван Ермилов |
 | Иван Ефимов Меринов | Ivan Efimov Merinov | Меринов Иван Ефимов |
@@ -772,6 +774,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Прасковья Андреева | Praskovya Andreyeva |  |
 | Прасковья Матвеева Масленикова | Praskovya Matveeva Maslenikova | Масленикова Прасковья Матвеева |
 | Прасковья Семёнова | Praskovya Semyonova |  |
+| Просковья Фёдоровна Неустроева | Proskovya Fyodorovna Neustroeva | Неустроева Просковья Фёдоровна |
 | Пётр | Pyotr |  |
 | Пётр Александрович Неустроев | Pyotr Aleksandrovich Neustroev | Неустроев Пётр Александрович |
 | Пётр Алексеевич Кулагин | Pyotr Alekseevich | Кулагин Пётр Алексеевич |
