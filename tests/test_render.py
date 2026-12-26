@@ -840,8 +840,19 @@ for(const order of [0,1]){
   check("d","m",["hypothesis"]);
   check("s","f",["confirmed"]);
   assert.deepEqual([...kinFor("c").parents.get("m").qualifiers],["Второй родитель в этой записи не указан"]);
-  people.c.asChild.reverse();people.m.asParent.reverse();
+  for(const [a,b] of [["m","f"],["f","m"]]){
+    const spouse=kinFor(a).partners.get(b);
+    assert.deepEqual([...spouse.statuses],["confirmed"]);
+    assert.deepEqual([...spouse.qualifiers],["Супруг или супруга"]);
+  }
+  people.c.asChild.reverse();people.m.asParent.reverse();people.f.asParent.reverse();
 }
+// No suppression of a separate marriage claim or of an unsupported union.
+families.pair.marriageRecorded=true;
+assert.equal(kinFor("m").partners.get("f").statuses.size,2);
+families.pair.marriageRecorded=false;
+families.known.marriageRecorded=false;
+assert.equal(kinFor("m").partners.get("f").statuses.size,2);
 families.pair.distinctParentage=true;
 check("c","m",["confirmed","hypothesis"]);
 """

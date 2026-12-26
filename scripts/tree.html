@@ -494,9 +494,20 @@ function kinFor(id) {
       (confirmed?"Общий родитель":"Возможный общий родитель");
     for(const sibling of f.children)add("siblings",sibling,f.status,shared?scope+": "+labelName(shared):"");
   }
+  const spouses=new Set();
+  for(const fid of people[id].asParent){
+    const f=families[fid];
+    if(f.marriageRecorded && f.status==="confirmed"){
+      for(const partner of f.partners)if(partner!==id)spouses.add(partner);
+    }
+  }
   for(const fid of people[id].asParent){
     const f=families[fid];
     for(const partner of f.partners){
+      // A hypothesis about a child does not qualify the same couple's
+      // documented marriage. Keep the child links and any actual marriage claim.
+      if(spouses.has(partner) && !f.marriageRecorded && f.status==="hypothesis" &&
+          !f.distinctParentage && f.partners.length===2 && f.children.length)continue;
       const label=f.marriageRecorded?(people[partner].sex==="M"?"Муж":people[partner].sex==="F"?"Жена":"Супруг или супруга"):"Партнёр по семейной записи";
       add("partners",partner,f.status,label);
     }
