@@ -27272,6 +27272,310 @@
 1 FAMC @F5763@
 1 BIRT
 2 DATE 1927
+0 @I5969@ INDI
+1 NAME Никандр Григорьевич /Неустроев/
+2 GIVN Никандр Григорьевич
+2 SURN Неустроев
+2 ROMN Nikandr Grigoryevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikandr Grigoryevich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5365@
+2 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 1
+1 SOUR @S5366@
+2 PAGE С. 3. Имена родителей и сына Виктора
+1 FAMS @F5764@
+1 FAMS @F5765@
+1 BIRT
+2 DATE ABT 1885
+2 SOUR @S5365@
+3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 1, графа 3
+2 NOTE Предположительное чтение 1885. Последние цифры перекрыты записью соседней графы. Уточнить по другой книге двора.
+0 @I5970@ INDI
+1 NAME Татьяна Никифоровна /Неустроева/
+2 GIVN Татьяна Никифоровна
+2 SURN Неустроева
+2 ROMN Tatyana Nikiforovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Nikiforovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5365@
+2 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 2
+1 SOUR @S5366@
+2 PAGE С. 3. Имена родителей и сына Виктора
+1 FAMS @F5764@
+1 BIRT
+2 DATE 1885
+2 SOUR @S5365@
+3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 2, графа 3
+0 @I5971@ INDI
+1 NAME Аксинья Никандровна /Неустроева/
+2 GIVN Аксинья Никандровна
+2 SURN Неустроева
+2 ROMN Aksinya Nikandrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Aksinya Nikandrovna
+3 SURN Neustroeva
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5365@
+2 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 3
+1 FAMC @F5765@
+1 BIRT
+2 DATE 1920
+2 SOUR @S5365@
+3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 3, графа 3
+1 NOTE Строка зачёркнута. Имя читается предположительно как Аксинья. В графе родства дочь. Отчество раскрыто по имени отца. Проверить по записи о браке.
+0 @I5972@ INDI
+1 NAME Иван Никандрович /Неустроев/
+2 GIVN Иван Никандрович
+2 SURN Неустроев
+2 ROMN Ivan Nikandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Nikandrovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5365@
+1 SOUR @S5367@
+1 FAMC @F5765@
+1 BIRT
+2 DATE 1923
+0 @I5973@ INDI
+1 NAME Михаил Никандрович /Неустроев/
+2 GIVN Михаил Никандрович
+2 SURN Неустроев
+2 ROMN Mikhail Nikandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Nikandrovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5365@
+1 SOUR @S5368@
+1 FAMC @F5765@
+1 BIRT
+2 DATE 1925
+0 @I5974@ INDI
+1 NAME Леонид Никандрович /Неустроев/
+2 GIVN Леонид Никандрович
+2 SURN Неустроев
+2 ROMN Leonid Nikandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Nikandrovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5365@
+1 FAMC @F5765@
+1 BIRT
+2 DATE 1928
+0 @I5975@ INDI
+1 NAME А-др Никандрович /Неустроев/
+2 GIVN А-др Никандрович
+2 SURN Неустроев
+2 ROMN A-dr Nikandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN A-dr Nikandrovich
+3 SURN Neustroev
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5365@
+1 FAMC @F5765@
+1 BIRT
+2 DATE 1930
+0 @I5976@ INDI
+1 NAME Виктор Никандрович /Неустроев/
+2 GIVN Виктор Никандрович
+2 SURN Неустроев
+2 ROMN Viktor Nikandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Viktor Nikandrovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5365@
+1 SOUR @S5366@
+1 FAMC @F5764@
+1 BIRT
+2 DATE 1934
+0 @I5977@ INDI
+1 NAME Таисья /Неустроева/
+2 GIVN Таисья
+2 SURN Неустроева
+2 ROMN Taisya /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Taisya
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5370@
+1 FAMC @F5766@
+0 @I5978@ INDI
+1 NAME Неизвестно /Шабалин/
+2 SURN Шабалин
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5370@
+1 FAMC @F5766@
+1 _IDENTITY SHABALIN_1933
+1 ASSO @I5981@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5370@
+2 SOUR @S5372@
+0 @I5979@ INDI
+1 NAME Пётр /Неустроев/
+2 GIVN Пётр
+2 SURN Неустроев
+2 ROMN Pyotr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5371@
+1 FAMS @F5767@
+0 @I5980@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F5767@
+0 @I5981@ INDI
+1 NAME Неизвестно /Шабалин/
+2 SURN Шабалин
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5372@
+1 FAMS @F5768@
+1 _IDENTITY SHABALIN_1934
+1 SOUR @S5373@
+0 @I5982@ INDI
+1 NAME Мария /Шабалина/
+2 GIVN Мария
+2 SURN Шабалина
+2 ROMN Maria /Shabalina/
+3 TYPE Cyrillic transliteration
+3 GIVN Maria
+3 SURN Shabalina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5372@
+1 FAMS @F5768@
+1 FAMC @F5769@
+1 SOUR @S5373@
+0 @I5983@ INDI
+1 NAME Неизвестно /Силачёв/
+2 SURN Силачёв
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5372@
+1 FAMS @F5769@
+0 @F5766@ FAM
+1 CHIL @I5977@
+2 SOUR @S5370@
+3 PAGE С. 1. Таисья Неустроева названа родной сестрой председателя Шабалина.
+1 CHIL @I5978@
+2 SOUR @S5370@
+3 PAGE С. 1. Шабалин, председатель правления артели «Оборона страны».
+1 _STATUS CONFIRMED
+1 SOUR @S5370@
+2 PAGE С. 1. Общие родители по именам не указаны.
+0 @F5767@ FAM
+1 HUSB @I5979@
+1 WIFE @I5980@
+1 MARR Y
+2 SOUR @S5371@
+3 PAGE С. 1. Петр Неустроев из села Шарчино упомянут с женой. Её имя не напечатано.
+1 _STATUS CONFIRMED
+1 SOUR @S5371@
+2 PAGE С. 1. Год и место брака неизвестны.
+0 @F5768@ FAM
+1 HUSB @I5981@
+1 WIFE @I5982@
+1 MARR Y
+2 SOUR @S5372@
+3 PAGE С. 2. Мария Шабалина прямо названа женой бывшего председателя Шабалина.
+2 SOUR @S5373@
+3 PAGE С. 3. Повторное упоминание Марии как жены бывшего председателя.
+1 _STATUS CONFIRMED
+1 SOUR @S5372@
+2 PAGE С. 2. Год и место брака неизвестны.
+0 @F5769@ FAM
+1 HUSB @I5983@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5982@
+2 SOUR @S5372@
+3 PAGE С. 2. Мария названа дочерью Силачёва. Не указаны имя отца, имя матери и фамилия Марии при рождении.
+1 _STATUS CONFIRMED
+1 SOUR @S5372@
+2 PAGE С. 2, нижняя часть полосы, письмо редактора стенгазеты.
+0 @F5764@ FAM
+1 HUSB @I5969@
+1 WIFE @I5970@
+1 MARR Y
+2 SOUR @S5365@
+3 PAGE Л. 22 об.–23, строки 1–2. Татьяна записана женой главы. Дата и место заключения брака неизвестны.
+1 CHIL @I5976@
+2 SOUR @S5366@
+3 PAGE С. 3. Никандр Григорьевич и Татьяна Никифоровна вместе называют Виктора своим сыном.
+2 SOUR @S5365@
+3 PAGE Строки 1, 2 и 8. Виктор записан сыном главы.
+1 _STATUS CONFIRMED
+1 SOUR @S5365@
+2 PAGE Двор Неустроевых, строки 1, 2 и 8
+1 SOUR @S5366@
+2 PAGE Письмо родителей из колхоза «Оборона страны»
+0 @F5765@ FAM
+1 HUSB @I5969@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5971@
+2 SOUR @S5365@
+3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 3. Дочь главы.
+1 CHIL @I5972@
+2 SOUR @S5365@
+3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 4. Сын главы.
+1 CHIL @I5973@
+2 SOUR @S5365@
+3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 5. Сын главы по знакам повтора.
+1 CHIL @I5974@
+2 SOUR @S5365@
+3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 6. Сын главы по знакам повтора.
+1 CHIL @I5975@
+2 SOUR @S5365@
+3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 7. Сын главы по знакам повтора.
+1 _STATUS CONFIRMED
+1 SOUR @S5365@
+2 PAGE Строки 3–7. Графа родства относится к главе двора. Мать этих пятерых детей поимённо не указана.
 0 @F5763@ FAM
 1 WIFE @I5965@
 1 _OTHER_PARENT UNKNOWN
@@ -27392,4 +27696,40 @@
 1 TITL Участковые избирательные комиссии. Социалистическая стройка, Сузун
 1 PUBL 15 мая 1938 г., № 26 (595), с. 1. Скан НГОНБ. Владимир Александрович Неустроев в конце списка участка № 88.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/soc_stroyka/1938/026/
+0 @S5365@ SOUR
+1 TITL Первомайский. Похозяйственная книга за 1940–1942 гг. Двор Никандра Григорьевича Неустроева
+1 PUBL Архив Сузунского района, ф. 67, оп. 3, д. 12, л. 22 об.–23 по подписи архива. Один разворот в карточках № 4379 и 7989.
+1 NOTE https://suzun-spr.ru/residents/neustroev_IV_NIK-4379/
+1 NOTE https://suzun-spr.ru/residents/neustroev_mixa_niko-7989/
+1 NOTE В строке 3 предположительно Аксинья. В строке 7 сокращение А-др оставлено без раскрытия. Сокращённые отчества детей восстановлены по имени главы и графе родства.
+0 @S5366@ SOUR
+1 TITL Письмо родителей Неустроевых из колхоза «Оборона страны». Социалистическая стройка, Сузун
+1 PUBL 29 ноября 1936 г., № 93 (485), с. 3. Скан НГОНБ. Оба родителя названы полностью. Из девяти детей по имени назван только Виктор.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/soc_stroyka/1936/093/3/
+0 @S5367@ SOUR
+1 TITL Сузунский мемориал. Неустроев Иван Никандрович
+1 PUBL Энциклопедия Сузунского района, карточка № 4379. Полное отчество и год рождения.
+1 NOTE https://suzun-spr.ru/residents/neustroev_IV_NIK-4379/
+0 @S5368@ SOUR
+1 TITL Сузунский мемориал. Неустроев Михаил Никандрович
+1 PUBL Энциклопедия Сузунского района, карточка № 7989. Полное отчество и год рождения.
+1 NOTE https://suzun-spr.ru/residents/neustroev_mixa_niko-7989/
+0 @S5370@ SOUR
+1 TITL Шабалин за работой. Социалистическая стройка, Сузун
+1 PUBL 16 ноября 1933 г., № 67, с. 1. Скан НГОНБ. Написание Таисья сохранено. На с. 4 председатель той же артели упомянут без имени.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/soc_stroyka/1933/067/
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/soc_stroyka/1933/067/4/
+0 @S5371@ SOUR
+1 TITL Шарчино. Пётр Неустроев с женой. Социалистическая стройка, Сузун
+1 PUBL 7 августа 1935 г., № 55 (357), с. 1. Скан НГОНБ. В оригинале Петр.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/soc_stroyka/1935/055/
+0 @S5372@ SOUR
+1 TITL Письмо редактора стенгазеты о семье Шабалиных. Социалистическая стройка, Сузун
+1 PUBL 13 июня 1934 г., № 45 (238), с. 2. Скан НГОНБ. «Оборона страны», Шарчинский сельсовет. Муж и отец Марии упомянуты по фамилиям.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/soc_stroyka/1934/045/2/
+1 NOTE В ноябре 1933 г. в той же должности в одноимённой артели упомянут брат Таисьи. Не хватает имени или ссылки на семью. Проверить протоколы смены правления.
+0 @S5373@ SOUR
+1 TITL Корреспонденция о молочнотоварной ферме. Социалистическая стройка, Сузун
+1 PUBL 23 декабря 1934 г., № 105 (297), с. 3. Скан НГОНБ. По имени названа Мария Шабалина. У её отца и мужа имён нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/soc_stroyka/1934/105/3/
 0 TRLR

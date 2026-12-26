@@ -179,12 +179,20 @@ APPROVED_ADDITIONAL_BIRTHS = {
     "@I5947@": {"DATE": "1932"},
     "@I5948@": {"DATE": "1935"},
     "@I5949@": {"DATE": "1941"},
-    # Shigaevo, household 44, row 4. Only the recorded year is approved.
+    # Shigaevo, household 49, row 4. Only the recorded year is approved.
     "@I5968@": {"DATE": "1927"},
+    # Pervomaisky, register rows 4–8. Approval covers years only.
+    "@I5972@": {"DATE": "1923"},
+    "@I5973@": {"DATE": "1925"},
+    "@I5974@": {"DATE": "1928"},
+    "@I5975@": {"DATE": "1930"},
+    "@I5976@": {"DATE": "1934"},
     "@H09@": {"DATE": "19 APR 1939", "PLAC": "город Ленинград республиканского подчинения, РСФСР, СССР"},
     "@I93@": {"DATE": "23 SEP 1953", "PLAC": "рабочий посёлок Никольская Пестравка, Николо-Пестравский район, Пензенская область, РСФСР, СССР"},
 }
 IDENTITY_HINTS = {
+    "SHABALIN_1933": "Брат Таисьи · 1933",
+    "SHABALIN_1934": "Муж Марии · 1934",
     "RECORD_1791": "Исповедная ведомость · 1791",
     "RECORD_1827": "Исповедная ведомость · 1827",
     "WIFE_EGOR_1902": "Жена Егора Осиповича",
