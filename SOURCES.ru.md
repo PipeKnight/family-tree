@@ -184,6 +184,31 @@
 | Дмитрий Алексеевич Волков | [Ивановская область](https://pamyat-naroda.ru/heroes/person-hero104740908/), [Первихино](https://pamyat-naroda.ru/heroes/person-hero6743363/), [Сысертский РВК](https://pamyat-naroda.ru/heroes/person-hero125356724/) и [наградной документ](https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie31085612/). Их данные нельзя переносить на Димитрия из Рыловой. |
 | Гавриил Алексеевич Волков | [Две](https://pamyat-naroda.ru/heroes/person-hero98961152/) [подборки](https://pamyat-naroda.ru/heroes/person-hero120093033/) 1915 г. р., [Шимский район](https://pamyat-naroda.ru/heroes/person-hero108684593/) и [Волоколамск](https://pamyat-naroda.ru/heroes/person-hero108148564/). Отличаются год или место. |
 
+### Госпиталь 2943, состав войск и Книга памяти Кузбасса
+
+[Сопоставление дат, частей и одноимённых учреждений](research/maternal-1943-1944.ru.md) · [Журнал проверок](research/maternal-free-checks-238.tsv)
+
+**Именные указатели и справочники**
+
+| Источник | Что можно проверить |
+| --- | --- |
+| ЦАМО, ф. 8504, оп. 303238, д. 78. [Сергей Горшков, 4921733](https://poisk.re/person/nominal/4921733) и [та же запись на «Памяти народа»](https://pamyat-naroda.ru/heroes/isp-chelovek_spisok4921733/) | «эг 2943» при поступлении в 208 зсп 26.04.1943 и «205 зенад» при выбытии 14.05.1943. Оригинал списка не открыт. |
+| [Справочник дислокации госпиталей РККА](https://www.soldat.ru/hospital.html), [происхождение и полнота](https://www.soldat.ru/hospital_about.html). [Указатель формирования ЭГ 2943](https://www.gen45.ru/unit/evakuatsionnyj-gospital-2943-40001473/) | По № 2943 на апрель 1943 г. подходят Отдых и Стаханово, примечание указывает на одну станцию. Нижние Серги указаны по 01.06.1942. Указатель формирования заканчивается 01.04.1943, справочник дислокации — 01.04.1946. Ни один срок не даёт даты выписки Сергея. По № 345 на 24.01.1944 в Мары найден военный госпиталь, отдельный от медсанбата Волкова. |
+| Военно-научное управление Генштаба. Боевой состав Советской Армии. Ч. III, 1972. [Сокращения, с. 6–7](https://soldat.ru/files/f/boevojsostavsa1943.pdf#page=6), [1 мая, с. 103](https://soldat.ru/files/f/boevojsostavsa1943.pdf#page=103), [с. 117](https://soldat.ru/files/f/boevojsostavsa1943.pdf#page=117), [1 июня, с. 129](https://soldat.ru/files/f/boevojsostavsa1943.pdf#page=129), [с. 143](https://soldat.ru/files/f/boevojsostavsa1943.pdf#page=143) | В обеих сводках по Московскому фронту ПВО № 205 в группе «озадн». Проверить по подлиннику и спискам пополнения, относится ли эта часть к Сергею. В указателе другая аббревиатура. |
+| Боевой состав Советской Армии. Ч. IV, 1988. [С. 9](https://soldat.ru/files/f/boevojsostavsa1944.pdf#page=9), [с. 35–37](https://soldat.ru/files/f/boevojsostavsa1944.pdf#page=37). Указатели GEN45 для [дивизии](https://www.gen45.ru/unit/286-strelkovaya-diviziya-2930/) и [медсанбата](https://www.gen45.ru/unit/345-mediko-sanitarnyj-batalon-20000531/) | 1 января 1944 г. 286-я дивизия находилась в составе 8-й армии, 1 февраля — 59-й. GEN45 даёт 20 января как начало подчинения 6-му корпусу и 59-й армии. Для проверки направления Гавриила Волкова из 998-го полка. Дальнейший маршрут неизвестен. |
+| [Обзор истории 286-й дивизии](https://www.rkkawwii.ru/division/286sdf1) и [сводная статья](https://ru.wikipedia.org/wiki/286-я_стрелковая_дивизия) | Вторичные описания называют 25 и 24 января как начало ввода в прорыв западнее Новгорода. Для данных о полке приоритет у [журнала, с. 191](https://pamyat-naroda.ru/documents/view/?id=133726532). Место ранения Волкова по ним не устанавливается. |
+
+**Печатные издания и электронные копии**
+
+[РГБ, запись 01001865710](https://search.rsl.ru/ru/record/01001865710) и [библиография РНБ, с. 14](https://visz.nlr.ru/img/pages/bibl_war/knigi_pamyati.pdf#page=14) · «Всекузбасская книга памяти», т. 6, 1999, 704 с., FB 12 03-3/125-5. Проверить Павла Ломанова в разделах города и района Мариинска по [месту призыва в строке 5](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150707697/). О наличии имени в книге сведений нет.
+
+[Междуреченск](https://mrech.ru/raznoe/vsekuzbasskaya-kniga-pamyati/) и [ссылка на том](https://mrech.ru/media/kniga_pamyati/Vsekuzbasskaya_Kniga_pamyati_t_6.pdf), [Берёзовский](https://berez.org/20491-vsekuzbasskaja-kniga-pamjati.html) и [папка](https://yadi.sk/d/UxzYNxskwVPYxw), [Полысаево](https://www.bibpol.ru/pub/383-vsekuzbasskaja-kniga-pamjati.html), [инструкция к OPAC](https://bibpol.ru/upload/docs/2022/kraevedenie/kniga_pamyati_kuzbass_rukovodstvo.pdf#page=2) и [база Кузбасса](https://kemrsl.ru/vsekuzbasskaya-kniga-pamyati.html) · пути к одной книге, ни один не дал открыть страницы.
+
+**Каналы архивных запросов**
+
+- [Красноярский архив](requests/krasnoyarsk-1943-lomanov-profintern.md) · [ответ библиотеки № 5741](https://kraeved.lib.tomsk.ru/page/885/?nom=5741&pn=4) и [справка о запросах](https://zeydele.com/archives/gakk-krasnoyarsk) для предварительного уточнения места хранения и цены. [Формы ГАКК](https://красноярские-архивы.рф/gosudarstvennyi-arkh/ispolnenie-zaprosov/zaprosy-spravki/52) не открылись.
+- [Филиал ЦАМО](requests/tsamo-1944-gavriil-volkov-345.md) · [Военно-медицинский музей](https://milmed.spb.ru/arkhivnye-spravki/) и [«Бессмертный полк»](https://www.moypolk.ru/page/archives) указывают адрес. На ВГД опубликованы [уведомление о закрытии ящика](https://forum.vgd.ru/post/188/32321/p5538177.htm) и [опыт подачи через Минобороны](https://forum.vgd.ru/post/188/32321/p5745962.htm). [Кабинет](https://lkg.mil.ru/), [приёмная](https://letters.mil.ru/electronic_reception.htm) и [заказные письма](https://zakaznoe.pochta.ru/) при проверке недоступны. [Порядок почтовой отправки в госорганы](https://info.pochta.ru/support/letters/to-government).
+
 ### Кемерово, Красноярск и 345-й медсанбат
 
 [Сопоставление записей о Павле Ломанове и маршрут Гавриила Волкова](research/maternal-pavel-krasnoyarsk.ru.md) · [Журнал проверок ОБД](research/maternal-obd-check.tsv)
