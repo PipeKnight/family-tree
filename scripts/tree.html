@@ -454,10 +454,22 @@ function kinFor(id) {
     if(!prev)entries.set(other,{id:other,statuses:new Set([status]),qualifiers:new Set(qualifier?[qualifier]:[])});
     else{prev.statuses.add(status);if(qualifier)prev.qualifiers.add(qualifier);}
   }
+  // The renderer permits a repeated biological edge only for the known
+  // parent of a child with an explicitly inferred co-parent. Keep the
+  // original solo record in both directions. Other children and qualified
+  // forms of parentage retain their own evidence.
+  function repeatedParent(f,child,parent){
+    return f.status==="hypothesis" && f.partners.length===2 && !f.distinctParentage &&
+      people[child].asChild.some(fid=>{
+        const solo=families[fid];
+        return solo.status==="confirmed" && solo.otherParentScope==="UNKNOWN" &&
+          !solo.distinctParentage && solo.partners.length===1 && solo.partners[0]===parent;
+      });
+  }
   for(const fid of people[id].asChild){
     const f=families[fid];
     for(const parent of f.partners){
-      add("parents",parent,f.status,sourceScope(f));
+      if(!repeatedParent(f,id,parent))add("parents",parent,f.status,sourceScope(f));
       for(const otherFid of people[parent].asParent){
         if(otherFid===fid)continue;
         const other=families[otherFid];
@@ -488,7 +500,9 @@ function kinFor(id) {
       const label=f.marriageRecorded?(people[partner].sex==="M"?"Муж":people[partner].sex==="F"?"Жена":"Супруг или супруга"):"Партнёр по семейной записи";
       add("partners",partner,f.status,label);
     }
-    for(const child of f.children)add("children",child,f.status,sourceScope(f));
+    for(const child of f.children){
+      if(!repeatedParent(f,child,id))add("children",child,f.status,sourceScope(f));
+    }
   }
   return section;
 }

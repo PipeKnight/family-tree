@@ -17260,9 +17260,10 @@
 2 NOTE В указателе 357-го запасного полка у тёзки того же года и военкомата дата призыва 23 мая. В списке команды явно стоит 25 мая.
 2 SOUR @S2001263334@
 1 EVEN
-2 TYPE Прибыл в 208-й фронтовой запасной стрелковый полк
+2 TYPE Прибыл из эвакогоспиталя № 2943 в 208-й фронтовой запасной стрелковый полк
 2 DATE 26 APR 1943
 2 SOUR @S4921733@
+3 PAGE Электронный указатель, запись 4921733, графа «Откуда прибыл»
 1 EVEN
 2 TYPE Направлен из 208-го полка в 205-ю зенитную артиллерийскую дивизию
 2 DATE 14 MAY 1943
@@ -20407,6 +20408,15 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Elena Nikiforovna
 3 SURN Kirkina
+1 NAME Елена Никифоровна /Волкова/
+2 TYPE married
+2 GIVN Елена Никифоровна
+2 SURN Волкова
+2 ROMN Elena Nikiforovna /Volkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Nikiforovna
+3 SURN Volkova
+2 SOUR @S61687050@
 1 _PUBLIC Y
 1 SEX F
 1 _STATUS CONFIRMED
@@ -25330,6 +25340,7 @@
 1 TITL Сергей Васильевич Горшков. Именной список 208-го фронтового запасного стрелкового полка
 1 PUBL ЦАМО, ф. 8504, оп. 303238, д. 78. Электронный указатель.
 1 NOTE https://pamyat-naroda.ru/heroes/isp-chelovek_spisok4921733/
+1 NOTE https://poisk.re/person/nominal/4921733
 0 @S19281409@ SOUR
 1 TITL Сергей Васильевич Горшков. Команда Сталинского РВК
 1 PUBL ЦАМО, СПП Московского ГВК, оп. 179515, д. 64, скан 98, строка 6.
