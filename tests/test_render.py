@@ -97,12 +97,17 @@ class RendererTests(unittest.TestCase):
         self.assertIn("205 зенад", people["p992"]["militaryEvents"][-1]["title"])
         self.assertIn("1385719", people[bookmarks["people"]["@I152@"]]["militaryEvents"][0]["source"])
 
-        for pid, source in [("p1225", "1135958"), ("p1227", "50903772"), ("p1229", "72030750")]:
+        self.assertIn("Молчанов", people["p1225"]["name"])
+        for pid in ("p1225", "p1226", "p1227", "p1228"):
+            self.assertFalse(people[pid].get("militaryEvents"))
+        self.assertIn("Алексей Филиппович Немыкин", people["p1355"]["name"])
+        self.assertIn("Борис Иванович Немыкин", people["p1357"]["name"])
+        for pid, source in [("p1355", "1135958"), ("p1357", "50903772"), ("p1229", "72030750")]:
             event, = people[pid]["militaryEvents"]
             self.assertEqual(event["source"], f"https://obd-memorial.ru/html/info.htm?id={source}")
             self.assertFalse(people[pid].get("deathRecorded"))
             self.assertEqual(people[pid]["death"]["date"], "")
-        boris = people["p1227"]["militaryEvents"][0]
+        boris = people["p1357"]["militaryEvents"][0]
         self.assertEqual(boris["date"], "26 OCT 1941")
         self.assertIn("12 января 1942", boris["detail"])
         self.assertEqual(people["p1248"]["militaryEvents"][0]["date"], "29 MAR 1944")
