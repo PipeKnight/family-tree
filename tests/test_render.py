@@ -788,6 +788,42 @@ assert.deepEqual([...kinFor("p").partners.get("r").qualifiers],["Жена"]);
 """
         subprocess.run(["node", "-e", script.replace("FUNCTION", 'const labelName=p=>p.displayName||p.name; const name=id=>labelName(people[id]);\n'+kin)], check=True)
 
+    @unittest.skipUnless(shutil.which("node"), "Node optional for co-parent card checks")
+    def test_confirmed_parent_is_not_a_candidate_on_either_card(self):
+        template = renderer.TEMPLATE.read_text()
+        kin = template[template.index("function kinFor("):template.index("function kinList(")]
+        script = """
+const assert=require("node:assert/strict");
+const families={
+  solo:{partners:["m"],children:["c"],status:"confirmed",otherParentScope:"UNKNOWN"},
+  pair:{partners:["f","m"],children:["c","d"],status:"hypothesis"},
+  known:{partners:["f","m"],children:["s"],status:"confirmed",marriageRecorded:true}
+};
+const people=Object.fromEntries(["m","f","c","d","s"].map(id=>[id,{asParent:[],asChild:[]}]));
+const name=id=>id, labelName=p=>p.name;
+for(const [fid,f] of Object.entries(families)){
+  for(const p of f.partners)people[p].asParent.push(fid);
+  for(const c of f.children)people[c].asChild.push(fid);
+}
+FUNCTION
+function check(child,parent,expected){
+  const up=kinFor(child).parents.get(parent);
+  const down=kinFor(parent).children.get(child);
+  for(const link of [up,down])assert.deepEqual([...link.statuses],expected);
+}
+for(const order of [0,1]){
+  check("c","m",["confirmed"]);
+  check("c","f",["hypothesis"]);
+  check("d","m",["hypothesis"]);
+  check("s","f",["confirmed"]);
+  assert.deepEqual([...kinFor("c").parents.get("m").qualifiers],["Второй родитель в этой записи не указан"]);
+  people.c.asChild.reverse();people.m.asParent.reverse();
+}
+families.pair.distinctParentage=true;
+check("c","m",["confirmed","hypothesis"]);
+"""
+        subprocess.run(["node", "-e", script.replace("FUNCTION", kin)], check=True)
+
     @unittest.skipUnless(shutil.which("node"), "Node optional for sibling card checks")
     def test_sibling_card_explains_tentative_shared_father(self):
         template = renderer.TEMPLATE.read_text()
