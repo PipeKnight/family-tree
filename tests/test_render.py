@@ -107,7 +107,14 @@ class RendererTests(unittest.TestCase):
         self.assertIn("12 января 1942", boris["detail"])
         self.assertEqual(people["p1248"]["militaryEvents"][0]["date"], "29 MAR 1944")
         self.assertEqual(people["p1265"]["militaryEvents"][0]["date"], "SEP 1940")
-        for pid in ("p1248", "p1265"):
+        fyodor = people["p1255"]
+        self.assertEqual(fyodor["birth"]["date"], "AUG 1910")
+        self.assertEqual(fyodor["death"]["date"], "4 JAN 1942")
+        self.assertEqual(fyodor["death"]["place"], "")
+        self.assertEqual([e["date"] for e in fyodor["militaryEvents"]], ["15 AUG 1941", "3 OCT 1941"])
+        self.assertIn("91661972", fyodor["militaryEvents"][1]["source"])
+        self.assertEqual(people["p1238"]["militaryEvents"][1]["date"], "SEP 1945")
+        for pid in ("p1238", "p1248", "p1265"):
             self.assertEqual(len(people[pid]["militaryEvents"]), 3)
             self.assertEqual(people[pid]["militaryEvents"][-1]["date"], "6 APR 1985")
 

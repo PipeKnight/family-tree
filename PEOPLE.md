@@ -673,10 +673,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Настасья | Nastasya |  |
 | Настасья Артемьева | Nastasya Artemyeva |  |
 | Настасья Тимофеева | Nastasya Timofeeva |  |
+| Наталия Герасимовна Неустроева | Nataliya Gerasimovna Neustroeva | Неустроева Наталия Герасимовна |
 | Наталия Евдокимова Горшкова |  | Горшкова Наталия Евдокимова |
 | Наталия Евдокимовна Волкова | Nataliya Evdokimovna | Волкова Наталия Евдокимовна |
 | Наталия Миронова | Nataliya Mironova |  |
-| Наталия Неустроева | Nataliya Neustroeva |  |
 | Наталия Фёдоровна Ломанова | Nataliya Fyodorovna | Ломанова Наталия Фёдоровна |
 | Наталья | Natalya |  |
 | Наталья Александрова |  |  |
@@ -895,6 +895,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ульяна Кирилова | Ulyana Kirilova |  |
 | Устина Карповна | Ustina Karpovna |  |
 | Федор Сергеевич Лупашин | Fedor Sergeevich Lupashin | Лупашин Федор Сергеевич |
+| Федосия Арсенова | Fedosija Arsjenova |  |
 | Федосья Иванова | Fedosya Ivanova |  |
 | Федот Стефанов Маслеников | Fedot Stefanov Maslenikov | Маслеников Федот Стефанов |
 | Фекла Иеротеева | Fekla Ieroteeva |  |
