@@ -613,6 +613,11 @@ class RendererTests(unittest.TestCase):
         for changed in ("1942", "1 FEB 1941", "1941\n2 PLAC Битки", "1941\n1 DEAT Y"):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(fixture.replace("1941", changed))
+        shigaevo = self.example.replace(old, new.replace("I5932", "I5968").replace("1941", "1927"))
+        self.assertEqual(self.build(shigaevo)["people"]["p6"]["birth"]["date"], "1927")
+        for changed in ("1928", "1 JAN 1927", "1927\n2 PLAC Шигаево", "1927\n1 DEAT Y"):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(shigaevo.replace("1927", changed))
         pair = ("0 @I5928@ INDI\n1 NAME Пример /Примеров/\n1 BIRT\n2 DATE 1 FEB 1925"
                 "\n1 DEAT\n2 DATE 25 AUG 2012")
         fixture = self.example.replace(old, pair)

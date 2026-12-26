@@ -254,6 +254,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Владимир Гриднев |  |  |
 | Владимир Дмитриев | Vladimir Dmitriev |  |
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
+| Владимир Неустроев | Vladimir Neustroev |  |
 | Владимир Николаев | Vladimir Nikolayev |  |
 | Владимир Обозный |  |  |
 | Гавриил Алексеевич Волков | Gavriil Alekseevich Volkov | Волков Гавриил Алексеевич |
@@ -318,6 +319,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Димитрий Тимофеев Ломонов | Dimitriy Timofeyev Lomonov | Ломонов Димитрий Тимофеев |
 | Димитрий Тимофеев Романов | Dimitriy Timofeyev Romanov | Романов Димитрий Тимофеев |
 | Димитрий Феодоров Брицын | Dimitriy Feodorov Britsyn | Брицын Димитрий Феодоров |
+| Дмитрий Артемьевич Неустроев | Dmitriy Artemyevich Neustroev | Неустроев Дмитрий Артемьевич |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
 | Дмитрий Покровский |  |  |
@@ -514,6 +516,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ирина Симеоновна | Irina Simeonovna |  |
 | Ирина Степанова | Irina Stepanova |  |
 | Ирина Степановна Горшкова | Irina Stepanovna | Горшкова Ирина Степановна |
+| Ирина Степановна Неустроева | Irina Stepanovna Neustroeva | Неустроева Ирина Степановна |
 | Исидор Андреев Губанов | Isidor Andreev Gubanov | Губанов Исидор Андреев |
 | Карнила Васильев | Karnila Vasilev |  |
 | Карп Семёнов | Karp Semyonov |  |
@@ -829,6 +832,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Иванович Покровский |  | Покровский Сергей Иванович |
 | Сергей Игнатьев | Sergey Ignatev |  |
 | Сергей Кнутарев |  |  |
+| Сергей Неустроев | Sergei Neustroev |  |
 | Сергей Никитин Брицын | Sergey Nikitin Britsyn | Брицын Сергей Никитин |
 | Сергей Покровский |  |  |
 | Сергей Тихонович Неустроев | Sergey Tikhonovich Neustroev | Неустроев Сергей Тихонович |

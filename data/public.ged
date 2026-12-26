@@ -27126,6 +27126,101 @@
 1 SOUR @S5349@
 1 SOUR @S5350@
 1 FAMS @F5762@
+0 @I5965@ INDI
+1 NAME Ирина Степановна /Неустроева/
+2 GIVN Ирина Степановна
+2 SURN Неустроева
+2 ROMN Irina Stepanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Stepanovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5354@
+2 PAGE Д. 33, л. 57 об.–58, хозяйство № 44, строка 1
+1 FAMS @F5763@
+1 BIRT
+2 DATE 1885
+2 SOUR @S5354@
+3 PAGE Д. 33, л. 57 об.–58, хозяйство № 44, строка 1
+0 @I5966@ INDI
+1 NAME Владимир /Неустроев/
+2 GIVN Владимир
+2 SURN Неустроев
+2 ROMN Vladimir /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5354@
+2 PAGE Д. 33, л. 57 об.–58, хозяйство № 44, строка 2
+1 FAMC @F5763@
+1 BIRT
+2 DATE 1919
+2 SOUR @S5354@
+3 PAGE Д. 33, л. 57 об.–58, хозяйство № 44, строка 2
+1 NOTE Отчество сокращено в графе имени. Не раскрыто по отчеству брата.
+0 @I5967@ INDI
+1 NAME Дмитрий Артемьевич /Неустроев/
+2 GIVN Дмитрий Артемьевич
+2 SURN Неустроев
+2 ROMN Dmitriy Artemyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Artemyevich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5354@
+2 PAGE Д. 33, л. 57 об.–58, хозяйство № 44, строка 3
+1 SOUR @S5355@
+2 PAGE Полное отчество и год рождения
+1 SOUR @S5356@
+2 PAGE Именная карточка № 2401, отчество
+1 FAMC @F5763@
+1 BIRT
+2 DATE 1921
+2 SOUR @S5354@
+3 PAGE Д. 33, л. 57 об.–58, хозяйство № 44, строка 3
+2 SOUR @S5355@
+3 PAGE Год рождения и село Шигаево
+2 SOUR @S5356@
+3 PAGE В карточке другой год рождения, 1920
+2 NOTE В книге и в юбилейной картотеке указан 1921 год. Число и месяц из районной карточки на этот год не перенесены.
+0 @I5968@ INDI
+1 NAME Сергей /Неустроев/
+2 GIVN Сергей
+2 SURN Неустроев
+2 ROMN Sergei /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergei
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5354@
+1 FAMC @F5763@
+1 BIRT
+2 DATE 1927
+0 @F5763@ FAM
+1 WIFE @I5965@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5966@
+2 SOUR @S5354@
+3 PAGE Д. 33, л. 57 об.–58, хозяйство № 44, строка 2, в графе родства сын главы
+1 CHIL @I5967@
+2 SOUR @S5354@
+3 PAGE Д. 33, л. 57 об.–58, хозяйство № 44, строка 3, в графе родства сын главы
+1 CHIL @I5968@
+2 SOUR @S5354@
+3 PAGE Д. 33, л. 57 об.–58, хозяйство № 44, строка 4, в графе родства сын главы
+1 _STATUS CONFIRMED
+1 SOUR @S5354@
+2 PAGE Строки 1–4, графа родства с главой хозяйства
 0 @F5762@ FAM
 1 HUSB @I5963@
 1 WIFE @I5964@
@@ -27188,4 +27283,17 @@
 1 PUBL ЦАМО, ф. 8224, оп. 81012, д. 13. Список от 15 марта 1943 г., кадр 3 из 3, № 33. Цифровой образ.
 1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1992555343/
 1 NOTE https://obd-memorial.ru/html/info.htm?id=1992555343
+0 @S5354@ SOUR
+1 TITL Шигаево. Похозяйственная книга за 1940–1942 гг. Двор Ирины Степановны Неустроевой
+1 PUBL Архив Сузунского района, ф. 66, оп. 3, д. 33, л. 57 об.–58 по подписи архива, хозяйство № 44. Скан в карточке № 2401.
+1 NOTE https://suzun-spr.ru/residents/neustroev_dmitry-2401/
+1 NOTE Строки 1–4. В строках 2–4 названо родство с главой. Отчества сыновей сокращены. Для Владимира и Сергея полную форму ещё нужно установить.
+0 @S5355@ SOUR
+1 TITL Неустроев Дмитрий Артемьевич. Юбилейная картотека ЦАМО
+1 PUBL Шкаф 41, ящик 24, документ № 189. Указатель POISK.RE, запись 1512867289.
+1 NOTE https://poisk.re/awards/anniversaries/1512867289
+0 @S5356@ SOUR
+1 TITL Сузунский мемориал. Неустроев Дмитрий Артемьевич
+1 PUBL Энциклопедия Сузунского района, карточка № 2401. Текст составителя и прикреплённая книга расходятся в годе рождения.
+1 NOTE https://suzun-spr.ru/residents/neustroev_dmitry-2401/
 0 TRLR
