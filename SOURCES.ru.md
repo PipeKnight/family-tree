@@ -838,7 +838,7 @@
 
 ## Битки и Верхний Тагил: две войны и репрессии
 
-[Исследование](research/bitki-tagil-open-sources.ru.md) · [Журнал 103 вариантов запроса](research/bitki-tagil-queries.tsv). Числа в журнале показывают количество видимых результатов на странице, включая тёзок. Связи с древом разобраны по каждому документу в исследовании.
+[Исследование](research/bitki-tagil-open-sources.ru.md) · [Журнал 103 вариантов запроса](research/bitki-tagil-queries.tsv). В журнале разделены первая страница и полная выдача «Поиск.Ре», включая тёзок. Связи с древом разобраны по каждому документу в исследовании.
 
 | Группа | Документ или запись | Что установлено |
 | --- | --- | --- |
@@ -854,6 +854,17 @@
 | БТ-10 · Битки, документы родных и призыв | [Евдокия Павловна](https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie1535207036/) · [Евдокия Васильевна](https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie1534403720/) · [Третья карточка](https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie1531068174/) · [послевоенном опросе Ивана Дмитриевича Неустроева](https://obd-memorial.ru/html/info.htm?id=66821271) · [Биткам в списках пересылки](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1992555343/) · [наградная запись](https://pamyat-naroda.ru/heroes/podvig-chelovek_yubileinaya_kartoteka1512867491/) · [двором Ивана и Меланьи](https://suzun-spr.ru/residents/neustroev_mikhail-2589/) | В наградных записях другие отчества Евдокии. Михаила Ивановича требуется проверить по составу двора. |
 
 [Ссылки на карточки, контрольные записи и ограничения по каждой базе](research/bitki-tagil-open-sources.ru.md#охват-и-ограничения). [Военные документы Первой мировой по Уралу](research/bitki-tagil-open-sources.ru.md#глинских) · [Что проверялось по сибирским однофамильцам](research/bitki-tagil-open-sources.ru.md#битки-и-первая-мировая).
+
+### Гражданская война. Авдеевка
+
+- [Список потерь РККА, 1926, с. 371](https://istmat.org/files/uploads/32420/spisok_poter_rkka.pdf#page=370). Фёдор Фёдорович Немыкин из Авдеевки Корочанского уезда погиб 11–16 января 1919 г. Исключён как отец Людмилы. Родство с Никитой не установлено. На [с. 373](https://istmat.org/files/uploads/32420/spisok_poter_rkka.pdf#page=372) проверены Неустроевы, прямой привязки к Биткам нет.
+- [Ю. А. Бугров, М. С. Лагутич, Курская книга памяти РККА, 2013](https://old-kursk.ru/book/book_mem1919/index.html). [Н, № 7](https://old-kursk.ru/book/book_mem1919/grw005.html#litera-n) указывает один день. [Комментарий к именному списку](https://old-kursk.ru/book/book_mem1919/grw004.html) и [библиография](https://old-kursk.ru/book/book_mem1919/grw006.html). Производная публикация.
+
+### Вторая мировая. Дополнительные указатели
+
+- [Дрезден, сведения об источниках](https://www.stsg.de/cms/dokstelle/content/auskuenfte/sowjetische-buerger/kriegsgefangene/kriegsgefangene-ehemalige-sowjetische-buerger) · [Nemyk](https://www.stsg.de/cms/dokstelle/content/auskuenfte/sowjetische-buerger/kriegsgefangene/datenbank/db-kriegsgefangene?suchwort=Nemyk&beginn=Name%20beginnt%20mit) · [Neustr](https://www.stsg.de/cms/dokstelle/content/auskuenfte/sowjetische-buerger/kriegsgefangene/datenbank/db-kriegsgefangene?suchwort=Neustr&beginn=Name%20beginnt%20mit). Через ОБД сверены [Андрей Иванович](https://obd-memorial.ru/html/info.htm?id=915769012), [Василий Фёдорович](https://obd-memorial.ru/html/info.htm?id=915589422) и [Алексей Фёдорович](https://obd-memorial.ru/html/info.htm?id=300513860) Немыкины. Авдиевка у Андрея без уезда. [Цайтхайн](https://www.stsg.de/cms/zeithain/totenbuecher/totenbuch_sowjetische_kriegsgefangene/totenbuch?suchwort=Nemyk&beginn=Anfangsbuchstabe%20Nachname) называет Алексея Яковлевича. Родство с семьёй из Мышланки не установлено.
+- [Новоуральск, Книга памяти 2025 г., с. 123](https://www.nmuseum.ru/images/banners/война-в-лицах/01-готовая_книга-памяти-2025-сжато.pdf#page=123). Верхний Тагил и годы жизни двух Глинских. [Геннадий Васильевич](https://poisk.re/awards/anniversaries/1513115078) и [Михаил Павлович](https://poisk.re/awards/anniversaries/1513115102) в юбилейном указателе, [служба Михаила](https://poisk.re/person/sailors/5461650). Родители не названы.
+- [Сверка дополнительных разделов «Поиск.Ре»](research/bitki-tagil-open-sources.ru.md#как-читать-журнал). [Эвакуированные в Новосибирскую область](https://archportal.nso.ru/dokumenty-i-fayly/baza-dannykh-evakuirovannye-v-novosibirskuyu-oblast/) и [Арользен](https://arolsen-archives.org/en/archive/online-search/) — описания баз, поимённая проверка не завершена.
 
 ### Лишение прав, раскулачивание и спецпереселения
 
