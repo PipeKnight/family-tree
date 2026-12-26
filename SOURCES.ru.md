@@ -186,7 +186,9 @@
 
 ### Талдомский призыв Петра Ломанова 29 августа 1941 года
 
-[Проверка двух маршрутов](research/maternal-taldom.ru.md) · [Журнал по разделам и вариантам фамилий](research/maternal-taldom-checks.tsv) · [Черновик запроса](requests/taldom-1941-petr-conscription.md)
+[Проверка двух маршрутов](research/maternal-taldom.ru.md) · [Журнал по разделам и вариантам фамилий](research/maternal-taldom-checks.tsv) · [Статус запроса](requests/taldom-1941-petr-conscription.md)
+
+[Справочник РЭУ им. Г. В. Плеханова](https://www.rea.ru/structure/departments/otdel-mobilizatsionnoy-podgotovki/informatsiya-o-voennyih-komissariatah) и [перечень военных комиссариатов Московской области, строка 4](https://www.usaaa.ru/students/voinskii-uchet/voennye-komissariaty/mo.pdf#page=1) дают основной адрес объединённого военкомата для запроса по Талдому. Сохранность документов за август 1941 года предстоит выяснить у хранителя.
 
 | Вид источника | Сведения и границы вывода |
 | --- | --- |
@@ -196,6 +198,32 @@
 | Указатели Gen45 [15884](https://www.gen45.ru/unit/1285-strelkovyj-polk-1-moskovskoj-strelkovoj-divizii-narodnogo-opolcheniya-15884/) и [60000984](https://www.gen45.ru/unit/1285-strelkovyj-polk-60000984/) | Одинаковые 20 строк, в том числе Лев Белов и Павел Воробьёв. Буква Л в открытом фрагменте отсутствует. |
 | Указатели ОБД, ЦАМО, ф. 58, [оп. 977531, д. 77](https://obd-memorial.ru/html/info.htm?id=67342188) и [оп. 18002, д. 1484](https://obd-memorial.ru/html/info.htm?id=78568182), [повтор первой записи](https://poisk.re/loss/prisoners/67342188). [Талдомская книга, О](https://alaz.moy.su/TXT/O.htm) и [Костромская книга памяти, т. 9, с. 69](https://kosgvk.ru/wp-content/uploads/2020/05/tom_9.pdf#page=69) | Николай Окунев, 1914, лагерный № 38200. Вторая запись даёт шталаг 352, Масюковщину и 20.04.1943. В первом указателе названо отчество Николаевич. Сводки расходятся в месте рождения. Связь со служившим в 355-й роте требует проверки. |
 | [POISK.RE, условия и выдачи](research/maternal-taldom-checks.tsv), [1913](https://poisk.re/loss/1398621) и [1926](https://poisk.re/awards/anniversaries/1517358271). [ЦАМО, Кемеровский ВПП, оп. 573043, д. 6, л. 60, № 5](https://obd-memorial.ru/html/info.htm?id=1150707697) | Оба Петра других лет рождения. По Павлу повторно сверены 1903 год, Мариинский РВК и отправка в Красноярск. В POISK.RE по полному имени эта запись не вернулась. Принадлежность Павла к Лукьянову остаётся открытой. |
+
+### Сводки 33-й армии и журналы 286-й дивизии
+
+[Пётр Ломанов и Гавриил Волков, чтение документов](research/maternal-army-reports.ru.md) · [Журнал с шифрами, поисковыми запросами и результатами](research/maternal-army-checks.tsv)
+
+**Пётр Константинович Ломанов.** Сводки относятся к возможной части назначения. Чтобы связать Петра с полком, нужен именной документ. Два экземпляра одной сводки учитываются один раз.
+
+| Источник | Что установлено |
+| --- | --- |
+| ЦАМО, ф. 219, оп. 679, д. 60, сводки штаба 33-й армии [29 августа](https://pamyat-naroda.ru/documents/view/?id=113199277), [31 августа](https://pamyat-naroda.ru/documents/view/?id=113199279), [1 сентября](https://pamyat-naroda.ru/documents/view/?id=113199280) и [экземпляр 1 сентября, ф. 398, оп. 9308, д. 20, л. 429](https://pamyat-naroda.ru/documents/view/?id=454761604) | Подход эшелонов и прибытие 971 человека в 1-ю дивизию. У экземпляра на л. 7 дата в карточке портала 4 сентября расходится с датой заголовка 1 сентября. |
+| Сводка № 69 от 02.09.1941, п. 1б, [ф. 219, л. 10](https://pamyat-naroda.ru/documents/view/?id=113199282) и [ф. 398, кадр 1](https://pamyat-naroda.ru/documents/view/?id=454761636) | Прямое соответствие 3-го и 1285-го стрелковых полков. В графах личного учёта Петра такой записи пока нет. |
+| Сводка № 70 от 03.09, [л. 12](https://pamyat-naroda.ru/documents/view/?id=113199283) и [л. 440](https://pamyat-naroda.ru/documents/view/?id=454761637), затем [04.09](https://pamyat-naroda.ru/documents/view/?id=113199284) и [05.09](https://pamyat-naroda.ru/documents/view/?id=113199285) | В двух копиях № 70 различаются номера «1825» и «1285». Сообщается о пополнении дивизии, включая 980 красноармейцев. В последующих сводках есть сведения об обучении и сопровождающей команде. |
+| [Характеристика 60-й дивизии от 11.08.1942](https://pamyat-naroda.ru/documents/view/?id=136681241), ф. 310, оп. 4376, д. 64, л. 75–76. [Карта 33-й армии](https://pamyat-naroda.ru/documents/view/?id=134862314), ф. 388, оп. 8712, д. 26 | В поздней характеристике указано 15.08.1941. Точная дата приказа о переименовании не установлена. Карта за сентябрь не устанавливает место службы Петра. |
+| Справочник «Памяти народа», [3-й](https://pamyat-naroda.ru/warunit/id15025/) и [1285-й](https://pamyat-naroda.ru/warunit/id15884/) полки [1-й Московской дивизии народного ополчения](https://pamyat-naroda.ru/warunit/id3082/), затем [1285-й полк](https://pamyat-naroda.ru/warunit/id11796/) [60-й дивизии](https://pamyat-naroda.ru/warunit/id1713/) | В справочнике смена номера полка приходится на 1 сентября, переход к 60-й дивизии на 26 сентября. |
+
+Вторичные списки [«Сети истории» по 1285-му полку](https://www.historynetwork.ru/Persons/list.asp?PositionFullID=21157) и [по Петушкам](https://kp-petushki.narod.ru/dno1.htm) не содержат искомых фамилий Петра, Бекасова и Хонина. Оба перечня выборочные.
+
+**Гавриил Алексеевич Волков.** Уточнены обстоятельства выбытия из части. Причина направления, поступление в медсанбат и дальнейшая судьба остаются неизвестными.
+
+| Источник | Что установлено |
+| --- | --- |
+| [Указатель полка, № 5072900](https://pamyat-naroda.ru/heroes/isp-chelovek_spisok5072900/), ЦАМО, ф. 7658, оп. 70161с, д. 10. Справочник [34 зсп](https://pamyat-naroda.ru/warunit/id30000668/), [998 сп](https://pamyat-naroda.ru/warunit/id13651/), [345 медсб](https://pamyat-naroda.ru/warunit/id20000531/), [286 сд](https://pamyat-naroda.ru/warunit/id2930/), [6 ск](https://pamyat-naroda.ru/warunit/id5450/) | Даты прибытия и выбытия взяты из именного указателя. Справочник подтверждает подчинение частей на 24 января 1944 года вплоть до 59-й армии. |
+| [Журнал полка, с. 191](https://pamyat-naroda.ru/documents/view/?id=133726532) и журналы дивизии, ф. 1584, оп. 1, [д. 43, кадры 42–43](https://pamyat-naroda.ru/documents/view/?id=130857526), [д. 49, кадры 23, 29 и 33](https://pamyat-naroda.ru/documents/view/?id=150200648) | 998-й полк у Новгорода. 23 января зафиксировано 50 случаев заболеваний по дивизии. 24 января части задержались в пути, наступление началось 25-го. В этих записях нет списка заболевших. |
+| Ф. 7654, оп. 12723сс, д. 1, [№ 6/ОП](https://pamyat-naroda.ru/documents/view/?id=452335688) и [№ 7/ОП](https://pamyat-naroda.ru/documents/view/?id=452335690) от 24.01.1944. Ф. 7658, оп. 55290, д. 6, [л. 8](https://pamyat-naroda.ru/documents/view/?id=452334674) и [л. 9](https://pamyat-naroda.ru/documents/view/?id=452334675) от 23.01.1944 | Приказ дивизии и его изменение подтверждают перенос наступления. Рукописи штаба полка читаются частично, направления Волкова в разобранных строках нет. |
+
+**Книги и каталоги.** [С. 4 тома 12 Калужской книги памяти](https://obd-memorial.ru/html/info.htm?id=406396245) удалось прочитать в отдельной карточке. В выходных данных 560 страниц, в [предыдущей библиографической записи](research/maternal-open-records.ru.md) указано 556. Охват определяется местом захоронения. Именные страницы по Ломановым в томах 6 и 12 ещё предстоит проверить. [Вход в базу Кузбасса](https://kemrsl.ru/vsekuzbasskaya-kniga-pamyati.html) открывается, [каталог](https://opac.kemrsl.ru/) требует Firefox. [Портал библиотек](https://lib42.ru/resursy/) и [уведомление о Фёдоре Ломанове](https://gwar.mil.ru/heroes/chelovek_gospital21491780/) при повторной проверке недоступны из-за сертификатов. [«Подвиг народа»](https://podvignaroda.ru/?#tab=navPeople_search) открывает форму поиска. В ГАКО повторно сверены описания [Лукьянова](https://archive.admoblkaluga.ru/gako/object/7772574) и [Юрьевского](https://archive.admoblkaluga.ru/gako/object/7773126). Результаты проверок отдельных страниц и каналов обращения перечислены в [журнале](research/maternal-army-checks.tsv).
 
 ### Госпиталь 2943, состав войск и Книга памяти Кузбасса
 
@@ -220,7 +248,7 @@
 **Каналы архивных запросов**
 
 - [Красноярский архив](requests/krasnoyarsk-1943-lomanov-profintern.md) · [ответ библиотеки № 5741](https://kraeved.lib.tomsk.ru/page/885/?nom=5741&pn=4) и [справка о запросах](https://zeydele.com/archives/gakk-krasnoyarsk) для предварительного уточнения места хранения и цены. [Формы ГАКК](https://красноярские-архивы.рф/gosudarstvennyi-arkh/ispolnenie-zaprosov/zaprosy-spravki/52) не открылись.
-- [Филиал ЦАМО](requests/tsamo-1944-gavriil-volkov-345.md) · [Военно-медицинский музей](https://milmed.spb.ru/arkhivnye-spravki/) и [«Бессмертный полк»](https://www.moypolk.ru/page/archives) указывают адрес. На ВГД опубликованы [уведомление о закрытии ящика](https://forum.vgd.ru/post/188/32321/p5538177.htm) и [опыт подачи через Минобороны](https://forum.vgd.ru/post/188/32321/p5745962.htm). [Кабинет](https://lkg.mil.ru/), [приёмная](https://letters.mil.ru/electronic_reception.htm) и [заказные письма](https://zakaznoe.pochta.ru/) при проверке недоступны. [Порядок почтовой отправки в госорганы](https://info.pochta.ru/support/letters/to-government).
+- [Филиал ЦАМО](requests/tsamo-1944-gavriil-volkov-345.md) · [Военно-медицинский музей](https://milmed.spb.ru/arkhivnye-spravki/) и [«Бессмертный полк»](https://www.moypolk.ru/page/archives) указывают адрес. На ВГД опубликованы [уведомление о закрытии ящика](https://forum.vgd.ru/post/188/32321/p5538177.htm) и [опыт подачи через Минобороны](https://forum.vgd.ru/post/188/32321/p5745962.htm). [Кабинет](https://lkg.mil.ru/) и [приёмная](https://letters.mil.ru/electronic_reception.htm) при повторной проверке недоступны из-за сертификатов. [Сервис заказных писем](https://zakaznoe.pochta.ru/) открывается и предлагает подключение через Госуслуги. Возможность доставки в филиал не установлена. [Порядок почтовой отправки в госорганы](https://info.pochta.ru/support/letters/to-government).
 
 ### Кемерово, Красноярск и 345-й медсанбат
 
