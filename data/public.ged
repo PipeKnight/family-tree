@@ -2056,6 +2056,9 @@
 3 GIVN Fyodor Ivanovich
 3 SURN Merinov
 1 _IDENTITY RECORD_1841
+1 SOUR @S50@
+1 SOUR @S5386@
+1 SOUR @S5387@
 0 @I76@ INDI
 1 NAME Анисья Спиридонова /Меринова/
 2 GIVN Анисья Спиридонова
@@ -2065,11 +2068,13 @@
 3 GIVN Anisya Spiridonova
 3 SURN Merinova
 1 SEX F
-1 _STATUS HYPOTHESIS
+1 _STATUS CONFIRMED
 1 SOUR @S30@
 1 _PUBLIC Y
 1 BIRT
 2 DATE 1836
+2 _STATUS HYPOTHESIS
+2 SOUR @S30@
 2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
 1 FAMS @F42@
 1 NAME Анисья Спиридоновна /Меринова/
@@ -2080,6 +2085,10 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Anisya Spiridonovna
 3 SURN Merinova
+1 SOUR @S50@
+1 SOUR @S5386@
+1 SOUR @S5387@
+1 NOTE Имя и отчество подтверждают метрики детей. Фамилия Меринова по семье мужа, добрачная неизвестна. Год рождения из схемы требует проверки.
 0 @I77@ INDI
 1 NAME Иван Фёдоров /Меринов/
 2 GIVN Иван Фёдоров
@@ -2259,7 +2268,18 @@
 1 HUSB @I75@
 1 WIFE @I76@
 1 CHIL @I77@
+2 SOUR @S50@
 1 SOUR @S50@
+1 CHIL @I5994@
+2 SOUR @S5387@
+1 CHIL @I5993@
+2 SOUR @S5386@
+1 MARR Y
+2 SOUR @S50@
+2 SOUR @S5386@
+1 SOUR @S5387@
+1 SOUR @S5386@
+1 NOTE В трёх метриках совпала супружеская пара. В 1870 г. спорно чтение гласной в фамилии отца. Дата венчания неизвестна.
 0 @F43@ FAM
 1 _STATUS HYPOTHESIS
 1 SOUR @S30@
@@ -27645,6 +27665,614 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5383@
 2 SOUR @S5385@
+0 @I5993@ INDI
+1 NAME Ольга Фёдорова /Меринова/
+2 GIVN Ольга Фёдорова
+2 SURN Меринова
+2 ROMN Olga Fyodorova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Fyodorova
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5386@
+1 BIRT
+2 DATE 9 JUL 1876
+2 SOUR @S5386@
+2 NOTE 27.06.1876 по старому стилю.
+1 CHR
+2 DATE 11 JUL 1876
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 SOUR @S5386@
+2 NOTE 29.06.1876 по старому стилю.
+1 FAMC @F42@
+0 @I5994@ INDI
+1 NAME Севастиан Фёдоров /Меринов/
+2 GIVN Севастиан Фёдоров
+2 SURN Меринов
+2 ROMN Sevastian Fyodorov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sevastian Fyodorov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5387@
+1 BIRT
+2 DATE 26 DEC 1870
+2 SOUR @S5387@
+2 NOTE 14.12.1870 по старому стилю.
+1 CHR
+2 DATE 27 DEC 1870
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 SOUR @S5387@
+2 NOTE 15.12.1870 по старому стилю.
+1 FAMC @F42@
+1 NOTE В записи отца возможен вариант Муринов. В 1873 и 1876 гг. у той же пары читается Меринов.
+0 @I5995@ INDI
+1 NAME Севастиан Фёдоров /Меринов/
+2 GIVN Севастиан Фёдоров
+2 SURN Меринов
+2 ROMN Sevastian Fyodorov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sevastian Fyodorov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5388@
+1 FAMS @F5771@
+1 FAMC @F5772@
+1 ASSO @I5994@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5388@
+2 SOUR @S5387@
+0 @I5996@ INDI
+1 NAME Татиана Иларионова
+2 GIVN Татиана Иларионова
+2 ROMN Tatiana Ilarionova
+3 TYPE Cyrillic transliteration
+3 GIVN Tatiana Ilarionova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5388@
+1 FAMS @F5771@
+1 FAMC @F5773@
+0 @I5997@ INDI
+1 NAME Фёдор Иванов /Меринов/
+2 GIVN Фёдор Иванов
+2 SURN Меринов
+2 ROMN Fyodor Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5388@
+1 FAMS @F5772@
+0 @I5998@ INDI
+1 NAME Иларион Михаилов
+2 GIVN Иларион Михаилов
+2 ROMN Ilarion Mikhailov
+3 TYPE Cyrillic transliteration
+3 GIVN Ilarion Mikhailov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5388@
+1 FAMS @F5773@
+0 @I5999@ INDI
+1 NAME Ольга Фёдорова /Меринова/
+2 GIVN Ольга Фёдорова
+2 SURN Меринова
+2 ROMN Olga Fyodorova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Fyodorova
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5389@
+1 FAMS @F5774@
+1 FAMC @F5775@
+1 ASSO @I5993@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5389@
+2 SOUR @S5386@
+0 @I6000@ INDI
+1 NAME Иоанн Адрианов /Мыльников/
+2 GIVN Иоанн Адрианов
+2 SURN Мыльников
+2 ROMN Ioann Adrianov /Mylnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Adrianov
+3 SURN Mylnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5389@
+1 FAMS @F5774@
+1 FAMC @F5776@
+0 @I6001@ INDI
+1 NAME Фёдор Иванов /Меринов/
+2 GIVN Фёдор Иванов
+2 SURN Меринов
+2 ROMN Fyodor Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5389@
+1 FAMS @F5775@
+0 @I6002@ INDI
+1 NAME Адриан Сергиев /Мыльников/
+2 GIVN Адриан Сергиев
+2 SURN Мыльников
+2 ROMN Adrian Sergiev /Mylnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Adrian Sergiev
+3 SURN Mylnikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5389@
+1 FAMS @F5776@
+0 @I6003@ INDI
+1 NAME Артемий Иванов /Меринов/
+2 GIVN Артемий Иванов
+2 SURN Меринов
+2 ROMN Artemiy Ivanov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Artemiy Ivanov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5390@
+1 FAMS @F5777@
+0 @I6004@ INDI
+1 NAME Евфросиния Яковлева
+2 GIVN Евфросиния Яковлева
+2 ROMN Evfrosiniya Yakovleva
+3 TYPE Cyrillic transliteration
+3 GIVN Evfrosiniya Yakovleva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5390@
+1 FAMS @F5777@
+0 @I6005@ INDI
+1 NAME Иоанн Артемиев /Меринов/
+2 GIVN Иоанн Артемиев
+2 SURN Меринов
+2 ROMN Ioann Artemiev /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Artemiev
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5390@
+1 BIRT
+2 DATE 25 AUG 1873
+2 SOUR @S5390@
+2 NOTE 13.08.1873 по старому стилю.
+1 CHR
+2 DATE 27 AUG 1873
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 SOUR @S5390@
+2 NOTE 15.08.1873 по старому стилю.
+1 FAMC @F5777@
+0 @I6006@ INDI
+1 NAME Павел Алексеев /Меринов/
+2 GIVN Павел Алексеев
+2 SURN Меринов
+2 ROMN Pavel Alekseev /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Alekseev
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5391@
+1 FAMS @F5778@
+0 @I6007@ INDI
+1 NAME Анастасия Спиридонова
+2 GIVN Анастасия Спиридонова
+2 ROMN Anastasiya Spiridonova
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Spiridonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5391@
+1 FAMS @F5778@
+0 @I6008@ INDI
+1 NAME Евфимий Павлов /Меринов/
+2 GIVN Евфимий Павлов
+2 SURN Меринов
+2 ROMN Evfimiy Pavlov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Evfimiy Pavlov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5391@
+1 BIRT
+2 DATE 21 JUL 1875
+2 SOUR @S5391@
+2 NOTE 09.07.1875 по старому стилю.
+1 CHR
+2 DATE 22 JUL 1875
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 SOUR @S5391@
+2 NOTE 10.07.1875 по старому стилю.
+1 FAMC @F5778@
+0 @I6009@ INDI
+1 NAME Матвей /Меринов/
+2 GIVN Матвей
+2 SURN Меринов
+2 ROMN Matvey /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5392@
+1 FAMS @F5779@
+0 @I6010@ INDI
+1 NAME Пелагия Михаилова
+2 GIVN Пелагия Михаилова
+2 ROMN Pelagiya Mikhailova
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Mikhailova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5392@
+1 FAMS @F5779@
+1 FAMC @F5780@
+0 @I6011@ INDI
+1 NAME Михаил Иоаннов
+2 GIVN Михаил Иоаннов
+2 ROMN Mikhail Ioannov
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ioannov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5392@
+1 FAMS @F5780@
+0 @I6012@ INDI
+1 NAME Вукол Петров /Меринов/
+2 GIVN Вукол Петров
+2 SURN Меринов
+2 ROMN Vukol Petrov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vukol Petrov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5393@
+1 FAMS @F5781@
+0 @I6013@ INDI
+1 NAME Мария Евгениева
+2 GIVN Мария Евгениева
+2 ROMN Mariya Evgenieva
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Evgenieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5393@
+1 FAMS @F5781@
+1 FAMC @F5782@
+0 @I6014@ INDI
+1 NAME Евгений Григорьев
+2 GIVN Евгений Григорьев
+2 ROMN Evgeniy Grigoryev
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniy Grigoryev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5393@
+1 FAMS @F5782@
+0 @I6015@ INDI
+1 NAME Матвей Адрианов /Меринов/
+2 GIVN Матвей Адрианов
+2 SURN Меринов
+2 ROMN Matvey Adrianov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey Adrianov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5394@
+1 FAMS @F5783@
+1 FAMC @F5784@
+0 @I6016@ INDI
+1 NAME Александра Аксениева
+2 GIVN Александра Аксениева
+2 ROMN Aleksandra Aksenieva
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Aksenieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5394@
+1 FAMS @F5783@
+1 FAMC @F5785@
+0 @I6017@ INDI
+1 NAME Адриан Иоаннов /Меринов/
+2 GIVN Адриан Иоаннов
+2 SURN Меринов
+2 ROMN Adrian Ioannov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Adrian Ioannov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5394@
+1 FAMS @F5784@
+0 @I6018@ INDI
+1 NAME Аксений Игнатиев /Ждановских/
+2 GIVN Аксений Игнатиев
+2 SURN Ждановских
+2 ROMN Akseniy Ignatiev /Zhdanovskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Akseniy Ignatiev
+3 SURN Zhdanovskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5394@
+1 FAMS @F5785@
+0 @I6019@ INDI
+1 NAME Андрей Ефремов /Меринов/
+2 GIVN Андрей Ефремов
+2 SURN Меринов
+2 ROMN Andrey Efremov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Efremov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1878
+2 SOUR @S5395@
+2 NOTE Расчёт по возрасту 18 лет 13 октября 1896 г. ст. ст. Возможны 1877 и 1878 годы.
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5395@
+1 FAMS @F5786@
+1 FAMC @F5787@
+2 PEDI foster
+0 @I6020@ INDI
+1 NAME Евдокия Фёдорова /Романова/
+2 GIVN Евдокия Фёдорова
+2 SURN Романова
+2 ROMN Evdokiya Fyodorova /Romanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Fyodorova
+3 SURN Romanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5395@
+1 FAMS @F5786@
+1 FAMC @F5788@
+0 @I6021@ INDI
+1 NAME Трофим
+2 GIVN Трофим
+2 ROMN Trofim
+3 TYPE Cyrillic transliteration
+3 GIVN Trofim
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5395@
+1 FAMS @F5787@
+0 @I6022@ INDI
+1 NAME Фёдор Григорьев /Романов/
+2 GIVN Фёдор Григорьев
+2 SURN Романов
+2 ROMN Fyodor Grigoryev /Romanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Grigoryev
+3 SURN Romanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5395@
+1 FAMS @F5788@
+0 @F5771@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5995@
+1 WIFE @I5996@
+1 MARR
+2 DATE 5 FEB 1893
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 24.01.1893 по старому стилю.
+2 SOUR @S5388@
+1 SOUR @S5388@
+1 NOTE Венчание подтверждено. У родившегося в декабре 1870 г. Севастиана совпал отец, но в день венчания ему было бы 22 года вместо 21. Нужна роспись двора.
+0 @F5772@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5997@
+1 CHIL @I5995@
+2 SOUR @S5388@
+1 SOUR @S5388@
+0 @F5773@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5998@
+1 CHIL @I5996@
+2 SOUR @S5388@
+1 SOUR @S5388@
+0 @F5774@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6000@
+1 WIFE @I5999@
+1 MARR
+2 DATE 23 NOV 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 11.11.1894 по старому стилю.
+2 SOUR @S5389@
+1 SOUR @S5389@
+1 NOTE У невесты и дочери Фёдора и Анисьи совпадают имя, возраст и имя отца с отчеством. Для отождествления нужна роспись семьи. Мать невесты не названа.
+0 @F5775@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6001@
+1 CHIL @I5999@
+2 SOUR @S5389@
+1 SOUR @S5389@
+0 @F5776@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6002@
+1 CHIL @I6000@
+2 SOUR @S5389@
+1 SOUR @S5389@
+0 @F5777@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6003@
+1 WIFE @I6004@
+1 CHIL @I6005@
+2 SOUR @S5390@
+1 MARR Y
+2 SOUR @S5390@
+1 SOUR @S5390@
+0 @F5778@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6006@
+1 WIFE @I6007@
+1 CHIL @I6008@
+2 SOUR @S5391@
+1 MARR Y
+2 SOUR @S5391@
+1 SOUR @S5391@
+1 NOTE Имена сына и отца требуют сверки с другим экземпляром. В строке прямо указаны родители и законный брак.
+0 @F5779@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6009@
+1 WIFE @I6010@
+1 MARR
+2 DATE 29 JAN 1893
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 17.01.1893 по старому стилю.
+2 SOUR @S5392@
+1 SOUR @S5392@
+0 @F5780@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6011@
+1 CHIL @I6010@
+2 SOUR @S5392@
+1 SOUR @S5392@
+0 @F5781@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6012@
+1 WIFE @I6013@
+1 MARR
+2 DATE 30 APR 1893
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 18.04.1893 по старому стилю.
+2 SOUR @S5393@
+1 SOUR @S5393@
+0 @F5782@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6014@
+1 CHIL @I6013@
+2 SOUR @S5393@
+1 SOUR @S5393@
+0 @F5783@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6015@
+1 WIFE @I6016@
+1 MARR
+2 DATE 29 JAN 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 17.01.1894 по старому стилю.
+2 SOUR @S5394@
+1 SOUR @S5394@
+0 @F5784@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6017@
+1 CHIL @I6015@
+2 SOUR @S5394@
+1 SOUR @S5394@
+0 @F5785@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6018@
+1 CHIL @I6016@
+2 SOUR @S5394@
+1 SOUR @S5394@
+0 @F5786@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6019@
+1 WIFE @I6020@
+1 MARR
+2 DATE 25 OCT 1896
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 13.10.1896 по старому стилю.
+2 SOUR @S5395@
+1 SOUR @S5395@
+0 @F5787@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6021@
+1 CHIL @I6019@
+2 SOUR @S5395@
+1 SOUR @S5395@
+1 NOTE В источнике «приёмный сын». Биологический отец и юридическое оформление усыновления неизвестны.
+0 @F5788@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6022@
+1 CHIL @I6020@
+2 SOUR @S5395@
+1 SOUR @S5395@
 0 @F5770@ FAM
 1 HUSB @I5985@
 1 WIFE @I5984@
@@ -27944,4 +28572,57 @@
 1 PUBL Ф. 16196, оп. 1, д. 187, кадр 10060606. Именной указатель. С карточкой ГАСО согласуются полное имя и местность. Для проверки личности нужны возраст и сведения о возвращении.
 1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie11151914/
 1 NOTE https://gwar.mil.ru/heroes/document/10006470/?page_id=10060606
+0 @S5386@ SOUR
+1 TITL ГАСО. Ольга, дочь Фёдора Иванова и Анисьи Спиридоновой, 1876
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 1, д. 286, л. 707 об., ч. I, № 40 женского счёта.
+1 NOTE https://metriki.gaso-ural.ru/show/images/250457/
+1 NOTE 27 и 29 июня 1876 г. ст. ст. Отец записан с фамилией Меринов, мать названа законной женой. Девичья фамилия матери не указана.
+0 @S5387@ SOUR
+1 TITL ГАСО. Севастиан, сын Фёдора Иванова и Анисьи Спиридоновой, 1870
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 3, д. 590, л. 821 об.–822, ч. I, № 95 мужского счёта.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1112006/
+1 NOTE 14 и 15 декабря 1870 г. ст. ст. Чтение фамилии отца Меринов, возможна гласная «у». Сопоставление по обоим супругам, приходу и соседним рождениям 1873 и 1876 гг.
+0 @S5388@ SOUR
+1 TITL ГАСО. Венчание Севастиана и Татианы, 1893
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 206, л. 72 об.–73, ч. II, № 13.
+1 NOTE https://metriki.gaso-ural.ru/show/images/581532/
+1 NOTE 24 января 1893 г. ст. ст. Севастиан, 21 год, сын Фёдора Иванова Меринова. Татиана, 18 лет, дочь Илариона Михаилова. Чтение фамилии её отца требует сверки.
+1 NOTE Поручители на следующем кадре. https://metriki.gaso-ural.ru/show/images/582115/
+0 @S5389@ SOUR
+1 TITL ГАСО. Венчание Иоанна и Ольги, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, л. 695 об.–696, ч. II, № 45.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295703/
+1 NOTE 11 ноября 1894 г. ст. ст. Иоанн, 21 год, сын отставного рядового. Чтение имени отца Адриан и фамилии Мыльников предварительное. Ольга, 18 лет, дочь Фёдора Иванова Меринова.
+0 @S5390@ SOUR
+1 TITL ГАСО. Иоанн, сын Артемия Иванова Меринова, 1873
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 1, д. 259, л. 148 об., ч. I, № 51 мужского счёта.
+1 NOTE https://metriki.gaso-ural.ru/show/images/224121/
+1 NOTE 13 и 15 августа 1873 г. ст. ст. Указана законная жена Евфросиния Яковлева. Другой Иоанн Меринов в том же приходе, № 20, родился в апреле.
+0 @S5391@ SOUR
+1 TITL ГАСО. Июльское крещение в семье Анастасии Спиридоновой, 1875
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 1, д. 274, л. 441 об., ч. I, № 44 мужского счёта.
+1 NOTE https://metriki.gaso-ural.ru/show/images/272454/
+1 NOTE 9 и 10 июля 1875 г. ст. ст. Чтения Евфимий и Павел Алексеев Меринов предварительные. Мать Анастасия Спиридонова. Родство с Анисьей Спиридоновой не установлено.
+0 @S5392@ SOUR
+1 TITL ГАСО. Венчание Матвея и Пелагии, 1893
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 206, л. 69 об.–70, ч. II, № 6.
+1 NOTE https://metriki.gaso-ural.ru/show/images/581737/
+1 NOTE 17 января 1893 г. ст. ст. Матвей Меринов, 31 год, вдовец после первого брака. Отчество перенесено на другую строку, чтение неустойчиво. Пелагия, 23 года, дочь Михаила Иоаннова.
+1 NOTE Поручители на следующем кадре. https://metriki.gaso-ural.ru/show/images/581932/
+0 @S5393@ SOUR
+1 TITL ГАСО. Венчание Вукола и Марии, 1893
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 206, л. 73 об.–74, ч. II, № 16.
+1 NOTE https://metriki.gaso-ural.ru/show/images/581580/
+1 NOTE 18 апреля 1893 г. ст. ст. Вукол Петров Меринов, 19 лет. Мария, 18 лет, дочь Евгения Григорьева. Фамилия её отца требует сверки.
+1 NOTE Поручители на следующем кадре. https://metriki.gaso-ural.ru/show/images/581986/
+0 @S5394@ SOUR
+1 TITL ГАСО. Венчание Матвея и Александры, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, л. 678 об.–679, ч. II, № 3.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1296385/
+1 NOTE 17 января 1894 г. ст. ст. Матвей, 21 год, сын Адриана Иоаннова Меринова. Александра, 16 лет. Предварительное чтение имени отца Аксений Игнатиев Ждановских. Отчество дочери производное.
+0 @S5395@ SOUR
+1 TITL ГАСО. Венчание Андрея и Евдокии, 1896
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 675, л. 399 об.–400, ч. II, № 43.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2270121/
+1 NOTE 13 октября 1896 г. ст. ст. Андрей Ефремов, 18 лет, назван приёмным сыном Трофима. Фамилия жениха читается предварительно как Меринов. Евдокия, 18 лет, дочь умершего Фёдора Григорьева Романова.
 0 TRLR
