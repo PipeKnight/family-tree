@@ -46,6 +46,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Козьмич Волков | Aleksandr Kozmich Volkov | Волков Александр Козьмич |
 | Александр Ларионов | Aleksandr Larionov |  |
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
+| Александр Максимович Маслеников | Aleksandr Maksimovich Maslenikov | Маслеников Александр Максимович |
 | Александр Максимович Масленников | Aleksandr Maksimovich Maslennikov | Масленников Александр Максимович |
 | Александр Михайлов Шпанов | Aleksandr Mihaylov Shpanov | Шпанов Александр Михайлов |
 | Александр Николаев | Aleksandr Nikolaev |  |
