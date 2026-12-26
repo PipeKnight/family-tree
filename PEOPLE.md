@@ -93,6 +93,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анастасия Фомова Солдатова | Anastasiya Fomova Soldatova | Солдатова Анастасия Фомова |
 | Анастасия Яковлева | Anastasia Yakovleva |  |
 | Андрей | Andrey |  |
+| Андрей Афанасьев Молчанов | Andrey Afanasyev Molchanov | Молчанов Андрей Афанасьев |
+| Андрей Афанасьевич Молчанов | Andrey Afanasyevich Molchanov | Молчанов Андрей Афанасьевич |
 | Андрей Евдокимов Волков | Andrey Evdokimov Volkov | Волков Андрей Евдокимов |
 | Андрей Иванов | Andrey Ivanov |  |
 | Андрей Иванович Лупашин | Andrei Ivanovich Lupashin | Лупашин Андрей Иванович |
@@ -297,6 +299,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Димитрий Тимофеев Ломонов | Dimitriy Timofeyev Lomonov | Ломонов Димитрий Тимофеев |
 | Димитрий Тимофеев Романов | Dimitriy Timofeyev Romanov | Романов Димитрий Тимофеев |
 | Димитрий Феодоров Брицын | Dimitriy Feodorov Britsyn | Брицын Димитрий Феодоров |
+| Дмитрий Андреевич Молчанов | Dmitriy Andreevich Molchanov | Молчанов Дмитрий Андреевич |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
 | Дмитрий Покровский |  |  |
@@ -314,6 +317,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евдокия Ефимова Меринова | Evdokiya Efimova Merinova | Меринова Евдокия Ефимова |
 | Евдокия Ефремова | Yevdokiya Yefremova |  |
 | Евдокия Иванова Губанова | Evdokiya Ivanova Gubanova | Губанова Евдокия Иванова |
+| Евдокия Макарова | Evdokiya Makarova |  |
 | Евдокия Максимова | Evdokiya Maksimova |  |
 | Евдокия Матвеева Масленикова | Evdokiya Matveeva Maslenikova | Масленикова Евдокия Матвеева |
 | Евдокия Минеевна Неустроева | Evdokiya Mineevna Neustroeva | Неустроева Евдокия Минеевна |
@@ -398,6 +402,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван | Ivan |  |
 | Иван Андреев | Ivan Andreev |  |
 | Иван Андреев Молчанов | Ivan Andreev Molchanov | Молчанов Иван Андреев |
+| Иван Андреевич Молчанов | Ivan Andreevich Molchanov | Молчанов Иван Андреевич |
 | Иван Васильев | Ivan Vasilev |  |
 | Иван Васильев | Ivan Vasilyev |  |
 | Иван Васильев Ломанов | Ivan Vasilyev Lomanov | Ломанов Иван Васильев |
@@ -563,6 +568,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марина Тимофеевна Масленикова | Marina Timofeevna Maslenikova | Масленикова Марина Тимофеевна |
 | Мария | Mariya |  |
 | Мария Андреева | Mariya Andreeva |  |
+| Мария Андреевна | Mariya Andreevna |  |
 | Мария Васильева | Mariya Vasilieva |  |
 | Мария Владимировна Глинских | Mariya Vladimirovna Glinskikh | Глинских Мария Владимировна |
 | Мария Владимировна Масленникова | Mariya Vladimirovna Maslennikova | Масленникова Мария Владимировна |
