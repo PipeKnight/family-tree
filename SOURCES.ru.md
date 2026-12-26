@@ -855,6 +855,13 @@
 
 [Ссылки на карточки, контрольные записи и ограничения по каждой базе](research/bitki-tagil-open-sources.ru.md#охват-и-ограничения). [Военные документы Первой мировой по Уралу](research/bitki-tagil-open-sources.ru.md#глинских) · [Что проверялось по сибирским однофамильцам](research/bitki-tagil-open-sources.ru.md#битки-и-первая-мировая).
 
+### Лишение прав, раскулачивание и спецпереселения
+
+- [Павел Осипович Масленников](https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/15466/). УР-01 дополнена сведениями о лишении прав в 1924 г. и восстановлении в 1925 г. [Порфирий Алексеевич Клюкин](https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/68234/) из Верхнего Тагила проходит по двум делам. Связь с Афанасьей не доказана.
+- Свердловские Книги памяти в перепечатке. [Александр Максимович Масленников](https://bessmertnybarak.com/books/person/2180755/) · [Иосиф Григорьевич Масленников](https://bessmertnybarak.com/books/person/2180764/) · [Анна Дмитриевна Глинских](https://bessmertnybarak.com/books/person/1956289/) · [Владимир Алексеевич Глинских](https://bessmertnybarak.com/books/person/1956290/). Повтор статьи о священнике, исключение Иосифа как отца Павла и сверка тёзок из Кировградского района.
+- [Фёдор Павлович Немыкин](https://bessmertnybarak.com/books/person/816362/) · [Григорий Васильевич Неустроев](https://bessmertnybarak.com/books/person/1869241/) · [Евдокия Пахомовна Неустроева](https://bessmertnybarak.com/books/person/1375789/) · [Семья Павла Петровича Неустроева](https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/59445/) · [сокращённая запись Евдокии](https://bessmertnybarak.com/books/person/1375788/). Фёдор Павлович погиб в 1937 г. У обеих Евдокий другие отчества. Для Григория подтверждено Шарчино. Связь с Битками не установлена.
+- [Битковский сельсовет, ф. 40](https://guides.rusarchives.ru/node/63007) и [Мышланский сельсовет, ф. 53](https://guides.rusarchives.ru/node/63049). В обоих описаниях названы списки хозяйств и лишенцев. [Проверка по фамилиям и доступность баз](research/bitki-tagil-open-sources.ru.md#поиск-по-спискам), включая [запись Ивана Степановича в РНБ](https://visz.nlr.ru/person/show/1592422).
+
 ## Битки и Сузун: Немыкины и Неустроевы
 
 - [Сводка и порядок проверки](research/bitki-nemykin-neustroev.ru.md): Битки назывались Битковским и Битково. Для поиска важны [списки населённых мест](https://elib.tomsk.ru/purl/1-10180/), [план Черепановского уезда](https://archportal.nso.ru/upload/iblock/dee/dee4fb7cc9b6589f8000b986ab6a2c2a.pdf#page=3) и [справка Битковского сельсовета](https://guides.rusarchives.ru/node/63007).
