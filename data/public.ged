@@ -28326,6 +28326,385 @@
 1 SOUR @S5397@
 2 PAGE Часть III, № 5. Погребение 12 июля ст. ст.
 1 FAMC @F5789@
+0 @I6026@ INDI
+1 NAME Мария Климентьевна /Арсенова/
+2 GIVN Мария Климентьевна
+2 SURN Арсенова
+2 ROMN Mariya Klimentyevna /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Klimentyevna
+3 SURN Arsenova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5410@
+1 SOUR @S5413@
+1 BIRT
+2 DATE 1882
+2 SOUR @S5410@
+1 DEAT
+2 DATE 1947
+2 SOUR @S5410@
+1 FAMS @F5790@
+0 @I6027@ INDI
+1 NAME Марфа Фоминична /Ипокова/
+2 GIVN Марфа Фоминична
+2 SURN Ипокова
+2 ROMN Marfa Fominichna /Ipokova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Fominichna
+3 SURN Ipokova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5410@
+1 SOUR @S5414@
+1 BIRT
+2 DATE 1914
+2 SOUR @S5410@
+1 FAMC @F5790@
+0 @I6028@ INDI
+1 NAME Евдокия Фоминична /Арсенова/
+2 GIVN Евдокия Фоминична
+2 SURN Арсенова
+2 ROMN Evdokiya Fominichna /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Fominichna
+3 SURN Arsenova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5410@
+1 SOUR @S5415@
+1 BIRT
+2 DATE 1917
+2 SOUR @S5410@
+1 FAMC @F5790@
+0 @I6029@ INDI
+1 NAME Александра Фоминична /Арсенова/
+2 GIVN Александра Фоминична
+2 SURN Арсенова
+2 ROMN Aleksandra Fominichna /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Fominichna
+3 SURN Arsenova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5410@
+1 SOUR @S5416@
+1 BIRT
+2 DATE 1924
+1 FAMC @F5790@
+0 @I6030@ INDI
+1 NAME Прасковья Михайловна /Арсенова/
+2 GIVN Прасковья Михайловна
+2 SURN Арсенова
+2 ROMN Praskovya Mikhaylovna /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Mikhaylovna
+3 SURN Arsenova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5411@
+1 SOUR @S5417@
+1 BIRT
+2 DATE 1897
+2 SOUR @S5411@
+1 DEAT
+2 DATE 1937
+2 SOUR @S5411@
+1 FAMS @F5791@
+0 @I6031@ INDI
+1 NAME Анна Фёдоровна /Арсенова/
+2 GIVN Анна Фёдоровна
+2 SURN Арсенова
+2 ROMN Anna Fyodorovna /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Fyodorovna
+3 SURN Arsenova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5411@
+1 BIRT
+2 DATE 1919
+2 SOUR @S5411@
+1 FAMC @F5791@
+0 @I6032@ INDI
+1 NAME Степан Фёдорович /Арсенов/
+2 GIVN Степан Фёдорович
+2 SURN Арсенов
+2 ROMN Stepan Fyodorovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Fyodorovich
+3 SURN Arsenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5411@
+1 BIRT
+2 DATE 1922
+1 FAMC @F5791@
+0 @I6033@ INDI
+1 NAME Анастасия Фёдоровна /Арсенова/
+2 GIVN Анастасия Фёдоровна
+2 SURN Арсенова
+2 ROMN Anastasiya Fyodorovna /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Fyodorovna
+3 SURN Arsenova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5411@
+1 BIRT
+2 DATE 1923
+1 FAMC @F5791@
+0 @I6034@ INDI
+1 NAME Аркадий Фёдорович /Арсенов/
+2 GIVN Аркадий Фёдорович
+2 SURN Арсенов
+2 ROMN Arkadiy Fyodorovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Arkadiy Fyodorovich
+3 SURN Arsenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5411@
+1 BIRT
+2 DATE 1927
+1 FAMC @F5791@
+0 @I6035@ INDI
+1 NAME Павел Алексеевич /Арсенов/
+2 GIVN Павел Алексеевич
+2 SURN Арсенов
+2 ROMN Pavel Alekseevich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Alekseevich
+3 SURN Arsenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5412@
+1 SOUR @S5418@
+1 BIRT
+2 DATE 1890
+2 SOUR @S5412@
+1 FAMS @F5792@
+1 FAMS @F5793@
+0 @I6036@ INDI
+1 NAME Наталья Егоровна
+2 GIVN Наталья Егоровна
+2 ROMN Natalya Egorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Egorovna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5412@
+1 BIRT
+2 DATE 1891
+2 SOUR @S5412@
+1 FAMS @F5792@
+0 @I6037@ INDI
+1 NAME Алексей Павлович /Арсенов/
+2 GIVN Алексей Павлович
+2 SURN Арсенов
+2 ROMN Aleksey Pavlovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Pavlovich
+3 SURN Arsenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5412@
+1 BIRT
+2 DATE 1925
+1 FAMC @F5793@
+0 @I6038@ INDI
+1 NAME Евгений Павлович /Арсенов/
+2 GIVN Евгений Павлович
+2 SURN Арсенов
+2 ROMN Evgeniy Pavlovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniy Pavlovich
+3 SURN Arsenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5412@
+1 BIRT
+2 DATE 1929
+1 FAMC @F5793@
+0 @I6039@ INDI
+1 NAME Нина Павловна /Арсенова/
+2 GIVN Нина Павловна
+2 SURN Арсенова
+2 ROMN Nina Pavlovna /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Pavlovna
+3 SURN Arsenova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5412@
+1 BIRT
+2 DATE 1930
+2 SOUR @S5412@
+1 DEAT
+2 DATE 1938
+2 SOUR @S5412@
+1 FAMC @F5793@
+0 @I6040@ INDI
+1 NAME Тамара Петровна /Костенко/
+2 GIVN Тамара Петровна
+2 SURN Костенко
+2 ROMN Tamara Petrovna /Kostenko/
+3 TYPE Cyrillic transliteration
+3 GIVN Tamara Petrovna
+3 SURN Kostenko
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5412@
+1 BIRT
+2 DATE 1933
+0 @I6041@ INDI
+1 NAME Михаил Егорович /Арапов/
+2 GIVN Михаил Егорович
+2 SURN Арапов
+2 ROMN Mikhail Egorovich /Arapov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Egorovich
+3 SURN Arapov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5412@
+1 BIRT
+2 DATE 1918
+2 SOUR @S5412@
+1 NOTE Указан состав семьи Павла Арсенова. Точная степень родства не установлена.
+0 @I6042@ INDI
+1 NAME Павел Алексеевич /Арсенов/
+2 GIVN Павел Алексеевич
+2 SURN Арсенов
+2 ROMN Pavel Alekseevich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Alekseevich
+3 SURN Arsenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5419@
+1 BIRT
+2 DATE 1890
+2 SOUR @S5419@
+1 ASSO @I6035@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5412@
+2 SOUR @S5419@
+1 NOTE Совпадают ФИО, год рождения и год репрессии. В семейной записи не названо село. Требуется сверка по составу семьи и месту происхождения.
+0 @I6043@ INDI
+1 NAME Фома Тимофеевич /Арсенов/
+2 GIVN Фома Тимофеевич
+2 SURN Арсенов
+2 ROMN Foma Timofeyevich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Foma Timofeyevich
+3 SURN Arsenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5420@
+1 BIRT
+2 DATE 1883
+2 SOUR @S5420@
+1 DEAT
+2 DATE 11 MAR 1930
+2 SOUR @S5420@
+0 @I6044@ INDI
+1 NAME Фёдор Фёдорович /Арсенов/
+2 GIVN Фёдор Фёдорович
+2 SURN Арсенов
+2 ROMN Fyodor Fyodorovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Fyodorovich
+3 SURN Arsenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5421@
+1 BIRT
+2 DATE 1897
+2 SOUR @S5421@
+1 DEAT
+2 DATE 11 MAR 1930
+2 SOUR @S5421@
+0 @F5790@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6026@
+1 CHIL @I6027@
+2 SOUR @S5410@
+3 PAGE Состав семьи, дети, позиция 1
+1 CHIL @I6028@
+2 SOUR @S5410@
+3 PAGE Состав семьи, дети, позиция 2
+1 CHIL @I6029@
+2 SOUR @S5410@
+3 PAGE Состав семьи, дети, позиция 3
+1 SOUR @S5410@
+1 NOTE Дети перечислены у Марии. У Марфы указана фамилия Ипокова в скобках, её значение не пояснено. Имя отца не приведено.
+0 @F5791@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6030@
+1 CHIL @I6031@
+2 SOUR @S5411@
+3 PAGE Состав семьи, дети, позиция 1
+1 CHIL @I6032@
+2 SOUR @S5411@
+3 PAGE Состав семьи, дети, позиция 2
+1 CHIL @I6033@
+2 SOUR @S5411@
+3 PAGE Состав семьи, дети, позиция 3
+1 CHIL @I6034@
+2 SOUR @S5411@
+3 PAGE Состав семьи, дети, позиция 4
+1 SOUR @S5411@
+1 NOTE Четверо детей под общей фамилией Прасковьи. Отец не назван.
+0 @F5792@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6035@
+1 WIFE @I6036@
+1 MARR Y
+2 SOUR @S5412@
+1 SOUR @S5412@
+1 NOTE Наталья Егоровна прямо названа женой. Её фамилия не напечатана.
+0 @F5793@ FAM
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 HUSB @I6035@
+1 CHIL @I6037@
+2 SOUR @S5412@
+3 PAGE Состав семьи, дети, позиция 1
+1 CHIL @I6038@
+2 SOUR @S5412@
+3 PAGE Состав семьи, дети, позиция 2
+1 CHIL @I6039@
+2 SOUR @S5412@
+3 PAGE Состав семьи, дети, позиция 3
+1 SOUR @S5412@
+1 NOTE Алексей, Евгений и Нина перечислены как дети главы. Отчества образованы по отцу. Материнство Натальи не установлено.
 0 @F5789@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6023@
@@ -28705,4 +29084,58 @@
 1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 714, л. 159 об.–160, ч. III, № 5 мужского счёта.
 1 NOTE https://metriki.gaso-ural.ru/show/images/2040133/
 1 NOTE Тот же приход, имя и фамилия отца, чин и статус. 10 и 12 июля ст. ст. В графе возраста неясно сокращение. Место погребения указано как приходское кладбище.
+0 @S5410@ SOUR
+1 TITL Арсенова Мария Климентьевна. Книга памяти жертв политических репрессий в Новосибирской области, вып. 3
+1 PUBL Электронная перепечатка в «Бессмертном бараке», запись 1875098.
+1 NOTE https://bessmertnybarak.com/books/person/1875098/
+1 NOTE Артамоново, высылка в 1931 г. В графе о детях три дочери с отчеством Фоминична. В электронной передаче есть ошибки распознавания названий. Мумышево по указателю.
+0 @S5411@ SOUR
+1 TITL Арсенова Прасковья Михайловна. Книга памяти жертв политических репрессий в Новосибирской области, вып. 3
+1 PUBL Электронная перепечатка в «Бессмертном бараке», запись 1875099.
+1 NOTE https://bessmertnybarak.com/books/person/1875099/
+1 NOTE Из Артамонова в Щуку Парабельского района в 1931 г. В составе семьи четверо детей. Отец не назван.
+0 @S5412@ SOUR
+1 TITL Арсенов Павел Алексеевич. Книга памяти жертв политических репрессий в Новосибирской области, вып. 3
+1 PUBL Электронная перепечатка в «Бессмертном бараке», запись 1875097.
+1 NOTE https://bessmertnybarak.com/books/person/1875097/
+1 NOTE Новосибирский округ, высылка в 1930 г. В составе семьи жена, трое детей под общей фамилией, Тамара Костенко и Михаил Арапов. Степень родства последних двух неясна.
+0 @S5413@ SOUR
+1 TITL Арсенова Мария Климентьевна, 1882. Открытый список
+1 PUBL Указатель по сведениям УВД Томской области. Пересекается с областной Книгой памяти.
+1 NOTE https://ru.openlist.wiki/Арсенова_Мария_Климентьевна_%281882%29
+0 @S5414@ SOUR
+1 TITL Ипокова Марфа Фоминична, 1914. Открытый список
+1 PUBL Указатель по сведениям УВД Томской области. Пересекается с областной Книгой памяти.
+1 NOTE https://ru.openlist.wiki/Ипокова_Марфа_Фоминична_%281914%29
+0 @S5415@ SOUR
+1 TITL Арсенова Евдокия Фоминична, 1917. Открытый список
+1 PUBL Указатель по сведениям УВД Томской области. Пересекается с областной Книгой памяти.
+1 NOTE https://ru.openlist.wiki/Арсенова_Евдокия_Фоминична_%281917%29
+0 @S5416@ SOUR
+1 TITL Арсенова Александра Фоминична, 1924. Открытый список
+1 PUBL Указатель по сведениям УВД Томской области. Пересекается с областной Книгой памяти.
+1 NOTE https://ru.openlist.wiki/Арсенова_Александра_Фоминична_%281924%29
+0 @S5417@ SOUR
+1 TITL Арсенова Прасковья Михайловна, 1897. Открытый список
+1 PUBL Указатель по сведениям УВД Томской области. Пересекается с областной Книгой памяти.
+1 NOTE https://ru.openlist.wiki/Арсенова_Прасковья_Михайловна_%281897%29
+0 @S5418@ SOUR
+1 TITL Арсенов Павел Алексеевич, 1890. Открытый список
+1 PUBL Указатель по сведениям УВД Томской области. Пересекается с областной Книгой памяти.
+1 NOTE https://ru.openlist.wiki/Арсенов_Павел_Алексеевич_%281890%29
+0 @S5419@ SOUR
+1 TITL Арсенов Павел Алексеевич. Книга памяти жертв политических репрессий в Новосибирской области, вып. 4
+1 PUBL Электронная перепечатка в «Бессмертном бараке», запись 1870328.
+1 NOTE https://bessmertnybarak.com/books/person/1870328/
+1 NOTE Артамоново. В публикации разночтение в хронологии ареста и решения. Проверить по делу.
+0 @S5420@ SOUR
+1 TITL Арсенов Фома Тимофеевич. Книга памяти жертв политических репрессий в Новосибирской области, вып. 4
+1 PUBL Электронная перепечатка в «Бессмертном бараке», запись 1870330.
+1 NOTE https://bessmertnybarak.com/books/person/1870330/
+1 NOTE Артамоново. Сведений о жене или детях в выписке нет.
+0 @S5421@ SOUR
+1 TITL Арсенов Фёдор Фёдорович. Книга памяти жертв политических репрессий в Новосибирской области, вып. 4
+1 PUBL Электронная перепечатка в «Бессмертном бараке», запись 1870329.
+1 NOTE https://bessmertnybarak.com/books/person/1870329/
+1 NOTE Артамоново. Сведений о жене или детях в выписке нет.
 0 TRLR

@@ -619,7 +619,10 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(shigaevo.replace("1927", changed))
         for ref, year in (("I5972", "1923"), ("I5973", "1925"), ("I5974", "1928"),
-                          ("I5975", "1930"), ("I5976", "1934")):
+                          ("I5975", "1930"), ("I5976", "1934"),
+                          ("I6029", "1924"), ("I6032", "1922"), ("I6033", "1923"),
+                          ("I6034", "1927"), ("I6037", "1925"), ("I6038", "1929"),
+                          ("I6040", "1933")):
             record = new.replace("I5932", ref).replace("1941", year)
             fixture = self.example.replace(old, record)
             with self.subTest(ref=ref):
