@@ -199,6 +199,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Дмитриев | Vasiliy Dmitriyev |  |
 | Василий Ефимов | Vasiliy Efimov |  |
 | Василий Ефимов Маслеников | Vasily Efimov Maslenikov | Маслеников Василий Ефимов |
+| Василий Ефимович Барышников | Vasiliy Efimovich Baryshnikov | Барышников Василий Ефимович |
 | Василий Иванов | Vasiliy Ivanov |  |
 | Василий Иванов Кузнецов | Vasiliy Ivanov Kuznetsov | Кузнецов Василий Иванов |
 | Василий Иванов Меринов | Vasilii Ivanov Merinov | Меринов Василий Иванов |
@@ -235,9 +236,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
 | Владимир Николаев | Vladimir Nikolayev |  |
 | Владимир Обозный |  |  |
+| Гавриил Алексеевич Волков | Gavriil Alekseevich Volkov | Волков Гавриил Алексеевич |
 | Гавриил Евфимиевич Шибанов | Gavriil Yefimiyevich | Шибанов Гавриил Евфимиевич |
 | Гавриил Иванович Сурков | Gavriil Ivanovich | Сурков Гавриил Иванович |
 | Гавриил Яковлев Кулагин | Gavriil Yakovlev Kulagin | Кулагин Гавриил Яковлев |
+| Гаврил Алексеевич Волков | Gavril Alekseevich Volkov | Волков Гаврил Алексеевич |
 | Гаврил Сергеевич Лупашин | Gavril Sergeyevich Lupashin | Лупашин Гаврил Сергеевич |
 | Гаврил Титов | Gavril Titov |  |
 | Гаврила Карнилов | Gavrila Karnilov |  |
@@ -568,6 +571,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Димитриева | Mariya Dimitrieva |  |
 | Мария Евдокимова Петропавлова | Mariya Evdokimova Petropavlova | Петропавлова Мария Евдокимова |
 | Мария Евдокимовна Волкова | Mariya Evdokimovna | Волкова Мария Евдокимовна |
+| Мария Ефимовна Барышникова | Mariya Efimovna Baryshnikova | Барышникова Мария Ефимовна |
 | Мария Ефимовна Ломанова | Mariya Efimovna Lomanova | Ломанова Мария Ефимовна |
 | Мария Иванова | Mariya Ivanova |  |
 | Мария Ивановна Кулагина | Mariya Ivanovna | Кулагина Мария Ивановна |
@@ -774,6 +778,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Серафима Антоновна Егорова | Serafima Antonovna | Егорова Серафима Антоновна |
 | Серафима Степановна Барышникова | Serafima Stepanovna | Барышникова Серафима Степановна |
 | Сергей Андреевич Иванов | Sergei Andreevich Ivanov | Иванов Сергей Андреевич |
+| Сергей Васильевич Горшков | Sergey Vasilyevich Gorshkov | Горшков Сергей Васильевич |
 | Сергей Викторов | Sergey Viktorov |  |
 | Сергей Ефимович Ломанов | Sergei Efimovich Lomanov | Ломанов Сергей Ефимович |
 | Сергей Ефимович Ломонов | Sergei Efimovich Lomonov | Ломонов Сергей Ефимович |
