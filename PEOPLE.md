@@ -41,6 +41,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Дмитриев | Aleksandr Dmitriev |  |
 | Александр Ефимов | Aleksandr Efimov |  |
 | Александр Иванович Неустроев | Aleksandr Ivanovich Neustroev | Неустроев Александр Иванович |
+| Александр Иванович Носырев | Aleksandr Ivanovich Nosyrev | Носырев Александр Иванович |
 | Александр Карнилов | Aleksandr Karnilov |  |
 | Александр Козьмич Волков | Aleksandr Kozmich Volkov | Волков Александр Козьмич |
 | Александр Ларионов | Aleksandr Larionov |  |
@@ -182,6 +183,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Борис Степанович Барышников | Boris Stepanovich Baryshnikov | Барышников Борис Степанович |
 | Борис Фёдорович Ломанов | Boris Fyodorovich | Ломанов Борис Фёдорович |
 | Валент Фёдоровна Неустроева | Valent Fyodorovna Neustroeva | Неустроева Валент Фёдоровна |
+| Валентин Александрович Неустроев | Valentin Aleksandrovich Neustroev | Неустроев Валентин Александрович |
 | Валентин Васильевич Лупашин | Valentin Vasilevich Lupashin | Лупашин Валентин Васильевич |
 | Валентин Павлович Масленников | Valentin Pavlovich Maslennikov | Масленников Валентин Павлович |
 | Валентин Петрович Ломанов | Valentin Petrovich Lomanov | Ломанов Валентин Петрович |
@@ -247,6 +249,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Вера Степановна Барышникова | Vera Stepanovna Baryshnikova | Барышникова Вера Степановна |
 | Виктор Васильевич Лупашин | Viktor Vasilevich | Лупашин Виктор Васильевич |
 | Виталий Покровский |  |  |
+| Владимир Александрович Неустроев | Vladimir Aleksandrovich Neustroev | Неустроев Владимир Александрович |
 | Владимир Валентинович Масленников | Vladimir Valentinovich Maslennikov | Масленников Владимир Валентинович |
 | Владимир Гриднев |  |  |
 | Владимир Дмитриев | Vladimir Dmitriev |  |
@@ -516,6 +519,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Катерина Иванова | Katerina Ivanova |  |
 | Катерина Фролова | Katerina Frolova |  |
 | Кирилл Феодоров | Kirill Feodorov |  |
+| Клавдия Александровна Носырева | Klavdiya Aleksandrovna Nosyreva | Носырева Клавдия Александровна |
 | Клавдия Григорьевна Горшкова | Klavdiya Grigoryevna Gorshkova | Горшкова Клавдия Григорьевна |
 | Клавдия Николаевна Глинских | Klavdiya Nikolaevna Glinskikh | Глинских Клавдия Николаевна |
 | Козьма Евдокимов Волков |  | Волков Козьма Евдокимов |
@@ -769,6 +773,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Прасковья Матвеева Масленикова | Praskovya Matveeva Maslenikova | Масленикова Прасковья Матвеева |
 | Прасковья Семёнова | Praskovya Semyonova |  |
 | Пётр | Pyotr |  |
+| Пётр Александрович Неустроев | Pyotr Aleksandrovich Neustroev | Неустроев Пётр Александрович |
 | Пётр Алексеевич Кулагин | Pyotr Alekseevich | Кулагин Пётр Алексеевич |
 | Пётр Васильев | Pyotr Vasilyev |  |
 | Пётр Евдокимович Волков | Pyotr Evdokimovich | Волков Пётр Евдокимович |

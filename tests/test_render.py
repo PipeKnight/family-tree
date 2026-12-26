@@ -510,6 +510,13 @@ class RendererTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.build(fixture.replace("25 AUG 2012", "25 AUG 2011"))
 
+        petr = pair.replace("I5928", "I5955").replace("1 FEB 1925", "26 AUG 1920").replace("25 AUG 2012", "22 APR 2005")
+        fixture = self.example.replace(old, petr)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "22 APR 2005")
+        for changed in (petr.replace("1920", "1921"), petr.replace("2005", "2006"), petr.replace("I5955", "I5928")):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, changed))
+
     def test_public_bookmarks_preserve_existing_ids_and_validate_redirects(self):
         records = renderer.parse(self.owner_fixture())
         ids = {person.xref: "p0" if person.xref == renderer.OWNER_XREF else f"p{i + 60}"

@@ -26000,6 +26000,11 @@
 1 FAMC @F5752@
 1 BIRT
 2 DATE 14 DEC 1922
+2 SOUR @S5332@
+3 PAGE В указателе «Артомоново», район «Сузумский»
+2 SOUR @S5334@
+3 PAGE Год и село Артамоново
+2 NOTE Дату даёт также районная карточка. В разных источниках место рождения и место жительства при призыве различаются.
 2 SOUR @S5324@
 3 PAGE Д. 42, л. 79, строка 5
 1 DEAT
@@ -26007,6 +26012,29 @@
 2 SOUR @S5324@
 3 PAGE Именная карточка, дата выбытия
 1 NOTE Даты по карточке № 2590. В карточке назван отец Тихон Савостьянович. Строка в книге зачёркнута.
+1 EVEN
+2 TYPE Окончание военной службы
+2 DATE 29 MAR 1944
+2 SOUR @S5332@
+3 PAGE Лейтенант, графа окончания службы
+2 SOUR @S5324@
+3 PAGE Именная карточка № 2590, март 1944 г.
+2 NOTE Начало службы в офицерской картотеке отнесено к июлю 1941 г., в наградной записи к 1941 г. В районной карточке дата призыва 1 сентября 1942 г. Проверить по оригиналам.
+2 SOUR @S5333@
+3 PAGE Год поступления на службу
+1 EVEN
+2 TYPE Орден Красной Звезды
+2 DATE 6 NOV 1947
+2 SOUR @S5324@
+3 PAGE Именная карточка № 2590, дата награждения
+2 SOUR @S5333@
+3 PAGE Младший лейтенант, 2 оштб 1 Уд. А 1 ПрибФ
+1 EVEN
+2 TYPE Орден Отечественной войны II степени
+2 DATE 6 APR 1985
+2 SOUR @S5334@
+2 SOUR @S5324@
+3 PAGE Именная карточка № 2590
 0 @I5939@ INDI
 1 NAME Ефрем Тихонович /Неустроев/
 2 GIVN Ефрем Тихонович
@@ -26453,4 +26481,188 @@
 1 SOUR @S5326@
 2 PAGE 1877, ч. III, январь, жен. № 2, д. Маюрова
 1 NOTE Анастасия записана женой крестьянина деревни Маюровой. Имя ребёнка в этой записи не названо.
+0 @S5327@ SOUR
+1 TITL Т. Капустина. Память о наших героях
+1 PUBL Сузунская районная газета, 1 мая 2025 г. Рассказ дочери Петра и Клавдии, семейная фотография 1983 г.
+1 NOTE https://suzungazeta.ru/pamjat-o-nashih-gerojah/
+0 @S5328@ SOUR
+1 TITL Сузунский мемориал. Пётр Александрович Неустроев
+1 PUBL Именная карточка № 5223. Даты жизни, место, военная служба и награды.
+1 NOTE https://suzun-spr.ru/residents/neustroev_p_alex-5223/
+0 @S5329@ SOUR
+1 TITL Пётр Александрович Неустроев. Медаль «За боевые заслуги»
+1 PUBL ЦАМО, ф. 33, оп. 687572, д. 2175. Указатель наградных документов, запись 37293056.
+1 NOTE https://poisk.re/awards/37293056
+0 @S5330@ SOUR
+1 TITL Александр Иванович Носырев. Донесение о безвозвратных потерях
+1 PUBL ЦАМО, ф. 58, оп. 818883, д. 460. ОБД «Мемориал», указатель № 50427775.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=50427775
+0 @S5331@ SOUR
+1 TITL Сузунский мемориал. Александр Иванович Носырев
+1 PUBL Карточка № 4438, призыв и гибель. Сопоставлена с указателем ОБД по дате и полку.
+1 NOTE https://suzun-spr.ru/residents/nosyrev_AL_IV-4438/
+0 @S5332@ SOUR
+1 TITL Николай Тихонович Неустроев. Учётно-послужная картотека офицеров
+1 PUBL ЦАМО, шкаф 145, ящик 10. Указатель, запись 5428743.
+1 NOTE https://poisk.re/person/officers/5428743
+0 @S5333@ SOUR
+1 TITL Николай Тихонович Неустроев. Орден Красной Звезды
+1 PUBL ЦАМО, ф. 33, оп. 744808. Графа единицы хранения в указателе «489; 24». Запись 80246127.
+1 NOTE https://poisk.re/awards/80246127
+0 @S5334@ SOUR
+1 TITL Николай Тихонович Неустроев. Орден Отечественной войны II степени
+1 PUBL ЦАМО, юбилейная картотека, шкаф 42, ящик 1, документ 86. Указатель, запись 1512867594.
+1 NOTE https://poisk.re/awards/anniversaries/1512867594
+0 @S5335@ SOUR
+1 TITL Пётр Александрович Неустроев. Орден Отечественной войны II степени
+1 PUBL ЦАМО, юбилейная картотека, шкаф 42, ящик 1, документ 86. Указатель, запись 1512867626.
+1 NOTE https://poisk.re/awards/anniversaries/1512867626
+0 @I5955@ INDI
+1 NAME Пётр Александрович /Неустроев/
+2 GIVN Пётр Александрович
+2 SURN Неустроев
+2 ROMN Pyotr Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Aleksandrovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5327@
+1 SOUR @S5328@
+1 SOUR @S5329@
+1 SOUR @S5335@
+1 FAMS @F5757@
+1 FAMC @F5759@
+1 FAMC @F5760@
+1 BIRT
+2 DATE 26 AUG 1920
+2 SOUR @S5328@
+2 NOTE В справочнике место рождения названо Сузуном по поздней административной сетке. В воспоминаниях к началу войны ему 21 год, по дате карточки 20.
+1 DEAT
+2 DATE 22 APR 2005
+2 SOUR @S5328@
+1 EVEN
+2 TYPE Начало военной службы
+2 DATE SEP 1940
+2 SOUR @S5329@
+3 PAGE Сузунский РВК, ефрейтор, 42 пап РГК
+1 EVEN
+2 TYPE Медаль «За боевые заслуги»
+2 DATE 12 SEP 1945
+2 SOUR @S5328@
+3 PAGE Дата награждения
+2 SOUR @S5329@
+3 PAGE Медаль и часть
+1 EVEN
+2 TYPE Орден Отечественной войны II степени
+2 DATE 6 APR 1985
+2 SOUR @S5328@
+2 SOUR @S5335@
+0 @I5956@ INDI
+1 NAME Клавдия Александровна /Носырева/
+2 GIVN Клавдия Александровна
+2 SURN Носырева
+2 ROMN Klavdiya Aleksandrovna /Nosyreva/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Aleksandrovna
+3 SURN Nosyreva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5327@
+1 FAMS @F5757@
+1 FAMC @F5758@
+0 @I5957@ INDI
+1 NAME Владимир Александрович /Неустроев/
+2 GIVN Владимир Александрович
+2 SURN Неустроев
+2 ROMN Vladimir Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Aleksandrovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5327@
+1 FAMC @F5759@
+1 DEAT
+2 DATE 1942
+2 SOUR @S5327@
+3 PAGE Старший брат Петра
+2 NOTE Воспоминания племянницы. Не объединён с Владимиром Алексеевичем Неустроевым.
+0 @I5958@ INDI
+1 NAME Валентин Александрович /Неустроев/
+2 GIVN Валентин Александрович
+2 SURN Неустроев
+2 ROMN Valentin Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentin Aleksandrovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5327@
+1 FAMC @F5760@
+0 @I5959@ INDI
+1 NAME Александр Иванович /Носырев/
+2 GIVN Александр Иванович
+2 SURN Носырев
+2 ROMN Aleksandr Ivanovich /Nosyrev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ivanovich
+3 SURN Nosyrev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5327@
+1 SOUR @S5330@
+1 SOUR @S5331@
+1 FAMS @F5758@
+1 BIRT
+2 DATE 1904
+2 SOUR @S5330@
+2 SOUR @S5331@
+1 DEAT
+2 DATE 27 JUN 1942
+2 SOUR @S5330@
+2 SOUR @S5331@
+2 NOTE В семейном рассказе указан 1942 год. Число и месяц по совпадающим записям о бойце 54-го гвардейского стрелкового полка.
+1 BURI
+2 PLAC около деревни Мясной Бор, Новгородский район, Ленинградская область
+1 NOTE Место первичного погребения по ОБД № 50427775. В районной карточке область указана по позднему делению. Место смерти отдельно не приведено.
+0 @F5757@ FAM
+1 HUSB @I5955@
+1 WIFE @I5956@
+1 MARR
+2 DATE 1947
+2 SOUR @S5327@
+3 PAGE Брак родителей со слов дочери
+1 _STATUS CONFIRMED
+1 SOUR @S5327@
+0 @F5758@ FAM
+1 HUSB @I5959@
+1 CHIL @I5956@
+2 SOUR @S5327@
+3 PAGE Александр Иванович прямо назван отцом Клавдии
+1 _STATUS CONFIRMED
+1 SOUR @S5327@
+0 @F5759@ FAM
+1 CHIL @I5955@
+2 SOUR @S5327@
+1 CHIL @I5957@
+2 SOUR @S5327@
+1 _STATUS CONFIRMED
+1 SOUR @S5327@
+1 NOTE Владимир назван старшим братом Петра. Родители и полнородность не установлены.
+0 @F5760@ FAM
+1 CHIL @I5955@
+2 SOUR @S5327@
+1 CHIL @I5958@
+2 SOUR @S5327@
+1 _STATUS CONFIRMED
+1 SOUR @S5327@
+1 NOTE Валентин назван братом Петра, вернулся с войны в 1945 г. Связь между Владимиром и Валентином отдельно не засвидетельствована.
 0 TRLR

@@ -31,7 +31,11 @@ class BurialModelTests(unittest.TestCase):
         historical_deaths = {
             "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
         }
-        self.assertEqual(actual, expected | historical_deaths.keys() | {"p936", "p1185", "p1264"})
+        self.assertEqual(actual, expected | historical_deaths.keys() | {"p936", "p1185", "p1264", "p1269"})
+        self.assertEqual(people["p1269"]["death"], {"date": "27 JUN 1942", "place": ""})
+        self.assertEqual(people["p1269"]["burial"], {
+            "date": "", "place": "около деревни Мясной Бор, Новгородский район, Ленинградская область",
+        })
         # Both columns give the same day. Only the burial column names a place.
         self.assertEqual(people["p1264"]["burial"], {"date": "30 JAN 1877", "place": "деревня Маюрова"})
         self.assertEqual(people["p1264"]["death"], {"date": "30 JAN 1877", "place": ""})
