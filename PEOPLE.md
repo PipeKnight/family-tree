@@ -414,6 +414,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Ильин Маслеников | Ivan Ilin Maslenikov | Маслеников Иван Ильин |
 | Иван Кондратьев | Ivan Kondratyev |  |
 | Иван Константинов Ломонов | Ivan Konstantinov Lomonov | Ломонов Иван Константинов |
+| Иван Ламанов | Ivan Lamanov |  |
 | Иван Максимов Масленников | Ivan Maksimov Maslennikov | Масленников Иван Максимов |
 | Иван Нефедов | Ivan Nefedov |  |
 | Иван Николаев | Ivan Nikolayev |  |
