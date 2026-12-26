@@ -25447,6 +25447,8 @@
 1 NOTE https://xn--80afqtgr.xn--p1ai/?page_id=1943
 1 NOTE https://drive.google.com/file/d/0B2vUMeKLxB-0TTJmOE5WYmR4TWM/view?usp=sharing&resourcekey=0-bgOAjRcQRCihcSkHPyJR_w
 1 NOTE Электронная перепечатка той же статьи, т. 5. https://bessmertnybarak.com/books/person/2180755/
+1 NOTE Даты ареста и осуждения также в указателе «Мемориала» через Memsearch. Повтор сведений книги.
+1 NOTE https://www.memsearch.org/ru/search?query=Масленников+Александр+Максимович
 0 @S5318@ SOUR
 1 TITL В. В. Лавринов. Митрополит Петр (Холмогорцев) и его следственное дело 1937 года
 1 PUBL Вестник Екатеринбургской духовной семинарии. 2024. № 45. С. 219, прим. 11.
@@ -26333,4 +26335,122 @@
 1 SOUR @S5325@
 2 PAGE Д. 44, л. 188, строка 1
 1 NOTE В графе родства с главой записаны дети. Имя матери для этих строк не установлено.
+0 @S5326@ SOUR
+1 TITL Битковское, Благовещенская церковь. Метрическая книга, 1875–1877
+1 PUBL Каменский районный архив, ф. Д-92, оп. 1, д. 3. Частичная расшифровка проекта «Родиновед».
+1 NOTE https://rodinoved.ru/bitki/dokumenty/6745-2/
+1 NOTE Л. 58, 79, 210, 214, 322 перечислены для подборки в целом. Привязка записей к листам не опубликована. Скан не сверялся.
+0 @I5950@ INDI
+1 NAME Михаил Николаев /Неустроев/
+2 GIVN Михаил Николаев
+2 SURN Неустроев
+2 ROMN Mikhail Nikolaev /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Nikolaev
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5326@
+1 FAMS @F5755@
+0 @I5951@ INDI
+1 NAME Акилина Никифорова
+2 GIVN Акилина Никифорова
+2 ROMN Akilina Nikiforova
+3 TYPE Cyrillic transliteration
+3 GIVN Akilina Nikiforova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5326@
+1 FAMS @F5755@
+0 @I5952@ INDI
+1 NAME Анисия Михайловна
+2 GIVN Анисия Михайловна
+2 ROMN Anisiya Mikhaylovna
+3 TYPE Cyrillic transliteration
+3 GIVN Anisiya Mikhaylovna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5326@
+2 PAGE 1875, ч. I, январь, жен. № 1, д. Артамонова
+1 FAMC @F5755@
+1 NAME Анисия
+2 GIVN Анисия
+2 TYPE aka
+2 SOUR @S5326@
+3 PAGE 1875, ч. I, январь, жен. № 1, д. Артамонова
+1 NOTE В записи «Анисия». Отчество по прямо названному отцу. Фамилия ребёнка в графе имени не указана.
+1 BIRT
+2 DATE 6 JAN 1875
+2 SOUR @S5326@
+3 PAGE 1875, ч. I, январь, жен. № 1, д. Артамонова
+2 NOTE В метрике 25 декабря по старому стилю. Год 1874 следует из крещения 1 января 1875 г. и соседних декабрьских рождений.
+1 CHR
+2 DATE 13 JAN 1875
+2 SOUR @S5326@
+3 PAGE 1875, ч. I, январь, жен. № 1, д. Артамонова
+2 NOTE В метрике 1 января 1875 г. по старому стилю.
+0 @I5953@ INDI
+1 NAME Иерофей Михайлов /Неустроев/
+2 GIVN Иерофей Михайлов
+2 SURN Неустроев
+2 ROMN Ierofey Mikhaylov /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ierofey Mikhaylov
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5326@
+1 FAMS @F5756@
+0 @I5954@ INDI
+1 NAME Анастасия Саввина
+2 GIVN Анастасия Саввина
+2 ROMN Anastasiya Savvina
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Savvina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5326@
+2 PAGE 1877, ч. III, январь, жен. № 2, д. Маюрова
+1 FAMS @F5756@
+1 DEAT
+2 DATE 30 JAN 1877
+2 AGE 38y
+2 SOUR @S5326@
+3 PAGE 1877, ч. III, январь, жен. № 2, д. Маюрова
+2 NOTE В метрике 18 января по старому стилю, возраст 38 лет.
+1 BURI
+2 DATE 30 JAN 1877
+2 PLAC деревня Маюрова
+1 NOTE По записи № 2 погребена на кладбище деревни Маюровой. В графе погребения отдельно указано 18 января по старому стилю.
+0 @F5755@ FAM
+1 HUSB @I5950@
+1 WIFE @I5951@
+1 MARR Y
+2 SOUR @S5326@
+3 PAGE 1875, ч. I, январь, жен. № 1, д. Артамонова
+1 CHIL @I5952@
+2 SOUR @S5326@
+3 PAGE 1875, ч. I, январь, жен. № 1, д. Артамонова
+1 _STATUS CONFIRMED
+1 SOUR @S5326@
+2 PAGE 1875, ч. I, январь, жен. № 1, д. Артамонова
+1 NOTE Крестьянин деревни Артамоновой и его жена прямо названы родителями Анисии.
+0 @F5756@ FAM
+1 HUSB @I5953@
+1 WIFE @I5954@
+1 MARR Y
+2 SOUR @S5326@
+3 PAGE 1877, ч. III, январь, жен. № 2, д. Маюрова
+1 _STATUS CONFIRMED
+1 SOUR @S5326@
+2 PAGE 1877, ч. III, январь, жен. № 2, д. Маюрова
+1 NOTE Анастасия записана женой крестьянина деревни Маюровой. Имя ребёнка в этой записи не названо.
 0 TRLR
