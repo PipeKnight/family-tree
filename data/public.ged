@@ -27500,6 +27500,65 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5372@
 1 FAMS @F5769@
+0 @I5984@ INDI
+1 NAME Федосья Ивановна /Немыкина/
+2 GIVN Федосья Ивановна
+2 SURN Немыкина
+2 ROMN Fedosya Ivanovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosya Ivanovna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5374@
+1 FAMS @F5770@
+0 @I5985@ INDI
+1 NAME Степан Евгеньевич /Немыкин/
+2 GIVN Степан Евгеньевич
+2 SURN Немыкин
+2 ROMN Stepan Evgenyevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Evgenyevich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5374@
+1 FAMS @F5770@
+0 @I5986@ INDI
+1 NAME Николай Никандрович /Неустроев/
+2 GIVN Николай Никандрович
+2 SURN Неустроев
+2 ROMN Nikolay Nikandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Nikandrovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5375@
+1 SOUR @S5376@
+1 SOUR @S5377@
+1 ASSO @I5969@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5365@
+2 SOUR @S5366@
+2 SOUR @S5375@
+2 SOUR @S5376@
+0 @F5770@ FAM
+1 HUSB @I5985@
+1 WIFE @I5984@
+1 MARR Y
+2 SOUR @S5374@
+3 PAGE С. 4, объявление в двух соседних колонках. Оба супруга названы полностью. Дата и место заключения брака неизвестны.
+1 _STATUS CONFIRMED
+1 SOUR @S5374@
+2 PAGE В газете нет решения суда. Фамилия Федосьи при рождении неизвестна.
 0 @F5766@ FAM
 1 CHIL @I5977@
 2 SOUR @S5370@
@@ -27732,4 +27791,21 @@
 1 TITL Корреспонденция о молочнотоварной ферме. Социалистическая стройка, Сузун
 1 PUBL 23 декабря 1934 г., № 105 (297), с. 3. Скан НГОНБ. По имени названа Мария Шабалина. У её отца и мужа имён нет.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/soc_stroyka/1934/105/3/
+0 @S5374@ SOUR
+1 TITL Объявление Федосьи Ивановны Немыкиной. Колхозная правда, Сузун
+1 PUBL 6 апреля 1955 г., № 41 (2277), с. 4, внизу справа. Скан НГОНБ. Отчество Степана переходит из одной колонки в другую.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1955/041/4/
+0 @S5375@ SOUR
+1 TITL Ремонтники Шарчинского совхоза. Колхозная правда, Сузун
+1 PUBL 20 ноября 1959 г., № 139 (2996), с. 1. Скан НГОНБ. Николай Никандрович и Николай Михайлович Неустроевы перечислены отдельно.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1959/139/
+0 @S5376@ SOUR
+1 TITL Николай Никандрович Неустроев. Фотография С. Балакина с подписью в «Колхозной правде»
+1 PUBL 25 ноября 1959 г., № 141 (2998), с. 1, вверху справа. Скан НГОНБ. Участник бригады по ремонту моторов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1959/141/
+1 NOTE Для проверки родства с Никандром Григорьевичем есть совпадение отчества с именем главы, фамилии и района работы. В книге указаны только шесть из возможных девяти детей. Нужен документ с именем отца.
+0 @S5377@ SOUR
+1 TITL Ремонт моторов в Шарчинском совхозе. Колхозная правда, Сузун
+1 PUBL 23 декабря 1959 г., № 153 (3010), с. 2, две левые колонки. Скан НГОНБ. Два Николая с разными отчествами в одной бригаде.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1959/153/2/
 0 TRLR

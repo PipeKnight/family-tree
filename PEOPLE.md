@@ -724,6 +724,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Иванов | Nikolay Ivanov |  |
 | Николай Иванович Неустроев | Nikolay Ivanovich Neustroev | Неустроев Николай Иванович |
 | Николай Ломанов | Nikolay Lomanov |  |
+| Николай Никандрович Неустроев | Nikolay Nikandrovich Neustroev | Неустроев Николай Никандрович |
 | Николай Павлов Шибанов | Nikolay Pavlov Shibanov | Шибанов Николай Павлов |
 | Николай Петров | Nikolay Petrov |  |
 | Николай Петров Иванов | Nikolay Petrov Ivanov | Иванов Николай Петров |
@@ -865,6 +866,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | София Сергиева | Sofiya Sergieva |  |
 | Степан Александров | Stepan Aleksandrov |  |
 | Степан Григорьев | Stepan Grigorev |  |
+| Степан Евгеньевич Немыкин | Stepan Evgenyevich Nemykin | Немыкин Степан Евгеньевич |
 | Степан Иванов Лагуткин | Stepan Ivanov | Лагуткин Степан Иванов |
 | Степан Матвеев Маслеников | Stepan Matveev Maslenikov | Маслеников Степан Матвеев |
 | Степан Михайлов Шпанов | Stepan Mihaylov Shpanov | Шпанов Степан Михайлов |
@@ -919,6 +921,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федор Сергеевич Лупашин | Fedor Sergeevich Lupashin | Лупашин Федор Сергеевич |
 | Федосия Арсенова | Fedosija Arsjenova |  |
 | Федосья Иванова | Fedosya Ivanova |  |
+| Федосья Ивановна Немыкина | Fedosya Ivanovna Nemykina | Немыкина Федосья Ивановна |
 | Федот Стефанов Маслеников | Fedot Stefanov Maslenikov | Маслеников Федот Стефанов |
 | Фекла Иеротеева | Fekla Ieroteeva |  |
 | Фекла Степановна Горшкова | Fekla Stepanovna | Горшкова Фекла Степановна |
