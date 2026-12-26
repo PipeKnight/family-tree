@@ -31,7 +31,12 @@ class BurialModelTests(unittest.TestCase):
         historical_deaths = {
             "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
         }
-        self.assertEqual(actual, expected | historical_deaths.keys() | {"p936", "p1185", "p1277", "p1279", "p1281", "p1283"})
+        self.assertEqual(actual, expected | historical_deaths.keys() | {"p936", "p1185", "p1277", "p1279", "p1281", "p1283", "p1362"})
+        self.assertEqual(people["p1362"]["name"], "Иван Васильевич Шибаев")
+        self.assertEqual(people["p1362"]["death"], {"date": "7 APR 1945", "place": ""})
+        self.assertEqual(people["p1362"]["burial"], {"date": "", "place": "город Бютов"})
+        self.assertEqual(people["p1363"]["name"], "Мария Шибаева")
+        self.assertEqual(people["p1363"]["burial"], {"date": "", "place": ""})
         self.assertEqual(people["p1283"]["name"], "Федор Максимович Бирюков")
         self.assertEqual(people["p1283"]["burial"], {
             "date": "", "place": "деревня Васильевка, Сталинская область, Украинская ССР",

@@ -425,6 +425,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Васильев | Ivan Vasilyev |  |
 | Иван Васильев Ломанов | Ivan Vasilyev Lomanov | Ломанов Иван Васильев |
 | Иван Васильевич Жиляев | Ivan Vasilyevich Zhilyaev | Жиляев Иван Васильевич |
+| Иван Васильевич Шибаев | Ivan Vasilyevich Shibaev | Шибаев Иван Васильевич |
 | Иван Гаврилов | Ivan Gavrilov |  |
 | Иван Григорьев | Ivan Grigorev |  |
 | Иван Григорьев | Ivan Grigoryev |  |
@@ -617,6 +618,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Степанова Барышникова | Maria Stepanova Baryshnikova | Барышникова Мария Степанова |
 | Мария Степановна Иванова |  | Иванова Мария Степановна |
 | Мария Фёдоровна Меринова | Mariya Fyodorovna Merinova | Меринова Мария Фёдоровна |
+| Мария Шибаева | Mariya Shibaeva |  |
 | Марфа | Marfa |  |
 | Марфа Гаврилова | Marfa Gavrilova |  |
 | Марфа Евтихиева | Marfa Evtikhieva |  |

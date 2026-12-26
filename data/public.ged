@@ -27860,4 +27860,65 @@
 1 _STATUS CONFIRMED
 1 SOUR @S5804@
 2 PAGE Чернозерье, № 12, строки 48–51. Семен и Федор названы братьями Спиридона.
+0 @S5805@ SOUR
+1 TITL ЦАМО. Донесение эвакопункта № 172 от 27 апреля 1945 г. № 55092, Иван Васильевич Шибаев
+1 PUBL Ф. 58, оп. 18003, д. 730. Кадр 5 донесения, файл 00000189.jpg, № 27, инфекционный госпиталь № 3300.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4350532&p=5
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4350562
+1 NOTE На снимке в графе ближайших родственников названа жена Мария Шибаева. Предположительное чтение отчества — Ильинична. Добрачная фамилия неизвестна.
+0 @S5806@ SOUR
+1 TITL ОБД «Мемориал». Именной указатель к донесению эвакопункта № 172, запись 4350562
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4350562
+1 NOTE Указатель к тому же документу. Год рождения указан как 1916. На снимке последняя цифра неясна.
+0 @I6104@ INDI
+1 NAME Иван Васильевич /Шибаев/
+2 GIVN Иван Васильевич
+2 SURN Шибаев
+2 ROMN Ivan Vasilyevich /Shibaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilyevich
+3 SURN Shibaev
+2 SOUR @S5805@
+3 PAGE № 27, графа фамилии, имени и отчества.
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1916
+2 SOUR @S5806@
+3 PAGE ОБД 4350562, год рождения по указателю.
+2 NOTE Село не уточнено. В донесении назван Чернозерский сельсовет по делению времени составления документа.
+1 EVEN
+2 TYPE Поступил в инфекционный госпиталь № 3300
+2 DATE 6 APR 1945
+2 _MILITARY Y
+2 SOUR @S5805@
+3 PAGE № 27, дата поступления.
+1 DEAT
+2 DATE 7 APR 1945
+2 SOUR @S5805@
+3 PAGE № 27, графа даты смерти.
+1 BURI
+2 PLAC город Бютов
+1 SOUR @S5805@
+2 PAGE № 27, графа места погребения. Первичное захоронение.
+1 FAMS @F5803@
+0 @I6105@ INDI
+1 NAME Мария /Шибаева/
+2 GIVN Мария
+2 SURN Шибаева
+2 ROMN Mariya /Shibaeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+3 SURN Shibaeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5805@
+1 FAMS @F5803@
+0 @F5803@ FAM
+1 HUSB @I6104@
+1 WIFE @I6105@
+1 _STATUS CONFIRMED
+1 SOUR @S5805@
+2 PAGE № 27, графа ближайших родственников. Мария Шибаева прямо названа женой Ивана Васильевича.
 0 TRLR
