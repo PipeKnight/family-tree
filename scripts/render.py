@@ -602,6 +602,57 @@ def attach_display_names(tree, people, families, aliases):
             person["displayName"] = label
 
 
+# Only a complete public catalogue or record URL can leave a source record.
+# Do not scan narrative notes for links, or copy citation text into the site.
+MILITARY_RECORD = re.compile(
+    r"https://(?:obd-memorial\.ru/html/info\.htm\?id=[0-9]+"
+    r"|pamyat-naroda\.ru/heroes/[a-z_0-9-]+/"
+    r"|podvignaroda\.ru/\?#id=[0-9]+&tab=navDetailManAward"
+    r"|gwar\.mil\.ru/(?:heroes/[a-z_0-9]+/|cdn/imagesfww/KartotekaPoter/[0-9]+_[A-Z]/[0-9]+\.jpg)"
+    r"|archive\.admoblkaluga\.ru/gako/object/[0-9]+"
+    r"|ais\.arhivpnz\.ru/Pages/StorageFiles/StorageFilesList\.aspx\?ItemId=[0-9]+&ItemType=5"
+    r"|metriki\.gaso-ural\.ru/show/images/[0-9]+/)"
+)
+
+
+def military_sort_key(event):
+    match = VETTED_DATE.search(event["date"])
+    if not match:
+        return (10000, 0, 0)
+    day, month, year = match.groups()
+    return (int(year), MONTHS.index(month) + 1 if month else 0, int(day or 0))
+
+
+def military_events(person, sources):
+    """Use explicitly reviewed records only. A missing report is never a death."""
+    events = []
+    for node in person.children:
+        if node.tag not in {"EVEN", "OCCU"} or node.get("_MILITARY") != "Y":
+            continue
+        if node.all("RESN"):
+            continue
+        title = node.get("TYPE") if node.tag == "EVEN" else node.value
+        citation = node.first("SOUR")
+        source = sources.get(citation.value)
+        if not title or not source or citation.all("RESN"):
+            raise ValueError("military entry needs a title and an unrestricted primary source")
+        for tag in ("_MILITARY", "_PUBLIC_DETAIL", "DATE", "PLAC", "TYPE", "_STATUS"):
+            if len(node.all(tag)) > 1 or node.first(tag).children:
+                raise ValueError(f"ambiguous or nested military field {tag}")
+        event = {"title": title, **event_data(node)}
+        if node.get("_PUBLIC_DETAIL"):
+            event["detail"] = node.get("_PUBLIC_DETAIL")
+        if node.get("_STATUS"):
+            event["status"] = field_status(node)
+        # A citation can select a particular folio in a multi-image source.
+        links = citation.all("_PUBLIC_URL") or source.all("NOTE")
+        link = next((n.value for n in links if not n.children and MILITARY_RECORD.fullmatch(n.value)), None)
+        if link:
+            event["source"] = link
+        events.append(event)
+    return sorted(events, key=military_sort_key)
+
+
 def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     if bookmarks is not None:
         if not isinstance(bookmarks, dict) or set(bookmarks) != {"people", "redirects"}:
@@ -647,7 +698,8 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     tree = {"people": {}, "families": {}}
     if redirects:
         tree["redirects"] = redirects
-    source_refs = {root.xref for root in roots if root.tag == "SOUR" and not root.all("RESN")}
+    sources = {root.xref: root for root in roots if root.tag == "SOUR" and root.xref and not root.all("RESN")}
+    source_refs = sources.keys()
     for ref, node in people.items():
         key = aliases[ref]
         born, died, buried = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT", "BURI"))
@@ -717,6 +769,10 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                     surnames.append(surname)
             if surnames:
                 tree["people"][key]["surnames"] = surnames
+        if mode == "DATED" and not node.all("RESN"):
+            events = military_events(node, sources)
+            if events:
+                tree["people"][key]["militaryEvents"] = events
         history = REVIEWED_FAMILY_HISTORIES.get(ref)
         if history and mode != "MASKED" and not node.all("RESN") and names and names[0] == history[0]:
             tree["people"][key]["familyHistory"] = {

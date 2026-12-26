@@ -35,6 +35,8 @@ python3 scripts/render_kensha_article.py dist
 
 ## Updating the public tree
 
+Historical profiles show military events in chronological order. Mark each reviewed `1 EVEN` (with a `2 TYPE` title) or military rank in `1 OCCU` with `2 _MILITARY Y`. Cite the primary record first in `2 SOUR`. Its optional `3 _PUBLIC_URL` selects a specific folio. Otherwise the viewer uses a standalone record URL from that source. Only recognized archive URL formats are accepted. Use `2 _PUBLIC_DETAIL` for reviewed context such as conflicting dates. Ordinary note text stays out of profiles. A missing person report does not set a death date.
+
 Keep the full working GEDCOM outside this public repository. Commit only the reviewed public export at `data/public.ged`. The owner has opted to publish his name and birth details recorded in the family tree. His parents and sister appear only under masked names in the tree, with no dates or other personal details; they are excluded from the public name indexes. Other published people use their recorded Russian names and GEDCOM `ROMN` transliteration; unknown patronymics are left blank. Never add private notes, photographs, addresses, or contact details. Use stable GEDCOM IDs and cite publishable archival sources. The public renderer requires an explicit `1 _PUBLIC Y` marker on every individual, but CI is not a substitute for review: a rejected commit is still visible in Git history.
 
 After changing the public GEDCOM, regenerate the repository name index:
