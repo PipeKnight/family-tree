@@ -501,6 +501,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иларион Степанов | Ilarion Stepanov |  |
 | Иларион Феодоров | Ilarion Feodorov |  |
 | Иларион Феоктов | Ilarion Feoktov |  |
+| Илия Поляков | Iliya Polyakov |  |
 | Илья Григорьевич Маслеников | Ilya Grigoryevich Maslenikov | Маслеников Илья Григорьевич |
 | Илья Ермилов | Ilya Ermilov |  |
 | Илья Петров | Ilya Petrov |  |
@@ -781,6 +782,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Павел Фомин Сапожников | Pavel Fomin Sapozhnikov | Сапожников Павел Фомин |
 | Павел Фёдоров | Pavel Fyodorov |  |
 | Парамон Кирилов | Paramon Kirilov |  |
+| Параскева | Paraskeva |  |
 | Параскева Иванова | Paraskeva Ivanova |  |
 | Параскева Иларионовна | Paraskeva Ilarionovna |  |
 | Параскева Никитина | Paraskeva Nikitina |  |
@@ -825,6 +827,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пётр Евфимиевич Шибанов | Pyotr Yefimiyevich | Шибанов Пётр Евфимиевич |
 | Пётр Ефимов | Pyotr Efimov |  |
 | Пётр Иванович Сурков | Pyotr Ivanovich | Сурков Пётр Иванович |
+| Пётр Ильич Поляков | Pyotr Ilyich Polyakov | Поляков Пётр Ильич |
 | Пётр Козьмич Волков | Pyotr Kozmich Volkov | Волков Пётр Козьмич |
 | Пётр Константинович Ломанов | Pyotr Konstantinovich Lomanov | Ломанов Пётр Константинович |
 | Пётр Максимов | Pyotr Maksimov |  |
