@@ -190,6 +190,8 @@ def chapter(year, files, records, cases, search_names):
     lines += [
         f"Ссылка у записи открывает карточку дела в ГАКО. Нужный кадр указан в подписи ссылки. {archive_links} · [Журнал сверки]({JOURNAL}#журнал-работы).",
     ]
+    if year == 1909:
+        lines += ["", "**К записи о Серафиме, муж. № 16.** В таблице у отца прочитано «Андрей Герасимов», в выписке 6 декабря — «Андрей Евдокимов». [Оба чтения и проверка по документам моряка](../maternal-open-records.ru.md#серафим-андреевич-волков)."]
     for section, heading in SECTIONS:
         if section not in records:
             continue
@@ -225,6 +227,7 @@ def build():
         for row in read_tsv(BOOK / "cases.tsv")
     }
     early_years = {int(row["year"]): (row["cases"], row["folios"]) for row in read_tsv(BOOK / "early-coverage.tsv")}
+    early_catalog = {row["case"]: row["url"] for row in read_tsv(BOOK / "early-catalog.tsv")}
     contents = [
         "# Метрические книги Феодоровской церкви села Лукьянова",
         "",
@@ -232,6 +235,9 @@ def build():
         "",
         "Числа в оглавлении показывают число строк в выписках. Нумерация и итоги книг местами расходятся. Сомнительные чтения, недостающие записи и совпадения указаны в примечаниях. "
         f"[Указатель ГАКО]({CATALOGUE}) · [План и журнал сверки]({JOURNAL}) · [Ранние гражданские акты](civil.ru.md) · [Сводные списки и графики](../lukyanovo-surnames/analysis.ru.md).",
+        "",
+        "Ссылки за 1774–1865 годы в строках без выписок ведут к описаниям дел. "
+        "[Сверка шифров](early-catalog.tsv) · [Что искать до и после пожара](../maternal-pechora-kaluga.ru.md#лукьяново-до-и-после-пожара).",
         "",
         "Главы и оглавление собираются из поимённых таблиц командой `python3 research/lukyanovo-metrical-book/build.py`.",
         "",
@@ -269,9 +275,19 @@ def build():
             detail = COVERAGE.get(year, "Первичная выписка с пометками о сверке")
         elif year in early_years:
             codes, folios = early_years[year]
-            detail = f"{codes}. Образы по этим шифрам в кабинете не найдены"
+            links = " · ".join(f"[{code}]({early_catalog[code]})" for code in codes.split(" · "))
+            detail = f"{links}. Образы по этим шифрам в кабинете не найдены"
+            if year in (1818, 1821, 1856):
+                detail += ". В заголовке дела о Боровске уезд отдельно не назван"
+            if year == 1842:
+                detail += ". В заголовке д. 88 указан 1841 год. Лукьяново названо в д. 93"
+            if year == 1854:
+                detail += ". Д. 1479 описывает приход Никольского. Проверить также " + case_link(("Ф-79/1/130", "96967138"))
             if folios:
                 detail += f". Листы по указателю — {folios}"
+        elif year == 1800:
+            detail = ("Год отсутствует в тематическом указателе. Проверить "
+                      f"[Ф-79/1/23]({early_catalog['Ф-79/1/23']}) за 1800–1801 годы, приход не установлен")
         elif year < 1920:
             detail = "Год отсутствует в тематическом указателе"
         elif year == 1920:
