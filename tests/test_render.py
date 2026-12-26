@@ -114,8 +114,19 @@ class RendererTests(unittest.TestCase):
         self.assertEqual([e["date"] for e in fyodor["militaryEvents"]], ["15 AUG 1941", "3 OCT 1941"])
         self.assertIn("91661972", fyodor["militaryEvents"][1]["source"])
         self.assertEqual(people["p1238"]["militaryEvents"][1]["date"], "SEP 1945")
-        for pid in ("p1238", "p1248", "p1265"):
-            self.assertEqual(len(people[pid]["militaryEvents"]), 3)
+        departure, award = people["p1235"]["militaryEvents"]
+        self.assertEqual(departure["date"], "18 JUL 1941")
+        self.assertEqual(award["status"], "hypothesis")
+        self.assertIn("41874683", award["source"])
+        self.assertTrue(people["p1272"]["deathRecorded"])
+        self.assertEqual(people["p1272"]["death"]["date"], "")
+        self.assertEqual(people["p1238"]["birth"]["place"], "Битки")
+        self.assertCountEqual(
+            [(e["title"], e["date"]) for e in people["p1265"]["militaryEvents"][1:3]],
+            [("Демобилизация", "SEP 1945"), ("Медаль «За боевые заслуги»", "12 SEP 1945")],
+        )
+        for pid, count in (("p1238", 3), ("p1248", 3), ("p1265", 4)):
+            self.assertEqual(len(people[pid]["militaryEvents"]), count)
             self.assertEqual(people[pid]["militaryEvents"][-1]["date"], "6 APR 1985")
 
     def test_vladimir_branch_publication_follows_generation(self):

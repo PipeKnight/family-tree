@@ -25886,6 +25886,27 @@
 2 PAGE Д. 45, л. 202, строка 1
 1 FAMS @F5747@
 1 FAMS @F5748@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Выбытие в РККА
+2 DATE 18 JUL 1941
+2 _PUBLIC_DETAIL Дата по книге двора Ивана и Меланьи в Битках. В следующей книге указан 1941 год.
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 1, графы 24–25
+2 SOUR @S5322@
+3 PAGE Д. 45, л. 202, строка 1
+1 EVEN
+2 _MILITARY Y
+2 _STATUS HYPOTHESIS
+2 TYPE Возможное награждение медалью «За отвагу»
+2 DATE 30 JUN 1945
+2 _PUBLIC_DETAIL Карточка № 2587 связывает семью с бойцом 1906 г. р. В наградном листе служба с 19.01.1942. У главы двора в книгах 1902 год рождения и выбытие в 1941 году.
+2 SOUR @S5347@
+3 PAGE Приказ № 38/н, кадр 1. Наградной лист, кадр 6 из 69, графы о службе и семье.
+2 SOUR @S5348@
+3 PAGE Картотека, шкаф 61, ящик 20
+2 SOUR @S5321@
+3 PAGE Именная карточка № 2587, варианты года рождения и награда
 1 BIRT
 2 DATE 1902
 2 SOUR @S5321@
@@ -25956,12 +25977,16 @@
 1 FAMC @F5747@
 1 BIRT
 2 DATE 1 FEB 1925
+2 PLAC Битки
+2 SOUR @S5322@
+3 PAGE Именная карточка № 2589, дата и место рождения
 2 SOUR @S5321@
 3 PAGE Д. 36, л. 91, строка 5
 2 SOUR @S5322@
 3 PAGE Д. 45, л. 202, строка 4
 1 DEAT
 2 DATE 25 AUG 2012
+2 PLAC село Битки, Сузунский район, Новосибирская область, Россия
 2 SOUR @S5322@
 3 PAGE Именная карточка, дата выбытия
 1 NOTE В обоих списках 1925. Точные даты жизни по карточке № 2589. В д. 45 отмечено выбытие в РККА 14 марта 1943 г.
@@ -26776,6 +26801,7 @@
 2 NOTE В справочнике место рождения названо Сузуном по поздней административной сетке. В воспоминаниях к началу войны ему 21 год, по дате карточки 20.
 1 DEAT
 2 DATE 22 APR 2005
+2 PLAC рабочий посёлок Сузун, Сузунский район, Новосибирская область, Россия
 2 SOUR @S5328@
 1 EVEN
 2 _MILITARY Y
@@ -26793,6 +26819,12 @@
 3 PAGE Дата награждения
 2 SOUR @S5329@
 3 PAGE Медаль и часть
+1 EVEN
+2 _MILITARY Y
+2 TYPE Демобилизация
+2 DATE SEP 1945
+2 SOUR @S5328@
+3 PAGE Именная карточка № 5223, демобилизация
 1 EVEN
 2 _MILITARY Y
 2 TYPE Орден Отечественной войны II степени
@@ -26977,6 +27009,27 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5341@
 1 FAMS @F5761@
+0 @I5962@ INDI
+1 NAME Анна /Неустроева/
+2 GIVN Анна
+2 SURN Неустроева
+2 ROMN Anna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5321@
+2 PAGE Д. 36, л. 91, строка 3, Битки, двор Ивана Ивановича и Меланьи Егоровны
+1 BIRT
+2 DATE ABT 1878
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 3, предположительное чтение зачёркнутого года
+1 DEAT Y
+2 SOUR @S5321@
+3 PAGE Д. 36, л. 91, строка 3, помета «выбыла умерла»
+1 NOTE Родство с главой двора и отчество требуют проверки. Не отождествлена с Анной из Караканского.
 0 @F5761@ FAM
 1 HUSB @I5960@
 1 WIFE @I5961@
@@ -26991,4 +27044,15 @@
 1 PUBL Электронная публикация «Моё семейное древо», Битковская волость, № 12 среди сёл и деревень
 1 NOTE https://pomnirod.ru/materialy-k-statyam/administrativno-territorialnoe-delenie-rossijskoj-imperii/gubernii-rossii/tomskaya-guberniya/%D1%83%D0%B5%D0%B7%D0%B4%D1%8B-%D1%82%D0%BE%D0%BC%D1%81%D0%BA%D0%BE%D0%B9-%D0%
 2 CONC B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8/barnaulskij-uezd-tomskoj-gubernii/naselennye-mesta-barnaulskij-uezd-tomskoj-gubernii/spisok-naselyonnyh-mest-barnaulskogo-uezda-tomskoj-gubernii-na-1911-god.html
+0 @S5347@ SOUR
+1 TITL Иван Иванович Неустроев, 1906 г. р. Наградной лист на медаль «За отвагу»
+1 PUBL ЦАМО, ф. 33, оп. 690306, д. 3408. Приказ 4 гв. бак № 38/н от 30.06.1945. Цифровые образы приказа и наградного листа.
+1 NOTE https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie41874683/
+1 NOTE https://poisk.re/awards/41874683
+0 @S5348@ SOUR
+1 TITL Иван Иванович Неустроев, 1906 г. р. Картотека награждений
+1 PUBL ЦАМО, шкаф 61, ящик 20. Указатель, без проверки изображения карточки.
+1 NOTE https://pamyat-naroda.ru/heroes/podvig-chelovek_kartoteka1506713373/
+1 NOTE https://pamyat-naroda.ru/heroes/podvig-nagrada_kartoteka1506713374/
+1 NOTE https://poisk.re/awards/cards/1506713373
 0 TRLR
