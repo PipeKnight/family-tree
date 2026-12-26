@@ -10,11 +10,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | --- | --- | --- |
 | Авдотья | Avdotya |  |
 | Авдотья Андреева | Avdotya Andreyeva |  |
+| Авдотья Гаврилова | Avdotya Gavrilova |  |
 | Авдотья Иванова | Avdotya Ivanova |  |
 | Авдотья Петрова | Avdotya Petrova |  |
 | Агап Иванов Сапожников | Agap Ivanov Sapozhnikov | Сапожников Агап Иванов |
 | Агафия Никитина | Agafiya Nikitina |  |
 | Агафья Васильева Сапожникова | Agafya Vasilyeva Sapozhnikova | Сапожникова Агафья Васильева |
+| Агафья Гаврилова | Agafya Gavrilova |  |
 | Агафья Егорова Масленикова | Agafya Egorova Maslenikova | Масленикова Агафья Егорова |
 | Агния Васильевна Горшкова | Agniya Vasilyevna | Горшкова Агния Васильевна |
 | Аграфена Яковлева | Agrafena Yakovleva |  |
@@ -28,6 +30,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Акилина Михайлова | Akilina Mikhailova |  |
 | Акилина Тимофеевна Ломанова | Akilina Timofeyevna | Ломанова Акилина Тимофеевна |
 | Аким Нефедов | Akim Nefedov |  |
+| Аксинья Васильева | Aksinya Vasilyeva |  |
+| Аксинья Петрова | Aksinya Petrova |  |
 | Аксинья Родионова | Aksinya Rodionova |  |
 | Аксинья Семёнова | Aksinya Semyonova |  |
 | Акулина | Akulina |  |
@@ -38,6 +42,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Димитриев | Aleksandr Dimitriev |  |
 | Александр Дмитриев | Aleksandr Dmitriev |  |
 | Александр Ефимов | Aleksandr Efimov |  |
+| Александр Иванов | Aleksandr Ivanov |  |
 | Александр Карнилов | Aleksandr Karnilov |  |
 | Александр Козьмич Волков | Aleksandr Kozmich Volkov | Волков Александр Козьмич |
 | Александр Ларионов | Aleksandr Larionov |  |
@@ -59,6 +64,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александра Ивановна Суркова | Aleksandra Ivanovna Surkova | Суркова Александра Ивановна |
 | Александра Ильина | Aleksandra Ilyina |  |
 | Александра Кузьмина Щербакова | Aleksandra Kuzmina Shcherbakova | Щербакова Александра Кузьмина |
+| Александра Максимовна Бирюкова | Aleksandra Maksimovna Biryukova | Бирюкова Александра Максимовна |
 | Александра Никитина Масленикова | Aleksandra Nikitina Maslenikova | Масленикова Александра Никитина |
 | Александра Никитична Масленикова | Aleksandra Nikitichna Maslenikova | Масленикова Александра Никитична |
 | Александра Никонова | Aleksandra Nikonova |  |
@@ -95,6 +101,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Андрей | Andrey |  |
 | Андрей Евдокимов Волков | Andrey Evdokimov Volkov | Волков Андрей Евдокимов |
 | Андрей Иванов | Andrey Ivanov |  |
+| Андрей Иванович Болдырев | Andrej Ivanovich Boldarew | Болдырев Андрей Иванович |
 | Андрей Иванович Лупашин | Andrei Ivanovich Lupashin | Лупашин Андрей Иванович |
 | Андрей Иванович Сурков | Andrey Ivanovich | Сурков Андрей Иванович |
 | Андрей Ильин Васильев | Andrey Ilyin Vasilyev | Васильев Андрей Ильин |
@@ -161,6 +168,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Афанасий Степанов Горшков | Afanasiy Stepanov Gorshkov | Горшков Афанасий Степанов |
 | Афанасья Максимовна Клюкина | Afanasya Maksimovna Klyukina | Клюкина Афанасья Максимовна |
 | Афанасья Максимовна Масленникова |  | Масленникова Афанасья Максимовна |
+| Афимия Гаврилова | Afimiya Gavrilova |  |
 | Афросинья | Afrosinya |  |
 | Афросинья Федорова | Afrosinya Fedorova |  |
 | Борис Григорьевич Горшков | Boris Grigoryevich | Горшков Борис Григорьевич |
@@ -189,10 +197,12 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Варвара Степанова | Varvara Stepanova |  |
 | Варвара Степанова Барышникова | Varvara Stepanova Baryshnikova | Барышникова Варвара Степанова |
 | Варвара Федотова Масленикова | Varvara Fedotova Maslenikova | Масленикова Варвара Федотова |
+| Василей Михалов | Vasiley Mikhalov |  |
 | Василей Павлов Сапожников | Vasiley Pavlov Sapozhnikov | Сапожников Василей Павлов |
 | Василий | Vasiliy |  |
 | Василий Алексеевич Лупашин | Vasily Alexeyevich Lupashin | Лупашин Василий Алексеевич |
 | Василий Андреев | Vasiliy Andreev |  |
+| Василий Андреев Маркин | Vasiliy Andreyev Markin | Маркин Василий Андреев |
 | Василий Васильевич Барышников | Vasiliy Vasilyevich | Барышников Василий Васильевич |
 | Василий Григорьев | Vasiliy Grigoryev |  |
 | Василий Гриднев |  |  |
@@ -208,14 +218,18 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Ильин | Vasiliy Ilyin |  |
 | Василий Кирьянов | Vasiliy Kiryanov |  |
 | Василий Ларионов | Vasiliy Larionov |  |
+| Василий Митрофанов | Vasiliy Mitrofanov |  |
 | Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
 | Василий Сергеев | Vasiliy Sergeev |  |
 | Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
 | Василий Степанович Барышников | Vasiliy Stepanovich Baryshnikov | Барышников Василий Степанович |
 | Василий Феодоров Барышников | Vasiliy Feodorov Baryshnikov | Барышников Василий Феодоров |
+| Василий Филипов Куршев | Vasily Filipov Kurshev | Куршев Василий Филипов |
+| Василий Филиппович Жиляев | Vasily Filippovich Zhilyaev | Жиляев Василий Филиппович |
 | Василий Фролов | Vasiliy Frolov |  |
 | Василий Яковлев | Vasiliy Yakovlev |  |
 | Василий Яковлев Горшков | Vasiliy Yakovlev Gorshkov | Горшков Василий Яковлев |
+| Василиса Зиновьева | Vasilisa Zinovyeva |  |
 | Василиса Федорова | Vasilisa Fedorova |  |
 | Васса | Vassa |  |
 | Васса Исидорова | Vassa Isidorova |  |
@@ -241,6 +255,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гавриил Иванович Сурков | Gavriil Ivanovich | Сурков Гавриил Иванович |
 | Гавриил Яковлев Кулагин | Gavriil Yakovlev Kulagin | Кулагин Гавриил Яковлев |
 | Гаврил Алексеевич Волков | Gavril Alekseevich Volkov | Волков Гаврил Алексеевич |
+| Гаврил Васильев | Gavril Vasilyev |  |
+| Гаврил Митрофанов | Gavril Mitrofanov |  |
 | Гаврил Сергеевич Лупашин | Gavril Sergeyevich Lupashin | Лупашин Гаврил Сергеевич |
 | Гаврил Титов | Gavril Titov |  |
 | Гаврила Карнилов | Gavrila Karnilov |  |
@@ -263,17 +279,20 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Иларионов | Grigoriy Ilarionov |  |
 | Григорий Матвеев Маслеников | Grigory Matveev Maslenikov | Маслеников Григорий Матвеев |
 | Григорий Петрович Лупашин | Grigory Petrovich Lupashin | Лупашин Григорий Петрович |
+| Григорий Семенов | Grigoriy Semenov |  |
 | Григорий Степанов | Grigoriy Stepanov |  |
 | Григорий Степанов | Grigory Stepanov |  |
 | Григорий Степанов Горшков | Grigoriy Stepanov Gorshkov | Горшков Григорий Степанов |
 | Григорий Федотов | Grigorii Fedotov |  |
 | Давыд Ефимов Маслеников | Davyd Efimov Maslenikov | Маслеников Давыд Ефимов |
 | Давыд Никитин | Davyd Nikitin |  |
+| Данил Федоров Кузнеченков | Danil Fedorov Kuznechenkov | Кузнеченков Данил Федоров |
 | Дарья | Darya |  |
 | Дарья Алексеевна Волкова | Darya Alekseyevna Volkova | Волкова Дарья Алексеевна |
 | Дарья Андреева | Darya Andreyeva |  |
 | Дарья Аполлонова | Darya Apollonova |  |
 | Дарья Васильева Щекалева | Darya Vasilyeva Shchekaleva | Щекалева Дарья Васильева |
+| Дарья Гаврилова | Darya Gavrilova |  |
 | Дарья Григорьева | Darya Grigoreva |  |
 | Дарья Димитриева | Darya Dimitrieva |  |
 | Дарья Ефимова Масленикова | Darya Efimova Maslenikova | Масленикова Дарья Ефимова |
@@ -330,6 +349,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евсей | Evsey |  |
 | Евсей Иванов | Evsey Ivanov |  |
 | Евсий Феодорович | Evsiy Feodorovich |  |
+| Евтихий Афанасьев | Evtikhiy Afanasyev |  |
 | Евфим |  |  |
 | Евфимий Максимов Ломонов | Evfimiy Maksimov Lomonov | Ломонов Евфимий Максимов |
 | Евфимий Максимов Шибанов | Evfimiy Maksimov Shibanov | Шибанов Евфимий Максимов |
@@ -354,6 +374,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Екатерина Михайлова Шпанова | Ekaterina Mihaylova Shpanova | Шпанова Екатерина Михайлова |
 | Екатерина Никифорова | Ekaterina Nikiforova |  |
 | Елеазар Симеонович | Eleazar Simeonovich |  |
+| Елена | Elena |  |
 | Елена Артемьева | Elena Artemyeva |  |
 | Елена Васильева | Elena Vasilyeva |  |
 | Елена Никифоровна Волкова | Elena Nikiforovna Volkova | Волкова Елена Никифоровна |
@@ -388,6 +409,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ефрем Афанасьев | Efrem Afanasev |  |
 | Ефрем Нефедов | Efrem Nefedov |  |
 | Ефрем Павлов | Efrem Pavlov |  |
+| Ефросинья Евдокимова | Efrosinya Evdokimova |  |
 | Ефросинья Иванова Лагуткина | Efrosinya Ivanova | Лагуткина Ефросинья Иванова |
 | Зинаида | Zinaida |  |
 | Зинаида Андреевна Волкова | Zinaida Andreyevna Volkova | Волкова Зинаида Андреевна |
@@ -396,11 +418,14 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Зинаида Ивановна Суркова | Zinaida Ivanovna Surkova | Суркова Зинаида Ивановна |
 | Зинаида Покровская |  |  |
 | Иван | Ivan |  |
+| Иван | Iwan |  |
 | Иван Андреев | Ivan Andreev |  |
 | Иван Андреев Молчанов | Ivan Andreev Molchanov | Молчанов Иван Андреев |
 | Иван Васильев | Ivan Vasilev |  |
 | Иван Васильев | Ivan Vasilyev |  |
 | Иван Васильев Ломанов | Ivan Vasilyev Lomanov | Ломанов Иван Васильев |
+| Иван Васильевич Жиляев | Ivan Vasilyevich Zhilyaev | Жиляев Иван Васильевич |
+| Иван Гаврилов | Ivan Gavrilov |  |
 | Иван Григорьев | Ivan Grigorev |  |
 | Иван Григорьев | Ivan Grigoryev |  |
 | Иван Давыдов Фокин | Ivan Davydov Fokin | Фокин Иван Давыдов |
@@ -436,9 +461,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Савин Меринов | Ivan Savin Merinov | Меринов Иван Савин |
 | Иван Савостьянов | Ivan Savostyanov |  |
 | Иван Сафронович Лупашин | Ivan Safronovich Lupashin | Лупашин Иван Сафронович |
+| Иван Семенов | Ivan Semenov |  |
 | Иван Сергеев | Ivan Sergeev |  |
 | Иван Сергеевич Лупошин | Ivan Sergeevich Luposhin | Лупошин Иван Сергеевич |
 | Иван Степанов | Ivan Stepanov |  |
+| Иван Тимофеев | Ivan Timofeev |  |
 | Иван Феодорович Лупашин | Ivan Feodorovich Lupashin | Лупашин Иван Феодорович |
 | Иван Фёдоров | Ivan Fyodorov |  |
 | Иван Фёдоров Вострокопытов | Ivan Fyodorov | Вострокопытов Иван Фёдоров |
@@ -494,6 +521,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Катерина Иванова | Katerina Ivanova |  |
 | Катерина Фролова | Katerina Frolova |  |
 | Кирилл Феодоров | Kirill Feodorov |  |
+| Клавдия Болдырева | Klawdija Boldarewa |  |
 | Клавдия Григорьевна Горшкова | Klavdiya Grigoryevna Gorshkova | Горшкова Клавдия Григорьевна |
 | Клавдия Николаевна Глинских | Klavdiya Nikolaevna Glinskikh | Глинских Клавдия Николаевна |
 | Козьма Евдокимов Волков |  | Волков Козьма Евдокимов |
@@ -518,6 +546,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ксенья Ефимова Масленикова | Ksenya Efimova Maslenikova | Масленикова Ксенья Ефимова |
 | Лаврентий Горбанов | Lavrentiy Gorbanov |  |
 | Лаврентий Евфимиевич Шибанов | Lavrentiy Evfimievich | Шибанов Лаврентий Евфимиевич |
+| Ларион Аникин | Larion Anikin |  |
 | Ларион Иванов Меринов | Larion Ivanov Merinov | Меринов Ларион Иванов |
 | Ларион Родионов | Larion Rodionov |  |
 | Лев Давыдов Фокин | Lev Davydov Fokin | Фокин Лев Давыдов |
@@ -541,11 +570,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мавра | Mavra |  |
 | Мавра Алексеева | Mavra Alekseeva |  |
 | Мавра Афанасьева | Mavra Afanasyeva |  |
+| Мавра Родионова | Mavra Rodionova |  |
 | Макар Иванович Лупашин | Makar Ivanovich Lupashin | Лупашин Макар Иванович |
 | Макар Родионов | Makar Rodionov |  |
 | Макар Фёдоров Меринов | Makar Fyodorov Merinov | Меринов Макар Фёдоров |
 | Макарий Иванов Лупашин | Makarii Ivanov Lupashin | Лупашин Макарий Иванов |
 | Максим | Maksim |  |
+| Максим Васильев | Maksim Vasilyev |  |
 | Максим Данилов Лаптев | Maksim Danilov Laptev | Лаптев Максим Данилов |
 | Максим Димитриев Ломонов | Maksim Dimitriev Lomonov | Ломонов Максим Димитриев |
 | Максим Иванов Меринов | Maksim Ivanov Merinov | Меринов Максим Иванов |
@@ -587,6 +618,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Степановна Иванова |  | Иванова Мария Степановна |
 | Мария Фёдоровна Меринова | Mariya Fyodorovna Merinova | Меринова Мария Фёдоровна |
 | Марфа | Marfa |  |
+| Марфа Гаврилова | Marfa Gavrilova |  |
+| Марфа Евтихиева | Marfa Evtikhieva |  |
 | Марфа Иванова | Marfa Ivanova |  |
 | Марфа Ильина | Marfa Ilyina |  |
 | Марфа Карпова Жданова | Marfa Karpova Zhdanova | Жданова Марфа Карпова |
@@ -598,6 +631,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марья Карпова | Marya Karpova |  |
 | Марья Максимова | Marya Maksimova |  |
 | Марья Сергеева | Marya Sergeeva |  |
+| Марья Федорова | Marya Fedorova |  |
 | Марья Фролова | Marya Frolova |  |
 | Марья Фёдорова Меринова | Marya Fyodorova Merinova | Меринова Марья Фёдорова |
 | Матвей Ермилов | Matvey Ermilov |  |
@@ -606,8 +640,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Матвей Савельев Маслеников | Matvei Savelev Maslenikov | Маслеников Матвей Савельев |
 | Матвей Савельевич Маслеников | Matvei Savelevich Maslenikov | Маслеников Матвей Савельевич |
 | Матвей Фёдоров | Matvey Fyodorov |  |
+| Матрена Александрова | Matrena Aleksandrova |  |
 | Матрена Андреевна Лупашина | Matrena Andreevna Lupashina | Лупашина Матрена Андреевна |
 | Матрена Васильева Щекалева | Matrena Vasilyeva Shchekaleva | Щекалева Матрена Васильева |
+| Матрена Жиляева | Matrena Zhilyaeva |  |
 | Матрена Никитина | Matrena Nikitina |  |
 | Матрона Евфимиевна Шибанова | Matrona Evfimievna | Шибанова Матрона Евфимиевна |
 | Матрона Михайлова | Matrona Mikhailova |  |
@@ -619,6 +655,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Минодора Фёдорова Меринова | Minodora Fyodorova Merinova | Меринова Минодора Фёдорова |
 | Минодора Фёдорова Сапожникова | Minodora Fyodorova Sapozhnikova | Сапожникова Минодора Фёдорова |
 | Мирон Ефимов Маслеников | Miron Efimov Maslenikov | Маслеников Мирон Ефимов |
+| Митрофан Семенов | Mitrofan Semenov |  |
 | Митрофан Феодоров | Mitrofan Feodorov |  |
 | Михаил | Mikhail |  |
 | Михаил Васильевич Фальков | Mikhail Vasilyevich Falkov | Фальков Михаил Васильевич |
@@ -643,15 +680,18 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Наталия Евдокимова Горшкова |  | Горшкова Наталия Евдокимова |
 | Наталия Евдокимовна Волкова | Nataliya Evdokimovna | Волкова Наталия Евдокимовна |
 | Наталия Миронова | Nataliya Mironova |  |
+| Наталия Семенова Куршева | Natalia Semenova Kursheva | Куршева Наталия Семенова |
 | Наталия Фёдоровна Ломанова | Nataliya Fyodorovna | Ломанова Наталия Фёдоровна |
 | Наталья | Natalya |  |
 | Наталья Александрова |  |  |
 | Наталья Александрова | Natalya Aleksandrova |  |
+| Наталья Григорьевна | Natalya Grigoryevna |  |
 | Наталья Евдокимовна Барышникова | Natalya Evdokimovna Baryshnikova | Барышникова Наталья Евдокимовна |
 | Наталья Евдокимовна Волкова |  | Волкова Наталья Евдокимовна |
 | Наталья Иванова | Natalya Ivanova |  |
 | Наталья Ивановна Лупашина | Natalya Ivanovna Lupashina | Лупашина Наталья Ивановна |
 | Наталья Кнутарев |  |  |
+| Неизвестно Варламова | Neizvestno Warlamowa |  |
 | Неизвестно Покровская |  |  |
 | Неонила Ефимова Масленикова | Neonila Efimova Maslenikova | Масленикова Неонила Ефимова |
 | Нефед Фролов | Nefed Frolov |  |
@@ -683,6 +723,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Нил Александров | Nil Aleksandrov |  |
 | Нина Петровна Ломанова | Nina Petrovna Lomanova | Ломанова Нина Петровна |
 | Олимпиада Максимовна Масленникова | Olimpiada Maksimovna | Масленникова Олимпиада Максимовна |
+| Ольга | Olga |  |
 | Ольга Ефимовна Ломанова | Olga Efimovna | Ломанова Ольга Ефимовна |
 | Ольга Никонова | Olga Nikonova |  |
 | Ольга Павловна | Olga Pavlovna |  |
@@ -730,10 +771,15 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Андреева | Pelagiya Andreeva |  |
 | Пелагия Иванова | Pelagiya Ivanova |  |
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
+| Петр Григорьев | Petr Grigoryev |  |
+| Петр Ларионов | Petr Larionov |  |
 | Платон Ильин | Platon Ilyin |  |
 | Понкрат Спиридонов | Ponkrat Spiridonov |  |
+| Прасковья | Praskovya |  |
 | Прасковья Александрова | Praskovya Aleksandrova |  |
 | Прасковья Андреева | Praskovya Andreyeva |  |
+| Прасковья Григорьева | Praskovya Grigoryeva |  |
+| Прасковья Евтихиева | Praskovya Evtikhieva |  |
 | Прасковья Матвеева Масленикова | Praskovya Matveeva Maslenikova | Масленикова Прасковья Матвеева |
 | Прасковья Семёнова | Praskovya Semyonova |  |
 | Пётр | Pyotr |  |
@@ -758,6 +804,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Родион Васильев Щекалев | Rodion Vasilyev Shchekalev | Щекалев Родион Васильев |
 | Родион Димитриев | Rodion Dimitriev |  |
 | Родион Иванов | Rodion Ivanov |  |
+| Родион Никифоров Зыбин | Rodion Nikiforov Zybin | Зыбин Родион Никифоров |
 | Родион Сергеев | Rodion Sergeyev |  |
 | Сава Иванов Маслеников | Sava Ivanov Maslenikov | Маслеников Сава Иванов |
 | Савелий Маслеников | Savelii Maslenikov |  |
@@ -769,6 +816,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Самсон Леонтьевич Храбсков | Samson Leontyevich Khrabskov | Храбсков Самсон Леонтьевич |
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
 | Светлана Отставнова | Svetlana Otstavnova |  |
+| Семен Иванов | Semen Ivanov |  |
 | Семён Александров | Semyon Aleksandrov |  |
 | Семён Ермилов | Semyon Ermilov |  |
 | Семён Ильин | Semyon Ilyin |  |
@@ -804,11 +852,14 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Симеон Антонов | Simeon Antonov |  |
 | София Козьминична Волкова | Sofiya Kozminichna Volkova | Волкова София Козьминична |
 | София Сергиева | Sofiya Sergieva |  |
+| Спиридон Иванов | Spiridon Ivanov |  |
 | Степан Александров | Stepan Aleksandrov |  |
+| Степан Васильев | Stepan Vasilyev |  |
 | Степан Григорьев | Stepan Grigorev |  |
 | Степан Иванов Лагуткин | Stepan Ivanov | Лагуткин Степан Иванов |
 | Степан Матвеев Маслеников | Stepan Matveev Maslenikov | Маслеников Степан Матвеев |
 | Степан Михайлов Шпанов | Stepan Mihaylov Shpanov | Шпанов Степан Михайлов |
+| Степан Михайлович Лупашин | Stepan Mikhailovich Lupashin | Лупашин Степан Михайлович |
 | Степан Семёнов | Stepan Semyonov |  |
 | Степан Феодоров Барышников | Stepan Feodorov Baryshnikov | Барышников Степан Феодоров |
 | Степан Фёдоров | Stepan Fyodorov |  |
@@ -826,6 +877,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Стефанида Андреева | Stefanida Andreeva |  |
 | Стефанида Ермилова | Stefanida Ermilova |  |
 | Таисия Отставнова | Taisiya Otstavnova |  |
+| Тарас | Taras |  |
 | Татиана Иванова | Tatiana Ivanova |  |
 | Татиана Ивановна Кулагина | Tatiana Ivanovna | Кулагина Татиана Ивановна |
 | Татиана Иларионова | Tatiana Ilarionova |  |
@@ -843,6 +895,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Тимофей Иванов | Timofey Ivanov |  |
 | Тимофей Константинович Ломанов | Timofei Konstantinovich Lomanov | Ломанов Тимофей Константинович |
 | Тимофей Максимов | Timofey Maksimov |  |
+| Тимофей Николаевич Желяев | Timofey Nikolaevich Zhelyaev | Желяев Тимофей Николаевич |
 | Тимофей Родионов | Timofey Rodionov |  |
 | Тимофей Степанович Горшков | Timofey Stepanovich | Горшков Тимофей Степанович |
 | Тимофей Феодоров | Timofey Feodorov |  |
@@ -853,8 +906,16 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ульяна Васильева Щекалева | Ulyana Vasilyeva Shchekaleva | Щекалева Ульяна Васильева |
 | Ульяна Кирилова | Ulyana Kirilova |  |
 | Устина Карповна | Ustina Karpovna |  |
+| Федор Андреев | Fedor Andreev |  |
+| Федор Васильев | Fedor Vasilyev |  |
+| Федор Иванов | Fedor Ivanov |  |
+| Федор Максимович Бирюков | Fedor Maksimovich Biryukov | Бирюков Федор Максимович |
 | Федор Сергеевич Лупашин | Fedor Sergeevich Lupashin | Лупашин Федор Сергеевич |
+| Федора Лаврентьева | Fedora Lavrentyeva |  |
+| Федора Степанова | Fedora Stepanova |  |
+| Федосей Иванов | Fedosey Ivanov |  |
 | Федосья Иванова | Fedosya Ivanova |  |
+| Федосья Петрова | Fedosya Petrova |  |
 | Федот Стефанов Маслеников | Fedot Stefanov Maslenikov | Маслеников Федот Стефанов |
 | Фекла Иеротеева | Fekla Ieroteeva |  |
 | Фекла Степановна Горшкова | Fekla Stepanovna | Горшкова Фекла Степановна |
@@ -865,10 +926,12 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Феодосия | Feodosiya |  |
 | Феодосия Евфимиева | Feodosiya Evfimieva |  |
 | Ферапонт Ефимов | Ferapont Efimov |  |
+| Филип Родионов | Filip Rodionov |  |
 | Филип Фёдоров Меринов | Filip Fyodorov Merinov | Меринов Филип Фёдоров |
 | Филипп | Filipp |  |
 | Филипп Григорьев | Filipp Grigorev |  |
 | Филипп Димитриев Поляков | Filipp Dimitriev Polyakov | Поляков Филипп Димитриев |
+| Филипп Дмитриев Курышев | Filipp Dmitriev Kuryshev | Курышев Филипп Дмитриев |
 | Филипп Ефимов | Filipp Efimov |  |
 | Филипп Иванович Отставнов | Filipp Ivanovich Otstavnov | Отставнов Филипп Иванович |
 | Филипп Никонов | Filipp Nikonov |  |
@@ -906,4 +969,6 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Яков Иванов | Yakov Ivanov |  |
 | Яков Игнатьев | Yakov Ignatev |  |
 | Яков Николаев | Yakov Nikolaev |  |
+| Яков Сафронович Лупашин | Yakov Safronovich Lupashin | Лупашин Яков Сафронович |
 | Яков Сидоров Сапожников | Yakov Sidorov Sapozhnikov | Сапожников Яков Сидоров |
+| Яков Софронович Лупашин | Yakov Sofronovich Lupashin | Лупашин Яков Софронович |

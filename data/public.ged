@@ -3105,6 +3105,13 @@
 2 SOUR @S65@
 2 SOUR @S265@
 2 NOTE Предполагаемый сын: отчество по семейному уточнению совпадает с именем главы двора. Сыновья на листе 1917 года не названы.
+1 CHIL @I5966@
+2 SOUR @S5404@
+3 PAGE ГАПО 158/3/2622, двор № 33, позиция 001797, образ 00000120.JPG.
+2 SOUR @S5794@
+2 SOUR @S5796@
+2 SOUR @S5797@
+2 NOTE Гипотеза. Пятилетний сын в 1917 г. подходит по возрасту при рождении Якова в 1912 г. Село и отчество совпадают. Год 1919 из картотеки противоречит этой версии. Проверить родителей по записи о рождении.
 0 @S60@ SOUR
 1 TITL ГАСО: исповедная ведомость 1812 года, Знаменская церковь Верхне-Тагильского завода, двор № 110
 1 NOTE Ф. 24, оп. 23, д. 7081а, л. 142 и 142 об. https://metriki.gaso-ural.ru/show/images/1754695/
@@ -14342,6 +14349,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S2037804402407@
 1 FAMS @F5530@
+1 FAMS @F5773@
 0 @I5432@ INDI
 1 NAME Яков Григорьев
 2 GIVN Яков Григорьев
@@ -14481,6 +14489,9 @@
 1 _PUBLIC Y
 1 SOUR @S5601@
 1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F5779@
+1 FAMS @F5780@
+1 SOUR @S5787@
 0 @I5502@ INDI
 1 NAME Анна Фаддеевна /Лупашина/
 2 GIVN Анна Фаддеевна
@@ -25408,4 +25419,2348 @@
 1 TITL Серафим Андреевич Волков. Акт на крейсере «Максим Горький» 18.11.1945
 1 PUBL ЦВМА, ф. 88, оп. 2, д. 679, скан 846, строка 1.
 1 NOTE https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie1537438561/
+0 @S5794@ SOUR
+1 TITL ЦАМО. Яков Лупашин, приказ № 022-н от 29 мая 1944 г.
+1 NOTE Ф. 33, оп. 690155, д. 14, кадр 1, № 4 в разделе «За отвагу». Наградной лист, кадр 16. Яков Софронович Лупашин, 1912 г. р.
+1 NOTE https://podvignaroda.ru/?#id=30391521&tab=navDetailManAward
+0 @S5795@ SOUR
+1 TITL ЦАМО. Яков Лупашин, приказ № 013-н от 2 мая 1945 г.
+1 NOTE Ф. 33, оп. 687572, д. 121, кадр 1, № 4. В строке отчество читается как Сафронович. Указана прежняя медаль от 29 мая 1944 г.
+1 NOTE https://podvignaroda.ru/?#id=37536877&tab=navDetailManAward
+0 @S5796@ SOUR
+1 TITL ЦАМО. Яков Лупашин, приказ № 086-н от 21 июня 1945 г.
+1 NOTE Ф. 33, оп. 686196, д. 6487, кадры 1–3, № 7 в разделе ордена Славы III степени. Л. 37 и оборот, кадры 72–73. В представлении 1912 год рождения и даты обеих медалей.
+1 NOTE https://podvignaroda.ru/?#id=29102281&tab=navDetailManAward
+0 @S5797@ SOUR
+1 TITL «Подвиг народа». Картотека награждений, Яков Сафронович Лупашин, № 1374703732
+1 NOTE В именном указателе указаны 1919 г. р., с. Б.-Кеньша, начало службы в 1936 г. Совпадают номера, даты и награды по трём приказам 1944–1945 гг.
+1 NOTE https://podvignaroda.ru/?#id=1374703732&tab=navDetailManCard
+0 @S5798@ SOUR
+1 TITL Пензенское губернское земство. Городищенский уезд, вып. 9, 1913 г.
+1 NOTE С. 22–23, село Базарная Кеньша. Историческая география для принятого года рождения.
+1 NOTE https://dl.liblermont.ru/DL/July_20/Itogi_ocenochno_statisticheskogo_issledovaniya_Seriya_III_chast_II_otdel_I_V9_Gorodishch_uezd.pdf/info
+0 @I5966@ INDI
+1 NAME Яков Софронович /Лупашин/
+2 GIVN Яков Софронович
+2 SURN Лупашин
+2 ROMN Yakov Sofronovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Sofronovich
+3 SURN Lupashin
+2 SOUR @S5794@
+2 SOUR @S5796@
+1 NAME Яков Сафронович /Лупашин/
+2 TYPE aka
+2 GIVN Яков Сафронович
+2 SURN Лупашин
+2 ROMN Yakov Safronovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Safronovich
+3 SURN Lupashin
+2 SOUR @S5795@
+2 SOUR @S5797@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1912
+2 PLAC село Базарная Кеньша, Городищенский уезд, Пензенская губерния
+2 SOUR @S5794@
+3 PAGE Кадр 16, графа 4.
+2 SOUR @S5795@
+3 PAGE Кадр 1, № 4.
+2 SOUR @S5796@
+3 PAGE Л. 37, кадр 72.
+2 SOUR @S5797@
+3 NOTE Место рождения указано в картотеке. Год там другой, 1919. Для древа принят 1912 год по трём военным документам. Проверить по метрике.
+2 SOUR @S5798@
+3 PAGE С. 22–23. Селение и уезд.
+1 EVEN
+2 TYPE Награждение медалью «За отвагу»
+2 DATE 29 MAY 1944
+2 SOUR @S5794@
+3 PAGE Приказ № 022-н, кадр 1, № 4.
+1 EVEN
+2 TYPE Повторное награждение медалью «За отвагу»
+2 DATE 2 MAY 1945
+2 SOUR @S5795@
+3 PAGE Приказ № 013-н, кадр 1, № 4.
+1 EVEN
+2 TYPE Награждение орденом Славы III степени
+2 DATE 21 JUN 1945
+2 SOUR @S5796@
+3 PAGE Приказ № 086-н, кадры 2–3, № 7.
+1 SOUR @S5797@
+1 NOTE Старшина 798-го артиллерийского полка 265-й стрелковой дивизии. В картотеке и трёх приказах совпадают виды наград, даты и номера приказов.
+1 NOTE Отцовство Сафрона Евфимовича предполагается по отчеству, селу и возрасту. В переписи 1917 г. младший сын записан без имени.
+1 FAMC @F72@
+0 @S5799@ SOUR
+1 TITL ЦАМО. Донесение штаба 20-й кавалерийской дивизии № 22842, Тимофей Николаевич Желяев
+1 PUBL Ф. 58, оп. 18001, д. 153, л. 174, № 61. В ОБД датировано 12 июня 1943 г.
+1 NOTE Кадр 7. Графы 2–7, 10. Для графы 8 см. также № 51, для графы 9 см. № 57. В графе 10 прямо указана жена.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52706148&p=7
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52730677
+1 NOTE В графе о жене фамилия читается предположительно «Жидяева», селение — «Черно-Озерка». Проверить по извещению. Добрачная фамилия неизвестна.
+0 @I5967@ INDI
+1 NAME Тимофей Николаевич /Желяев/
+2 GIVN Тимофей Николаевич
+2 SURN Желяев
+2 ROMN Timofey Nikolaevich /Zhelyaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Nikolaevich
+3 SURN Zhelyaev
+2 SOUR @S5799@
+3 PAGE Л. 174, № 61, графа 2.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1904
+2 SOUR @S5799@
+3 PAGE Л. 174, № 61, графа 6. В указателе Городищенский район Пензенской области. Село рождения не указано.
+1 DEAT
+2 DATE 27 NOV 1942
+2 SOUR @S5799@
+3 PAGE Л. 174, № 61, графа 8. Дата по № 51.
+1 BURI
+2 PLAC деревня Кропотово, Сычёвский район, Смоленская область
+1 NOTE Первичное захоронение по л. 174, № 61, графа 9 по № 57. Район по указателю ОБД № 52730677. Перенос в Аристово не установлен.
+1 NOTE Младший сержант, пулемётчик 124-го кавалерийского полка. Связь с семьями Жиляевых из Чернозерья не установлена.
+1 SOUR @S5799@
+1 FAMS @F5766@
+0 @I5968@ INDI
+1 NAME Наталья Григорьевна
+2 GIVN Наталья Григорьевна
+2 ROMN Natalya Grigoryevna
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Grigoryevna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5799@
+1 FAMS @F5766@
+0 @F5766@ FAM
+1 HUSB @I5967@
+1 WIFE @I5968@
+1 _STATUS CONFIRMED
+1 SOUR @S5799@
+2 PAGE Л. 174, № 61, графа 10. Наталья Григорьевна названа женой Тимофея Николаевича.
+0 @S5800@ SOUR
+1 TITL ЦАМО. Донесение 122-й стрелковой дивизии, Иван Васильевич Жиляев, 1911 г. р.
+1 PUBL Ф. 58, оп. 18002, д. 133, кадр 4, № 14. Место захоронения по строке № 9.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54673264&p=4
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54673283
+1 NOTE В строке рождения и у отца читается «Чернозерск», в указателе «Чернозерье». В документе Калининский район. Нужна проверка селения.
+0 @S5801@ SOUR
+1 TITL ЦАМО. Донесение 205-й стрелковой дивизии, Иван Васильевич Жиляев, 1923 г. р.
+1 PUBL Ф. 58, оп. 18002, д. 1076, кадр 13, № 98. Место захоронения по строке № 97.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54317776&p=13
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54317892
+1 NOTE В графе 11 мать Матрена Жиляева, далее читается «Максим…». Окончание отчества не дописано. Проверить по акту рождения.
+1 NOTE В графе 7 и у матери в графе 12 село Черноозерье. Район в записи относится к более позднему времени, в место рождения 1923 г. не переносится.
+1 NOTE В графе 10 по предыдущей строке Кестеньгский район, в указателе Лоухский. Название посёлка по указателю ОБД.
+0 @I5969@ INDI
+1 NAME Иван Васильевич /Жиляев/
+2 GIVN Иван Васильевич
+2 SURN Жиляев
+2 ROMN Ivan Vasilyevich /Zhilyaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilyevich
+3 SURN Zhilyaev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1911
+2 SOUR @S5800@
+3 PAGE № 14, графа рождения.
+1 DEAT
+2 DATE 26 JAN 1944
+2 SOUR @S5800@
+3 PAGE № 14, графа выбытия.
+1 BURI
+2 PLAC Кандалакшский район, Мурманская область
+1 NOTE Первичное захоронение на 55-м км дороги Ручьи — Алакуртти по строке № 9.
+1 NOTE Стрелок, красноармеец. Район захоронения по ОБД. Тождество с Иваном из Мокшанской книги памяти не установлено.
+1 SOUR @S5800@
+1 FAMC @F5767@
+0 @I5970@ INDI
+1 NAME Василий Филиппович /Жиляев/
+2 GIVN Василий Филиппович
+2 SURN Жиляев
+2 ROMN Vasily Filippovich /Zhilyaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasily Filippovich
+3 SURN Zhilyaev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5800@
+1 FAMS @F5767@
+0 @I5971@ INDI
+1 NAME Иван Васильевич /Жиляев/
+2 GIVN Иван Васильевич
+2 SURN Жиляев
+2 ROMN Ivan Vasilyevich /Zhilyaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilyevich
+3 SURN Zhilyaev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1923
+2 PLAC село Черноозерье
+2 SOUR @S5801@
+3 PAGE № 98, графа рождения.
+1 DEAT
+2 DATE 7 SEP 1944
+2 SOUR @S5801@
+3 PAGE № 98, графа выбытия.
+1 BURI
+2 PLAC посёлок Сеннозеро, Карело-Финская ССР
+1 NOTE Сержант, командир отделения 721-го стрелкового полка. В указателе захоронение отнесено к Лоухскому району, в донесении по строке 97 к Кестеньгскому.
+1 SOUR @S5801@
+1 FAMC @F5768@
+0 @I5972@ INDI
+1 NAME Матрена /Жиляева/
+2 GIVN Матрена
+2 SURN Жиляева
+2 ROMN Matrena /Zhilyaeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena
+3 SURN Zhilyaeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5801@
+1 FAMS @F5768@
+0 @F5767@ FAM
+1 HUSB @I5970@
+1 CHIL @I5969@
+2 SOUR @S5800@
+3 PAGE № 14, ближайшие родственники. Назван отец Василий Филиппович.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5800@
+0 @F5768@ FAM
+1 WIFE @I5972@
+1 CHIL @I5971@
+2 SOUR @S5801@
+3 PAGE № 98, ближайшие родственники. Названа мать Матрена.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5801@
+0 @S5802@ SOUR
+1 TITL ЦАМО. Донесение № 39808 от 06.10.1943, 24-я гвардейская стрелковая дивизия
+1 PUBL Ф. 58, оп. 18001, д. 782, кадр 3 из 4, список 70-го гвардейского стрелкового полка, № 4.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=3071970&p=3
+1 NOTE https://obd-memorial.ru/html/info.htm?id=3071978
+1 NOTE В строке «Бирюков Федор Максим.», в графе родных «с. Бирюкова Ал-ра Макс.». У сестры указан Чернозерский сельсовет.
+1 NOTE Имена раскрыты по указателю ОБД и выписке https://dmitrovsk1943.mybb.ru/viewtopic.php?id=9927 из того же документа.
+1 NOTE В строке 1 у Васильевки читается Куйбышевский район, в указателе Амвросиевский. В строке 4 стоят знаки повтора.
+0 @I5973@ INDI
+1 NAME Федор Максимович /Бирюков/
+2 GIVN Федор Максимович
+2 SURN Бирюков
+2 ROMN Fedor Maksimovich /Biryukov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Maksimovich
+3 SURN Biryukov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1924
+2 SOUR @S5802@
+3 PAGE № 4. В графе рождения Пензенская область, Голицынский район. Селение не названо.
+1 DEAT
+2 DATE 15 SEP 1943
+2 SOUR @S5802@
+3 PAGE № 4, дата гибели по строке 1.
+1 BURI
+2 PLAC деревня Васильевка, Сталинская область, Украинская ССР
+1 NOTE Красноармеец, стрелок 70-го гвардейского стрелкового полка. Совпадение с тёзкой 1926 г. рождения из книги памяти не установлено.
+1 SOUR @S5802@
+2 PAGE № 4, первичное захоронение по строке 1. Район требует сверки.
+1 FAMC @F5769@
+0 @I5974@ INDI
+1 NAME Александра Максимовна /Бирюкова/
+2 GIVN Александра Максимовна
+2 SURN Бирюкова
+2 ROMN Aleksandra Maksimovna /Biryukova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Maksimovna
+3 SURN Biryukova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5802@
+1 FAMC @F5769@
+0 @F5769@ FAM
+1 CHIL @I5973@
+1 CHIL @I5974@
+1 _STATUS CONFIRMED
+1 SOUR @S5802@
+2 PAGE № 4. Помета «с.» перед женским именем в графе родных читается как «сестра».
+1 NOTE Общие родители поимённо не указаны. Полнородность не установлена.
+0 @S5803@ SOUR
+1 TITL ЦАМО. Андрей Иванович Болдырев, карта военнопленного № 102889
+1 PUBL Ф. 58, оп. 977521, д. 1203. Донесение № 2232 от 16.04.1948, кадр 138. Ersatzkarte, обе стороны.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300930188&p=138
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300930402
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300930402&p=2
+1 NOTE На лицевой стороне Boldarew, Andrej. В отдельных полях Iwan, Warlamowa и Ehefrau. У матери указана только фамилия.
+1 NOTE Полная дата рождения по указателю ОБД. На скане месяц перекрыт рукописной записью. Стиль не установлен.
+1 NOTE В ОБД указано захоронение Бохум-Виттен. На обороте это запись рабочей команды. Тождество с Andre Bolderow на участке 19 требует проверки.
+0 @I5975@ INDI
+1 NAME Андрей Иванович /Болдырев/
+2 GIVN Андрей Иванович
+2 SURN Болдырев
+2 ROMN Andrej Ivanovich /Boldarew/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrej Ivanovich
+3 SURN Boldarew
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 25 OCT 1901
+2 PLAC Чернозерье
+2 SOUR @S5803@
+3 PAGE Лицевая сторона и именная запись ОБД № 300930402, без пересчёта календаря.
+1 DEAT
+2 DATE 4 NOV 1944
+2 SOUR @S5803@
+3 PAGE Отметка о смерти на лицевой стороне.
+1 NOTE Электротехник. По карточке попал в плен под Севастополем. Вопрос о тождестве с пропавшим без вести из строки № 784 остаётся открытым.
+1 SOUR @S5803@
+1 FAMC @F5770@
+1 FAMS @F5771@
+0 @I5976@ INDI
+1 NAME Иван
+2 GIVN Иван
+2 ROMN Iwan
+3 TYPE Cyrillic transliteration
+3 GIVN Iwan
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5803@
+1 FAMS @F5770@
+0 @I5977@ INDI
+1 NAME Неизвестно /Варламова/
+2 SURN Варламова
+2 ROMN Neizvestno /Warlamowa/
+3 TYPE Cyrillic transliteration
+3 GIVN Neizvestno
+3 SURN Warlamowa
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5803@
+1 FAMS @F5770@
+0 @I5978@ INDI
+1 NAME Клавдия /Болдырева/
+2 GIVN Клавдия
+2 SURN Болдырева
+2 ROMN Klawdija /Boldarewa/
+3 TYPE Cyrillic transliteration
+3 GIVN Klawdija
+3 SURN Boldarewa
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5803@
+1 FAMS @F5771@
+0 @F5770@ FAM
+1 HUSB @I5976@
+1 WIFE @I5977@
+1 CHIL @I5975@
+2 SOUR @S5803@
+3 PAGE Vorname des Vaters и Familienname der Mutter. Имя отца и фамилия матери.
+1 _STATUS CONFIRMED
+1 NOTE Установлено родительство. Брак родителей и девичья фамилия матери отдельно не засвидетельствованы.
+1 SOUR @S5803@
+0 @F5771@ FAM
+1 HUSB @I5975@
+1 WIFE @I5978@
+1 _STATUS CONFIRMED
+1 SOUR @S5803@
+2 PAGE На лицевой стороне Клавдия Болдырева названа женой (Ehefrau).
+0 @I5979@ INDI
+1 NAME Василей Михалов
+2 GIVN Василей Михалов
+2 ROMN Vasiley Mikhalov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiley Mikhalov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5772@
+0 @I5980@ INDI
+1 NAME Федора Лаврентьева
+2 GIVN Федора Лаврентьева
+2 ROMN Fedora Lavrentyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Fedora Lavrentyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5772@
+0 @I5981@ INDI
+1 NAME Федора Степанова
+2 GIVN Федора Степанова
+2 ROMN Fedora Stepanova
+3 TYPE Cyrillic transliteration
+3 GIVN Fedora Stepanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5773@
+0 @I5982@ INDI
+1 NAME Федор Андреев
+2 GIVN Федор Андреев
+2 ROMN Fedor Andreev
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Andreev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5774@
+1 FAMS @F5775@
+0 @I5983@ INDI
+1 NAME Василиса Зиновьева
+2 GIVN Василиса Зиновьева
+2 ROMN Vasilisa Zinovyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Vasilisa Zinovyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMS @F5774@
+0 @I5984@ INDI
+1 NAME Тарас
+2 GIVN Тарас
+2 ROMN Taras
+3 TYPE Cyrillic transliteration
+3 GIVN Taras
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S2037804402407@
+1 FAMC @F5775@
+0 @F5772@ FAM
+1 HUSB @I5979@
+1 WIFE @I5980@
+1 MARR Y
+2 SOUR @S2037804402407@
+3 PAGE л. 516, кадр DSCN7065.JPG, сказка старосты Ивана Григорьева
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516, кадр DSCN7065.JPG, сказка старосты Ивана Григорьева
+0 @F5773@ FAM
+1 HUSB @I5431@
+1 WIFE @I5981@
+1 MARR Y
+2 SOUR @S2037804402407@
+3 PAGE л. 516, кадр DSCN7065.JPG, сказка старосты Ивана Григорьева
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516, кадр DSCN7065.JPG, сказка старосты Ивана Григорьева
+0 @F5774@ FAM
+1 HUSB @I5982@
+1 WIFE @I5983@
+1 MARR Y
+2 SOUR @S2037804402407@
+3 PAGE л. 516, кадр DSCN7065.JPG, сказка старосты Ивана Григорьева
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516, кадр DSCN7065.JPG, сказка старосты Ивана Григорьева
+0 @F5775@ FAM
+1 HUSB @I5982@
+1 CHIL @I5984@
+2 SOUR @S2037804402407@
+3 PAGE л. 516, кадр DSCN7065.JPG, сказка старосты Ивана Григорьева
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S2037804402407@
+2 PAGE л. 516, кадр DSCN7065.JPG, сказка старосты Ивана Григорьева
+0 @S2037804402412@ SOUR
+1 TITL ГАПО: подворный лист Василия Филипова Куршева, 1917
+1 NOTE Ф. 158, оп. 3, д. 3688, позиция 159857, кадр 00000301.jpg, двор № 107.
+1 NOTE Цифровая копия подворного листа. Чернозерье, Чернозерское общество.
+1 NOTE https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx?NodeId=262371&NodeType=9
+0 @S2037804402413@ SOUR
+1 TITL ГАПО: подворный лист Наталии Семеновой Куршевой, 1917
+1 NOTE Ф. 158, оп. 3, д. 3688, позиция 159858, кадр 00000116.jpg, двор № 433.
+1 NOTE Цифровая копия подворного листа. Чернозерье, Чернозерское общество.
+1 NOTE https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx?NodeId=262371&NodeType=9
+0 @S2037804402414@ SOUR
+1 TITL ГАПО: подворный лист Филиппа Дмитриева Курышева, 1917
+1 NOTE Ф. 158, оп. 3, д. 3688, позиция 159859, кадр 00000378.jpg, двор № 104.
+1 NOTE Цифровая копия подворного листа. Чернозерье, Чернозерское общество.
+1 NOTE https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx?NodeId=262371&NodeType=9
+0 @I5985@ INDI
+1 NAME Василий Филипов /Куршев/
+2 GIVN Василий Филипов
+2 SURN Куршев
+2 ROMN Vasily Filipov /Kurshev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasily Filipov
+3 SURN Kurshev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S2037804402412@
+1 BIRT
+2 DATE ABT 1862
+2 SOUR @S2037804402412@
+3 NOTE Год рассчитан по возрасту, указанному в переписи.
+1 CENS
+2 DATE 1917
+2 PLAC село Чернозерье, Чернозерская волость, Мокшанский уезд, Пензенская губерния
+2 SOUR @S2037804402412@
+1 NOTE Возраст по переписи — 55. Глава хозяйства. В графах семьи записаны жена, двое сыновей, две снохи и четверо внуков.
+1 FAMS @F5776@
+1 FAMS @F5777@
+0 @I5986@ INDI
+1 NAME Имя неизвестно
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S2037804402412@
+1 BIRT
+2 DATE ABT 1862
+2 SOUR @S2037804402412@
+3 NOTE Год рассчитан по возрасту, указанному в переписи.
+1 CENS
+2 DATE 1917
+2 PLAC село Чернозерье, Чернозерская волость, Мокшанский уезд, Пензенская губерния
+2 SOUR @S2037804402412@
+1 NOTE Возраст по переписи — 55. Жена главы хозяйства. Имя в листе не названо.
+1 FAMS @F5776@
+0 @I5987@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S2037804402412@
+1 BIRT
+2 DATE ABT 1892
+2 SOUR @S2037804402412@
+3 NOTE Год рассчитан по возрасту, указанному в переписи.
+1 CENS
+2 DATE 1917
+2 PLAC село Чернозерье, Чернозерская волость, Мокшанский уезд, Пензенская губерния
+2 SOUR @S2037804402412@
+1 NOTE Возраст по переписи — 25. Сын главы хозяйства. Имя в листе не названо.
+1 FAMC @F5777@
+0 @I5988@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S2037804402412@
+1 BIRT
+2 DATE ABT 1890
+2 SOUR @S2037804402412@
+3 NOTE Год рассчитан по возрасту, указанному в переписи.
+1 CENS
+2 DATE 1917
+2 PLAC село Чернозерье, Чернозерская волость, Мокшанский уезд, Пензенская губерния
+2 SOUR @S2037804402412@
+1 NOTE Возраст по переписи — 27. Сын главы хозяйства. Имя в листе не названо.
+1 FAMC @F5777@
+0 @I5989@ INDI
+1 NAME Наталия Семенова /Куршева/
+2 GIVN Наталия Семенова
+2 SURN Куршева
+2 ROMN Natalia Semenova /Kursheva/
+3 TYPE Cyrillic transliteration
+3 GIVN Natalia Semenova
+3 SURN Kursheva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S2037804402413@
+1 BIRT
+2 DATE ABT 1876
+2 SOUR @S2037804402413@
+3 NOTE Год рассчитан по возрасту, указанному в переписи.
+1 CENS
+2 DATE 1917
+2 PLAC село Чернозерье, Чернозерская волость, Мокшанский уезд, Пензенская губерния
+2 SOUR @S2037804402413@
+1 NOTE Возраст по переписи — 41. Глава хозяйства. Записаны трое сыновей, у 20-летнего стоит отметка об отсутствии.
+1 FAMS @F5778@
+0 @I5990@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S2037804402413@
+1 BIRT
+2 DATE ABT 1899
+2 SOUR @S2037804402413@
+3 NOTE Год рассчитан по возрасту, указанному в переписи.
+1 CENS
+2 DATE 1917
+2 PLAC село Чернозерье, Чернозерская волость, Мокшанский уезд, Пензенская губерния
+2 SOUR @S2037804402413@
+1 NOTE Возраст по переписи — 18. Сын главы хозяйства. Имя в листе не названо.
+1 FAMC @F5778@
+0 @I5991@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S2037804402413@
+1 BIRT
+2 DATE ABT 1897
+2 SOUR @S2037804402413@
+3 NOTE Год рассчитан по возрасту, указанному в переписи.
+1 CENS
+2 DATE 1917
+2 PLAC село Чернозерье, Чернозерская волость, Мокшанский уезд, Пензенская губерния
+2 SOUR @S2037804402413@
+1 NOTE Возраст по переписи — 20. Сын главы хозяйства. Отмечен как отсутствующий. Имя в листе не названо.
+1 FAMC @F5778@
+0 @I5992@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S2037804402413@
+1 BIRT
+2 DATE ABT 1895
+2 SOUR @S2037804402413@
+3 NOTE Год рассчитан по возрасту, указанному в переписи.
+1 CENS
+2 DATE 1917
+2 PLAC село Чернозерье, Чернозерская волость, Мокшанский уезд, Пензенская губерния
+2 SOUR @S2037804402413@
+1 NOTE Возраст по переписи — 22. Сын главы хозяйства. Имя в листе не названо.
+1 FAMC @F5778@
+0 @I5993@ INDI
+1 NAME Филипп Дмитриев /Курышев/
+2 GIVN Филипп Дмитриев
+2 SURN Курышев
+2 ROMN Filipp Dmitriev /Kuryshev/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Dmitriev
+3 SURN Kuryshev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S2037804402414@
+1 BIRT
+2 DATE ABT 1837
+2 SOUR @S2037804402414@
+3 NOTE Год рассчитан по возрасту, указанному в переписи.
+1 CENS
+2 DATE 1917
+2 PLAC село Чернозерье, Чернозерская волость, Мокшанский уезд, Пензенская губерния
+2 SOUR @S2037804402414@
+1 NOTE Возраст по переписи — 80. Глава хозяйства. Записаны сноха 38 лет, внук 18 лет и две внучки 18 и 8 лет. Имена этих членов двора и родители внуков в листе отдельно не названы.
+0 @F5776@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5985@
+1 WIFE @I5986@
+1 MARR Y
+2 SOUR @S2037804402412@
+1 SOUR @S2037804402412@
+0 @F5777@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5985@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5987@
+2 SOUR @S2037804402412@
+1 CHIL @I5988@
+2 SOUR @S2037804402412@
+1 SOUR @S2037804402412@
+0 @F5778@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I5989@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5990@
+2 SOUR @S2037804402413@
+1 CHIL @I5991@
+2 SOUR @S2037804402413@
+1 CHIL @I5992@
+2 SOUR @S2037804402413@
+1 SOUR @S2037804402413@
+0 @S5787@ SOUR
+1 TITL ГАПО: подворный лист Михаила Осиповича Лупашина, 1917
+1 NOTE Ф. 158, оп. 3, д. 2622, позиция 1795, образ 00000128.JPG, двор № 42.
+1 NOTE Цифровая копия лицевой стороны. Базарная Кеньша, 4-е государственное общество. Хозяину 32 года, отмечен отсутствующим по призыву. Жене 27 лет, сыновьям 7 и 3. Имена жены и сыновей не вписаны.
+1 NOTE https://ais.arhivpnz.ru/Pages/ThemeCatalog/ThemeCatalog.aspx?NodeId=166816&NodeType=9
+0 @S5788@ SOUR
+1 TITL ЦАМО: электронные выписки из учётно-послужных карточек Степана Михайловича Лупашина
+1 NOTE Шкаф 666, ящик 1069 (ОБД № 70000028094) и шкаф 123, ящик 20 (ОБД № 70012958602). В обеих выписках — 9 января 1910 года, Базарная Кеньша, призыв 15 января 1931 года в Самарканде, капитан технической службы, выбытие 21 января 1957 года. Имена родителей в выписках не названы.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=70000028094
+1 NOTE https://obd-memorial.ru/html/info.htm?id=70012958602
+0 @S5789@ SOUR
+1 TITL Указ Президиума Верховного Совета СССР № 219/163 от 3 ноября 1944 года
+1 NOTE ГАРФ, Р-7523, оп. 4, д. 283 и ЦАМО, ф. 33, оп. 717028, д. 372 по карточке документа. На цифровом образе 122, в строке 1212, указан гвардии техник-лейтенант Степан Михайлович Лупашин. Наградная карточка относит строку к медали «За боевые заслуги».
+1 NOTE https://podvignaroda.ru/?#id=1560624041&tab=navDetailManAward
+0 @I5994@ INDI
+1 NAME Имя неизвестно
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1890
+2 SOUR @S5787@
+3 NOTE Год рассчитан по указанному возрасту.
+1 RESI
+2 DATE 1917
+2 PLAC село Базарная Кеньша, Базарно-Кеньшинская волость, Городищенский уезд, Пензенская губерния
+2 SOUR @S5787@
+1 NOTE В переписи 27 лет, названа женой главы хозяйства Михаила Осиповича. Имя в листе не указано.
+1 FAMS @F5779@
+1 SOUR @S5787@
+0 @I5995@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1910
+2 SOUR @S5787@
+3 NOTE Год рассчитан по указанному возрасту.
+1 RESI
+2 DATE 1917
+2 PLAC село Базарная Кеньша, Базарно-Кеньшинская волость, Городищенский уезд, Пензенская губерния
+2 SOUR @S5787@
+1 NOTE В переписи 7 лет, назван сыном главы хозяйства Михаила Осиповича. Имя в листе не указано.
+1 FAMC @F5780@
+1 SOUR @S5787@
+0 @I5996@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1914
+2 SOUR @S5787@
+3 NOTE Год рассчитан по указанному возрасту.
+1 RESI
+2 DATE 1917
+2 PLAC село Базарная Кеньша, Базарно-Кеньшинская волость, Городищенский уезд, Пензенская губерния
+2 SOUR @S5787@
+1 NOTE В переписи 3 года, назван сыном главы хозяйства Михаила Осиповича. Имя в листе не указано.
+1 FAMC @F5780@
+1 SOUR @S5787@
+0 @I5915@ INDI
+1 NAME Степан Михайлович /Лупашин/
+2 GIVN Степан Михайлович
+2 SURN Лупашин
+2 ROMN Stepan Mikhailovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Mikhailovich
+3 SURN Lupashin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 9 JAN 1910
+2 PLAC село Базарная Кеньша, Базарно-Кеньшинская волость, Городищенский уезд, Пензенская губерния
+2 SOUR @S5788@
+3 NOTE Дата по двум выпискам из учётно-послужных карточек. Календарный стиль не уточнён.
+1 EVEN
+2 TYPE Награждение медалью «За боевые заслуги»
+2 DATE 3 NOV 1944
+2 SOUR @S5789@
+3 PAGE Указ № 219/163, кадр 122, строка 1212.
+1 SOUR @S5788@
+1 SOUR @S5789@
+1 ASSO @I5995@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5787@
+3 PAGE Двор № 42, позиция 1795, образ 00000128.JPG.
+2 SOUR @S5788@
+2 NOTE Степан Михайлович родился в Базарной Кеньше в январе 1910 года. В 1917 году Михаил Осипович из того же села записан отцом безымянного семилетнего сына. Возраст, отчество и село совпадают. Для отождествления нужна запись о рождении или другой документ с именем отца.
+0 @F5779@ FAM
+1 HUSB @I5501@
+1 WIFE @I5994@
+1 _STATUS CONFIRMED
+1 SOUR @S5787@
+2 PAGE Двор № 42, позиция 1795, образ 00000128.JPG.
+1 NOTE Женщина названа женой главы хозяйства.
+0 @F5780@ FAM
+1 HUSB @I5501@
+1 CHIL @I5995@
+2 SOUR @S5787@
+3 PAGE Двор № 42, сын семи лет.
+1 CHIL @I5996@
+2 SOUR @S5787@
+3 PAGE Двор № 42, сын трёх лет.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5787@
+2 PAGE Позиция 1795, образ 00000128.JPG.
+1 NOTE Оба мальчика названы сыновьями главы хозяйства. Их мать в таблице не указана.
+0 @S5790@ SOUR
+1 TITL ГАПО: ревизская сказка Чернозерья за Нечаевыми, 1782 (опубликованная расшифровка)
+1 NOTE Ф. 60, оп. 4, д. 82, л. 1175–1202 об. Для семей использованы строки 578–583 и 1050–1063 листа «РС4-Нечаев» в расшифровке исследователя KotBarsik.
+1 NOTE https://docs.google.com/spreadsheets/d/15DAsr_7Ch0vYIlinhS7wuUOe7Ozf-mmknmSsuWzJsqc/edit#gid=682241683
+0 @S5791@ SOUR
+1 TITL ГАПО: ревизская сказка Чернозерья за Бестужевыми, 1795 (опубликованная расшифровка)
+1 NOTE Ф. 60, оп. 4, д. 123, л. 534–550 об., 24 июня 1795 г. Для семей использованы строки 129–131, 327–334 и 796–824 листа «РС5-Бестужев» в расшифровке исследователя KotBarsik.
+1 NOTE https://docs.google.com/spreadsheets/d/15DAsr_7Ch0vYIlinhS7wuUOe7Ozf-mmknmSsuWzJsqc/edit#gid=1136369397
+0 @I5916@ INDI
+1 NAME Родион Никифоров /Зыбин/
+2 GIVN Родион Никифоров
+2 SURN Зыбин
+2 ROMN Rodion Nikiforov /Zybin/
+3 TYPE Cyrillic transliteration
+3 GIVN Rodion Nikiforov
+3 SURN Zybin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1730
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 578.
+3 NOTE Год рассчитан по возрасту в ревизии 1782 года.
+1 RESI
+2 DATE 1782
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 578.
+1 NOTE В расшифровке 1795 года имя передано как Радион.
+1 FAMS @F5781@
+1 FAMS @F5743@
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 578.
+1 SOUR @S5791@
+2 PAGE РС5-Бестужев, строка 327.
+0 @I5917@ INDI
+1 NAME Ефросинья Евдокимова
+2 GIVN Ефросинья Евдокимова
+2 ROMN Efrosinya Evdokimova
+3 TYPE Cyrillic transliteration
+3 GIVN Efrosinya Evdokimova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1731
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 579.
+3 NOTE Год рассчитан по возрасту в ревизии 1782 года.
+1 RESI
+2 DATE 1782
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 579.
+1 DEAT
+2 DATE 1792
+2 SOUR @S5791@
+3 PAGE РС5-Бестужев, строка 328.
+1 FAMS @F5781@
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 579.
+1 SOUR @S5791@
+2 PAGE РС5-Бестужев, строка 328.
+0 @I5918@ INDI
+1 NAME Мавра Родионова
+2 GIVN Мавра Родионова
+2 ROMN Mavra Rodionova
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Rodionova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1760
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 3 и 580–581.
+3 NOTE Год рассчитан по возрасту четырёх лет в графе прежней ревизии для женщин, обозначенной 1764 годом.
+1 RESI
+2 DATE 1782
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 580–581.
+1 NOTE В ревизии 1782 года отмечено замужество в деревню Муромку. Имя мужа не приведено.
+1 FAMC @F5743@
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 580–581.
+0 @I5919@ INDI
+1 NAME Филип Родионов
+2 GIVN Филип Родионов
+2 ROMN Filip Rodionov
+3 TYPE Cyrillic transliteration
+3 GIVN Filip Rodionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1764
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 582.
+3 NOTE Год рассчитан по возрасту в ревизии 1782 года.
+1 RESI
+2 DATE 1782
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 582.
+1 FAMC @F5743@
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 582.
+1 SOUR @S5791@
+2 PAGE РС5-Бестужев, строка 329.
+0 @I5920@ INDI
+1 NAME Василий Андреев /Маркин/
+2 GIVN Василий Андреев
+2 SURN Маркин
+2 ROMN Vasiliy Andreyev /Markin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Andreyev
+3 SURN Markin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1732
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1050.
+3 NOTE Год рассчитан по возрасту в ревизии 1782 года.
+1 RESI
+2 DATE 1782
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1050.
+1 DEAT
+2 DATE 1786
+2 SOUR @S5791@
+3 PAGE РС5-Бестужев, строка 796.
+1 FAMS @F5744@
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 1050.
+1 SOUR @S5791@
+2 PAGE РС5-Бестужев, строка 796.
+0 @I5921@ INDI
+1 NAME Марья Федорова
+2 GIVN Марья Федорова
+2 ROMN Marya Fedorova
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Fedorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1728
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1051.
+3 NOTE Год рассчитан по возрасту в ревизии 1782 года.
+1 RESI
+2 DATE 1782
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1051.
+1 DEAT
+2 DATE 1786
+2 SOUR @S5791@
+3 PAGE РС5-Бестужев, строка 797.
+1 FAMS @F5744@
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 1051.
+1 SOUR @S5791@
+2 PAGE РС5-Бестужев, строка 797.
+0 @I5922@ INDI
+1 NAME Максим Васильев
+2 GIVN Максим Васильев
+2 ROMN Maksim Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Vasilyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1753
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1052–1053.
+3 NOTE Год рассчитан по возрасту в ревизии 1782 года.
+1 RESI
+2 DATE 1782
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1052–1053.
+1 FAMC @F5744@
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 1052–1053.
+1 SOUR @S5791@
+2 PAGE РС5-Бестужев, строка 799.
+0 @I5923@ INDI
+1 NAME Федор Васильев
+2 GIVN Федор Васильев
+2 ROMN Fedor Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Vasilyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1759
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1052, 1054.
+3 NOTE Год рассчитан по возрасту в ревизии 1782 года.
+1 RESI
+2 DATE 1782
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1052, 1054.
+1 FAMC @F5744@
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 1052, 1054.
+1 SOUR @S5791@
+2 PAGE РС5-Бестужев, строка 806.
+0 @I5924@ INDI
+1 NAME Гаврил Васильев
+2 GIVN Гаврил Васильев
+2 ROMN Gavril Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Gavril Vasilyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1761
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1052, 1055.
+3 NOTE Год рассчитан по возрасту в ревизии 1782 года.
+1 RESI
+2 DATE 1782
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1052, 1055.
+1 FAMC @F5744@
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 1052, 1055.
+1 SOUR @S5791@
+2 PAGE РС5-Бестужев, строка 817.
+0 @F5781@ FAM
+1 HUSB @I5916@
+1 WIFE @I5917@
+1 _STATUS CONFIRMED
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 578–579.
+1 NOTE Ефросинья прямо записана женой Родиона.
+0 @F5743@ FAM
+1 HUSB @I5916@
+1 CHIL @I5918@
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 580.
+1 CHIL @I5919@
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 582.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 578–583.
+1 NOTE Мавра и Филип прямо записаны детьми Родиона. Их мать в этих строках отдельно не названа.
+0 @F5744@ FAM
+1 HUSB @I5920@
+1 WIFE @I5921@
+1 CHIL @I5922@
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1052–1053.
+1 CHIL @I5923@
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1052, 1054.
+1 CHIL @I5924@
+2 SOUR @S5790@
+3 PAGE РС4-Нечаев, строки 1052, 1055.
+1 _STATUS CONFIRMED
+1 SOUR @S5790@
+2 PAGE РС4-Нечаев, строки 1050–1055.
+1 NOTE После Василия и его жены Марьи идёт запись об их троих сыновьях.
+0 @S5792@ SOUR
+1 TITL ГАПО: ревизская сказка Муромки, 1816 (опубликованная расшифровка)
+1 NOTE Ф. 60, оп. 4, д. 204. Расшифровка исследователя KotBarsik начинается с л. 570. Дворы № 53–57: строки 503–541. В каждой записи указан перевод из села Чернозерье в 1813 г.
+1 NOTE https://docs.google.com/spreadsheets/d/1MsRYbWCbOfzvaji8y8D0dd7Ob1DFkHAmw3m6sMEJtJE/edit#gid=0&range=A503:H541
+0 @S5793@ SOUR
+1 TITL ГАПО: ревизская сказка Муромки, 16 апреля 1834 (опубликованная расшифровка)
+1 NOTE Ф. 60, оп. 4, д. 256. Расшифровка исследователя KotBarsik начинается с л. 341. Использованы строки 578–633. В соседней графе указан номер двора в VII ревизии.
+1 NOTE https://docs.google.com/spreadsheets/d/1MsRYbWCbOfzvaji8y8D0dd7Ob1DFkHAmw3m6sMEJtJE/edit#gid=1402316234&range=A578:I633
+0 @I5925@ INDI
+1 NAME Григорий Семенов
+2 GIVN Григорий Семенов
+2 ROMN Grigoriy Semenov
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Semenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1770
+2 SOUR @S5792@
+3 PAGE Строка 503.
+3 NOTE Возраст в ревизии 1816 г. — 46. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 53, строка 503 опубликованной расшифровки.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 50, строка 587 опубликованной расшифровки.
+1 FAMS @F5745@
+1 FAMS @F5746@
+1 FAMC @F5749@
+1 FAMS @F5762@
+1 FAMS @F5763@
+0 @I5926@ INDI
+1 NAME Марья
+2 GIVN Марья
+2 ROMN Marya
+3 TYPE Cyrillic transliteration
+3 GIVN Marya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1783
+2 SOUR @S5792@
+3 PAGE Строка 504.
+3 NOTE Возраст в ревизии 1816 г. — 33. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 53, строка 504 опубликованной расшифровки.
+1 FAMS @F5745@
+0 @I5927@ INDI
+1 NAME Прасковья Григорьева
+2 GIVN Прасковья Григорьева
+2 ROMN Praskovya Grigoryeva
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Grigoryeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1815
+2 SOUR @S5792@
+3 PAGE Строка 505.
+3 NOTE Возраст в ревизии 1816 г. — 1. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 53, строка 505 опубликованной расшифровки.
+1 FAMC @F5746@
+0 @I5928@ INDI
+1 NAME Иван Семенов
+2 GIVN Иван Семенов
+2 ROMN Ivan Semenov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Semenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S5792@
+3 PAGE Строка 506.
+3 NOTE Возраст в ревизии 1816 г. — 34. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 53, строка 506 опубликованной расшифровки.
+1 SOUR @S5793@
+2 PAGE Двор № 50, строка 591, учёт по прежней ревизии.
+1 DEAT
+2 DATE 1821
+2 SOUR @S5793@
+3 PAGE Строка 591.
+1 FAMS @F5747@
+1 FAMS @F5748@
+1 FAMC @F5749@
+0 @I5929@ INDI
+1 NAME Елена
+2 GIVN Елена
+2 ROMN Elena
+3 TYPE Cyrillic transliteration
+3 GIVN Elena
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1786
+2 SOUR @S5792@
+3 PAGE Строка 507.
+3 NOTE Возраст в ревизии 1816 г. — 30. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 53, строка 507 опубликованной расшифровки.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 50, строка 592 опубликованной расшифровки.
+1 FAMS @F5747@
+0 @I5930@ INDI
+1 NAME Александр Иванов
+2 GIVN Александр Иванов
+2 ROMN Aleksandr Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1814
+2 SOUR @S5792@
+3 PAGE Строка 508.
+3 NOTE Возраст в ревизии 1816 г. — 2. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 53, строка 508 опубликованной расшифровки.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 50, строка 593 опубликованной расшифровки.
+1 FAMC @F5748@
+1 FAMS @F5764@
+1 FAMS @F5765@
+0 @I5931@ INDI
+1 NAME Марфа Иванова
+2 GIVN Марфа Иванова
+2 ROMN Marfa Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1803
+2 SOUR @S5792@
+3 PAGE Строка 509.
+3 NOTE Возраст в ревизии 1816 г. — 13. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 53, строка 509 опубликованной расшифровки.
+1 FAMC @F5748@
+0 @I5932@ INDI
+1 NAME Татьяна Иванова
+2 GIVN Татьяна Иванова
+2 ROMN Tatyana Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1806
+2 SOUR @S5792@
+3 PAGE Строка 510.
+3 NOTE Возраст в ревизии 1816 г. — 10. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 53, строка 510 опубликованной расшифровки.
+1 FAMC @F5748@
+0 @I5933@ INDI
+1 NAME Митрофан Семенов
+2 GIVN Митрофан Семенов
+2 ROMN Mitrofan Semenov
+3 TYPE Cyrillic transliteration
+3 GIVN Mitrofan Semenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 54, строка 513 опубликованной расшифровки.
+1 DEAT
+2 DATE 1816
+2 SOUR @S5792@
+3 PAGE Строка 513.
+1 FAMS @F5750@
+1 FAMS @F5751@
+0 @I5934@ INDI
+1 NAME Прасковья
+2 GIVN Прасковья
+2 ROMN Praskovya
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1765
+2 SOUR @S5792@
+3 PAGE Строка 514.
+3 NOTE Возраст в ревизии 1816 г. — 51. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 54, строка 514 опубликованной расшифровки.
+1 FAMS @F5750@
+0 @I5935@ INDI
+1 NAME Василий Митрофанов
+2 GIVN Василий Митрофанов
+2 ROMN Vasiliy Mitrofanov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Mitrofanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1786
+2 SOUR @S5792@
+3 PAGE Строка 515.
+3 NOTE Возраст в ревизии 1816 г. — 30. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 54, строка 515 опубликованной расшифровки.
+1 SOUR @S5793@
+2 PAGE Двор № 49, строка 578, учёт по прежней ревизии.
+1 DEAT
+2 DATE 1825
+2 SOUR @S5793@
+3 PAGE Строка 578.
+1 FAMC @F5751@
+1 FAMS @F5752@
+1 FAMS @F5753@
+0 @I5936@ INDI
+1 NAME Татьяна
+2 GIVN Татьяна
+2 ROMN Tatyana
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1783
+2 SOUR @S5792@
+3 PAGE Строка 516.
+3 NOTE Возраст в ревизии 1816 г. — 33. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 54, строка 516 опубликованной расшифровки.
+1 FAMS @F5752@
+0 @I5937@ INDI
+1 NAME Степан Васильев
+2 GIVN Степан Васильев
+2 ROMN Stepan Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Vasilyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5792@
+2 PAGE Двор № 54, строка 517.
+1 DEAT
+2 DATE 1813
+2 SOUR @S5792@
+3 PAGE Строка 517.
+1 FAMC @F5753@
+0 @I5938@ INDI
+1 NAME Аксинья Васильева
+2 GIVN Аксинья Васильева
+2 ROMN Aksinya Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Aksinya Vasilyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1809
+2 SOUR @S5792@
+3 PAGE Строка 518.
+3 NOTE Возраст в ревизии 1816 г. — 7. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 54, строка 518 опубликованной расшифровки.
+1 FAMC @F5753@
+0 @I5939@ INDI
+1 NAME Гаврил Митрофанов
+2 GIVN Гаврил Митрофанов
+2 ROMN Gavril Mitrofanov
+3 TYPE Cyrillic transliteration
+3 GIVN Gavril Mitrofanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1800
+2 SOUR @S5792@
+3 PAGE Строка 519.
+3 NOTE Возраст в ревизии 1816 г. — 16. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 54, строка 519 опубликованной расшифровки.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 49, строка 579 опубликованной расшифровки.
+1 FAMC @F5751@
+1 FAMS @F5760@
+1 FAMS @F5761@
+0 @I5940@ INDI
+1 NAME Афимия Гаврилова
+2 GIVN Афимия Гаврилова
+2 ROMN Afimiya Gavrilova
+3 TYPE Cyrillic transliteration
+3 GIVN Afimiya Gavrilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1774
+2 SOUR @S5792@
+3 PAGE Строка 522.
+3 NOTE Возраст в ревизии 1816 г. — 42. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 55, строка 522 опубликованной расшифровки.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 52, строка 610 опубликованной расшифровки.
+0 @I5941@ INDI
+1 NAME Спиридон Иванов
+2 GIVN Спиридон Иванов
+2 ROMN Spiridon Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Spiridon Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5792@
+2 PAGE Двор № 55, строка 523. В 1812 г. отдан в погонщики, не возвратился.
+1 FAMC @F5802@
+1 SOUR @S5804@
+2 PAGE Чернозерье, № 12, строки 48–51.
+1 BIRT
+2 DATE ABT 1792
+2 SOUR @S5804@
+3 PAGE Строка 48.
+3 NOTE Графа прежнего возраста в таблице 1816 г. помечена «1811 г.». Оценка по возрасту (19) на 1811 г.
+0 @I5942@ INDI
+1 NAME Марья
+2 GIVN Марья
+2 ROMN Marya
+3 TYPE Cyrillic transliteration
+3 GIVN Marya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1797
+2 SOUR @S5792@
+3 PAGE Строка 524.
+3 NOTE Возраст в ревизии 1816 г. — 19. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 55, строка 524 опубликованной расшифровки.
+1 NOTE В строке 524 записана как жена после Спиридона Иванова. Кого именно писарь назвал её мужем, нужно сверить по оригиналу.
+0 @I5943@ INDI
+1 NAME Семен Иванов
+2 GIVN Семен Иванов
+2 ROMN Semen Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1797
+2 SOUR @S5792@
+3 PAGE Строка 525.
+3 NOTE Возраст в ревизии 1816 г. — 19. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 55, строка 525 опубликованной расшифровки.
+1 SOUR @S5793@
+2 PAGE Двор № 52, строка 607, учёт по прежней ревизии.
+1 DEAT
+2 DATE 1828
+2 SOUR @S5793@
+3 PAGE Строка 607.
+1 FAMC @F5754@
+1 FAMC @F5802@
+1 SOUR @S5804@
+2 PAGE Чернозерье, № 12, строки 48–51.
+0 @I5944@ INDI
+1 NAME Федосей Иванов
+2 GIVN Федосей Иванов
+2 ROMN Fedosey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosey Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1803
+2 SOUR @S5792@
+3 PAGE Строка 526.
+3 NOTE Возраст в ревизии 1816 г. — 13. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 55, строка 526 опубликованной расшифровки.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 52, строка 608 опубликованной расшифровки.
+1 FAMC @F5754@
+0 @I5945@ INDI
+1 NAME Ларион Аникин
+2 GIVN Ларион Аникин
+2 ROMN Larion Anikin
+3 TYPE Cyrillic transliteration
+3 GIVN Larion Anikin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 56, строка 529 опубликованной расшифровки.
+1 DEAT
+2 DATE 1816
+2 SOUR @S5792@
+3 PAGE Строка 529.
+1 FAMS @F5755@
+0 @I5946@ INDI
+1 NAME Петр Ларионов
+2 GIVN Петр Ларионов
+2 ROMN Petr Larionov
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Larionov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1778
+2 SOUR @S5792@
+3 PAGE Строка 530.
+3 NOTE Возраст в ревизии 1816 г. — 38. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 56, строка 530 опубликованной расшифровки.
+1 SOUR @S5793@
+2 PAGE Двор № 56, строка 632, учёт по прежней ревизии.
+1 DEAT
+2 DATE 1827
+2 SOUR @S5793@
+3 PAGE Строка 632.
+1 FAMC @F5755@
+1 FAMS @F5756@
+1 FAMS @F5757@
+0 @I5947@ INDI
+1 NAME Пелагея
+2 GIVN Пелагея
+2 ROMN Pelageya
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1784
+2 SOUR @S5792@
+3 PAGE Строка 531.
+3 NOTE Возраст в ревизии 1816 г. — 32. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 56, строка 531 опубликованной расшифровки.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 56, строка 633 опубликованной расшифровки.
+1 FAMS @F5756@
+0 @I5948@ INDI
+1 NAME Аксинья Петрова
+2 GIVN Аксинья Петрова
+2 ROMN Aksinya Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Aksinya Petrova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1810
+2 SOUR @S5792@
+3 PAGE Строка 532.
+3 NOTE Возраст в ревизии 1816 г. — 6. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 56, строка 532 опубликованной расшифровки.
+1 FAMC @F5757@
+0 @I5949@ INDI
+1 NAME Федосья Петрова
+2 GIVN Федосья Петрова
+2 ROMN Fedosya Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosya Petrova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1814
+2 SOUR @S5792@
+3 PAGE Строка 533.
+3 NOTE Возраст в ревизии 1816 г. — 2. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 56, строка 533 опубликованной расшифровки.
+1 FAMC @F5757@
+0 @I5950@ INDI
+1 NAME Данил Федоров /Кузнеченков/
+2 GIVN Данил Федоров
+2 SURN Кузнеченков
+2 ROMN Danil Fedorov /Kuznechenkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Danil Fedorov
+3 SURN Kuznechenkov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1756
+2 SOUR @S5792@
+3 PAGE Строка 536.
+3 NOTE Возраст в ревизии 1816 г. — 60. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 57, строка 536 опубликованной расшифровки.
+1 SOUR @S5793@
+2 PAGE Двор № 54, строка 620, учёт по прежней ревизии.
+1 DEAT
+2 DATE 1817
+2 SOUR @S5793@
+3 PAGE Строка 620.
+1 NOTE Ревизия 1816 г. прямо называет Евтихия Афанасьева его зятем. Имя дочери Данила в этой формулировке не названо.
+1 SOUR @S5804@
+2 PAGE Чернозерье, № 14, строки 56–57.
+2 NOTE Данила Федоров, 56 лет по прежнему учёту.
+0 @I5951@ INDI
+1 NAME Евтихий Афанасьев
+2 GIVN Евтихий Афанасьев
+2 ROMN Evtikhiy Afanasyev
+3 TYPE Cyrillic transliteration
+3 GIVN Evtikhiy Afanasyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1776
+2 SOUR @S5792@
+3 PAGE Строка 537.
+3 NOTE Возраст в ревизии 1816 г. — 40. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 57, строка 537 опубликованной расшифровки.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 54, строка 621 опубликованной расшифровки.
+1 NOTE В ревизии 1816 г., строка 537, прямо назван зятем Данила Федорова Кузнеченкова. Точное родство Прасковьи с Данилом требует отдельной записи.
+1 FAMS @F5758@
+1 FAMS @F5759@
+1 SOUR @S5804@
+2 PAGE Чернозерье, № 14, строки 56–57.
+2 NOTE В Чернозерье зять записан как Евстафий Афанасьев, в Муромке как Евтихий. Сопоставление по тестю, переводу и двум возрастам. Требуется сверить имена с оригиналом.
+0 @I5952@ INDI
+1 NAME Прасковья
+2 GIVN Прасковья
+2 ROMN Praskovya
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1777
+2 SOUR @S5792@
+3 PAGE Строка 538.
+3 NOTE Возраст в ревизии 1816 г. — 39. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 57, строка 538 опубликованной расшифровки.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 54, строка 622 опубликованной расшифровки.
+1 FAMS @F5758@
+0 @I5953@ INDI
+1 NAME Прасковья Евтихиева
+2 GIVN Прасковья Евтихиева
+2 ROMN Praskovya Evtikhieva
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Evtikhieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1807
+2 SOUR @S5792@
+3 PAGE Строка 539.
+3 NOTE Возраст в ревизии 1816 г. — 9. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 57, строка 539 опубликованной расшифровки.
+1 FAMC @F5759@
+0 @I5954@ INDI
+1 NAME Марфа Евтихиева
+2 GIVN Марфа Евтихиева
+2 ROMN Marfa Evtikhieva
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Evtikhieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1816
+2 SOUR @S5792@
+3 PAGE Строка 540. Год рассчитан по возрасту в месяцах.
+1 NOTE В ревизии 1816 г. указан возраст: месяц.
+1 RESI
+2 DATE 1816
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5792@
+3 PAGE Двор № 57, строка 540 опубликованной расшифровки.
+1 FAMC @F5759@
+0 @I5955@ INDI
+1 NAME Прасковья
+2 GIVN Прасковья
+2 ROMN Praskovya
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1801
+2 SOUR @S5793@
+3 PAGE Строка 580.
+3 NOTE Возраст в ревизии 1834 г. — 33. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 49, строка 580 опубликованной расшифровки.
+1 FAMS @F5760@
+0 @I5956@ INDI
+1 NAME Иван Гаврилов
+2 GIVN Иван Гаврилов
+2 ROMN Ivan Gavrilov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Gavrilov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1823
+2 SOUR @S5793@
+3 PAGE Строка 581.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 49, строка 581 опубликованной расшифровки.
+1 FAMC @F5761@
+0 @I5957@ INDI
+1 NAME Авдотья Гаврилова
+2 GIVN Авдотья Гаврилова
+2 ROMN Avdotya Gavrilova
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Gavrilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1820
+2 SOUR @S5793@
+3 PAGE Строка 582.
+3 NOTE Возраст в ревизии 1834 г. — 14. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 49, строка 582 опубликованной расшифровки.
+1 FAMC @F5761@
+0 @I5958@ INDI
+1 NAME Марфа Гаврилова
+2 GIVN Марфа Гаврилова
+2 ROMN Marfa Gavrilova
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Gavrilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1826
+2 SOUR @S5793@
+3 PAGE Строка 583.
+3 NOTE Возраст в ревизии 1834 г. — 8. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 49, строка 583 опубликованной расшифровки.
+1 FAMC @F5761@
+0 @I5959@ INDI
+1 NAME Дарья Гаврилова
+2 GIVN Дарья Гаврилова
+2 ROMN Darya Gavrilova
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Gavrilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1830
+2 SOUR @S5793@
+3 PAGE Строка 584.
+3 NOTE Возраст в ревизии 1834 г. — 4. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 49, строка 584 опубликованной расшифровки.
+1 FAMC @F5761@
+0 @I5960@ INDI
+1 NAME Агафья Гаврилова
+2 GIVN Агафья Гаврилова
+2 ROMN Agafya Gavrilova
+3 TYPE Cyrillic transliteration
+3 GIVN Agafya Gavrilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1834
+2 SOUR @S5793@
+3 PAGE Строка 585. Год рассчитан по возрасту в месяцах.
+1 NOTE В ревизии 1834 г. указан возраст: 3 месяца.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 49, строка 585 опубликованной расшифровки.
+1 FAMC @F5761@
+0 @I5961@ INDI
+1 NAME Дарья
+2 GIVN Дарья
+2 ROMN Darya
+3 TYPE Cyrillic transliteration
+3 GIVN Darya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1783
+2 SOUR @S5793@
+3 PAGE Строка 588.
+3 NOTE Возраст в ревизии 1834 г. — 51. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 50, строка 588 опубликованной расшифровки.
+1 FAMS @F5762@
+0 @I5962@ INDI
+1 NAME Иван Григорьев
+2 GIVN Иван Григорьев
+2 ROMN Ivan Grigoryev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Grigoryev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1823
+2 SOUR @S5793@
+3 PAGE Строка 589.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 50, строка 589 опубликованной расшифровки.
+1 FAMC @F5763@
+0 @I5963@ INDI
+1 NAME Петр Григорьев
+2 GIVN Петр Григорьев
+2 ROMN Petr Grigoryev
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Grigoryev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1828
+2 SOUR @S5793@
+3 PAGE Строка 590.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 50, строка 590 опубликованной расшифровки.
+1 FAMC @F5763@
+0 @I5964@ INDI
+1 NAME Ольга
+2 GIVN Ольга
+2 ROMN Olga
+3 TYPE Cyrillic transliteration
+3 GIVN Olga
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1814
+2 SOUR @S5793@
+3 PAGE Строка 594.
+3 NOTE Возраст в ревизии 1834 г. — 20. Год рождения рассчитан по возрасту.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 50, строка 594 опубликованной расшифровки.
+1 FAMS @F5764@
+0 @I5965@ INDI
+1 NAME Матрена Александрова
+2 GIVN Матрена Александрова
+2 ROMN Matrena Aleksandrova
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena Aleksandrova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1833
+2 SOUR @S5793@
+3 PAGE Строка 595. Год рассчитан по возрасту в месяцах.
+1 NOTE В ревизии 1834 г. указан возраст: 6 месяцев.
+1 RESI
+2 DATE 1834
+2 PLAC деревня Муромка, Мокшанский уезд, Пензенская губерния, Российская империя
+2 SOUR @S5793@
+3 PAGE Двор № 50, строка 595 опубликованной расшифровки.
+1 FAMC @F5765@
+0 @F5745@ FAM
+1 HUSB @I5925@
+1 WIFE @I5926@
+1 _STATUS CONFIRMED
+1 SOUR @S5792@
+2 PAGE Строки 503–504.
+0 @F5746@ FAM
+1 HUSB @I5925@
+1 CHIL @I5927@
+2 SOUR @S5792@
+3 PAGE Строка 505.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5792@
+2 PAGE Строки 503–505.
+0 @F5747@ FAM
+1 HUSB @I5928@
+1 WIFE @I5929@
+1 _STATUS CONFIRMED
+1 SOUR @S5792@
+2 PAGE Строки 506–507.
+0 @F5748@ FAM
+1 HUSB @I5928@
+1 CHIL @I5930@
+2 SOUR @S5792@
+3 PAGE Строка 508.
+1 CHIL @I5931@
+2 SOUR @S5792@
+3 PAGE Строка 509.
+1 CHIL @I5932@
+2 SOUR @S5792@
+3 PAGE Строка 510.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5792@
+2 PAGE Строки 506–510.
+0 @F5749@ FAM
+1 CHIL @I5925@
+2 SOUR @S5792@
+3 PAGE Строка 506.
+1 CHIL @I5928@
+2 SOUR @S5792@
+3 PAGE Строка 506.
+1 _STATUS CONFIRMED
+1 SOUR @S5792@
+2 PAGE Строки 503, 506.
+1 NOTE Ревизия прямо называет их братьями. Имя общего родителя не указано.
+1 SOUR @S5804@
+2 PAGE Чернозерье, № 13, строки 53–54.
+0 @F5750@ FAM
+1 HUSB @I5933@
+1 WIFE @I5934@
+1 _STATUS CONFIRMED
+1 SOUR @S5792@
+2 PAGE Строки 513–514.
+0 @F5751@ FAM
+1 HUSB @I5933@
+1 CHIL @I5935@
+2 SOUR @S5792@
+3 PAGE Строка 515.
+1 CHIL @I5939@
+2 SOUR @S5792@
+3 PAGE Строка 519.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5792@
+2 PAGE Строки 513–519.
+1 SOUR @S5804@
+2 PAGE Чернозерье, № 10, строки 40–43.
+0 @F5752@ FAM
+1 HUSB @I5935@
+1 WIFE @I5936@
+1 _STATUS CONFIRMED
+1 SOUR @S5792@
+2 PAGE Строки 515–516.
+0 @F5753@ FAM
+1 HUSB @I5935@
+1 CHIL @I5937@
+2 SOUR @S5792@
+3 PAGE Строка 517.
+1 CHIL @I5938@
+2 SOUR @S5792@
+3 PAGE Строка 518.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5792@
+2 PAGE Строки 515–518.
+1 SOUR @S5804@
+2 PAGE Чернозерье, № 10, строки 41–42, только Степан.
+0 @F5754@ FAM
+1 CHIL @I5943@
+2 SOUR @S5793@
+3 PAGE Строка 608.
+1 CHIL @I5944@
+2 SOUR @S5793@
+3 PAGE Строка 608.
+1 _STATUS CONFIRMED
+1 SOUR @S5793@
+2 PAGE Строки 607–608.
+1 NOTE Ревизия прямо называет их братьями. Имя общего родителя не указано.
+0 @F5755@ FAM
+1 HUSB @I5945@
+1 CHIL @I5946@
+2 SOUR @S5792@
+3 PAGE Строка 530.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5792@
+2 PAGE Строки 529–530.
+1 SOUR @S5804@
+2 PAGE Чернозерье, № 11, строки 45–46.
+0 @F5756@ FAM
+1 HUSB @I5946@
+1 WIFE @I5947@
+1 _STATUS CONFIRMED
+1 SOUR @S5792@
+2 PAGE Строки 530–531.
+0 @F5757@ FAM
+1 HUSB @I5946@
+1 CHIL @I5948@
+2 SOUR @S5792@
+3 PAGE Строка 532.
+1 CHIL @I5949@
+2 SOUR @S5792@
+3 PAGE Строка 533.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5792@
+2 PAGE Строки 530–533.
+0 @F5758@ FAM
+1 HUSB @I5951@
+1 WIFE @I5952@
+1 _STATUS CONFIRMED
+1 SOUR @S5792@
+2 PAGE Строки 537–538.
+0 @F5759@ FAM
+1 HUSB @I5951@
+1 CHIL @I5953@
+2 SOUR @S5792@
+3 PAGE Строка 539.
+1 CHIL @I5954@
+2 SOUR @S5792@
+3 PAGE Строка 540.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5792@
+2 PAGE Строки 537–540.
+0 @F5760@ FAM
+1 HUSB @I5939@
+1 WIFE @I5955@
+1 _STATUS CONFIRMED
+1 SOUR @S5793@
+2 PAGE Строки 579–580.
+0 @F5761@ FAM
+1 HUSB @I5939@
+1 CHIL @I5956@
+2 SOUR @S5793@
+3 PAGE Строка 581.
+1 CHIL @I5957@
+2 SOUR @S5793@
+3 PAGE Строка 582.
+1 CHIL @I5958@
+2 SOUR @S5793@
+3 PAGE Строка 583.
+1 CHIL @I5959@
+2 SOUR @S5793@
+3 PAGE Строка 584.
+1 CHIL @I5960@
+2 SOUR @S5793@
+3 PAGE Строка 585.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5793@
+2 PAGE Строки 579–585.
+0 @F5762@ FAM
+1 HUSB @I5925@
+1 WIFE @I5961@
+1 _STATUS CONFIRMED
+1 SOUR @S5793@
+2 PAGE Строки 587–588.
+0 @F5763@ FAM
+1 HUSB @I5925@
+1 CHIL @I5962@
+2 SOUR @S5793@
+3 PAGE Строка 589.
+1 CHIL @I5963@
+2 SOUR @S5793@
+3 PAGE Строка 590.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5793@
+2 PAGE Строки 587–590.
+0 @F5764@ FAM
+1 HUSB @I5930@
+1 WIFE @I5964@
+1 _STATUS CONFIRMED
+1 SOUR @S5793@
+2 PAGE Строки 593–594.
+0 @F5765@ FAM
+1 HUSB @I5930@
+1 CHIL @I5965@
+2 SOUR @S5793@
+3 PAGE Строка 595.
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5793@
+2 PAGE Строки 593–595.
+0 @S5804@ SOUR
+1 TITL ГАПО, ф. 60, оп. 4, д. 204. Деревня Чернозерье, 1816 г. Расшифровка KotBarsik
+1 NOTE С л. 553, дворы № 10–14, строки 40–57. Отметки о разделе 1812 г. Прежние возрасты не означают присутствия в 1816 г.
+1 NOTE https://docs.google.com/spreadsheets/d/15DAsr_7Ch0vYIlinhS7wuUOe7Ozf-mmknmSsuWzJsqc/edit#gid=1368590846&range=A40:G57
+0 @I6100@ INDI
+1 NAME Иван Тимофеев
+2 GIVN Иван Тимофеев
+2 ROMN Ivan Timofeev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Timofeev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F5800@
+1 FAMS @F5801@
+1 RESI
+2 DATE 24 JUN 1795
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5791@
+3 PAGE РС5-Бестужев, строка 129.
+3 NOTE Возраст по ревизии — 32.
+1 BIRT
+2 DATE ABT 1763
+2 SOUR @S5791@
+3 PAGE Строка 129.
+3 NOTE Оценка по возрасту (32) на 1795 г.
+0 @I6101@ INDI
+1 NAME Афимия Гаврилова
+2 GIVN Афимия Гаврилова
+2 ROMN Afimiya Gavrilova
+3 TYPE Cyrillic transliteration
+3 GIVN Afimiya Gavrilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F5800@
+1 RESI
+2 DATE 24 JUN 1795
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5791@
+3 PAGE РС5-Бестужев, строка 130.
+3 NOTE Возраст по ревизии — 22.
+1 ASSO @I5940@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5791@
+3 PAGE Строки 129–131.
+2 SOUR @S5792@
+3 PAGE Двор № 55, строки 522–523.
+2 NOTE Повторяется пара имён Афимии Гавриловой и Спиридона Иванова. Различается тип Чернозерья. Проверить сказку 1811 года.
+1 BIRT
+2 DATE ABT 1773
+2 SOUR @S5791@
+3 PAGE Строка 130.
+3 NOTE Оценка по возрасту (22) на 1795 г.
+0 @I6102@ INDI
+1 NAME Спиридон Иванов
+2 GIVN Спиридон Иванов
+2 ROMN Spiridon Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Spiridon Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F5801@
+1 RESI
+2 DATE 24 JUN 1795
+2 PLAC деревня Чернозерье, Мокшанская округа, Пензенское наместничество
+2 SOUR @S5791@
+3 PAGE РС5-Бестужев, строка 131.
+3 NOTE Возраст по ревизии — 3.
+1 ASSO @I5941@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5791@
+3 PAGE Строки 129–131.
+2 SOUR @S5792@
+3 PAGE Двор № 55, строки 522–523.
+2 NOTE Повторяется пара имён Афимии Гавриловой и Спиридона Иванова. Различается тип Чернозерья. Проверить сказку 1811 года.
+1 BIRT
+2 DATE ABT 1792
+2 SOUR @S5791@
+3 PAGE Строка 131.
+3 NOTE Оценка по возрасту (3) на 1795 г.
+0 @I6103@ INDI
+1 NAME Федор Иванов
+2 GIVN Федор Иванов
+2 ROMN Fedor Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F5802@
+1 SOUR @S5804@
+2 PAGE Двор № 12, строка 51. По прежней ревизии 9 лет.
+1 ASSO @I5944@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5804@
+3 PAGE Строки 48–51.
+2 SOUR @S5792@
+3 PAGE Строки 522–526.
+2 SOUR @S5793@
+3 PAGE Строки 607–608.
+2 NOTE В обоих дворах брат Семена. Возрасты 9 и 13 согласуются с переводом остальных дворов. Проверить по оригиналу разные имена Федор и Федосей.
+1 BIRT
+2 DATE ABT 1802
+2 SOUR @S5804@
+3 PAGE Строка 51.
+3 NOTE Графа прежнего возраста в таблице 1816 г. помечена «1811 г.». Оценка по возрасту (9) на 1811 г.
+0 @F5800@ FAM
+1 HUSB @I6100@
+1 WIFE @I6101@
+1 _STATUS CONFIRMED
+1 SOUR @S5791@
+2 PAGE РС5-Бестужев, строки 129–130. Афимия названа женой.
+0 @F5801@ FAM
+1 HUSB @I6100@
+1 CHIL @I6102@
+2 SOUR @S5791@
+3 PAGE РС5-Бестужев, строки 129–131. Сын Спиридон Иванов.
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S5791@
+2 PAGE РС5-Бестужев, строки 129–131.
+0 @F5802@ FAM
+1 CHIL @I5941@
+2 SOUR @S5804@
+3 PAGE Строки 48–51.
+1 CHIL @I5943@
+2 SOUR @S5804@
+3 PAGE Строки 49–50.
+1 CHIL @I6103@
+2 SOUR @S5804@
+3 PAGE Строки 49 и 51.
+1 _STATUS CONFIRMED
+1 SOUR @S5804@
+2 PAGE Чернозерье, № 12, строки 48–51. Семен и Федор названы братьями Спиридона.
 0 TRLR
