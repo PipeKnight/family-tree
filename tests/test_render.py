@@ -119,6 +119,16 @@ class RendererTests(unittest.TestCase):
         self.assertEqual([e["date"] for e in fyodor["militaryEvents"]], ["15 AUG 1941", "3 OCT 1941"])
         self.assertIn("91661972", fyodor["militaryEvents"][1]["source"])
         self.assertEqual(people["p1238"]["militaryEvents"][1]["date"], "SEP 1945")
+        nosyrev, = people["p1269"]["militaryEvents"]
+        self.assertEqual((nosyrev["title"], nosyrev["date"]), ("Призыв", "14 SEP 1941"))
+        url = "https://suzun-spr.ru/residents/nosyrev_AL_IV-4438/"
+        self.assertEqual(nosyrev["source"], url)
+        self.assertEqual(fyodor["militaryEvents"][0]["source"],
+                         "https://suzun-spr.ru/residents/neustroev_F_IVAN-4385/")
+        for bad in (url + "?a=1", url + "extra/", url.replace(".ru/", ".ru.example/")):
+            self.assertIsNone(renderer.MILITARY_RECORD.fullmatch(bad))
+        self.assertIn("54-й", nosyrev["detail"])
+        self.assertEqual(people["p1269"]["death"]["date"], "27 JUN 1942")
         ivan = people["p1273"]["militaryEvents"]
         self.assertEqual([e["date"] for e in ivan], ["SEP 1941", "15 MAR 1943", "19 MAR 1948"])
         self.assertIn("52975426", ivan[1]["source"])
