@@ -1428,6 +1428,7 @@
 1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/15466/
 1 NOTE ГАСО ф. Р-88, оп. 21, д. 55, л. 75.
 1 NOTE ГААОСО ф. Р-1, оп. 2, д. 16769 (15644), л. 29.
+1 NOTE В рубрике «Спецпереселенец/трудпоселенец» дано место рождения. Решение об отмене раскулачивания подтверждено. Пункт высылки не назван.
 0 @S16@ SOUR
 1 TITL Семейные сведения, подтверждённые владельцем древа; карточки Genotek
 1 NOTE Имя и родственная связь сверены по семейному древу.
@@ -2301,6 +2302,16 @@
 2 SOUR @S75@
 1 SOUR @S75@
 1 SOUR @S53@
+1 ASSO @I5921@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S75@
+3 PAGE Верхне-Тагильский завод, 1867, № 52
+2 SOUR @S53@
+3 PAGE Брак № 41, 1890
+2 SOUR @S5317@
+3 PAGE С. 213, левый столбец
+2 NOTE Совпадают имя, фамилия, отчество, год и место рождения. Проверить в клировой ведомости дату и жену Евгению Филипповну Полякову.
 0 @I83@ INDI
 1 NAME Екатерина Максимовна /Масленникова/
 2 TYPE maiden
@@ -25354,4 +25365,289 @@
 1 TITL Серафим Андреевич Волков. Акт на крейсере «Максим Горький» 18.11.1945
 1 PUBL ЦВМА, ф. 88, оп. 2, д. 679, скан 846, строка 1.
 1 NOTE https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie1537438561/
+0 @S1135958@ SOUR
+1 TITL Алексей Филиппович Немыкин. Донесение о потерях 168-й стрелковой дивизии
+1 PUBL ЦАМО, ф. 58, оп. 818884, д. 58, кадр 15 из 16, № 205.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1135958
+0 @S93069@ SOUR
+1 TITL Карельская база погибших. Алексей Филиппович Немыкин
+1 PUBL Именная выписка из того же донесения, № 93069.
+1 NOTE https://www.obd-pobeda.karelia.ru/soldier/detailed/93069
+0 @S50903772@ SOUR
+1 TITL Борис Иванович Немыкин. Донесение о безвозвратных потерях
+1 PUBL ЦАМО, ф. 58, оп. 818883, д. 531, кадр 39 из 84, № 480.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=50903772
+0 @S72030750@ SOUR
+1 TITL Василий Иванович Немыкин. Анкета о розыске, 29 января 1958 г.
+1 PUBL ЦАМО, ф. 58, оп. 977531, д. 11, кадр 204 из 249, пункты 1–15.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72030750
+0 @S405085808@ SOUR
+1 TITL Книга памяти. Новосибирская область, том 8
+1 PUBL Печатная с. 299, левая колонка. Кадр 300 из 705.
+1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_pechatnoi_knigi_pamyati405085808/
+0 @S5317@ SOUR
+1 TITL ГАНИСО. Книга памяти жертв политических репрессий Свердловской области
+1 PUBL Раздел М, с. 213, кадр 71. Биографическая статья о священнике.
+1 NOTE https://xn--80afqtgr.xn--p1ai/?page_id=1943
+1 NOTE https://drive.google.com/file/d/0B2vUMeKLxB-0TTJmOE5WYmR4TWM/view?usp=sharing&resourcekey=0-bgOAjRcQRCihcSkHPyJR_w
+0 @S5318@ SOUR
+1 TITL В. В. Лавринов. Митрополит Петр (Холмогорцев) и его следственное дело 1937 года
+1 PUBL Вестник Екатеринбургской духовной семинарии. 2024. № 45. С. 219, прим. 11.
+1 NOTE https://epds.ru/wp-content/uploads/2024/05/10_N45-2024_Publication_Lavrinov.pdf#page=12
+0 @S5319@ SOUR
+1 TITL ГАСО. Именная карточка Андрея Васильевича Глинских
+1 PUBL Ф. Р-88, оп. 6, д. 1773, л. 1–30. Архивный указатель, графа состава семьи.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/58070/
+0 @S5320@ SOUR
+1 TITL ГАСО. Именная карточка Владимира Дмитриевича Глинских
+1 PUBL Ф. Р-88, оп. 7, д. 951, л. 1–5. Описание проекта постановления 1929 г.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/66532/
+0 @I5915@ INDI
+1 NAME Алексей Филиппович /Немыкин/
+2 GIVN Алексей Филиппович
+2 SURN Немыкин
+2 ROMN Aleksey Filippovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Filippovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S1135958@
+1 SOUR @S405085808@
+1 FAMC @F5743@
+1 BIRT
+2 DATE 1919
+2 SOUR @S1135958@
+3 PAGE № 205. В графе рождения Мышланка
+2 SOUR @S405085808@
+3 PAGE С. 299
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE 8 AUG 1941
+2 SOUR @S1135958@
+3 PAGE № 205, дата по первой строке группы
+2 SOUR @S405085808@
+3 PAGE С. 299
+1 NOTE Проверить состав семьи по похозяйственным книгам Мышланки. В донесении нет сведений о других детях Филиппа.
+0 @I5916@ INDI
+1 NAME Филипп Иванович /Немыкин/
+2 GIVN Филипп Иванович
+2 SURN Немыкин
+2 ROMN Filipp Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Ivanovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S1135958@
+1 SOUR @S93069@
+1 FAMS @F5743@
+0 @I5917@ INDI
+1 NAME Борис Иванович /Немыкин/
+2 GIVN Борис Иванович
+2 SURN Немыкин
+2 ROMN Boris Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Boris Ivanovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S50903772@
+1 SOUR @S405085808@
+1 FAMS @F5744@
+1 BIRT
+2 DATE 1913
+2 SOUR @S50903772@
+3 PAGE № 480. В машинописи «Мытлянка»
+2 SOUR @S405085808@
+3 PAGE С. 299, Мышланка
+1 EVEN
+2 TYPE Пропал без вести по донесению части
+2 DATE 26 OCT 1941
+2 SOUR @S50903772@
+3 PAGE № 480, повтор даты из строки 479
+2 NOTE В Книге памяти иная дата — 12 января 1942 г. Дата смерти не установлена.
+2 SOUR @S405085808@
+3 PAGE С. 299
+0 @I5918@ INDI
+1 NAME Аксинья Петровна /Немыкина/
+2 GIVN Аксинья Петровна
+2 SURN Немыкина
+2 ROMN Aksinya Petrovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Aksinya Petrovna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S50903772@
+1 FAMS @F5744@
+0 @I5919@ INDI
+1 NAME Василий Иванович /Немыкин/
+2 GIVN Василий Иванович
+2 SURN Немыкин
+2 ROMN Vasiliy Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Ivanovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S72030750@
+1 SOUR @S405085808@
+1 FAMC @F5745@
+1 BIRT
+2 DATE 1919
+2 SOUR @S72030750@
+3 PAGE Пункты 2 и 4, Мышланка
+2 SOUR @S405085808@
+3 PAGE С. 299
+1 EVEN
+2 TYPE Призван Сузунским РВК
+2 DATE 4 SEP 1939
+2 SOUR @S72030750@
+3 PAGE Пункт 3
+2 SOUR @S405085808@
+3 PAGE С. 299
+1 NOTE В анкете мать относит последнее известие к июлю 1941 г. В Книге памяти пропал без вести 1 сентября, в указателе ОБД — октябрь 1941 г.
+2 SOUR @S72030750@
+3 PAGE Пункты 7, 12–15
+2 SOUR @S405085808@
+3 PAGE С. 299
+0 @I5920@ INDI
+1 NAME Ксенья Петровна /Немыкина/
+2 GIVN Ксенья Петровна
+2 SURN Немыкина
+2 _NAME_EVIDENCE HYPOTHESIS
+2 ROMN Ksenya Petrovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Ksenya Petrovna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S72030750@
+1 FAMS @F5745@
+0 @I5921@ INDI
+1 NAME Александр Максимович /Масленников/
+2 GIVN Александр Максимович
+2 SURN Масленников
+2 ROMN Aleksandr Maksimovich /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Maksimovich
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5317@
+1 SOUR @S5318@
+1 BIRT
+2 DATE 1867
+2 SOUR @S5317@
+3 PAGE С. 213, место рождения указано как Верхний Тагил
+1 OCCU Священник в Нейво-Рудянке
+2 SOUR @S5317@
+3 PAGE С. 213
+1 EVEN
+2 TYPE Арест
+2 DATE 28 AUG 1937
+2 SOUR @S5317@
+3 PAGE С. 213
+1 EVEN
+2 TYPE Приговорён к десяти годам лагерей
+2 DATE 17 OCT 1937
+2 SOUR @S5317@
+3 PAGE С. 213
+2 SOUR @S5318@
+3 PAGE С. 219, примечание 11
+1 ASSO @I82@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S75@
+3 PAGE Верхне-Тагильский завод, 1867, № 52
+2 SOUR @S53@
+3 PAGE Брак № 41, 1890
+2 SOUR @S5317@
+3 PAGE С. 213, левый столбец
+2 NOTE Совпадают имя, фамилия, отчество, год и место рождения. Проверить в клировой ведомости дату и жену Евгению Филипповну Полякову.
+0 @I5922@ INDI
+1 NAME Андрей Васильевич /Глинских/
+2 GIVN Андрей Васильевич
+2 SURN Глинских
+2 ROMN Andrey Vasilyevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Vasilyevich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5319@
+1 FAMC @F5746@
+1 BIRT
+2 DATE 1895
+2 SOUR @S5319@
+1 NOTE В указателе место жительства дано как «Карпушинский руд.».
+0 @I5923@ INDI
+1 NAME Василий Васильевич /Глинских/
+2 GIVN Василий Васильевич
+2 SURN Глинских
+2 ROMN Vasiliy Vasilyevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Vasilyevich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5319@
+1 FAMC @F5746@
+0 @I5924@ INDI
+1 NAME Владимир Дмитриевич /Глинских/
+2 GIVN Владимир Дмитриевич
+2 SURN Глинских
+2 ROMN Vladimir Dmitrievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Dmitrievich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5320@
+0 @F5743@ FAM
+1 HUSB @I5916@
+1 CHIL @I5915@
+2 SOUR @S1135958@
+3 PAGE № 205, отец Филипп Иванович
+1 _STATUS CONFIRMED
+1 SOUR @S1135958@
+0 @F5744@ FAM
+1 HUSB @I5917@
+1 WIFE @I5918@
+1 _STATUS CONFIRMED
+1 MARR Y
+2 SOUR @S50903772@
+3 PAGE № 480, графа 9, жена
+1 SOUR @S50903772@
+0 @F5745@ FAM
+1 WIFE @I5920@
+1 CHIL @I5919@
+2 SOUR @S72030750@
+3 PAGE Пункты 12–13, заявительница прямо названа матерью
+1 _STATUS CONFIRMED
+1 SOUR @S72030750@
+0 @F5746@ FAM
+1 CHIL @I5922@
+2 SOUR @S5319@
+1 CHIL @I5923@
+2 SOUR @S5319@
+1 _STATUS CONFIRMED
+1 SOUR @S5319@
+1 NOTE Василий прямо назван братом Андрея. Родители и степень полнородности неизвестны.
 0 TRLR
