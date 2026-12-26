@@ -97,6 +97,20 @@ class RendererTests(unittest.TestCase):
         self.assertIn("205 зенад", people["p992"]["militaryEvents"][-1]["title"])
         self.assertIn("1385719", people[bookmarks["people"]["@I152@"]]["militaryEvents"][0]["source"])
 
+        for pid, source in [("p1225", "1135958"), ("p1227", "50903772"), ("p1229", "72030750")]:
+            event, = people[pid]["militaryEvents"]
+            self.assertEqual(event["source"], f"https://obd-memorial.ru/html/info.htm?id={source}")
+            self.assertFalse(people[pid].get("deathRecorded"))
+            self.assertEqual(people[pid]["death"]["date"], "")
+        boris = people["p1227"]["militaryEvents"][0]
+        self.assertEqual(boris["date"], "26 OCT 1941")
+        self.assertIn("12 января 1942", boris["detail"])
+        self.assertEqual(people["p1248"]["militaryEvents"][0]["date"], "29 MAR 1944")
+        self.assertEqual(people["p1265"]["militaryEvents"][0]["date"], "SEP 1940")
+        for pid in ("p1248", "p1265"):
+            self.assertEqual(len(people[pid]["militaryEvents"]), 3)
+            self.assertEqual(people[pid]["militaryEvents"][-1]["date"], "6 APR 1985")
+
     def test_vladimir_branch_publication_follows_generation(self):
         raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
