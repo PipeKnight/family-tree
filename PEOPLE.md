@@ -356,6 +356,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елеазар Симеонович | Eleazar Simeonovich |  |
 | Елена Артемьева | Elena Artemyeva |  |
 | Елена Васильева | Elena Vasilyeva |  |
+| Елена Никифоровна Волкова | Elena Nikiforovna Volkova | Волкова Елена Никифоровна |
 | Елена Никифоровна Киркина | Elena Nikiforovna Kirkina | Киркина Елена Никифоровна |
 | Елена Степанова | Elena Stepanova |  |
 | Елена Феодоровна | Elena Feodorovna |  |
