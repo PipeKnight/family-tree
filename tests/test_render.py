@@ -25,6 +25,78 @@ class RendererTests(unittest.TestCase):
     def build(self, source=None, public=True):
         return renderer.build_data(renderer.parse(source or self.example), public)
 
+    def test_military_events_only_publish_reviewed_fields(self):
+        events = """1 EVEN
+2 TYPE Пропал без вести
+2 _MILITARY Y
+2 _PUBLIC_DETAIL Даты расходятся.
+2 SOUR @DOC@
+3 PAGE PRIVATE_PAGE
+2 NOTE PRIVATE_NOTE
+1 EVEN
+2 TYPE Медаль
+2 DATE 20 FEB 1916
+2 _MILITARY Y
+2 _STATUS HYPOTHESIS
+2 SOUR @DOC@
+1 EVEN
+2 TYPE Призыв
+2 DATE 3 JAN 1916
+2 PLAC Баку
+2 _MILITARY Y
+2 SOUR @DOC@
+1 OCCU Рядовой
+2 _MILITARY Y
+2 SOUR @DOC@
+1 EVEN
+2 TYPE PRIVATE_CIVIL
+2 SOUR @DOC@
+1 EVEN
+2 TYPE PRIVATE_EVENT
+2 _MILITARY Y
+2 RESN privacy
+2 SOUR @DOC@
+"""
+        url = "https://obd-memorial.ru/html/info.htm?id=1234"
+        src = self.example.replace("1 _PUBLIC Y", events + "1 _PUBLIC Y", 1)
+        src = src.replace("0 TRLR", f"0 @DOC@ SOUR\n1 TITL PRIVATE_TITLE\n1 NOTE {url}\n0 TRLR")
+        p = self.build(src)["people"]["p1"]
+        rows = p.pop("militaryEvents")
+        self.assertEqual(p, self.build()["people"]["p1"])
+        self.assertEqual([r["title"] for r in rows], ["Призыв", "Медаль", "Пропал без вести", "Рядовой"])
+        self.assertEqual(rows[0], {"title": "Призыв", "date": "3 JAN 1916", "place": "Баку", "source": url})
+        self.assertEqual(rows[1]["status"], "hypothesis")
+        self.assertEqual(rows[2]["detail"], "Даты расходятся.")
+        self.assertNotIn("PRIVATE", json.dumps(rows))
+        for unsafe in ("javascript:alert(1)", url+"#PRIVATE", url+" PRIVATE", url+"\n2 RESN privacy"):
+            self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
+        for bad in (src.replace("1 TITL", "1 RESN privacy\n1 TITL"),
+                    src.replace("2 SOUR @DOC@", "2 SOUR @MISSING@"),
+                    src.replace("2 DATE 3 JAN", "2 DATE 1915\n2 DATE 3 JAN"),
+                    src.replace("2 PLAC Баку", "2 PLAC Баку\n3 NOTE PRIVATE")):
+            with self.assertRaises(ValueError):
+                self.build(bad)
+
+    def test_military_cards_preserve_disagreements_and_masking(self):
+        raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        people = renderer.build_data(renderer.parse(raw), public=True, bookmarks=bookmarks)["people"]
+        for person in people.values():
+            if person["masked"]:
+                self.assertNotIn("militaryEvents", person)
+        gavriil = people["p1222"]
+        entries = gavriil["militaryEvents"]
+        self.assertEqual([e["date"] for e in entries], ["1 JUL 1943", "16 OCT 1943", "24 JAN 1944", ""])
+        self.assertIn("345-й", entries[2]["title"])
+        self.assertIn("апрель", entries[-1]["detail"])
+        self.assertEqual(gavriil["death"]["date"], "")
+        self.assertEqual(people["p40"]["militaryEvents"][0]["date"], "29 AUG 1941")
+        egor = people[bookmarks["people"]["@H06@"]]
+        self.assertEqual([e["date"] for e in egor["militaryEvents"]], ["4 DEC 1943", "FEB 1944"])
+        self.assertEqual(egor["death"]["date"], "")
+        self.assertIn("205 зенад", people["p992"]["militaryEvents"][-1]["title"])
+        self.assertIn("1385719", people[bookmarks["people"]["@I152@"]]["militaryEvents"][0]["source"])
+
     def test_vladimir_branch_publication_follows_generation(self):
         raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))

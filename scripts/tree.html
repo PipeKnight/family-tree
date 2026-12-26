@@ -100,6 +100,15 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .family-history h4{font-size:.9rem;margin:0 0 .35rem}
 .family-history p{margin:.35rem 0}
 .family-history a{font-size:.8rem}
+.military{margin:.85rem 0 0;padding-top:.7rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.military summary{font-size:.95rem;font-weight:720;cursor:pointer}
+.military ol{list-style:none;padding:0;margin:.65rem 0 .25rem .25rem;font-size:.86rem;line-height:1.45}
+.military li{position:relative;padding:0 0 .85rem 1rem;border-left:2px solid #c0d8d5}
+.military li:last-child{padding-bottom:0;border-color:transparent}
+.military li:before{content:"";position:absolute;left:calc(-.25rem - 1px);top:.35rem;width:.5rem;height:.5rem;background:var(--accent);border-radius:50%}
+.military strong{display:block;color:var(--accent);font-size:.82rem}
+.military small,.military a{display:block;width:fit-content;font-size:.8rem;margin-top:.18rem}
+.military a{color:var(--accent);text-underline-offset:.18em}
 .kin-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.15rem;align-items:start}
 .kin-group{min-width:0}.kin-group h4{font-size:.85rem;line-height:1.4;margin:0 0 .35rem;font-weight:720}
 .kin-group ul{margin:0;padding:0;list-style:none;display:grid;gap:.22rem}
@@ -339,6 +348,27 @@ function eventRows(host,person) {
       (label === "Смерть" && person.deathRecorded ? "дата неизвестна" : "");
     if (details) host.append(create("p",label+": "+details));
   }
+  if (person.masked || !person.militaryEvents?.length) return;
+  const section=create("details",undefined,"military"), list=create("ol");
+  section.open=true;
+  section.append(create("summary","Военные события"),list);
+  for (const event of person.militaryEvents) {
+    const row=create("li");
+    row.append(create("strong",readableDate(event.date) || "Дата не установлена"));
+    if (event.status) row.append(badge(event.status));
+    row.append(create("div",[event.title,event.place].filter(Boolean).join(" · ")));
+    if (event.detail) row.append(create("small",event.detail,"muted"));
+    if (event.source) {
+      const link=create("a","Источник ↗");
+      link.href=event.source;
+      link.target="_blank";
+      link.rel="noopener noreferrer";
+      link.setAttribute("aria-label","Источник — "+event.title+" (в новой вкладке)");
+      row.append(link);
+    }
+    list.append(row);
+  }
+  host.append(section);
 }
 const ids = Object.keys(people).sort((a,b) => compare(name(a),name(b)));
 const groupByPerson = new Map(), groups = [];
