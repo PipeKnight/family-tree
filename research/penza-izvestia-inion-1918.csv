@@ -1,9 +1,31 @@
-номер,дата,кадров_в_просмотрщике,проверено_OCR,осталось,ссылка
-71,1918-04-13,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73015-71-274-1918
-72,1918-04-14,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73016-72-275-1918
-73,1918-04-16,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73017-73-276-1918
-74,1918-04-17,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73018-74-277-1918
-77,1918-04-20,6,1 2 3 4 5 6,,https://newspapers.historyrussia.org/ru/nodes/73019-77-280-1918
-78,1918-04-21,6,1 2 3 4 5 6,,https://newspapers.historyrussia.org/ru/nodes/73020-78-281-1918
-80,1918-04-24,6,1 2 3 4,5 6,https://newspapers.historyrussia.org/ru/nodes/73021-80-283-1918
-82,1918-04-26,6,1 2 3,4 5 6,https://newspapers.historyrussia.org/ru/nodes/73022-82-285-1918
+номер,дата,кадров_в_просмотрщике,проверено_OCR,осталось,ссылка,повтор_пенза_июль
+71,1918-04-13,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73015-71-274-1918,нет
+72,1918-04-14,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73016-72-275-1918,нет
+73,1918-04-16,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73017-73-276-1918,нет
+74,1918-04-17,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73018-74-277-1918,нет
+77,1918-04-20,6,1 2 3 4 5 6,,https://newspapers.historyrussia.org/ru/nodes/73019-77-280-1918,нет
+78,1918-04-21,6,1 2 3 4 5 6,,https://newspapers.historyrussia.org/ru/nodes/73020-78-281-1918,нет
+80,1918-04-24,6,1 2 3 4 5 6,,https://newspapers.historyrussia.org/ru/nodes/73021-80-283-1918,нет
+82,1918-04-26,6,1 2 3 4 5 6,,https://newspapers.historyrussia.org/ru/nodes/73022-82-285-1918,нет
+91,1918-05-12,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73023-91-294-1918,нет
+92,1918-05-14,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73024-92-295-1918,нет
+93,1918-05-15,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73025-93-296-1918,нет
+94,1918-05-16,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73026-94-297-1918,нет
+96,1918-05-18,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73027-96-299-1918,нет
+97,1918-05-19,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73028-97-200-1918,нет
+99,1918-05-22,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73029-99-202-1918,нет
+100,1918-05-23,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73030-100-203-1918,нет
+101,1918-05-24,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73031-101-204-1918,нет
+102,1918-05-25,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73032-102-205-1918,нет
+103,1918-05-26,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73033-103-206-1918,нет
+107,1918-06-04,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73034-107-210-1918,нет
+109,1918-06-06,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73035-109-212-1918,нет
+111,1918-06-08,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73036-111-214-1918,нет
+117,1918-06-16,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73037-117-220-1918,нет
+119,1918-06-19,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73038-119-222-1918,нет
+130,1918-07-03,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73039-130-233-1918,да
+133,1918-07-06,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73040-133-236-1918,да
+140,1918-07-14,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73041-140-243-1918,да
+144,1918-07-19,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73042-144-247-1918,да
+145,1918-07-20,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73043-145-248-1918,да
+146,1918-07-21,4,1 2 3 4,,https://newspapers.historyrussia.org/ru/nodes/73044-146-249-1918,да
