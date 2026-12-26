@@ -25857,11 +25857,11 @@
 1 SOUR @S2037804402407@
 1 FAMS @F5774@
 0 @I5984@ INDI
-1 NAME Тарас
-2 GIVN Тарас
-2 ROMN Taras
+1 NAME Тарас Федоров
+2 GIVN Тарас Федоров
+2 ROMN Taras Fedorov
 3 TYPE Cyrillic transliteration
-3 GIVN Taras
+3 GIVN Taras Fedorov
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -25898,6 +25898,7 @@
 0 @F5775@ FAM
 1 HUSB @I5982@
 1 CHIL @I5984@
+2 NOTE На л. 516 сын записан как Тарас. Отчество Федоров образовано от имени прямо названного отца Федора Андреева.
 2 SOUR @S2037804402407@
 3 PAGE л. 516, кадр DSCN7065.JPG, сказка старосты Ивана Григорьева
 1 _OTHER_PARENT UNKNOWN

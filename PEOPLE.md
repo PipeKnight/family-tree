@@ -877,7 +877,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Стефанида Андреева | Stefanida Andreeva |  |
 | Стефанида Ермилова | Stefanida Ermilova |  |
 | Таисия Отставнова | Taisiya Otstavnova |  |
-| Тарас | Taras |  |
+| Тарас Федоров | Taras Fedorov |  |
 | Татиана Иванова | Tatiana Ivanova |  |
 | Татиана Ивановна Кулагина | Tatiana Ivanovna | Кулагина Татиана Ивановна |
 | Татиана Иларионова | Tatiana Ilarionova |  |
