@@ -230,6 +230,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Ильин | Vasiliy Ilyin |  |
 | Василий Кирьянов | Vasiliy Kiryanov |  |
 | Василий Ларионов | Vasiliy Larionov |  |
+| Василий Осипович Клюкин | Vasiliy Osipovich Klyukin | Клюкин Василий Осипович |
 | Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
 | Василий Сергеев | Vasiliy Sergeev |  |
 | Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
@@ -784,6 +785,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Андреева | Pelagiya Andreeva |  |
 | Пелагия Иванова | Pelagiya Ivanova |  |
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
+| Петр Меринов | Petr Merinov |  |
+| Петр Харлампиевич Меринов | Petr Kharlampievich Merinov | Меринов Петр Харлампиевич |
+| Петр Харлампович Меринов | Petr Kharlampovich Merinov | Меринов Петр Харлампович |
 | Платон Ильин | Platon Ilyin |  |
 | Понкрат Спиридонов | Ponkrat Spiridonov |  |
 | Прасковья Александрова | Praskovya Aleksandrova |  |
@@ -965,6 +969,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фёдор Степанович Барышников | Fyodor Stepanovich Baryshnikov | Барышников Фёдор Степанович |
 | Хавронья Данилова | Khavronya Danilova |  |
 | Харлампий Карнилов | Harlampiy Karnilov |  |
+| Харлампий Моисеевич Меринов | Kharlampiy Moiseevich Merinov | Меринов Харлампий Моисеевич |
 | Юрий Покровский |  |  |
 | Юрий Филиппович Отставнов | Yuri Filippovich Otstavnov | Отставнов Юрий Филиппович |
 | Яков | Yakov |  |

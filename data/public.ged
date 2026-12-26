@@ -27550,6 +27550,101 @@
 2 SOUR @S5366@
 2 SOUR @S5375@
 2 SOUR @S5376@
+0 @I5987@ INDI
+1 NAME Петр Харлампович /Меринов/
+2 GIVN Петр Харлампович
+2 SURN Меринов
+2 ROMN Petr Kharlampovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Kharlampovich
+3 SURN Merinov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5378@
+1 SOUR @S5379@
+1 SOUR @S5380@
+1 ASSO @I5988@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5378@
+0 @I5988@ INDI
+1 NAME Харлампий Моисеевич /Меринов/
+2 GIVN Харлампий Моисеевич
+2 SURN Меринов
+2 ROMN Kharlampiy Moiseevich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Kharlampiy Moiseevich
+3 SURN Merinov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5378@
+0 @I5989@ INDI
+1 NAME Петр /Меринов/
+2 GIVN Петр
+2 SURN Меринов
+2 ROMN Petr /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Merinov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5381@
+1 ASSO @I5990@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5381@
+2 SOUR @S5382@
+0 @I5990@ INDI
+1 NAME Петр Харлампиевич /Меринов/
+2 GIVN Петр Харлампиевич
+2 SURN Меринов
+2 ROMN Petr Kharlampievich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Kharlampievich
+3 SURN Merinov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5382@
+1 ASSO @I5987@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5378@
+2 SOUR @S5381@
+2 SOUR @S5382@
+0 @I5991@ INDI
+1 NAME Василий Осипович /Клюкин/
+2 GIVN Василий Осипович
+2 SURN Клюкин
+2 ROMN Vasiliy Osipovich /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Osipovich
+3 SURN Klyukin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5383@
+1 SOUR @S5384@
+0 @I5992@ INDI
+1 NAME Василий Осипович /Клюкин/
+2 GIVN Василий Осипович
+2 SURN Клюкин
+2 ROMN Vasiliy Osipovich /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Osipovich
+3 SURN Klyukin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5385@
+1 ASSO @I5991@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5383@
+2 SOUR @S5385@
 0 @F5770@ FAM
 1 HUSB @I5985@
 1 WIFE @I5984@
@@ -27730,6 +27825,8 @@
 1 PUBL Ф. Р-1, оп. 2, т. 5, л. 53, № 15644, регистрационный № 16769, 64 л. Февраль — май 1930 г., 1956 г.
 1 NOTE https://xn--80afqtgr.xn--p1ai/wp-content/uploads/2023/04/R-1_2-5.pdf#page=55
 1 NOTE № 15645, 16769 к.д., 1989 г., 3 л. Содержание контрольного дела неизвестно. Лист 29 основного дела указан по карточке ГАСО.
+1 NOTE Указатель ГАСО разделяет всех шестерых по листам 25–33. Лист 29 относится к Павлу, лист 26 к Ефиму Андреевичу. Сроки группового дела и решения по другим участникам не устанавливают дату освобождения Павла.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/82721/
 0 @S5358@ SOUR
 1 TITL ГАНИСО. Александр Максимович Маслеников (Масленников) в описи архивно-следственных дел
 1 PUBL Ф. Р-1, оп. 2, т. 15, л. 120, № 54089, регистрационный № 36823, 67 л. Август — октябрь 1937 г., 1952 г.
@@ -27808,4 +27905,43 @@
 1 TITL Ремонт моторов в Шарчинском совхозе. Колхозная правда, Сузун
 1 PUBL 23 декабря 1959 г., № 153 (3010), с. 2, две левые колонки. Скан НГОНБ. Два Николая с разными отчествами в одной бригаде.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1959/153/2/
+0 @S5378@ SOUR
+1 TITL ГАСО. Раскулаченные. Свердловская область. Петр Харлампович Меринов, карточка 15134
+1 PUBL Именной указатель. Ф. Р-88, оп. 21, д. 55, л. 71 и д. 55а, л. 89 об., 124 об., 158 по карточке. Оп. 6, д. 4967, л. 1–26 и д. 4979, л. 1–5. Оп. 9, д. 267, л. 105–105 об.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/15134/
+1 NOTE В графе семьи назван Харлампий Моисеевич Меринов без указания степени родства. Отчество Петра совместимо с отцовством, но требуется прямая запись. Лист 158 требует сверки с нумерацией дела 55а.
+0 @S5379@ SOUR
+1 TITL ГАСО. Именная опись избирательной комиссии, дело 4967
+1 PUBL Ф. Р-88, оп. 6, т. 1, кадр 424. Номер делопроизводства 7524, 26 листов. Скан описи. Форма отчества по карточке 15134.
+1 NOTE https://opisi.gaso-ural.ru/show/images/3121409/
+0 @S5380@ SOUR
+1 TITL ГАСО. Именная опись избирательной комиссии, дело 4979
+1 PUBL Ф. Р-88, оп. 6, т. 1, л. 212, кадр 425. Номер делопроизводства 6435, 5 листов. Отчество в рукописной строке неясно. Отнесение дела к Петру Харламповичу по карточке 15134.
+1 NOTE https://opisi.gaso-ural.ru/show/images/3121335/
+0 @S5381@ SOUR
+1 TITL РГВИА. Петр Меринов из Верхне-Тагильского завода в списке потерь 289-го пехотного Коротоякского полка
+1 PUBL Ф. 16196, оп. 1, д. 477, список № 1752 от 30 июня 1915 г., кадр 10157068. Именной указатель. Отчество отсутствует.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie13504354/
+1 NOTE https://gwar.mil.ru/heroes/document/10016194/?page_id=10157068
+0 @S5382@ SOUR
+1 TITL РГВИА. Петр Харлампиевич Меринов, 289-й пехотный Коротоякский полк, картотека пленных
+1 PUBL Ящик 6720-Л, кадры 33626410 и 33626411. Именной указатель. В картотеке указан лагерь Маргграбова.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_plen32758380/
+1 NOTE https://gwar.mil.ru/heroes/document/31813223/?page_id=33626410
+1 NOTE https://gwar.mil.ru/heroes/document/31813223/?page_id=33626411
+1 NOTE С записью о потере совпадают имя, фамилия и полк. В карточке ГАСО близкое отчество и тот же завод, что в списке потерь. Нужна проверка места, возраста и семьи по оригиналам. Возможны тёзки.
+0 @S5383@ SOUR
+1 TITL ГАСО. Раскулаченные. Свердловская область. Василий Осипович Клюкин, карточка 68232
+1 PUBL Именной указатель. Ф. Р-88, оп. 6, д. 3378, л. 1–7, оп. 7, д. 2334, л. 1–5, оп. 9, д. 284, л. 3 об. Верхне-Тагильский завод. Возраст 55 лет в 1932 г.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/68232/
+0 @S5384@ SOUR
+1 TITL ГАСО. Василий Осипович Клюкин в описях избирательной комиссии
+1 PUBL Ф. Р-88, оп. 6, т. 1, кадр 290, д. 3378 и оп. 7, кадр 083, д. 2334. Сверены строки описи.
+1 NOTE https://opisi.gaso-ural.ru/show/images/3121499/
+1 NOTE https://opisi.gaso-ural.ru/show/images/3207664/
+0 @S5385@ SOUR
+1 TITL РГВИА. Василий Осипович Клюкин из Верхне-Тагильской волости в списке потерь 75-го пехотного Севастопольского полка
+1 PUBL Ф. 16196, оп. 1, д. 187, кадр 10060606. Именной указатель. С карточкой ГАСО согласуются полное имя и местность. Для проверки личности нужны возраст и сведения о возвращении.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie11151914/
+1 NOTE https://gwar.mil.ru/heroes/document/10006470/?page_id=10060606
 0 TRLR
