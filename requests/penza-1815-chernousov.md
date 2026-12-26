@@ -4,6 +4,8 @@
 
 [Публикация о награждении, № 32 и прим. 42](https://www.borodino.ru/wp-content/uploads/2020/12/18_Belousov.pdf#page=6) · [Хроника 1815 г., с. 214–215, 217](https://www.niign.ru/knigi/penzenskaya-guberniya-v-epoxu-otechestvennoj-vojnyi.pdf#page=214) · [Справочник фондов ГАПО](https://arhivpnz.ru/upload/documents/3e2/4mii9zru4bspodmxv9h07cez49b9u6k3/prsvochnik.doc). Номера дел с ответами из Мокшана ещё неизвестны.
 
+[Каталог РГИА, 496/3/742](https://fgurgia.ru/object/4454301) подтверждает диапазон номеров для знака № 31583. Л. 294 об. указан у Белоусова. Для проверки в ГАПО отличать 2-й эскадрон от 2-го пехотного полка, формировавшегося в Мокшане.
+
 ### Текст обращения
 
 Здравствуйте!
