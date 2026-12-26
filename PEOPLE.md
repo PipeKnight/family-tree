@@ -251,6 +251,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Виктор Васильевич Лупашин | Viktor Vasilevich | Лупашин Виктор Васильевич |
 | Виталий Покровский |  |  |
 | Владимир Александрович Неустроев | Vladimir Aleksandrovich Neustroev | Неустроев Владимир Александрович |
+| Владимир Артемьевич Неустроев | Vladimir Artemyevich Neustroev | Неустроев Владимир Артемьевич |
 | Владимир Валентинович Масленников | Vladimir Valentinovich Maslennikov | Масленников Владимир Валентинович |
 | Владимир Гриднев |  |  |
 | Владимир Дмитриев | Vladimir Dmitriev |  |
