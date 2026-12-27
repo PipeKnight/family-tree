@@ -32,7 +32,13 @@ class BurialModelTests(unittest.TestCase):
             "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391",
+        })
+        # The wartime dates conflict. The search party recorded the later burial.
+        self.assertTrue(people["p1391"]["deathRecorded"])
+        self.assertEqual(people["p1391"]["death"], {"date": "", "place": ""})
+        self.assertEqual(people["p1391"]["burial"], {
+            "date": "MAY 1996", "place": "деревня Давыдово, Старорусский район, Новгородская область, Россия",
         })
         self.assertEqual(people["p1335"]["death"], {"date": "22 JUL 1898", "place": ""})
         self.assertEqual(people["p1335"]["burial"], {

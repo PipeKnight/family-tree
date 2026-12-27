@@ -29077,6 +29077,630 @@
 2 SOUR @S5429@
 2 SOUR @S5430@
 2 SOUR @S1135958@
+0 @I6055@ INDI
+1 NAME Матрена Петровна /Неустроева/
+2 GIVN Матрена Петровна
+2 SURN Неустроева
+2 ROMN Matrena Petrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena Petrovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5433@
+1 SOUR @S5434@
+1 BIRT
+2 DATE 1885
+2 SOUR @S5433@
+2 SOUR @S5434@
+1 RESI
+2 PLAC деревня Плоская
+2 SOUR @S5433@
+3 PAGE Место проживания. Чингинская волость. В тексте о высылке район указан с вопросом.
+1 EVEN
+2 TYPE Высылка на спецпоселение
+2 DATE 1931
+2 PLAC Тогур
+2 SOUR @S5433@
+3 PAGE Направление высылки. Решение 6 июня 1931 г. Точный день переезда неизвестен.
+1 EVEN
+2 TYPE Снятие с учёта
+2 DATE 1949
+2 SOUR @S5433@
+1 NOTE Место рождения и члены семьи в публикации не указаны. Совпадения деревни и фамилии со Степаном недостаточно для установления брака.
+0 @I6056@ INDI
+1 NAME Григорий Васильевич /Неустроев/
+2 GIVN Григорий Васильевич
+2 SURN Неустроев
+2 ROMN Grigoriy Vasilyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Vasilyevich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5435@
+1 SOUR @S5436@
+1 BIRT
+2 DATE 1912
+2 PLAC Шарчино
+2 SOUR @S5435@
+2 SOUR @S5436@
+1 DEAT
+2 DATE 19 NOV 1937
+2 SOUR @S5435@
+2 SOUR @S5436@
+1 NOTE В списке домохозяев Шарчина за 1916 г. есть взрослый тёзка. Не объединять по одному имени. Родители в Книге памяти не названы.
+0 @I6057@ INDI
+1 NAME Степан Спиридонович /Неустроев/
+2 GIVN Степан Спиридонович
+2 SURN Неустроев
+2 ROMN Stepan Spiridonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Spiridonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5437@
+1 BIRT
+2 DATE 1882
+2 PLAC Плоское
+2 SOUR @S5437@
+3 PAGE Год и место рождения по выписке
+1 DEAT
+2 DATE 13 MAR 1938
+2 SOUR @S5437@
+3 PAGE Дата смерти, без указания места и причины
+1 ASSO @I6058@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5437@
+2 SOUR @S5438@
+1 ASSO @I6072@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5437@
+2 SOUR @S5446@
+0 @I6058@ INDI
+1 NAME Степан Спиридонович /Неустроев/
+2 GIVN Степан Спиридонович
+2 SURN Неустроев
+2 ROMN Stepan Spiridonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Spiridonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5438@
+1 ASSO @I6057@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5437@
+2 SOUR @S5438@
+0 @I6059@ INDI
+1 NAME Алексей /Неустроев/
+2 GIVN Алексей
+2 SURN Неустроев
+2 ROMN Aleksey /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5439@
+1 ASSO @I6060@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5439@
+2 SOUR @S5440@
+0 @I6060@ INDI
+1 NAME Алексей Иванович /Нустроев/
+2 GIVN Алексей Иванович
+2 SURN Нустроев
+2 ROMN Aleksey Ivanovich /Nustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Ivanovich
+3 SURN Nustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5440@
+1 ASSO @I6059@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5439@
+2 SOUR @S5440@
+0 @I6061@ INDI
+1 NAME Семен Никитич /Неустроев/
+2 GIVN Семен Никитич
+2 SURN Неустроев
+2 ROMN Semen Nikitich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Nikitich
+3 SURN Neustroev
+1 NAME Семен Никитович /Неустроев/
+2 GIVN Семен Никитович
+2 SURN Неустроев
+2 ROMN Semen Nikitovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Nikitovich
+3 SURN Neustroev
+2 TYPE aka
+2 SOUR @S5443@
+2 SOUR @S5442@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5441@
+1 SOUR @S5442@
+1 SOUR @S5443@
+1 FAMS @F5795@
+1 FAMS @F5796@
+1 BIRT
+2 DATE 1910
+2 PLAC Шарчино
+2 SOUR @S5442@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призыв в РККА
+2 DATE 16 MAY 1943
+2 SOUR @S5442@
+3 PAGE Сузунский РВК
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пропал без вести
+2 DATE 20 OCT 1944
+2 SOUR @S5443@
+3 PAGE Карело-Финская ССР, 168 сд
+2 SOUR @S5442@
+1 ASSO @I6069@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5441@
+2 SOUR @S5442@
+2 SOUR @S5445@
+0 @I6062@ INDI
+1 NAME Анна Тим.
+2 GIVN Анна Тим.
+2 ROMN Anna Tim.
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Tim.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5441@
+1 FAMS @F5795@
+1 BIRT
+2 DATE 1909
+2 SOUR @S5441@
+1 NOTE Вариант года в выписке — 1910.
+1 ASSO @I6068@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5441@
+2 SOUR @S5442@
+2 SOUR @S5445@
+0 @I6063@ INDI
+1 NAME Клавдия Семеновна
+2 GIVN Клавдия Семеновна
+2 ROMN Klavdiya Semenovna
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Semenovna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5441@
+1 FAMC @F5796@
+1 BIRT
+2 DATE 1930
+0 @I6064@ INDI
+1 NAME Нина Семеновна
+2 GIVN Нина Семеновна
+2 ROMN Nina Semenovna
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Semenovna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5441@
+1 FAMC @F5796@
+1 BIRT
+2 DATE 1935
+0 @I6065@ INDI
+1 NAME Анна Семеновна /Неустроева/
+2 GIVN Анна Семеновна
+2 SURN Неустроева
+2 ROMN Anna Semenovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Semenovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5444@
+1 FAMS @F5797@
+1 BIRT
+2 DATE 1892
+2 SOUR @S5444@
+0 @I6066@ INDI
+1 NAME Таисья
+2 GIVN Таисья
+2 ROMN Taisya
+3 TYPE Cyrillic transliteration
+3 GIVN Taisya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5444@
+1 FAMC @F5797@
+1 BIRT
+2 DATE 1922
+0 @I6067@ INDI
+1 NAME Петр
+2 GIVN Петр
+2 ROMN Petr
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5444@
+1 FAMC @F5797@
+1 BIRT
+2 DATE 1931
+0 @I6068@ INDI
+1 NAME Анна Тимофеевна /Неустроева/
+2 GIVN Анна Тимофеевна
+2 SURN Неустроева
+2 ROMN Anna Timofeevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Timofeevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5445@
+1 FAMS @F5798@
+1 FAMS @F5799@
+1 BIRT
+2 DATE 1908
+2 SOUR @S5445@
+1 ASSO @I6062@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5441@
+2 SOUR @S5442@
+2 SOUR @S5445@
+0 @I6069@ INDI
+1 NAME Семен Никол. /Неустроев/
+2 GIVN Семен Никол.
+2 SURN Неустроев
+2 ROMN Semen Nikol. /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Nikol.
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5445@
+1 FAMS @F5798@
+1 BIRT
+2 DATE 1900
+2 SOUR @S5445@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Отметка об отсутствии
+2 DATE 16 MAY 1942
+2 SOUR @S5445@
+3 PAGE РККА
+1 ASSO @I6061@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5441@
+2 SOUR @S5442@
+2 SOUR @S5445@
+0 @I6070@ INDI
+1 NAME Клавд /Неустроева/
+2 GIVN Клавд
+2 SURN Неустроева
+2 ROMN Klavd /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavd
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5445@
+1 FAMC @F5799@
+1 BIRT
+2 DATE 1930
+0 @I6071@ INDI
+1 NAME Алексей /Неустроев/
+2 GIVN Алексей
+2 SURN Неустроев
+2 ROMN Aleksey /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5445@
+1 FAMC @F5799@
+1 BIRT
+2 DATE 1935
+0 @I6072@ INDI
+1 NAME Гавриил Степанович /Неустроев/
+2 GIVN Гавриил Степанович
+2 SURN Неустроев
+2 ROMN Gavriil Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Gavriil Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5446@
+1 BIRT
+2 DATE 1917
+2 PLAC Плоское
+2 SOUR @S5446@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призыв в РККА
+2 DATE 13 FEB 1943
+2 SOUR @S5446@
+3 PAGE Сузунский РВК
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пропал без вести
+2 DATE MAR 1944
+2 SOUR @S5446@
+1 ASSO @I6057@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5437@
+2 SOUR @S5446@
+0 @I6073@ INDI
+1 NAME Василий Степанович /Неустроев/
+2 GIVN Василий Степанович
+2 SURN Неустроев
+2 ROMN Vasiliy Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5447@
+1 SOUR @S5448@
+1 BIRT
+2 DATE 1913
+2 PLAC Маюрово
+2 SOUR @S5447@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призыв в РККА
+2 DATE 20 MAR 1942
+2 SOUR @S5447@
+3 PAGE Сузунский РВК
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За отвагу»
+2 DATE 27 FEB 1943
+2 SOUR @S5447@
+2 SOUR @S5448@
+3 PAGE № 19522145
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За отвагу»
+2 DATE 29 SEP 1943
+2 SOUR @S5447@
+2 SOUR @S5448@
+3 PAGE № 34263036
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пропал без вести
+2 DATE FEB 1945
+2 SOUR @S5447@
+0 @I6074@ INDI
+1 NAME Василий Дмитриевич /Неустроев/
+2 GIVN Василий Дмитриевич
+2 SURN Неустроев
+2 ROMN Vasiliy Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Dmitrievich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5449@
+1 SOUR @S5450@
+1 FAMS @F5800@
+1 FAMS @F5801@
+1 BIRT
+2 DATE 5 MAY 1903
+2 PLAC Шарчино
+2 SOUR @S5450@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призыв в РККА
+2 DATE 19 AUG 1941
+2 SOUR @S5450@
+3 PAGE Сузунский РВК
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пропал без вести
+2 DATE 18 JUL 1942
+2 SOUR @S5450@
+3 PAGE 462 сп 168 сд
+0 @I6075@ INDI
+1 NAME Фаиза Никит. /Неустроева/
+2 GIVN Фаиза Никит.
+2 SURN Неустроева
+2 ROMN Faiza Nikit. /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Faiza Nikit.
+3 SURN Neustroeva
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5449@
+1 FAMS @F5800@
+1 BIRT
+2 DATE 1911
+2 SOUR @S5449@
+1 NOTE Первую букву имени следует сверить, возможно Раиза. Отчество сокращено.
+0 @I6076@ INDI
+1 NAME Таисья Васильевна /Неустроева/
+2 GIVN Таисья Васильевна
+2 SURN Неустроева
+2 ROMN Taisya Vasilyevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Taisya Vasilyevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5449@
+1 FAMC @F5801@
+0 @I6077@ INDI
+1 NAME А-др Васильевич /Неустроев/
+2 GIVN А-др Васильевич
+2 SURN Неустроев
+2 ROMN A-dr Vasilyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN A-dr Vasilyevich
+3 SURN Neustroev
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5449@
+1 FAMC @F5801@
+0 @I6078@ INDI
+1 NAME Галина Васильевна /Неустроева/
+2 GIVN Галина Васильевна
+2 SURN Неустроева
+2 ROMN Galina Vasilyevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina Vasilyevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5449@
+1 FAMC @F5801@
+0 @I6079@ INDI
+1 NAME Николай Васильевич /Неустроев/
+2 GIVN Николай Васильевич
+2 SURN Неустроев
+2 ROMN Nikolay Vasilyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Vasilyevich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5449@
+1 FAMC @F5801@
+1 BIRT
+2 DATE 1937
+0 @I6080@ INDI
+1 NAME Любовь Васильевна /Неустроева/
+2 GIVN Любовь Васильевна
+2 SURN Неустроева
+2 ROMN Lyubov Vasilyevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Lyubov Vasilyevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S5449@
+1 FAMC @F5801@
+1 BIRT
+2 DATE 1940
+0 @I6081@ INDI
+1 NAME Иннокентий Дмитриевич /Неустроев/
+2 GIVN Иннокентий Дмитриевич
+2 SURN Неустроев
+2 ROMN Innokentiy Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Innokentiy Dmitrievich
+3 SURN Neustroev
+1 NAME Инокентий Дмитриевич /Неустроев/
+2 GIVN Инокентий Дмитриевич
+2 SURN Неустроев
+2 ROMN Inokentiy Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Inokentiy Dmitrievich
+3 SURN Neustroev
+2 TYPE aka
+2 SOUR @S5453@
+2 SOUR @S5454@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5451@
+1 SOUR @S5452@
+1 SOUR @S5453@
+1 SOUR @S5454@
+1 FAMS @F5802@
+1 FAMS @F5803@
+1 BIRT
+2 DATE 1900
+2 PLAC Сузун
+2 SOUR @S5452@
+1 DEAT Y
+2 SOUR @S5452@
+2 SOUR @S5454@
+1 BURI
+2 DATE MAY 1996
+2 PLAC деревня Давыдово, Старорусский район, Новгородская область, Россия
+1 NOTE Даты призыва и выбытия в биографии расходятся с полковым указателем. См. описания обоих источников.
+0 @I6082@ INDI
+1 NAME Мария Федоровна /Неустроева/
+2 GIVN Мария Федоровна
+2 SURN Неустроева
+2 ROMN Mariya Fedorovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Fedorovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5451@
+1 SOUR @S5452@
+1 SOUR @S5454@
+1 FAMS @F5802@
+0 @I6083@ INDI
+1 NAME Елизавета Иннокентьевна /Неустроева/
+2 GIVN Елизавета Иннокентьевна
+2 SURN Неустроева
+2 ROMN Elizaveta Innokentyevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Elizaveta Innokentyevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5451@
+1 FAMC @F5803@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -29656,4 +30280,220 @@
 1 PUBL ЦАМО, шкаф 41, ящик 20, документ № 79. Электронный указатель POISK.RE, № 1512830741.
 1 NOTE https://poisk.re/awards/anniversaries/1512830741
 1 NOTE Записано «Сузунскйи р-н, с. Мышланка». В записи о рождении сохранено только название селения без позднего деления.
+0 @S5433@ SOUR
+1 TITL Матрена Петровна Неустроева (1885). «Открытый список»
+1 PUBL Сводная карточка по информации УВД Томской области и Книги памяти Новосибирской области.
+1 NOTE https://ru.openlist.wiki/Неустроева_Матрена_Петровна_%281885%29
+1 NOTE В графе проживания Плоская Чингинской волости Барнаульского уезда. При описании высылки район дан как «Ордынского(?)».
+1 NOTE Для сравнения деревня Плосская в Чингинской волости в 1899 г., Битковской в 1911 г. Сверить список 1931 г.
+1 NOTE https://asp.altaigen.ru/altaimap/selo/ploskoe-vl182/
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471317680
+0 @S5434@ SOUR
+1 TITL Матрена Петровна Неустроева. Список репрессированных Томской области
+1 PUBL «Бессмертный барак», карточка № 1375795. В открытом заголовке ФИО и 1885 год. Возможен общий источник со сводной карточкой.
+1 NOTE https://bessmertnybarak.com/books/person/1375795/
+0 @S5435@ SOUR
+1 TITL Григорий Васильевич Неустроев. Книга памяти жертв политических репрессий в Новосибирской области, вып. 5
+1 PUBL Электронная перепечатка в «Бессмертном бараке», № 1869241. Шарчино, 1912 г. р. Реабилитирован 2 февраля 1957 г.
+1 NOTE https://bessmertnybarak.com/books/person/1869241/
+1 NOTE В списке глав дворов 1916 г. есть старший тёзка. Проверить рождение в ГАНО, Д-156/1/3629 и 3630.
+1 NOTE https://forum.vgd.ru/post/9535/3253/p4029432.htm#pp4029432
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417655061
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417655062
+0 @S5436@ SOUR
+1 TITL Григорий Васильевич Неустроев (1912). «Открытый список»
+1 PUBL Электронная карточка по той же Книге памяти Новосибирской области. Дата смерти 19 ноября 1937 г.
+1 NOTE https://ru.openlist.wiki/Неустроев_Григорий_Васильевич_%281912%29
+0 @S5437@ SOUR
+1 TITL Степан Спиридонович Неустроев. «Мемориал», № 3104465
+1 PUBL Выписка в поисковой выдаче Memsearch. Первичное дело и страница базы напрямую не просмотрены.
+1 NOTE https://www.memsearch.org/ru/search?query=Неустроев+Степан+Спиридонович
+1 NOTE https://base.memo.ru/person/show/3104465
+1 NOTE Плоское указано местом рождения и проживания. Реабилитация 9 января 1960 г. В военной записи нет года рождения.
+0 @S5438@ SOUR
+1 TITL Степан Спиридонович Неустроев. Картотека потерь Первой мировой войны
+1 PUBL РГВИА, ящик 2412-Н, кадр 22585773. Электронный указатель к карточке прибывшего, 31 июля 1916 г., рядовой, 528-й транспорт.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital22226921/
+1 NOTE https://gwar.mil.ru/heroes/document/22250532/?page_id=22585773
+1 NOTE В указателе деревня Плоска Битковской волости. Для проверки тождества с человеком 1882 г. р. искать возраст на снимке.
+0 @S5439@ SOUR
+1 TITL Алексей Неустроев в Шарчине. Обзор ОГПУ за июнь 1925 г.
+1 PUBL Публикация текста по изданию «Лубянка Сталину о положении в стране», т. 3, 1925 г. Москва, 2002. ЦА ФСБ РФ, ф. 2, оп. 23, д. 1047, л. 258–300.
+1 NOTE https://istmat.org/node/25126
+1 NOTE Курсант новониколаевской губпартшколы приехал в Шарчино. Отчества, возраста, места рождения и семьи в абзаце нет.
+0 @S5440@ SOUR
+1 TITL Алексей Иванович Нустроев. Новосибирская совпартшкола
+1 PUBL ГАНО, ф. П-1752, оп. 1, д. 372, 11 л. Электронная опись. Указаны крайние даты 1920–1928 гг. Содержание дела не проверено.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/416293729
+1 NOTE Сходство имени, фамилии и школы с упоминанием 1925 г. Проверить написание по обложке, анкету и список курсантов 1924/25 г. в д. 28.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/416292009
+0 @F5795@ FAM
+1 HUSB @I6061@
+1 WIFE @I6062@
+1 MARR Y
+2 SOUR @S5441@
+1 _STATUS CONFIRMED
+1 SOUR @S5441@
+0 @F5796@ FAM
+1 HUSB @I6061@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6063@
+2 SOUR @S5441@
+3 PAGE Дочь главы семьи, 1930 г. р.
+1 CHIL @I6064@
+2 SOUR @S5441@
+3 PAGE Дочь главы семьи, 1935 г. р.
+1 _STATUS CONFIRMED
+1 SOUR @S5441@
+0 @F5797@ FAM
+1 WIFE @I6065@
+1 CHIL @I6066@
+2 SOUR @S5444@
+3 PAGE Дочь главы семьи, 1922 г. р.
+1 CHIL @I6067@
+2 SOUR @S5444@
+3 PAGE Сын главы семьи, 1931 г. р.
+1 _STATUS CONFIRMED
+1 SOUR @S5444@
+0 @F5798@ FAM
+1 HUSB @I6069@
+1 WIFE @I6068@
+1 MARR Y
+2 SOUR @S5445@
+1 _STATUS CONFIRMED
+1 SOUR @S5445@
+0 @F5799@ FAM
+1 WIFE @I6068@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6070@
+2 SOUR @S5445@
+3 PAGE Дочь главы семьи, 1930 г. р.
+1 CHIL @I6071@
+2 SOUR @S5445@
+3 PAGE Сын главы семьи, 1935 г. р.
+1 _STATUS CONFIRMED
+1 SOUR @S5445@
+0 @F5800@ FAM
+1 HUSB @I6074@
+1 WIFE @I6075@
+1 MARR Y
+2 SOUR @S5449@
+1 _STATUS CONFIRMED
+1 SOUR @S5449@
+0 @F5801@ FAM
+1 HUSB @I6074@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6076@
+2 SOUR @S5449@
+3 PAGE Дочь главы семьи, строка 3
+1 CHIL @I6077@
+2 SOUR @S5449@
+3 PAGE Сын главы семьи, строка 4
+1 CHIL @I6078@
+2 SOUR @S5449@
+3 PAGE Дочь главы семьи, строка 5
+1 CHIL @I6079@
+2 SOUR @S5449@
+3 PAGE Сын главы семьи, 1937 г. р., строка 6
+1 CHIL @I6080@
+2 SOUR @S5449@
+3 PAGE Дочь главы семьи, 1940 г. р., строка 7
+1 _STATUS CONFIRMED
+1 SOUR @S5449@
+0 @F5802@ FAM
+1 HUSB @I6081@
+1 WIFE @I6082@
+1 MARR Y
+2 SOUR @S5451@
+1 _STATUS CONFIRMED
+1 SOUR @S5451@
+0 @F5803@ FAM
+1 HUSB @I6081@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6083@
+2 SOUR @S5451@
+3 PAGE Дочь главы семьи, строка 3
+1 _STATUS CONFIRMED
+1 SOUR @S5451@
+0 @S5441@ SOUR
+1 TITL Плоское, 1934–1935. Семен Никитич Неустроев и его семья
+1 PUBL Выписка отдела архива Сузунского района, ф. 37/57-Л, оп. 3, д. 5, л. 17 об.–18 об., д. 19, л. 22 об.–23. Биография № 4384.
+1 NOTE https://suzun-spr.ru/residents/neustroev-4384/
+1 NOTE Домохозяин 1910 г. р. Жена Анна Тим., 1909 (1910), дочери Клавдия Сем., 1930 (1929), и Нина Сем., 1935. Варианты лет по выписке.
+1 NOTE Фамилии жены и дочерей отдельно не приведены. Отчества дочерей раскрыты по имени отца. Мать в выписке не указана.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471298099
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471298360
+1 NOTE В ГИС у дела 19 всего 10 листов. Номер дела или нумерация листов в публикации требуют сверки с архивом.
+0 @S5442@ SOUR
+1 TITL Семен Никитич Неустроев, Шарчино. Районная биография № 4384
+1 PUBL Сузунский район. Место рождения, призыв 16 мая 1943 г., пропал без вести 20 октября 1944 г. В тексте есть форма «Никитович».
+1 NOTE https://suzun-spr.ru/residents/neustroev-4384/
+0 @S5443@ SOUR
+1 TITL Семен Никитович Неустроев. Донесение о безвозвратных потерях, ОБД «Мемориал», № 6523395
+1 PUBL ЦАМО, ф. 58, оп. 18003, д. 313. Указатель ОБД. 1910 г. р., Сузунский РВК, красноармеец 168 сд, пропал 20 октября 1944 г.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=6523395
+1 NOTE https://poisk.re/loss/6523395
+0 @S5444@ SOUR
+1 TITL Шарчинский сельсовет, отделение № 5. Анна Семеновна Неустроева и дети, 1943–1945
+1 PUBL Выписка отдела архива Сузунского района. Общая ссылка на ф. 31/67-Л, оп. 3, д. 14, л. 23 об.–24. Шифр требует проверки.
+1 NOTE https://suzun-spr.ru/residents/neustroev-4384/
+1 NOTE Глава семьи 1892 г. р. Дочь Таисья Никол., 1922, сын Петр Никол., 1931. Отчества сокращены, фамилии детей не повторены.
+1 NOTE Снимок на странице относится к другому двору. Нужен отдельный лист Анны Семеновны.
+0 @S5445@ SOUR
+1 TITL Шарчинский сельсовет, отделение № 5. Анна Тимофеевна Неустроева и семья, 1943–1945
+1 PUBL Снимок разворота и выписка отдела архива Сузунского района. По публикации ф. 31/67-Л, оп. 3, д. 14, л. 23 об.–24.
+1 NOTE https://suzun-spr.ru/residents/neustroev-4384/
+1 NOTE Глава семьи 1908 г. р., дочь Клавд. Сем., 1930, сын Алексей Сем., 1935, муж Семен Никол., 1900. Фамилии по знакам повтора.
+1 NOTE Последняя цифра года Алексея неясна, взято чтение архива. Отчества по выписке. В ГИС дело 67/3/14 имеет другие даты.
+1 NOTE Не отождествлять автоматически с семьёй в Плоском. У мужей различаются отчества, годы рождения и даты ухода в армию.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471556362
+0 @S5446@ SOUR
+1 TITL Гавриил Степанович Неустроев, 1917 г. р. Районная биография № 4375
+1 PUBL Плоское. Сузунский РВК, гвардии рядовой 18 гв. сд. Пропал без вести в марте 1944 г.
+1 NOTE https://suzun-spr.ru/residents/neustroev_GAVR_ST-4375/
+1 NOTE Отчество и село совместимы с родством со Степаном Спиридоновичем. Проверить рождение в ГАНО, Д-156/1/3505.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/418061797
+0 @S5447@ SOUR
+1 TITL Василий Степанович Неустроев, 1913 г. р. Районная биография № 765
+1 PUBL Л. М. Волобуева. Материал для книги «Судьбы солдат в лабиринтах войны». Маюрово, Сузунский РВК, пропал в феврале 1945 г.
+1 NOTE https://suzun-spr.ru/residents/neustroev_vacili-765/
+0 @S5448@ SOUR
+1 TITL Василий Степанович Неустроев. Две медали «За отвагу»
+1 PUBL Электронные указатели к документам ЦАМО. Ф. 33, оп. 686044, д. 1287 и оп. 690155, д. 1794. Картотека, шкаф 61, ящик 20.
+1 NOTE https://poisk.re/awards/19522145
+1 NOTE https://poisk.re/awards/34263036
+1 NOTE https://poisk.re/awards/cards/1506712698
+1 NOTE В первой записи и тексте биографии указан 1941 г. В анкете на той же странице призыв 20 марта 1942 г. Требуется сверка оригиналов.
+0 @S5449@ SOUR
+1 TITL Шарчинский сельсовет. 5-е отделение, хозяйство № 96, 1940–1942
+1 PUBL Архив Сузунского района, ф. 67, оп. 3, д. 2. Снимок разворота в биографии № 4387. Строки 1–7.
+1 NOTE https://suzun-spr.ru/residents/neustroev_VAS_DM-4387/
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471556264
+1 NOTE Глава Василий Дмитриевич. Имя жены читается предположительно «Фаиза», возможно «Раиза», отчество Никит. Год 1911.
+1 NOTE Дети главы, по строкам — Таисья, А-др, Галина, Николай и Любовь. Отчества «Вас.» раскрыты по главе. Мать не названа.
+1 NOTE Годы в строках 3–5 исправлены или неясны. У Николая читается 1937, у Любови 1940.
+0 @S5450@ SOUR
+1 TITL Василий Дмитриевич Неустроев из Шарчина, районная биография № 4387
+1 PUBL Сузунский РВК, рядовой, 462 сп 168 сд. Пропал без вести 18 июля 1942 г. Дата рождения совпадает с записью главы двора № 96.
+1 NOTE https://suzun-spr.ru/residents/neustroev_VAS_DM-4387/
+0 @S5451@ SOUR
+1 TITL Сузун. Хозяйство Иннокентия Дмитриевича Неустроева в 1934 г.
+1 PUBL Архив Сузунского района, ф. 60, оп. 3, д. 1, л. 493. Снимок листа в биографии № 4380, строки 1–3.
+1 NOTE https://suzun-spr.ru/residents/neustroev_INN_DM-4380/
+1 NOTE У главы год 1900. Жена Мария, дочь Елизавета. Отчество дочери по имени отца. Годы рождения жены и дочери требуют сверки.
+0 @S5452@ SOUR
+1 TITL Иннокентий Дмитриевич Неустроев, районная биография № 4380
+1 PUBL Сузун. Жена Мария Федоровна Неустроева, призыв 17 декабря 1942 г. В биографии указана гибель 5 мая 1943 г.
+1 NOTE https://suzun-spr.ru/residents/neustroev_INN_DM-4380/
+1 NOTE Дата расходится с указателем полка. Не использовать её без проверки по оригиналу и документам поисковиков.
+0 @S5453@ SOUR
+1 TITL Инокентий (Иннокентий) Дмитриевич Неустроев, именные списки частей
+1 PUBL ЦАМО, ф. 6137, оп. 94456с, д. 7. Указатель POISK.RE, № 6768762. Сузун, 1900 г. р., Сузунский РВК, 20 сп 37 сд.
+1 NOTE https://poisk.re/person/nominal/6768762
+1 NOTE В указателе призыв в 1941 г., прибыл 31 мая 1943 г., пропал без вести 5 мая 1944 г. Даты в районной биографии иные.
+0 @S5454@ SOUR
+1 TITL Инокентий Дмитриевич Неустроев. «Имена из солдатских медальонов», сводные списки
+1 PUBL Публикация на форуме ПО «Тризна», с. 2. Сузун, 1900 г. р., семья — Мария Федоровна Неустроева.
+1 NOTE https://trizna.ru/forum/topic/37302-имена-из-солдатских-медальонов-сводные-списки/?page=2
+1 NOTE Отряд «Неунываки», Липецк. Найден и захоронен в мае 1996 г. Протокол поискового отряда не просмотрен.
 0 TRLR

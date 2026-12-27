@@ -637,12 +637,14 @@ class RendererTests(unittest.TestCase):
                           ("I5975", "1930"), ("I5976", "1934"),
                           ("I6029", "1924"), ("I6032", "1922"), ("I6033", "1923"),
                           ("I6034", "1927"), ("I6037", "1925"), ("I6038", "1929"),
-                          ("I6040", "1933")):
+                          ("I6040", "1933"), ("I6063", "1930"), ("I6064", "1935"),
+                          ("I6066", "1922"), ("I6067", "1931"), ("I6070", "1930"),
+                          ("I6071", "1935"), ("I6079", "1937"), ("I6080", "1940")):
             record = new.replace("I5932", ref).replace("1941", year)
             fixture = self.example.replace(old, record)
             with self.subTest(ref=ref):
                 self.assertEqual(self.build(fixture)["people"]["p6"]["birth"]["date"], year)
-            for changed in ("1931", f"1 JAN {year}", f"{year}\n2 PLAC Первомайский", f"{year}\n1 DEAT Y"):
+            for changed in (str(int(year) + 1), f"1 JAN {year}", f"{year}\n2 PLAC Первомайский", f"{year}\n1 DEAT Y"):
                 with self.subTest(ref=ref, changed=changed), self.assertRaises(ValueError):
                     self.build(self.example.replace(old, record.replace(year, changed)))
         pair = ("0 @I5928@ INDI\n1 NAME Пример /Примеров/\n1 BIRT\n2 DATE 1 FEB 1925"

@@ -8,6 +8,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 
 | Русское имя | Latin transliteration | Фамилия, имя, отчество |
 | --- | --- | --- |
+| А-др Васильевич Неустроев | A-dr Vasilyevich Neustroev | Неустроев А-др Васильевич |
 | А-др Никандрович Неустроев | A-dr Nikandrovich Neustroev | Неустроев А-др Никандрович |
 | Авдотья | Avdotya |  |
 | Авдотья Андреева | Avdotya Andreyeva |  |
@@ -89,6 +90,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексей Евфимиевич Шибанов | Aleksey Yefimiyevich | Шибанов Алексей Евфимиевич |
 | Алексей Ермилов | Aleksey Ermilov |  |
 | Алексей Иванов Кулагин | Aleksey Ivanov Kulagin | Кулагин Алексей Иванов |
+| Алексей Иванович Нустроев | Aleksey Ivanovich Nustroev | Нустроев Алексей Иванович |
+| Алексей Неустроев | Aleksey Neustroev |  |
 | Алексей Николаев | Aleksey Nikolaev |  |
 | Алексей Павлович Арсенов | Aleksey Pavlovich Arsenov | Арсенов Алексей Павлович |
 | Алексей Степанов | Aleksey Stepanov |  |
@@ -165,7 +168,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Павловна Масленникова | Anna Pavlovna Maslennikova | Масленникова Анна Павловна |
 | Анна Петрова | Anna Petrova |  |
 | Анна Покровская |  |  |
+| Анна Семеновна Неустроева | Anna Semenovna Neustroeva | Неустроева Анна Семеновна |
 | Анна Степановна Барышникова | Anna Stepanovna | Барышникова Анна Степановна |
+| Анна Тим. | Anna Tim. |  |
+| Анна Тимофеевна Неустроева | Anna Timofeevna Neustroeva | Неустроева Анна Тимофеевна |
 | Анна Фаддеевна Лупашина | Anna Faddeevna Lupashina | Лупашина Анна Фаддеевна |
 | Анна Филиппова | Anna Filippova |  |
 | Анна Фёдоровна Арсенова | Anna Fyodorovna Arsenova | Арсенова Анна Фёдоровна |
@@ -232,6 +238,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Григорьев | Vasiliy Grigoryev |  |
 | Василий Гриднев |  |  |
 | Василий Дмитриев | Vasiliy Dmitriyev |  |
+| Василий Дмитриевич Неустроев | Vasiliy Dmitrievich Neustroev | Неустроев Василий Дмитриевич |
 | Василий Ефимов | Vasiliy Efimov |  |
 | Василий Ефимов Маслеников | Vasily Efimov Maslenikov | Маслеников Василий Ефимов |
 | Василий Ефимович Барышников | Vasiliy Efimovich Baryshnikov | Барышников Василий Ефимович |
@@ -249,6 +256,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Сергеев | Vasiliy Sergeev |  |
 | Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
 | Василий Степанович Барышников | Vasiliy Stepanovich Baryshnikov | Барышников Василий Степанович |
+| Василий Степанович Неустроев | Vasiliy Stepanovich Neustroev | Неустроев Василий Степанович |
 | Василий Феодоров Барышников | Vasiliy Feodorov Baryshnikov | Барышников Василий Феодоров |
 | Василий Фролов | Vasiliy Frolov |  |
 | Василий Яковлев | Vasiliy Yakovlev |  |
@@ -281,6 +289,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гавриил Алексеевич Волков | Gavriil Alekseevich Volkov | Волков Гавриил Алексеевич |
 | Гавриил Евфимиевич Шибанов | Gavriil Yefimiyevich | Шибанов Гавриил Евфимиевич |
 | Гавриил Иванович Сурков | Gavriil Ivanovich | Сурков Гавриил Иванович |
+| Гавриил Степанович Неустроев | Gavriil Stepanovich Neustroev | Неустроев Гавриил Степанович |
 | Гавриил Яковлев Кулагин | Gavriil Yakovlev Kulagin | Кулагин Гавриил Яковлев |
 | Гаврил Алексеевич Волков | Gavril Alekseevich Volkov | Волков Гаврил Алексеевич |
 | Гаврил Сергеевич Лупашин | Gavril Sergeyevich Lupashin | Лупашин Гаврил Сергеевич |
@@ -288,6 +297,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гаврила Карнилов | Gavrila Karnilov |  |
 | Гаврила Родионов | Gavrila Rodionov |  |
 | Гаврила Сергеев | Gavrila Sergeev |  |
+| Галина Васильевна Неустроева | Galina Vasilyevna Neustroeva | Неустроева Галина Васильевна |
 | Галина Ивановна Неустроева | Galina Ivanovna Neustroeva | Неустроева Галина Ивановна |
 | Галина Кнутарева |  |  |
 | Галина Павловна Масленникова | Galina Pavlovna Maslennikova | Масленникова Галина Павловна |
@@ -301,6 +311,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гликерия Васильевна Горшкова | Glikeriya Vasilyevna | Горшкова Гликерия Васильевна |
 | Григорий | Grigoriy |  |
 | Григорий Авдокимов | Grigoriy Avdokimov |  |
+| Григорий Васильевич Неустроев | Grigoriy Vasilyevich Neustroev | Неустроев Григорий Васильевич |
 | Григорий Ефимов Маслеников | Grigory Efimov Maslenikov | Маслеников Григорий Ефимов |
 | Григорий Иванов | Grigoriy Ivanov |  |
 | Григорий Иларионов | Grigoriy Ilarionov |  |
@@ -416,6 +427,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елена Феодоровна | Elena Feodorovna |  |
 | Елизавета Григорьевна Барышникова |  | Барышникова Елизавета Григорьевна |
 | Елизавета Григорьевна Горшкова | Elizaveta Grigoryevna Gorshkova | Горшкова Елизавета Григорьевна |
+| Елизавета Иннокентьевна Неустроева | Elizaveta Innokentyevna Neustroeva | Неустроева Елизавета Иннокентьевна |
 | Елизавета Кайкова | Elizaveta Kaikova |  |
 | Елизавета Кнутарева |  |  |
 | Елизавета Покровская |  |  |
@@ -522,7 +534,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Илья Савельев Маслеников | Ilya Savelev Maslenikov | Маслеников Илья Савельев |
 | Илья Фёдоров | Ilya Fyodorov |  |
 | Имя неизвестно |  |  |
+| Иннокентий Дмитриевич Неустроев | Innokentiy Dmitrievich Neustroev | Неустроев Иннокентий Дмитриевич |
 | Иннокентий Покровский |  |  |
+| Инокентий Дмитриевич Неустроев | Inokentiy Dmitrievich Neustroev | Неустроев Инокентий Дмитриевич |
 | Иоаким | Ioakim |  |
 | Иоаким Иванов | Ioakim Ivanov |  |
 | Иоаким Степанович Барышников | Ioakim Stepanovich | Барышников Иоаким Степанович |
@@ -561,9 +575,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Катерина Иванова | Katerina Ivanova |  |
 | Катерина Фролова | Katerina Frolova |  |
 | Кирилл Феодоров | Kirill Feodorov |  |
+| Клавд Неустроева | Klavd Neustroeva |  |
 | Клавдия Александровна Носырева | Klavdiya Aleksandrovna Nosyreva | Носырева Клавдия Александровна |
 | Клавдия Григорьевна Горшкова | Klavdiya Grigoryevna Gorshkova | Горшкова Клавдия Григорьевна |
 | Клавдия Николаевна Глинских | Klavdiya Nikolaevna Glinskikh | Глинских Клавдия Николаевна |
+| Клавдия Семеновна | Klavdiya Semenovna |  |
 | Козьма Евдокимов Волков |  | Волков Козьма Евдокимов |
 | Козьма Евдокимович Волков | Kozma Evdokimovich Volkov | Волков Козьма Евдокимович |
 | Кондратий Ефремов | Kondratiy Efremov |  |
@@ -606,6 +622,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Лукерья Васильева | Lukerya Vasilyeva |  |
 | Лукерья Егорова | Lukerya Yegorova |  |
 | Лукия Андреевна | Lukiya Andreevna |  |
+| Любовь Васильевна Неустроева | Lyubov Vasilyevna Neustroeva | Неустроева Любовь Васильевна |
 | Людмила Валентиновна Масленникова | Lyudmila Valentinovna Maslennikova | Масленникова Людмила Валентиновна |
 | Людмила Фёдоровна Масленникова | Lyudmila Fedorovna Maslennikova | Масленникова Людмила Фёдоровна |
 | Людмила Фёдоровна Немыкина | Lyudmila Fedorovna Nemykina | Немыкина Людмила Фёдоровна |
@@ -660,6 +677,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Павловна Масленникова | Mariya Pavlovna Maslennikova | Масленникова Мария Павловна |
 | Мария Степанова Барышникова | Maria Stepanova Baryshnikova | Барышникова Мария Степанова |
 | Мария Степановна Иванова |  | Иванова Мария Степановна |
+| Мария Федоровна Неустроева | Mariya Fedorovna Neustroeva | Неустроева Мария Федоровна |
 | Мария Фёдоровна Меринова | Mariya Fyodorovna Merinova | Меринова Мария Фёдоровна |
 | Мария Фёдоровна Неустроева | Mariya Fyodorovna Neustroeva | Неустроева Мария Фёдоровна |
 | Мария Шабалина | Maria Shabalina |  |
@@ -689,6 +707,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Матрена Андреевна Лупашина | Matrena Andreevna Lupashina | Лупашина Матрена Андреевна |
 | Матрена Васильева Щекалева | Matrena Vasilyeva Shchekaleva | Щекалева Матрена Васильева |
 | Матрена Никитина | Matrena Nikitina |  |
+| Матрена Петровна Неустроева | Matrena Petrovna Neustroeva | Неустроева Матрена Петровна |
 | Матрона Евфимиевна Шибанова | Matrona Evfimievna | Шибанова Матрона Евфимиевна |
 | Матрона Михайлова | Matrona Mikhailova |  |
 | Матрёна | Matryona |  |
@@ -761,6 +780,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Алексеевич | Nikolay Alekseyevich |  |
 | Николай Афанасьев | Nikolay Afanasyev |  |
 | Николай Васильевич Лупашин | Nikolai Vasilevich | Лупашин Николай Васильевич |
+| Николай Васильевич Неустроев | Nikolay Vasilyevich Neustroev | Неустроев Николай Васильевич |
 | Николай Ефимов | Nikolay Efimov |  |
 | Николай Ефремов | Nikolay Efremov |  |
 | Николай Иванов | Nikolay Ivanov |  |
@@ -779,6 +799,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Нил Александров | Nil Aleksandrov |  |
 | Нина Павловна Арсенова | Nina Pavlovna Arsenova | Арсенова Нина Павловна |
 | Нина Петровна Ломанова | Nina Petrovna Lomanova | Ломанова Нина Петровна |
+| Нина Семеновна | Nina Semenovna |  |
 | Олимпиада Максимовна Масленникова | Olimpiada Maksimovna | Масленникова Олимпиада Максимовна |
 | Ольга Ефимовна Ломанова | Olga Efimovna | Ломанова Ольга Ефимовна |
 | Ольга Никонова | Olga Nikonova |  |
@@ -834,6 +855,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Иванова | Pelagiya Ivanova |  |
 | Пелагия Михаилова | Pelagiya Mikhailova |  |
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
+| Петр | Petr |  |
 | Петр Меринов | Petr Merinov |  |
 | Петр Харлампиевич Меринов | Petr Kharlampievich Merinov | Меринов Петр Харлампиевич |
 | Петр Харлампович Меринов | Petr Kharlampovich Merinov | Меринов Петр Харлампович |
@@ -883,6 +905,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
 | Светлана Отставнова | Svetlana Otstavnova |  |
 | Севастиан Фёдоров Меринов | Sevastian Fyodorov Merinov | Меринов Севастиан Фёдоров |
+| Семен Никитич Неустроев | Semen Nikitich Neustroev | Неустроев Семен Никитич |
+| Семен Никитович Неустроев | Semen Nikitovich Neustroev | Неустроев Семен Никитович |
+| Семен Никол. Неустроев | Semen Nikol. Neustroev | Неустроев Семен Никол. |
 | Семён Александров | Semyon Aleksandrov |  |
 | Семён Ермилов | Semyon Ermilov |  |
 | Семён Ильин | Semyon Ilyin |  |
@@ -927,6 +952,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Степан Матвеев Маслеников | Stepan Matveev Maslenikov | Маслеников Степан Матвеев |
 | Степан Михайлов Шпанов | Stepan Mihaylov Shpanov | Шпанов Степан Михайлов |
 | Степан Семёнов | Stepan Semyonov |  |
+| Степан Спиридонович Неустроев | Stepan Spiridonovich Neustroev | Неустроев Степан Спиридонович |
 | Степан Феодоров Барышников | Stepan Feodorov Baryshnikov | Барышников Степан Феодоров |
 | Степан Фёдоров | Stepan Fyodorov |  |
 | Степан Фёдорович Арсенов | Stepan Fyodorovich Arsenov | Арсенов Степан Фёдорович |
@@ -944,6 +970,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Стефанида Андреева | Stefanida Andreeva |  |
 | Стефанида Ермилова | Stefanida Ermilova |  |
 | Таисия Отставнова | Taisiya Otstavnova |  |
+| Таисья | Taisya |  |
+| Таисья Васильевна Неустроева | Taisya Vasilyevna Neustroeva | Неустроева Таисья Васильевна |
 | Таисья Неустроева | Taisya Neustroeva |  |
 | Тамара Петровна Костенко | Tamara Petrovna Kostenko | Костенко Тамара Петровна |
 | Татиана Иванова | Tatiana Ivanova |  |
@@ -977,6 +1005,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ульяна Васильева Щекалева | Ulyana Vasilyeva Shchekaleva | Щекалева Ульяна Васильева |
 | Ульяна Кирилова | Ulyana Kirilova |  |
 | Устина Карповна | Ustina Karpovna |  |
+| Фаиза Никит. Неустроева | Faiza Nikit. Neustroeva | Неустроева Фаиза Никит. |
 | Федор Сергеевич Лупашин | Fedor Sergeevich Lupashin | Лупашин Федор Сергеевич |
 | Федосия Арсенова | Fedosija Arsjenova |  |
 | Федосья Иванова | Fedosya Ivanova |  |
