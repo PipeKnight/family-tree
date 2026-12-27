@@ -44,3 +44,18 @@
 | [П-4205. Партком Битковского совхоза](https://gisarchive.nso.ru/archives/novosib/inventories/414650089) | 77 | 19 |
 
 [72 проверенные карточки с датами, числом листов и ссылками](bitki-gano-1931.tsv). Опечатки в датах, в частности «январч», оставлены как в каталоге. В [фонде П-80](https://gisarchive.nso.ru/archives/novosib/stocks/414327656) отдельно отмечены [опись 3](https://gisarchive.nso.ru/archives/novosib/inventories/414603430) и [опись 3 А](https://gisarchive.nso.ru/archives/novosib/inventories/414603451) персональных дел. Эти две описи не включены в подсчёт.
+
+## Сузунский райком ВКП(б), фонд П-80
+
+Проверены все 69 страниц [описи 1](https://gisarchive.nso.ru/archives/novosib/inventories/414603388) с 1 364 разными ссылками на дела. [Для 19 дел](bitki-suzun-p80.tsv) сверены заголовки, даты и объём по карточкам. Это отдельная выборка сверх таблицы из 72 дел. Поиск по заголовкам не выявил фамилий Немыкиных, Неустроевых, Масленниковых, Ревягиных, Арсеновых и Пирожковых. Содержимое дел поимённо не просмотрено.
+
+| Дело | Что известно из описания | Что проверять |
+|---|---|---|
+| [203](https://gisarchive.nso.ru/archives/novosib/documents/417492377) | 3 апреля 1930 г., 3 л. Проверка коллективизации в Сузунском районе | Есть ли названия селений в выводах комиссии |
+| [245](https://gisarchive.nso.ru/archives/novosib/documents/417492420) | 1931 г., 8 л. Передача карточек коммунистов и дел Мышланской ячейки Битковскому райкому | Имена в акте. Сами карточки могут храниться отдельно |
+| [254](https://gisarchive.nso.ru/archives/novosib/documents/417492429) | Совместное собрание Битковской, Артамоновской, Шагаевской и Харьковской ячеек | Перечень участников |
+| [261](https://gisarchive.nso.ru/archives/novosib/documents/417492435) | Май – октябрь 1931 г., 12 л. Решение об утверждении списка по Бобровскому сельсовету | Кого намечали к высылке. Приложение списка и исполнение решения ещё нужно проверить |
+| [295](https://gisarchive.nso.ru/archives/novosib/documents/417492470) | 1932 г., 19 л. Обследование делегатской группы Мышланской ячейки | Протоколы и подписи участниц |
+| [531](https://gisarchive.nso.ru/archives/novosib/documents/417492711) | 1941 г., 82 л. В числе тем есть обследование спецпосёлков | Названия посёлков и наличие списков. Прямая связь с выселением 1931 г. неизвестна |
+
+У описей [2](https://gisarchive.nso.ru/archives/novosib/inventories/414603409), [3](https://gisarchive.nso.ru/archives/novosib/inventories/414603430), [3 А](https://gisarchive.nso.ru/archives/novosib/inventories/414603451), [4](https://gisarchive.nso.ru/archives/novosib/inventories/414603472), [7](https://gisarchive.nso.ru/archives/novosib/inventories/414603535), [9](https://gisarchive.nso.ru/archives/novosib/inventories/414603577), [11](https://gisarchive.nso.ru/archives/novosib/inventories/414603619), [13](https://gisarchive.nso.ru/archives/novosib/inventories/414603661), [15](https://gisarchive.nso.ru/archives/novosib/inventories/414603703), [17](https://gisarchive.nso.ru/archives/novosib/inventories/414603745), [19](https://gisarchive.nso.ru/archives/novosib/inventories/414603787) открылась форма поиска без видимого перечня дел. В число проверенных заголовков они не входят.

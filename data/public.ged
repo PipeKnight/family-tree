@@ -28881,12 +28881,14 @@
 1 SOUR @S5417@
 1 BIRT
 2 DATE 1897
+2 SOUR @S6481@
 2 SOUR @S5411@
 1 DEAT
 2 DATE 1937
 2 SOUR @S5411@
 1 FAMS @F5791@
 1 SOUR @S5607@
+1 SOUR @S6481@
 0 @I6031@ INDI
 1 NAME Анна Фёдоровна /Арсенова/
 2 GIVN Анна Фёдоровна
@@ -28901,8 +28903,10 @@
 1 SOUR @S5411@
 1 BIRT
 2 DATE 1919
+2 SOUR @S6482@
 2 SOUR @S5411@
 1 FAMC @F5791@
+1 SOUR @S6482@
 0 @I6032@ INDI
 1 NAME Степан Фёдорович /Арсенов/
 2 GIVN Степан Фёдорович
@@ -28919,6 +28923,7 @@
 1 BIRT
 2 DATE 1922
 1 FAMC @F5791@
+1 SOUR @S6484@
 0 @I6033@ INDI
 1 NAME Анастасия Фёдоровна /Арсенова/
 2 GIVN Анастасия Фёдоровна
@@ -28935,6 +28940,7 @@
 1 BIRT
 2 DATE 1923
 1 FAMC @F5791@
+1 SOUR @S6483@
 0 @I6034@ INDI
 1 NAME Аркадий Фёдорович /Арсенов/
 2 GIVN Аркадий Фёдорович
@@ -28951,6 +28957,7 @@
 1 BIRT
 2 DATE 1927
 1 FAMC @F5791@
+1 SOUR @S6485@
 0 @I6035@ INDI
 1 NAME Павел Алексеевич /Арсенов/
 2 GIVN Павел Алексеевич
@@ -29150,6 +29157,7 @@
 1 BIRT
 2 DATE 1897
 2 PLAC Артамоново
+2 SOUR @S6480@
 2 SOUR @S5610@
 2 SOUR @S5427@
 3 PAGE Графы места и года рождения. Форма названия по публикации.
@@ -29157,6 +29165,7 @@
 2 SOUR @S6452@
 1 DEAT
 2 DATE 11 MAR 1930
+2 SOUR @S6480@
 2 SOUR @S5421@
 2 SOUR @S5427@
 3 PAGE Дата расстрела
@@ -29166,8 +29175,22 @@
 1 RESI
 2 DATE 1930
 2 PLAC Артамоново
+2 SOUR @S6480@
 2 SOUR @S6452@
 3 PAGE На момент ареста. В статье указано проживание по месту рождения.
+1 SOUR @S6480@
+1 EVEN
+2 TYPE Арест
+2 DATE 14 FEB 1930
+2 SOUR @S6480@
+1 EVEN
+2 TYPE Решение тройки
+2 DATE 8 MAR 1930
+2 SOUR @S6480@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 9 DEC 1988
+2 SOUR @S6480@
 0 @I6049@ INDI
 1 NAME Егор Андреевич /Неустроев/
 2 GIVN Егор Андреевич
@@ -29394,11 +29417,13 @@
 1 BIRT
 2 DATE 1882
 2 PLAC Плоское
+2 SOUR @S6479@
 2 SOUR @S5604@
 2 SOUR @S5437@
 3 PAGE Год и место рождения по выписке
 1 DEAT
 2 DATE 13 MAR 1938
+2 SOUR @S6479@
 2 SOUR @S5604@
 2 SOUR @S5437@
 3 PAGE Дата смерти, без указания места и причины
@@ -29414,6 +29439,23 @@
 2 SOUR @S5446@
 1 SOUR @S5604@
 1 SEX M
+1 SOUR @S6479@
+1 RESI
+2 DATE 1938
+2 PLAC село Плоское
+2 SOUR @S6479@
+1 EVEN
+2 TYPE Арест
+2 DATE 16 FEB 1938
+2 SOUR @S6479@
+1 EVEN
+2 TYPE Решение тройки
+2 DATE 7 MAR 1938
+2 SOUR @S6479@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 9 JAN 1960
+2 SOUR @S6479@
 0 @I6058@ INDI
 1 NAME Степан Спиридонович /Неустроев/
 2 GIVN Степан Спиридонович
@@ -35392,18 +35434,23 @@
 1 BIRT
 2 DATE 1896
 2 PLAC село Белоглазово
+2 SOUR @S6495@
+2 SOUR @S6476@
 2 SOUR @S6119@
 2 SOUR @S6218@
 1 RESI
 2 PLAC посёлок Гореловка, Чаинский район
+2 SOUR @S6495@
 2 SOUR @S6218@
 2 SOUR @S6119@
 1 OCCU Статистик Гореловской участковой комендатуры
 2 DATE 1937
+2 SOUR @S6495@
 2 SOUR @S6119@
 2 SOUR @S6218@
 1 DEAT
 2 DATE 3 OCT 1937
+2 SOUR @S6495@
 2 SOUR @S6119@
 2 SOUR @S6125@
 2 SOUR @S6219@
@@ -35414,6 +35461,21 @@
 2 _HYPOTHESIS KINSHIP
 2 SOUR @S6209@
 2 SOUR @S6119@
+1 SOUR @S6476@
+1 FAMS @F5882@
+1 EVEN
+2 TYPE Направление на спецпоселение
+2 DATE 1931
+2 SOUR @S6476@
+1 SOUR @S6495@
+1 EVEN
+2 TYPE Арест
+2 DATE 19 AUG 1937
+2 SOUR @S6495@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 10 JUN 1960
+2 SOUR @S6495@
 0 @I6406@ INDI
 1 NAME Никифор Александрович /Немыкин/
 2 GIVN Никифор Александрович
@@ -35428,7 +35490,13 @@
 1 SOUR @S6120@
 1 BIRT
 2 DATE 1864
+2 SOUR @S6486@
 2 SOUR @S6120@
+1 SOUR @S6486@
+1 EVEN
+2 TYPE Направление на спецпоселение
+2 DATE 1930
+2 SOUR @S6486@
 0 @I6407@ INDI
 1 NAME Никифор Александрович /Немыкин/
 2 GIVN Никифор Александрович
@@ -35444,12 +35512,26 @@
 1 BIRT
 2 DATE 1865
 2 PLAC Курская губерния
+2 SOUR @S6487@
 2 SOUR @S6121@
 1 ASSO @I6469@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6208@
 2 SOUR @S6121@
+1 SOUR @S6487@
+1 RESI
+2 DATE 1931
+2 PLAC село Белоглазово
+2 SOUR @S6487@
+1 EVEN
+2 TYPE Арест
+2 DATE 24 APR 1931
+2 SOUR @S6487@
+1 EVEN
+2 TYPE Прекращение дела за отсутствием состава преступления
+2 DATE 8 JUN 1931
+2 SOUR @S6487@
 0 @I6408@ INDI
 1 NAME Елена Алексеевна /Немыкина/
 2 GIVN Елена Алексеевна
@@ -35464,7 +35546,14 @@
 1 SOUR @S6122@
 1 BIRT
 2 DATE 1901
+2 SOUR @S6475@
 2 SOUR @S6122@
+1 SOUR @S6475@
+1 FAMS @F5882@
+1 EVEN
+2 TYPE Направление на спецпоселение
+2 DATE 1931
+2 SOUR @S6475@
 0 @I6409@ INDI
 1 NAME Мария Ивановна /Немыкина/
 2 GIVN Мария Ивановна
@@ -35478,6 +35567,8 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6123@
+1 SOUR @S6477@
+1 FAMC @F5882@
 0 @I6410@ INDI
 1 NAME Николай Иванович /Немыкин/
 2 GIVN Николай Иванович
@@ -35491,6 +35582,8 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6124@
+1 SOUR @S6478@
+1 FAMC @F5882@
 0 @I6411@ INDI
 1 NAME Федор Мартисович /Арсенов/
 2 GIVN Федор Мартисович
@@ -36573,21 +36666,24 @@
 1 SOUR @S6224@
 1 BIRT
 2 DATE 1868
+2 SOUR @S6488@
 2 SOUR @S6224@
 1 RESI
 2 PLAC Володарка
+2 SOUR @S6488@
 2 SOUR @S6224@
 3 PAGE В указателе село Чистюньского района.
 1 EVEN
 2 TYPE Решение о спецпоселении
 2 DATE 1931
 2 SOUR @S6224@
-1 NOTE Место отбывания указано до Томской области. Село и семья на спецпоселении неизвестны.
+1 NOTE Место отбывания указано до Томской области. Посёлок не указан. В перечне ещё четыре человека, точная степень родства неизвестна.
 1 ASSO @I6480@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6223@
 2 SOUR @S6224@
+1 SOUR @S6488@
 0 @I6482@ INDI
 1 NAME Сергей Ефимович /Неустроев/
 2 GIVN Сергей Ефимович
@@ -39267,6 +39363,402 @@
 1 NOTE Ефим мог быть мужем Анны. Он единственный брат в перечне, но слово «сноха» не называет мужа.
 2 CONT В группе УВД Анны нет. Для проверки нужны запись о браке или акт рождения с именами родителей.
 1 SOUR @S6471@
+0 @I6633@ INDI
+1 NAME Анна Семеновна /Неустроева/
+2 GIVN Анна Семеновна
+2 SURN Неустроева
+2 ROMN Anna Semenovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Semenovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6489@
+1 BIRT
+2 DATE 1868
+2 SOUR @S6489@
+1 ASSO @I6481@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6488@
+2 SOUR @S6489@
+1 RESI
+2 PLAC село Володарка, Чистюньский район, Западно-Сибирский край
+2 SOUR @S6489@
+1 EVEN
+2 TYPE Направление на спецпоселение
+2 DATE 1931
+2 SOUR @S6489@
+0 @I6634@ INDI
+1 NAME Анна Иосифовна /Неустроева/
+2 GIVN Анна Иосифовна
+2 SURN Неустроева
+2 ROMN Anna Iosifovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Iosifovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6490@
+1 BIRT
+2 DATE 1904
+2 SOUR @S6490@
+1 ASSO @I6481@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6488@
+2 SOUR @S6490@
+1 RESI
+2 PLAC село Володарка, Чистюньский район, Западно-Сибирский край
+2 SOUR @S6490@
+1 EVEN
+2 TYPE Направление на спецпоселение
+2 DATE 1931
+2 SOUR @S6490@
+0 @I6635@ INDI
+1 NAME Николай В /Неустроев/
+2 GIVN Николай В
+2 SURN Неустроев
+2 ROMN Nikolay V /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay V
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6491@
+1 ASSO @I6481@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6488@
+2 SOUR @S6491@
+0 @I6636@ INDI
+1 NAME Виктор В /Неустроев/
+2 GIVN Виктор В
+2 SURN Неустроев
+2 ROMN Viktor V /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Viktor V
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6492@
+1 ASSO @I6481@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6488@
+2 SOUR @S6492@
+0 @I6637@ INDI
+1 NAME Евдокия Антоновна /Матвеева/
+2 GIVN Евдокия Антоновна
+2 SURN Матвеева
+2 ROMN Evdokiya Antonovna /Matveeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Antonovna
+3 SURN Matveeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6493@
+1 BIRT
+2 DATE 1866
+2 SOUR @S6493@
+1 DEAT
+2 DATE 1950
+2 SOUR @S6493@
+1 RESI
+2 DATE 1931
+2 PLAC село Шарчино, Сузунский район
+2 SOUR @S6493@
+1 EVEN
+2 TYPE Высылка
+2 DATE 1931
+2 PLAC деревня Караси, Парабельский район
+2 SOUR @S6493@
+1 NOTE Позднее в Тогуре. Перечислены внуки Анна, Надежда и Мария. Кто их родители, не сказано.
+2 SOUR @S6493@
+1 FAMS @F5883@
+1 ASSO @I6642@
+2 RELA Grandchild
+2 SOUR @S6493@
+1 ASSO @I6643@
+2 RELA Grandchild
+2 SOUR @S6493@
+1 ASSO @I6644@
+2 RELA Grandchild
+2 SOUR @S6493@
+0 @I6638@ INDI
+1 NAME Ирина Андреевна /Клементьева/
+2 GIVN Ирина Андреевна
+2 SURN Клементьева
+2 ROMN Irina Andreevna /Klementyeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Andreevna
+3 SURN Klementyeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6493@
+1 BIRT
+2 DATE 1895
+2 SOUR @S6493@
+1 FAMC @F5883@
+1 FAMS @F5884@
+0 @I6639@ INDI
+1 NAME Прасковья Андреевна /Матвеева/
+2 GIVN Прасковья Андреевна
+2 SURN Матвеева
+2 ROMN Praskovya Andreevna /Matveeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Andreevna
+3 SURN Matveeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6493@
+1 BIRT
+2 DATE 1891
+2 SOUR @S6493@
+1 FAMC @F5883@
+0 @I6640@ INDI
+1 NAME Егор Григорьевич /Клементьев/
+2 GIVN Егор Григорьевич
+2 SURN Клементьев
+2 ROMN Egor Grigoryevich /Klementyev/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Grigoryevich
+3 SURN Klementyev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6493@
+1 BIRT
+2 DATE 1894
+2 SOUR @S6493@
+1 FAMS @F5884@
+0 @I6641@ INDI
+1 NAME Федор Иванович /Матвеев/
+2 GIVN Федор Иванович
+2 SURN Матвеев
+2 ROMN Fedor Ivanovich /Matveev/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Ivanovich
+3 SURN Matveev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6494@
+1 BIRT
+2 DATE 1892
+2 SOUR @S6494@
+1 FAMS @F5885@
+1 FAMS @F5887@
+1 EVEN
+2 TYPE Высылка из Шарчина в Широкое
+2 DATE 1931
+2 SOUR @S6494@
+1 EVEN
+2 TYPE Снятие с учёта
+2 DATE 1949
+2 SOUR @S6494@
+0 @I6642@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6493@
+0 @I6643@ INDI
+1 NAME Надежда
+2 GIVN Надежда
+2 ROMN Nadezhda
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6493@
+0 @I6644@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6493@
+0 @I6645@ INDI
+1 NAME Прасковья Андреевна
+2 GIVN Прасковья Андреевна
+2 ROMN Praskovya Andreevna
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Andreevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6494@
+1 BIRT
+2 DATE 1892
+2 SOUR @S6494@
+1 FAMS @F5885@
+1 FAMC @F5886@
+1 ASSO @I6639@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6493@
+2 SOUR @S6494@
+0 @I6646@ INDI
+1 NAME Андрей Поликарпович /Чернышов/
+2 GIVN Андрей Поликарпович
+2 SURN Чернышов
+2 ROMN Andrey Polikarpovich /Chernyshov/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Polikarpovich
+3 SURN Chernyshov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6494@
+1 BIRT
+2 DATE 1872
+2 SOUR @S6494@
+1 FAMS @F5886@
+0 @I6647@ INDI
+1 NAME Евдокия Антоновна /Чернышова/
+2 GIVN Евдокия Антоновна
+2 SURN Чернышова
+2 ROMN Evdokiya Antonovna /Chernyshova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Antonovna
+3 SURN Chernyshova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6494@
+1 BIRT
+2 DATE 1872
+2 SOUR @S6494@
+1 FAMS @F5886@
+1 ASSO @I6637@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6493@
+2 SOUR @S6494@
+0 @I6648@ INDI
+1 NAME Михаил
+2 GIVN Михаил
+2 ROMN Mikhail
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6494@
+1 BIRT
+2 DATE 1916
+2 SOUR @S6494@
+1 FAMC @F5887@
+0 @I6649@ INDI
+1 NAME Иван
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6494@
+1 BIRT
+2 DATE 1921
+2 SOUR @S6494@
+1 FAMC @F5887@
+0 @I6650@ INDI
+1 NAME Василий
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6494@
+1 FAMC @F5887@
+0 @I6651@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6494@
+1 FAMC @F5887@
+0 @F5882@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6405@
+1 WIFE @I6408@
+1 CHIL @I6409@
+2 NOTE Мария Ивановна, 1922 г. Единственный Иван в семье подходит по возрасту. Елена возглавляет семью, ей около 21 года.
+2 NOTE Могла быть другой родственницей. Проверить запись о рождении Марии за 1922 г.
+2 SOUR @S6477@
+2 SOUR @S6476@
+2 SOUR @S6475@
+1 CHIL @I6410@
+2 NOTE Николай Иванович, 1924 г. В семье один Иван подходящего возраста, глава Елена старше Николая на 23 года.
+2 NOTE Возможна иная степень родства. Проверить запись о рождении Николая за 1924 г.
+2 SOUR @S6478@
+2 SOUR @S6476@
+2 SOUR @S6475@
+1 NOTE В четырёх карточках один перечень. Брак и родительство прямо не указаны. Для сверки нужна анкета Ивана 1937 г.
+1 SOUR @S6475@
+1 SOUR @S6476@
+1 SOUR @S6477@
+1 SOUR @S6478@
+0 @F5883@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6637@
+1 CHIL @I6638@
+2 SOUR @S6493@
+3 PAGE Дочь Ирина Андреевна Клементьева
+1 CHIL @I6639@
+2 SOUR @S6493@
+3 PAGE Дочь Прасковья Андреевна Матвеева
+1 SOUR @S6493@
+0 @F5884@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6640@
+1 WIFE @I6638@
+1 SOUR @S6493@
+1 NOTE Егор указан зятем, его фамилию носит Ирина. Жена прямо не названа. Проверить брак и учётную карточку семьи.
+0 @F5885@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6641@
+1 WIFE @I6645@
+1 SOUR @S6494@
+2 PAGE Жена Прасковья Андреевна, 1892 г. р. Фамилии в строке нет.
+1 NOTE Не отождествлена с Прасковьей Матвеевой, 1891 г. р. В двух перечнях расходятся годы и фамилии её матери.
+0 @F5886@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6646@
+1 WIFE @I6647@
+1 CHIL @I6645@
+2 SOUR @S6494@
+3 PAGE Тесть Андрей Поликарпович и тёща Евдокия Антоновна. Названа одна жена, Прасковья Андреевна.
+1 SOUR @S6494@
+1 NOTE Родители жены по обозначению родства с Федором. Брачная запись родителей не найдена.
+0 @F5887@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6641@
+1 CHIL @I6648@
+2 SOUR @S6494@
+3 PAGE Дети, Михаил
+1 CHIL @I6649@
+2 SOUR @S6494@
+3 PAGE Дети, Иван
+1 CHIL @I6650@
+2 SOUR @S6494@
+3 PAGE Дети, Василий
+1 CHIL @I6651@
+2 SOUR @S6494@
+3 PAGE Дети, Мария
+1 SOUR @S6494@
+1 NOTE Четверо детей в справке Федора. Рядом названа жена, но для каждого ребёнка отдельно мать не указана.
 0 @F5868@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6598@
@@ -39436,6 +39928,8 @@
 3 PAGE Состав семьи, дети, позиция 4
 1 SOUR @S5411@
 1 NOTE Четверо детей под общей фамилией Прасковьи. Отец не назван.
+1 SOUR @S6481@
+2 PAGE Общий состав учётной семьи. Дети прямо названы в новосибирской записи.
 0 @F5792@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6035@
@@ -40010,7 +40504,7 @@
 1 NOTE https://ru.openlist.wiki/Неустроев_Григорий_Васильевич_%281912%29
 0 @S5437@ SOUR
 1 TITL Степан Спиридонович Неустроев. «Мемориал», № 3104465
-1 PUBL Выписка в поисковой выдаче Memsearch. Первичное дело и страница базы напрямую не просмотрены.
+1 PUBL Выписка в поисковой выдаче Memsearch. Карточка сверена по архивной копии. Следственное дело не прочитано.
 1 NOTE https://www.memsearch.org/ru/search?query=Неустроев+Степан+Спиридонович
 1 NOTE https://base.memo.ru/person/show/3104465
 1 NOTE Плоское указано местом рождения и проживания. Реабилитация 9 января 1960 г. В военной записи нет года рождения.
@@ -45017,4 +45511,109 @@
 1 PUBL По сведениям УВД Томской области. Анфея Ефимовна, 1923 г. р., в семье Матрены Петровны. Степень родства не указана.
 1 NOTE https://web.archive.org/web/20211130124052id_/https://base.memo.ru/person/show/2216625
 1 NOTE https://base.memo.ru/person/show/2216625
+0 @S6475@ SOUR
+1 TITL Немыкина Елена Алексеевна, 1901. «Мемориал», № 2311516
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202072915id_/https://base.memo.ru/person/show/2311516
+1 NOTE https://base.memo.ru/person/show/2311516
+0 @S6476@ SOUR
+1 TITL Немыкин Иван Филатович, 1896. «Мемориал», № 2311517
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202072924id_/https://base.memo.ru/person/show/2311517
+1 NOTE https://base.memo.ru/person/show/2311517
+0 @S6477@ SOUR
+1 TITL Немыкина Мария Ивановна, 1922. «Мемориал», № 2311518
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202072909id_/https://base.memo.ru/person/show/2311518
+1 NOTE https://base.memo.ru/person/show/2311518
+0 @S6478@ SOUR
+1 TITL Немыкин Николай Иванович, 1924. «Мемориал», № 2311519
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202072908id_/https://base.memo.ru/person/show/2311519
+1 NOTE https://base.memo.ru/person/show/2311519
+0 @S6479@ SOUR
+1 TITL Неустроев Степан Спиридонович, 1882. «Мемориал», № 3104465
+1 PUBL Книга памяти Новосибирской области, т. 6. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211130124040id_/https://base.memo.ru/person/show/3104465
+1 NOTE https://base.memo.ru/person/show/3104465
+0 @S6480@ SOUR
+1 TITL Арсенов Федор Федорович, 1897. «Мемориал», № 1602776
+1 PUBL Книга памяти Новосибирской области, т. 4. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202005127id_/https://base.memo.ru/person/show/1602776
+1 NOTE https://base.memo.ru/person/show/1602776
+0 @S6481@ SOUR
+1 TITL Арсенова Прасковья Михайловна, 1897. «Мемориал», № 2289597
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202005139id_/https://base.memo.ru/person/show/2289597
+1 NOTE https://base.memo.ru/person/show/2289597
+0 @S6482@ SOUR
+1 TITL Арсенова Анна Федоровна, 1919. «Мемориал», № 2289598
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202005129id_/https://base.memo.ru/person/show/2289598
+1 NOTE https://base.memo.ru/person/show/2289598
+0 @S6483@ SOUR
+1 TITL Арсенова Анастасия Федоровна, 1923. «Мемориал», № 2289599
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202005139id_/https://base.memo.ru/person/show/2289599
+1 NOTE https://base.memo.ru/person/show/2289599
+0 @S6484@ SOUR
+1 TITL Арсенов Степан Федорович, 1922. «Мемориал», № 2289600
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202005140id_/https://base.memo.ru/person/show/2289600
+1 NOTE https://base.memo.ru/person/show/2289600
+0 @S6485@ SOUR
+1 TITL Арсенов Аркадий Федорович, 1927. «Мемориал», № 2289601
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202005121id_/https://base.memo.ru/person/show/2289601
+1 NOTE https://base.memo.ru/person/show/2289601
+0 @S6486@ SOUR
+1 TITL Немыкин Никифор Александрович, 1864. «Мемориал», № 2251946
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202072913id_/https://base.memo.ru/person/show/2251946
+1 NOTE https://base.memo.ru/person/show/2251946
+0 @S6487@ SOUR
+1 TITL Немыкин Никифор Александрович, 1865. «Мемориал», № 814272
+1 PUBL Книга памяти Алтайского края, т. 7. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202072908id_/https://base.memo.ru/person/show/814272
+1 NOTE https://base.memo.ru/person/show/814272
+0 @S6488@ SOUR
+1 TITL Неустроев Терентий Петрович, 1868. «Мемориал», № 2340245
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211130124039id_/https://base.memo.ru/person/show/2340245
+1 NOTE https://base.memo.ru/person/show/2340245
+0 @S6489@ SOUR
+1 TITL Неустроева Анна Семеновна, 1868. «Мемориал», № 2340246
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211130124038id_/https://base.memo.ru/person/show/2340246
+1 NOTE https://base.memo.ru/person/show/2340246
+0 @S6490@ SOUR
+1 TITL Неустроева Анна Иосифовна, 1904. «Мемориал», № 2340247
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211130124038id_/https://base.memo.ru/person/show/2340247
+1 NOTE https://base.memo.ru/person/show/2340247
+0 @S6491@ SOUR
+1 TITL Неустроев Николай В., 1925. «Мемориал», № 2340248
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211130001518id_/https://base.memo.ru/person/show/2340248
+1 NOTE https://base.memo.ru/person/show/2340248
+0 @S6492@ SOUR
+1 TITL Неустроев Виктор В., 1930. «Мемориал», № 2340249
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211130001524id_/https://base.memo.ru/person/show/2340249
+1 NOTE https://base.memo.ru/person/show/2340249
+0 @S6493@ SOUR
+1 TITL Матвеева Евдокия Антоновна, 1866. Семья. «Мемориал», № 1599593
+1 PUBL Книга памяти Новосибирской области, т. 3. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211203154243id_/https://base.memo.ru/person/show/1599593
+1 NOTE https://base.memo.ru/person/show/1599593
+0 @S6494@ SOUR
+1 TITL Матвеев Федор Иванович, 1892. Семья. «Мемориал», № 1599592
+1 PUBL Книга памяти Новосибирской области, т. 3. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211203100120id_/https://base.memo.ru/person/show/1599592
+1 NOTE https://base.memo.ru/person/show/1599592
+0 @S6495@ SOUR
+1 TITL Немыкин Иван Филатович, 1896. Гореловка. «Мемориал», № 2384010
+1 PUBL Книга памяти Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202072922id_/https://base.memo.ru/person/show/2384010
+1 NOTE https://base.memo.ru/person/show/2384010
 0 TRLR
