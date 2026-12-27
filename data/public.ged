@@ -29262,6 +29262,12 @@
 2 SOUR @S5441@
 2 SOUR @S5442@
 2 SOUR @S5445@
+1 ASSO @I6084@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5441@
+2 SOUR @S5442@
+2 SOUR @S5455@
 0 @I6062@ INDI
 1 NAME Анна Тим.
 2 GIVN Анна Тим.
@@ -29701,6 +29707,131 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5451@
 1 FAMC @F5803@
+0 @I6084@ INDI
+1 NAME Никита Павлович /Неустроев/
+2 GIVN Никита Павлович
+2 SURN Неустроев
+2 ROMN Nikita Pavlovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikita Pavlovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5455@
+1 BIRT
+2 DATE 1890
+2 PLAC Плоска, Томская губерния
+2 SOUR @S5455@
+1 EVEN
+2 TYPE Пленение
+2 _MILITARY Y
+2 DATE 14 MAY 1916
+2 PLAC Луцк
+2 _PUBLIC_DETAIL 54-й пехотный Минский полк. Место и дата по указателю пленных РГВИА.
+2 SOUR @S5455@
+1 EVEN
+2 TYPE Поступление в лагерь военнопленных
+2 _MILITARY Y
+2 DATE 26 JUN 1916
+2 PLAC Визельбург на реке Эрлаф, Австро-Венгрия
+2 _PUBLIC_DETAIL Дата водворения по карточке пленного.
+2 SOUR @S5455@
+1 ASSO @I6061@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5441@
+2 SOUR @S5442@
+2 SOUR @S5455@
+1 ASSO @I6085@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5455@
+2 SOUR @S5456@
+0 @I6085@ INDI
+1 NAME Александр Павлович /Неустроев/
+2 GIVN Александр Павлович
+2 SURN Неустроев
+2 ROMN Aleksandr Pavlovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Pavlovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5456@
+1 ASSO @I6084@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5455@
+2 SOUR @S5456@
+0 @I6086@ INDI
+1 NAME Сергей Павлович /Неустроев/
+2 GIVN Сергей Павлович
+2 SURN Неустроев
+2 ROMN Sergey Pavlovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Pavlovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5457@
+0 @I6087@ INDI
+1 NAME Дмитрий Васильевич /Неустроев/
+2 GIVN Дмитрий Васильевич
+2 SURN Неустроев
+2 ROMN Dmitriy Vasilyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Vasilyevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5458@
+0 @I6088@ INDI
+1 NAME Мефодий Степанович /Неустроев/
+2 GIVN Мефодий Степанович
+2 SURN Неустроев
+2 ROMN Mefodiy Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mefodiy Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5459@
+1 ASSO @I6089@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5459@
+2 SOUR @S5460@
+0 @I6089@ INDI
+1 NAME Мефодий /Неустроев/
+2 GIVN Мефодий
+2 SURN Неустроев
+2 ROMN Mefodiy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mefodiy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5460@
+1 BIRT
+2 DATE 1880
+2 PLAC Шарчино
+2 SOUR @S5460@
+1 EVEN
+2 TYPE Поступление в лагерь военнопленных
+2 _MILITARY Y
+2 DATE 1 MAY 1915
+2 PLAC Фельдбах, Австро-Венгрия
+2 _PUBLIC_DETAIL Ефрейтор 139-го пехотного Моршанского полка. Дата пленения не указана.
+2 SOUR @S5460@
+1 ASSO @I6088@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5459@
+2 SOUR @S5460@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -30496,4 +30627,47 @@
 1 PUBL Публикация на форуме ПО «Тризна», с. 2. Сузун, 1900 г. р., семья — Мария Федоровна Неустроева.
 1 NOTE https://trizna.ru/forum/topic/37302-имена-из-солдатских-медальонов-сводные-списки/?page=2
 1 NOTE Отряд «Неунываки», Липецк. Найден и захоронен в мае 1996 г. Протокол поискового отряда не просмотрен.
+0 @S5455@ SOUR
+1 TITL Никита Павлович Неустроев. Картотека военнопленных Первой мировой войны
+1 PUBL РГВИА, ящик 5686-Н. Именной указатель, № 30196431, кадры 30393159 и 30393160. Изображения недоступны.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_plen30196431/
+1 NOTE https://gwar.mil.ru/heroes/document/30196580/?page_id=30393159
+1 NOTE https://gwar.mil.ru/heroes/document/30196580/?page_id=30393160
+1 NOTE Плоска Томской губернии, волость не указана. Родство с Александром Павловичем из Плоски Битковской волости не установлено.
+1 NOTE В выписке о Семене Никитиче упомянут поиск семьи Никиты Павловича в Плоском. Нужна метрика Семена за 1910 г.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/418061784
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/418061785
+0 @S5456@ SOUR
+1 TITL Александр Павлович Неустроев. Карточка на прибывших, 4 февраля 1917 г.
+1 PUBL РГВИА, ящик 2412-Н. Именной указатель, № 22219794, кадр 22585444. Рядовой, 17-й стрелковый полк.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital22219794/
+1 NOTE https://gwar.mil.ru/heroes/document/22250223/?page_id=22585444
+1 NOTE Плоска Битковской волости Барнаульского уезда Томской губернии. Причина выбытия не уточнена. Дата рождения не указана.
+0 @S5457@ SOUR
+1 TITL Сергей Павлович Неустроев. Список потерь 80-го пехотного Кабардинского полка
+1 PUBL РГВИА, ф. 16196, оп. 1, д. 194, документ № 8490 от 13 сентября 1916 г., кадр 10030647. Указатель, № 10567576.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie10567576/
+1 NOTE https://gwar.mil.ru/heroes/document/10003173/?page_id=10030647
+1 NOTE Рядовой, ранен или контужен 3 сентября 1916 г. «Шарчин. вол.» Барнаульского уезда Томской губернии. Село не указано.
+0 @S5458@ SOUR
+1 TITL Дмитрий Васильевич Неустроев. Список потерь 80-го пехотного Кабардинского полка
+1 PUBL РГВИА, ф. 16196, оп. 1, д. 194, документ № 8490 от 13 сентября 1916 г., кадр 10030647. Указатель, № 10567578.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie10567578/
+1 NOTE https://gwar.mil.ru/heroes/document/10003173/?page_id=10030647
+1 NOTE Рядовой, ранен или контужен 3 сентября 1916 г. «Шарчин. вол.» Барнаульского уезда Томской губернии. Село не указано.
+0 @S5459@ SOUR
+1 TITL Мефодий Степанович Неустроев. Список потерь 139-го пехотного Моршанского полка
+1 PUBL РГВИА, ф. 16196, оп. 1, д. 278, документ № 97528 от 17 апреля 1915 г., кадр 10054288. Указатель, № 11018663.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie11018663/
+1 NOTE https://gwar.mil.ru/heroes/document/10005801/?page_id=10054288
+1 NOTE Ефрейтор, пропал 28 февраля 1915 г. у д. Ушвица. Место рождения в указателе — «Шерчинская вол., с. Шерчинское», Барнаульский уезд.
+1 NOTE В списке Шарчина 1916 г. два Мефодия, один с сокращением «Сте.». Список не доказывает личность пленного.
+1 NOTE https://forum.vgd.ru/post/9535/3253/p4029432.htm#pp4029432
+0 @S5460@ SOUR
+1 TITL Мефодий Неустроев из Шарчина. Картотека военнопленных Первой мировой войны
+1 PUBL РГВИА, ящик 6100-Л. Именной указатель, № 30498138, кадры 30996931 и 30996932. По карточке известен год рождения.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_plen30498138/
+1 NOTE https://gwar.mil.ru/heroes/document/30498466/?page_id=30996931
+1 NOTE https://gwar.mil.ru/heroes/document/30498466/?page_id=30996932
+1 NOTE Совпадают чин и полк с Мефодием Степановичем. Нет отчества и уезда, нет даты пленения. Нужна сверка с полковым списком.
 0 TRLR

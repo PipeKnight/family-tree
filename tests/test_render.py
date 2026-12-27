@@ -84,6 +84,19 @@ class RendererTests(unittest.TestCase):
         for person in people.values():
             if person["masked"]:
                 self.assertNotIn("militaryEvents", person)
+        nikita = people["p1394"]
+        self.assertIn("Никита Павлович Неустроев", nikita["name"])
+        capture, camp = nikita["militaryEvents"]
+        self.assertEqual((capture["date"], capture["place"]), ("14 MAY 1916", "Луцк"))
+        self.assertEqual(camp["date"], "26 JUN 1916")
+        self.assertIn("Визельбург", camp["place"])
+        self.assertTrue(capture["source"].endswith("/chelovek_plen30196431/"))
+        self.assertIn({"id": "p1371", "kind": "KINSHIP"}, nikita["researchLinks"])
+        prisoner = people["p1399"]
+        self.assertEqual(prisoner["militaryEvents"][0]["date"], "1 MAY 1915")
+        self.assertIn({"id": "p1398", "kind": "IDENTITY"}, prisoner["researchLinks"])
+        for pid in ("p1394", "p1398", "p1399"):
+            self.assertFalse(people[pid].get("deathRecorded", False))
         gavriil = people["p1222"]
         entries = gavriil["militaryEvents"]
         self.assertEqual([e["date"] for e in entries], ["1 JUL 1943", "16 OCT 1943", "24 JAN 1944", ""])

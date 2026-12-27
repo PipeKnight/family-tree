@@ -57,6 +57,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Михайлов Шпанов | Aleksandr Mihaylov Shpanov | Шпанов Александр Михайлов |
 | Александр Николаев | Aleksandr Nikolaev |  |
 | Александр Николаев | Aleksandr Nikolayev |  |
+| Александр Павлович Неустроев | Aleksandr Pavlovich Neustroev | Неустроев Александр Павлович |
 | Александр Сергиевич Шибанов | Aleksandr Sergievich | Шибанов Александр Сергиевич |
 | Александр Степанович Барышников | Aleksandr Stepanovich | Барышников Александр Степанович |
 | Александр Филиппович Отставнов | Aleksandr Filippovich Otstavnov | Отставнов Александр Филиппович |
@@ -353,6 +354,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Димитрий Феодоров Брицын | Dimitriy Feodorov Britsyn | Брицын Димитрий Феодоров |
 | Дмитрий Андреевич Молчанов | Dmitriy Andreevich Molchanov | Молчанов Дмитрий Андреевич |
 | Дмитрий Артемьевич Неустроев | Dmitriy Artemyevich Neustroev | Неустроев Дмитрий Артемьевич |
+| Дмитрий Васильевич Неустроев | Dmitriy Vasilyevich Neustroev | Неустроев Дмитрий Васильевич |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
 | Дмитрий Покровский |  |  |
@@ -716,6 +718,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Матрёна Яковлева | Matryona Yakovleva |  |
 | Меланья Егорова Масленикова | Melanya Egorova Maslenikova | Масленикова Меланья Егорова |
 | Меланья Егоровна Неустроева | Melanya Egorovna Neustroeva | Неустроева Меланья Егоровна |
+| Мефодий Неустроев | Mefodiy Neustroev |  |
+| Мефодий Степанович Неустроев | Mefodiy Stepanovich Neustroev | Неустроев Мефодий Степанович |
 | Минодора Фёдорова Меринова | Minodora Fyodorova Merinova | Меринова Минодора Фёдорова |
 | Минодора Фёдорова Сапожникова | Minodora Fyodorova Sapozhnikova | Сапожникова Минодора Фёдорова |
 | Мирон Ефимов Маслеников | Miron Efimov Maslenikov | Маслеников Мирон Ефимов |
@@ -772,6 +776,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Никанор Фёдоров | Nikanor Fyodorov |  |
 | Никита Иванов Храбсков | Nikita Ivanov Khrabskov | Храбсков Никита Иванов |
 | Никита Иванович Храбсков | Nikita Ivanovich Khrabskov | Храбсков Никита Иванович |
+| Никита Павлович Неустроев | Nikita Pavlovich Neustroev | Неустроев Никита Павлович |
 | Никита Петров Брицын | Nikita Petrov Britsyn | Брицын Никита Петров |
 | Никита Родионов | Nikita Rodionov |  |
 | Никифор Дмитриев | Nikifor Dmitriev |  |
@@ -929,6 +934,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Кнутарев |  |  |
 | Сергей Неустроев | Sergei Neustroev |  |
 | Сергей Никитин Брицын | Sergey Nikitin Britsyn | Брицын Сергей Никитин |
+| Сергей Павлович Неустроев | Sergey Pavlovich Neustroev | Неустроев Сергей Павлович |
 | Сергей Покровский |  |  |
 | Сергей Тихонович Неустроев | Sergey Tikhonovich Neustroev | Неустроев Сергей Тихонович |
 | Сергий Андреевич Волков | Sergiy Andreevich Volkov | Волков Сергий Андреевич |
