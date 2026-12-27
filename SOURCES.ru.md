@@ -1431,6 +1431,12 @@
 
 ## Битки и Сузун: Немыкины и Неустроевы
 
+### Шайдурова. Семья Ревягиных и поиск ветсанитара Немыкина
+
+- **Базы репрессированных.** [Сверка Ревягиных и Ревякиных](research/bitki-shaydurovo.ru.md) · [Запросы к «Открытому списку», Memsearch и военному указателю](research/bitki-shaydurovo-search.tsv). У [Евдокии Ревякиной, 1926](https://ru.openlist.wiki/Ревякина_Евдокия_Дмитриевна_%281926%29) другое отчество. Тождество с Евдокией Минеевной не установлено. Указатели могут повторять одну выписку.
+- **Военные документы и подворный учёт.** [Сузунский мемориал](https://suzun-spr.ru/residents/revyagin-2872/) связывает Степана Минеевича с Шайдуровом, Татьяной Васильевной в Битках и [медалью](https://poisk.re/awards/30887684) и [орденом](https://poisk.re/awards/34218033) 1944 г. В указателях разнятся даты начала службы. [Запись по 205 азсп](https://poisk.re/awards/22125773) пока рассматривается отдельно.
+- **Областной суд, прокуратура и управление юстиции.** [Путеводитель по прокуратуре](https://guides.rusarchives.ru/funds/104/prokuratura-novosibirskoy-oblasti-1922-po-nast-vremya), [управление юстиции](https://guides.rusarchives.ru/node/54573), [другая публикация той же статьи](https://www.rgakfd.ru/funds/104/upravlenie-ministerstva-yusticii-rsfsr-pri-novosibirskom-oblispolkome-1939-1956-0). [Обзор 27 января 1944 г.](https://gisarchive.nso.ru/archives/novosib/documents/418056068), [доклады облсуда](https://gisarchive.nso.ru/archives/novosib/documents/417196484) и [справки прокуроров](https://gisarchive.nso.ru/archives/novosib/documents/417392047) подходят по времени. [Проверка по «Искре»](research/bitki-iskra-1943.ru.md) · [Охват описей](research/bitki-iskra-catalogue.tsv) · [Карточки дел](research/bitki-iskra-files.tsv). Именных сведений о ветсанитаре в заголовках не найдено.
+
 ### Награда Евдокии Минеевны и проверка областной прессы
 
 - **ГАНО, сканы.** Р-1020, оп. 1, д. 1237, [л. 30](https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1237-l-30/?tbd=774532), [л. 32](https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1237-l-32/?tbd=774532), д. 1239, [л. 56, п. 1](https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1239-l-56/?tbd=769818). 16 октября 1967 г. Евдокии Минеевне Неустроевой вручили орден № 101314, орденская книжка № 109416. [Сопоставление всех девяти строк письма с восемью листами протоколов](research/bitki-gano-1967.ru.md). Номер анкеты и имена детей из этих листов неизвестны.
