@@ -1,6 +1,6 @@
 # Сергей Ефимович Ломанов. Куда отправили команду Чистякова
 
-27 декабря 2026 года · [Карточка Сергея](https://pipeknight.github.io/family-tree/tree/#p8) · [Московская МПВО](maternal-moscow-mpvo.ru.md) · [Журнал проверок](maternal-lomanov-dispatch-checks.tsv) · [Источники](../SOURCES.ru.md)
+27 декабря 2026 года · [Карточка Сергея](https://pipeknight.github.io/family-tree/tree/#p8) · [Московская МПВО](maternal-moscow-mpvo.ru.md) · [Журнал проверок](maternal-lomanov-dispatch-checks.tsv) · [Источники](../SOURCES.ru.md) · [Бригада в ноябре 1942 года](maternal-20-osbr.ru.md)
 
 **4 ноября 1942 года** Сергея направили со сборного пункта Московского горвоенкомата в **20-ю отдельную стрелковую бригаду**. В [команде № 8319](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp19671936/) он шестой в одном из списков. Двумя днями раньше он был девятым в [команде Чистякова](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp19405366/). Состав изменился. Связать записи удалось по трём фамилиям подряд.
 
