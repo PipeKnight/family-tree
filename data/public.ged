@@ -27275,6 +27275,7 @@
 3 PAGE Л. 242, п. 1. Начало работы в 1978 г. по ходатайству 1980 г.
 1 SOUR @S6278@
 1 SOUR @S6283@
+1 SOUR @S6414@
 0 @I5956@ INDI
 1 NAME Клавдия Александровна /Носырева/
 2 GIVN Клавдия Александровна
@@ -27291,6 +27292,21 @@
 1 FAMS @F5757@
 1 FAMC @F5758@
 1 SOUR @S6283@
+1 NAME Клавдия Александровна /Неустроева/
+2 TYPE married
+2 GIVN Клавдия Александровна
+2 SURN Неустроева
+2 ROMN Klavdiya Aleksandrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Aleksandrovna
+3 SURN Neustroeva
+2 SOUR @S6414@
+1 SOUR @S6414@
+1 ASSO @I6136@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6414@
+2 SOUR @S5547@
 0 @I5957@ INDI
 1 NAME Владимир Александрович /Неустроев/
 2 GIVN Владимир Александрович
@@ -27377,10 +27393,29 @@
 2 DATE 1947
 2 SOUR @S5327@
 3 PAGE Брак родителей со слов дочери
+2 SOUR @S6414@
+3 PAGE В 1987 г. семья отмечала сорокалетие совместной жизни. Точный день не указан.
 1 _STATUS CONFIRMED
 1 SOUR @S5327@
 1 SOUR @S6283@
-2 PAGE В описании названа супруга Клавдия. Год свадьбы только со слов дочери.
+2 PAGE В описании названа супруга Клавдия. Год свадьбы в описи не указан.
+1 CHIL @I6564@
+2 SOUR @S5327@
+3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
+1 CHIL @I6565@
+2 SOUR @S5327@
+3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
+1 CHIL @I6566@
+2 SOUR @S5327@
+3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
+1 CHIL @I6567@
+2 SOUR @S5327@
+3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
+1 CHIL @I6568@
+2 SOUR @S5327@
+3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
+1 SOUR @S6414@
+1 NOTE Порядок рождения дочерей не установлен. В поздравлении нет имён детей и внуков.
 0 @F5758@ FAM
 1 HUSB @I5959@
 1 CHIL @I5956@
@@ -30945,6 +30980,8 @@
 1 SOUR @S5822@
 1 SOUR @S5990@
 1 SOUR @S6261@
+1 SOUR @S6406@
+1 FAMS @F5859@
 0 @I6144@ INDI
 1 NAME Зоя Архиповна /Неустроева/
 2 GIVN Зоя Архиповна
@@ -30959,6 +30996,8 @@
 1 SOUR @S5560@
 1 SOUR @S5761@
 1 SOUR @S5978@
+1 SOUR @S6406@
+1 FAMS @F5859@
 0 @I6145@ INDI
 1 NAME Иван Григорьевич /Неустроев/
 2 GIVN Иван Григорьевич
@@ -34394,6 +34433,7 @@
 1 SOUR @S6268@
 1 SOUR @S6269@
 1 SOUR @S6405@
+1 SOUR @S6411@
 0 @I6346@ INDI
 1 NAME Тамара Леонтьевна /Неустроева/
 2 GIVN Тамара Леонтьевна
@@ -34875,6 +34915,7 @@
 1 SOUR @S6204@
 1 SOUR @S6357@
 1 SOUR @S6403@
+1 SOUR @S6418@
 0 @I6375@ INDI
 1 NAME Тамара Павловна /Неустроева/
 2 GIVN Тамара Павловна
@@ -35798,6 +35839,7 @@
 1 SOUR @S6266@
 1 SOUR @S6333@
 1 SOUR @S6334@
+1 SOUR @S6417@
 0 @I6434@ INDI
 1 NAME Иван Иванович /Казанцев/
 2 GIVN Иван Иванович
@@ -37799,6 +37841,217 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6402@
+0 @I6563@ INDI
+1 NAME Надежда Леонидовна
+2 GIVN Надежда Леонидовна
+2 ROMN Nadezhda Leonidovna
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Leonidovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 DEAT Y
+2 SOUR @S6406@
+1 FAMC @F5859@
+1 SOUR @S6406@
+0 @I6564@ INDI
+1 NAME Татьяна Петровна /Капустина/
+2 GIVN Татьяна Петровна
+2 SURN Капустина
+2 ROMN Tatyana Petrovna /Kapustina/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Petrovna
+3 SURN Kapustina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5327@
+1 FAMC @F5757@
+1 FAMS @F5860@
+0 @I6565@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5757@
+0 @I6566@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5757@
+0 @I6567@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5757@
+0 @I6568@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5757@
+0 @I6569@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F5860@
+1 FAMC @F5861@
+0 @I6570@ INDI
+1 NAME Илья Михайлович /Капустин/
+2 GIVN Илья Михайлович
+2 SURN Капустин
+2 ROMN Ilya Mikhailovich /Kapustin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Mikhailovich
+3 SURN Kapustin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5327@
+1 FAMS @F5861@
+0 @I6571@ INDI
+1 NAME Семен Минеевич /Пирожков/
+2 GIVN Семен Минеевич
+2 SURN Пирожков
+2 ROMN Semen Mineevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Mineevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6407@
+1 ASSO @I6536@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6407@
+2 SOUR @S6336@
+0 @I6572@ INDI
+1 NAME Иван Минеевич /Пирожков/
+2 GIVN Иван Минеевич
+2 SURN Пирожков
+2 ROMN Ivan Mineevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Mineevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6408@
+1 ASSO @I6571@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6408@
+2 SOUR @S6407@
+1 ASSO @I6536@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6408@
+2 SOUR @S6336@
+0 @I6573@ INDI
+1 NAME Семен Минеевич /Пирожков/
+2 GIVN Семен Минеевич
+2 SURN Пирожков
+2 ROMN Semen Mineevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Mineevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6409@
+1 SOUR @S6410@
+1 SOUR @S6411@
+1 ASSO @I6571@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6409@
+2 SOUR @S6407@
+0 @I6574@ INDI
+1 NAME Федор /Пирожков/
+2 GIVN Федор
+2 SURN Пирожков
+2 ROMN Fedor /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6412@
+0 @I6575@ INDI
+1 NAME Галина /Пирожкова/
+2 GIVN Галина
+2 SURN Пирожкова
+2 ROMN Galina /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina
+3 SURN Pirozhkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6412@
+0 @I6576@ INDI
+1 NAME Нина /Пирожкова/
+2 GIVN Нина
+2 SURN Пирожкова
+2 ROMN Nina /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina
+3 SURN Pirozhkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6412@
+0 @I6577@ INDI
+1 NAME В Н /Немыкин/
+2 GIVN В Н
+2 SURN Немыкин
+2 ROMN V N /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN V N
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6415@
+1 ASSO @I6327@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6415@
+2 SOUR @S5955@
+1 ASSO @I6535@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6415@
+2 SOUR @S6330@
+0 @I6578@ INDI
+1 NAME Ефросинья Филипповна /Неустроева/
+2 GIVN Ефросинья Филипповна
+2 SURN Неустроева
+2 ROMN Efrosinya Filippovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Efrosinya Filippovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6416@
+0 @I6579@ INDI
+1 NAME Пелагея Даниловна /Неустроева/
+2 GIVN Пелагея Даниловна
+2 SURN Неустроева
+2 ROMN Pelageya Danilovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Danilovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6416@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -43098,4 +43351,76 @@
 1 PUBL 27 февраля. Среди доярок названы Галина Степановна Лаврентьева, Тамара Неустроева и Елизавета Музычук, среди
 2 CONT скотников А. Н. Кузнецов, В. А. Неустроев и Н. П. Фролкин.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1986/025/3/
+0 @F5859@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6143@
+1 WIFE @I6144@
+1 CHIL @I6563@
+2 SOUR @S6406@
+3 PAGE С. 4, справа внизу. Надежда прямо названа дочерью обоих.
+1 SOUR @S6406@
+1 NOTE В извещении указано имя Надежда. Отчество образовано от имени отца. Фамилия дочери и дата смерти не указаны.
+2 CONT Газета подтверждает родительство. Сведений о регистрации брака нет.
+0 @F5860@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6569@
+1 WIFE @I6564@
+1 MARR Y
+2 SOUR @S5327@
+1 SOUR @S5327@
+0 @F5861@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6570@
+1 CHIL @I6569@
+2 SOUR @S5327@
+3 PAGE Автор прямо называет Илью Михайловича отцом своего мужа.
+1 SOUR @S5327@
+0 @S6406@ SOUR
+1 TITL «Новая жизнь», Сузун, 23 июля 1987 г., № 88 (7170), с. 4. Скан НГОНБ
+1 PUBL Шарчинский совхоз, извещение справа внизу. У Леонида Васильевича и Зои Архиповны Неустроевых умерла дочь Надежда.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/088/4/
+0 @S6407@ SOUR
+1 TITL «Новая жизнь», Сузун, 1966, № 73, с. 1. Скан НГОНБ
+1 PUBL 22 июня. Колхоз «Победа». Семен Минеевич Пирожков в бригаде А. Л. Лисова на монтаже зернотока второй бригады.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/073/
+0 @S6408@ SOUR
+1 TITL «Новая жизнь», Сузун, 1967, № 139, с. 2. Скан НГОНБ
+1 PUBL 24 ноября. П. Дудинов, «Звено работает ударно». Тракторист Иван Минеевич Пирожков, колхоз «Победа».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1967/139/2/
+0 @S6409@ SOUR
+1 TITL «Новая жизнь», Сузун, 1987, № 108, с. 1. Скан НГОНБ
+1 PUBL 8 сентября. «Двухлетку — досрочно». Первая бригада колхоза «Победа». Семен Минеевич Пирожков, скотник.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/108/
+0 @S6410@ SOUR
+1 TITL «Новая жизнь», Сузун, 1986, № 97, с. 3. Скан НГОНБ
+1 PUBL 14 августа. Колхоз «Победа». Н. М. Миронов, С. М. Пирожков и И. П. Андриянов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1986/097/3/
+0 @S6411@ SOUR
+1 TITL «Новая жизнь», Сузун, 1987, № 124, с. 3. Скан НГОНБ
+1 PUBL 15 октября. С. М. Пирожков вместе с Н. М. Мироновым. Ниже в списке Шарчинского совхоза В. А. Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/124/3/
+0 @S6412@ SOUR
+1 TITL «Новая жизнь», Сузун, 1966, № 124, с. 3. Скан НГОНБ
+1 PUBL 19 октября. В. Овсянников, Зоринская ферма, вторая бригада. Федор Пирожков, заведующий. Галина и Нина Пирожковы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/124/3/
+0 @S6414@ SOUR
+1 TITL «Новая жизнь», Сузун, 1987, № 133, с. 4. Скан НГОНБ
+1 PUBL 5 ноября. Дети и внуки поздравляют Петра Александровича и Клавдию Александровну Неустроевых с 40-летием совместной жизни.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/133/4/
+0 @S6415@ SOUR
+1 TITL «Новая жизнь», Сузун, 1987, № 111, с. 1. Скан НГОНБ
+1 PUBL 15 сентября. А. Родионов, «На нашем току». В. Н. Немыкин, механик тока колхоза имени Ленина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/111/
+0 @S6416@ SOUR
+1 TITL «Новая жизнь», Сузун, 1987, № 147, с. 3. Скан НГОНБ
+1 PUBL 8 декабря. «Если начать вспоминать…». Плоское, колхоз имени XVIII партсъезда. Ефросинья Филипповна и Пелагея Даниловна Неустроевы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/147/3/
+0 @S6417@ SOUR
+1 TITL «Новая жизнь», Сузун, 1987, № 28, с. 3. Скан НГОНБ
+1 PUBL 7 марта. Надежда Ивановна Неустроева названа бригадиром типографии газеты «Новая жизнь».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/028/3/
+0 @S6418@ SOUR
+1 TITL «Новая жизнь», Сузун, 1987, № 126, с. 1. Скан НГОНБ
+1 PUBL 20 октября. Т. И. Неустроева, бригадир парикмахеров.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/126/
 0 TRLR

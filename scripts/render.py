@@ -293,6 +293,7 @@ REVIEWED_ALIASES = {
 REVIEWED_DEATH_NOTICES = {
     "@I6113@": "@S6329@",
     "@I6489@": "@S6352@",
+    "@I6563@": "@S6406@",
 }
 
 

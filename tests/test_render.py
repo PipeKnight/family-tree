@@ -724,6 +724,22 @@ class RendererTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.build(bad)
 
+    def test_sharchino_notice_allows_only_the_cited_undated_death(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        notice = ("0 @S6406@ SOUR\n1 TITL Извещение\n"
+                  "0 @S6352@ SOUR\n1 TITL Другой источник\n0 TRLR")
+        fixture = self.example.replace("0 TRLR", notice).replace(
+            old, "0 @I6563@ INDI\n1 NAME Надежда Леонидовна\n"
+                 "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6406@")
+        card = self.build(fixture)["people"]["p6"]
+        self.assertTrue(card["deathRecorded"])
+        self.assertFalse(card["death"]["date"])
+        for bad in (fixture.replace("@I6563@", "@I6489@"),
+                    fixture.replace("2 SOUR @S6406@", "2 SOUR @S6352@"),
+                    fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 23 JUL 1987")):
+            with self.assertRaises(ValueError):
+                self.build(bad)
+
     def test_suzun_public_dates_are_record_specific(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         new = ("0 @I5932@ INDI\n1 NAME Зоя /Примерова/\n1 _PUBLIC_MODE GRANDPARENT"
