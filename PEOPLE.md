@@ -463,6 +463,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Дмитриев | Ivan Dmitriev |  |
 | Иван Дмитриевич Неустроев | Ivan Dmitrievich Neustroev | Неустроев Иван Дмитриевич |
 | Иван Дмитриевич Неуструев | Ivan Dmitrievich Neustruev | Неуструев Иван Дмитриевич |
+| Иван Егорович Неустроев | Ivan Egorovich Neustroev | Неустроев Иван Егорович |
 | Иван Ермилов | Ivan Ermilov |  |
 | Иван Ермилов Сурков | Ivan Ermilov Surkov | Сурков Иван Ермилов |
 | Иван Ефимов Меринов | Ivan Efimov Merinov | Меринов Иван Ефимов |
@@ -715,6 +716,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Николаев Неустроев | Mikhail Nikolaev Neustroev | Неустроев Михаил Николаев |
 | Михаил Осипович Лупашин | Mikhail Osipovich Lupashin | Лупашин Михаил Осипович |
 | Михаил Сергиевич Кулагин | Mikhail Sergievich | Кулагин Михаил Сергиевич |
+| Михаил Филиппович Немыкин | Mikhail Filippovich Nemykin | Немыкин Михаил Филиппович |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаил Фёдорович Неустроев | Mikhail Fyodorovich Neustroev | Неустроев Михаил Фёдорович |
 | Михаил Шпанов | Mihail Shpanov |  |
