@@ -232,6 +232,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Арина | Arina |  |
 | Арина Ларионовна Масленникова | Arina Larionovna Maslennikova | Масленникова Арина Ларионовна |
 | Арина Хохлова | Arina Khokhlova |  |
+| Аркадий Арсенов | Arkadiy Arsenov |  |
 | Аркадий Кнутарев |  |  |
 | Аркадий Фёдорович Арсенов | Arkadiy Fyodorovich Arsenov | Арсенов Аркадий Фёдорович |
 | Армаис Арутюнович Шахназаров |  | Шахназаров Армаис Арутюнович |

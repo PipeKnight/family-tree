@@ -37561,6 +37561,35 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6365@
 1 SOUR @S6366@
+0 @I6547@ INDI
+1 NAME Аркадий Фёдорович /Арсенов/
+2 GIVN Аркадий Фёдорович
+2 SURN Арсенов
+2 ROMN Arkadiy Fyodorovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Arkadiy Fyodorovich
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6368@
+0 @I6548@ INDI
+1 NAME Аркадий /Арсенов/
+2 GIVN Аркадий
+2 SURN Арсенов
+2 ROMN Arkadiy /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Arkadiy
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6367@
+1 ASSO @I6547@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6367@
+2 SOUR @S6368@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -42672,4 +42701,23 @@
 1 PUBL 4 июня. Н. М. Неустроева, Сузунская средняя школа № 2. Присвоено звание вожатой-инструктора.
 2 CONT Сопоставление по школе и должности с № 7. Полная форма отчества неизвестна.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1983/067/2/
+0 @S6367@ SOUR
+1 TITL «Советский Север», 27 августа 1943 г., № 146, с. 2. «Гвардейцы хлебоуборки»
+1 PUBL Скан Научной библиотеки ТГУ. Сообщение из Парабели. Аркадий Арсенов, возчик снопов в колхозе «Таёжная заря».
+2 CONT Напечатано «Старицкого сельсовета». Отчества, возраста и матери в заметке нет. Сравнить с Парабельским РВК.
+1 NOTE https://www.lib.tsu.ru/mminfo/2017/000025100/1943/1943_146.pdf#page=2
+0 @S6368@ SOUR
+1 TITL Арсенов Аркадий Федорович. Указатель Поиск.Ре, № 2572519
+1 PUBL ЦАМО, учётно-послужная картотека, шкаф 9, ящик 11. Указатель. Майор, родился 09.08.1926 в с. Артамоново.
+2 CONT Парабельский РВК. Служба 17.12.1943–21.04.1961. В записи о детях Прасковьи указаны те же ФИО и 1927 г.
+2 CONT Указатель даёт поздние названия района и области. Ни мать, ни работа в колхозе в нём не указаны.
+1 NOTE https://poisk.re/person/officers/2572519
+0 @S6369@ SOUR
+1 TITL Росархив. Артамоновский сельсовет. Архив Сузунского района, ф. 37
+1 PUBL Путеводитель относит Артамоновский сельсовет к Битковскому району в период между изменениями 1924 и 1930 гг.
+1 NOTE https://guides.rusarchives.ru/funds/105/artamonovskiy-selskiy-sovet-deputatov-trudyashchihsya-suzunskogo-rayona-novosibirskoy
+0 @S6370@ SOUR
+1 TITL Росархив. Татчихинский сельсовет, административная справка
+1 PUBL Для проверки уровня округа. Битковский район Новосибирского округа Сибирского края в описании за 1925–1930 гг.
+1 NOTE https://guides.rusarchives.ru/funds/105/tatchihinskiy-selskiy-sovet-rabochih-krestyanskih-i-krasnoarmeyskih-deputatov
 0 TRLR
