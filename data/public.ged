@@ -30229,6 +30229,7 @@
 1 SOUR @S5570@
 1 SOUR @S5648@
 1 SOUR @S5684@
+1 SOUR @S5734@
 0 @I6114@ INDI
 1 NAME Евгений Иванович /Немыкин/
 2 GIVN Евгений Иванович
@@ -30261,6 +30262,7 @@
 2 SOUR @S5477@
 2 SOUR @S5428@
 1 SOUR @S5636@
+1 SOUR @S5738@
 0 @I6116@ INDI
 1 NAME Лидия Петровна /Неустроева/
 2 GIVN Лидия Петровна
@@ -30279,6 +30281,7 @@
 1 SOUR @S5647@
 1 SOUR @S5713@
 1 SOUR @S5714@
+1 SOUR @S5736@
 0 @I6117@ INDI
 1 NAME Александр /Немыкин/
 2 GIVN Александр
@@ -30645,6 +30648,16 @@
 1 SOUR @S5662@
 1 SOUR @S5667@
 1 SOUR @S5685@
+1 SOUR @S5727@
+1 SOUR @S5730@
+1 SOUR @S5737@
+1 SOUR @S5741@
+1 ASSO @I6227@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5736@
+2 SOUR @S5685@
+2 SOUR @S5741@
 0 @I6141@ INDI
 1 NAME Михаил Иванович /Неустроев/
 2 GIVN Михаил Иванович
@@ -30791,6 +30804,8 @@
 1 SOUR @S5697@
 1 SOUR @S5704@
 1 SOUR @S5705@
+1 SOUR @S5731@
+1 SOUR @S5744@
 0 @I6150@ INDI
 1 NAME Василий /Неустроев/
 2 GIVN Василий
@@ -30852,6 +30867,10 @@
 1 SOUR @S5716@
 1 SOUR @S5717@
 1 SOUR @S5724@
+1 SOUR @S5743@
+1 SOUR @S5751@
+1 SOUR @S5752@
+1 FAMS @F5816@
 0 @I6154@ INDI
 1 NAME Юрий /Неустроев/
 2 GIVN Юрий
@@ -30917,6 +30936,7 @@
 1 SOUR @S5579@
 1 SOUR @S5580@
 1 SOUR @S5630@
+1 SOUR @S5748@
 0 @I6158@ INDI
 1 NAME Галина Ивановна /Неустроева/
 2 GIVN Галина Ивановна
@@ -31012,6 +31032,7 @@
 2 SOUR @S5704@
 2 SOUR @S5705@
 2 SOUR @S5618@
+2 SOUR @S5739@
 0 @I6165@ INDI
 1 NAME Галина /Неустроева/
 2 GIVN Галина
@@ -31060,6 +31081,15 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5593@
+1 SOUR @S5726@
+1 SOUR @S5729@
+1 ASSO @I6214@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5593@
+2 SOUR @S5692@
+2 SOUR @S5726@
+2 SOUR @S5729@
 0 @I6168@ INDI
 1 NAME Владимир /Неустроев/
 2 GIVN Владимир
@@ -31214,6 +31244,8 @@
 2 SOUR @S5704@
 2 SOUR @S5705@
 2 SOUR @S5618@
+2 SOUR @S5739@
+1 SOUR @S5739@
 0 @I6178@ INDI
 1 NAME Дмитрий Яковлевич /Неустроев/
 2 GIVN Дмитрий Яковлевич
@@ -31521,6 +31553,7 @@
 1 SOUR @S5654@
 1 SOUR @S5693@
 1 SOUR @S5694@
+1 SOUR @S5728@
 0 @I6198@ INDI
 1 NAME Николай /Неустроев/
 2 GIVN Николай
@@ -31635,6 +31668,7 @@
 2 SOUR @S5670@
 1 SOUR @S5702@
 1 SOUR @S5674@
+1 SOUR @S5731@
 0 @I6206@ INDI
 1 NAME Михаил Иванович /Сумин/
 2 GIVN Михаил Иванович
@@ -31733,9 +31767,22 @@
 3 SURN Neustroeva
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5686@
 1 SOUR @S5687@
+1 SOUR @S5750@
+1 SOUR @S5751@
+1 SOUR @S5752@
+1 BIRT
+2 DATE 1937
+2 SOUR @S5686@
+3 PAGE Округ № 51. Год рождения бухгалтера ОРСа.
+1 DEAT
+2 DATE 4 JUN 1974
+2 SOUR @S5750@
+3 PAGE С. 4. Сообщение коллектива ОРСа.
+2 SOUR @S5752@
+3 PAGE С. 4. Участие в похоронах, без даты и места погребения.
+1 FAMS @F5816@
 0 @I6213@ INDI
 1 NAME Сережа /Неустроев/
 2 GIVN Сережа
@@ -31765,6 +31812,13 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5692@
 2 SOUR @S5710@
+1 ASSO @I6167@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5593@
+2 SOUR @S5692@
+2 SOUR @S5726@
+2 SOUR @S5729@
 0 @I6215@ INDI
 1 NAME Николай Романович /Неустроев/
 2 GIVN Николай Романович
@@ -31813,6 +31867,11 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5707@
+1 ASSO @I6234@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5707@
+2 SOUR @S5753@
 0 @I6218@ INDI
 1 NAME Светлана /Неустроева/
 2 GIVN Светлана
@@ -31825,6 +31884,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5709@
+1 SOUR @S5735@
 0 @I6219@ INDI
 1 NAME Валя /Неустроева/
 2 GIVN Валя
@@ -31901,6 +31961,7 @@
 2 SOUR @S5712@
 2 SOUR @S5637@
 2 SOUR @S5723@
+1 SOUR @S5732@
 0 @I6224@ INDI
 1 NAME Людмила /Турченкова/
 2 GIVN Людмила
@@ -31938,6 +31999,154 @@
 2 SOUR @S5719@
 2 SOUR @S5651@
 2 SOUR @S5629@
+1 SOUR @S5746@
+0 @I6226@ INDI
+1 NAME Валентина Григорьевна /Немыкина/
+2 GIVN Валентина Григорьевна
+2 SURN Немыкина
+2 ROMN Valentina Grigoryevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Grigoryevna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5733@
+0 @I6227@ INDI
+1 NAME Александр Никанорович /Неустроев/
+2 GIVN Александр Никанорович
+2 SURN Неустроев
+2 ROMN Aleksandr Nikanorovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Nikanorovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5736@
+1 ASSO @I6140@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5736@
+2 SOUR @S5685@
+2 SOUR @S5741@
+0 @I6228@ INDI
+1 NAME Михаил /Неустроев/
+2 GIVN Михаил
+2 SURN Неустроев
+2 ROMN Mikhail /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5725@
+0 @I6229@ INDI
+1 NAME Петр /Неустроев/
+2 GIVN Петр
+2 SURN Неустроев
+2 ROMN Petr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5740@
+0 @I6230@ INDI
+1 NAME Анна /Неустроева/
+2 GIVN Анна
+2 SURN Неустроева
+2 ROMN Anna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5742@
+0 @I6231@ INDI
+1 NAME Коля /Неустроев/
+2 GIVN Коля
+2 SURN Неустроев
+2 ROMN Kolya /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Kolya
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5745@
+0 @I6232@ INDI
+1 NAME Николай Иннокентьевич /Неустроев/
+2 GIVN Николай Иннокентьевич
+2 SURN Неустроев
+2 ROMN Nikolay Innokentyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Innokentyevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5747@
+0 @I6233@ INDI
+1 NAME Сергей /Неустроев/
+2 GIVN Сергей
+2 SURN Неустроев
+2 ROMN Sergey /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5749@
+0 @I6234@ INDI
+1 NAME Галина /Неустроева/
+2 GIVN Галина
+2 SURN Неустроева
+2 ROMN Galina /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5753@
+1 ASSO @I6217@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5707@
+2 SOUR @S5753@
+0 @I6235@ INDI
+1 NAME Макар Михайлович /Семыкин/
+2 GIVN Макар Михайлович
+2 SURN Семыкин
+2 ROMN Makar Mikhaylovich /Semykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Makar Mikhaylovich
+3 SURN Semykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5754@
+1 FAMS @F5817@
+0 @I6236@ INDI
+1 NAME Василий Макарович /Семыкин/
+2 GIVN Василий Макарович
+2 SURN Семыкин
+2 ROMN Vasiliy Makarovich /Semykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Makarovich
+3 SURN Semykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5754@
+1 FAMC @F5817@
+1 SOUR @S5756@
+1 SOUR @S5755@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -33012,12 +33221,14 @@
 1 NOTE Орден "Мать-героиня". По индексу — Указ Президиума Верховного Совета СССР от 11 августа 1967 г.
 1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1237-l-32/?tbd=774532
 1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1237-l-30/?tbd=774532
+1 NOTE 5 октября, № 463, седьмая в списке из девяти. 9 октября И. Кузнецов просит А. П. Уварова вручить награду.
 0 @S5530@ SOUR
 1 TITL ГАНО. Р-1020, оп.1, д.1239, л.56, п. 1. Неустроева Евдокия Минеевна
 1 PUBL Скан. Протокол, р. п. Сузун, 16 октября 1967 г.
 1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/769818/
 1 NOTE Орден "Мать-героиня". По индексу — Указ Президиума Верховного Совета СССР от 11 августа 1967 г.
 1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1239-l-56/?tbd=769818
+1 NOTE В строке Евдокии Минеевны в графе номера ордена стоит 101314. Дата указа на самом листе — 11 августа 1967 г.
 0 @S5531@ SOUR
 1 TITL ГАНО. Р-1020, оп.1, д.852, л.219об, п. 91. Неустроева Евдокия Минеевна
 1 PUBL Скан. колхозница Сузунского района
@@ -33975,4 +34186,155 @@
 1 TITL «Новая жизнь», Сузун, 1970, № 18, с. 1. Скан НГОНБ
 1 PUBL 12 февраля. В. Неустроев, председатель месткома мебельной фабрики. Сопоставление по работе и № 123.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1970/018/
+0 @F5816@ FAM
+1 HUSB @I6153@
+1 WIFE @I6212@
+1 MARR Y
+2 SOUR @S5751@
+3 PAGE С. 4, внизу. Анна Васильевна названа женой Виктора Никандровича. Дата заключения брака неизвестна.
+2 SOUR @S5752@
+3 PAGE С. 4. Благодарность обоим коллективам за участие в похоронах Анны Васильевны Неустроевой.
+1 _STATUS CONFIRMED
+1 SOUR @S5751@
+1 SOUR @S5752@
+0 @F5817@ FAM
+1 HUSB @I6235@
+1 CHIL @I6236@
+2 SOUR @S5754@
+3 PAGE С. 2. Семья Семыкиных. Глава семьи Макар Михайлович и его старший сын Васятка, далее полное имя Василия.
+1 _STATUS CONFIRMED
+1 SOUR @S5754@
+0 @S5725@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 16, кадр 1. Скан НГОНБ
+1 PUBL 9 февраля. Михаил Неустроев, скотник откормочных гуртов, второе отделение мясосовхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/016/
+0 @S5726@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 18, кадр 1. Скан НГОНБ
+1 PUBL 13 февраля. Битковский совхоз, скотники Иван Владимиров, Александр Рак и Алексей Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/018/
+0 @S5727@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 25, кадр 3. Скан НГОНБ
+1 PUBL 27 февраля. Федоровская начальная школа, Шарчинский сельсовет. Управляющий А. Н. Неустроев назван
+2 CONT Александром Никандровичем. Внизу напечатано 2.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/025/3/
+0 @S5728@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 29, кадр 4. Скан НГОНБ
+1 PUBL 11 марта. Н. Шелегина, «Продолжение традиции». Наташа Неустроева, студентка на встрече выпускников школы № 1.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/029/4/
+0 @S5729@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 35, кадр 1. Скан НГОНБ
+1 PUBL 25 марта. Второе отделение Битковского совхоза. Александр Рак и Алексей Неустроев, скотники.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/035/
+0 @S5730@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 42, кадр 4. Скан НГОНБ
+1 PUBL 8 апреля. Управляющий отделением А. Н. Неустроев, посёлок Федоровка. Сопоставлено с № 25, 64 и 104.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/042/4/
+0 @S5731@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 44, кадр 5. Скан НГОНБ
+1 PUBL 13 апреля. Галина Михайловна Неустроева от Битковского совхоза, Петр Васильевич Неустроев от Шарчинского. Сельские комиссии.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/044/5/
+0 @S5732@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 46, кадр 3. Скан НГОНБ
+1 PUBL 17 апреля. Н. Винокуров. Галя Неустроева и Зоя Черная, молодые доярки второй фермы Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/046/3/
+0 @S5733@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 47–48, кадр 3. Скан НГОНБ
+1 PUBL 20 апреля. Земледельческий округ № 40. Валентина Григорьевна Немыкина, секретарь окружной комиссии от колхоза имени Кирова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/047-048/3/
+0 @S5734@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 47–48, кадр 4. Скан НГОНБ
+1 PUBL 20 апреля. Шайдуровско-Кировский округ № 48. Валентина Филасовна Немыкина, член комиссии от колхоза «Пламя».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/047-048/4/
+0 @S5735@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 51, кадр 2. Скан НГОНБ
+1 PUBL 27 апреля. В. Майстер, «Литературно-музыкальная композиция». Светлана Неустроева, старшая пионервожатая Битковской школы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/051/2/
+0 @S5736@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 55, кадр 4. Скан НГОНБ
+1 PUBL 6 мая. Шарчинский участок № 73/32. Лидия Петровна Неустроева от больницы, Александр Никанорович Неустроев от совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/055/4/
+0 @S5737@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 64, кадр 3. Скан НГОНБ
+1 PUBL 27 мая. Шарчинский совхоз, А. Н. Неустроев, управляющий отделением № 6. Прямая отсылка к выпуску за 8 апреля.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/064/3/
+0 @S5738@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 65, кадр 1. Скан НГОНБ
+1 PUBL 29 мая. Иван Егорович Неустроев, скотник совхоза «Битковский».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/065/
+0 @S5739@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 95, кадр 1. Скан НГОНБ
+1 PUBL 7 августа. «Понимаю, надо помочь». Рассказ Н. Неустроева о стаже с 1947 г., портрет и редакционная заметка. Полное имя Николай Михайлович.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/095/
+0 @S5740@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 97, кадр 1. Скан НГОНБ
+1 PUBL 12 августа. В. Нестеренко, «Сверх плана». Петр Неустроев и Лукьян Кафтан, стогоправы пятой бригады колхоза имени Калинина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/097/
+0 @S5741@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 104, кадр 3. Скан НГОНБ
+1 PUBL 28 августа. Шарчинский совхоз. Александр Никандрович Неустроев, управляющий шестым отделением.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/104/3/
+0 @S5742@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 116, кадр 1. Скан НГОНБ
+1 PUBL 25 сентября. В. Майстер, «Цель достигнута». Анна Неустроева работает на току в третьем отделении Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/116/
+0 @S5743@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 120, кадр 2. Скан НГОНБ
+1 PUBL 5 октября. В. Н. Неустроев, старший мастер станочного цеха и председатель фабкома. Директор В. С. Феденко.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/120/2/
+0 @S5744@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 128, кадр 3. Скан НГОНБ
+1 PUBL 23 октября. Петр Васильевич Неустроев, слесарь. В Шарчинской мастерской также назван Иван Степанович Сысоев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/128/3/
+0 @S5745@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 150, кадр 2. Скан НГОНБ
+1 PUBL 16 декабря. «Некрасовский вечер». Коля Неустроев учится в 8-б классе Битковской средней школы. Родители и отчество не указаны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/150/2/
+0 @S5756@ SOUR
+1 TITL «Советская Сибирь», 17 января 1957, № 14, с. 1–2. Публикация указа
+1 PUBL С. 2, пятая колонка. Семыкин Василий Макарович, тракторист Караканской МТС Сузунского района. Орден Ленина.
+1 NOTE https://poisk.ngonb.ru/flip/periodika/sovsib/1957/014/2/
+1 NOTE https://poisk.ngonb.ru/flip/periodika/sovsib/1957/014/
+0 @S5746@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 80, с. 1. Скан НГОНБ
+1 PUBL 4 июля. Артамоновское отделение Битковского совхоза. Федор Неустроев, Федор Самчук и Иван Чернов на тракторах «Беларусь».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/080/
+0 @S5747@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 83, с. 2. Скан НГОНБ
+1 PUBL 11 июля. И. Малыгин. Николай Иннокентьевич Неустроев, фрезеровщик-строгальщик Сузунского
+2 CONT ремонтно-механического завода. Начинал слесарем в 1956 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/083/2/
+0 @S5748@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 84, с. 2. Скан НГОНБ
+1 PUBL 13 июля. Битковская школа. Г. Т. Неустроева и Т. И. Садовюк среди учителей младших классов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/084/2/
+0 @S5749@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 63, с. 4. Скан НГОНБ
+1 PUBL 25 мая. Сергей Неустроев из Битков награждён дипломом второй степени. Класс и отчество не указаны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/063/4/
+0 @S5750@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 68, с. 4. Скан НГОНБ
+1 PUBL 6 июня. ОРС Сузунского леспромхоза сообщает о смерти бухгалтера Анны Васильевны Неустроевой 4 июня.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/068/4/
+0 @S5751@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 69, с. 4. Скан НГОНБ
+1 PUBL 8 июня. Коллектив Сузунской мебельной фабрики № 6 прямо называет Анну Васильевну женой мастера Виктора Никандровича Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/069/4/
+0 @S5752@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 70, с. 4. Скан НГОНБ
+1 PUBL 11 июня. Благодарность семьи Неустроевых и Благовых за участие в похоронах Анны Васильевны. Названы оба
+2 CONT предприятия. Степень родства не указана.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/070/4/
+0 @S5753@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 106, с. 2. Скан НГОНБ
+1 PUBL 3 сентября. Галина Неустроева, доярка, Шарчинский совхоз. За семь месяцев 16 центнеров на корову. Отчества нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/106/2/
+0 @S5754@ SOUR
+1 TITL «Новая жизнь», Сузун, 1969, № 126, с. 2. Скан НГОНБ
+1 PUBL 21 октября. В. Майстер, «Поля, исхоженные бригадиром». Семыкины, глава семьи Макар Михайлович и старший сын Василий.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1969/126/2/
+0 @S5755@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 73, с. 1. Скан НГОНБ
+1 PUBL 18 июня. В Битках механизатор с орденом Ленина назван Василием Макаровичем Немыкиным. Вероятная опечатка.
+2 CONT Проверить по ведомости вручения.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/073/
 0 TRLR

@@ -61,6 +61,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Немыкин | Aleksandr Nemykin |  |
 | Александр Неустроев | Aleksandr Neustroev |  |
 | Александр Никандрович Неустроев | Aleksandr Nikandrovich Neustroev | Неустроев Александр Никандрович |
+| Александр Никанорович Неустроев | Aleksandr Nikanorovich Neustroev | Неустроев Александр Никанорович |
 | Александр Николаев | Aleksandr Nikolaev |  |
 | Александр Николаев | Aleksandr Nikolayev |  |
 | Александр Павлович Неустроев | Aleksandr Pavlovich Neustroev | Неустроев Александр Павлович |
@@ -224,6 +225,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентин Петрович Ломанов | Valentin Petrovich Lomanov | Ломанов Валентин Петрович |
 | Валентина Алексеевна Кулагина | Valentina Alekseevna Kulagina | Кулагина Валентина Алексеевна |
 | Валентина Антоновна Неустроева | Valentina Antonovna Neustroeva | Неустроева Валентина Антоновна |
+| Валентина Григорьевна Немыкина | Valentina Grigoryevna Nemykina | Немыкина Валентина Григорьевна |
 | Валентина Ивановна Лупашина | Valentina Ivanovna Lupashina | Лупашина Валентина Ивановна |
 | Валентина Ивановна Масленникова | Valentina Ivanovna Maslennikova | Масленникова Валентина Ивановна |
 | Валентина Ивановна Суркова | Valentina Ivanovna | Суркова Валентина Ивановна |
@@ -269,6 +271,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Ильин | Vasiliy Ilyin |  |
 | Василий Кирьянов | Vasiliy Kiryanov |  |
 | Василий Ларионов | Vasiliy Larionov |  |
+| Василий Макарович Семыкин | Vasiliy Makarovich Semykin | Семыкин Василий Макарович |
 | Василий Неустроев | Vasiliy Neustroev |  |
 | Василий Осипович Клюкин | Vasiliy Osipovich Klyukin | Клюкин Василий Осипович |
 | Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
@@ -632,6 +635,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Козьма Евдокимов Волков |  | Волков Козьма Евдокимов |
 | Козьма Евдокимович Волков | Kozma Evdokimovich Volkov | Волков Козьма Евдокимович |
 | Коля | Kolya |  |
+| Коля Неустроев | Kolya Neustroev |  |
 | Кондратий Ефремов | Kondratiy Efremov |  |
 | Константин Афанасьевич Горшков | Konstantin Afanasyevich | Горшков Константин Афанасьевич |
 | Константин Григорьевич Маслеников | Konstantin Grigoryevich Maslenikov | Маслеников Константин Григорьевич |
@@ -689,6 +693,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мавра Афанасьева | Mavra Afanasyeva |  |
 | Макар Иванович Лупашин | Makar Ivanovich Lupashin | Лупашин Макар Иванович |
 | Макар Кузьмич Неустроев | Makar Kuzmich Neustroev | Неустроев Макар Кузьмич |
+| Макар Михайлович Семыкин | Makar Mikhaylovich Semykin | Семыкин Макар Михайлович |
 | Макар Родионов | Makar Rodionov |  |
 | Макар Фёдоров Меринов | Makar Fyodorov Merinov | Меринов Макар Фёдоров |
 | Макарий Иванов Лупашин | Makarii Ivanov Lupashin | Лупашин Макарий Иванов |
@@ -859,6 +864,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Ефремов | Nikolay Efremov |  |
 | Николай Иванов | Nikolay Ivanov |  |
 | Николай Иванович Неустроев | Nikolay Ivanovich Neustroev | Неустроев Николай Иванович |
+| Николай Иннокентьевич Неустроев | Nikolay Innokentyevich Neustroev | Неустроев Николай Иннокентьевич |
 | Николай Кузьмич Немыкин | Nikolay Kuzmich Nemykin | Немыкин Николай Кузьмич |
 | Николай Ломанов | Nikolay Lomanov |  |
 | Николай Михайлович Неустроев | Nikolay Mikhaylovich Neustroev | Неустроев Николай Михайлович |
@@ -1018,6 +1024,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Игнатьев | Sergey Ignatev |  |
 | Сергей Кнутарев |  |  |
 | Сергей Неустроев | Sergei Neustroev |  |
+| Сергей Неустроев | Sergey Neustroev |  |
 | Сергей Никитин Брицын | Sergey Nikitin Britsyn | Брицын Сергей Никитин |
 | Сергей Павлович Неустроев | Sergey Pavlovich Neustroev | Неустроев Сергей Павлович |
 | Сергей Покровский |  |  |
