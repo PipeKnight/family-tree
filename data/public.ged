@@ -32731,6 +32731,7 @@
 1 SOUR @S5836@
 1 FAMS @F5820@
 1 FAMS @F5821@
+1 FAMC @F5850@
 0 @I6254@ INDI
 1 NAME Татьяна Васильевна /Ревягина/
 2 GIVN Татьяна Васильевна
@@ -32832,6 +32833,14 @@
 1 FAMS @F5822@
 1 SOUR @S5870@
 1 SOUR @S5872@
+1 ASSO @I6484@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5832@
+2 SOUR @S6232@
+1 SOUR @S6239@
+1 SOUR @S6240@
+1 SOUR @S6241@
 0 @I6260@ INDI
 1 NAME Виктор Васильевич /Ревягин/
 2 GIVN Виктор Васильевич
@@ -33573,6 +33582,11 @@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5840@
+2 SOUR @S5905@
+1 ASSO @I6488@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6242@
 2 SOUR @S5905@
 0 @I6307@ INDI
 1 NAME Юрий Степанович /Ревягин/
@@ -36325,6 +36339,97 @@
 2 SOUR @S6222@
 2 SOUR @S6226@
 2 SOUR @S6231@
+0 @I6484@ INDI
+1 NAME Миней Филиппович /Ревягин/
+2 GIVN Миней Филиппович
+2 SURN Ревягин
+2 ROMN Miney Filippovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Miney Filippovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6232@
+1 FAMS @F5850@
+1 ASSO @I6259@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5832@
+2 SOUR @S6232@
+1 ASSO @I6485@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6232@
+2 SOUR @S6233@
+0 @I6485@ INDI
+1 NAME Даниил Филиппович /Ревягин/
+2 GIVN Даниил Филиппович
+2 SURN Ревягин
+2 ROMN Daniil Filippovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Daniil Filippovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6233@
+1 ASSO @I6484@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6233@
+2 SOUR @S6232@
+0 @I6486@ INDI
+1 NAME Афанасий Анастасьевич /Ревягин/
+2 GIVN Афанасий Анастасьевич
+2 SURN Ревягин
+2 ROMN Afanasiy Anastasevich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Anastasevich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6234@
+1 ASSO @I6487@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6234@
+2 SOUR @S6235@
+0 @I6487@ INDI
+1 NAME Егор Анастасьевич /Ревягин/
+2 GIVN Егор Анастасьевич
+2 SURN Ревягин
+2 ROMN Egor Anastasevich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Anastasevich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6235@
+1 ASSO @I6486@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6235@
+2 SOUR @S6234@
+0 @I6488@ INDI
+1 NAME Анатолий Степанович /Ревягин/
+2 GIVN Анатолий Степанович
+2 SURN Ревягин
+2 ROMN Anatoliy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Stepanovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6242@
+1 ASSO @I6306@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6242@
+2 SOUR @S5905@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -40736,4 +40841,67 @@
 1 TITL Неустроевы с датой решения 6 июня 1931 г. «Открытый список»
 1 PUBL Четыре совпадения. Выдача не разделяет людей по семьям. Родство проверять по учётным делам и актам о рождении.
 1 NOTE https://ru.openlist.wiki/Special:OlSearch?olsearch-name=Неустроев&olsearch-conviction_min=06.06.1931&olsearch-conviction_max=06.06.1931&olsearch-run=1&olsearch-advform=1
+0 @F5850@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6484@
+1 CHIL @I6253@
+2 SOUR @S5841@
+3 PAGE Степан Минеевич Ревягин, 1903 г., Шайдурово. Отец не назван.
+2 SOUR @S6232@
+3 PAGE Миней Филиппович Ревягин, старожил Шайдуровой в 1917 г. Члены семьи в указателе не перечислены.
+1 NOTE Совпали фамилия, имя по отчеству Степана и деревня. Другой Миней мог жить в чужом дворе.
+2 CONT Проверить сына Степана около 14 лет в ГААК 233/1/331 и рождение в ГАНО Д-156/1/3406.
+1 SOUR @S5841@
+1 SOUR @S6232@
+1 SOUR @S6236@
+1 SOUR @S6237@
+1 SOUR @S6238@
+0 @S6232@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Ревягин Миней Филиппович
+1 PUBL Шайдурова, Верх-Чингисская волость, Барнаульский уезд. В поле даты поселения «старожил».
+1 NOTE https://altarchives.ru/census1917/673549995
+0 @S6233@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Ревягин Даниил Филиппович
+1 PUBL Шайдурова, Верх-Чингисская волость, Барнаульский уезд. В поле даты поселения «старожил».
+1 NOTE https://altarchives.ru/census1917/673548675
+0 @S6234@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Ревягин Афанасий Анастасьевич
+1 PUBL Шайдурова, Верх-Чингисская волость, Барнаульский уезд. В поле даты поселения «старожил».
+1 NOTE https://altarchives.ru/census1917/673550235
+0 @S6235@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Ревягин Егор Анастасьевич
+1 PUBL Шайдурова, Верх-Чингисская волость, Барнаульский уезд. В поле даты поселения «1870».
+1 NOTE https://altarchives.ru/census1917/673547295
+0 @S6236@ SOUR
+1 TITL ГААК, ф. 233, оп. 1, д. 331. Шайдурово. Анкеты 1917 г.
+1 PUBL Описание дела. Состав двора Минея Филипповича Ревягина предстоит проверить.
+1 NOTE https://altarchives.ru/case/533696319
+0 @S6237@ SOUR
+1 TITL ГАНО, ф. Д-156, оп. 1, д. 3406. Петропавловская церковь села Чингис
+1 PUBL Заголовок включает рождения и браки 1903 г. Запись Степана в этой книге пока не найдена.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417891468
+0 @S6238@ SOUR
+1 TITL ГАНО, ф. Д-156, оп. 1, д. 3410. Петропавловская церковь села Чингис
+1 PUBL Карточка дела. 1903 и 1907 гг., 167 л. Состав разделов 1903 г. не уточнён.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417891485
+0 @S6239@ SOUR
+1 TITL ГАНО, ф. Р-1020, оп. 1, д. 946, л. 58, пятая строка. Василий Минеевич Ревягин
+1 PUBL Орден Трудового Красного Знамени. Указ от 11 января 1957 г. по указателю. Комбайнер Караканской МТС.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/420626/
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-946-l-58/?tbd=420626
+0 @S6240@ SOUR
+1 TITL ГАНО, ф. Р-1020, оп. 1, д. 953, л. 97, п. 26. Василий Минеевич Ревягин
+1 PUBL Комбайнер Караканской МТС. По указателю тот же орден и указ от 11 января 1957 г., что в д. 946, л. 58.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/855016/
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-953-l-97/?tbd=855016
+0 @S6241@ SOUR
+1 TITL ГАНО, ф. Р-1020, оп. 1, д. 993, л. 245, п. 46. Василий Минеевич Ревягин
+1 PUBL Комбайнер Караканской МТС. Представлен к медали «За освоение целинных земель». В графе 4 стоит 1953 г.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/724800/
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-245/?tbd=724800
+0 @S6242@ SOUR
+1 TITL ГАНО, ф. Р-1020, оп. 1, д. 993, л. 206, п. 204. Анатолий Степанович Ревягин
+1 PUBL Агроном зерносовхоза «Шарчинский». Представлен к медали «За освоение целинных земель». В графе 4 стоит 1955 г.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/605566/
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-206/?tbd=605566
 0 TRLR

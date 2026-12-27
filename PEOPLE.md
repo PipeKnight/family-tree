@@ -234,6 +234,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Артемий Иванов Меринов | Artemiy Ivanov Merinov | Меринов Артемий Иванов |
 | Афанасий | Afanasiy |  |
 | Афанасий Алексеев | Afanasiy Alekseyev |  |
+| Афанасий Анастасьевич Ревягин | Afanasiy Anastasevich Revyagin | Ревягин Афанасий Анастасьевич |
 | Афанасий Иванов | Afanasiy Ivanov |  |
 | Афанасий Никитин | Afanasiy Nikitin |  |
 | Афанасий Степанов Горшков | Afanasiy Stepanov Gorshkov | Горшков Афанасий Степанов |
@@ -414,6 +415,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Федотов | Grigorii Fedotov |  |
 | Давыд Ефимов Маслеников | Davyd Efimov Maslenikov | Маслеников Давыд Ефимов |
 | Давыд Никитин | Davyd Nikitin |  |
+| Даниил Филиппович Ревягин | Daniil Filippovich Revyagin | Ревягин Даниил Филиппович |
 | Дарья | Darya |  |
 | Дарья Алексеевна Волкова | Darya Alekseyevna Volkova | Волкова Дарья Алексеевна |
 | Дарья Андреева | Darya Andreyeva |  |
@@ -508,6 +510,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евфросиния Феодоровна | Evfrosiniya Feodorovna |  |
 | Евфросиния Яковлева | Evfrosiniya Yakovleva |  |
 | Егор | Egor |  |
+| Егор Анастасьевич Ревягин | Egor Anastasevich Revyagin | Ревягин Егор Анастасьевич |
 | Егор Андреевич Неустроев | Egor Andreevich Neustroev | Неустроев Егор Андреевич |
 | Егор Афанасьев | Yegor Afanasyev |  |
 | Егор Давыдов | Yegor Davydov |  |
@@ -895,6 +898,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Меланья Егоровна Неустроева | Melanya Egorovna Neustroeva | Неустроева Меланья Егоровна |
 | Мефодий Неустроев | Mefodiy Neustroev |  |
 | Мефодий Степанович Неустроев | Mefodiy Stepanovich Neustroev | Неустроев Мефодий Степанович |
+| Миней Филиппович Ревягин | Miney Filippovich Revyagin | Ревягин Миней Филиппович |
 | Минодора Фёдорова Меринова | Minodora Fyodorova Merinova | Меринова Минодора Фёдорова |
 | Минодора Фёдорова Сапожникова | Minodora Fyodorova Sapozhnikova | Сапожникова Минодора Фёдорова |
 | Мира Васильевна Ревягина | Mira Vasilevna Revyagina | Ревягина Мира Васильевна |
