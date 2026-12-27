@@ -216,6 +216,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Николаева Масленикова | Anna Nikolaeva Maslenikova | Масленикова Анна Николаева |
 | Анна Николаевна Масленикова | Anna Nikolaevna Maslenikova | Масленикова Анна Николаевна |
 | Анна Осиповна Масленикова | Anna Osipovna Maslenikova | Масленикова Анна Осиповна |
+| Анна Павловна | Anna Pavlovna |  |
 | Анна Павловна Масленникова | Anna Pavlovna Maslennikova | Масленникова Анна Павловна |
 | Анна Петрова | Anna Petrova |  |
 | Анна Покровская |  |  |
@@ -237,6 +238,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Антонина Андреевна Неустроева | Antonina Andreevna Neustroeva | Неустроева Антонина Андреевна |
 | Антонина Ефимовна Ломанова | Antonina Efimovna | Ломанова Антонина Ефимовна |
 | Антонина Ивановна Суркова | Antonina Ivanovna | Суркова Антонина Ивановна |
+| Анфея Ефимовна Мингалева | Anfeya Efimovna Mingaleva | Мингалева Анфея Ефимовна |
 | Анфея Ефимовна Неустроева | Anfeya Efimovna Neustroeva | Неустроева Анфея Ефимовна |
 | Аполлон Тимофеев | Apollon Timofeev |  |
 | Арина | Arina |  |

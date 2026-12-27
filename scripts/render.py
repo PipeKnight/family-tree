@@ -301,6 +301,7 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 # One newspaper notice confirms a death without a date and a second surname
 # for the daughter. It does not say why the surname changed.
 REVIEWED_ALIASES = {
+    "@I6483@": ("Анфея Ефимовна /Мингалева/", "@S6474@"),
     "@I6601@": ("Анисия Михайловна /Левина/", "@S6434@"),
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
