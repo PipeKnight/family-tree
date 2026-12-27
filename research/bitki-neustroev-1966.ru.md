@@ -58,3 +58,7 @@
 ## Границы проверки
 
 [Журнал НГОНБ](bitki-suzun-press.tsv) различает распознанный текст и фрагменты просмотренных сканов. В 1966 г. каталог неверно адресует № 49, 61, 100 и 119. Исправление года или номера помогло для [49](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/049/), [61](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/061/) и [119](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/119/2/). На полосах [13 ноября](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/134/) и [20 ноября](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/137/) разные номера 134 и 137 при одинаковом заголовке просмотрщика. [№ 150–151](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/150-151/) сдвоенный. Не удалось прочитать [№ 25](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/025/), [52](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/052/), [100](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/100/) за 1966 г. и [№ 4](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1967/004/) за 1967 г. Эти четыре адреса исключены из числа прочитанных.
+
+### Сверка отделений по публикациям 1970 года
+
+[Нумерация с примерами](bitki-suzun-1970.ru.md#как-различать-отделения-совхоза). В июне 1970 г. Караканка была вторым отделением, Шигаево пятым, Горбуниха четвёртым. Письмо механизаторов из Артамонова в октябре согласуется с ведомостью третьего отделения за 1969 г. Номера нельзя переносить на 1966 г. без проверки.
