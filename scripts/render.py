@@ -171,6 +171,13 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Artamonovo and Bitki, Levin and Vryasov households. Year only.
+    "@I6605@": {"DATE": "1929"},
+    "@I6606@": {"DATE": "1937"},
+    "@I6609@": {"DATE": "1928"},
+    "@I6610@": {"DATE": "1930"},
+    "@I6620@": {"DATE": "1927"},
+    "@I6621@": {"DATE": "1931"},
     # Malyshevo registers, spreads ending at leaves 179 and 109. Year only.
     "@I6590@": {"DATE": "1930"},
     "@I6595@": {"DATE": "1925"},
@@ -293,9 +300,11 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 # One newspaper notice confirms a death without a date and a second surname
 # for the daughter. It does not say why the surname changed.
 REVIEWED_ALIASES = {
+    "@I6601@": ("Анисия Михайловна /Левина/", "@S6434@"),
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
+    "@I6601@": "@S6431@",
     "@I6113@": "@S6329@",
     "@I6489@": "@S6352@",
     "@I6563@": "@S6406@",

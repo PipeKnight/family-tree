@@ -36878,6 +36878,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6258@
 1 SOUR @S6332@
+1 SOUR @S6445@
 0 @I6503@ INDI
 1 NAME Надежда Викторовна /Немыкина/
 2 GIVN Надежда Викторовна
@@ -37848,6 +37849,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6402@
+1 SOUR @S6444@
 0 @I6563@ INDI
 1 NAME Надежда Леонидовна
 2 GIVN Надежда Леонидовна
@@ -38527,6 +38529,685 @@
 3 PAGE Двор № 94, строка 5, дочь. Отчество по форме имени отца в книге.
 1 SOUR @S6429@
 1 NOTE Отношение детей указано к главе двора. Материнство его жены отдельно не установлено.
+0 @I6598@ INDI
+1 NAME Дмитрий Егорович /Левин/
+2 GIVN Дмитрий Егорович
+2 SURN Левин
+2 ROMN Dmitriy Egorovich /Levin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Egorovich
+3 SURN Levin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 SOUR @S6449@
+1 FAMS @F5868@
+1 FAMS @F5869@
+1 BIRT
+2 DATE 8 NOV 1878
+2 SOUR @S6432@
+0 @I6599@ INDI
+1 NAME Василиса Ермиловна /Левина/
+2 GIVN Василиса Ермиловна
+2 SURN Левина
+2 ROMN Vasilisa Ermilovna /Levina/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasilisa Ermilovna
+3 SURN Levina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 FAMS @F5868@
+1 BIRT
+2 DATE 1879
+2 SOUR @S6432@
+0 @I6600@ INDI
+1 NAME Андрей Дмитриевич /Левин/
+2 GIVN Андрей Дмитриевич
+2 SURN Левин
+2 ROMN Andrey Dmitrievich /Levin/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Dmitrievich
+3 SURN Levin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 SOUR @S6434@
+1 FAMC @F5869@
+1 FAMS @F5870@
+1 FAMS @F5871@
+0 @I6601@ INDI
+1 NAME Анисья Михайловна /Левина/
+2 GIVN Анисья Михайловна
+2 SURN Левина
+2 ROMN Anisya Mikhaylovna /Levina/
+3 TYPE Cyrillic transliteration
+3 GIVN Anisya Mikhaylovna
+3 SURN Levina
+1 NAME Анисия Михайловна /Левина/
+2 TYPE aka
+2 GIVN Анисия Михайловна
+2 SURN Левина
+2 ROMN Anisiya Mikhaylovna /Levina/
+3 TYPE Cyrillic transliteration
+3 GIVN Anisiya Mikhaylovna
+3 SURN Levina
+2 SOUR @S6434@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6430@
+1 SOUR @S6431@
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 SOUR @S6434@
+1 SOUR @S6449@
+1 SOUR @S6450@
+1 FAMS @F5870@
+1 DEAT Y
+2 SOUR @S6431@
+0 @I6602@ INDI
+1 NAME Егор Дмитриевич /Левин/
+2 GIVN Егор Дмитриевич
+2 SURN Левин
+2 ROMN Egor Dmitrievich /Levin/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Dmitrievich
+3 SURN Levin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 FAMC @F5869@
+1 FAMS @F5872@
+1 FAMS @F5873@
+1 BIRT
+2 DATE 1 JAN 1907
+2 SOUR @S6432@
+0 @I6603@ INDI
+1 NAME Максим Дмитриевич /Левин/
+2 GIVN Максим Дмитриевич
+2 SURN Левин
+2 ROMN Maksim Dmitrievich /Levin/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Dmitrievich
+3 SURN Levin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 FAMC @F5869@
+1 BIRT
+2 DATE 15 FEB 1914
+2 SOUR @S6432@
+0 @I6604@ INDI
+1 NAME Иван Андреевич /Левин/
+2 GIVN Иван Андреевич
+2 SURN Левин
+2 ROMN Ivan Andreevich /Levin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Andreevich
+3 SURN Levin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 FAMC @F5871@
+0 @I6605@ INDI
+1 NAME Анна Андреевна /Неустроева/
+2 GIVN Анна Андреевна
+2 SURN Неустроева
+2 ROMN Anna Andreevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Andreevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6430@
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 FAMC @F5871@
+1 BIRT
+2 DATE 1929
+0 @I6606@ INDI
+1 NAME Сергей Андреевич /Левин/
+2 GIVN Сергей Андреевич
+2 SURN Левин
+2 ROMN Sergey Andreevich /Levin/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Andreevich
+3 SURN Levin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6433@
+1 FAMC @F5871@
+1 BIRT
+2 DATE 1937
+0 @I6607@ INDI
+1 NAME Василий Андреевич /Левин/
+2 GIVN Василий Андреевич
+2 SURN Левин
+2 ROMN Vasiliy Andreevich /Levin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Andreevich
+3 SURN Levin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6433@
+1 SOUR @S6434@
+1 SOUR @S6432@
+1 SOUR @S6430@
+1 SOUR @S6435@
+1 SOUR @S6449@
+1 FAMC @F5870@
+1 FAMC @F5874@
+1 BIRT
+2 DATE 1 APR 1924
+2 PLAC Козьмодемьяновская слобода, Тамбовский уезд, Тамбовская губерния
+2 SOUR @S6433@
+2 SOUR @S6434@
+1 DEAT
+2 DATE 12 OCT 1943
+2 SOUR @S6433@
+1 BURI
+2 PLAC Григоровка
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призыв, Сузунский РВК
+2 DATE JUL 1942
+2 SOUR @S6432@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Младший сержант, 69-я механизированная бригада
+2 DATE 1943
+2 SOUR @S6433@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Герой Советского Союза, посмертно
+2 DATE 17 NOV 1943
+2 SOUR @S6433@
+1 NOTE По пересказу акта № 376. «Герои страны» дают другую версию — 5 апреля 1924 г., Артамоново.
+2 SOUR @S6435@
+0 @I6608@ INDI
+1 NAME Татьяна Константиновна /Левина/
+2 GIVN Татьяна Константиновна
+2 SURN Левина
+2 ROMN Tatyana Konstantinovna /Levina/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Konstantinovna
+3 SURN Levina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 FAMS @F5872@
+1 BIRT
+2 DATE 6 JAN 1909
+2 SOUR @S6432@
+0 @I6609@ INDI
+1 NAME Михаил Егорович /Левин/
+2 GIVN Михаил Егорович
+2 SURN Левин
+2 ROMN Mikhail Egorovich /Levin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Egorovich
+3 SURN Levin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 FAMC @F5873@
+1 BIRT
+2 DATE 1928
+0 @I6610@ INDI
+1 NAME Екатерина Егоровна /Левина/
+2 GIVN Екатерина Егоровна
+2 SURN Левина
+2 ROMN Ekaterina Egorovna /Levina/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Egorovna
+3 SURN Levina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 FAMC @F5873@
+1 BIRT
+2 DATE 1930
+0 @I6611@ INDI
+1 NAME Екатерина Андреевна
+2 GIVN Екатерина Андреевна
+2 ROMN Ekaterina Andreevna
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Andreevna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6433@
+1 FAMC @F5874@
+0 @I6612@ INDI
+1 NAME Григорий Андреевич
+2 GIVN Григорий Андреевич
+2 ROMN Grigoriy Andreevich
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Andreevich
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6433@
+1 FAMC @F5874@
+0 @I6613@ INDI
+1 NAME Иван Григорьевич /Неустроев/
+2 GIVN Иван Григорьевич
+2 SURN Неустроев
+2 ROMN Ivan Grigorevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Grigorevich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6436@
+1 FAMS @F5875@
+1 ASSO @I6426@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6436@
+2 SOUR @S6166@
+0 @I6614@ INDI
+1 NAME Тамара Ивановна /Врясова/
+2 GIVN Тамара Ивановна
+2 SURN Врясова
+2 ROMN Tamara Ivanovna /Vryasova/
+3 TYPE Cyrillic transliteration
+3 GIVN Tamara Ivanovna
+3 SURN Vryasova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6436@
+1 SOUR @S6364@
+1 SOUR @S6451@
+1 FAMC @F5875@
+1 FAMS @F5876@
+1 FAMS @F5877@
+0 @I6615@ INDI
+1 NAME Анатолий Михайлович /Врясов/
+2 GIVN Анатолий Михайлович
+2 SURN Врясов
+2 ROMN Anatoliy Mikhaylovich /Vryasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Mikhaylovich
+3 SURN Vryasov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6436@
+1 FAMS @F5876@
+0 @I6616@ INDI
+1 NAME Николай
+2 GIVN Николай
+2 ROMN Nikolay
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6436@
+1 FAMC @F5877@
+0 @I6617@ INDI
+1 NAME Фёдор Яковлевич /Врясов/
+2 GIVN Фёдор Яковлевич
+2 SURN Врясов
+2 ROMN Fedor Yakovlevich /Vryasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Yakovlevich
+3 SURN Vryasov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6437@
+1 SOUR @S6439@
+1 FAMS @F5878@
+1 FAMS @F5879@
+0 @I6618@ INDI
+1 NAME Ульяна /Врясова/
+2 GIVN Ульяна
+2 SURN Врясова
+2 ROMN Ulyana /Vryasova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana
+3 SURN Vryasova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6437@
+1 FAMS @F5878@
+1 BIRT
+2 DATE 1889
+2 SOUR @S6437@
+0 @I6619@ INDI
+1 NAME Анна Фёдоровна /Врясова/
+2 GIVN Анна Фёдоровна
+2 SURN Врясова
+2 ROMN Anna Fedorovna /Vryasova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Fedorovna
+3 SURN Vryasova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6437@
+1 FAMC @F5879@
+1 BIRT
+2 DATE 1920
+2 SOUR @S6437@
+0 @I6620@ INDI
+1 NAME Алексей Фёдорович /Врясов/
+2 GIVN Алексей Фёдорович
+2 SURN Врясов
+2 ROMN Aleksey Fedorovich /Vryasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Fedorovich
+3 SURN Vryasov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6437@
+1 SOUR @S6442@
+1 FAMC @F5879@
+1 BIRT
+2 DATE 1927
+0 @I6621@ INDI
+1 NAME Иван Фёдорович /Врясов/
+2 GIVN Иван Фёдорович
+2 SURN Врясов
+2 ROMN Ivan Fedorovich /Vryasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fedorovich
+3 SURN Vryasov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6437@
+1 FAMC @F5879@
+1 BIRT
+2 DATE 1931
+0 @I6622@ INDI
+1 NAME Василий Фёдорович /Врясов/
+2 GIVN Василий Фёдорович
+2 SURN Врясов
+2 ROMN Vasiliy Fedorovich /Vryasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Fedorovich
+3 SURN Vryasov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6439@
+1 SOUR @S6440@
+1 SOUR @S6441@
+1 SOUR @S6438@
+1 FAMC @F5879@
+1 BIRT
+2 DATE 1917
+2 SOUR @S6439@
+2 SOUR @S6440@
+1 DEAT
+2 DATE 3 MAR 1945
+2 SOUR @S6439@
+1 BURI
+2 PLAC Корнево
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призыв, Черепановский РВК
+2 DATE 27 SEP 1938
+2 SOUR @S6439@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Старший лейтенант, командир роты автоматчиков 1122 сп, 334 сд
+2 DATE 1945
+2 SOUR @S6439@
+1 NOTE В книге двора № 390 указан 1918 год. Местный указатель даёт иной призыв. В донесении названы отец и район.
+2 SOUR @S6438@
+0 @I6623@ INDI
+1 NAME Леонид Иванович /Неустроев/
+2 GIVN Леонид Иванович
+2 SURN Неустроев
+2 ROMN Leonid Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6443@
+1 FAMS @F5880@
+1 ASSO @I6189@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6443@
+2 SOUR @S5638@
+1 ASSO @I6462@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6443@
+2 SOUR @S6202@
+0 @I6624@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5880@
+0 @I6625@ INDI
+1 NAME Людмила Петровна /Неустроева/
+2 GIVN Людмила Петровна
+2 SURN Неустроева
+2 ROMN Lyudmila Petrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Lyudmila Petrovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6446@
+0 @I6626@ INDI
+1 NAME Галина Александровна /Неустроева/
+2 GIVN Галина Александровна
+2 SURN Неустроева
+2 ROMN Galina Aleksandrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina Aleksandrovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6447@
+1 ASSO @I6381@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6447@
+2 SOUR @S6058@
+0 @I6627@ INDI
+1 NAME Иван Николаевич /Неустроев/
+2 GIVN Иван Николаевич
+2 SURN Неустроев
+2 ROMN Ivan Nikolaevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Nikolaevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6448@
+0 @F5868@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6598@
+1 WIFE @I6599@
+1 MARR Y
+2 SOUR @S6432@
+2 SOUR @S6433@
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 NOTE Жена главы двора, строка 2.
+0 @F5869@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6598@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6600@
+2 SOUR @S6432@
+2 SOUR @S6433@
+1 CHIL @I6602@
+2 SOUR @S6432@
+2 SOUR @S6433@
+1 CHIL @I6603@
+2 SOUR @S6432@
+2 SOUR @S6433@
+1 SOUR @S6432@
+1 SOUR @S6433@
+1 NOTE Сыновья главы двора, строки 3, 8 и 12. Для каждого отдельно требуется проверить мать.
+0 @F5870@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6600@
+1 WIFE @I6601@
+1 MARR Y
+2 SOUR @S6433@
+2 SOUR @S6434@
+2 SOUR @S6430@
+2 SOUR @S6449@
+1 CHIL @I6607@
+2 SOUR @S6433@
+2 SOUR @S6434@
+2 SOUR @S6430@
+2 SOUR @S6449@
+1 SOUR @S6433@
+1 SOUR @S6434@
+1 SOUR @S6430@
+1 SOUR @S6449@
+1 NOTE Супруги по росписи семьи. Оба родителя Василия названы в пересказе акта. Мать также подписала письмо.
+0 @F5871@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6600@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6604@
+2 SOUR @S6433@
+1 CHIL @I6605@
+2 SOUR @S6433@
+1 CHIL @I6606@
+2 SOUR @S6433@
+1 SOUR @S6433@
+1 NOTE Дети Андрея по росписи семьи. Анна также подписалась сестрой Василия. Мать каждого следует проверить по актам.
+0 @F5872@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6602@
+1 WIFE @I6608@
+1 MARR Y
+2 SOUR @S6433@
+1 SOUR @S6433@
+1 NOTE Татьяна Константиновна указана женой Егора в росписи.
+0 @F5873@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6602@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6609@
+2 SOUR @S6433@
+1 CHIL @I6610@
+2 SOUR @S6433@
+1 SOUR @S6433@
+1 NOTE По росписи семьи Егора. В подворной книге оба записаны внуками Дмитрия.
+0 @F5874@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6607@
+2 SOUR @S6433@
+1 CHIL @I6611@
+2 SOUR @S6433@
+1 CHIL @I6612@
+2 SOUR @S6433@
+1 SOUR @S6433@
+1 NOTE Екатерина и Григорий из Суравы названы сестрой и братом Василия. Какие родители у них общие, не уточнено.
+0 @F5875@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6613@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6614@
+2 SOUR @S6436@
+1 SOUR @S6436@
+1 NOTE Иван Григорьевич прямо назван отцом Тамары, старшей из четырёх детей.
+0 @F5876@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6615@
+1 WIFE @I6614@
+1 SOUR @S6436@
+1 NOTE Семья Врясовых в Артамонове. Анатолий Михайлович назван главой семьи. Запись о регистрации брака не найдена.
+0 @F5877@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6614@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6616@
+2 SOUR @S6436@
+1 SOUR @S6436@
+1 NOTE Николай называет Тамару мамой. Отчество и фамилия сына не приведены.
+0 @F5878@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6617@
+1 WIFE @I6618@
+1 MARR Y
+2 SOUR @S6437@
+1 SOUR @S6437@
+1 NOTE Двор № 390, строки 1 и 2. Ульяна названа женой.
+0 @F5879@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6617@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6619@
+2 SOUR @S6437@
+1 CHIL @I6620@
+2 SOUR @S6437@
+1 CHIL @I6621@
+2 SOUR @S6437@
+1 CHIL @I6622@
+2 SOUR @S6437@
+2 SOUR @S6439@
+1 SOUR @S6437@
+1 NOTE Отношение к главе двора № 390, строки 3–6. Имя отца Василия также есть в донесении.
+0 @F5880@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6623@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6624@
+2 SOUR @S6443@
+1 SOUR @S6443@
+1 NOTE Дочь подписалась под поздравлением отцу. По подписи нельзя установить, кто из детей юбиляра родитель внука.
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -43942,4 +44623,92 @@
 1 TITL Сузунский мемориал. Илларион Иванович Пирожков, 4723
 1 PUBL Скан книги Малышева, 1943–1945, разворот с л. 109, двор № 94. Шифр в подписи 52/3/29 спорен. Военные сведения из указателя.
 1 NOTE https://suzun-spr.ru/residents/pirozhkov_IL_IV-4723/
+0 @S6430@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 49, с. 2. «Спасибо вам, внучата!»
+1 PUBL Распознанный текст НГОНБ. 23 апреля. Артамоново. Письмо матери и сестры Василия Андреевича Левина. Родство указано у каждой подписи.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/049/2/
+0 @S6431@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 50, с. 4. «Памяти матери Героя»
+1 PUBL Распознанный текст НГОНБ. 26 апреля. Сообщение о смерти Анисьи Михайловны Левиной без даты смерти.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/050/4/
+0 @S6432@ SOUR
+1 TITL Сузунский мемориал, № 776. Василий Андреевич Левин
+1 PUBL Скан подворной книги Артамонова за 1928–1929 гг. с дополнениями, ф. 100/37, оп. 3, д. 1, л. 154 об. Также военный указатель.
+1 NOTE https://suzun-spr.ru/residents/levin_vacili-776/
+0 @S6433@ SOUR
+1 TITL Энциклопедия Сузунского района. Василий Андреевич Левин
+1 PUBL Роспись семьи по книгам Артамонова, снимок двора № 151. Пересказ акта № 376 от 02.04.1924, ГАТО (Тамбов), ф. 5337, оп. 7, д. 625, л. 126 об.–127.
+1 NOTE https://suzun-spr.ru/articles/imennoy/levin-vasiliy-andreevich.php
+0 @S6434@ SOUR
+1 TITL «Притамбовье», 1 марта 2025 г. Василий Левин
+1 PUBL Пересказ сведений о рождении. Оба родителя названы по имени и отчеству, возраст обоих указан как 20 лет.
+1 NOTE https://pritambovie.ru/articles/society/2025-03-01/vasiliy-levin-tambovskiy-geroy-iz-sibirskoy-glubinki-268506
+0 @S6435@ SOUR
+1 TITL «Герои страны». Василий Андреевич Левин
+1 PUBL Биографическая статья. Другая версия даты и места рождения.
+1 NOTE https://bbs.warheroes.ru/hero/hero.asp?Hero_id=4389
+0 @S6436@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 52, с. 3. В. Майстер, «С открытой душой»
+1 PUBL Скан НГОНБ. 1 мая. Артамоново. Отец Тамары Ивановны Врясовой, глава семьи Анатолий Михайлович и сын Николай.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/052/3/
+0 @S6437@ SOUR
+1 TITL Сузунский мемориал, № 2512. Алексей Фёдорович Врясов
+1 PUBL Скан книги за 1943–1945 гг., двор № 390 Врясовых, разворот с л. 196. Шифр из подписи требует сверки. Отдельно местный указатель.
+1 NOTE https://suzun-spr.ru/residents/vryasov_alexey-2512/
+0 @S6438@ SOUR
+1 TITL Сузунский мемориал, № 1877. Василий Фёдорович Врясов
+1 PUBL Та же фотография двора № 390 и отдельная запись районного указателя.
+1 NOTE https://suzun-spr.ru/residents/vryasov_vasiliy-1877/
+0 @S6439@ SOUR
+1 TITL ОБД «Мемориал», 55604202. Врясов Василий Фёдорович. Потери
+1 PUBL Скан. ЦАМО, ф. 33, оп. 11458, д. 824, кадр 11, № 2. Назван отец Фёдор Яковлевич.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55604202
+0 @S6440@ SOUR
+1 TITL ОБД «Мемориал», 74094444. Приказ об исключении из списков
+1 PUBL Скан. ЦАМО, ф. 33, оп. 11458, д. 650, кадр 20, № 118. Старший лейтенант Врясов.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=74094444
+0 @S6441@ SOUR
+1 TITL ОБД «Мемориал», 260422308. Захоронение в Корневе
+1 PUBL Скан. Список захороненных, стр. 220. Василий Фёдорович Врясов. Указано перенесение из Швенгеля.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=260422308
+0 @S6442@ SOUR
+1 TITL Юбилейная картотека. Алексей Фёдорович Врясов
+1 PUBL Указатель, 1927 г., Артамоново.
+1 NOTE https://poisk.re/awards/anniversaries/1511122553
+0 @S6443@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 5, с. 4. Поздравление Леониду Ивановичу Неустроеву
+1 PUBL Скан НГОНБ. 12 января. К шестидесятилетию. Подписались дочь, зять и внук. Их имён нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/005/4/
+0 @S6444@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 1, с. 1. Водители района
+1 PUBL Скан НГОНБ. 1 января. А. П. Неустроев, Шарчинский совхоз, перевозки урожая 1987 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/001/
+0 @S6445@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 1, с. 2. Пожарная команда
+1 PUBL Скан НГОНБ. 1 января. Водитель Михаил Александрович Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/001/2/
+0 @S6446@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 12, с. 4. В. Майстер, Шарчино
+1 PUBL Скан НГОНБ. 28 января. Людмила Петровна Неустроева, медсестра участковой больницы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/012/4/
+0 @S6447@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 62, с. 2. Старшая акушерка
+1 PUBL Распознанный текст НГОНБ. Галина Александровна Неустроева. Требуется сверка с упоминанием Сузунской ЦРБ в 2003 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/062/2/
+0 @S6448@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 52, с. 1. Бригада А. Я. Панасюка
+1 PUBL Распознанный текст НГОНБ. 1 мая. Механизатор Иван Николаевич Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/052/
+0 @S6449@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 24, с. 2. «Его подвиг не забудет Родина»
+1 PUBL Текст НГОНБ. Названы мать и дед. Газета цитирует письмо к Анисье Михайловне от 30 октября 1947 г. о её сыне Василии Андреевиче.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/024/2/
+0 @S6450@ SOUR
+1 TITL «Новая жизнь», Сузун, 1973, № 60–61, с. 2
+1 PUBL Текст НГОНБ. Мать героя Анисья Михайловна Левина из Артамонова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1973/060-061/2/
+0 @S6451@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 44, с. 1. Тамара Ивановна Врясова и Любовь Афанасьевна Голендухина
+1 PUBL Распознанный текст НГОНБ. 12 апреля. Подпись к фотографии доярок.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/044/
 0 TRLR
