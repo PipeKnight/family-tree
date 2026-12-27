@@ -32771,6 +32771,11 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5832@
 1 FAMC @F5822@
+1 ASSO @I6389@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6066@
+2 SOUR @S5832@
 0 @I6262@ INDI
 1 NAME Мира Васильевна /Ревягина/
 2 GIVN Мира Васильевна
@@ -33332,17 +33337,26 @@
 1 SOUR @S5895@
 1 SOUR @S5948@
 0 @I6299@ INDI
-1 NAME Леонид /Арсенов/
-2 GIVN Леонид
+1 NAME Леонид Александрович /Арсенов/
+2 GIVN Леонид Александрович
 2 SURN Арсенов
-2 ROMN Leonid /Arsenov/
+2 ROMN Leonid Aleksandrovich /Arsenov/
 3 TYPE Cyrillic transliteration
-3 GIVN Leonid
+3 GIVN Leonid Aleksandrovich
 3 SURN Arsenov
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5887@
+1 SOUR @S6070@
+1 SOUR @S6071@
+1 SOUR @S6072@
+1 ASSO @I6397@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6068@
+2 SOUR @S6071@
+2 SOUR @S6072@
 0 @I6300@ INDI
 1 NAME Юрий Степанович /Ревягин/
 2 GIVN Юрий Степанович
@@ -34629,6 +34643,173 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6063@
+0 @I6385@ INDI
+1 NAME Лёня /Арсенов/
+2 GIVN Лёня
+2 SURN Арсенов
+2 ROMN Lyonya /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Lyonya
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6064@
+1 FAMC @F5836@
+0 @I6386@ INDI
+1 NAME Александра Яковлевна
+2 GIVN Александра Яковлевна
+2 ROMN Aleksandra Yakovlevna
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Yakovlevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6064@
+1 FAMS @F5836@
+0 @I6387@ INDI
+1 NAME Коля /Арсенов/
+2 GIVN Коля
+2 SURN Арсенов
+2 ROMN Kolya /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Kolya
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6065@
+0 @I6388@ INDI
+1 NAME Надя /Неустроева/
+2 GIVN Надя
+2 SURN Неустроева
+2 ROMN Nadya /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nadya
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6065@
+0 @I6389@ INDI
+1 NAME Анатолий /Ревягин/
+2 GIVN Анатолий
+2 SURN Ревягин
+2 ROMN Anatoliy /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6066@
+1 ASSO @I6261@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6066@
+2 SOUR @S5832@
+0 @I6390@ INDI
+1 NAME А /Ревягин/
+2 GIVN А
+2 SURN Ревягин
+2 ROMN A /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN A
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6067@
+0 @I6391@ INDI
+1 NAME Н /Немыкин/
+2 GIVN Н
+2 SURN Немыкин
+2 ROMN N /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN N
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6068@
+0 @I6392@ INDI
+1 NAME Александр Трофимович /Арсенов/
+2 GIVN Александр Трофимович
+2 SURN Арсенов
+2 ROMN Aleksandr Trofimovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Trofimovich
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6069@
+0 @I6393@ INDI
+1 NAME Г К /Неустроева/
+2 GIVN Г К
+2 SURN Неустроева
+2 ROMN G K /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN G K
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6070@
+0 @I6394@ INDI
+1 NAME Н Г /Арсенов/
+2 GIVN Н Г
+2 SURN Арсенов
+2 ROMN N G /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN N G
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6070@
+0 @I6395@ INDI
+1 NAME Валя /Арсенова/
+2 GIVN Валя
+2 SURN Арсенова
+2 ROMN Valya /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Valya
+3 SURN Arsenova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6073@
+0 @I6396@ INDI
+1 NAME Леонид /Арсенов/
+2 GIVN Леонид
+2 SURN Арсенов
+2 ROMN Leonid /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6074@
+0 @I6397@ INDI
+1 NAME Леонид /Арсенов/
+2 GIVN Леонид
+2 SURN Арсенов
+2 ROMN Leonid /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6068@
+1 ASSO @I6299@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6068@
+2 SOUR @S6071@
+2 SOUR @S6072@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -35630,6 +35811,7 @@
 0 @S5470@ SOUR
 1 TITL «Новая жизнь», Сузун, 1963, № 104, с. 2. В. Шелохвостов. «Гвардеец семилетки»
 1 PUBL 7 ноября. Скан. Супруги Неустроевы и девять детей. Из Артамонова переехали в Битки. Фамилии и отчества детей не приведены.
+2 CONT Катя, Галя и Миша учатся. Двое в старших классах. В Артамонове школа начальная.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1963/104/2/
 1 NOTE Автор называет Александра отцом в рассказе о письме Люды. О происхождении детей и прежних браках сведений нет.
 1 NOTE У Люды есть профессия штукатура, осваивает профессию радиста. Проверить имя и отчество по ф. 40, оп. 3, д. 157 и книгам дворов.
@@ -38265,4 +38447,60 @@
 1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1154512289/
 1 NOTE https://obd-memorial.ru/html/info.htm?id=1154512289
 1 NOTE Л. 29, строка 974. Ломанов Павел Ефим., 1903 г. Прибытие 12 июня 1943 г. Географическая графа требует уточнения.
+0 @F5836@ FAM
+1 WIFE @I6386@
+1 CHIL @I6385@
+2 SOUR @S6064@
+3 PAGE Лёня прямо назван сыном Александры Яковлевны. Фамилия матери не указана.
+1 _STATUS CONFIRMED
+1 SOUR @S6064@
+1 NOTE Сторона родства упомянутой бабушки неизвестна. Отец Лёни не назван.
+0 @S6064@ SOUR
+1 TITL «Колхозная правда», Сузун, 1960, № 157, с. 1. Скан НГОНБ
+1 PUBL 21 декабря. М. С. Опивалова, «Родительский долг». Лёне Арсенову 12 лет, третий класс Артамоновской школы.
+2 CONT Его мать Александра Яковлевна. Упомянута бабушка без имени и указания стороны родства.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1960/157/
+0 @S6065@ SOUR
+1 TITL «Колхозная правда», Сузун, 1959, № 105, с. 2. Скан НГОНБ
+1 PUBL 2 сентября. О. Шуваева, «Первый звонок». Коля Арсенов и Надя Неустроева, пятый класс Сузунской восьмилетней школы. Родство не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1959/105/2/
+0 @S6066@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 66, с. 2. Скан НГОНБ
+1 PUBL М. Артуров, «На аттестат зрелости». Анатолий Ревягин пишет экзаменационное сочинение в десятом классе Битковской средней школы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/066/2/
+0 @S6067@ SOUR
+1 TITL «Колхозная правда», Сузун, 1955, № 33, с. 4. Скан НГОНБ
+1 PUBL 18 марта. «Спортивное воскресенье в селе». А. Ревягин среди лыжников на дистанции 10 км в Битках 13 марта.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1955/033/4/
+0 @S6068@ SOUR
+1 TITL «Новая жизнь», Сузун, 1964, № 109, с. 4. Скан НГОНБ
+1 PUBL 11 сентября. А. Хотченко, Сузунское профтехучилище № 1. Учащийся Н. Немыкин работал на комбайне в колхозе
+2 CONT имени Кирова. Леонид Арсенов упомянут отдельно в Битковском совхозе.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1964/109/4/
+0 @S6069@ SOUR
+1 TITL «Новая жизнь», Сузун, 1963, № 121, с. 3. Скан НГОНБ
+1 PUBL 18 декабря. В. Овсянников. Александр Трофимович Арсенов, секретарь партийной организации колхоза «Пламя».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1963/121/3/
+0 @S6070@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 91, с. 1. Скан НГОНБ
+1 PUBL 29 июля. Второе отделение Шарчинского совхоза, стогоправ Н. Г. Арсенов и повар Г. К. Неустроева. Отдельно в
+2 CONT третьем отделении Битковского совхоза на заготовке сена упомянут Леонид Арсенов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/091/
+0 @S6071@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 11, с. 1. Скан НГОНБ
+1 PUBL 24 января. В. Майстер. Трактористы Леонид Арсенов и Владимир Берестов, третье отделение Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/011/
+0 @S6072@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 114, с. 1. Скан НГОНБ
+1 PUBL 21 сентября. Фото В. Москвина. Леонид Александрович Арсенов, тракторист третьего отделения Битковского
+2 CONT совхоза. Отчество также дано инициалом А.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/114/
+0 @S6073@ SOUR
+1 TITL «Новая жизнь», Сузун, 1977, № 146, с. 4. Скан НГОНБ
+1 PUBL 6 декабря. Валя Арсенова, вечер поэзии в районном Доме пионеров, Сузун.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1977/146/4/
+0 @S6074@ SOUR
+1 TITL «Новая жизнь», Сузун, 1970, № 145, с. 2. Скан НГОНБ
+1 PUBL 5 декабря. Леонид Арсенов, бригадир животноводов, учится в Колыванском сельхозтехникуме. В статье речь о Битковском совхозе.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1970/145/2/
 0 TRLR
