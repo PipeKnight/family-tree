@@ -71,15 +71,15 @@
 
 **Каргасокский район.** В [рассказе о томском музее](https://suzungazeta.ru/est-v-tomske-muzej/) упомянута семья из Сузунского района, которую нашла в книге знакомая автора. Фамилии не названы. [Библиотека Каргаска](https://kargasoklib.ru/news/afisha/kargasok_shtrikhi_k_portretu) установила выходные данные сборника «Реки печали» под редакцией В. Зарубиной, Томск, «Красное знамя», 2009, 488 с. [Описание проекта «Прощение и память»](https://kargasok.ru/content/proekt_proshenie) указывает на материалы устной истории. [Ссылка библиотеки на книгу](https://drive.google.com/file/d/0B9RNfvdfVX7Pb2RUc0FaLUtzLTA/view) вернула 404. При получении текста проверить Карасево и Шарчино по [карточке Александра Иноземцева](bitki-memorial-families.ru.md), затем Немыкиных, Неустроевых и Пирожковых. Это отдельное направление от высылки в Тогур.
 
-**Рукописи.** На [новом сайте музея](https://hist-memory.ru/) в меню не нашлось алфавитного указателя прежнего проекта. Проверены [копия указателя «Последнего свидетеля»](None) и восемь страниц имён на шесть букв.
+**Рукописи.** На [новом сайте музея](https://hist-memory.ru/) в меню не нашлось алфавитного указателя прежнего проекта. Проверены [копия указателя «Последнего свидетеля»](https://web.archive.org/web/20260125052104id_/https://nkvd.tomsk.ru/projects/posledniysvidetel/writings/) и восемь страниц имён на шесть букв.
 
 | Копии страниц в Internet Archive | Что искали среди авторов |
 |---|---|
-| [Г](None), [И](None), 2017 г. | Гуляевы, Иноземцевы |
+| [Г](https://web.archive.org/web/20170809174713id_/http://nkvd.tomsk.ru:80/projects/posledniysvidetel/manuscript_memories/manuscr/letter-g/), [И](https://web.archive.org/web/20170809174754id_/http://nkvd.tomsk.ru:80/projects/posledniysvidetel/manuscript_memories/manuscr/letter_i/), 2017 г. | Гуляевы, Иноземцевы |
 | [М](https://web.archive.org/web/20250808042624id_/https://nkvd.tomsk.ru/projects/posledniysvidetel/writings/letter-m/), 2025 г. | Минеевы |
-| [Н](None), 2017 г., [Н](https://web.archive.org/web/20250521181519id_/https://nkvd.tomsk.ru/projects/posledniysvidetel/writings/letter-n/), 2025 г. | Немыкины, Немикины, Неустроевы |
+| [Н](https://web.archive.org/web/20170809173857id_/http://nkvd.tomsk.ru:80/projects/posledniysvidetel/manuscript_memories/manuscr/letter-n/), 2017 г., [Н](https://web.archive.org/web/20250521181519id_/https://nkvd.tomsk.ru/projects/posledniysvidetel/writings/letter-n/), 2025 г. | Немыкины, Немикины, Неустроевы |
 | [П](https://web.archive.org/web/20260718060045id_/https://nkvd.tomsk.ru/projects/posledniysvidetel/writings/letter-p/), 2026 г. | Пирожковы, Пирожниковы |
-| [Р](None), 2017 г., [Р](https://web.archive.org/web/20250426153014id_/https://nkvd.tomsk.ru/projects/posledniysvidetel/writings/letter-r/), 2025 г. | Ревягины |
+| [Р](https://web.archive.org/web/20170809173907id_/http://nkvd.tomsk.ru:80/projects/posledniysvidetel/manuscript_memories/manuscr/letter-r/), 2017 г., [Р](https://web.archive.org/web/20250426153014id_/https://nkvd.tomsk.ru/projects/posledniysvidetel/writings/letter-r/), 2025 г. | Ревягины |
 
 Эти фамилии в просмотренных списках не встретились. В списке на И за 2017 г. виден всего один автор. Имена внутри рукописей и более поздние пополнения в эту проверку не входят.
 
