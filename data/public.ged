@@ -30236,6 +30236,8 @@
 1 SOUR @S5734@
 1 SOUR @S5762@
 1 SOUR @S5769@
+1 SOUR @S5801@
+1 SOUR @S5802@
 0 @I6114@ INDI
 1 NAME Евгений Иванович /Немыкин/
 2 GIVN Евгений Иванович
@@ -30290,6 +30292,7 @@
 1 SOUR @S5736@
 1 SOUR @S5770@
 1 SOUR @S5777@
+1 SOUR @S5799@
 0 @I6117@ INDI
 1 NAME Александр /Немыкин/
 2 GIVN Александр
@@ -30666,6 +30669,7 @@
 2 SOUR @S5736@
 2 SOUR @S5685@
 2 SOUR @S5741@
+1 SOUR @S5800@
 0 @I6141@ INDI
 1 NAME Михаил Иванович /Неустроев/
 2 GIVN Михаил Иванович
@@ -30882,6 +30886,7 @@
 1 SOUR @S5751@
 1 SOUR @S5752@
 1 FAMS @F5816@
+1 SOUR @S5805@
 0 @I6154@ INDI
 1 NAME Юрий /Неустроев/
 2 GIVN Юрий
@@ -31459,6 +31464,8 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5641@
 1 SOUR @S5653@
+1 SOUR @S5803@
+1 SOUR @S5804@
 0 @I6191@ INDI
 1 NAME Иван Дмитриевич /Неустроев/
 2 GIVN Иван Дмитриевич
@@ -31840,6 +31847,7 @@
 2 SOUR @S5692@
 2 SOUR @S5726@
 2 SOUR @S5729@
+1 SOUR @S5797@
 0 @I6215@ INDI
 1 NAME Николай Романович /Неустроев/
 2 GIVN Николай Романович
@@ -31906,6 +31914,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5709@
 1 SOUR @S5735@
+1 SOUR @S5798@
 0 @I6219@ INDI
 1 NAME Валя /Неустроева/
 2 GIVN Валя
@@ -32255,6 +32264,81 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5778@
 1 FAMS @F5818@
+0 @I6245@ INDI
+1 NAME Петр /Неустроев/
+2 GIVN Петр
+2 SURN Неустроев
+2 ROMN Petr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5792@
+1 SOUR @S5793@
+1 SOUR @S5794@
+1 SOUR @S5795@
+0 @I6246@ INDI
+1 NAME Юрий /Неустроев/
+2 GIVN Юрий
+2 SURN Неустроев
+2 ROMN Yuriy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuriy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5796@
+0 @I6247@ INDI
+1 NAME Юра /Неустроев/
+2 GIVN Юра
+2 SURN Неустроев
+2 ROMN Yura /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Yura
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5806@
+0 @I6248@ INDI
+1 NAME Оля /Неустроева/
+2 GIVN Оля
+2 SURN Неустроева
+2 ROMN Olya /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Olya
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5807@
+0 @I6249@ INDI
+1 NAME Володя /Неустроев/
+2 GIVN Володя
+2 SURN Неустроев
+2 ROMN Volodya /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Volodya
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5808@
+0 @I6250@ INDI
+1 NAME Лена /Неустроева/
+2 GIVN Лена
+2 SURN Неустроева
+2 ROMN Lena /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Lena
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5809@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -34560,4 +34644,77 @@
 1 PUBL 30 ноября. Галина Михайловна Неустроева среди передовых доярок вместе с Александрой Григорьевной Ольшевской
 2 CONT и Екатериной Павловной Карповой.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/144/2/
+0 @S5792@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 125, кадр 2. Скан НГОНБ
+1 PUBL 17 октября. Битковский совхоз. Петр Неустроев вместе с Михаилом Соловьем и Михаилом Наумкиным.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/125/2/
+0 @S5793@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 125, кадр 3. Скан НГОНБ
+1 PUBL 17 октября. В сводке Битковского совхоза М. В. Наумкин, М. С. Соловей и П. Т. Неустроев (650 га). Сопоставление с именами на с. 2.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/125/3/
+0 @S5794@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 120, кадр 3. Скан НГОНБ
+1 PUBL 5 октября. Битковский совхоз. П. Т. Неустроев, 449 га.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/120/3/
+0 @S5795@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 133, кадр 2. Скан НГОНБ
+1 PUBL 4 ноября. Битковский совхоз. П. Т. Неустроев, 743 га.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/133/2/
+0 @S5796@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 61, кадр 1. Скан НГОНБ
+1 PUBL 20 мая. Д. Клепфер, «Звено подает пример». Тракторист Юрий Неустроев в Артамоновском отделении Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/061-1/
+0 @S5797@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 43, кадр 1. Скан НГОНБ
+1 PUBL 8 апреля. В. Майстер, «В честь передовиков». Скотники второго отделения Битковского совхоза Алексей Рак,
+2 CONT Александр Неустроев и Николай Максимов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/043/
+0 @S5798@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 53, кадр 3. Скан НГОНБ
+1 PUBL 29 апреля. «Равняться на лучших». Светлана Неустроева, старшая пионервожатая Битковской средней школы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/053/3/
+0 @S5799@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 53, кадр 4. Скан НГОНБ
+1 PUBL 29 апреля. М. Богомолова, «Сердечная благодарность». Лидия Петровна Неустроева, медицинская сестра Шарчинской больницы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/053/4/
+0 @S5800@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 62, кадр 1. Скан НГОНБ
+1 PUBL 23 мая. Александр Никандрович Неустроев, управляющий третьим отделением Шарчинского совхоза. В августе 1971 г. указано шестое.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/062/
+0 @S5801@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 118, кадр 4. Скан НГОНБ
+1 PUBL 30 сентября. Валентина Филасовна Немыкина, учительница Искринской начальной школы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/118/4/
+0 @S5802@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 151, кадр 3. Скан НГОНБ
+1 PUBL 19 декабря. Валентина Филасовна Немыкина в числе педагогов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/151/3/
+0 @S5803@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 114, кадр 1. Скан НГОНБ
+1 PUBL 21 сентября. В. А. Неустроев и К. Л. Филиппов, Сузунский леспромхоз. Перевозка хлеба в колхозе «Заветы Ильича».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/114/
+0 @S5804@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 121, кадр 3. Скан НГОНБ
+1 PUBL 7 октября. Фото В. Строганова. Шофер Сузунского леспромхоза Валентин Неустроев, «Урал-377», колхоз «Заветы Ильича».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/121/3/
+0 @S5805@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 141, кадр 2. Скан НГОНБ
+1 PUBL 25 ноября. Мебельная фабрика, отчётно-выборная конференция. В. Н. Неустроев назван бывшим председателем фабкома.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/141/2/
+0 @S5806@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 5, кадр 4. Скан НГОНБ
+1 PUBL 11 января. Т. Мамонтова. Юра Неустроев, ученик восьмилетней школы № 1, среди посетителей читального зала в Сузуне.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/005/4/
+0 @S5807@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 15, кадр 2. Скан НГОНБ
+1 PUBL 3 февраля. Оля Неустроева, воспитательница интерната, среди певиц из Маюровского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/015/2/
+0 @S5808@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 56, кадр 4. Скан НГОНБ
+1 PUBL 6 мая. Володя Неустроев из посёлка Федоровки. Отчества и сведений о семье нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/056/4/
+0 @S5809@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 140, кадр 2. Скан НГОНБ
+1 PUBL 23 ноября. А. Прохоров. Лена Неустроева избрана старостой литературного кружка средней школы № 1.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/140/2/
 0 TRLR

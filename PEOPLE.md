@@ -311,6 +311,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Владимир Неустроев | Vladimir Neustroev |  |
 | Владимир Николаев | Vladimir Nikolayev |  |
 | Владимир Обозный |  |  |
+| Володя Неустроев | Volodya Neustroev |  |
 | Вукол Петров Меринов | Vukol Petrov Merinov | Меринов Вукол Петров |
 | Гавриил Алексеевич Волков | Gavriil Alekseevich Volkov | Волков Гавриил Алексеевич |
 | Гавриил Евфимиевич Шибанов | Gavriil Yefimiyevich | Шибанов Гавриил Евфимиевич |
@@ -895,6 +896,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ольга Павловна | Olga Pavlovna |  |
 | Ольга Стефанова | Olga Stefanova |  |
 | Ольга Фёдорова Меринова | Olga Fyodorova Merinova | Меринова Ольга Фёдорова |
+| Оля Неустроева | Olya Neustroeva |  |
 | Осип Ефимов Маслеников | Osip Efimov Maslenikov | Маслеников Осип Ефимов |
 | Осип Ефимович Маслеников | Osip Efimovich Maslenikov | Маслеников Осип Ефимович |
 | Осип Кондратьев | Osip Kondratyev |  |
@@ -1171,6 +1173,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Харлампий Карнилов | Harlampiy Karnilov |  |
 | Харлампий Моисеевич Меринов | Kharlampiy Moiseevich Merinov | Меринов Харлампий Моисеевич |
 | Шура | Shura |  |
+| Юра Неустроев | Yura Neustroev |  |
 | Юрий Готлибович Вирт | Yuriy Gotlibovich Virt | Вирт Юрий Готлибович |
 | Юрий Неустроев | Yuriy Neustroev |  |
 | Юрий Покровский |  |  |
