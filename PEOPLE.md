@@ -224,6 +224,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Антон Яковлев | Anton Yakovlev |  |
 | Антонида Ивановна Неустроева | Antonida Ivanovna Neustroeva | Неустроева Антонида Ивановна |
 | Антонина | Antonina |  |
+| Антонина Андреевна Неустроева | Antonina Andreevna Neustroeva | Неустроева Антонина Андреевна |
 | Антонина Ефимовна Ломанова | Antonina Efimovna | Ломанова Антонина Ефимовна |
 | Антонина Ивановна Суркова | Antonina Ivanovna | Суркова Антонина Ивановна |
 | Анфея Ефимовна Неустроева | Anfeya Efimovna Neustroeva | Неустроева Анфея Ефимовна |
@@ -955,6 +956,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Н Неустроева | N Neustroeva |  |
 | Надежда | Nadezhda |  |
 | Надежда Валентиновна Масленникова | Nadezhda Valentinovna Maslennikova | Масленникова Надежда Валентиновна |
+| Надежда Викторовна Немыкина | Nadezhda Viktorovna Nemykina | Немыкина Надежда Викторовна |
 | Надежда Иванова | Nadezhda Ivanova |  |
 | Надежда Ивановна Мурунова | Nadezhda Ivanovna Murunova | Мурунова Надежда Ивановна |
 | Надежда Ивановна Неустроева | Nadezhda Ivanovna Neustroeva | Неустроева Надежда Ивановна |
@@ -980,6 +982,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Наталья Иванова | Natalya Ivanova |  |
 | Наталья Ивановна Лупашина | Natalya Ivanovna Lupashina | Лупашина Наталья Ивановна |
 | Наталья Кнутарев |  |  |
+| Наталья Неустроева | Natalya Neustroeva |  |
 | Наташа Неустроева | Natasha Neustroeva |  |
 | Неизвестно Покровская |  |  |
 | Неизвестно Силачёв |  |  |

@@ -290,7 +290,10 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 REVIEWED_ALIASES = {
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
-REVIEWED_DEATH_NOTICES = {"@I6113@": "@S6329@"}
+REVIEWED_DEATH_NOTICES = {
+    "@I6113@": "@S6329@",
+    "@I6489@": "@S6352@",
+}
 
 
 def public_name_parts(name, key, *, romanized=False, name_type='', surname_evidence=False, source_refs=()):

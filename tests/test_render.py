@@ -708,6 +708,22 @@ class RendererTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.build(daughter.replace("/Утешева/", "/Другая/"))
 
+    def test_bitki_death_notice_is_bound_to_the_person_and_source(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        notice = ("0 @S6352@ SOUR\n1 TITL Извещение\n"
+                  "0 @S6329@ SOUR\n1 TITL Другое извещение\n0 TRLR")
+        fixture = self.example.replace("0 TRLR", notice).replace(
+            old, "0 @I6489@ INDI\n1 NAME Иван Гаврилович /Мурунов/\n"
+                 "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6352@")
+        card = self.build(fixture)["people"]["p6"]
+        self.assertTrue(card["deathRecorded"])
+        self.assertFalse(card["death"]["date"])
+        for bad in (fixture.replace("@I6489@", "@I6113@"),
+                    fixture.replace("2 SOUR @S6352@", "2 SOUR @S6329@"),
+                    fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 8 SEP 1983")):
+            with self.assertRaises(ValueError):
+                self.build(bad)
+
     def test_suzun_public_dates_are_record_specific(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         new = ("0 @I5932@ INDI\n1 NAME Зоя /Примерова/\n1 _PUBLIC_MODE GRANDPARENT"
