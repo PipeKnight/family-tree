@@ -946,6 +946,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
 | Петр | Petr |  |
 | Петр Васильевич Неустроев | Petr Vasilevich Neustroev | Неустроев Петр Васильевич |
+| Петр Иванович Неустроев | Petr Ivanovich Neustroev | Неустроев Петр Иванович |
 | Петр Меринов | Petr Merinov |  |
 | Петр Неустроев | Petr Neustroev |  |
 | Петр Харлампиевич Меринов | Petr Kharlampievich Merinov | Меринов Петр Харлампиевич |
