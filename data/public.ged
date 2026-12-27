@@ -29233,6 +29233,11 @@
 2 SOUR @S5433@
 3 PAGE Место проживания. Чингинская волость. В тексте о высылке район указан с вопросом.
 1 EVEN
+2 TYPE Решение о высылке
+2 DATE 6 JUN 1931
+2 SOUR @S5433@
+3 PAGE Поле «Осуждение» в сводной карточке. Дата отправки неизвестна.
+1 EVEN
 2 TYPE Высылка на спецпоселение
 2 DATE 1931
 2 PLAC Тогур, Колпашевский район, Западно-Сибирский край
@@ -29248,6 +29253,8 @@
 2 SOUR @S5433@
 1 NOTE Место рождения и члены семьи в публикации не указаны. Совпадения деревни и фамилии со Степаном недостаточно для установления брака.
 1 SOUR @S5603@
+1 NOTE Для поиска семьи в Тогуре проверить дела Колпашевской комендатуры. Присутствие Матрены в списках пока не установлено.
+2 SOUR @S6220@
 0 @I6056@ INDI
 1 NAME Григорий Васильевич /Неустроев/
 2 GIVN Григорий Васильевич
@@ -36170,6 +36177,99 @@
 2 SOUR @S6206@
 2 SOUR @S6216@
 2 SOUR @S6217@
+0 @I6478@ INDI
+1 NAME Ефим Петрович /Неустроев/
+2 GIVN Ефим Петрович
+2 SURN Неустроев
+2 ROMN Efim Petrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Petrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6221@
+1 ASSO @I6479@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6221@
+2 SOUR @S6222@
+0 @I6479@ INDI
+1 NAME Ефим Петрович /Неустроев/
+2 GIVN Ефим Петрович
+2 SURN Неустроев
+2 ROMN Efim Petrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Petrovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6222@
+1 BIRT
+2 DATE 1890
+2 SOUR @S6222@
+1 EVEN
+2 TYPE Решение о спецпоселении
+2 DATE 6 JUN 1931
+2 SOUR @S6222@
+1 DEAT
+2 DATE 1943
+2 SOUR @S6222@
+3 PAGE Умер в заключении. Населённый пункт не указан.
+1 NOTE В источнике указаны Новосибирская область и спецпоселение на территории Томской области. Проверить место выхода и состав двора.
+1 NOTE Дата решения совпадает с записью Матрены Петровны. Данных об общем хозяйстве нет.
+1 ASSO @I6478@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6221@
+2 SOUR @S6222@
+0 @I6480@ INDI
+1 NAME Терентий Петрович /Неустроев/
+2 GIVN Терентий Петрович
+2 SURN Неустроев
+2 ROMN Terentiy Petrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Terentiy Petrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6223@
+1 ASSO @I6481@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6223@
+2 SOUR @S6224@
+0 @I6481@ INDI
+1 NAME Терентий Петрович /Неустроев/
+2 GIVN Терентий Петрович
+2 SURN Неустроев
+2 ROMN Terentiy Petrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Terentiy Petrovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6224@
+1 BIRT
+2 DATE 1868
+2 SOUR @S6224@
+1 RESI
+2 PLAC Володарка
+2 SOUR @S6224@
+3 PAGE В указателе село Чистюньского района.
+1 EVEN
+2 TYPE Решение о спецпоселении
+2 DATE 1931
+2 SOUR @S6224@
+1 NOTE Место отбывания указано до Томской области. Село и семья на спецпоселении неизвестны.
+1 ASSO @I6480@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6223@
+2 SOUR @S6224@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -40505,4 +40605,29 @@
 1 NOTE https://myisk.net/2018/12/13/выявлен-еще-один-акт-о-расстреле-в-томс/
 1 NOTE Расшифровки. Приказание от 24 сентября по протоколу № 32/4 от 22 сентября. Акт составлен в Томске.
 2 CONT Точное место расстрела и место погребения не установлены.
+0 @S6220@ SOUR
+1 TITL ГАНО, Запсибкрайисполком, ф. Р-47, оп. 3, д. 2530–2534. Колпашевская учебная комендатура
+1 PUBL Электронная опись, с. 123. 1930–1936 гг. Только заголовки для поиска. Фамилии в них не приведены.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/inventories/414522491?page=123
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417087453
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417087454
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417087455
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417087456
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417087457
+0 @S6221@ SOUR
+1 TITL ГАНО, ф. Р-47, оп. 3, д. 1461. Неустроев Ефим Петрович
+1 PUBL Запсибкрайисполком. Заголовок именного дела, 1936 г., 17 л. Село, дата рождения и семья не названы.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417086467
+0 @S6222@ SOUR
+1 TITL Неустроев Ефим Петрович (1890). «Открытый список»
+1 PUBL Сводная запись по данным УВД Томской области. Новосибирская область. Село и точный пункт спецпоселения не указаны.
+1 NOTE https://ru.openlist.wiki/Неустроев_Ефим_Петрович_%281890%29
+0 @S6223@ SOUR
+1 TITL ГАНО, ф. Р-47, оп. 3, д. 1603. Неустроев Терентий Петрович
+1 PUBL Запсибкрайисполком. Заголовок именного дела, 1936 г., 17 л. Село, дата рождения и семья не названы.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417086609
+0 @S6224@ SOUR
+1 TITL Неустроев Терентий Петрович (1868). «Открытый список»
+1 PUBL Сводная запись по данным УВД Томской области. Володарка Чистюньского района. В источнике приведено позднейшее деление.
+1 NOTE https://ru.openlist.wiki/Неустроев_Терентий_Петрович_%281868%29
 0 TRLR

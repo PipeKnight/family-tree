@@ -1431,6 +1431,37 @@
 
 ## Битки и Сузун: Немыкины и Неустроевы
 
+### Неустроевы в краевой описи и поиск семьи в Тогуре
+
+[Результат и границы проверки](research/bitki-gano-rights.ru.md) · [130 страниц](research/bitki-gano-rights-pages.tsv) · [запросы к указателям](research/bitki-gano-rights-search.tsv).
+
+**Электронные описи.** [ГАНО Р-47/3](https://gisarchive.nso.ru/archives/novosib/inventories/414522491) и [Р-1175/1](https://gisarchive.nso.ru/archives/novosib/inventories/414550224). По 17 листов за 1936 г. на [Ефима Петровича](https://gisarchive.nso.ru/archives/novosib/documents/417086467) и [Терентия Петровича](https://gisarchive.nso.ru/archives/novosib/documents/417086609). ФИО в заголовках. Районы требуют проверки. [Переписка с Сузунским РИКом](https://gisarchive.nso.ru/archives/novosib/documents/417087322), [карточки по Топчихинскому району](https://gisarchive.nso.ru/archives/novosib/documents/417086624), [дело 2644](https://gisarchive.nso.ru/archives/novosib/documents/417056058). Совпавшие заголовки для проверки географии, без утверждения тождества людей:
+
+- Кабанов Егор Андреевич — [краевое дело 1446](https://gisarchive.nso.ru/archives/novosib/documents/417086452), [районное дело 370](https://gisarchive.nso.ru/archives/novosib/documents/418019090).
+- Каманов Павел Матвеевич — [краевое дело 1449](https://gisarchive.nso.ru/archives/novosib/documents/417086455), [районное дело 385](https://gisarchive.nso.ru/archives/novosib/documents/418019105).
+- Пирожков Иван Иванович — [краевое дело 1468](https://gisarchive.nso.ru/archives/novosib/documents/417086474), [районное дело 733](https://gisarchive.nso.ru/archives/novosib/documents/418019454).
+- Скрипченко Моисей Савельевич — [краевое дело 1472](https://gisarchive.nso.ru/archives/novosib/documents/417086477), [районное дело 866](https://gisarchive.nso.ru/archives/novosib/documents/418019587).
+- Селезнев Михаил Степанович — [краевое дело 2207](https://gisarchive.nso.ru/archives/novosib/documents/417087132), [районное дело 842](https://gisarchive.nso.ru/archives/novosib/documents/418019563).
+- Иванов Иван Петрович — [краевое дело 2213](https://gisarchive.nso.ru/archives/novosib/documents/417087138), [районное дело 340](https://gisarchive.nso.ru/archives/novosib/documents/418019060).
+- [Артамоновский сельсовет, Кабанов, 1931 г.](https://gisarchive.nso.ru/archives/suzun/documents/471249240). [Ненахов, д. 1463](https://gisarchive.nso.ru/archives/novosib/documents/417086469) и [его тёзка из Малышева](https://ru.openlist.wiki/Ненахов_Мелентий_Ефимович_%281866%29). [Екатерина Клюкина](https://gisarchive.nso.ru/archives/novosib/documents/417085578) без подтверждения связи с Тагилом.
+- [Обзор на ВГД](https://forum.vgd.ru/post/607/54125/p4943503.htm#pp4943503) и карточки Колпашевской комендатуры за 1930–1936 гг. [2530](https://gisarchive.nso.ru/archives/novosib/documents/417087453) · [2531](https://gisarchive.nso.ru/archives/novosib/documents/417087454) · [2532](https://gisarchive.nso.ru/archives/novosib/documents/417087455) · [2533](https://gisarchive.nso.ru/archives/novosib/documents/417087456) · [2534](https://gisarchive.nso.ru/archives/novosib/documents/417087457). В заголовках Матрены нет. Для уточнения района — [2267](https://gisarchive.nso.ru/archives/novosib/documents/417087190), [2284](https://gisarchive.nso.ru/archives/novosib/documents/417087207), [2334](https://gisarchive.nso.ru/archives/novosib/documents/417087257), [2611](https://gisarchive.nso.ru/archives/novosib/documents/417087539), [2622](https://gisarchive.nso.ru/archives/novosib/documents/417052157), [2635](https://gisarchive.nso.ru/archives/novosib/documents/417054744). Белоглазовский РИК — [2359](https://gisarchive.nso.ru/archives/novosib/documents/417087282).
+
+**Сводные записи.** [Ефим, 1890–1943](https://ru.openlist.wiki/Неустроев_Ефим_Петрович_%281890%29), [Терентий, 1868](https://ru.openlist.wiki/Неустроев_Терентий_Петрович_%281868%29), [Матрена, 1885](https://ru.openlist.wiki/Неустроева_Матрена_Петровна_%281885%29). У Ефима и Матрены решение от 6 июня 1931 г., общего двора не установлено. У Терентия названа Володарка. [Ефим Петрович](https://base.memo.ru/person/show/2216623) и [Терентий Петрович](https://base.memo.ru/person/show/2340245) доступны через [первую](https://www.memsearch.org/ru/search?query=%D0%9D%D0%B5%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%B2+%D0%95%D1%84%D0%B8%D0%BC+%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87) и [вторую](https://www.memsearch.org/ru/search?query=%D0%9D%D0%B5%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%B2+%D0%A2%D0%B5%D1%80%D0%B5%D0%BD%D1%82%D0%B8%D0%B9+%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87) выдачи Memsearch. Поля взяты из полных сводных записей «Открытого списка» по данным УВД Томской области. Перепечатки могли использовать одни и те же материалы.
+
+**Региональный указатель и «Открытый список».** У Тремасова и Матвеевой подтверждён Тогур по сводкам. Для остальных проверены места выхода и высылки, расхождения с [выпиской по Галке](research/bitki-galka-1936.ru.md) и даты 1905 г. [Сопоставление по каждому имени](research/bitki-gano-rights.ru.md#контроль-по-галке-и-бакчарскому-району). Издания зависимы.
+
+- Бессонов Степан Андреевич (1898) — [ГАНО](https://archportal.nso.ru/tematicheskie-bazy-dannykh/384217/) · [Открытый список](https://ru.openlist.wiki/Бессонов_Степан_Андреевич_%281898%29).
+- Дюков Степан Михайлович (1897) — [ГАНО](https://archportal.nso.ru/tematicheskie-bazy-dannykh/385042/) · [Открытый список](https://ru.openlist.wiki/Дюков_Степан_Михайлович_%281897%29).
+- Липатов Иван Васильевич (1901) — [ГАНО](https://archportal.nso.ru/tematicheskie-bazy-dannykh/386438/) · [Открытый список](https://ru.openlist.wiki/Липатов_Иван_Васильевич_%281901%29).
+- Агафонкин Петр Иванович (1893) — [ГАНО](https://archportal.nso.ru/tematicheskie-bazy-dannykh/383867/) · [Открытый список](https://ru.openlist.wiki/Агафонкин_Петр_Иванович_%281893%29).
+- Агафонкин Федор Иванович (1884) — [ГАНО](https://archportal.nso.ru/tematicheskie-bazy-dannykh/383868/) · [Открытый список](https://ru.openlist.wiki/Агафонкин_Федор_Иванович_%281884%29).
+- Дронов Иван Феофанович (1879) — [ГАНО](https://archportal.nso.ru/tematicheskie-bazy-dannykh/385007/) · [Открытый список](https://ru.openlist.wiki/Дронов_Иван_Феофанович_%281879%29).
+- Уткина Екатерина Григорьевна (1906) — [ГАНО](https://archportal.nso.ru/tematicheskie-bazy-dannykh/388756/) · [Открытый список](https://ru.openlist.wiki/Уткина_Екатерина_Григорьевна_%281906%29).
+- Тремасов Яков Павлович (1891) — [ГАНО](https://archportal.nso.ru/tematicheskie-bazy-dannykh/388620/) · [Открытый список](https://ru.openlist.wiki/Тремасов_Яков_Павлович_%281891%29).
+- Матвеева Евдокия Антоновна (1866) — [ГАНО](https://archportal.nso.ru/tematicheskie-bazy-dannykh/386705/) · [Открытый список](https://ru.openlist.wiki/Матвеева_Евдокия_Антоновна_%281866%29).
+
+[Перепечатка, с. 25](https://bessmertnybarak.com/books/kniga_pamyati_novosibirsk_3/page-25/) и [повтор](https://bessmertnybarak.com/books/kniga_pamyati_novosibirsk_3/page-26/) не доходят до буквы Н. [Музейная подборка](https://nkvd.tomsk.ru/researches/publication/Knigi_pamati/Nowosib_obl/) недоступна.
+
 ### Документы об Иване Филатовиче Немыкине и списки комендатур
 
 [Разбор имён и районов](research/bitki-galka-1936.ru.md) · [25 архивных карточек](research/bitki-galka-1936.tsv)

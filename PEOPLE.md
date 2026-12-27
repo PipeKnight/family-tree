@@ -559,6 +559,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ефим Матвеевич Маслеников | Efim Matveevich Maslenikov | Маслеников Ефим Матвеевич |
 | Ефим Никитин | Efim Nikitin |  |
 | Ефим Николаев | Efim Nikolayev |  |
+| Ефим Петрович Неустроев | Efim Petrovich Neustroev | Неустроев Ефим Петрович |
 | Ефим Тихонович Неустроев | Efim Tikhonovich Neustroev | Неустроев Ефим Тихонович |
 | Ефим Филиппов | Efim Filippov |  |
 | Ефим Фёдоров Меринов | Efim Fyodorov Merinov | Меринов Ефим Фёдоров |
@@ -1254,6 +1255,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Татьяна Никифоровна Неустроева | Tatyana Nikiforovna Neustroeva | Неустроева Татьяна Никифоровна |
 | Татьяна Покровская |  |  |
 | Теодора Тихоновна Неустроева | Teodora Tikhonovna Neustroeva | Неустроева Теодора Тихоновна |
+| Терентий Петрович Неустроев | Terentiy Petrovich Neustroev | Неустроев Терентий Петрович |
 | Тимофей Васильев | Timofey Vasilyev |  |
 | Тимофей Васильев Ломанов | Timofey Vasilyev Lomanov | Ломанов Тимофей Васильев |
 | Тимофей Иванов | Timofey Ivanov |  |
