@@ -215,6 +215,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Афросинья Федорова | Afrosinya Fedorova |  |
 | Борис Григорьевич Горшков | Boris Grigoryevich | Горшков Борис Григорьевич |
 | Борис Иванович Немыкин | Boris Ivanovich Nemykin | Немыкин Борис Иванович |
+| Борис Неустроев | Boris Neustroev |  |
 | Борис Петрович Ломанов | Boris Petrovich Lomanov | Ломанов Борис Петрович |
 | Борис Степанович Барышников | Boris Stepanovich Baryshnikov | Барышников Борис Степанович |
 | Борис Фёдорович Ломанов | Boris Fyodorovich | Ломанов Борис Фёдорович |
@@ -234,6 +235,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентина Петровна Покровкая |  | Покровкая Валентина Петровна |
 | Валентина Петровна Черепанова |  | Черепанова Валентина Петровна |
 | Валентина Покровская |  |  |
+| Валентина Федоровна Неустроева | Valentina Fedorovna Neustroeva | Неустроева Валентина Федоровна |
 | Валентина Филасовна Немыкина | Valentina Filasovna Nemykina | Немыкина Валентина Филасовна |
 | Валентина Филасьевна Немыкина | Valentina Filasevna Nemykina | Немыкина Валентина Филасьевна |
 | Валерий Валентинович Масленников | Valerii Valentinovich Maslennikov | Масленников Валерий Валентинович |
@@ -682,6 +684,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Лукерья Егорова | Lukerya Yegorova |  |
 | Лукия Андреевна | Lukiya Andreevna |  |
 | Любовь Васильевна Неустроева | Lyubov Vasilyevna Neustroeva | Неустроева Любовь Васильевна |
+| Любовь Федоровна Немыкина | Lyubov Fedorovna Nemykina | Немыкина Любовь Федоровна |
 | Люда | Lyuda |  |
 | Людмила Валентиновна Масленникова | Lyudmila Valentinovna Maslennikova | Масленникова Людмила Валентиновна |
 | Людмила Михайловна Турченкова | Lyudmila Mikhaylovna Turchenkova | Турченкова Людмила Михайловна |
@@ -882,6 +885,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Фёдорович Калинин | Nikolay Fyodorovich Kalinin | Калинин Николай Фёдорович |
 | Никон Васильев | Nikon Vasilyev |  |
 | Нил Александров | Nil Aleksandrov |  |
+| Нина Михайловна Неустроева | Nina Mikhaylovna Neustroeva | Неустроева Нина Михайловна |
 | Нина Павловна Арсенова | Nina Pavlovna Arsenova | Арсенова Нина Павловна |
 | Нина Петровна Ломанова | Nina Petrovna Lomanova | Ломанова Нина Петровна |
 | Нина Семеновна | Nina Semenovna |  |
@@ -1167,6 +1171,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Харлампий Карнилов | Harlampiy Karnilov |  |
 | Харлампий Моисеевич Меринов | Kharlampiy Moiseevich Merinov | Меринов Харлампий Моисеевич |
 | Шура | Shura |  |
+| Юрий Готлибович Вирт | Yuriy Gotlibovich Virt | Вирт Юрий Готлибович |
 | Юрий Неустроев | Yuriy Neustroev |  |
 | Юрий Покровский |  |  |
 | Юрий Филиппович Отставнов | Yuri Filippovich Otstavnov | Отставнов Юрий Филиппович |

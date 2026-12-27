@@ -30235,6 +30235,7 @@
 1 SOUR @S5684@
 1 SOUR @S5734@
 1 SOUR @S5762@
+1 SOUR @S5769@
 0 @I6114@ INDI
 1 NAME Евгений Иванович /Немыкин/
 2 GIVN Евгений Иванович
@@ -30287,6 +30288,8 @@
 1 SOUR @S5713@
 1 SOUR @S5714@
 1 SOUR @S5736@
+1 SOUR @S5770@
+1 SOUR @S5777@
 0 @I6117@ INDI
 1 NAME Александр /Немыкин/
 2 GIVN Александр
@@ -31599,6 +31602,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5659@
+1 SOUR @S5776@
 0 @I6201@ INDI
 1 NAME Наталия Николаевна /Неустроева/
 2 GIVN Наталия Николаевна
@@ -31679,6 +31683,13 @@
 1 SOUR @S5674@
 1 SOUR @S5731@
 1 SOUR @S5761@
+1 SOUR @S5759@
+1 SOUR @S5766@
+1 SOUR @S5767@
+1 SOUR @S5768@
+1 SOUR @S5772@
+1 SOUR @S5790@
+1 SOUR @S5791@
 0 @I6206@ INDI
 1 NAME Михаил Иванович /Сумин/
 2 GIVN Михаил Иванович
@@ -32157,18 +32168,6 @@
 1 FAMC @F5817@
 1 SOUR @S5756@
 1 SOUR @S5755@
-0 @I6237@ INDI
-1 NAME Галина /Неустроева/
-2 GIVN Галина
-2 SURN Неустроева
-2 ROMN Galina /Neustroeva/
-3 TYPE Cyrillic transliteration
-3 GIVN Galina
-3 SURN Neustroeva
-1 _STATUS CONFIRMED
-1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
-1 SOUR @S5759@
 0 @I6238@ INDI
 1 NAME Петр Иванович /Неустроев/
 2 GIVN Петр Иванович
@@ -32181,6 +32180,81 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5760@
+0 @I6239@ INDI
+1 NAME Любовь Федоровна /Немыкина/
+2 GIVN Любовь Федоровна
+2 SURN Немыкина
+2 ROMN Lyubov Fedorovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Lyubov Fedorovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5774@
+0 @I6240@ INDI
+1 NAME Нина Михайловна /Неустроева/
+2 GIVN Нина Михайловна
+2 SURN Неустроева
+2 ROMN Nina Mikhaylovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Mikhaylovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5775@
+0 @I6241@ INDI
+1 NAME Борис /Неустроев/
+2 GIVN Борис
+2 SURN Неустроев
+2 ROMN Boris /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Boris
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5771@
+0 @I6242@ INDI
+1 NAME Владимир /Неустроев/
+2 GIVN Владимир
+2 SURN Неустроев
+2 ROMN Vladimir /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5773@
+1 SOUR @S5779@
+0 @I6243@ INDI
+1 NAME Валентина Федоровна /Неустроева/
+2 GIVN Валентина Федоровна
+2 SURN Неустроева
+2 ROMN Valentina Fedorovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Fedorovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5778@
+1 FAMS @F5818@
+0 @I6244@ INDI
+1 NAME Юрий Готлибович /Вирт/
+2 GIVN Юрий Готлибович
+2 SURN Вирт
+2 ROMN Yuriy Gotlibovich /Virt/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuriy Gotlibovich
+3 SURN Virt
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5778@
+1 FAMS @F5818@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -34407,4 +34481,83 @@
 1 TITL «Новая жизнь», Сузун, 1973, № 139, кадр 2. Скан НГОНБ
 1 PUBL 20 ноября. В. Майстер. Петр Васильевич Неустроев, слесарь Шарчинского совхоза, ремонтирует задние мосты и муфты сцепления.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1973/139/2/
+0 @F5818@ FAM
+1 HUSB @I6244@
+1 WIFE @I6243@
+1 MARR Y
+2 SOUR @S5778@
+3 PAGE Юрий Готлибович Вирт прямо назван мужем Валентины Федоровны Неустроевой. Дата брака неизвестна.
+1 _STATUS CONFIRMED
+1 SOUR @S5778@
+0 @S5766@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 3, кадр 3. Скан НГОНБ
+1 PUBL 5 января. В. Майстер, «Подводя итоги…». Второе отделение Битковского совхоза. Галина Неустроева перешла со
+2 CONT склада на ферму и приняла группу первотёлок.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/003/3/
+0 @S5767@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 43, кадр 2. Скан НГОНБ
+1 PUBL 4 апреля. Галина Михайловна Неустроева перешла на ферму второго отделения в начале года. Указана группа
+2 CONT первотёлок. Рядом А. Г. Ольшевская и В. С. Колбик.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/043/2/
+0 @S5768@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 135, кадр 1. Скан НГОНБ
+1 PUBL 7 ноября. Второе отделение Битковского совхоза. Галина Михайловна Неустроева набрала группу первотёлок в
+2 CONT конце декабря предыдущего года.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/135/
+0 @S5769@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 13, кадр 3. Скан НГОНБ
+1 PUBL 29 января. Валентина Филасовна Немыкина, директор Искринской начальной школы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/013/3/
+0 @S5770@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 15–16, кадр 5. Скан НГОНБ
+1 PUBL 2 февраля. Лидия Петровна Неустроева, старшая медсестра Шарчинской больницы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/015-016/5/
+0 @S5771@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 18, кадр 3. Скан НГОНБ
+1 PUBL 7 февраля. Борис Неустроев, старшина второй статьи. На встрече с будущими воинами рассказывает о службе на подводном флоте.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/018/3/
+0 @S5772@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 44, кадр 1. Скан НГОНБ
+1 PUBL 6 апреля. Галина Михайловна Неустроева и Александра Григорьевна Ольшевская из Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/044/
+0 @S5773@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 48, кадр 2. Скан НГОНБ
+1 PUBL 16 апреля. Шарчинский совхоз. Николай Абросимов, Геннадий Выборов и Владимир Неустроев ухаживают за телятами старше года.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/048/2/
+0 @S5774@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 54, кадр 3. Скан НГОНБ
+1 PUBL 30 апреля. Любовь Федоровна Немыкина от организации ВЛКСМ колхоза имени Кирова. Земледельческий избирательный участок № 196/1487.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/054/3/
+0 @S5775@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 54, кадр 4. Скан НГОНБ
+1 PUBL 30 апреля. Нина Михайловна Неустроева, секретарь участковой комиссии от Шарчинского совхоза. Федоровский участок № 214/1505.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/054/4/
+0 @S5776@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 122, кадр 2. Скан НГОНБ
+1 PUBL 10 октября. Татьяна Михайловна Неустроева, заведующая гостиного двора в райцентре. Семь лет работы. Фото В. Москвина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/122/2/
+0 @S5777@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 125, кадр 4. Скан НГОНБ
+1 PUBL 17 октября. В. Москвин о Лидии Петровне Неустроевой. Десять лет заведовала фельдшерским пунктом, затем
+2 CONT старшая медсестра в Шарчине. Упомянута юбилейная медаль.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/125/4/
+0 @S5778@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 140, кадр 4. Скан НГОНБ
+1 PUBL 21 ноября. Коллектив Шайдуровской средней школы выражает соболезнование учительнице Валентине Федоровне
+2 CONT Неустроевой в связи со смертью мужа Юрия Готлибовича Вирт.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/140/4/
+0 @S5779@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 149, кадр 1. Скан НГОНБ
+1 PUBL 14 декабря. В. Москвин. Скотники Шарчинского совхоза Геннадий Выборов, Владимир Неустроев и Василий
+2 CONT Мелехин. В подписи В. Неустроев справа.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/149/
+0 @S5790@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 141, кадр 1. Скан НГОНБ
+1 PUBL 23 ноября. Галина Михайловна Неустроева и Фрида Даниловна Бауэр в сводке о надоях.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/141/
+0 @S5791@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 144, кадр 2. Скан НГОНБ
+1 PUBL 30 ноября. Галина Михайловна Неустроева среди передовых доярок вместе с Александрой Григорьевной Ольшевской
+2 CONT и Екатериной Павловной Карповой.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/144/2/
 0 TRLR
