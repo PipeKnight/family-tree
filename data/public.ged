@@ -31180,6 +31180,7 @@
 1 SOUR @S6037@
 1 SOUR @S6036@
 1 SOUR @S6141@
+1 SOUR @S6155@
 0 @I6159@ INDI
 1 NAME Тамара /Неустроева/
 2 GIVN Тамара
@@ -35309,6 +35310,11 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6145@
+1 ASSO @I6432@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6145@
+2 SOUR @S6154@
 0 @I6424@ INDI
 1 NAME Т П /Неустроева/
 2 GIVN Т П
@@ -35414,6 +35420,23 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6153@
 1 FAMS @F5839@
+0 @I6432@ INDI
+1 NAME Тамара Федоровна /Неустроева/
+2 GIVN Тамара Федоровна
+2 SURN Неустроева
+2 ROMN Tamara Fedorovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tamara Fedorovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6154@
+1 ASSO @I6423@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6145@
+2 SOUR @S6154@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -39367,4 +39390,13 @@
 1 PUBL Шарчино. Августа Дмитриевна Неустроева, бывший директор местной школы. Её муж Алексей Иванович Неустроев,
 2 CONT шофёр. Дата и место заключения брака не указаны.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1985/031/3/
+0 @S6154@ SOUR
+1 TITL «Новая жизнь», Сузун, 29 декабря 1984 г., № 156 (6770), с. 2. Скан НГОНБ
+1 PUBL Округ № 63. Секретарь комиссии Тамара Федоровна Неустроева от комсомольской организации совхоза
+2 CONT «Шигаевский». Фамилия перенесена между двумя правыми колонками. Верх первой буквы имени пропечатан слабо.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1984/156/2/
+0 @S6155@ SOUR
+1 TITL «Новая жизнь», Сузун, 5 января 1985 г., № 3 (6773), с. 4. Скан НГОНБ
+1 PUBL Вверху слева. Галина Ивановна Неустроева, секретарь комиссии от коллектива Шарчинской участковой больницы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1985/003/4/
 0 TRLR

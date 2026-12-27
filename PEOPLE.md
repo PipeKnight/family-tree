@@ -1210,6 +1210,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Тамара Неустроева | Tamara Neustroeva |  |
 | Тамара Павловна Неустроева | Tamara Pavlovna Neustroeva | Неустроева Тамара Павловна |
 | Тамара Петровна Костенко | Tamara Petrovna Kostenko | Костенко Тамара Петровна |
+| Тамара Федоровна Неустроева | Tamara Fedorovna Neustroeva | Неустроева Тамара Федоровна |
 | Таня Ревягина | Tanya Revyagina |  |
 | Татиана Иванова | Tatiana Ivanova |  |
 | Татиана Ивановна Кулагина | Tatiana Ivanovna | Кулагина Татиана Ивановна |
