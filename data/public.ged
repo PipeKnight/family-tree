@@ -28182,4 +28182,45 @@
 1 _STATUS CONFIRMED
 1 SOUR @S5805@
 2 PAGE № 27, графа ближайших родственников. Мария Шибаева прямо названа женой Ивана Васильевича.
+0 @S5822@ SOUR
+1 TITL ЦАМО. Донесение 37-й гвардейской стрелковой дивизии о потерях. ОБД № 14084 от 16.04.1943
+1 PUBL Ф. 58, оп. 18001, д. 1132, л. 54, № 10. Цифровая копия, кадр 13.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=3685527&p=13
+1 NOTE https://obd-memorial.ru/html/info.htm?id=3685580
+1 NOTE В графе родных Петра прямо назван отец Болдырев Михаил Павлович. В указателе село записано как Чернозерки.
+0 @I6119@ INDI
+1 NAME Петр Михайлович /Болдырев/
+2 GIVN Петр Михайлович
+2 SURN Болдырев
+2 ROMN Petr Mikhaylovich /Boldyrev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Mikhaylovich
+3 SURN Boldyrev
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5822@
+1 FAMC @F5809@
+0 @I6120@ INDI
+1 NAME Михаил Павлович /Болдырев/
+2 GIVN Михаил Павлович
+2 SURN Болдырев
+2 ROMN Mikhail Pavlovich /Boldyrev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Pavlovich
+3 SURN Boldyrev
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5822@
+1 FAMS @F5809@
+0 @F5809@ FAM
+1 HUSB @I6120@
+1 CHIL @I6119@
+2 SOUR @S5822@
+3 PAGE Л. 54, № 10. Отец Болдырев Михаил Павлович.
+1 _STATUS CONFIRMED
+1 SOUR @S5822@
+2 PAGE Кадр 13, № 10, графа родных.
 0 TRLR

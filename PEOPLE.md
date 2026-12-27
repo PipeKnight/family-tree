@@ -674,6 +674,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Михаил Михайлов Шпанов | Mihail Mihaylov Shpanov | Шпанов Михаил Михайлов |
 | Михаил Осипович Лупашин | Mikhail Osipovich Lupashin | Лупашин Михаил Осипович |
+| Михаил Павлович Болдырев | Mikhail Pavlovich Boldyrev | Болдырев Михаил Павлович |
 | Михаил Сергиевич Кулагин | Mikhail Sergievich | Кулагин Михаил Сергиевич |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаил Шпанов | Mihail Shpanov |  |
@@ -781,6 +782,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
 | Петр Григорьев | Petr Grigoryev |  |
 | Петр Ларионов | Petr Larionov |  |
+| Петр Михайлович Болдырев | Petr Mikhaylovich Boldyrev | Болдырев Петр Михайлович |
 | Платон Ильин | Platon Ilyin |  |
 | Понкрат Спиридонов | Ponkrat Spiridonov |  |
 | Прасковья | Praskovya |  |
