@@ -172,6 +172,16 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Book of Memory, Novosibirsk, vol. 3, entries 1600273–1600275. Year only.
+    "@I6661@": {"DATE": "1929"},
+    "@I6665@": {"DATE": "1926"},
+    "@I6666@": {"DATE": "1932"},
+    "@I6667@": {"DATE": "1935"},
+    "@I6668@": {"DATE": "1937"},
+    "@I6673@": {"DATE": "1925"},
+    "@I6674@": {"DATE": "1927"},
+    "@I6675@": {"DATE": "1929"},
+    "@I6676@": {"DATE": "1941"},
     # Artamonovo and Bitki, Levin and Vryasov households. Year only.
     "@I6605@": {"DATE": "1929"},
     "@I6606@": {"DATE": "1937"},

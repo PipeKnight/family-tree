@@ -40019,6 +40019,533 @@
 2 _HYPOTHESIS KINSHIP
 2 SOUR @S6502@
 2 SOUR @S6505@
+0 @I6655@ INDI
+1 NAME Яков Григорьевич /Пирожков/
+2 GIVN Яков Григорьевич
+2 SURN Пирожков
+2 ROMN Yakov Grigoryevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Grigoryevich
+3 SURN Pirozhkov
+2 SOUR @S6533@
+2 SOUR @S6536@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6533@
+1 SOUR @S6536@
+1 BIRT
+2 DATE 1879
+2 SOUR @S6533@
+2 SOUR @S6536@
+1 EVEN
+2 TYPE Высылка из хутора Зорино в Каргасокский район
+2 DATE 1931
+2 SOUR @S6533@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1948
+2 SOUR @S6533@
+1 NOTE Жена Агафья Матвеевна. Федора Давыдовна названа снохой, Евсей Васильевич внуком. Муж Федоры не назван.
+2 SOUR @S6533@
+2 SOUR @S6536@
+1 FAMS @F5888@
+1 FAMS @F5889@
+0 @I6656@ INDI
+1 NAME Агафья Матвеевна
+2 GIVN Агафья Матвеевна
+2 ROMN Agafya Matveevna
+3 TYPE Cyrillic transliteration
+3 GIVN Agafya Matveevna
+2 SOUR @S6533@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6533@
+1 BIRT
+2 DATE 1881
+2 SOUR @S6533@
+1 NOTE Жена Якова. В семейном перечне нет фамилии Агафьи. У одноимённой Пирожковой в указателе УВД другой год рождения.
+2 SOUR @S6533@
+1 FAMS @F5888@
+0 @I6657@ INDI
+1 NAME Василий Яковлевич
+2 GIVN Василий Яковлевич
+2 ROMN Vasiliy Yakovlevich
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Yakovlevich
+2 SOUR @S6533@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6533@
+1 BIRT
+2 DATE 1900
+2 SOUR @S6533@
+1 NOTE В списке детей Якова Григорьевича Пирожкова записано только имя. Отчество восстановлено по имени отца.
+2 SOUR @S6533@
+1 FAMC @F5889@
+1 FAMS @F5890@
+0 @I6658@ INDI
+1 NAME Илья Яковлевич
+2 GIVN Илья Яковлевич
+2 ROMN Ilya Yakovlevich
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Yakovlevich
+2 SOUR @S6533@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6533@
+1 BIRT
+2 DATE 1904
+2 SOUR @S6533@
+1 NOTE В списке детей Якова Григорьевича Пирожкова записано только имя. Отчество восстановлено по имени отца.
+2 SOUR @S6533@
+1 FAMC @F5889@
+0 @I6659@ INDI
+1 NAME Варвара Яковлевна
+2 GIVN Варвара Яковлевна
+2 ROMN Varvara Yakovlevna
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Yakovlevna
+2 SOUR @S6533@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6533@
+1 BIRT
+2 DATE 1904
+2 SOUR @S6533@
+1 NOTE В списке детей Якова Григорьевича Пирожкова записано только имя. Отчество восстановлено по имени отца.
+2 SOUR @S6533@
+1 FAMC @F5889@
+0 @I6660@ INDI
+1 NAME Федора Давыдовна
+2 GIVN Федора Давыдовна
+2 ROMN Fedora Davydovna
+3 TYPE Cyrillic transliteration
+3 GIVN Fedora Davydovna
+2 SOUR @S6533@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6533@
+1 BIRT
+2 DATE 1906
+2 SOUR @S6533@
+1 NOTE Сноха Якова Григорьевича Пирожкова. Не указано, чьей женой она была и кто мать Евсея.
+2 SOUR @S6533@
+0 @I6661@ INDI
+1 NAME Евсей Васильевич
+2 GIVN Евсей Васильевич
+2 ROMN Evsey Vasilyevich
+3 TYPE Cyrillic transliteration
+3 GIVN Evsey Vasilyevich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6533@
+1 BIRT
+2 DATE 1929
+1 FAMC @F5890@
+0 @I6662@ INDI
+1 NAME Прасковья Викуловна /Пирожкова/
+2 GIVN Прасковья Викуловна
+2 SURN Пирожкова
+2 ROMN Praskovya Vikulovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Vikulovna
+3 SURN Pirozhkova
+2 SOUR @S6534@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6534@
+1 BIRT
+2 DATE 1886
+2 SOUR @S6534@
+1 EVEN
+2 TYPE Высылка из хутора Зорино в Каргасокский район
+2 DATE 1931
+2 SOUR @S6534@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1946
+2 SOUR @S6534@
+1 NOTE Иван Архипович записан сыном, Евдокия Михайловна снохой, Анна, Антонина, Валентина и Зинаида внуками.
+2 SOUR @S6534@
+1 FAMS @F5891@
+0 @I6663@ INDI
+1 NAME Иван Архипович /Пирожков/
+2 GIVN Иван Архипович
+2 SURN Пирожков
+2 ROMN Ivan Arkhipovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Arkhipovich
+3 SURN Pirozhkov
+2 SOUR @S6534@
+2 SOUR @S6537@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6534@
+1 SOUR @S6537@
+1 BIRT
+2 DATE 1909
+2 SOUR @S6534@
+2 SOUR @S6537@
+1 NOTE Сын Прасковьи Викуловны. Указатель УВД называет Ивана Архиповича Пирожкова того же года из Зорина.
+2 SOUR @S6534@
+2 SOUR @S6537@
+1 FAMC @F5891@
+1 FAMS @F5892@
+1 FAMS @F5893@
+0 @I6664@ INDI
+1 NAME Евдокия Михайловна /Пирожкова/
+2 GIVN Евдокия Михайловна
+2 SURN Пирожкова
+2 ROMN Evdokiya Mikhaylovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Mikhaylovna
+3 SURN Pirozhkova
+2 SOUR @S6534@
+2 SOUR @S6538@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6534@
+1 SOUR @S6538@
+1 BIRT
+2 DATE 1910
+2 SOUR @S6534@
+2 SOUR @S6538@
+1 NOTE Сноха Прасковьи Викуловны. В записи нет имени мужа. Родство с Евдокией Минеевной Неустроевой не установлено.
+2 SOUR @S6534@
+2 SOUR @S6538@
+1 FAMS @F5892@
+0 @I6665@ INDI
+1 NAME Анна Ивановна /Пирожкова/
+2 GIVN Анна Ивановна
+2 SURN Пирожкова
+2 ROMN Anna Ivanovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Ivanovna
+3 SURN Pirozhkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6534@
+1 SOUR @S6539@
+1 BIRT
+2 DATE 1926
+1 FAMC @F5893@
+0 @I6666@ INDI
+1 NAME Антонина
+2 GIVN Антонина
+2 ROMN Antonina
+3 TYPE Cyrillic transliteration
+3 GIVN Antonina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6534@
+1 BIRT
+2 DATE 1932
+1 FAMC @F5893@
+0 @I6667@ INDI
+1 NAME Валентина Ивановна /Пирожкова/
+2 GIVN Валентина Ивановна
+2 SURN Пирожкова
+2 ROMN Valentina Ivanovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Ivanovna
+3 SURN Pirozhkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6534@
+1 SOUR @S6541@
+1 BIRT
+2 DATE 1935
+1 FAMC @F5893@
+0 @I6668@ INDI
+1 NAME Зинаида Ивановна /Пирожкова/
+2 GIVN Зинаида Ивановна
+2 SURN Пирожкова
+2 ROMN Zinaida Ivanovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida Ivanovna
+3 SURN Pirozhkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6534@
+1 SOUR @S6542@
+1 BIRT
+2 DATE 1937
+1 FAMC @F5893@
+0 @I6669@ INDI
+1 NAME Степанида Федоровна /Пирожкова/
+2 GIVN Степанида Федоровна
+2 SURN Пирожкова
+2 ROMN Stepanida Fedorovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepanida Fedorovna
+3 SURN Pirozhkova
+2 SOUR @S6535@
+2 SOUR @S6543@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6535@
+1 SOUR @S6543@
+1 BIRT
+2 DATE 1887
+2 SOUR @S6535@
+2 SOUR @S6543@
+1 EVEN
+2 TYPE Высылка из села Тараданово в посёлок Щучий Мыс
+2 DATE 1931
+2 SOUR @S6535@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1950
+2 SOUR @S6535@
+1 NOTE Александр 1941 года перечислен под рубрикой «дети», через шесть лет после смерти мужа. Его родители не установлены.
+2 SOUR @S6535@
+2 SOUR @S6543@
+1 FAMS @F5894@
+1 FAMS @F5895@
+0 @I6670@ INDI
+1 NAME Иван Викулович /Пирожков/
+2 GIVN Иван Викулович
+2 SURN Пирожков
+2 ROMN Ivan Vikulovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vikulovich
+3 SURN Pirozhkov
+2 SOUR @S6535@
+2 SOUR @S6544@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6535@
+1 SOUR @S6544@
+1 BIRT
+2 DATE 1886
+2 SOUR @S6535@
+2 SOUR @S6544@
+1 DEAT
+2 DATE 1935
+2 SOUR @S6535@
+1 FAMS @F5894@
+0 @I6671@ INDI
+1 NAME Михаил Иванович /Пирожков/
+2 GIVN Михаил Иванович
+2 SURN Пирожков
+2 ROMN Mikhail Ivanovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanovich
+3 SURN Pirozhkov
+2 SOUR @S6535@
+2 SOUR @S6545@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6535@
+1 SOUR @S6545@
+1 BIRT
+2 DATE 1914
+2 SOUR @S6535@
+2 SOUR @S6545@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1942
+2 SOUR @S6535@
+1 NOTE В перечне детей Степаниды указаны имя и год. Фамилия и отчество по совпадающей группе из восьми записей УВД.
+2 SOUR @S6535@
+2 SOUR @S6545@
+1 FAMC @F5895@
+1 FAMS @F5896@
+0 @I6672@ INDI
+1 NAME Валентина Ивановна /Пирожкова/
+2 GIVN Валентина Ивановна
+2 SURN Пирожкова
+2 ROMN Valentina Ivanovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Ivanovna
+3 SURN Pirozhkova
+2 SOUR @S6535@
+2 SOUR @S6546@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6535@
+1 SOUR @S6546@
+1 BIRT
+2 DATE 1921
+2 SOUR @S6535@
+2 SOUR @S6546@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1941
+2 SOUR @S6535@
+1 NOTE В перечне детей Степаниды указаны имя и год. Фамилия и отчество по совпадающей группе из восьми записей УВД.
+2 SOUR @S6535@
+2 SOUR @S6546@
+1 FAMC @F5895@
+0 @I6673@ INDI
+1 NAME Марина Ивановна /Пирожкова/
+2 GIVN Марина Ивановна
+2 SURN Пирожкова
+2 ROMN Marina Ivanovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marina Ivanovna
+3 SURN Pirozhkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6535@
+1 SOUR @S6547@
+1 BIRT
+2 DATE 1925
+1 FAMC @F5895@
+0 @I6674@ INDI
+1 NAME Анна Ивановна /Пирожкова/
+2 GIVN Анна Ивановна
+2 SURN Пирожкова
+2 ROMN Anna Ivanovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Ivanovna
+3 SURN Pirozhkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6535@
+1 SOUR @S6548@
+1 BIRT
+2 DATE 1927
+1 FAMC @F5895@
+0 @I6675@ INDI
+1 NAME Анатолий Иванович /Пирожков/
+2 GIVN Анатолий Иванович
+2 SURN Пирожков
+2 ROMN Anatoliy Ivanovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Ivanovich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6535@
+1 SOUR @S6549@
+1 BIRT
+2 DATE 1929
+1 FAMC @F5895@
+0 @I6676@ INDI
+1 NAME Александр
+2 GIVN Александр
+2 ROMN Aleksandr
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6535@
+1 BIRT
+2 DATE 1941
+1 FAMC @F5896@
+0 @F5888@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6655@
+1 WIFE @I6656@
+1 SOUR @S6533@
+0 @F5889@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6655@
+1 CHIL @I6657@
+2 SOUR @S6533@
+3 PAGE Состав семьи, Василий, 1900 г. р.
+1 CHIL @I6658@
+2 SOUR @S6533@
+3 PAGE Состав семьи, Илья, 1904 г. р.
+1 CHIL @I6659@
+2 SOUR @S6533@
+3 PAGE Состав семьи, Варвара, 1904 г. р.
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S6533@
+1 NOTE Дети перечислены у Якова. Их мать отдельно не названа.
+0 @F5890@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6657@
+1 CHIL @I6661@
+2 SOUR @S6533@
+3 PAGE Состав семьи, Евсей, 1929 г. р.
+1 SOUR @S6533@
+1 NOTE Евсей Васильевич назван внуком Якова. В семье один Василий. Другой отец возможен. Проверить рождение 1929 г.
+0 @F5891@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6662@
+1 CHIL @I6663@
+2 SOUR @S6534@
+3 PAGE Состав семьи, Иван, 1909 г. р.
+1 SOUR @S6534@
+0 @F5892@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6663@
+1 WIFE @I6664@
+1 SOUR @S6534@
+1 SOUR @S6537@
+1 SOUR @S6538@
+1 NOTE В семье один сын и одна сноха. Муж не указан. Проверить брак по книгам Зорина.
+0 @F5893@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6663@
+1 CHIL @I6665@
+2 SOUR @S6534@
+3 PAGE Состав семьи, Анна, 1926 г. р.
+2 SOUR @S6539@
+1 CHIL @I6666@
+2 SOUR @S6534@
+3 PAGE Состав семьи, Антонина, 1932 г. р.
+2 SOUR @S6540@
+1 CHIL @I6667@
+2 SOUR @S6534@
+3 PAGE Состав семьи, Валентина, 1935 г. р.
+2 SOUR @S6541@
+1 CHIL @I6668@
+2 SOUR @S6534@
+3 PAGE Состав семьи, Зинаида, 1937 г. р.
+2 SOUR @S6542@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S6534@
+1 SOUR @S6537@
+1 NOTE У Прасковьи один названный сын Иван. У четырёх вероятных внучек в указателе отчество Ивановна. Нужны акты рождения.
+0 @F5894@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6670@
+1 WIFE @I6669@
+1 SOUR @S6535@
+0 @F5895@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6669@
+1 CHIL @I6671@
+2 SOUR @S6535@
+3 PAGE Состав семьи, Михаил, 1914 г. р.
+1 CHIL @I6672@
+2 SOUR @S6535@
+3 PAGE Состав семьи, Валентина, 1921 г. р.
+1 CHIL @I6673@
+2 SOUR @S6535@
+3 PAGE Состав семьи, Марина, 1925 г. р.
+1 CHIL @I6674@
+2 SOUR @S6535@
+3 PAGE Состав семьи, Анна, 1927 г. р.
+1 CHIL @I6675@
+2 SOUR @S6535@
+3 PAGE Состав семьи, Анатолий, 1929 г. р.
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S6535@
+1 NOTE В записи Степаниды дети перечислены по именам. Отчества согласуются с именем её мужа, отцовство требует проверки.
+0 @F5896@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6671@
+1 CHIL @I6676@
+2 SOUR @S6535@
+3 PAGE Состав семьи, Александр, 1941 г. р.
+2 SOUR @S6550@
+1 SOUR @S6535@
+1 SOUR @S6545@
+1 SOUR @S6550@
+1 NOTE Александр мог быть внуком Степаниды. В указателе есть Александр Михайлович. Проверить акт 1941 г. по Щучьему Мысу.
 0 @F5868@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6598@
@@ -46068,4 +46595,79 @@
 1 TITL «Мемориал». Алфавитный указатель. Немыкин Иван Эмануилович (1889)
 1 PUBL Электронная выписка. УВД Белгородской обл.
 1 NOTE https://web.archive.org/web/20250811022114id_/https://lists.memo.ru/d24/f223.htm#n154
+0 @S6533@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 3. Яков Григорьевич Пирожков. «Мемориал», № 1600273
+1 PUBL Хутор Зорино. Жена, трое детей, сноха и внук. Снят с учёта в 1948 г.
+1 NOTE https://web.archive.org/web/20211130150136id_/https://base.memo.ru/person/show/1600273
+1 NOTE https://base.memo.ru/person/show/1600273
+0 @S6534@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 3. Прасковья Викуловна Пирожкова. «Мемориал», № 1600274
+1 PUBL Хутор Зорино. Сын, сноха и четверо внуков. Снята с учёта в 1946 г.
+1 NOTE https://web.archive.org/web/20211130150152id_/https://base.memo.ru/person/show/1600274
+1 NOTE https://base.memo.ru/person/show/1600274
+0 @S6535@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 3. Степанида Федоровна Пирожкова. «Мемориал», № 1600275
+1 PUBL Тараданово. Муж и шесть имён под рубрикой «дети». Снята с учёта в 1950 г.
+1 NOTE https://web.archive.org/web/20211130150152id_/https://base.memo.ru/person/show/1600275
+1 NOTE https://base.memo.ru/person/show/1600275
+0 @S6536@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожков Яков Григорьевич
+1 PUBL Родился в 1879 г. Проживал: Новосибирская обл., Сузунский р-н. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20250513195137id_/https://lists.memo.ru/d26/f303.htm#n102
+0 @S6537@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожков Иван Архипович
+1 PUBL Родился в 1909 г. Проживал: Новосибирская обл., с. Зорино. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20250513195137id_/https://lists.memo.ru/d26/f303.htm#n47
+0 @S6538@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожкова Евдокия Михайловна
+1 PUBL Родилась в 1910 г. Проживала: Новосибирская обл., с. Зорино. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20240223171012id_/https://lists.memo.ru/d26/f304.htm#n19
+0 @S6539@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожкова Анна Ивановна
+1 PUBL Родилась в 1926 г. Проживала: Новосибирская обл., с. Зорино. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20240223171012id_/https://lists.memo.ru/d26/f304.htm#n6
+0 @S6540@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожкова Антонида Ивановна
+1 PUBL Родилась в 1932 г., Томская обл., на спецпоселении; Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20240223171012id_/https://lists.memo.ru/d26/f304.htm#n9
+0 @S6541@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожкова Валентина Ивановна
+1 PUBL Родилась в 1935 г., Томская обл., на спецпоселении; Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20240223171012id_/https://lists.memo.ru/d26/f304.htm#n12
+0 @S6542@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожкова Зинаида Ивановна
+1 PUBL Родилась в 1937 г., Томская обл., на спецпоселении; Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20240223171012id_/https://lists.memo.ru/d26/f304.htm#n28
+0 @S6543@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожкова Степанида Федоровна
+1 PUBL Родилась в 1887 г. Проживала: Новосибирская обл.. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20240223171012id_/https://lists.memo.ru/d26/f304.htm#n51
+0 @S6544@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожков Иван Викулович
+1 PUBL Родился в 1886 г. Проживал: Новосибирская обл.. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20250513195137id_/https://lists.memo.ru/d26/f303.htm#n48
+0 @S6545@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожков Михаил Иванович
+1 PUBL Родился в 1914 г. Проживал: Новосибирская обл.. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20250513195137id_/https://lists.memo.ru/d26/f303.htm#n66
+0 @S6546@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожкова Валентина Ивановна
+1 PUBL Родилась в 1921 г. Проживала: Новосибирская обл.. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20240223171012id_/https://lists.memo.ru/d26/f304.htm#n11
+0 @S6547@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожкова Марина Ивановна
+1 PUBL Родилась в 1925 г. Проживала: Новосибирская обл.. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20240223171012id_/https://lists.memo.ru/d26/f304.htm#n33
+0 @S6548@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожкова Анна Ивановна
+1 PUBL Родилась в 1927 г. Проживала: Новосибирская обл.. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20240223171012id_/https://lists.memo.ru/d26/f304.htm#n7
+0 @S6549@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожков Анатолий Иванович
+1 PUBL Родился в 1929 г. Проживал: Новосибирская обл.. Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20250513195137id_/https://lists.memo.ru/d26/f303.htm#n10
+0 @S6550@ SOUR
+1 TITL «Мемориал». Алфавитный указатель по данным УВД Томской области. Пирожков Александр Михайлович
+1 PUBL Родился в 1941 г., Томская обл., на спецпоселении; Дата в графе решения не устанавливает день отправки.
+1 NOTE https://web.archive.org/web/20250513195137id_/https://lists.memo.ru/d26/f303.htm#n5
 0 TRLR
