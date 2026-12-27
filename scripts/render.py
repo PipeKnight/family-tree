@@ -98,6 +98,7 @@ def historical_date(value, cutoff):
 
 NAME_PART = r"[^\W\d_]+(?:[ '’\-][^\W\d_]+)*"
 PLAIN_NAME = re.compile(rf"(?P<given>{NAME_PART})(?: /(?P<surname>{NAME_PART})/)?")
+SURNAME_ONLY = re.compile(rf"/(?P<surname>{NAME_PART})/")
 LETTER = r"[^\W\d_]"
 MASK_PART = rf"{LETTER}\*\*\*{LETTER}"
 MASKED_NAME = re.compile(rf"(?:Имя неизвестно|{MASK_PART}(?: {MASK_PART})?(?: /{MASK_PART}/)?)")
@@ -240,12 +241,12 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 
 
-def public_name_parts(name, key, *, romanized=False, name_type='', surname_evidence=False, source_refs=()):
+def public_name_parts(name, key, *, romanized=False, surname_only=False, name_type='', surname_evidence=False, source_refs=()):
     """Check that optional components do not carry extra identifying data."""
-    match = PLAIN_NAME.fullmatch(name.value)
+    match = (SURNAME_ONLY if surname_only else PLAIN_NAME).fullmatch(name.value)
     if not match:
         raise ValueError(f"{key}: invalid NAMEONLY name")
-    expected = {"GIVN": match["given"]}
+    expected = {} if surname_only else {"GIVN": match["given"]}
     if match["surname"]:
         expected["SURN"] = match["surname"]
     if romanized:
@@ -259,13 +260,15 @@ def public_name_parts(name, key, *, romanized=False, name_type='', surname_evide
     seen = set()
     for part in name.children:
         if part.tag == "ROMN" and not romanized and part.tag not in seen:
-            public_name_parts(part, key, romanized=True)
+            public_name_parts(part, key, romanized=True, surname_only=surname_only)
         elif (name_type == "married" and part.tag == "SOUR" and part.tag not in seen
               and not part.children and part.value in source_refs and XREF.fullmatch(part.value)):
             pass
         elif part.tag not in expected or part.tag in seen or part.children or part.value != expected[part.tag]:
             raise ValueError(f"{key}: invalid or unsupported NAMEONLY name component")
         seen.add(part.tag)
+    if surname_only and "SURN" not in seen:
+        raise ValueError(f"{key}: surname-only record requires a matching SURN")
     if romanized and seen != expected.keys():
         raise ValueError(f"{key}: ROMN requires a TYPE and mirrored name components")
     if name_type and "TYPE" not in seen:
@@ -403,6 +406,10 @@ def public_mode(node, key, source_refs=()):
             raise ValueError(f"{key}: duplicate GRANDPARENT field")
     names = node.all("NAME")
     mask_or_name = MASKED_NAME if mode == "MASKED" else PLAIN_NAME
+    # Some military reports identify the spouse by surname alone.
+    surname_only = mode == "NAMEONLY" and len(names) == 1 and names[0].value.startswith("/")
+    if surname_only:
+        mask_or_name = SURNAME_ONLY
     minimized = mode in {"NAMEONLY", "GRANDPARENT"}
     married_names = [name for name in names if name.get("TYPE") == "married"]
     if minimized and (len(married_names) > 1 or (married_names and node.get("SEX") != "F")):
@@ -421,7 +428,8 @@ def public_mode(node, key, source_refs=()):
                 name_type = item.get("TYPE")
                 if item is not names[0] and name_type not in {"maiden", "married"}:
                     raise ValueError(f"{key}: unsupported alternate name in {mode} person")
-                public_name_parts(item, key, name_type=name_type if name_type in {"maiden", "married"} else "",
+                public_name_parts(item, key, surname_only=surname_only,
+                                  name_type=name_type if name_type in {"maiden", "married"} else "",
                                   surname_evidence=name_type != "married", source_refs=source_refs)
         elif item.tag == "ASSO":
             association_kind(item, minimized=True)
