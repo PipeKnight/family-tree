@@ -21,9 +21,10 @@ HISTORICAL_ESTIMATED_BIRTH = 1918
 # Intentionally conservative: a recent death, even when genuine, is not
 # needed for this historical-only public prototype.
 HISTORICAL_DEATH = 1975
-# Reviewed dates transcribed from headstones and the Suzun memorial for named historical profiles.
+# Reviewed dates transcribed from headstones and regional memorial records for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
 VETTED_HISTORICAL_DATES = {
+    "@I6629@": ("1927", "21 NOV 2014"),  # Iskitim Book of Memory, record 659
     "@I6536@": ("1927", "BET 1944 AND 1945"),  # Suzun Memorial, record 4734
     "@I6519@": ("4 JAN 1923", "19 JUN 2011"),  # Suzun Memorial, record 2632
     "@I5955@": ("26 AUG 1920", "22 APR 2005"),

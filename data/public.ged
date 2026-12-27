@@ -39101,6 +39101,110 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6448@
+0 @I6628@ INDI
+1 NAME Ф /Пирожников/
+2 GIVN Ф
+2 SURN Пирожников
+2 ROMN F /Pirozhnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN F
+3 SURN Pirozhnikov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6455@
+1 SOUR @S6456@
+1 SOUR @S6457@
+1 BIRT
+2 DATE 1927
+2 SOUR @S6455@
+2 SOUR @S6456@
+1 DEAT
+2 DATE 1946
+2 SOUR @S6455@
+2 SOUR @S6456@
+1 BURI
+2 PLAC Цзиньчжоу, Далянь, Китай
+1 NOTE В списках только инициал Ф. Участок 1, захоронение 7. В списках звание неизвестно, в указателе младший сержант.
+2 SOUR @S6457@
+1 ASSO @I6536@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6457@
+2 SOUR @S6336@
+2 NOTE Совпадают инициал и год, близки названия мест. Различаются фамилия, звание и год смерти. Проверить по донесению.
+0 @I6629@ INDI
+1 NAME Анатолий Иванович /Пирожков/
+2 GIVN Анатолий Иванович
+2 SURN Пирожков
+2 ROMN Anatoliy Ivanovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Ivanovich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6458@
+1 SOUR @S6459@
+1 SOUR @S6460@
+1 SOUR @S6461@
+1 BIRT
+2 DATE 1927
+2 PLAC Зорино
+2 SOUR @S6459@
+2 SOUR @S6458@
+3 PAGE Только год. В книге нет названия села.
+1 DEAT
+2 DATE 21 NOV 2014
+2 SOUR @S6458@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призыв, Сузунский РВК
+2 DATE 25 NOV 1944
+2 SOUR @S6460@
+2 SOUR @S6461@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Гвардии рядовой, 56 гв. сп
+2 SOUR @S6460@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За боевые заслуги»
+2 SOUR @S6460@
+2 SOUR @S6461@
+1 NOTE Служба на Дальнем Востоке по книге Искитима. Полный тёзка работал в «Победе». Для сверки нужен год рождения комбайнера.
+2 SOUR @S6458@
+2 SOUR @S6462@
+0 @I6630@ INDI
+1 NAME Анатолий Иванович /Пирожков/
+2 GIVN Анатолий Иванович
+2 SURN Пирожков
+2 ROMN Anatoliy Ivanovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Ivanovich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6462@
+1 SOUR @S6463@
+1 SOUR @S6464@
+1 SOUR @S6465@
+1 ASSO @I6629@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6464@
+2 SOUR @S6459@
+0 @I6631@ INDI
+1 NAME Илья Петрович /Пирожков/
+2 GIVN Илья Петрович
+2 SURN Пирожков
+2 ROMN Ilya Petrovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Petrovich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6463@
 0 @F5868@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6598@
@@ -44754,4 +44858,48 @@
 1 TITL ГАНО. Карпов Иван Васильевич
 1 PUBL Указатель по тому же выпуску 4. Только для сопоставления дат с записью Павла Арсенова.
 1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/377335/
+0 @S6455@ SOUR
+1 TITL ОБД «Мемориал», 84130592. Пирожников Ф.
+1 PUBL Скан. Список по участкам на 20.03.2008, с. 28, кадр 31, последняя запись. Годы 1927–1946.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=84130592
+0 @S6456@ SOUR
+1 TITL ОБД «Мемориал», 1155162072. Пирожников Ф.
+1 PUBL Скан. КНР, Далянь, район Цзиньчжоу, гора Наньшань. Кадр 227, с. 10, № 255. Звание неизвестно.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1155162072
+0 @S6457@ SOUR
+1 TITL Российские захоронения в Китае. Карточка 11322, Пирожников Ф.
+1 PUBL Указатель по надписи и ГИС «Память народа». Участок 1, захоронение 7. Здесь указан младший сержант.
+1 NOTE https://rusmemorialinchina.ru/province-liaoning/city-dalian/jinzhou-disctrict-soldiers-cemetery-1904-05_1945-55/buried-list/personal-card?ID=11322
+0 @S6458@ SOUR
+1 TITL Книга памяти города Искитима. № 659, Пирожков Анатолий Иванович
+1 PUBL Городской указатель. Рождение записано 11/4/1927, месяц и день требуют сверки. Сузунский РВК, ноябрь 1944. Смерть 21.11.2014.
+1 NOTE https://voini-iskitimtsi.iskmuseum.ru/kniga-pamjati.html
+0 @S6459@ SOUR
+1 TITL Анатолий Иванович Пирожков. Картотека награждений, 1101066447
+1 PUBL Указатель по ЦАМО, шкаф 68, ящик 2. Зорино, 1927, служба с 1944 г., гвардии рядовой.
+1 NOTE https://poisk.re/awards/cards/1101066447
+0 @S6460@ SOUR
+1 TITL Анатолий Иванович Пирожков. Медаль «За боевые заслуги», 37513822
+1 PUBL Указатель по ЦАМО, ф. 33. Оп. 687572, д. 2693. 56 гв. сп. Сузунский РВК, 25.11.1944. Число награждений не установлено.
+1 NOTE https://poisk.re/awards/37513822
+0 @S6461@ SOUR
+1 TITL Анатолий Иванович Пирожков. Медаль «За боевые заслуги», 45524462
+1 PUBL Указатель по ЦАМО, ф. 33. Оп. 717037, д. 275. Сузунский РВК, 25.11.1944. Число награждений не установлено.
+1 NOTE https://poisk.re/awards/45524462
+0 @S6462@ SOUR
+1 TITL ГАНО. Комбайнер Анатолий Иванович Пирожков, колхоз «Победа»
+1 PUBL Именной указатель, Р-1020, оп. 2, д. 1758, л. 3. Постановление от 24.03.1970 № 55/157/3.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/489969/
+0 @S6463@ SOUR
+1 TITL «Новая жизнь», Сузун, 1970, № 108, с. 3
+1 PUBL Распознанный текст НГОНБ. 10 сентября. Два механизатора, Илья Петрович и Анатолий Иванович Пирожковы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1970/108/3/
+0 @S6464@ SOUR
+1 TITL «Новая жизнь», Сузун, 1972, № 122, с. 1
+1 PUBL Распознанный текст НГОНБ. 10 октября. Комбайнеры второй бригады «Победы» в Зорине. Анатолий Иванович Пирожков.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/122/
+0 @S6465@ SOUR
+1 TITL «Новая жизнь», Сузун, 1984, № 83, с. 3
+1 PUBL Распознанный текст НГОНБ. 12 июля. Механизатор Анатолий Иванович Пирожков в колхозе «Победа».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1984/083/3/
 0 TRLR

@@ -150,6 +150,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анастасия Фёдоровна Арсенова | Anastasiya Fyodorovna Arsenova | Арсенова Анастасия Фёдоровна |
 | Анастасия Яковлева | Anastasia Yakovleva |  |
 | Анатолий Васильевич Ревягин | Anatoliy Vasilevich Revyagin | Ревягин Анатолий Васильевич |
+| Анатолий Иванович Пирожков | Anatoliy Ivanovich Pirozhkov | Пирожков Анатолий Иванович |
 | Анатолий Михайлович Врясов | Anatoliy Mikhaylovich Vryasov | Врясов Анатолий Михайлович |
 | Анатолий Неустроев | Anatoliy Neustroev |  |
 | Анатолий Ревягин | Anatoliy Revyagin |  |
@@ -714,6 +715,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Илья Ермилов | Ilya Ermilov |  |
 | Илья Михайлович Капустин | Ilya Mikhailovich Kapustin | Капустин Илья Михайлович |
 | Илья Петров | Ilya Petrov |  |
+| Илья Петрович Пирожков | Ilya Petrovich Pirozhkov | Пирожков Илья Петрович |
 | Илья Савельев Маслеников | Ilya Savelev Maslenikov | Маслеников Илья Савельев |
 | Илья Фёдоров | Ilya Fyodorov |  |
 | Имя неизвестно |  |  |
@@ -1371,6 +1373,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ульяна Врясова | Ulyana Vryasova |  |
 | Ульяна Кирилова | Ulyana Kirilova |  |
 | Устина Карповна | Ustina Karpovna |  |
+| Ф Пирожников | F Pirozhnikov |  |
 | Фаиза Никит. Неустроева | Faiza Nikit. Neustroeva | Неустроева Фаиза Никит. |
 | Федор Дмитриевич Неустроев | Fedor Dmitrievich Neustroev | Неустроев Федор Дмитриевич |
 | Федор Мартисович Арсенов | Fedor Martisovich Arsenov | Арсенов Федор Мартисович |

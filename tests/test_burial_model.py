@@ -32,7 +32,7 @@ class BurialModelTests(unittest.TestCase):
             "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938",
         })
         # Both casualty lists give the first burial, not the place of death.
         self.assertEqual(people["p1894"]["name"], "Василий Тимофеевич Пирожков")
@@ -58,6 +58,10 @@ class BurialModelTests(unittest.TestCase):
         self.assertEqual(people["p1835"]["burial"], {
             "date": "", "place": "город Балаклея, Балаклейский район, Харьковская область, Украинская ССР, СССР",
         })
+        # Two lists give only the initial. The comparison with p1846 is unresolved.
+        self.assertEqual(people["p1938"]["name"], "Ф Пирожников")
+        self.assertEqual(people["p1938"]["death"], {"date": "1946", "place": ""})
+        self.assertEqual(people["p1938"]["burial"], {"date": "", "place": "Цзиньчжоу, Далянь, Китай"})
         # Loss report 4968 identifies the original burial, not the place of death.
         self.assertEqual(people["p1516"]["name"], "Михаил Иванович Сумин")
         self.assertEqual(people["p1516"]["death"], {"date": "21 JAN 1943", "place": ""})
