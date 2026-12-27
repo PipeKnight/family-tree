@@ -393,6 +393,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евфросиния Феодоровна | Evfrosiniya Feodorovna |  |
 | Евфросиния Яковлева | Evfrosiniya Yakovleva |  |
 | Егор | Egor |  |
+| Егор Андреевич Неустроев | Egor Andreevich Neustroev | Неустроев Егор Андреевич |
 | Егор Афанасьев | Yegor Afanasyev |  |
 | Егор Давыдов | Yegor Davydov |  |
 | Егор Матвеев Маслеников | Egor Matveev Maslenikov | Маслеников Егор Матвеев |
@@ -611,6 +612,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мавра Алексеева | Mavra Alekseeva |  |
 | Мавра Афанасьева | Mavra Afanasyeva |  |
 | Макар Иванович Лупашин | Makar Ivanovich Lupashin | Лупашин Макар Иванович |
+| Макар Кузьмич Неустроев | Makar Kuzmich Neustroev | Неустроев Макар Кузьмич |
 | Макар Родионов | Makar Rodionov |  |
 | Макар Фёдоров Меринов | Makar Fyodorov Merinov | Меринов Макар Фёдоров |
 | Макарий Иванов Лупашин | Makarii Ivanov Lupashin | Лупашин Макарий Иванов |
@@ -785,6 +787,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Осип Ефимович Маслеников | Osip Efimovich Maslenikov | Маслеников Осип Ефимович |
 | Осип Кондратьев | Osip Kondratyev |  |
 | Осип Матвеев | Osip Matveyev |  |
+| Осип Степанович Неустроев | Osip Stepanovich Neustroev | Неустроев Осип Степанович |
 | Осип Фёдорович Лупашин | Osip Fyodorovich Lupashin | Лупашин Осип Фёдорович |
 | Офимья Ефимова Масленикова | Ofimya Efimova Maslenikova | Масленикова Офимья Ефимова |
 | Офимья Михайлова | Ofimya Mikhaylova |  |
@@ -795,6 +798,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Павел Ефимов | Pavel Efimov |  |
 | Павел Ефимович Ломанов | Pavel Efimovich | Ломанов Павел Ефимович |
 | Павел Ильин | Pavel Ilyin |  |
+| Павел Михайлович Неустроев | Pavel Mikhailovich Neustroev | Неустроев Павел Михайлович |
 | Павел Николаев | Pavel Nikolaev |  |
 | Павел Осипович Масленников | Pavel Osipovich Maslennikov | Масленников Павел Осипович |
 | Павел Панфилов | Pavel Panfilov |  |
