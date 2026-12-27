@@ -30832,6 +30832,12 @@
 2 SOUR @S5850@
 2 SOUR @S5818@
 2 SOUR @S5566@
+1 ASSO @I6282@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5859@
+2 SOUR @S5860@
+2 SOUR @S5566@
 0 @I6150@ INDI
 1 NAME Василий /Неустроев/
 2 GIVN Василий
@@ -32765,6 +32771,12 @@
 2 SOUR @S5850@
 2 SOUR @S5818@
 2 SOUR @S5566@
+1 ASSO @I6282@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5859@
+2 SOUR @S5860@
+2 SOUR @S5850@
 0 @I6278@ INDI
 1 NAME Галина /Неустроева/
 2 GIVN Галина
@@ -32806,6 +32818,43 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5810@
 2 SOUR @S5855@
+0 @I6281@ INDI
+1 NAME Дмитрий /Неустроев/
+2 GIVN Дмитрий
+2 SURN Неустроев
+2 ROMN Dmitriy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5858@
+0 @I6282@ INDI
+1 NAME Петр /Неустроев/
+2 GIVN Петр
+2 SURN Неустроев
+2 ROMN Petr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5859@
+1 SOUR @S5860@
+1 ASSO @I6149@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5859@
+2 SOUR @S5860@
+2 SOUR @S5566@
+1 ASSO @I6277@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5859@
+2 SOUR @S5860@
+2 SOUR @S5850@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -35432,4 +35481,16 @@
 1 TITL «Колхозная правда», Сузун, 1958, № 86, с. 1. Скан НГОНБ
 1 PUBL В первом отделении Шарчинского совхоза на косовице Геннадий Салыгин и Николай Неустроев. Сопоставлено по имени, отделению и работе.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/086/
+0 @S5858@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 104, с. 1. Скан НГОНБ
+1 PUBL 29 августа. Г. Налимов. В первом отделении Шарчинского совхоза Дмитрий Неустроев и Виталий Сидоров ведут сцеп двух комбайнов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/104/
+0 @S5859@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 140, с. 1. Скан НГОНБ
+1 PUBL 23 ноября. «У ремонтников совхоза». Алексей Любин и Петр Неустроев, Шарчинский совхоз.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/140/
+0 @S5860@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 151, с. 3. Скан НГОНБ
+1 PUBL К. Лазарев. В Шарчинском совхозе слесарь Петр Неустроев занят на сборке машин. Отдельно упомянуты двое Неустроевых на ремонте дизелей.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/151/3/
 0 TRLR

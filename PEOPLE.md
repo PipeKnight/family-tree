@@ -398,6 +398,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Артемьевич Неустроев | Dmitriy Artemyevich Neustroev | Неустроев Дмитрий Артемьевич |
 | Дмитрий Васильевич Неустроев | Dmitriy Vasilyevich Neustroev | Неустроев Дмитрий Васильевич |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
+| Дмитрий Неустроев | Dmitriy Neustroev |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
 | Дмитрий Покровский |  |  |
 | Дмитрий Ревягин | Dmitriy Revyagin |  |
