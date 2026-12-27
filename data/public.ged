@@ -38052,6 +38052,23 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6416@
+0 @I6580@ INDI
+1 NAME Илья Михайлович /Капустин/
+2 GIVN Илья Михайлович
+2 SURN Капустин
+2 ROMN Ilya Mikhailovich /Kapustin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Mikhailovich
+3 SURN Kapustin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6419@
+1 ASSO @I6570@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6419@
+2 SOUR @S5327@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -43423,4 +43440,8 @@
 1 TITL «Новая жизнь», Сузун, 1987, № 126, с. 1. Скан НГОНБ
 1 PUBL 20 октября. Т. И. Неустроева, бригадир парикмахеров.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/126/
+0 @S6419@ SOUR
+1 TITL Поиск.Ре, запись 1522911989. Капустин Илья Михайлович
+1 PUBL Указатель. ЦАМО, юбилейная картотека награждений, шкаф 24, ящик 1, документ 22. Место рождения в записи — р.п. Сузун.
+1 NOTE https://poisk.re/awards/anniversaries/1522911989
 0 TRLR
