@@ -58,6 +58,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Максимович Масленников | Aleksandr Maksimovich Maslennikov | Масленников Александр Максимович |
 | Александр Михайлов Шпанов | Aleksandr Mihaylov Shpanov | Шпанов Александр Михайлов |
 | Александр Немыкин | Aleksandr Nemykin |  |
+| Александр Неустроев | Aleksandr Neustroev |  |
 | Александр Никандрович Неустроев | Aleksandr Nikandrovich Neustroev | Неустроев Александр Никандрович |
 | Александр Николаев | Aleksandr Nikolaev |  |
 | Александр Николаев | Aleksandr Nikolayev |  |
@@ -78,6 +79,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александра Ивановна Суркова | Aleksandra Ivanovna Surkova | Суркова Александра Ивановна |
 | Александра Ильина | Aleksandra Ilyina |  |
 | Александра Кузьмина Щербакова | Aleksandra Kuzmina Shcherbakova | Щербакова Александра Кузьмина |
+| Александра Михайловна Сумина | Aleksandra Mikhaylovna Sumina | Сумина Александра Михайловна |
 | Александра Никитина Масленикова | Aleksandra Nikitina Maslenikova | Масленикова Александра Никитина |
 | Александра Никитична Масленикова | Aleksandra Nikitichna Maslenikova | Масленикова Александра Никитична |
 | Александра Никонова | Aleksandra Nikonova |  |
@@ -151,6 +153,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Андреевна Неустроева | Anna Andreevna Neustroeva | Неустроева Анна Андреевна |
 | Анна Афанасьева | Anna Afanasyeva |  |
 | Анна Васильевна Барышникова | Anna Vasilyevna | Барышникова Анна Васильевна |
+| Анна Васильевна Неустроева | Anna Vasilyevna Neustroeva | Неустроева Анна Васильевна |
 | Анна Григорьева Меринова | Anna Grigoreva Merinova | Меринова Анна Григорьева |
 | Анна Григорьевна Горшкова | Anna Grigoryevna Gorshkova | Горшкова Анна Григорьевна |
 | Анна Григорьевна Меринова | Anna Grigorevna Merinova | Меринова Анна Григорьевна |
@@ -316,6 +319,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Галина Васильевна Неустроева | Galina Vasilyevna Neustroeva | Неустроева Галина Васильевна |
 | Галина Ивановна Неустроева | Galina Ivanovna Neustroeva | Неустроева Галина Ивановна |
 | Галина Кнутарева |  |  |
+| Галина Михайловна Неустроева | Galina Mikhaylovna Neustroeva | Неустроева Галина Михайловна |
+| Галина Михайловна Сумина | Galina Mikhaylovna Sumina | Сумина Галина Михайловна |
 | Галина Неустроева | Galina Neustroeva |  |
 | Галина Павловна Масленникова | Galina Pavlovna Maslennikova | Масленникова Галина Павловна |
 | Галина Петровна Ломанова | Galina Petrovna Lomanova | Ломанова Галина Петровна |
@@ -401,6 +406,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евдокия Минеевна Неустроева | Evdokiya Mineevna Neustroeva | Неустроева Евдокия Минеевна |
 | Евдокия Михеева | Evdokiya Mikheyeva |  |
 | Евдокия Петрова | Evdokiya Petrova |  |
+| Евдокия Сумина | Evdokiya Sumina |  |
 | Евдокия Тимофеева | Evdokiya Timofeeva |  |
 | Евдокия Тимофеевна | Evdokiya Timofeevna |  |
 | Евдокия Тимофеевна Ломанова | Evdokiya Timofeyevna | Ломанова Евдокия Тимофеевна |
@@ -522,6 +528,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Константинов Ломонов | Ivan Konstantinov Lomonov | Ломонов Иван Константинов |
 | Иван Ламанов | Ivan Lamanov |  |
 | Иван Максимов Масленников | Ivan Maksimov Maslennikov | Масленников Иван Максимов |
+| Иван Михайлович Сумин | Ivan Mikhaylovich Sumin | Сумин Иван Михайлович |
 | Иван Неустроев | Ivan Neustroev |  |
 | Иван Нефедов | Ivan Nefedov |  |
 | Иван Никандрович Неустроев | Ivan Nikandrovich Neustroev | Неустроев Иван Никандрович |
@@ -778,9 +785,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Егорович Арапов | Mikhail Egorovich Arapov | Арапов Михаил Егорович |
 | Михаил Егорович Храбсков | Mikhail Yegorovich Khrabskov | Храбсков Михаил Егорович |
 | Михаил Ефимович Ломанов | Mikhail Efimovich | Ломанов Михаил Ефимович |
+| Михаил Иванович | Mikhail Ivanovich |  |
 | Михаил Иванович Лупашин | Mikhail Ivanovich Lupashin | Лупашин Михаил Иванович |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Михаил Иванович Неустроев | Mikhail Ivanovich Neustroev | Неустроев Михаил Иванович |
+| Михаил Иванович Сумин | Mikhail Ivanovich Sumin | Сумин Михаил Иванович |
 | Михаил Иоаннов | Mikhail Ioannov |  |
 | Михаил Михайлов Шпанов | Mihail Mihaylov Shpanov | Шпанов Михаил Михайлов |
 | Михаил Неустроев | Mikhail Neustroev |  |
@@ -820,6 +829,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Наташа Неустроева | Natasha Neustroeva |  |
 | Неизвестно Покровская |  |  |
 | Неизвестно Силачёв |  |  |
+| Неизвестно Сумина |  |  |
 | Неизвестно Шабалин |  |  |
 | Неонила Ефимова Масленикова | Neonila Efimova Maslenikova | Масленикова Неонила Ефимова |
 | Нефед Фролов | Nefed Frolov |  |
@@ -853,6 +863,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Петров | Nikolay Petrov |  |
 | Николай Петров Иванов | Nikolay Petrov Ivanov | Иванов Николай Петров |
 | Николай Петрович Иванов | Nikolay Petrovich Ivanov | Иванов Николай Петрович |
+| Николай Романович Неустроев | Nikolay Romanovich Neustroev | Неустроев Николай Романович |
 | Николай Сергеев | Nikolay Sergeev |  |
 | Николай Сергиевич Кулагин | Nikolay Sergievich | Кулагин Николай Сергиевич |
 | Николай Тихонович Неустроев | Nikolay Tikhonovich Neustroev | Неустроев Николай Тихонович |
@@ -1014,6 +1025,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергий Николаевич | Sergiy Nikolaevich |  |
 | Сергий Яковлев | Sergiy Yakovlev |  |
 | Сережа | Serezha |  |
+| Сережа Неустроев | Serezha Neustroev |  |
 | Сидор Михайлов Щекалев | Sidor Mikhaylov Shchekalev | Щекалев Сидор Михайлов |
 | Сидор Павлов Сапожников | Sidor Pavlov Sapozhnikov | Сапожников Сидор Павлов |
 | Симеон Антонов | Simeon Antonov |  |

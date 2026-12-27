@@ -32,7 +32,13 @@ class BurialModelTests(unittest.TestCase):
             "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516",
+        })
+        # Loss report 4968 identifies the original burial, not the place of death.
+        self.assertEqual(people["p1516"]["name"], "Михаил Иванович Сумин")
+        self.assertEqual(people["p1516"]["death"], {"date": "21 JAN 1943", "place": ""})
+        self.assertEqual(people["p1516"]["burial"], {
+            "date": "", "place": "хутор Каныгин, Семикаракорский район, Ростовская область, РСФСР, СССР",
         })
         # The wartime dates conflict. The search party recorded the later burial.
         self.assertTrue(people["p1391"]["deathRecorded"])
