@@ -30036,6 +30036,13 @@
 2 SOUR @S5470@
 2 SOUR @S5483@
 2 SOUR @S5484@
+1 SOUR @S5526@
+1 SOUR @S5527@
+1 SOUR @S5528@
+1 SOUR @S5529@
+1 SOUR @S5530@
+1 SOUR @S5550@
+1 SOUR @S5551@
 0 @I6102@ INDI
 1 NAME Люда
 2 GIVN Люда
@@ -30220,6 +30227,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5478@
+1 SOUR @S5553@
 0 @I6117@ INDI
 1 NAME Александр /Немыкин/
 2 GIVN Александр
@@ -30267,6 +30275,410 @@
 2 DATE 27 JUL 1944
 2 SOUR @S5480@
 3 PAGE Кадр 62, № 199
+0 @I6120@ INDI
+1 NAME Евдокия Минеевна /Неустроева/
+2 GIVN Евдокия Минеевна
+2 SURN Неустроева
+2 ROMN Evdokiya Mineevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Mineevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5531@
+1 ASSO @I6101@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5531@
+2 SOUR @S5526@
+0 @I6121@ INDI
+1 NAME Малания Егоровна /Неустроева/
+2 GIVN Малания Егоровна
+2 SURN Неустроева
+2 ROMN Malaniya Egorovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Malaniya Egorovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5532@
+1 ASSO @I5926@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5532@
+2 SOUR @S5321@
+0 @I6122@ INDI
+1 NAME Аксинья Петровна /Немыкина/
+2 GIVN Аксинья Петровна
+2 SURN Немыкина
+2 ROMN Aksinya Petrovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Aksinya Petrovna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5533@
+1 ASSO @I6048@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5533@
+2 SOUR @S50903772@
+0 @I6123@ INDI
+1 NAME Анна Андреевна /Неустроева/
+2 GIVN Анна Андреевна
+2 SURN Неустроева
+2 ROMN Anna Andreevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Andreevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5534@
+1 SOUR @S5552@
+0 @I6124@ INDI
+1 NAME Ирина Степановна /Неустроева/
+2 GIVN Ирина Степановна
+2 SURN Неустроева
+2 ROMN Irina Stepanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Stepanovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5535@
+1 SOUR @S5552@
+1 ASSO @I5965@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5535@
+2 SOUR @S5552@
+2 SOUR @S5354@
+0 @I6125@ INDI
+1 NAME Матрена Дмитриевна /Немыкина/
+2 GIVN Матрена Дмитриевна
+2 SURN Немыкина
+2 ROMN Matrena Dmitrievna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena Dmitrievna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5536@
+0 @I6126@ INDI
+1 NAME Матрена Дмитриевна /Немыкина/
+2 GIVN Матрена Дмитриевна
+2 SURN Немыкина
+2 ROMN Matrena Dmitrievna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena Dmitrievna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5537@
+1 ASSO @I6125@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5537@
+2 SOUR @S5536@
+0 @I6127@ INDI
+1 NAME Вера Афанасьевна /Неустроева/
+2 GIVN Вера Афанасьевна
+2 SURN Неустроева
+2 ROMN Vera Afanasevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Afanasevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5538@
+0 @I6128@ INDI
+1 NAME Вера Афанасьевна /Неустроева/
+2 GIVN Вера Афанасьевна
+2 SURN Неустроева
+2 ROMN Vera Afanasevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Afanasevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5539@
+1 ASSO @I6127@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5539@
+2 SOUR @S5538@
+0 @I6129@ INDI
+1 NAME Прасковья Ивановна /Немыкина/
+2 GIVN Прасковья Ивановна
+2 SURN Немыкина
+2 ROMN Praskovya Ivanovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Ivanovna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5540@
+0 @I6130@ INDI
+1 NAME Федосья Павловна /Немыкина/
+2 GIVN Федосья Павловна
+2 SURN Немыкина
+2 ROMN Fedosya Pavlovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosya Pavlovna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5541@
+0 @I6131@ INDI
+1 NAME Мария Федоровна /Немыкина/
+2 GIVN Мария Федоровна
+2 SURN Немыкина
+2 ROMN Mariya Fedorovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Fedorovna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5542@
+0 @I6132@ INDI
+1 NAME Екатерина Васильевна /Неустроева/
+2 GIVN Екатерина Васильевна
+2 SURN Неустроева
+2 ROMN Ekaterina Vasilevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Vasilevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5543@
+0 @I6133@ INDI
+1 NAME Пелагея Даниловна /Неустроева/
+2 GIVN Пелагея Даниловна
+2 SURN Неустроева
+2 ROMN Pelageya Danilovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Danilovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5544@
+0 @I6134@ INDI
+1 NAME Пелагея Ивановна /Неустроева/
+2 GIVN Пелагея Ивановна
+2 SURN Неустроева
+2 ROMN Pelageya Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Ivanovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5545@
+0 @I6135@ INDI
+1 NAME Раиса Никитична /Неустроева/
+2 GIVN Раиса Никитична
+2 SURN Неустроева
+2 ROMN Raisa Nikitichna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Raisa Nikitichna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5546@
+0 @I6136@ INDI
+1 NAME Клавдия Александровна /Неустроева/
+2 GIVN Клавдия Александровна
+2 SURN Неустроева
+2 ROMN Klavdiya Aleksandrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Aleksandrovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5547@
+0 @I6137@ INDI
+1 NAME Надежда Ивановна /Неустроева/
+2 GIVN Надежда Ивановна
+2 SURN Неустроева
+2 ROMN Nadezhda Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Ivanovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5548@
+0 @I6138@ INDI
+1 NAME Прасковья Александровна /Неустроева/
+2 GIVN Прасковья Александровна
+2 SURN Неустроева
+2 ROMN Praskovya Aleksandrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Aleksandrovna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5549@
+0 @I6139@ INDI
+1 NAME Елизавета Петровна /Неустроева/
+2 GIVN Елизавета Петровна
+2 SURN Неустроева
+2 ROMN Elizaveta Petrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Elizaveta Petrovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5554@
+1 ASSO @I6116@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5554@
+2 SOUR @S5553@
+0 @I6140@ INDI
+1 NAME Александр Никандрович /Неустроев/
+2 GIVN Александр Никандрович
+2 SURN Неустроев
+2 ROMN Aleksandr Nikandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Nikandrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5555@
+1 SOUR @S5556@
+0 @I6141@ INDI
+1 NAME Михаил Иванович /Неустроев/
+2 GIVN Михаил Иванович
+2 SURN Неустроев
+2 ROMN Mikhail Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5557@
+1 ASSO @I5928@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5557@
+2 SOUR @S5322@
+1 ASSO @I5935@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5557@
+2 SOUR @S5323@
+0 @I6142@ INDI
+1 NAME Дмитрий Арсенович /Неустроев/
+2 GIVN Дмитрий Арсенович
+2 SURN Неустроев
+2 ROMN Dmitriy Arsenovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Arsenovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5558@
+0 @I6143@ INDI
+1 NAME Леонид Васильевич /Неустроев/
+2 GIVN Леонид Васильевич
+2 SURN Неустроев
+2 ROMN Leonid Vasilevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Vasilevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5559@
+0 @I6144@ INDI
+1 NAME Зоя Архиповна /Неустроева/
+2 GIVN Зоя Архиповна
+2 SURN Неустроева
+2 ROMN Zoya Arkhipovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Zoya Arkhipovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5560@
+0 @I6145@ INDI
+1 NAME Иван Григорьевич /Неустроев/
+2 GIVN Иван Григорьевич
+2 SURN Неустроев
+2 ROMN Ivan Grigorevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Grigorevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5561@
+0 @I6146@ INDI
+1 NAME Василий /Неустроев/
+2 GIVN Василий
+2 SURN Неустроев
+2 ROMN Vasiliy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5562@
+0 @I6147@ INDI
+1 NAME Анна /Неустроева/
+2 GIVN Анна
+2 SURN Неустроева
+2 ROMN Anna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5563@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -31314,4 +31726,214 @@
 1 TITL «Новая жизнь», Сузун, 1964, № 103, с. 2. Молодёжь колхоза «Пламя»
 1 PUBL 28 августа. Скан. В числе механизаторов снова вместе Андрей Алденгов и Александр Немыкин.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1964/103/2/
+0 @S5526@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.1086а, л.32об, п. 51. Неустроева Евдокия Минеевна
+1 PUBL Скан. домохозяйка с. Артамоново Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/400151/
+1 NOTE Медаль "Медаль материнства" I степени. По индексу — Указ Президиума Верховного Совета РСФСР от 14 августа 1959 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1086a-l-32ob/?tbd=400151
+0 @S5527@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.1099, л.15об, п. 37. Неустроева Евдокия Минеевна
+1 PUBL Скан. домохозяйка с. Артамонова Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/358917/
+1 NOTE Орден "Материнская слава" III степени. По индексу — Указ Президиума Верховного Совета РСФСР от 26 мая 1961 г.
+1 NOTE На скане село Артамоново. В обеих карточках «Артамонова». За семерых детей. Повтор той же страницы:
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/364712/
+0 @S5528@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.1157, л.41, п. 5. Неустроева Евдокия Минеевна
+1 PUBL Скан. домохозяйка с. Битки Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/404654/
+1 NOTE Орден «Материнская слава» I степени. По индексу — Указ Президиума Верховного Совета РСФСР от 30 октября 1964 г.
+1 NOTE Пункт 5. На листе указаны девять детей. Имена детей не приведены.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1157-l-41/?tbd=404654
+0 @S5529@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.1237, л.30, л.32, письма. Неустроева Евдокия Минеевна
+1 PUBL Скан. Письма от 5 и 9 октября 1967 г.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/774532/
+1 NOTE Орден "Мать-героиня". По индексу — Указ Президиума Верховного Совета СССР от 11 августа 1967 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1237-l-32/?tbd=774532
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1237-l-30/?tbd=774532
+0 @S5530@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.1239, л.56, п. 1. Неустроева Евдокия Минеевна
+1 PUBL Скан. Протокол, р. п. Сузун, 16 октября 1967 г.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/769818/
+1 NOTE Орден "Мать-героиня". По индексу — Указ Президиума Верховного Совета СССР от 11 августа 1967 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1239-l-56/?tbd=769818
+0 @S5531@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.852, л.219об, п. 91. Неустроева Евдокия Минеевна
+1 PUBL Скан. колхозница Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/437629/
+1 NOTE Медаль «Медаль Материнства» II степени. По индексу — Указ Президиума Верховного Совета РСФСР от 26 декабря 1957 г.
+1 NOTE Село не указано. Для проверки совпадения с Евдокией из Артамонова нужен состав двора.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-852-l-219ob/?tbd=437629
+0 @S5532@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.624, л.181, п. 93. Неустроева Малания Егоровна
+1 PUBL Скан. домохозяйка с. Битки Сузуновского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/214427/
+1 NOTE Медаль "Медаль Материнства" I степени. По индексу — Указ Президиума Верховного Совета СССР от 26 февраля 1946 г.
+1 NOTE На листе «Сузунского». Сопоставить Маланию с Меланьей Егоровной по мужу и детям.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/gano-r-1020-op-1-d-624-l-181/?tbd=214427
+0 @S5533@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.625, л.138, п. 18. Немыкина Аксинья Петровна
+1 PUBL Скан. домохозяйка с. Мышланка Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/227548/
+1 NOTE Орден "Материнская слава" II степени. По индексу — Указ Президиума Верховного Совета РСФСР от 27 мая 1946 г.
+1 NOTE У жены Бориса совпадают ФИО и предполагаемое село. Для отождествления нужны сведения о семье.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-625-l-138/?tbd=227548
+0 @S5534@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.615, л.34, п. 140. Неустроева Анна Андреевна
+1 PUBL Скан. домохозяйка р. п. Сузун Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/31269/
+1 NOTE Медаль "Медаль материнства" II степени. По индексу — Указ Президиума Верховного Совета СССР от 18 августа 1944 г.
+1 NOTE Дата основания в индексе не устанавливает день персонального награждения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-615-l-34/?tbd=31269
+0 @S5535@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.615, л.34, п. 141. Неустроева Ирина Степановна
+1 PUBL Скан. колхозница колхоза им. Молотова Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/31270/
+1 NOTE Медаль "Медаль материнства" II степени. По индексу — Указ Президиума Верховного Совета СССР от 18 августа 1944 г.
+1 NOTE Дата основания в индексе не устанавливает день персонального награждения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-615-l-34/?tbd=31270
+0 @S5536@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.625, л.284, п. 56. Немыкина Матрена Дмитриевна
+1 PUBL Скан. колхозница колхоза им. Урицкого Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/230112/
+1 NOTE Орден "Материнская слава" III степени. По индексу — Указ Президиума Верховного Совета РСФСР от 25 августа 1946 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-625-l-284/?tbd=230112
+0 @S5537@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.652, л.83, п. 4. Немыкина Матрена Дмитриевна
+1 PUBL Скан. домохозяйка с. Бобровка Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/87202/
+1 NOTE Орден "Материнская слава" I степени. По индексу — Указ Президиума Верховного Совета РСФСР от 18 июня 1949 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-652-l-83/?tbd=87202
+0 @S5538@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.1095, л.18об, п. 60. Неустроева Вера Афанасьевна
+1 PUBL Скан. домохозяйка д. Артамоново Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/354703/
+1 NOTE Медаль "Медаль материнства" I степени. По индексу — Указ Президиума Верховного Совета РСФСР от 7 мая 1960 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/%D0%93%D0%90%D0%9D%D0%9E.%20%D0%A0-1020%2C%20%D0%BE%D0%BF.1%2C%20%D0%B4.1095%2C%20%D0%BB.18%D0%BE%D0%B1/?tbd=354703
+0 @S5539@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.852, л.250об, п. 117. Неустроева Вера Афанасьевна
+1 PUBL Скан. колхозница колхоза «40 лет Октября» Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/423370/
+1 NOTE Медаль «Медаль Материнства» II степени. По индексу — Указ Президиума Верховного Совета РСФСР от 26 июня 1958 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-852-l-250ob/?tbd=423370
+0 @S5540@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.652, л.140, п. 33. Немыкина Прасковья Ивановна
+1 PUBL Скан. колхозница колхоза им. Фрунзе Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/95375/
+1 NOTE Медаль "Медаль материнства" I степени. По индексу — Указ Президиума Верховного Совета РСФСР от 28 апреля 1950 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-652-l-140/?tbd=95375
+0 @S5541@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.1086а, л.27об, п. 64. Немыкина Федосья Павловна
+1 PUBL Скан. колхозница колхоза им.Сталина Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/399789/
+1 NOTE Медаль "Медаль материнства" I степени. По индексу — Указ Президиума Верховного Совета РСФСР от 30 июня 1959 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1086a-l-27ob/?tbd=399789
+0 @S5542@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.1232, л.28об, п. 43. Немыкина Мария Федоровна
+1 PUBL Скан. домохозяйка с. Шипуново Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/368244/
+1 NOTE Медаль "Медаль материнства" II степени. По индексу — Указ Президиума Верховного Совета РСФСР от 01 ноября 1967 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/%D0%93%D0%90%D0%9D%D0%9E.%20%D0%A0-1020%2C%20%D0%BE%D0%BF.1%2C%20%D0%B4.1232%2C%20%D0%BB.28%D0%BE%D0%B1/?tbd=368244
+0 @S5543@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.1202, л.24, п. 7. Неустроева Екатерина Васильевна
+1 PUBL Скан. домохозяйка с. Шарчино Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/406576/
+1 NOTE Орден «Материнская слава» I степени. По индексу — Указ Президиума Верховного Совета РСФСР от 03 ноября 1966 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1202-l-24/?tbd=406576
+0 @S5544@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.652, л.274, п. 68. Неустроева Пелагея Даниловна
+1 PUBL Скан. домохозяйка р.п. Сузун Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/106075/
+1 NOTE Медаль "Медаль материнства" II степени. По индексу — Указ Президиума Верховного Совета РСФСР от 10 сентября 1951 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-652-l-274/?tbd=106075
+0 @S5545@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.652, л.362, п. 67. Неустроева Пелагея Ивановна
+1 PUBL Скан. домохозяйка р.п. Сузун Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/113368/
+1 NOTE Медаль "Медаль материнства" II степени. По индексу — Указ Президиума Верховного Совета РСФСР от 28 августа 1952 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-652-l-362/?tbd=113368
+0 @S5546@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.624, л.26, п. 129. Неустроева Раиса Никитична
+1 PUBL Скан. домохозяйка с. Шарчино Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/211572/
+1 NOTE Медаль "Медаль Материнства" II степени. По индексу — Указ Президиума Верховного Совета СССР от 18 августа 1944 г.
+1 NOTE Дата основания в индексе не устанавливает день персонального награждения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/gano-r-1020-op-1-d-624-l-26/?tbd=211572
+0 @S5547@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.852, л.87, п. 78. Неустроева Клавдия Александровна
+1 PUBL Скан. домохозяйка р.п. Сузун
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/397119/
+1 NOTE Медаль «Медаль Материнства» II степени. По индексу — Указ Президиума Верховного Совета РСФСР от 8 марта 1956 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-852-l-87/?tbd=397119
+0 @S5548@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.615, л.359, п. 109. Неустроева Надежда Ивановна
+1 PUBL Скан. колхозница колхоза "Путь Ленина" Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/61239/
+1 NOTE Медаль "Медаль материнства" II степени. По индексу — Указ Президиума Верховного Совета СССР от 18 августа 1944 г.
+1 NOTE Дата основания в индексе не устанавливает день персонального награждения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-615-l-359/?tbd=61239
+0 @S5549@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.652, л.23, п. 109. Неустроева Прасковья Александровна
+1 PUBL Скан. колхозница колхоза "Путь Ленина" Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/81824/
+1 NOTE Медаль "Медаль материнства" II степени. По индексу — Указ Президиума Верховного Совета РСФСР от 13 сентября 1948 г.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-652-l-23/?tbd=81824
+0 @S5550@ SOUR
+1 TITL «Советская Сибирь», 15 августа 1967 г., № 191 (14280), с. 1, п. 7
+1 PUBL Скан. Евдокия Минеевна Неустроева, с. Битки. Звание «Мать-героиня» за десять и более детей.
+1 NOTE https://poisk.ngonb.ru/flip/periodika/sovsib/1967/191/
+0 @S5551@ SOUR
+1 TITL «Новая жизнь», Сузун, 1967, № 98, с. 1. Почетное звание «Мать-героиня»
+1 PUBL 18 августа. Скан. Указ от 11 августа 1967 г. Евдокия Минеевна Неустроева, село Битки. Детей поимённо нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1967/098/
+0 @S5552@ SOUR
+1 TITL «Большевистская правда», Сузун, 17 августа 1945 г., № 53, с. 2
+1 PUBL Второй указ РСФСР. За пятерых детей, пп. 33–34. Анна Андреевна и Ирина Степановна Неустроевы. Указ СССР от 18.08.1944 указан как основание.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/bolsh_pravda/1945/053/2/
+0 @S5553@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 19, с. 1. Кандидаты в депутаты
+1 PUBL Скан. 14 февраля. Шарчинский сельский округ № 69, фельдшер Лидия Петровна Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/019/
+0 @S5554@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 28, с. 2. Письма читателей
+1 PUBL Скан. 7 марта. Елизавета Петровна Неустроева, медсестра Шарчинской больницы. С Лидией Петровной сопоставить по книгам дворов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/028/2/
+0 @S5555@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 19, с. 4. Состав избирательной комиссии
+1 PUBL Скан. 14 февраля. Александр Никандрович Неустроев от работников 7-го отделения Шарчинского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/019/4/
+0 @S5556@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 141, с. 4. Состав избирательной комиссии
+1 PUBL Скан. 28 ноября. Александр Никандрович Неустроев. Проверить по году рождения и родителям запись «А-др» в Первомайском.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/141/4/
+0 @S5557@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 13, с. 4. Сельская избирательная комиссия
+1 PUBL Скан. 31 января. Михаил Иванович Неустроев от работников Битковского маслозавода. У двух тёзок из книг Битков проверить место работы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/013/4/
+0 @S5558@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 15, с. 2. Окружная комиссия
+1 PUBL Скан. 5 февраля. Дмитрий Арсенович Неустроев, 6-е отделение Шарчинского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/015/2/
+0 @S5559@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 15, с. 3. Окружная комиссия
+1 PUBL Скан. 5 февраля. Леонид Васильевич Неустроев, 1-е отделение Шарчинского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/015/3/
+0 @S5560@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 25, с. 3. Торговля в Шарчине
+1 PUBL Скан. 28 февраля. Зоя Архиповна Неустроева, продавец продовольственного магазина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/025/3/
+0 @S5561@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 30, с. 2. Сообщение Н. Никашкина
+1 PUBL Скан. 12 марта. Иван Григорьевич Неустроев, чабан. Автор из 7-го отделения Шарчинского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/030/2/
+0 @S5562@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 12, с. 1. Механизаторы
+1 PUBL Скан. 29 января. Василий Неустроев, Битковский совхоз. Отчества нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/012/
+0 @S5563@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 126, с. 1. Деревообрабатывающий цех
+1 PUBL Скан. Анна Неустроева, Сузунский комбинат строительных материалов. Отчества нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/126/
 0 TRLR
