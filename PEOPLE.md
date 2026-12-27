@@ -114,6 +114,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексей Евфимиевич Шибанов | Aleksey Yefimiyevich | Шибанов Алексей Евфимиевич |
 | Алексей Ермилов | Aleksey Ermilov |  |
 | Алексей Иванов Кулагин | Aleksey Ivanov Kulagin | Кулагин Алексей Иванов |
+| Алексей Иванович Неустроев | Aleksey Ivanovich Neustroev | Неустроев Алексей Иванович |
 | Алексей Иванович Нустроев | Aleksey Ivanovich Nustroev | Нустроев Алексей Иванович |
 | Алексей Неустроев | Aleksey Neustroev |  |
 | Алексей Николаев | Aleksey Nikolaev |  |

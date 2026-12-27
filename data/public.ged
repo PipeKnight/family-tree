@@ -34482,6 +34482,8 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6032@
+1 SOUR @S6153@
+1 FAMS @F5839@
 0 @I6363@ INDI
 1 NAME Валентина Григорьевна /Неустроева/
 2 GIVN Валентина Григорьевна
@@ -35399,6 +35401,19 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6151@
+0 @I6431@ INDI
+1 NAME Алексей Иванович /Неустроев/
+2 GIVN Алексей Иванович
+2 SURN Неустроев
+2 ROMN Aleksey Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6153@
+1 FAMS @F5839@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -39339,4 +39354,17 @@
 1 PUBL Сводная запись по Книге памяти Томской области. Родился в Белоглазове в 1896 г. Указана Гореловка Чаинского
 2 CONT района. Состав семьи не приведён.
 1 NOTE https://www.poslednyadres.ru/order_sign/isobject/826/?params%5Bdir%5D=d&params%5Blst%5D=products&params%5Bsort%5D=LIVE_PLACE
+0 @F5839@ FAM
+1 HUSB @I6431@
+1 WIFE @I6362@
+1 MARR Y
+2 SOUR @S6153@
+3 PAGE Конец первой и начало второй колонки очерка. Шофёр Алексей Иванович Неустроев назван мужем Августы Дмитриевны.
+1 _STATUS CONFIRMED
+1 SOUR @S6153@
+0 @S6153@ SOUR
+1 TITL В. Майстер. «Все соседи в гости». «Новая жизнь», Сузун, 12 марта 1985 г., № 31 (6801), с. 3. Скан НГОНБ
+1 PUBL Шарчино. Августа Дмитриевна Неустроева, бывший директор местной школы. Её муж Алексей Иванович Неустроев,
+2 CONT шофёр. Дата и место заключения брака не указаны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1985/031/3/
 0 TRLR
