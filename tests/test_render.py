@@ -68,6 +68,11 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(rows[1]["status"], "hypothesis")
         self.assertEqual(rows[2]["detail"], "Даты расходятся.")
         self.assertNotIn("PRIVATE", json.dumps(rows))
+        mpvo = "https://vov.mos.ru/collections/moscow-defense/local-air-defense-soldiers/ломанов-сергей-ефимович_c0470"
+        self.assertEqual(self.build(src.replace(url, mpvo))["people"]["p1"]["militaryEvents"][0]["source"], mpvo)
+        for unsafe in (mpvo + "?PRIVATE", mpvo + "#PRIVATE", mpvo.replace("ru/", "ru.example/"),
+                       mpvo.replace("ломанов", "../ломанов"), "https://vov.mos.ru/media/filer_public/file.jpg"):
+            self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
         for unsafe in ("javascript:alert(1)", url+"#PRIVATE", url+" PRIVATE", url+"\n2 RESN privacy"):
             self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
         for bad in (src.replace("1 TITL", "1 RESN privacy\n1 TITL"),
@@ -91,6 +96,12 @@ class RendererTests(unittest.TestCase):
         self.assertIn("апрель", entries[-1]["detail"])
         self.assertEqual(gavriil["death"]["date"], "")
         self.assertEqual(people["p40"]["militaryEvents"][0]["date"], "29 AUG 1941")
+        sergey = people["p8"]["militaryEvents"]
+        self.assertEqual([e["date"] for e in sergey[:3]], ["8 JUL 1941", "12 JAN 1942", "16 MAR 1942"])
+        self.assertIn("322", sergey[0]["title"])
+        self.assertTrue(sergey[0]["source"].endswith("ломанов-сергей-ефимович_c0470"))
+        self.assertEqual(sergey[1]["source"], sergey[0]["source"])
+        self.assertEqual(people["p8"]["death"]["date"], "")
         egor = people[bookmarks["people"]["@H06@"]]
         self.assertEqual([e["date"] for e in egor["militaryEvents"]], ["4 DEC 1943", "FEB 1944"])
         self.assertEqual(egor["death"]["date"], "")
