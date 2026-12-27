@@ -30251,6 +30251,18 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5476@
+1 ASSO @I6283@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5861@
+2 SOUR @S5862@
+2 SOUR @S5863@
+2 SOUR @S5864@
+2 SOUR @S5865@
+2 SOUR @S5476@
+2 SOUR @S5866@
+2 SOUR @S5867@
+2 SOUR @S5868@
 0 @I6115@ INDI
 1 NAME Иван Егорович /Неустроев/
 2 GIVN Иван Егорович
@@ -31266,6 +31278,7 @@
 2 SOUR @S5615@
 2 SOUR @S5616@
 1 SOUR @S5666@
+1 SOUR @S5871@
 0 @I6177@ INDI
 1 NAME Николай Михайлович /Неустроев/
 2 GIVN Николай Михайлович
@@ -32509,6 +32522,8 @@
 1 SOUR @S5825@
 1 SOUR @S5835@
 1 FAMS @F5822@
+1 SOUR @S5870@
+1 SOUR @S5872@
 0 @I6260@ INDI
 1 NAME Виктор Васильевич /Ревягин/
 2 GIVN Виктор Васильевич
@@ -32607,6 +32622,12 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5813@
 1 SOUR @S5814@
+1 ASSO @I6289@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5877@
+2 SOUR @S5813@
+2 SOUR @S5814@
 0 @I6267@ INDI
 1 NAME Николай Тихонович /Неустроев/
 2 GIVN Николай Тихонович
@@ -32855,6 +32876,109 @@
 2 SOUR @S5859@
 2 SOUR @S5860@
 2 SOUR @S5850@
+0 @I6283@ INDI
+1 NAME Евгений /Немыкин/
+2 GIVN Евгений
+2 SURN Немыкин
+2 ROMN Evgeniy /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniy
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5861@
+1 SOUR @S5863@
+1 ASSO @I6114@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5861@
+2 SOUR @S5862@
+2 SOUR @S5863@
+2 SOUR @S5864@
+2 SOUR @S5865@
+2 SOUR @S5476@
+2 SOUR @S5866@
+2 SOUR @S5867@
+2 SOUR @S5868@
+0 @I6284@ INDI
+1 NAME Степан /Немыкин/
+2 GIVN Степан
+2 SURN Немыкин
+2 ROMN Stepan /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5869@
+0 @I6285@ INDI
+1 NAME Петр /Неустроев/
+2 GIVN Петр
+2 SURN Неустроев
+2 ROMN Petr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5873@
+0 @I6286@ INDI
+1 NAME Елена /Неустроева/
+2 GIVN Елена
+2 SURN Неустроева
+2 ROMN Elena /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5874@
+0 @I6287@ INDI
+1 NAME Александр /Неустроев/
+2 GIVN Александр
+2 SURN Неустроев
+2 ROMN Aleksandr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5875@
+0 @I6288@ INDI
+1 NAME Геннадий /Неустроев/
+2 GIVN Геннадий
+2 SURN Неустроев
+2 ROMN Gennadiy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Gennadiy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5876@
+0 @I6289@ INDI
+1 NAME Николай /Неустроев/
+2 GIVN Николай
+2 SURN Неустроев
+2 ROMN Nikolay /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5877@
+1 ASSO @I6266@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5877@
+2 SOUR @S5813@
+2 SOUR @S5814@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -35493,4 +35617,72 @@
 1 TITL «Колхозная правда», Сузун, 1958, № 151, с. 3. Скан НГОНБ
 1 PUBL К. Лазарев. В Шарчинском совхозе слесарь Петр Неустроев занят на сборке машин. Отдельно упомянуты двое Неустроевых на ремонте дизелей.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/151/3/
+0 @S5861@ SOUR
+1 TITL «Большевистская правда», Сузун, 1951, № 82, с. 1. Скан НГОНБ
+1 PUBL Ф. Плешивцев. Плотники Евгений Немыкин, Филимон Черкашин и Иван Сомов в колхозе имени Урицкого.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/bolsh_pravda/1951/082/
+0 @S5862@ SOUR
+1 TITL «Колхозная правда», Сузун, 1954, № 66, с. 3. Скан НГОНБ
+1 PUBL 23 июля. П. Речкин. Плотники Немыкин и Прохоров в том же колхозе. Имя не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1954/066/3/
+0 @S5863@ SOUR
+1 TITL «Колхозная правда», Сузун, 1956, № 123, с. 3. Скан НГОНБ
+1 PUBL «Готовятся к зиме». Плотники Е. Немыкин и И. Сомов в колхозе имени Урицкого.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1956/123/3/
+0 @S5864@ SOUR
+1 TITL «Колхозная правда», Сузун, 1956, № 151, с. 1. Скан НГОНБ
+1 PUBL «Новые индивидуальные дома». Плотник Немыкин достраивает дом в Бобровке.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1956/151/
+0 @S5865@ SOUR
+1 TITL «Колхозная правда», Сузун, 1957, № 36, с. 1. Скан НГОНБ
+1 PUBL 24 марта. Подпись к фото нового дома плотника колхоза имени Урицкого. Дважды напечатано Е. И. Немыкин.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/036/
+0 @S5866@ SOUR
+1 TITL «Большевистская правда», Сузун, 1943, № 3, с. 2. Скан НГОНБ
+1 PUBL Андрей Петрович Сестов, председатель артели имени Урицкого Бобровского сельсовета. Сопоставление по составу звена.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/bolsh_pravda/1943/003/2/
+0 @S5867@ SOUR
+1 TITL «Колхозная правда», Сузун, 1957, № 130, с. 2. Скан НГОНБ
+1 PUBL Материал о Бобровке. Иван Давыдович Вольф, пастух колхоза имени Урицкого. Сопоставление по составу звена.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/130/2/
+0 @S5868@ SOUR
+1 TITL «Новая жизнь», Сузун, 1969, № 86, с. 1. Скан НГОНБ
+1 PUBL Андрей Петрович Сестов на сенокосе в первой бригаде колхоза имени Урицкого. Сопоставление по составу звена.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1969/086/
+0 @S5869@ SOUR
+1 TITL «Большевистская правда», Сузун, 1944, № 13, с. 1. Скан НГОНБ
+1 PUBL 19 марта. И. В. Кондратьев, «Боремся за первенство». Комсомолец Степан Немыкин в колхозе имени Урицкого.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/bolsh_pravda/1944/013/
+0 @S5870@ SOUR
+1 TITL «Колхозная правда», Сузун, 1957, № 11, с. 1. Скан НГОНБ
+1 PUBL 25 января. Из указа о награждении. Орден Трудового Красного Знамени. Василий Минеевич Ревягин, комбайнер Караканской МТС.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/011/
+0 @S5871@ SOUR
+1 TITL «Колхозная правда», Сузун, 1957, № 11, с. 2. Скан НГОНБ
+1 PUBL 25 января. Продолжение раздела об ордене «Знак Почета» с с. 1. Ефим Тихонович Неустроев, комбайнер Караканской МТС.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/011/2/
+0 @S5872@ SOUR
+1 TITL «Колхозная правда», Сузун, 1957, № 113, с. 1. Скан НГОНБ
+1 PUBL Г. Гагарин. Комбайнер Василий Минеевич Ревягин на полях колхоза имени Андреева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/113/
+0 @S5873@ SOUR
+1 TITL «Колхозная правда», Сузун, 1957, № 65, с. 2. Скан НГОНБ
+1 PUBL А. Репин, «Обязательства выполним». Колхоз имени Маленкова. Сеяльщики Ян Кютт, Петр Неустроев и Анатолий Ширяев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/065/2/
+0 @S5874@ SOUR
+1 TITL «Колхозная правда», Сузун, 1956, № 46, с. 3. Скан НГОНБ
+1 PUBL П. Степанов, «Разговор на ферме». Елена Неустроева, доярка колхоза «Память Ильича». Маюрово, река Верх-Каракан.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1956/046/3/
+0 @S5875@ SOUR
+1 TITL «Колхозная правда», Сузун, 1956, № 48, с. 3. Скан НГОНБ
+1 PUBL В. Симачев. В колхозе имени Сталинской Конституции Александр Самчук и Александр Неустроев на ДТ-54 подвозили сено.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1956/048/3/
+0 @S5876@ SOUR
+1 TITL «Колхозная правда», Сузун, 1956, № 150, с. 3. Скан НГОНБ
+1 PUBL «Как мы организовали работу в мастерских». Геннадий Неустроев обучился ремонту головок блока у А. Шрейбера в Шарчинской МТС.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1956/150/3/
+0 @S5877@ SOUR
+1 TITL «Колхозная правда», Сузун, 1957, № 32, с. 4. Скан НГОНБ
+1 PUBL Лыжные соревнования. Слесарь Николай Неустроев из ЦРМ занял второе место после Виктора Ермакова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/032/4/
 0 TRLR
