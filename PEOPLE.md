@@ -223,6 +223,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Антонина | Antonina |  |
 | Антонина Ефимовна Ломанова | Antonina Efimovna | Ломанова Антонина Ефимовна |
 | Антонина Ивановна Суркова | Antonina Ivanovna | Суркова Антонина Ивановна |
+| Анфея Ефимовна Неустроева | Anfeya Efimovna Neustroeva | Неустроева Анфея Ефимовна |
 | Аполлон Тимофеев | Apollon Timofeev |  |
 | Арина | Arina |  |
 | Арина Ларионовна Масленникова | Arina Larionovna Maslennikova | Масленникова Арина Ларионовна |
@@ -1164,6 +1165,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Викторов | Sergey Viktorov |  |
 | Сергей Ефимович Ломанов | Sergei Efimovich Lomanov | Ломанов Сергей Ефимович |
 | Сергей Ефимович Ломонов | Sergei Efimovich Lomonov | Ломонов Сергей Ефимович |
+| Сергей Ефимович Неустроев | Sergey Efimovich Neustroev | Неустроев Сергей Ефимович |
 | Сергей Иванов | Sergey Ivanov |  |
 | Сергей Иванович Лупашин | Sergei Ivanovich Lupashin | Лупашин Сергей Иванович |
 | Сергей Иванович Покровский |  | Покровский Сергей Иванович |
