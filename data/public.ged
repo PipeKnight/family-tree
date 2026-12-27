@@ -28196,6 +28196,245 @@
 1 _STATUS CONFIRMED
 1 SOUR @S5805@
 2 PAGE № 27, графа ближайших родственников. Мария Шибаева прямо названа женой Ивана Васильевича.
+0 @S5807@ SOUR
+1 TITL ЦАМО. Донесение управления 80-й стрелковой дивизии, № 27224 от 13 мая 1944 г. по описанию ОБД
+1 PUBL Ф. 58, оп. 18002, д. 363. Кадр 44, строка 146.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55633497&p=44
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55633855
+1 NOTE На снимке у обоих супругов фамилия через «к». Добрачная фамилия Ольги Яковлевны не установлена.
+1 NOTE Вероятное соответствие в другом списке — Сергей Петрович Лупашин, ЦАМО, ф. 58, оп. 977525, д. 306, кадр 643, № 392. Совпадают год рождения, дата пропажи и четыре соседние фамилии.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=63414591&p=643
+0 @S5812@ SOUR
+1 TITL ЦАМО. Сунженский РВК Грозненской области. Письмо о вернувшихся с войны от 28 марта 1949 г.
+1 PUBL Ф. 58, оп. 977522, д. 611. Входящий № 15868 от 6 апреля 1949 г., кадр 1, № 1.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=73232228&p=1
+1 NOTE https://obd-memorial.ru/html/info.htm?id=73232230
+1 NOTE Военкомат просит снять с учёта безвозвратных потерь. У Сергея Петровича Лукашина указаны 1908 г., Сунженский район, 218-й сп 80-й сд, на полях № 27224.
+0 @S5813@ SOUR
+1 TITL Военный комиссариат Республики Ингушетия. Извещение 218-го стрелкового полка, форма № 4а
+1 PUBL Оп. 1944, д. 8, кадры 246 и 247.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=86197750&p=246
+1 NOTE https://obd-memorial.ru/html/info.htm?id=86197750&p=247
+1 NOTE Кадр 247. Извещение адресовано Ольге Яковлевне Лукашиной. Подтверждения вручения на этих двух изображениях нет.
+0 @S5814@ SOUR
+1 TITL ЦАМО. Список потерь 218-го стрелкового полка 80-й стрелковой дивизии
+1 PUBL Ф. 6660, оп. 884989, д. 1. Кадр 15, строка Лукашина между Литвиненко и Лусковым.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1162670090&p=15
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1162670396
+0 @I6106@ INDI
+1 NAME Сергей Петрович /Лукашин/
+2 GIVN Сергей Петрович
+2 SURN Лукашин
+2 ROMN Sergey Petrovich /Lukashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Petrovich
+3 SURN Lukashin
+2 SOUR @S5807@
+3 PAGE Кадр 44, № 146, графа фамилии, имени и отчества.
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1908
+2 SOUR @S5807@
+3 PAGE Кадр 44, № 146, год рождения.
+1 EVEN
+2 TYPE Учтён как пропавший без вести в 80-й стрелковой дивизии
+2 DATE 8 APR 1944
+2 _MILITARY Y
+2 SOUR @S5807@
+3 PAGE Кадр 44, № 146, дата и обстоятельства выбытия.
+2 SOUR @S5814@
+3 PAGE Кадр 15. Пропажа 8 апреля 1944 г. Позднее военкомат сообщил о возвращении.
+2 SOUR @S5813@
+3 PAGE Кадр 246. Извещение о пропаже в Нарвском районе.
+1 EVEN
+2 TYPE Прибыл по демобилизации
+2 DATE 28 JUL 1945
+2 _MILITARY Y
+2 SOUR @S5812@
+3 PAGE Кадр 1, № 1. Дата прибытия в строке бойца. Письмо военкомата составлено в 1949 г.
+1 SOUR @S5807@
+1 FAMS @F5804@
+0 @I6107@ INDI
+1 NAME Ольга Яковлевна /Лукашина/
+2 GIVN Ольга Яковлевна
+2 SURN Лукашина
+2 ROMN Olga Yakovlevna /Lukashina/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Yakovlevna
+3 SURN Lukashina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5807@
+1 FAMS @F5804@
+1 SOUR @S5813@
+0 @F5804@ FAM
+1 HUSB @I6106@
+1 WIFE @I6107@
+1 _STATUS CONFIRMED
+1 SOUR @S5807@
+2 PAGE Кадр 44, № 146. Ольга Яковлевна Лукашина прямо названа женой Сергея Петровича.
+1 SOUR @S5814@
+2 PAGE Кадр 15, строка Сергея Петровича Лукашина. Жена Ольга Яковлевна.
+0 @S5811@ SOUR
+1 TITL РГИА. Управление железных дорог МПС. Иск родителей Степана Игнатьевича Жукляева
+1 PUBL Ф. 273, оп. 3, д. 3683. Заголовок в электронном каталоге РГИА, 14 декабря 1909 г.
+1 NOTE https://fgurgia.ru/object/2390443536
+1 NOTE В заголовке дела Игнатий Петрович и Прасковья Кузьминична Жукляевы из Базарной Кеньши Городищенского уезда Пензенской губернии названы родителями Степана Игнатьевича.
+1 NOTE Степан работал на ремонте пути на станции Могзон Забайкальской железной дороги. Иск связан с его гибелью на 848-й версте. Указана дата дела. Дата смерти не установлена.
+0 @I6112@ INDI
+1 NAME Игнатий Петрович /Жукляев/
+2 GIVN Игнатий Петрович
+2 SURN Жукляев
+2 ROMN Ignatiy Petrovich /Zhuklyaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ignatiy Petrovich
+3 SURN Zhuklyaev
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5811@
+1 FAMS @F5806@
+0 @I6113@ INDI
+1 NAME Прасковья Кузьминична /Жукляева/
+2 GIVN Прасковья Кузьминична
+2 SURN Жукляева
+2 ROMN Praskovya Kuzminichna /Zhuklyaeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Kuzminichna
+3 SURN Zhuklyaeva
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5811@
+1 FAMS @F5806@
+0 @I6114@ INDI
+1 NAME Степан Игнатьевич /Жукляев/
+2 GIVN Степан Игнатьевич
+2 SURN Жукляев
+2 ROMN Stepan Ignatyevich /Zhuklyaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Ignatyevich
+3 SURN Zhuklyaev
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5811@
+1 FAMC @F5806@
+0 @F5806@ FAM
+1 HUSB @I6112@
+1 WIFE @I6113@
+1 CHIL @I6114@
+2 SOUR @S5811@
+3 PAGE Заголовок дела, иск обоих родителей в связи с гибелью сына.
+1 _STATUS CONFIRMED
+1 SOUR @S5811@
+2 PAGE РГИА, ф. 273, оп. 3, д. 3683. Названы оба родителя. Отдельных сведений о браке нет.
+0 @S5815@ SOUR
+1 TITL ЦАМО. Донесение 188-й стрелковой дивизии о безвозвратных потерях
+1 PUBL Ф. 58, оп. 18001, д. 1001. ОБД «Мемориал», кадр 10, № 46. Снимок документа.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55374739&p=10
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55374857
+1 NOTE В графе родных назван отец Федор. Дальше читается «Степан…», конец слова повреждён. Фамилия отца отдельно не выписана.
+0 @I6115@ INDI
+1 NAME Николай Федорович /Зуев/
+2 GIVN Николай Федорович
+2 SURN Зуев
+2 ROMN Nikolay Fedorovich /Zuev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Fedorovich
+3 SURN Zuev
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5815@
+1 FAMC @F5807@
+0 @I6116@ INDI
+1 NAME Федор
+2 GIVN Федор
+2 ROMN Fedor
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5815@
+1 FAMS @F5807@
+0 @F5807@ FAM
+1 HUSB @I6116@
+1 CHIL @I6115@
+2 SOUR @S5815@
+3 PAGE Кадр 10, № 46. В графе родных Николая Федоровича назван отец Федор.
+1 _STATUS CONFIRMED
+1 SOUR @S5815@
+2 PAGE Кадр 10, № 46. Отец указан прямо.
+0 @S5817@ SOUR
+1 TITL ЦАМО. Учёт потерь 234-го стрелкового полка 179-й стрелковой дивизии
+1 PUBL Ф. 6695, оп. 2, д. 27. Кадр 32, правый лист 34, строка 10. Снимок разворота в ОБД.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1162598923&p=32
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1162599664
+1 NOTE У Сергея фамилия Дакунин. В последней графе прямо названа мать Докунина Анна Федоровна, село Черноозерное.
+0 @S5818@ SOUR
+1 TITL ЦАМО. Книга погребения 234-го стрелкового полка 179-й стрелковой дивизии
+1 PUBL Ф. 6695, оп. 198370с, д. 9. Кадр 30, правый лист 19, строка 8. Снимок разворота в ОБД.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1151907998&p=30
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1151908059
+1 NOTE В строке сына читается Докунин, в указателе Дакунин. В графах 12–13 указана мать Анна Федоровна по месту рождения сына.
+0 @S5821@ SOUR
+1 TITL ЦАМО. Потери 179-й стрелковой дивизии. Исх. № 0133 от 21.01.1945, вх. № 18282 от 14.02.1945
+1 PUBL Ф. 58, оп. 18003, д. 151. Кадр 9, л. 61, № 95, графы 1–12. Скан в ОБД «Мемориал».
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4078458&p=1
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4078573
+1 NOTE В указателе Докукин. Младший сержант 234-го полка, 1926 г. р. Мать Анна Федоровна из Чернозерья. Её фамилия в этой строке не указана.
+0 @I6117@ INDI
+1 NAME Сергей Максимович /Дакунин/
+2 GIVN Сергей Максимович
+2 SURN Дакунин
+2 ROMN Sergey Maksimovich /Dakunin/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Maksimovich
+3 SURN Dakunin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5817@
+1 SOUR @S5818@
+1 SOUR @S5821@
+1 FAMC @F5808@
+0 @I6118@ INDI
+1 NAME Анна Федоровна /Докунина/
+2 GIVN Анна Федоровна
+2 SURN Докунина
+2 ROMN Anna Fedorovna /Dokunina/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Fedorovna
+3 SURN Dokunina
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5817@
+1 SOUR @S5818@
+1 SOUR @S5821@
+1 FAMS @F5808@
+0 @F5808@ FAM
+1 WIFE @I6118@
+1 CHIL @I6117@
+2 SOUR @S5817@
+3 PAGE Л. 34, № 10. В строке Сергея названа мать Анна Федоровна Докунина.
+2 SOUR @S5818@
+3 PAGE Л. 19, № 8, графы 12–13. Мать Анна Федоровна.
+2 SOUR @S5821@
+3 PAGE Л. 61, № 95, графы 11–12. Мать Анна Федоровна, село в Голицынском районе.
+1 _STATUS CONFIRMED
+1 SOUR @S5817@
+2 PAGE Кадр 32, № 10, графа родных.
+1 SOUR @S5818@
+2 PAGE Кадр 30, № 8, графы 12–13.
+1 SOUR @S5821@
+2 PAGE Л. 61, № 95, мать в графе ближайших родственников.
 0 @S5822@ SOUR
 1 TITL ЦАМО. Донесение 37-й гвардейской стрелковой дивизии о потерях. ОБД № 14084 от 16.04.1943
 1 PUBL Ф. 58, оп. 18001, д. 1132, л. 54, № 10. Цифровая копия, кадр 13.
@@ -28244,4 +28483,131 @@
 1 NOTE https://pamyat-naroda.ru/heroes/isp-chelovek_spisok9768995/
 1 NOTE https://obd-memorial.ru/html/info.htm?id=80009768995
 1 NOTE ФИО, год рождения, военкомат и адрес совпадают с донесением о розыске, ЦАМО, ф. 58, оп. 18004, д. 474, № 64.
+0 @S5823@ SOUR
+1 TITL ЦАМО. Донесение 19-й отдельной железнодорожной бригады № 4941 от 15.04.1942
+1 PUBL Ф. 58, оп. 818883, д. 555. Кадр 4, № 3.
+1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie50517586/
+1 NOTE https://obd-memorial.ru/html/info.htm?id=50458798&p=4
+0 @S5824@ SOUR
+1 TITL ЦАМО. Донесение 91-й гвардейской стрелковой дивизии № 46168 от 06.11.1943
+1 PUBL Ф. 58, оп. 18001, д. 969. Кадр 19, № 39 на листе 279-го гв. сп.
+1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie55296458/
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55296242&p=19
+0 @S5825@ SOUR
+1 TITL ЦАМО. Приказ ГУК НКО об исключении из списков № 475 от 28.02.1944
+1 PUBL Ф. 33, оп. 11458, д. 215. С. 25, № 165.
+1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_prikaz73892566/
+1 NOTE https://obd-memorial.ru/html/info.htm?id=73892376&p=25
+0 @S5826@ SOUR
+1 TITL ЦАМО. Учётная карточка офицера Александра Васильевича Грачева
+1 PUBL Память народа. Картотека офицерского состава, 4093982, п. 16 и оборот.
+1 NOTE https://pamyat-naroda.ru/heroes/kld-card_uchet_officer4093982/
+0 @I6121@ INDI
+1 NAME Дмитрий Иванович /Володин/
+2 GIVN Дмитрий Иванович
+2 SURN Володин
+2 ROMN Dmitry Ivanovich /Volodin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitry Ivanovich
+3 SURN Volodin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5823@
+1 FAMC @F5810@
+0 @I6122@ INDI
+1 NAME Иван /Володин/
+2 GIVN Иван
+2 SURN Володин
+2 ROMN Ivan /Volodin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+3 SURN Volodin
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5823@
+1 FAMS @F5810@
+0 @I6123@ INDI
+1 NAME Иван Елизарович /Сухарев/
+2 GIVN Иван Елизарович
+2 SURN Сухарев
+2 ROMN Ivan Elizarovich /Sukharev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Elizarovich
+3 SURN Sukharev
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5824@
+1 FAMS @F5811@
+0 @I6124@ INDI
+1 NAME Матрена
+2 GIVN Матрена
+2 ROMN Matrena
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5824@
+1 FAMS @F5811@
+0 @I6125@ INDI
+1 NAME Александр Васильевич /Грачев/
+2 GIVN Александр Васильевич
+2 SURN Грачев
+2 ROMN Aleksandr Vasilyevich /Grachev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Vasilyevich
+3 SURN Grachev
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5825@
+1 SOUR @S5826@
+1 FAMC @F5812@
+0 @I6126@ INDI
+1 NAME Василий Григорьевич /Грачев/
+2 GIVN Василий Григорьевич
+2 SURN Грачев
+2 ROMN Vasily Grigoryevich /Grachev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasily Grigoryevich
+3 SURN Grachev
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5825@
+1 SOUR @S5826@
+1 FAMS @F5812@
+0 @F5810@ FAM
+1 HUSB @I6122@
+1 CHIL @I6121@
+2 SOUR @S5823@
+3 PAGE Кадр 4, № 3. «Отец Володин Иван».
+1 _STATUS CONFIRMED
+1 SOUR @S5823@
+2 PAGE № 3, графа родных. Отчества отца нет.
+0 @F5811@ FAM
+1 HUSB @I6123@
+1 WIFE @I6124@
+1 _STATUS CONFIRMED
+1 SOUR @S5824@
+2 PAGE Кадр 19, № 39. «Жена Матрена». Продолжение записи неразборчиво.
+0 @F5812@ FAM
+1 HUSB @I6126@
+1 CHIL @I6125@
+2 SOUR @S5825@
+3 PAGE С. 25, № 165. «Отец Грачев Василий Григорьевич».
+2 SOUR @S5826@
+3 PAGE Пункт 16. Отец указан полностью.
+1 _STATUS CONFIRMED
+1 SOUR @S5825@
+2 PAGE № 165, графа родных.
+1 SOUR @S5826@
+2 PAGE Пункт 16, семейное положение.
 0 TRLR
