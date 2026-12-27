@@ -351,6 +351,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Уварович Немикин | Vasiliy Uvarovich Nemikin | Немикин Василий Уварович |
 | Василий Феодоров Барышников | Vasiliy Feodorov Baryshnikov | Барышников Василий Феодоров |
 | Василий Фролов | Vasiliy Frolov |  |
+| Василий Фёдорович | Vasiliy Fyodorovich |  |
 | Василий Фёдорович Врясов | Vasiliy Fedorovich Vryasov | Врясов Василий Фёдорович |
 | Василий Яковлев | Vasiliy Yakovlev |  |
 | Василий Яковлев Горшков | Vasiliy Yakovlev Gorshkov | Горшков Василий Яковлев |
@@ -706,6 +707,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Фёдоров | Ivan Fyodorov |  |
 | Иван Фёдоров Вострокопытов | Ivan Fyodorov | Вострокопытов Иван Фёдоров |
 | Иван Фёдоров Меринов | Ivan Fyodorov Merinov | Меринов Иван Фёдоров |
+| Иван Фёдорович | Ivan Fyodorovich |  |
 | Иван Фёдорович Врясов | Ivan Fedorovich Vryasov | Врясов Иван Фёдорович |
 | Иван Фёдорович Лупашин | Ivan Fyodorovich Lupashin | Лупашин Иван Фёдорович |
 | Иван Фёдорович Меринов | Ivan Fyodorovich Merinov | Меринов Иван Фёдорович |
@@ -933,6 +935,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Степановна Иванова |  | Иванова Мария Степановна |
 | Мария Федоровна Немыкина | Mariya Fedorovna Nemykina | Немыкина Мария Федоровна |
 | Мария Федоровна Неустроева | Mariya Fedorovna Neustroeva | Неустроева Мария Федоровна |
+| Мария Фёдоровна | Mariya Fyodorovna |  |
 | Мария Фёдоровна Меринова | Mariya Fyodorovna Merinova | Меринова Мария Фёдоровна |
 | Мария Фёдоровна Неустроева | Mariya Fyodorovna Neustroeva | Неустроева Мария Фёдоровна |
 | Мария Шабалина | Maria Shabalina |  |
@@ -1004,6 +1007,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Устинович Неустроев | Mikhail Ustinovich Neustroev | Неустроев Михаил Устинович |
 | Михаил Филиппович Немыкин | Mikhail Filippovich Nemykin | Немыкин Михаил Филиппович |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
+| Михаил Фёдорович | Mikhail Fyodorovich |  |
 | Михаил Фёдорович Неустроев | Mikhail Fyodorovich Neustroev | Неустроев Михаил Фёдорович |
 | Михаил Шпанов | Mihail Shpanov |  |
 | Михаило Сидоров Сапожников | Mikhailo Sidorov Sapozhnikov | Сапожников Михаило Сидоров |

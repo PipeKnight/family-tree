@@ -29413,12 +29413,14 @@
 1 BIRT
 2 DATE 1912
 2 PLAC Шарчино
+2 SOUR @S6506@
 2 SOUR @S5605@
 2 SOUR @S5435@
 2 SOUR @S5436@
 2 SOUR @S6277@
 1 DEAT
 2 DATE 19 NOV 1937
+2 SOUR @S6506@
 2 SOUR @S5435@
 2 SOUR @S5436@
 2 SOUR @S6277@
@@ -29427,7 +29429,25 @@
 1 SOUR @S6277@
 2 PAGE С. 205
 1 OCCU Председатель колхоза
+2 SOUR @S6506@
 2 SOUR @S6277@
+1 SOUR @S6506@
+1 RESI
+2 DATE 1937
+2 PLAC село Шарчино, Сузунский район, Новосибирская область
+2 SOUR @S6506@
+1 EVEN
+2 TYPE Арест
+2 DATE 10 NOV 1937
+2 SOUR @S6506@
+1 EVEN
+2 TYPE Решение тройки
+2 DATE 14 NOV 1937
+2 SOUR @S6506@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 2 FEB 1957
+2 SOUR @S6506@
 0 @I6057@ INDI
 1 NAME Степан Спиридонович /Неустроев/
 2 GIVN Степан Спиридонович
@@ -35340,7 +35360,19 @@
 1 SOUR @S6100@
 1 BIRT
 2 DATE 1860
+2 SOUR @S6507@
 2 SOUR @S6100@
+1 SOUR @S6507@
+1 EVEN
+2 TYPE Направление на спецпоселение
+2 DATE 1929
+2 SOUR @S6507@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 4 JUN 2001
+2 SOUR @S6507@
+1 NOTE В перечне есть только имя главы семьи. Место спецпоселения не приведено.
+2 SOUR @S6507@
 0 @I6399@ INDI
 1 NAME Иван Эмануилович /Немыкин/
 2 GIVN Иван Эмануилович
@@ -35355,7 +35387,19 @@
 1 SOUR @S6101@
 1 BIRT
 2 DATE 1889
+2 SOUR @S6508@
 2 SOUR @S6101@
+1 SOUR @S6508@
+1 EVEN
+2 TYPE Направление на спецпоселение
+2 DATE 1931
+2 SOUR @S6508@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 16 JUN 1997
+2 SOUR @S6508@
+1 NOTE В перечне есть только имя главы семьи. Место спецпоселения не приведено.
+2 SOUR @S6508@
 0 @I6400@ INDI
 1 NAME Андрей Артамонович /Немыкин/
 2 GIVN Андрей Артамонович
@@ -39672,11 +39716,11 @@
 2 SOUR @S6493@
 2 SOUR @S6494@
 0 @I6648@ INDI
-1 NAME Михаил
-2 GIVN Михаил
-2 ROMN Mikhail
+1 NAME Михаил Фёдорович
+2 GIVN Михаил Фёдорович
+2 ROMN Mikhail Fyodorovich
 3 TYPE Cyrillic transliteration
-3 GIVN Mikhail
+3 GIVN Mikhail Fyodorovich
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 SOUR @S6494@
@@ -39684,12 +39728,14 @@
 2 DATE 1916
 2 SOUR @S6494@
 1 FAMC @F5887@
+1 NOTE В перечне детей записано только имя «Михаил». Отчество восстановлено по имени отца Федора.
+2 SOUR @S6494@
 0 @I6649@ INDI
-1 NAME Иван
-2 GIVN Иван
-2 ROMN Ivan
+1 NAME Иван Фёдорович
+2 GIVN Иван Фёдорович
+2 ROMN Ivan Fyodorovich
 3 TYPE Cyrillic transliteration
-3 GIVN Ivan
+3 GIVN Ivan Fyodorovich
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 SOUR @S6494@
@@ -39697,23 +39743,25 @@
 2 DATE 1921
 2 SOUR @S6494@
 1 FAMC @F5887@
+1 NOTE В перечне детей записано только имя «Иван». Отчество восстановлено по имени отца Федора.
+2 SOUR @S6494@
 0 @I6650@ INDI
-1 NAME Василий
-2 GIVN Василий
-2 ROMN Vasiliy
+1 NAME Василий Фёдорович
+2 GIVN Василий Фёдорович
+2 ROMN Vasiliy Fyodorovich
 3 TYPE Cyrillic transliteration
-3 GIVN Vasiliy
+3 GIVN Vasiliy Fyodorovich
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6494@
 1 FAMC @F5887@
 0 @I6651@ INDI
-1 NAME Мария
-2 GIVN Мария
-2 ROMN Mariya
+1 NAME Мария Фёдоровна
+2 GIVN Мария Фёдоровна
+2 ROMN Mariya Fyodorovna
 3 TYPE Cyrillic transliteration
-3 GIVN Mariya
+3 GIVN Mariya Fyodorovna
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -45740,6 +45788,7 @@
 1 PUBL Книга памяти Новосибирской области, т. 3. Электронный указатель, копия 2021 г.
 1 NOTE https://web.archive.org/web/20211203100120id_/https://base.memo.ru/person/show/1599592
 1 NOTE https://base.memo.ru/person/show/1599592
+1 NOTE В перечне детей записаны Михаил, Иван, Василий и Мария. Отчества в древе восстановлены по имени отца.
 0 @S6495@ SOUR
 1 TITL Немыкин Иван Филатович, 1896. Гореловка. «Мемориал», № 2384010
 1 PUBL Книга памяти Томской области. Электронный указатель, копия 2021 г.
@@ -45795,4 +45844,19 @@
 1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
 1 NOTE https://web.archive.org/web/20211202032344id_/https://base.memo.ru/person/show/2206639
 1 NOTE https://base.memo.ru/person/show/2206639
+0 @S6506@ SOUR
+1 TITL Неустроев Григорий Васильевич, 1912. «Мемориал», № 3101832
+1 PUBL Книга памяти Новосибирской области, т. 5. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211130001509id_/https://base.memo.ru/person/show/3101832
+1 NOTE https://base.memo.ru/person/show/3101832
+0 @S6507@ SOUR
+1 TITL Немыкин Дмитрий Ефимович, 1860. «Мемориал», № 1208596
+1 PUBL УВД Белгородской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202072832id_/https://base.memo.ru/person/show/1208596
+1 NOTE https://base.memo.ru/person/show/1208596
+0 @S6508@ SOUR
+1 TITL Немыкин Иван Эмануилович, 1889. «Мемориал», № 1203807
+1 PUBL УВД Белгородской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202072912id_/https://base.memo.ru/person/show/1203807
+1 NOTE https://base.memo.ru/person/show/1203807
 0 TRLR
