@@ -28985,6 +28985,7 @@
 2 SOUR @S5427@
 3 PAGE Дата расстрела
 1 SOUR @S5610@
+1 SOUR @S5904@
 0 @I6049@ INDI
 1 NAME Егор Андреевич /Неустроев/
 2 GIVN Егор Андреевич
@@ -30059,6 +30060,21 @@
 2 SOUR @S5614@
 2 SOUR @S5470@
 2 SOUR @S5474@
+1 SOUR @S5882@
+1 SOUR @S5883@
+1 SOUR @S5884@
+1 SOUR @S5885@
+1 SOUR @S5886@
+1 ASSO @I6214@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5471@
+2 SOUR @S5474@
+2 SOUR @S5797@
+2 SOUR @S5883@
+2 SOUR @S5884@
+2 SOUR @S5885@
+2 SOUR @S5886@
 0 @I6101@ INDI
 1 NAME Евдокия Минеевна /Неустроева/
 2 GIVN Евдокия Минеевна
@@ -31001,6 +31017,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5581@
 1 SOUR @S5763@
+1 SOUR @S5897@
 0 @I6159@ INDI
 1 NAME Тамара /Неустроева/
 2 GIVN Тамара
@@ -31086,6 +31103,8 @@
 2 SOUR @S5618@
 2 SOUR @S5739@
 1 SOUR @S5839@
+1 SOUR @S5890@
+1 SOUR @S5891@
 0 @I6165@ INDI
 1 NAME Галина /Неустроева/
 2 GIVN Галина
@@ -31488,6 +31507,11 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5638@
+1 ASSO @I6297@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5638@
+2 SOUR @S5892@
 0 @I6190@ INDI
 1 NAME Валентин Александрович /Неустроев/
 2 GIVN Валентин Александрович
@@ -31503,6 +31527,7 @@
 1 SOUR @S5653@
 1 SOUR @S5803@
 1 SOUR @S5804@
+1 SOUR @S5902@
 0 @I6191@ INDI
 1 NAME Иван Дмитриевич /Неустроев/
 2 GIVN Иван Дмитриевич
@@ -31743,6 +31768,7 @@
 1 SOUR @S5772@
 1 SOUR @S5790@
 1 SOUR @S5791@
+1 SOUR @S5893@
 0 @I6206@ INDI
 1 NAME Михаил Иванович /Сумин/
 2 GIVN Михаил Иванович
@@ -31894,6 +31920,16 @@
 2 SOUR @S5726@
 2 SOUR @S5729@
 1 SOUR @S5797@
+1 ASSO @I6100@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5471@
+2 SOUR @S5474@
+2 SOUR @S5797@
+2 SOUR @S5883@
+2 SOUR @S5884@
+2 SOUR @S5885@
+2 SOUR @S5886@
 0 @I6215@ INDI
 1 NAME Николай Романович /Неустроев/
 2 GIVN Николай Романович
@@ -32172,6 +32208,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5747@
+1 SOUR @S5903@
 0 @I6233@ INDI
 1 NAME Сергей /Неустроев/
 2 GIVN Сергей
@@ -32265,6 +32302,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5775@
+1 SOUR @S5897@
 0 @I6241@ INDI
 1 NAME Борис /Неустроев/
 2 GIVN Борис
@@ -32331,6 +32369,8 @@
 1 SOUR @S5793@
 1 SOUR @S5794@
 1 SOUR @S5795@
+1 SOUR @S5887@
+1 SOUR @S5888@
 0 @I6246@ INDI
 1 NAME Юрий /Неустроев/
 2 GIVN Юрий
@@ -32462,6 +32502,11 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5840@
 1 FAMC @F5821@
+1 ASSO @I6306@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5840@
+2 SOUR @S5905@
 0 @I6256@ INDI
 1 NAME Юрий Степанович /Ревягин/
 2 GIVN Юрий Степанович
@@ -32476,6 +32521,12 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5840@
 1 FAMC @F5821@
+1 ASSO @I6305@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5840@
+2 SOUR @S5905@
+2 SOUR @S5906@
 0 @I6257@ INDI
 1 NAME Нина Степановна /Ревягина/
 2 GIVN Нина Степановна
@@ -33049,6 +33100,188 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5881@
+0 @I6295@ INDI
+1 NAME Владимир Сидорович /Колбин/
+2 GIVN Владимир Сидорович
+2 SURN Колбин
+2 ROMN Vladimir Sidorovich /Kolbin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Sidorovich
+3 SURN Kolbin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5886@
+1 FAMC @F5823@
+0 @I6296@ INDI
+1 NAME Василий
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5886@
+1 FAMC @F5823@
+0 @I6297@ INDI
+1 NAME Леонид /Неустроев/
+2 GIVN Леонид
+2 SURN Неустроев
+2 ROMN Leonid /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5892@
+1 ASSO @I6189@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5638@
+2 SOUR @S5892@
+0 @I6298@ INDI
+1 NAME Леонид Федорович /Арсенов/
+2 GIVN Леонид Федорович
+2 SURN Арсенов
+2 ROMN Leonid Fedorovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Fedorovich
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5893@
+1 SOUR @S5731@
+1 SOUR @S5761@
+1 SOUR @S5894@
+1 SOUR @S5895@
+0 @I6299@ INDI
+1 NAME Леонид /Арсенов/
+2 GIVN Леонид
+2 SURN Арсенов
+2 ROMN Leonid /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5887@
+0 @I6300@ INDI
+1 NAME Юрий Степанович /Ревягин/
+2 GIVN Юрий Степанович
+2 SURN Ревягин
+2 ROMN Yuriy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuriy Stepanovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5907@
+1 SOUR @S5893@
+0 @I6301@ INDI
+1 NAME Юлия Ивановна /Ревягина/
+2 GIVN Юлия Ивановна
+2 SURN Ревягина
+2 ROMN Yuliya Ivanovna /Revyagina/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuliya Ivanovna
+3 SURN Revyagina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5896@
+1 SOUR @S5908@
+1 SOUR @S5774@
+0 @I6302@ INDI
+1 NAME Виктор Васильевич /Ревягин/
+2 GIVN Виктор Васильевич
+2 SURN Ревягин
+2 ROMN Viktor Vasilevich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Viktor Vasilevich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5898@
+1 SOUR @S5899@
+1 SOUR @S5774@
+0 @I6303@ INDI
+1 NAME Галя /Ревягина/
+2 GIVN Галя
+2 SURN Ревягина
+2 ROMN Galya /Revyagina/
+3 TYPE Cyrillic transliteration
+3 GIVN Galya
+3 SURN Revyagina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5900@
+0 @I6304@ INDI
+1 NAME Евгений /Неустроев/
+2 GIVN Евгений
+2 SURN Неустроев
+2 ROMN Evgeniy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5901@
+0 @I6305@ INDI
+1 NAME Юрий Степанович /Ревягин/
+2 GIVN Юрий Степанович
+2 SURN Ревягин
+2 ROMN Yuriy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuriy Stepanovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5905@
+1 SOUR @S5906@
+1 ASSO @I6256@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5840@
+2 SOUR @S5905@
+2 SOUR @S5906@
+0 @I6306@ INDI
+1 NAME Анатолий Степанович /Ревягин/
+2 GIVN Анатолий Степанович
+2 SURN Ревягин
+2 ROMN Anatoliy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Stepanovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5905@
+1 ASSO @I6255@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5840@
+2 SOUR @S5905@
+0 @I6307@ INDI
+1 NAME Юрий Степанович /Ревягин/
+2 GIVN Юрий Степанович
+2 SURN Ревягин
+2 ROMN Yuriy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuriy Stepanovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5909@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -35771,4 +36004,129 @@
 1 TITL «Колхозная правда», Сузун, 1954, № 79, с. 1. Скан НГОНБ
 1 PUBL 22 августа. Г. Палецкий. Комбайнер Николай Неустроев и штурвальный Вера Неустроева на С-4, Шарчинская МТС. Родство не указано.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1954/079/
+0 @F5823@ FAM
+1 CHIL @I6295@
+2 SOUR @S5886@
+3 PAGE Владимир Сидорович Колбин.
+1 CHIL @I6296@
+2 SOUR @S5886@
+3 PAGE Василий назван братом Владимира. Фамилии и отчества в тексте нет.
+1 _STATUS CONFIRMED
+1 SOUR @S5886@
+2 PAGE Братья. Родители не названы.
+0 @S5882@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 113, кадр 2. Скан НГОНБ
+1 PUBL А. Г. Неустроев, скотник Битковского совхоза. Сопоставление по инициалам, профессии и совхозу.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/113/2/
+0 @S5883@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 69, кадр 3. Скан НГОНБ
+1 PUBL 8 июня. Скотники дойных гуртов Битковского совхоза. В. С. Колбик, Г. А. Маштаков, А. Г. Неустроев. У каждого 1351 кг.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/069/3/
+0 @S5884@ SOUR
+1 TITL «Новая жизнь», Сузун, 1974, № 135, кадр 1. Скан НГОНБ
+1 PUBL 7 ноября. И. Плотницкий, «Большая победа». Второе отделение Битковского совхоза. Колбик, Маштаков и Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1974/135/
+0 @S5885@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 63, кадр 3. Скан НГОНБ
+1 PUBL 24 мая. В. Майстер, «Полугодовой — досрочно». В. С. Колбик, Г. А. Маштаков и А. Г. Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/063/3/
+0 @S5886@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 73, кадр 1. Скан НГОНБ
+1 PUBL 17 июня. «Политику партии одобряем!» Владимир Сидорович Колбин с братом Василием, А. Г. Неустроевым и Г. А. Маштаковым пасут дойное стадо.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/073/
+0 @S5887@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 65, кадр 1. Скан НГОНБ
+1 PUBL 29 мая. А. Кашпур, «Герои дня». Во втором отделении Николай Зыков, Петр Неустроев и сеяльщик Виктор Попов.
+2 CONT В третьем Леонид Арсенов и Петр Берестов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/065/
+0 @S5888@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 66, кадр 1. Скан НГОНБ
+1 PUBL 31 мая. Г. Александров, «На 300 процентов!» Трактористы Битковского совхоза В. И. Попов и П. Т. Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/066/
+0 @S5889@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 81, кадр 1. Скан НГОНБ
+1 PUBL 5 июля. Битковский совхоз. Л. Коновалов и П. Неустроев косят люцерну. Отделение этой пары не названо.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/081/
+0 @S5890@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 19–20, кадр 2. Скан НГОНБ
+1 PUBL 13 февраля. «Хороший помощник». Николай Михайлович Неустроев руководит бригадой по ремонту комбайнов в Шарчинской МТМ.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/019-020/2/
+0 @S5891@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 35, кадр 3. Скан НГОНБ
+1 PUBL 20 марта. Н. М. Неустроев, комбайнер Шарчинского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/035/3/
+0 @S5892@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 37, кадр 3. Скан НГОНБ
+1 PUBL 25 марта. Плотник Леонид Неустроев, пост народного контроля МТМ Шарчинского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/037/3/
+0 @S5893@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 45, кадр 3. Скан НГОНБ
+1 PUBL 10 апреля. Битковская сельская избирательная комиссия. Юрий Степа-вич Ревягин (перенос в газете), Леонид
+2 CONT Федорович Арсенов и Галина Михайловна Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/045/3/
+0 @S5894@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 8, кадр 1. Скан НГОНБ
+1 PUBL 18 января. Л. Ф. Арсенов, председатель рабочкома Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/008/
+0 @S5895@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 8, кадр 2. Скан НГОНБ
+1 PUBL 18 января. Арсенов Леонид Федорович в материале о школе.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/008/2/
+0 @S5896@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 59, кадр 3. Скан НГОНБ
+1 PUBL 15 мая. Участок № 100. Юлия Ивановна Ревягина от Мышланского детского комбината.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/059/3/
+0 @S5897@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 59, кадр 4. Скан НГОНБ
+1 PUBL 15 мая. Участки № 114 и 116. Галина Ивановна Неустроева от Шарчинской больницы и Нина Михайловна Неустроева от Шарчинского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/059/4/
+0 @S5898@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 101, кадр 3. Скан НГОНБ
+1 PUBL 21 августа. Виктор Васильевич Ревягин, главный экономист колхоза имени Ленина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/101/3/
+0 @S5899@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 47, кадр 3. Скан НГОНБ
+1 PUBL 15 апреля. В. В. Ревягин, главный экономист колхоза имени Ленина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/047/3/
+0 @S5900@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 82, кадр 2. Скан НГОНБ
+1 PUBL 8 июля. Галя Ревягина после девятого класса в ремонтной бригаде Битковской школы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/082/2/
+0 @S5901@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 115, кадр 4. Скан НГОНБ
+1 PUBL 23 сентября. Евгений Неустроев. Сузунский хлебокомбинат. Точный год рождения не установлен.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/115/4/
+0 @S5902@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 132, кадр 1. Скан НГОНБ
+1 PUBL 30 октября. Валентин Неустроев и Александр Ряшин. Водители леспромхоза на «Урал-377».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/132/
+0 @S5903@ SOUR
+1 TITL «Новая жизнь», Сузун, 1975, № 156, кадр 2. Скан НГОНБ
+1 PUBL 30 декабря. Подпись под снимком. Н. И. Неустроев, фрезеровщик механического цеха РМЗ.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1975/156/2/
+0 @S5904@ SOUR
+1 TITL Федор Федорович Арсенов. Указатель «Мемориала», № 1602776
+1 PUBL Строка выдачи Memsearch по Артамонову. Арест 14.02.1930, осуждение 08.03.1930, смерть 11.03.1930, реабилитация 09.12.1988. Семья не указана.
+1 NOTE https://base.memo.ru/person/show/1602776
+0 @S5905@ SOUR
+1 TITL «Колхозная правда», Сузун, 1957, № 8, с. 3. Скан НГОНБ
+1 PUBL Битковский участок № 24. Юрий Степанович Ревягин от Караканской МТС. Шигаевский участок № 26. Анатолий
+2 CONT Степанович Ревягин от колхоза имени Молотова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/008/3/
+0 @S5906@ SOUR
+1 TITL «Колхозная правда», Сузун, 1957, № 119, с. 3. Скан НГОНБ
+1 PUBL «Вымпел». Юрий Ревягин, заместитель секретаря комсомольской организации Караканской МТС.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/119/3/
+0 @S5907@ SOUR
+1 TITL «Новая жизнь», Сузун, 1973, № 136, с. 2. Скан НГОНБ
+1 PUBL В. Майстер, «Юннаты». Юрий Степанович Ревягин руководит ученической производственной бригадой Битковской средней школы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1973/136/2/
+0 @S5908@ SOUR
+1 TITL «Новая жизнь», Сузун, 1973, № 60–61, кадр 4. Скан НГОНБ
+1 PUBL 19 мая. Юлия Ивановна Ревягина от учителей Мышланской восьмилетней школы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1973/060-061/4/
+0 @S5909@ SOUR
+1 TITL «Новая жизнь», Сузун, 1970, № 51–52, кадр 4. Скан НГОНБ
+1 PUBL 1 мая. Председатель комиссии Артамоновского участка № 169/1187 Юрий Степанович Ревягин от Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1970/051-052/4/
 0 TRLR
