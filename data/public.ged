@@ -27136,6 +27136,7 @@
 1 FAMC @F5760@
 1 BIRT
 2 DATE 26 AUG 1920
+2 SOUR @S5625@
 2 SOUR @S5360@
 3 PAGE С. 2, только год рождения
 2 SOUR @S5328@
@@ -27190,6 +27191,11 @@
 2 DATE 6 APR 1985
 2 SOUR @S5328@
 2 SOUR @S5335@
+1 SOUR @S5625@
+1 OCCU Печник 9-й дистанции гражданских сооружений Карасукского отделения дороги
+2 DATE FROM 1978
+2 SOUR @S5625@
+3 PAGE Л. 242, п. 1. Начало работы в 1978 г. по ходатайству 1980 г.
 0 @I5956@ INDI
 1 NAME Клавдия Александровна /Носырева/
 2 GIVN Клавдия Александровна
@@ -27870,6 +27876,7 @@
 2 SOUR @S5366@
 2 SOUR @S5375@
 2 SOUR @S5376@
+1 SOUR @S5620@
 0 @I5987@ INDI
 1 NAME Петр Харлампович /Меринов/
 2 GIVN Петр Харлампович
@@ -28646,6 +28653,7 @@
 2 DATE 1947
 2 SOUR @S5410@
 1 FAMS @F5790@
+1 SOUR @S5606@
 0 @I6027@ INDI
 1 NAME Марфа Фоминична /Ипокова/
 2 GIVN Марфа Фоминична
@@ -28717,6 +28725,7 @@
 2 DATE 1937
 2 SOUR @S5411@
 1 FAMS @F5791@
+1 SOUR @S5607@
 0 @I6031@ INDI
 1 NAME Анна Фёдоровна /Арсенова/
 2 GIVN Анна Фёдоровна
@@ -28799,6 +28808,7 @@
 2 SOUR @S5412@
 1 FAMS @F5792@
 1 FAMS @F5793@
+1 SOUR @S5608@
 0 @I6036@ INDI
 1 NAME Наталья Егоровна
 2 GIVN Наталья Егоровна
@@ -28908,6 +28918,7 @@
 1 SOUR @S5419@
 1 BIRT
 2 DATE 1890
+2 SOUR @S5609@
 2 SOUR @S5419@
 1 ASSO @I6035@
 2 RELA Possible identity match
@@ -28915,6 +28926,7 @@
 2 SOUR @S5412@
 2 SOUR @S5419@
 1 NOTE Совпадают ФИО, год рождения и год репрессии. В семейной записи не названо село. Требуется сверка по составу семьи и месту происхождения.
+1 SOUR @S5609@
 0 @I6043@ INDI
 1 NAME Фома Тимофеевич /Арсенов/
 2 GIVN Фома Тимофеевич
@@ -28930,6 +28942,7 @@
 1 BIRT
 2 DATE 1883
 2 PLAC Артамоново
+2 SOUR @S5611@
 2 SOUR @S5426@
 3 PAGE Графы места и года рождения. Форма названия по публикации.
 2 SOUR @S5420@
@@ -28938,6 +28951,7 @@
 2 SOUR @S5420@
 2 SOUR @S5426@
 3 PAGE Дата расстрела
+1 SOUR @S5611@
 0 @I6044@ INDI
 1 NAME Фёдор Фёдорович /Арсенов/
 2 GIVN Фёдор Фёдорович
@@ -28953,6 +28967,7 @@
 1 BIRT
 2 DATE 1897
 2 PLAC Артамоново
+2 SOUR @S5610@
 2 SOUR @S5427@
 3 PAGE Графы места и года рождения. Форма названия по публикации.
 2 SOUR @S5421@
@@ -28961,6 +28976,7 @@
 2 SOUR @S5421@
 2 SOUR @S5427@
 3 PAGE Дата расстрела
+1 SOUR @S5610@
 0 @I6049@ INDI
 1 NAME Егор Андреевич /Неустроев/
 2 GIVN Егор Андреевич
@@ -29096,10 +29112,12 @@
 1 SOUR @S5434@
 1 BIRT
 2 DATE 1885
+2 SOUR @S5603@
 2 SOUR @S5433@
 2 SOUR @S5434@
 1 RESI
 2 PLAC деревня Плоская
+2 SOUR @S5603@
 2 SOUR @S5433@
 3 PAGE Место проживания. Чингинская волость. В тексте о высылке район указан с вопросом.
 1 EVEN
@@ -29113,6 +29131,7 @@
 2 DATE 1949
 2 SOUR @S5433@
 1 NOTE Место рождения и члены семьи в публикации не указаны. Совпадения деревни и фамилии со Степаном недостаточно для установления брака.
+1 SOUR @S5603@
 0 @I6056@ INDI
 1 NAME Григорий Васильевич /Неустроев/
 2 GIVN Григорий Васильевич
@@ -29129,6 +29148,7 @@
 1 BIRT
 2 DATE 1912
 2 PLAC Шарчино
+2 SOUR @S5605@
 2 SOUR @S5435@
 2 SOUR @S5436@
 1 DEAT
@@ -29136,6 +29156,7 @@
 2 SOUR @S5435@
 2 SOUR @S5436@
 1 NOTE В списке домохозяев Шарчина за 1916 г. есть взрослый тёзка. Не объединять по одному имени. Родители в Книге памяти не названы.
+1 SOUR @S5605@
 0 @I6057@ INDI
 1 NAME Степан Спиридонович /Неустроев/
 2 GIVN Степан Спиридонович
@@ -29150,10 +29171,12 @@
 1 BIRT
 2 DATE 1882
 2 PLAC Плоское
+2 SOUR @S5604@
 2 SOUR @S5437@
 3 PAGE Год и место рождения по выписке
 1 DEAT
 2 DATE 13 MAR 1938
+2 SOUR @S5604@
 2 SOUR @S5437@
 3 PAGE Дата смерти, без указания места и причины
 1 ASSO @I6058@
@@ -29166,6 +29189,8 @@
 2 _HYPOTHESIS KINSHIP
 2 SOUR @S5437@
 2 SOUR @S5446@
+1 SOUR @S5604@
+1 SEX M
 0 @I6058@ INDI
 1 NAME Степан Спиридонович /Неустроев/
 2 GIVN Степан Спиридонович
@@ -30016,6 +30041,12 @@
 1 SOUR @S5483@
 1 FAMS @F5808@
 1 SOUR @S5590@
+1 ASSO @I6175@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5614@
+2 SOUR @S5470@
+2 SOUR @S5474@
 0 @I6101@ INDI
 1 NAME Евдокия Минеевна /Неустроева/
 2 GIVN Евдокия Минеевна
@@ -30188,6 +30219,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5475@
 1 SOUR @S5570@
+1 SOUR @S5648@
 0 @I6114@ INDI
 1 NAME Евгений Иванович /Немыкин/
 2 GIVN Евгений Иванович
@@ -30219,6 +30251,7 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5477@
 2 SOUR @S5428@
+1 SOUR @S5636@
 0 @I6116@ INDI
 1 NAME Лидия Петровна /Неустроева/
 2 GIVN Лидия Петровна
@@ -30234,6 +30267,7 @@
 1 SOUR @S5553@
 1 SOUR @S5564@
 1 FAMS @F5812@
+1 SOUR @S5647@
 0 @I6117@ INDI
 1 NAME Александр /Немыкин/
 2 GIVN Александр
@@ -30248,6 +30282,9 @@
 1 SOUR @S5479@
 1 SOUR @S5485@
 1 SOUR @S5576@
+1 SOUR @S5650@
+1 SOUR @S5656@
+1 SOUR @S5658@
 0 @I6118@ INDI
 1 NAME Кузьма Иванович /Немикин/
 2 GIVN Кузьма Иванович
@@ -30593,6 +30630,8 @@
 1 SOUR @S5555@
 1 SOUR @S5556@
 1 SOUR @S5569@
+1 SOUR @S5622@
+1 SOUR @S5662@
 0 @I6141@ INDI
 1 NAME Михаил Иванович /Неустроев/
 2 GIVN Михаил Иванович
@@ -30643,6 +30682,7 @@
 1 SOUR @S5567@
 1 SOUR @S5568@
 1 FAMC @F5811@
+1 SOUR @S5640@
 0 @I6144@ INDI
 1 NAME Зоя Архиповна /Неустроева/
 2 GIVN Зоя Архиповна
@@ -30726,6 +30766,8 @@
 1 SOUR @S5566@
 1 FAMC @F5811@
 1 FAMS @F5812@
+1 SOUR @S5621@
+1 SOUR @S5639@
 0 @I6150@ INDI
 1 NAME Василий /Неустроев/
 2 GIVN Василий
@@ -30781,6 +30823,9 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5573@
 1 SOUR @S5574@
+1 SOUR @S5633@
+1 SOUR @S5643@
+1 SOUR @S5660@
 0 @I6154@ INDI
 1 NAME Юрий /Неустроев/
 2 GIVN Юрий
@@ -30807,6 +30852,12 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5575@
 1 SOUR @S5576@
+1 ASSO @I6184@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5629@
+2 SOUR @S5651@
+2 SOUR @S5576@
 0 @I6156@ INDI
 1 NAME Николай /Немыкин/
 2 GIVN Николай
@@ -30832,6 +30883,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5579@
 1 SOUR @S5580@
+1 SOUR @S5630@
 0 @I6158@ INDI
 1 NAME Галина Ивановна /Неустроева/
 2 GIVN Галина Ивановна
@@ -30929,6 +30981,11 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5588@
+1 ASSO @I6188@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5637@
+2 SOUR @S5588@
 0 @I6166@ INDI
 1 NAME Лена /Неустроева/
 2 GIVN Лена
@@ -31013,6 +31070,455 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5599@
+0 @I6173@ INDI
+1 NAME Андрей Михайлович /Арсенов/
+2 GIVN Андрей Михайлович
+2 SURN Арсенов
+2 ROMN Andrey Mikhaylovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Mikhaylovich
+3 SURN Arsenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5612@
+1 BIRT
+2 DATE 1893
+2 PLAC Артамоново
+2 SOUR @S5612@
+0 @I6174@ INDI
+1 NAME Федор Михайлович /Немыкин/
+2 GIVN Федор Михайлович
+2 SURN Немыкин
+2 ROMN Fedor Mikhaylovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Mikhaylovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5613@
+0 @I6175@ INDI
+1 NAME Александр Григорьевич /Неустроев/
+2 GIVN Александр Григорьевич
+2 SURN Неустроев
+2 ROMN Aleksandr Grigorevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Grigorevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5614@
+1 ASSO @I6100@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5614@
+2 SOUR @S5470@
+2 SOUR @S5474@
+0 @I6176@ INDI
+1 NAME Ефим Тихонович /Неустроев/
+2 GIVN Ефим Тихонович
+2 SURN Неустроев
+2 ROMN Efim Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Tikhonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5615@
+1 SOUR @S5616@
+1 SOUR @S5617@
+1 ASSO @I6202@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5664@
+2 SOUR @S5616@
+2 SOUR @S5615@
+1 ASSO @I6195@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5649@
+2 SOUR @S5615@
+2 SOUR @S5616@
+0 @I6177@ INDI
+1 NAME Николай Михайлович /Неустроев/
+2 GIVN Николай Михайлович
+2 SURN Неустроев
+2 ROMN Nikolay Mikhaylovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Mikhaylovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5618@
+0 @I6178@ INDI
+1 NAME Дмитрий Яковлевич /Неустроев/
+2 GIVN Дмитрий Яковлевич
+2 SURN Неустроев
+2 ROMN Dmitriy Yakovlevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Yakovlevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5619@
+0 @I6179@ INDI
+1 NAME Агриппина Степановна /Неустроева/
+2 GIVN Агриппина Степановна
+2 SURN Неустроева
+2 ROMN Agrippina Stepanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Agrippina Stepanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5623@
+0 @I6180@ INDI
+1 NAME Валентина Антоновна /Неустроева/
+2 GIVN Валентина Антоновна
+2 SURN Неустроева
+2 ROMN Valentina Antonovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Antonovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5624@
+0 @I6181@ INDI
+1 NAME Мария Ивановна /Немыкина/
+2 GIVN Мария Ивановна
+2 SURN Немыкина
+2 ROMN Mariya Ivanovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Ivanovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5626@
+0 @I6182@ INDI
+1 NAME Вера Ивановна /Немыкина/
+2 GIVN Вера Ивановна
+2 SURN Немыкина
+2 ROMN Vera Ivanovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Ivanovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5627@
+0 @I6183@ INDI
+1 NAME Мария Никифоровна /Неустроева/
+2 GIVN Мария Никифоровна
+2 SURN Неустроева
+2 ROMN Mariya Nikiforovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Nikiforovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5628@
+0 @I6184@ INDI
+1 NAME Федор Дмитриевич /Неустроев/
+2 GIVN Федор Дмитриевич
+2 SURN Неустроев
+2 ROMN Fedor Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Dmitrievich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5629@
+1 SOUR @S5635@
+1 SOUR @S5651@
+1 SOUR @S5663@
+1 BIRT
+2 DATE 1921
+2 SOUR @S5629@
+2 PLAC Артамоново
+2 SOUR @S5663@
+3 PAGE Год и место рождения по юбилейной картотеке
+1 EVEN
+2 TYPE Представление к ордену Отечественной войны II степени
+2 DATE 6 APR 1985
+2 SOUR @S5663@
+1 ASSO @I6155@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5629@
+2 SOUR @S5651@
+2 SOUR @S5576@
+0 @I6185@ INDI
+1 NAME Клавдия Тимофеевна /Неустроева/
+2 GIVN Клавдия Тимофеевна
+2 SURN Неустроева
+2 ROMN Klavdiya Timofeevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Timofeevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5631@
+0 @I6186@ INDI
+1 NAME Екатерина Александровна /Неустроева/
+2 GIVN Екатерина Александровна
+2 SURN Неустроева
+2 ROMN Ekaterina Aleksandrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Aleksandrovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5632@
+0 @I6187@ INDI
+1 NAME Иван Дмитриевич /Неустроев/
+2 GIVN Иван Дмитриевич
+2 SURN Неустроев
+2 ROMN Ivan Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dmitrievich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5634@
+1 ASSO @I6191@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5642@
+2 SOUR @S5634@
+0 @I6188@ INDI
+1 NAME Галина Александровна /Неустроева/
+2 GIVN Галина Александровна
+2 SURN Неустроева
+2 ROMN Galina Aleksandrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina Aleksandrovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5637@
+1 ASSO @I6165@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5637@
+2 SOUR @S5588@
+0 @I6189@ INDI
+1 NAME Леонид Иванович /Неустроев/
+2 GIVN Леонид Иванович
+2 SURN Неустроев
+2 ROMN Leonid Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5638@
+0 @I6190@ INDI
+1 NAME Валентин Александрович /Неустроев/
+2 GIVN Валентин Александрович
+2 SURN Неустроев
+2 ROMN Valentin Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentin Aleksandrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5641@
+1 SOUR @S5653@
+0 @I6191@ INDI
+1 NAME Иван Дмитриевич /Неустроев/
+2 GIVN Иван Дмитриевич
+2 SURN Неустроев
+2 ROMN Ivan Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dmitrievich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5642@
+1 ASSO @I6187@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5642@
+2 SOUR @S5634@
+0 @I6192@ INDI
+1 NAME Михаил Иванович /Неустроев/
+2 GIVN Михаил Иванович
+2 SURN Неустроев
+2 ROMN Mikhail Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5644@
+0 @I6193@ INDI
+1 NAME Николай Иванович /Неустроев/
+2 GIVN Николай Иванович
+2 SURN Неустроев
+2 ROMN Nikolay Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5645@
+0 @I6194@ INDI
+1 NAME Надежда Ивановна /Неустроева/
+2 GIVN Надежда Ивановна
+2 SURN Неустроева
+2 ROMN Nadezhda Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Ivanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5646@
+0 @I6195@ INDI
+1 NAME Ефим Тихонович /Неустроев/
+2 GIVN Ефим Тихонович
+2 SURN Неустроев
+2 ROMN Efim Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Tikhonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5649@
+1 BIRT
+2 DATE 7 OCT 1918
+2 SOUR @S5649@
+1 ASSO @I6202@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5664@
+2 SOUR @S5649@
+1 ASSO @I6176@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5649@
+2 SOUR @S5615@
+2 SOUR @S5616@
+0 @I6196@ INDI
+1 NAME Николай Тихонович /Неустроев/
+2 GIVN Николай Тихонович
+2 SURN Неустроев
+2 ROMN Nikolay Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Tikhonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5652@
+0 @I6197@ INDI
+1 NAME Наташа /Неустроева/
+2 GIVN Наташа
+2 SURN Неустроева
+2 ROMN Natasha /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Natasha
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5654@
+0 @I6198@ INDI
+1 NAME Николай /Неустроев/
+2 GIVN Николай
+2 SURN Неустроев
+2 ROMN Nikolay /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5655@
+0 @I6199@ INDI
+1 NAME Анна /Неустроева/
+2 GIVN Анна
+2 SURN Неустроева
+2 ROMN Anna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5657@
+0 @I6200@ INDI
+1 NAME Татьяна Михайловна /Неустроева/
+2 GIVN Татьяна Михайловна
+2 SURN Неустроева
+2 ROMN Tatyana Mikhaylovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Mikhaylovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5659@
+0 @I6201@ INDI
+1 NAME Наталия Николаевна /Неустроева/
+2 GIVN Наталия Николаевна
+2 SURN Неустроева
+2 ROMN Nataliya Nikolaevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Nikolaevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5661@
+0 @I6202@ INDI
+1 NAME Ефим Тихонович /Неустроев/
+2 GIVN Ефим Тихонович
+2 SURN Неустроев
+2 ROMN Efim Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Tikhonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5664@
+1 BIRT
+2 DATE 1918
+2 SOUR @S5664@
+2 PLAC Артомоново
+1 EVEN
+2 TYPE Представление к ордену Отечественной войны II степени
+2 DATE 6 APR 1985
+2 SOUR @S5664@
+1 ASSO @I6176@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5664@
+2 SOUR @S5616@
+2 SOUR @S5615@
+1 ASSO @I6195@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5664@
+2 SOUR @S5649@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -32449,4 +32955,321 @@
 1 TITL «Новая жизнь», Сузун, 1967, № 20, с. 4. Механизаторы
 1 PUBL 15 февраля. Ф. Неустроев среди механизаторов. Для сопоставления с Федором проверить отделение.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1967/020/4/
+0 @S5603@ SOUR
+1 TITL Книга памяти Новосибирской области, вып. 3. Неустроева Матрена Петровна
+1 PUBL Именной указатель ГАНО. 1885 г. р. Плоская Чингинской волости. Дата 14.04.1905 спорна. О высылке в Тогур см. томскую запись.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/386953/
+0 @S5604@ SOUR
+1 TITL Книга памяти Новосибирской области, вып. 6. Неустроев Степан Спиридонович
+1 PUBL Именной указатель ГАНО. Плоское, 1882 г. р. Арест 16.02.1938, решение 07.03.1938, расстрел 13.03.1938, реабилитация 09.01.1960.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/390816/
+0 @S5605@ SOUR
+1 TITL Книга памяти Новосибирской области, вып. 5. Неустроев Григорий Васильевич
+1 PUBL Именной указатель ГАНО. Шарчино, 1912 г. р. Решение 14.11.1937, реабилитация 02.02.1957. Даты смерти в этой карточке нет.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/382946/
+0 @S5606@ SOUR
+1 TITL Книга памяти Новосибирской области, вып. 3. Арсенова Мария Климентьевна
+1 PUBL Именной указатель ГАНО. 1882 г. р. Артамоново. Сомнительную дату 14.04.1905 сверять с записью о высылке в 1931 г.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/384017/
+0 @S5607@ SOUR
+1 TITL Книга памяти Новосибирской области, вып. 3. Арсенова Прасковья Михайловна
+1 PUBL Именной указатель ГАНО. 1897 г. р. Бывший Новосибирский округ. Дата 14.04.1905 расходится с описанием высылки в 1931 г.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/384018/
+0 @S5608@ SOUR
+1 TITL Книга памяти Новосибирской области, вып. 3. Арсенов Павел Алексеевич
+1 PUBL Именной указатель ГАНО. 1890 г. р. Бывший Новосибирский округ. Дату 13.04.1905 проверить по делу о высылке. Семья здесь не названа.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/384016/
+0 @S5609@ SOUR
+1 TITL Книга памяти Новосибирской области, вып. 4. Арсенов Павел Алексеевич
+1 PUBL Именной указатель ГАНО. Артамоново, 1890 г. р. Решение 25.03.1930, реабилитация 09.06.1989. Возможный тёзка из выпуска 3.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/376813/
+0 @S5610@ SOUR
+1 TITL Книга памяти Новосибирской области, вып. 4. Арсенов Федор Федорович
+1 PUBL Именной указатель ГАНО. Артамоново, 1897 г. р. Решение 08.03.1930, реабилитация 09.12.1988. Графа даты расстрела пуста.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/376814/
+0 @S5611@ SOUR
+1 TITL Книга памяти Новосибирской области, вып. 4. Арсенов Фома Тимофеевич
+1 PUBL Именной указатель ГАНО. Артамоново, 1883 г. р. Решение 08.03.1930, реабилитация 09.12.1988. Графа даты расстрела пуста.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/376815/
+0 @S5612@ SOUR
+1 TITL Книга памяти Новосибирской области, вып. 4. Арсенов Андрей Михайлович
+1 PUBL Именной указатель ГАНО. Артамоново, 1893 г. р. Арест 21.04.1930, решение 28.04.1930, пять лет ИТЛ, реабилитация 13.04.1989.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/376812/
+0 @S5613@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.712б, л.28, п. 9. Немыкин Федор Михайлович
+1 PUBL Скан и указатель ГАНО. Лейтенант интендантской службы. «За боевые заслуги», указ 24.11.1950 по карточке. Связь с Битками не установлена.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/827454/
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-712b-l-28/?tbd=827454
+0 @S5614@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.993, л.245, п. 37. Неустроев Александр Григорьевич
+1 PUBL Скан и указатель ГАНО. Тракторист Караканской МТС. В четвёртой графе 1953. Жена и дети не названы.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/724791/
+1 NOTE Список представленных к медали «За освоение целинных земель». Дата вручения не установлена.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-245/?tbd=724791
+0 @S5615@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.993, л.245, п. 35. Неустроев Ефим Тихонович
+1 PUBL Скан и указатель ГАНО. Комбайнер Караканской МТС. В четвёртой графе 1953. С Александром Григорьевичем в одном списке.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/724789/
+1 NOTE Список представленных к медали «За освоение целинных земель». Дата вручения не установлена.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-245/?tbd=724789
+0 @S5616@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.953, л.100, п. 68. Неустроев Ефим Тихонович
+1 PUBL Скан и указатель ГАНО. Комбайнер Караканской МТС. Орден «Знак Почета», указ 11.01.1957 по карточке.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/855059/
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-953-l-100/?tbd=855059
+0 @S5617@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.946, л.120, строка Ефима Тихоновича. Неустроев Ефим Тихонович
+1 PUBL Скан и указатель ГАНО. Комбайнер Караканской МТС, тот же указ 11.01.1957. Второе упоминание одного награждения.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/421731/
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-946-l-120/?tbd=421731
+0 @S5618@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.993, л.203, п. 154. Неустроев Николай Михайлович
+1 PUBL Скан и указатель ГАНО. комбайнер зерносовхоза "Шарчинский" Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/605516/
+1 NOTE Список представленных к медали «За освоение целинных земель». Дата вручения не установлена.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-203/?tbd=605516
+0 @S5619@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.993, л.203, п. 155. Неустроев Дмитрий Яковлевич
+1 PUBL Скан и указатель ГАНО. комбайнер зерносовхоза "Шарчинский" Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/605517/
+1 NOTE Список представленных к медали «За освоение целинных земель». Дата вручения не установлена.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-203/?tbd=605517
+0 @S5620@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.993, л.203, п. 156. Неустроев Николай Никандрович
+1 PUBL Скан и указатель ГАНО. тракторист зерносовхоза "Шарчинский" Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/605518/
+1 NOTE Список представленных к медали «За освоение целинных земель». Дата вручения не установлена.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-203/?tbd=605518
+0 @S5621@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.993, л.203, п. 158. Неустроев Петр Васильевич
+1 PUBL Скан и указатель ГАНО. токарь зерносовхоза "Шарчинский" Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/605520/
+1 NOTE Список представленных к медали «За освоение целинных земель». Дата вручения не установлена.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-203/?tbd=605520
+0 @S5622@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.993, л.203, п. 160. Неустроев Александр Никандрович
+1 PUBL Скан и указатель ГАНО. разнорабочий зерносовхоза "Шарчинский" Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/605522/
+1 NOTE Список представленных к медали «За освоение целинных земель». Дата вручения не установлена.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-203/?tbd=605522
+0 @S5623@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.993, л.292об, п. 16. Неустроева Агриппина Степановна
+1 PUBL Скан и указатель ГАНО. Прицепщик. Колхоз им. Сталинской Конституции, Ершовский сельсовет по указателю. Отчество раскрыто по карточке.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/725184/
+1 NOTE Список представленных к медали «За освоение целинных земель». Дата вручения не установлена.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-292ob/?tbd=725184
+0 @S5624@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.993, л.310, п. 11. Неустроева Валентина Антоновна
+1 PUBL Скан и указатель ГАНО. Прицепщик. Колхоз им. Сталинской Конституции, Ершовский сельсовет по указателю. Отчество раскрыто по карточке.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/725436/
+1 NOTE Список представленных к медали «За освоение целинных земель». Дата вручения не установлена.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-310/?tbd=725436
+0 @S5625@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.2512, л.242, п. 1. Неустроев Петр Александрович
+1 PUBL Скан и указатель ГАНО. Сузун, родился 26.08.1920. Участник войны. С 1978 г. печник 9-й дистанции гражданских сооружений.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/683422/
+1 NOTE Ходатайство о награждении медалью «Ветеран труда». Дата решения в указателе не означает дату вручения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/gano-r-1020-op-2-d-2512-l-242-r-1020-op-2-d-2512-245-jpg/?tbd=683422
+0 @S5626@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.2512, л.244, п. 2. Немыкина Мария Ивановна
+1 PUBL Скан и указатель ГАНО. Мышланский сельсовет, 03.09.1980. Родилась в 1923 г. Колхоз им. Ленина с 1940 г., Мышланский ДК с 1969 г.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/683425/
+1 NOTE Ходатайство о награждении медалью «Ветеран труда». Дата решения в указателе не означает дату вручения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/gano-r-1020-op-2-d-2512-l-244-r-1020-op-2-d-2512-247-jpg/?tbd=683425
+0 @S5627@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.3220, л.246, п. 1. Немыкина Вера Ивановна
+1 PUBL Скан и указатель ГАНО. 1930 г. р. Ветсанитар колхоза им. Ленина, Сузунский район. Решение № 158 от 06.03.1986 по карточке.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/714544/
+1 NOTE Ходатайство о награждении медалью «Ветеран труда». Дата решения в указателе не означает дату вручения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/gano-r-1020-op-2-d-3220-l-246-r-1020-op-2-d-3220-251-jpg/?tbd=714544
+0 @S5628@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.2412, л.155, п. 2. Неустроева Мария Никифоровна
+1 PUBL Скан и указатель ГАНО. 1924 г. р. Санитарка Битковской участковой больницы. Указана работа в Сузунской ЦРБ с 1964 г.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/671937/
+1 NOTE Ходатайство о награждении медалью «Ветеран труда». Дата решения в указателе не означает дату вручения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/gano-r-1020-op-2-d-2412-l-155-00158-sc-jpg/?tbd=671937
+0 @S5629@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.2650, л.115, п. 2. Неустроев Федор Дмитриевич
+1 PUBL Скан и указатель ГАНО. 1921 г. р. Тракторист с 01.08.1939 в колхозе им. Свердлова, с 01.03.1961 в совхозе «Битковский».
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/703153/
+1 NOTE Ходатайство о награждении медалью «Ветеран труда». Дата решения в указателе не означает дату вручения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/gano-r-1020-op-2-d-2650-l-115-00000116-jpg/?tbd=703153
+0 @S5630@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.2514, л.184, единственная строка. Неустроева Галина Тимофеевна
+1 PUBL Скан и указатель ГАНО. 1925 г. р. С 10.07.1944 учитель начальных классов, позднее воспитатель группы продлённого дня.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/683924/
+1 NOTE Ходатайство о награждении медалью «Ветеран труда». Дата решения в указателе не означает дату вручения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/gano-r-1020-op-2-d-2514-l-184-r-1020-op-2-d-2514-190-jpg/?tbd=683924
+0 @S5631@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.2634, л.84, п. 1. Неустроева Клавдия Тимофеевна
+1 PUBL Скан и указатель ГАНО. 1926 г. р. Сузунское районное управление бытового обслуживания, 18 лет на предприятии.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/696150/
+1 NOTE Ходатайство о награждении медалью «Ветеран труда». Дата решения в указателе не означает дату вручения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/gano-r-1020-op-2-d-2634-l-84-00000084-jpg/?tbd=696150
+0 @S5632@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.2623, л 180, единственная строка. Неустроева Екатерина Александровна
+1 PUBL Скан и указатель ГАНО. 1926 г. р. Рабочая совхоза «Шарчинский», стаж в нём 23 года. Старше школьницы Кати из очерка 1963 г.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/691818/
+1 NOTE Ходатайство о награждении медалью «Ветеран труда». Дата решения в указателе не означает дату вручения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/gano-r-1020-op-2-d-2623-l-180-00000180-jpg/?tbd=691818
+0 @S5633@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.1214, л.92, второй под заголовком ордена. Неустроев Виктор Никандрович
+1 PUBL Скан и указатель ГАНО. Орден «Знак Почета», указ 17.09.1966. Мастер Сузунской мебельной фабрики № 6.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/773906/
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1214-l-92/?tbd=773906
+0 @S5634@ SOUR
+1 TITL ГАНО. Р-1020, оп.1, д.796, л.117, п. 7. Неустроев Иван Дмитриевич
+1 PUBL Скан и указатель ГАНО. Лесоруб Нечунаевского леспромхоза. «За трудовое отличие», указ 22.07.1953 по карточке.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/830655/
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-796-l-117/?tbd=830655
+0 @S5635@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.11, п. 61. Неустроев Федор Дмитриевич
+1 PUBL Скан и указатель ГАНО. тракторист Битковского зерносовхоза Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/490336/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-11/?tbd=490336
+0 @S5636@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.11, п. 62. Неустроев Иван Егорович
+1 PUBL Скан и указатель ГАНО. скотник Битковского зерносовхоза
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/490337/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-11/?tbd=490337
+0 @S5637@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.11, п. 64. Неустроева Галина Александровна
+1 PUBL Скан и указатель ГАНО. доярка Битковского зерносовхоза Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/490339/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-11/?tbd=490339
+0 @S5638@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.12, п. 57. Неустроев Леонид Иванович
+1 PUBL Скан и указатель ГАНО. столяр Шарчинского совхоза Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/490423/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-12/?tbd=490423
+0 @S5639@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.12, п. 58. Неустроев Петр Васильевич
+1 PUBL Скан и указатель ГАНО. слесарь ЦРММ Шарчинского совхоза Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/490424/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-12/?tbd=490424
+0 @S5640@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.12, п. 59. Неустроев Леонид Васильевич
+1 PUBL Скан и указатель ГАНО. тракторист Шарчинского совхоза Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/490425/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-12/?tbd=490425
+0 @S5641@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.16, п. 82. Неустроев Валентин Александрович
+1 PUBL Скан и указатель ГАНО. шофер Сузунского леспромхоза
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/490630/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-16/?tbd=490630
+0 @S5642@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.17, п. 89. Неустроев Иван Дмитриевич
+1 PUBL Скан и указатель ГАНО. скатчик леса Сузунского леспромхоза
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/490637/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-17/?tbd=490637
+0 @S5643@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.20, п. 18. Неустроев Виктор Никандрович
+1 PUBL Скан и указатель ГАНО. мастер мебельной фабрики № 6 Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/490831/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-20/?tbd=490831
+0 @S5644@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.26, п. 11. Неустроев Михаил Иванович
+1 PUBL Скан и указатель ГАНО. механик радиоузла районного узла связи Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/491082/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-26/?tbd=491082
+0 @S5645@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.26, п. 12. Неустроев Николай Иванович
+1 PUBL Скан и указатель ГАНО. монтер районного узла связи Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/491083/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-26/?tbd=491083
+0 @S5646@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.26, п. 2. Неустроева Надежда Ивановна
+1 PUBL Скан и указатель ГАНО. корректор редакции газеты "Новая жизнь" Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/491097/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-26/?tbd=491097
+0 @S5647@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.28, п. 36. Неустроева Лидия Петровна
+1 PUBL Скан и указатель ГАНО. медсестра Шарчинской больницы Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/491186/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-28/?tbd=491186
+0 @S5648@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.1758, л.30, п. 60. Немыкина Валентина Филасовна
+1 PUBL Скан и указатель ГАНО. директор начальной школы РОНО Сузунского района
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/491279/
+1 NOTE Юбилейная медаль за доблестный труд. Постановление № 55/157/3 от 24.03.1970 по указателю.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-30/?tbd=491279
+0 @S5649@ SOUR
+1 TITL ГАНО. Р-1020, оп.2, д.2546, л.130 (по изображению и имени файла), п. 5. Неустроев Ефим Тихонович
+1 PUBL Скан и указатель ГАНО. Ярковский совхоз, тракторист, 07.10.1918. Работает в совхозе с 1960 г. Другое место работы, личность проверить.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/685590/
+1 NOTE Ходатайство о награждении медалью «Ветеран труда». Дата решения в указателе не означает дату вручения.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/130-r-1020-op-2-d-2546-133-jpg/?tbd=685590
+0 @S5650@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 2, с. 2. Скан НГОНБ
+1 PUBL 3 января. Механизатор Александр Немыкин, сельхозартель «Пламя».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/002/2/
+0 @S5651@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 7, с. 3. Скан НГОНБ
+1 PUBL 14 января. Н. Шабалин. «Таким его знают». Артамоново. Тракторист Федор Дмитриевич Неустроев окончил курсы при Караканской МТС.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/007/3/
+0 @S5652@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 10, с. 4. Скан НГОНБ
+1 PUBL 21 января. Бухгалтер Николай Тихонович Неустроев. Год рождения и место работы не установлены.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/010/4/
+0 @S5653@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 19, с. 3. Скан НГОНБ
+1 PUBL 11 февраля. Валентин Неустроев в экипаже шоферов Сузунского леспромхоза с И. Франком и И. Шумахером.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/019/3/
+0 @S5654@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 51, с. 3. Скан НГОНБ
+1 PUBL 26 апреля. Наташа Неустроева, девятый класс Сузунской средней школы № 1.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/051/3/
+0 @S5655@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 53, с. 2. Скан НГОНБ
+1 PUBL 1 мая. Молодой механизатор Николай Неустроев, шестое отделение Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/053/2/
+0 @S5656@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 55, с. 1. Скан НГОНБ
+1 PUBL 8 мая. Н. Кабанов, председатель колхоза «Пламя». Александр Немыкин среди механизаторов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/055/
+0 @S5657@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 91, с. 1. Скан НГОНБ
+1 PUBL 2 августа. «На лугах Битковского совхоза». Анна Неустроева, пятое отделение, заготовка сена.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/091/
+0 @S5658@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 117, с. 3. Скан НГОНБ
+1 PUBL 1 октября. А. Ф. Немыкин из «Пламени». Вероятно, тот же механизатор, что в № 2 и 55. Имя и отчество не раскрыты.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/117/3/
+0 @S5659@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 136, с. 4. Скан НГОНБ
+1 PUBL 16 ноября. Е. Самсонова. «Словно на даче». Татьяна Михайловна Неустроева среди работников гостиницы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/136/4/
+0 @S5660@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 142, с. 1. Скан НГОНБ
+1 PUBL 1 декабря. Директор мебельной фабрики А. Молтенинов называет мастера цеха Виктора Никандровича Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/142/
+0 @S5661@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 147, с. 3. Скан НГОНБ
+1 PUBL 14 декабря. Наталия Николаевна Неустроева, сообщение о торжественном вручении паспортов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/147/3/
+0 @S5662@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 148, с. 2. Скан НГОНБ
+1 PUBL 17 декабря. Александр Никандрович Неустроев, шестое отделение Шарчинского совхоза. Ранее упоминалось седьмое.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/148/2/
+0 @S5663@ SOUR
+1 TITL Федор Дмитриевич Неустроев. Орден Отечественной войны II степени
+1 PUBL Указатель POISK.RE по картотеке ЦАМО. Шкаф 42, ящик 1, документ 86. Артамоново, 1921 г. р. Представление 06.04.1985.
+1 NOTE https://poisk.re/awards/anniversaries/1512867764
+0 @S5664@ SOUR
+1 TITL Ефим Тихонович Неустроев. Орден Отечественной войны II степени
+1 PUBL Указатель POISK.RE по картотеке ЦАМО. Шкаф 41, ящик 24, документ 86. «Артомоново», 1918 г. р. Представление 06.04.1985.
+1 NOTE https://poisk.re/awards/anniversaries/1512867331
 0 TRLR
