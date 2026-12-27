@@ -32,8 +32,12 @@ class BurialModelTests(unittest.TestCase):
             "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846",
         })
+        # Suzun Memorial 4734 gives a date range and only a burial locality.
+        self.assertEqual(people["p1846"]["name"], "Федор Минеевич Пирожков")
+        self.assertEqual(people["p1846"]["death"], {"date": "BET 1944 AND 1945", "place": ""})
+        self.assertEqual(people["p1846"]["burial"], {"date": "", "place": "д. Дзинь-Чжоу, Маньчжурия"})
         # TsAMO 58/18001/220 locates the initial burial. The death locality is unknown.
         self.assertEqual(people["p1835"]["name"], "Василий Логинович Неустроев")
         self.assertEqual(people["p1835"]["death"], {"date": "6 MAR 1943", "place": ""})

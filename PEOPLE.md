@@ -1303,6 +1303,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фаиза Никит. Неустроева | Faiza Nikit. Neustroeva | Неустроева Фаиза Никит. |
 | Федор Дмитриевич Неустроев | Fedor Dmitrievich Neustroev | Неустроев Федор Дмитриевич |
 | Федор Мартисович Арсенов | Fedor Martisovich Arsenov | Арсенов Федор Мартисович |
+| Федор Минеевич Пирожков | Fedor Mineevich Pirozhkov | Пирожков Федор Минеевич |
 | Федор Михайлович Немыкин | Fedor Mikhaylovich Nemykin | Немыкин Федор Михайлович |
 | Федор Неустроев | Fedor Neustroev |  |
 | Федор Павлович Немыкин | Fedor Pavlovich Nemykin | Немыкин Федор Павлович |
