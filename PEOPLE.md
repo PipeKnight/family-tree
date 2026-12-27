@@ -430,6 +430,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Геннадий И Неустроев | Gennadiy I Neustroev | Неустроев Геннадий И |
 | Геннадий Неустроев | Gennadiy Neustroev |  |
 | Георгий | Georgiy |  |
+| Георгий Григорьевич Матвеев | Georgiy Grigoryevich Matveev | Матвеев Георгий Григорьевич |
 | Георгий Иванов | Georgiy Ivanov |  |
 | Глафира Семеновна Лупашина | Glafira Semenovna Lupashina | Лупашина Глафира Семеновна |
 | Глафира Семеновна Хохлова | Glafira Semenovna Khokhlova | Хохлова Глафира Семеновна |
@@ -557,6 +558,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Егор Андреевич Неустроев | Egor Andreevich Neustroev | Неустроев Егор Андреевич |
 | Егор Афанасьев | Yegor Afanasyev |  |
 | Егор Григорьевич Клементьев | Egor Grigoryevich Klementyev | Клементьев Егор Григорьевич |
+| Егор Григорьевич Матвеев | Egor Grigoryevich Matveev | Матвеев Егор Григорьевич |
 | Егор Давыдов | Yegor Davydov |  |
 | Егор Дмитриевич Левин | Egor Dmitrievich Levin | Левин Егор Дмитриевич |
 | Егор Матвеев Маслеников | Egor Matveev Maslenikov | Маслеников Егор Матвеев |
@@ -746,6 +748,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иов Матвеев Маслеников | Iov Matveev Maslenikov | Маслеников Иов Матвеев |
 | Иосиф Матвеевич Немыкин | Iosif Matveevich Nemykin | Немыкин Иосиф Матвеевич |
 | Ирина Андреевна Клементьева | Irina Andreevna Klementyeva | Клементьева Ирина Андреевна |
+| Ирина Андреевна Матвеева | Irina Andreevna Matveeva | Матвеева Ирина Андреевна |
 | Ирина Васильева Сапожникова | Irina Vasilyeva Sapozhnikova | Сапожникова Ирина Васильева |
 | Ирина Димитриева | Irina Dimitrieva |  |
 | Ирина Дмитриева | Irina Dmitrieva |  |
@@ -903,6 +906,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Васильева | Mariya Vasilieva |  |
 | Мария Владимировна Глинских | Mariya Vladimirovna Glinskikh | Глинских Мария Владимировна |
 | Мария Владимировна Масленникова | Mariya Vladimirovna Maslennikova | Масленникова Мария Владимировна |
+| Мария Георгиевна Матвеева | Mariya Georgievna Matveeva | Матвеева Мария Георгиевна |
 | Мария Григорьевна |  |  |
 | Мария Григорьевна Горшкова | Maria Grigoryevna Gorshkova | Горшкова Мария Григорьевна |
 | Мария Григорьевна Ломанова | Mariya Grigorevna Lomanova | Ломанова Мария Григорьевна |

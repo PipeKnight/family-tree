@@ -28815,6 +28815,8 @@
 2 SOUR @S5410@
 1 FAMS @F5790@
 1 SOUR @S5606@
+1 SOUR @S6496@
+1 SOUR @S6498@
 0 @I6027@ INDI
 1 NAME Марфа Фоминична /Ипокова/
 2 GIVN Марфа Фоминична
@@ -28832,6 +28834,12 @@
 2 DATE 1914
 2 SOUR @S5410@
 1 FAMC @F5790@
+1 SOUR @S6496@
+1 SOUR @S6499@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1939
+2 SOUR @S6496@
 0 @I6028@ INDI
 1 NAME Евдокия Фоминична /Арсенова/
 2 GIVN Евдокия Фоминична
@@ -28849,6 +28857,12 @@
 2 DATE 1917
 2 SOUR @S5410@
 1 FAMC @F5790@
+1 SOUR @S6496@
+1 SOUR @S6500@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1939
+2 SOUR @S6496@
 0 @I6029@ INDI
 1 NAME Александра Фоминична /Арсенова/
 2 GIVN Александра Фоминична
@@ -28866,6 +28880,8 @@
 1 BIRT
 2 DATE 1924
 1 FAMC @F5790@
+1 SOUR @S6496@
+1 SOUR @S6501@
 0 @I6030@ INDI
 1 NAME Прасковья Михайловна /Арсенова/
 2 GIVN Прасковья Михайловна
@@ -28889,6 +28905,7 @@
 1 FAMS @F5791@
 1 SOUR @S5607@
 1 SOUR @S6481@
+1 SOUR @S6497@
 0 @I6031@ INDI
 1 NAME Анна Фёдоровна /Арсенова/
 2 GIVN Анна Фёдоровна
@@ -28907,6 +28924,11 @@
 2 SOUR @S5411@
 1 FAMC @F5791@
 1 SOUR @S6482@
+1 SOUR @S6497@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1940
+2 SOUR @S6497@
 0 @I6032@ INDI
 1 NAME Степан Фёдорович /Арсенов/
 2 GIVN Степан Фёдорович
@@ -28924,6 +28946,7 @@
 2 DATE 1922
 1 FAMC @F5791@
 1 SOUR @S6484@
+1 SOUR @S6497@
 0 @I6033@ INDI
 1 NAME Анастасия Фёдоровна /Арсенова/
 2 GIVN Анастасия Фёдоровна
@@ -28941,6 +28964,7 @@
 2 DATE 1923
 1 FAMC @F5791@
 1 SOUR @S6483@
+1 SOUR @S6497@
 0 @I6034@ INDI
 1 NAME Аркадий Фёдорович /Арсенов/
 2 GIVN Аркадий Фёдорович
@@ -28958,6 +28982,7 @@
 2 DATE 1927
 1 FAMC @F5791@
 1 SOUR @S6485@
+1 SOUR @S6497@
 0 @I6035@ INDI
 1 NAME Павел Алексеевич /Арсенов/
 2 GIVN Павел Алексеевич
@@ -39487,6 +39512,11 @@
 1 ASSO @I6644@
 2 RELA Grandchild
 2 SOUR @S6493@
+1 SOUR @S6502@
+1 NOTE В учёте УВД Ирина и Георгий (Егор) записаны Матвеевыми. В Книге памяти у них фамилия Клементьевы.
+2 CONT Проверить оригиналы обоих списков. Мария 1923 г. и Мария 1929 г. оставлены разными людьми.
+2 SOUR @S6502@
+2 SOUR @S6493@
 0 @I6638@ INDI
 1 NAME Ирина Андреевна /Клементьева/
 2 GIVN Ирина Андреевна
@@ -39759,6 +39789,96 @@
 3 PAGE Дети, Мария
 1 SOUR @S6494@
 1 NOTE Четверо детей в справке Федора. Рядом названа жена, но для каждого ребёнка отдельно мать не указана.
+0 @I6652@ INDI
+1 NAME Ирина Андреевна /Матвеева/
+2 GIVN Ирина Андреевна
+2 SURN Матвеева
+2 ROMN Irina Andreevna /Matveeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Andreevna
+3 SURN Matveeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6503@
+1 BIRT
+2 DATE 1895
+2 SOUR @S6503@
+1 RESI
+2 DATE 1931
+2 PLAC село Шарчино, Сузунский район
+2 SOUR @S6503@
+1 EVEN
+2 TYPE Направление на спецпоселение
+2 DATE 1931
+2 SOUR @S6503@
+1 ASSO @I6638@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6503@
+2 SOUR @S6493@
+1 ASSO @I6637@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6502@
+2 SOUR @S6503@
+0 @I6653@ INDI
+1 NAME Георгий Григорьевич /Матвеев/
+2 GIVN Георгий Григорьевич
+2 SURN Матвеев
+2 ROMN Georgiy Grigoryevich /Matveev/
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy Grigoryevich
+3 SURN Matveev
+1 NAME Егор Григорьевич /Матвеев/
+2 TYPE aka
+2 GIVN Егор Григорьевич
+2 SURN Матвеев
+2 ROMN Egor Grigoryevich /Matveev/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Grigoryevich
+3 SURN Matveev
+2 SOUR @S6504@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6504@
+1 BIRT
+2 DATE 1894
+2 SOUR @S6504@
+1 RESI
+2 DATE 1931
+2 PLAC село Шарчино, Сузунский район
+2 SOUR @S6504@
+1 EVEN
+2 TYPE Направление на спецпоселение
+2 DATE 1931
+2 SOUR @S6504@
+1 ASSO @I6640@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6504@
+2 SOUR @S6493@
+1 ASSO @I6637@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6502@
+2 SOUR @S6504@
+0 @I6654@ INDI
+1 NAME Мария Георгиевна /Матвеева/
+2 GIVN Мария Георгиевна
+2 SURN Матвеева
+2 ROMN Mariya Georgievna /Matveeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Georgievna
+3 SURN Matveeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6505@
+1 ASSO @I6637@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6502@
+2 SOUR @S6505@
 0 @F5868@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6598@
@@ -39901,35 +40021,44 @@
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
 1 CHIL @I6027@
+2 SOUR @S6496@
 2 SOUR @S5410@
 3 PAGE Состав семьи, дети, позиция 1
 1 CHIL @I6028@
+2 SOUR @S6496@
 2 SOUR @S5410@
 3 PAGE Состав семьи, дети, позиция 2
 1 CHIL @I6029@
+2 SOUR @S6496@
 2 SOUR @S5410@
 3 PAGE Состав семьи, дети, позиция 3
 1 SOUR @S5410@
 1 NOTE Дети перечислены у Марии. У Марфы указана фамилия Ипокова в скобках, её значение не пояснено. Имя отца не приведено.
+1 SOUR @S6496@
 0 @F5791@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6030@
 1 CHIL @I6031@
+2 SOUR @S6497@
 2 SOUR @S5411@
 3 PAGE Состав семьи, дети, позиция 1
 1 CHIL @I6032@
+2 SOUR @S6497@
 2 SOUR @S5411@
 3 PAGE Состав семьи, дети, позиция 2
 1 CHIL @I6033@
+2 SOUR @S6497@
 2 SOUR @S5411@
 3 PAGE Состав семьи, дети, позиция 3
 1 CHIL @I6034@
+2 SOUR @S6497@
 2 SOUR @S5411@
 3 PAGE Состав семьи, дети, позиция 4
 1 SOUR @S5411@
 1 NOTE Четверо детей под общей фамилией Прасковьи. Отец не назван.
 1 SOUR @S6481@
 2 PAGE Общий состав учётной семьи. Дети прямо названы в новосибирской записи.
+1 SOUR @S6497@
 0 @F5792@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6035@
@@ -45616,4 +45745,54 @@
 1 PUBL Книга памяти Томской области. Электронный указатель, копия 2021 г.
 1 NOTE https://web.archive.org/web/20211202072922id_/https://base.memo.ru/person/show/2384010
 1 NOTE https://base.memo.ru/person/show/2384010
+0 @S6496@ SOUR
+1 TITL Арсенова Мария Климентьевна, 1882. Дети. «Мемориал», № 1596923
+1 PUBL Книга памяти Новосибирской области, т. 3. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202005139id_/https://base.memo.ru/person/show/1596923
+1 NOTE https://base.memo.ru/person/show/1596923
+0 @S6497@ SOUR
+1 TITL Арсенова Прасковья Михайловна, 1897. Дети. «Мемориал», № 1596924
+1 PUBL Книга памяти Новосибирской области, т. 3. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202005133id_/https://base.memo.ru/person/show/1596924
+1 NOTE https://base.memo.ru/person/show/1596924
+0 @S6498@ SOUR
+1 TITL Арсенова Мария Климентьевна, 1882. «Мемориал», № 2291243
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211129015213id_/https://base.memo.ru/person/show/2291243
+1 NOTE https://base.memo.ru/person/show/2291243
+0 @S6499@ SOUR
+1 TITL Ипокова Марфа Фоминична, 1914. «Мемориал», № 2291244
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211127064131id_/https://base.memo.ru/person/show/2291244
+1 NOTE https://base.memo.ru/person/show/2291244
+0 @S6500@ SOUR
+1 TITL Арсенова Евдокия Фоминична, 1917. «Мемориал», № 2291245
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211129015213id_/https://base.memo.ru/person/show/2291245
+1 NOTE https://base.memo.ru/person/show/2291245
+0 @S6501@ SOUR
+1 TITL Арсенова Александра Фоминична, 1924. «Мемориал», № 2291246
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211129015213id_/https://base.memo.ru/person/show/2291246
+1 NOTE https://base.memo.ru/person/show/2291246
+0 @S6502@ SOUR
+1 TITL Матвеева Евдокия Антоновна, 1866. «Мемориал», № 2206636
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202032345id_/https://base.memo.ru/person/show/2206636
+1 NOTE https://base.memo.ru/person/show/2206636
+0 @S6503@ SOUR
+1 TITL Матвеева Ирина Андреевна, 1895. «Мемориал», № 2206637
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202032345id_/https://base.memo.ru/person/show/2206637
+1 NOTE https://base.memo.ru/person/show/2206637
+0 @S6504@ SOUR
+1 TITL Матвеев Георгий (Егор) Григорьевич, 1894. «Мемориал», № 2206638
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211201205150id_/https://base.memo.ru/person/show/2206638
+1 NOTE https://base.memo.ru/person/show/2206638
+0 @S6505@ SOUR
+1 TITL Матвеева Мария Георгиевна, 1923. «Мемориал», № 2206639
+1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
+1 NOTE https://web.archive.org/web/20211202032344id_/https://base.memo.ru/person/show/2206639
+1 NOTE https://base.memo.ru/person/show/2206639
 0 TRLR
