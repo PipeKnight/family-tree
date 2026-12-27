@@ -313,6 +313,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Ильин | Vasiliy Ilyin |  |
 | Василий Кирьянов | Vasiliy Kiryanov |  |
 | Василий Ларионов | Vasiliy Larionov |  |
+| Василий Логинович Неустроев | Vasiliy Loginovich Neustroev | Неустроев Василий Логинович |
 | Василий Макарович Семыкин | Vasiliy Makarovich Semykin | Семыкин Василий Макарович |
 | Василий Минеевич Ревягин | Vasiliy Mineevich Revyagin | Ревягин Василий Минеевич |
 | Василий Немыкин | Vasiliy Nemykin |  |
@@ -453,6 +454,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Васильевич Неустроев | Dmitriy Vasilyevich Neustroev | Неустроев Дмитрий Васильевич |
 | Дмитрий Ефимович Немыкин | Dmitriy Efimovich Nemykin | Немыкин Дмитрий Ефимович |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
+| Дмитрий Логинович Неустроев | Dmitriy Loginovich Neustroev | Неустроев Дмитрий Логинович |
 | Дмитрий Неустроев | Dmitriy Neustroev |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
 | Дмитрий Покровский |  |  |
@@ -781,6 +783,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Лидия Филипповна Отставнова | Lidiya Filippovna Otstavnova | Отставнова Лидия Филипповна |
 | Лидия Филипповна Фалькова | Lidiya Filippovna Falkova | Фалькова Лидия Филипповна |
 | Логин Ефимов Маслеников | Login Efimov Maslenikov | Маслеников Логин Ефимов |
+| Логин Федорович Неустроев | Login Fedorovich Neustroev | Неустроев Логин Федорович |
 | Лука Аксенов Позняков | Luka Aksenov Poznyakov | Позняков Лука Аксенов |
 | Лука Парфенович Неустроев | Luka Parfenovich Neustroev | Неустроев Лука Парфенович |
 | Лука Симеонович | Luka Simeonovich |  |
@@ -912,6 +915,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил | Mikhail |  |
 | Михаил Александрович Неустроев | Mikhail Aleksandrovich Neustroev | Неустроев Михаил Александрович |
 | Михаил Васильевич Фальков | Mikhail Vasilyevich Falkov | Фальков Михаил Васильевич |
+| Михаил Дмитриевич Неустроев | Mikhail Dmitrievich Neustroev | Неустроев Михаил Дмитриевич |
 | Михаил Егоров Храбсков | Mikhail Yegorov Khrabskov | Храбсков Михаил Егоров |
 | Михаил Егорович Арапов | Mikhail Egorovich Arapov | Арапов Михаил Егорович |
 | Михаил Егорович Храбсков | Mikhail Yegorovich Khrabskov | Храбсков Михаил Егорович |
@@ -1002,6 +1006,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Иннокентьевич Неустроев | Nikolay Innokentyevich Neustroev | Неустроев Николай Иннокентьевич |
 | Николай Кузьмич Немыкин | Nikolay Kuzmich Nemykin | Немыкин Николай Кузьмич |
 | Николай Ломанов | Nikolay Lomanov |  |
+| Николай Мартисович Арсенов | Nikolay Martisovich Arsenov | Арсенов Николай Мартисович |
 | Николай Михайлович Неустроев | Nikolay Mikhailovich Neustroev | Неустроев Николай Михайлович |
 | Николай Михайлович Неустроев | Nikolay Mikhaylovich Neustroev | Неустроев Николай Михайлович |
 | Николай Немыкин | Nikolay Nemykin |  |
@@ -1167,6 +1172,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Семён Никонов | Semyon Nikonov |  |
 | Семён Сергеев | Semyon Sergeev |  |
 | Серафим Андреевич Волков | Serafim Andreevich | Волков Серафим Андреевич |
+| Серафим Гаврилович Мурунов | Serafim Gavrilovich Murunov | Мурунов Серафим Гаврилович |
 | Серафим Ефимович Ломанов | Serafim Efimovich Lomanov | Ломанов Серафим Ефимович |
 | Серафима Антоновна Егорова | Serafima Antonovna | Егорова Серафима Антоновна |
 | Серафима Степановна Барышникова | Serafima Stepanovna | Барышникова Серафима Степановна |

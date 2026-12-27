@@ -26353,6 +26353,7 @@
 3 PAGE Д. 36, л. 91, строка 5
 2 SOUR @S5322@
 3 PAGE Д. 45, л. 202, строка 4
+2 SOUR @S6278@
 1 DEAT
 2 DATE 25 AUG 2012
 2 PLAC село Битки, Сузунский район, Новосибирская область, Россия
@@ -26386,6 +26387,7 @@
 3 PAGE Именная карточка № 2589, награды
 1 SOUR @S6115@
 2 PAGE Возможное совпадение по ФИО, званию и месту рождения. Без года рождения нельзя выбрать между тёзками.
+1 SOUR @S6278@
 0 @I5929@ INDI
 1 NAME Николай Иванович /Неустроев/
 2 GIVN Николай Иванович
@@ -27215,6 +27217,7 @@
 3 PAGE С. 2, только год рождения
 2 SOUR @S5328@
 2 NOTE В справочнике место рождения названо Сузуном по поздней административной сетке. В воспоминаниях к началу войны ему 21 год, по дате карточки 20.
+2 SOUR @S6278@
 1 OCCU Бондарь
 2 SOUR @S5327@
 3 PAGE В начале рассказа дочь прямо называет первую профессию отца. Дата и предприятие не названы.
@@ -27270,6 +27273,8 @@
 2 DATE FROM 1978
 2 SOUR @S5625@
 3 PAGE Л. 242, п. 1. Начало работы в 1978 г. по ходатайству 1980 г.
+1 SOUR @S6278@
+1 SOUR @S6283@
 0 @I5956@ INDI
 1 NAME Клавдия Александровна /Носырева/
 2 GIVN Клавдия Александровна
@@ -27285,6 +27290,7 @@
 1 SOUR @S5327@
 1 FAMS @F5757@
 1 FAMC @F5758@
+1 SOUR @S6283@
 0 @I5957@ INDI
 1 NAME Владимир Александрович /Неустроев/
 2 GIVN Владимир Александрович
@@ -27373,6 +27379,8 @@
 3 PAGE Брак родителей со слов дочери
 1 _STATUS CONFIRMED
 1 SOUR @S5327@
+1 SOUR @S6283@
+2 PAGE В описании названа супруга Клавдия. Год свадьбы только со слов дочери.
 0 @F5758@ FAM
 1 HUSB @I5959@
 1 CHIL @I5956@
@@ -29275,12 +29283,18 @@
 2 SOUR @S5605@
 2 SOUR @S5435@
 2 SOUR @S5436@
+2 SOUR @S6277@
 1 DEAT
 2 DATE 19 NOV 1937
 2 SOUR @S5435@
 2 SOUR @S5436@
+2 SOUR @S6277@
 1 NOTE В списке домохозяев Шарчина за 1916 г. есть взрослый тёзка. Не объединять по одному имени. Родители в Книге памяти не названы.
 1 SOUR @S5605@
+1 SOUR @S6277@
+2 PAGE С. 205
+1 OCCU Председатель колхоза
+2 SOUR @S6277@
 0 @I6057@ INDI
 1 NAME Степан Спиридонович /Неустроев/
 2 GIVN Степан Спиридонович
@@ -31487,6 +31501,11 @@
 2 SOUR @S5616@
 1 SOUR @S5666@
 1 SOUR @S5871@
+1 ASSO @I6516@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5615@
+2 SOUR @S6285@
 0 @I6177@ INDI
 1 NAME Николай Михайлович /Неустроев/
 2 GIVN Николай Михайлович
@@ -31621,6 +31640,11 @@
 1 SOUR @S5939@
 1 SOUR @S6110@
 2 PAGE Для сопоставления по месту работы и профессии. В заметке только инициалы Ф. Д.
+1 ASSO @I6513@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5629@
+2 SOUR @S6281@
 0 @I6185@ INDI
 1 NAME Клавдия Тимофеевна /Неустроева/
 2 GIVN Клавдия Тимофеевна
@@ -31835,6 +31859,11 @@
 2 SOUR @S5649@
 2 SOUR @S5615@
 2 SOUR @S5616@
+1 ASSO @I6516@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5649@
+2 SOUR @S6285@
 0 @I6196@ INDI
 1 NAME Николай Тихонович /Неустроев/
 2 GIVN Николай Тихонович
@@ -31957,6 +31986,11 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5664@
 2 SOUR @S5649@
+1 ASSO @I6516@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5664@
+2 SOUR @S6285@
 0 @I6203@ INDI
 1 NAME Галина Михайловна /Неустроева/
 2 GIVN Галина Михайловна
@@ -32536,6 +32570,16 @@
 1 SOUR @S5996@
 1 SOUR @S6146@
 1 SOUR @S6201@
+1 ASSO @I6517@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5760@
+2 SOUR @S6286@
+1 ASSO @I6523@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5760@
+2 SOUR @S6293@
 0 @I6239@ INDI
 1 NAME Любовь Федоровна /Немыкина/
 2 GIVN Любовь Федоровна
@@ -32775,6 +32819,16 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5840@
 2 SOUR @S5905@
+1 ASSO @I6514@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5840@
+2 SOUR @S6282@
+1 ASSO @I6518@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5840@
+2 SOUR @S6279@
 0 @I6256@ INDI
 1 NAME Юрий Степанович /Ревягин/
 2 GIVN Юрий Степанович
@@ -35294,6 +35348,11 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6117@
+1 ASSO @I6515@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6117@
+2 SOUR @S6284@
 0 @I6412@ INDI
 1 NAME Лукерья Евгеньевна /Немыкина/
 2 GIVN Лукерья Евгеньевна
@@ -36786,6 +36845,281 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6268@
+0 @I6513@ INDI
+1 NAME Федор Дмитриевич /Неустроев/
+2 GIVN Федор Дмитриевич
+2 SURN Неустроев
+2 ROMN Fedor Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Dmitrievich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6281@
+1 ASSO @I6184@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6281@
+2 SOUR @S5629@
+0 @I6514@ INDI
+1 NAME Анатолий Степанович /Ревягин/
+2 GIVN Анатолий Степанович
+2 SURN Ревягин
+2 ROMN Anatoliy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Stepanovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6282@
+1 ASSO @I6255@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6282@
+2 SOUR @S5840@
+0 @I6515@ INDI
+1 NAME Николай Мартисович /Арсенов/
+2 GIVN Николай Мартисович
+2 SURN Арсенов
+2 ROMN Nikolay Martisovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Martisovich
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6284@
+1 ASSO @I6411@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6284@
+2 SOUR @S6117@
+0 @I6516@ INDI
+1 NAME Ефим Тихонович /Неустроев/
+2 GIVN Ефим Тихонович
+2 SURN Неустроев
+2 ROMN Efim Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Tikhonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6285@
+1 ASSO @I6176@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6285@
+2 SOUR @S5615@
+1 ASSO @I6195@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6285@
+2 SOUR @S5649@
+1 ASSO @I6202@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6285@
+2 SOUR @S5664@
+0 @I6517@ INDI
+1 NAME Петр Иванович /Неустроев/
+2 GIVN Петр Иванович
+2 SURN Неустроев
+2 ROMN Petr Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6286@
+1 ASSO @I6238@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6286@
+2 SOUR @S5760@
+1 ASSO @I6523@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6286@
+2 SOUR @S6293@
+0 @I6518@ INDI
+1 NAME Анатолий Степанович /Ревягин/
+2 GIVN Анатолий Степанович
+2 SURN Ревягин
+2 ROMN Anatoliy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Stepanovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6279@
+1 ASSO @I6255@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6279@
+2 SOUR @S5840@
+0 @I6519@ INDI
+1 NAME Серафим Гаврилович /Мурунов/
+2 GIVN Серафим Гаврилович
+2 SURN Мурунов
+2 ROMN Serafim Gavrilovich /Murunov/
+3 TYPE Cyrillic transliteration
+3 GIVN Serafim Gavrilovich
+3 SURN Murunov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6287@
+1 SOUR @S6288@
+1 SOUR @S6280@
+0 @I6520@ INDI
+1 NAME Дмитрий Логинович /Неустроев/
+2 GIVN Дмитрий Логинович
+2 SURN Неустроев
+2 ROMN Dmitriy Loginovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Loginovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6289@
+1 SOUR @S6301@
+1 ASSO @I6521@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6289@
+2 SOUR @S6290@
+2 SOUR @S6301@
+1 ASSO @I6522@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6289@
+2 SOUR @S6291@
+0 @I6521@ INDI
+1 NAME Дмитрий Логинович /Неустроев/
+2 GIVN Дмитрий Логинович
+2 SURN Неустроев
+2 ROMN Dmitriy Loginovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Loginovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6290@
+1 SOUR @S6301@
+1 ASSO @I6520@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6290@
+2 SOUR @S6289@
+2 SOUR @S6301@
+0 @I6522@ INDI
+1 NAME Дмитрий Логинович /Неустроев/
+2 GIVN Дмитрий Логинович
+2 SURN Неустроев
+2 ROMN Dmitriy Loginovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Loginovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6291@
+1 SOUR @S6292@
+1 ASSO @I6520@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6291@
+2 SOUR @S6289@
+1 ASSO @I6525@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6291@
+2 SOUR @S6297@
+0 @I6523@ INDI
+1 NAME Петр Иванович /Неустроев/
+2 GIVN Петр Иванович
+2 SURN Неустроев
+2 ROMN Petr Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6293@
+1 SOUR @S6294@
+1 ASSO @I6517@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6293@
+2 SOUR @S6286@
+1 ASSO @I6238@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6293@
+2 SOUR @S5760@
+0 @I6524@ INDI
+1 NAME Михаил Дмитриевич /Неустроев/
+2 GIVN Михаил Дмитриевич
+2 SURN Неустроев
+2 ROMN Mikhail Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Dmitrievich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6295@
+1 SOUR @S6301@
+0 @I6525@ INDI
+1 NAME Василий Логинович /Неустроев/
+2 GIVN Василий Логинович
+2 SURN Неустроев
+2 ROMN Vasiliy Loginovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Loginovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6297@
+1 SOUR @S6296@
+1 BIRT
+2 DATE 1915
+2 PLAC Сузун
+2 SOUR @S6297@
+1 DEAT
+2 DATE 6 MAR 1943
+2 SOUR @S6297@
+2 SOUR @S6296@
+1 BURI
+2 PLAC город Балаклея, Балаклейский район, Харьковская область, Украинская ССР, СССР
+1 NOTE Первичное захоронение по S6296. В районной карточке «около г. Балаклея».
+1 ASSO @I6522@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6297@
+2 SOUR @S6291@
+0 @I6526@ INDI
+1 NAME Логин Федорович /Неустроев/
+2 GIVN Логин Федорович
+2 SURN Неустроев
+2 ROMN Login Fedorovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Login Fedorovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6298@
+1 SOUR @S6299@
+1 SOUR @S6300@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -41468,4 +41802,116 @@
 1 NOTE В начале 1978 г. Сергей назван недавним выпускником. Ученик подходит по возрасту Серёже из очерка 1963 г.
 1 NOTE Отчество и родители в письме не указаны. Совпадение с сыном Евдокии Минеевны требует проверки.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1977/068/3/
+0 @S6277@ SOUR
+1 TITL Книга памяти жертв политических репрессий в Новосибирской области. Вып. 5. Новосибирск, 2018. С. 205
+1 PUBL Печатная статья о Григории Васильевиче Неустроеве, 1912, Шарчино. Электронная копия издания.
+2 CONT Арест 10.11.1937, решение 14.11.1937, расстрел 19.11.1937, реабилитация 02.02.1957. Родители не названы.
+1 NOTE https://web.archive.org/web/20260419203913id_/https://nkvd.tomsk.ru/content/editor/Knigi%20Pamati/Nowosib._obl/5-Kniga-pamyati-Novosibirskoj-obl-T-5.pdf#page=205
+0 @S6278@ SOUR
+1 TITL «Победители». Новосибирская область. Список ветеранов, nez-neu
+1 PUBL Неустроев Михаил Иванович, 01.02.1925. Неустроев Петр Александрович, 26.08.1920.
+2 CONT В списке нет села и имён родителей.
+1 NOTE https://www.pobediteli.ru/russia/sibir/novosibirskaya/n/nez-neu/index.html
+0 @S6279@ SOUR
+1 TITL «Победители». Новосибирская область. Список ветеранов, ran-red
+1 PUBL Ревягин Анатолий Степанович, 18.05.1925. Сын Степана из Битков подходит по имени и году.
+2 CONT В списке нет села и имён родителей.
+1 NOTE https://www.pobediteli.ru/russia/sibir/novosibirskaya/r/ran-red/index.html
+0 @S6280@ SOUR
+1 TITL «Победители». Новосибирская область. Список ветеранов, muz-mush
+1 PUBL Мурунов Серафим Гаврилович, 04.01.1923. В наградной картотеке из Бедрина совпадают ФИО, месяц и год.
+2 CONT В списке нет села и имён родителей.
+1 NOTE https://www.pobediteli.ru/russia/sibir/novosibirskaya/m/muz-mush/index.html
+0 @S6281@ SOUR
+1 TITL Сузунский архив. Ф. 168, оп. 5, д. 15. Каталог фотодокументов
+1 PUBL Неустроев Федор Дмитриевич. Битки. Не позднее 1998 г.
+2 CONT Место съёмки и крайние даты по описанию. Изображение не сверено.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471744625
+0 @S6282@ SOUR
+1 TITL Сузунский архив. Ф. 168, оп. 5, д. 20. Каталог фотодокументов
+1 PUBL Ревягин Анатолий Степанович. Битки. 2006 г.
+2 CONT Место съёмки и крайние даты по описанию. Изображение не сверено.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471744665
+0 @S6283@ SOUR
+1 TITL Сузунский архив. Ф. 168, оп. 5, д. 79. Каталог фотодокументов
+1 PUBL Неустроев Петр Александрович с супругой Клавдией. Р. п. Сузун. [1940–1945].
+2 CONT Вероятно, пара из рассказа дочери. Датировка условна, свадьбу в 1947 г. дочь описывает отдельно.
+2 CONT Место съёмки и крайние даты по описанию. Изображение не сверено.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471745073
+0 @S6284@ SOUR
+1 TITL Сузунский архив. Ф. 168, оп. 5, д. 92. Каталог фотодокументов
+1 PUBL Арсенов Николай Мартисович. Артамоново. 1945–1979.
+2 CONT Место съёмки и крайние даты по описанию. Изображение не сверено.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471755570
+0 @S6285@ SOUR
+1 TITL Сузунский архив. Ф. 168, оп. 5, д. 106. Каталог фотодокументов
+1 PUBL Неустроев Ефим Тихонович. Сузунский район. 1945–2004.
+2 CONT Место съёмки и крайние даты по описанию. Изображение не сверено.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471755704
+0 @S6286@ SOUR
+1 TITL Сузунский архив. Ф. 168, оп. 5, д. 172. Каталог фотодокументов
+1 PUBL Неустроев Петр Иванович. Маюрово. 1945–1992.
+2 CONT Место съёмки и крайние даты по описанию. Изображение не сверено.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/893749120
+0 @S6287@ SOUR
+1 TITL Серафим Гаврилович Мурунов. ЦАМО. Картотека награждений, шкаф 59, ящик 19
+1 PUBL Указатель POISK.RE. Январь 1923 г., с. Бедрино Сузунского района. Старший сержант. Поступление на службу в 1943 г.
+1 NOTE https://poisk.re/awards/cards/1274099413
+0 @S6288@ SOUR
+1 TITL Серафим Гаврилович Мурунов. ЦАМО. Юбилейная картотека, шкаф 40, ящик 15, документ 86
+1 PUBL Указатель POISK.RE. 1923 г., с. Бедрино. Орден Отечественной войны II степени. Представление 06.04.1985.
+1 NOTE https://poisk.re/awards/anniversaries/1512597693
+0 @S6289@ SOUR
+1 TITL ЦАМО. Учётно-послужная картотека, шкаф 145, ящик 10. Указатель POISK.RE
+1 PUBL Дмитрий Логинович Неустроев. Битки, 05.11.1923. Сузунский РВК. Служба 11.10.1941–04.02.1947. Лейтенант.
+1 NOTE https://poisk.re/person/officers/5428655
+0 @S6290@ SOUR
+1 TITL ЦАМО. Юбилейная картотека, шкаф 41, ящик 24, документ 86. Указатель POISK.RE
+1 PUBL Дмитрий Логинович Неустроев. Артамоново, 1922. Орден Отечественной войны I степени. Представление 06.04.1985.
+1 NOTE https://poisk.re/awards/anniversaries/1512867297
+0 @S6291@ SOUR
+1 TITL ЦАМО. Картотека награждений, шкаф 61, ящик 20. Указатель POISK.RE
+1 PUBL Дмитрий Логинович Неустроев. Посёлок Сузун, 1923. На службе с 1941 г. Гвардии сержант.
+1 NOTE https://poisk.re/awards/cards/1506713157
+0 @S6292@ SOUR
+1 TITL ЦАМО. Ф. 33, оп. 687572, д. 89. Указатель POISK.RE
+1 PUBL Дмитрий Логинович Неустроев. 1923 г. р. Сузунский РВК. Гвардии сержант, 285 гв. лап. Медаль «За боевые заслуги».
+1 NOTE https://poisk.re/awards/36282985
+0 @S6293@ SOUR
+1 TITL ЦАМО. Юбилейная картотека, шкаф 42, ящик 1, документ 54. Указатель POISK.RE
+1 PUBL Петр Иванович Неустроев. Маюрово, 1925. Орден Отечественной войны II степени. Представление 01.08.1986.
+1 NOTE https://poisk.re/awards/anniversaries/1512867654
+0 @S6294@ SOUR
+1 TITL ЦАМО. Ф. 33, оп. 686196, д. 1171. Указатель POISK.RE
+1 PUBL Петр Иванович Неустроев. 1925 г. р. Сузунский РВК. Служба с 09.01.1943. 12 гв. мехбр. Медаль «За боевые заслуги».
+1 NOTE https://poisk.re/awards/23560183
+0 @S6295@ SOUR
+1 TITL ЦАМО. Юбилейная картотека, шкаф 41, ящик 24, документ 86. Указатель POISK.RE
+1 PUBL Михаил Дмитриевич Неустроев. Заковряжено, 1925. Орден Отечественной войны II степени. Представление 06.04.1985.
+1 NOTE https://poisk.re/awards/anniversaries/1512867485
+0 @S6296@ SOUR
+1 TITL ЦАМО. Ф. 58, оп. 18001, д. 220. Указатель POISK.RE
+1 PUBL Василий Логинович Неустроев, 1915. Сузунский РВК, сержант, 263 сд. Погиб 06.03.1943. Первичное захоронение в Балаклее.
+1 NOTE https://poisk.re/loss/2084910
+0 @S6297@ SOUR
+1 TITL «Сузунский Мемориал». Василий Логинович Неустроев
+1 PUBL Именная карточка. Сузун, 1915. Призыв 02.08.1941. Погиб 06.03.1943. Захоронение около г. Балаклея.
+1 NOTE https://suzun-spr.ru/residents/neustroev_VAS_LOG-4372/
+0 @S6298@ SOUR
+1 TITL «Сузунский Мемориал». Логин Федорович Неустроев
+1 PUBL Именная карточка. Битковская волость. Стрелок, пропал без вести 03.11.1914. Сведений о возвращении здесь нет.
+1 NOTE https://suzun-spr.ru/residents/neustroev_log_fe-8495/
+0 @S6299@ SOUR
+1 TITL РГБ. Именной список потерь № 589, с. 9413, кадр 133
+1 PUBL Скан печатного списка. Логин Фед. Неустроев, Битковская волость. В графе семейного положения нет записи.
+1 NOTE https://viewer.rsl.ru/ru/rsl01004358825?page=133
+0 @S6300@ SOUR
+1 TITL РГВИА. Ф. 16196, оп. 1, д. 803. Указатель к кадру 10228530
+1 PUBL Логин Федорович Неустроев, 45-й Сибирский стрелковый полк. Пропал без вести 03.11.1914.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14739367/
+0 @S6301@ SOUR
+1 TITL «Победители». Новосибирская область. Неустроевы
+1 PUBL Дмитрий Логинович, 05.11.1922. День и месяц как у лейтенанта из Битков, год как у уроженца Артамонова.
+2 CONT Михаил Дмитриевич, 04.03.1925. Мест рождения в списке нет. Сопоставления предположительны.
+1 NOTE https://www.pobediteli.ru/russia/sibir/novosibirskaya/n/nez-neu/index.html
 0 TRLR

@@ -32,7 +32,13 @@ class BurialModelTests(unittest.TestCase):
             "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835",
+        })
+        # TsAMO 58/18001/220 locates the initial burial. The death locality is unknown.
+        self.assertEqual(people["p1835"]["name"], "Василий Логинович Неустроев")
+        self.assertEqual(people["p1835"]["death"], {"date": "6 MAR 1943", "place": ""})
+        self.assertEqual(people["p1835"]["burial"], {
+            "date": "", "place": "город Балаклея, Балаклейский район, Харьковская область, Украинская ССР, СССР",
         })
         # Loss report 4968 identifies the original burial, not the place of death.
         self.assertEqual(people["p1516"]["name"], "Михаил Иванович Сумин")
