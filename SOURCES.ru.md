@@ -3638,3 +3638,24 @@
 | S6469 | [4 июня 1981 г., № 66, кадр 3](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/066/3/) | Распознанный текст. Повторены все три полных имени, названа Плосковская ферма. В [№ 8 за 1982 г.](https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/008/) с Лаврентьевым указан Алексей Васильевич. Одного общего напарника недостаточно для исправления имени. |
 
 [Разбор однофамильцев в Плоском](research/bitki-suzun-1982.ru.md). Эти публикации не устанавливают родство с Евдокией Минеевной.
+
+## Битки. Выселение 1931 года, сельские организации и школа
+
+[Разбор дел и границы поиска](research/bitki-gano-1931.ru.md) · [72 карточки ГАНО, даты, листы, шифры и прямые ссылки](research/bitki-gano-1931.tsv) · [каталог фондов](https://gisarchive.nso.ru/archives/novosib/stocks). Проверены 621 заголовок и выбранные описания дел. Имена в самих списках не прочитаны.
+
+| Опись 1 ГАНО | Заголовков | Карточек дел |
+|---|---:|---:|
+| [П-35. Битковский райком ВКП(б)](https://gisarchive.nso.ru/archives/novosib/inventories/414593329) | 199 | 11 |
+| [П-97. Битковская районная контрольная комиссия](https://gisarchive.nso.ru/archives/novosib/inventories/414606295) | 46 | 2 |
+| [П-113. Сузунская районная контрольная комиссия](https://gisarchive.nso.ru/archives/novosib/inventories/414606673) | 65 | 2 |
+| [П-122. Битковский волостной комитет РКП(б)](https://gisarchive.nso.ru/archives/novosib/inventories/414606852) | 54 | 6 |
+| [П-208. Битковский райком ВЛКСМ](https://gisarchive.nso.ru/archives/novosib/inventories/414610835) | 99 | 8 |
+| [П-4103. Партийная организация аппарата Битковского сельсовета](https://gisarchive.nso.ru/archives/novosib/inventories/414649309) | 22 | 8 |
+| [П-4151. Партийная организация Караканской МТС](https://gisarchive.nso.ru/archives/novosib/inventories/414649609) | 25 | 2 |
+| [П-4152. Партийная организация Шарчинской МТС](https://gisarchive.nso.ru/archives/novosib/inventories/414649629) | 12 | 1 |
+| [П-4199. Партийная организация редакции сузунской газеты](https://gisarchive.nso.ru/archives/novosib/inventories/414650049) | 22 | 13 |
+| [П-4205. Партком Битковского совхоза](https://gisarchive.nso.ru/archives/novosib/inventories/414650089) | 77 | 19 |
+
+- **Выселение.** [П-35/1/147](https://gisarchive.nso.ru/archives/novosib/documents/416040939), 9–25 мая 1931 г., 22 л. Протоколы и обзор по району, поимённо в заголовке подразумеваются члены троек. Для Матрены, Ефима, Сергея и Анфеи Неустроевых с [датой решения 6 июня](research/bitki-neustroev-1931.ru.md) проверить [списки двух районов, Сузун, 1/1/82](https://gisarchive.nso.ru/archives/suzun/documents/471317680) и [публикацию Е. Земляницкой](https://suzungazeta.ru/30-oktjabrja-den-pamjati-zhertv-politicheskih-repressij/). Не установлено, что семья фигурирует в этих делах.
+- **Люди и населённые пункты.** [П-35/1/30](https://gisarchive.nso.ru/archives/novosib/documents/416040359) — список за 1926 г. с неизвестным охватом. [П-35/1/126](https://gisarchive.nso.ru/archives/novosib/documents/416040834) — женские собрания Артамоновского сельсовета. [П-35/1/110](https://gisarchive.nso.ru/archives/novosib/documents/416040754) — анкеты Мышланской группы. [П-113/1/109](https://gisarchive.nso.ru/archives/novosib/documents/417964389) — Иван Григорьевич Сумин и Влас Сидорович Лелюк, оснований связывать их с семьёй Галины Михайловны нет. В [П-113/1/95](https://gisarchive.nso.ru/archives/novosib/documents/417964375) Мышланов — фамилия Николая Нефедовича. [Фонд П-80](https://gisarchive.nso.ru/archives/novosib/stocks/414327656), [оп. 3](https://gisarchive.nso.ru/archives/novosib/inventories/414603430) и [оп. 3 А](https://gisarchive.nso.ru/archives/novosib/inventories/414603451) пока отмечены для дальнейшего поиска.
+- **Битковская школа.** [П-4205/1/17](https://gisarchive.nso.ru/archives/novosib/documents/418674461) и [П-4205/1/25](https://gisarchive.nso.ru/archives/novosib/documents/418674469) — протоколы 1961 и 1963 годов. [П-4205/1/16](https://gisarchive.nso.ru/archives/novosib/documents/418674460) — общие материалы совхоза, охватывают часть 1962 г. Из этих заголовков не следуют место учёбы Люды, её фамилия или родство с Фёдором Немыкиным.
