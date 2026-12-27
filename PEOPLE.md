@@ -301,6 +301,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Вера Валентиновна Масленникова | Vera Valentinovna Maslennikova | Масленникова Вера Валентиновна |
 | Вера Васильева | Vera Vasilyeva |  |
 | Вера Ивановна Немыкина | Vera Ivanovna Nemykina | Немыкина Вера Ивановна |
+| Вера Ивановна Неустроева | Vera Ivanovna Neustroeva | Неустроева Вера Ивановна |
 | Вера Ильина | Vera Ilyina |  |
 | Вера Козьминична Волкова | Vera Kozminichna Volkova | Волкова Вера Козьминична |
 | Вера Савиных |  |  |

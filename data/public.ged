@@ -31514,6 +31514,8 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5644@
 1 SOUR @S5689@
+1 SOUR @S5851@
+1 SOUR @S5852@
 0 @I6193@ INDI
 1 NAME Николай Иванович /Неустроев/
 2 GIVN Николай Иванович
@@ -31576,6 +31578,13 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5652@
+1 ASSO @I6267@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5856@
+2 SOUR @S5815@
+2 SOUR @S5816@
+2 SOUR @S5652@
 0 @I6197@ INDI
 1 NAME Наташа /Неустроева/
 2 GIVN Наташа
@@ -32562,6 +32571,11 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5810@
+1 ASSO @I6280@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5810@
+2 SOUR @S5855@
 0 @I6265@ INDI
 1 NAME Александр /Неустроев/
 2 GIVN Александр
@@ -32602,6 +32616,13 @@
 1 SOUR @S5848@
 1 SOUR @S5816@
 1 SOUR @S5817@
+1 ASSO @I6196@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5856@
+2 SOUR @S5815@
+2 SOUR @S5816@
+2 SOUR @S5652@
 0 @I6268@ INDI
 1 NAME Николай /Неустроев/
 2 GIVN Николай
@@ -32614,6 +32635,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5823@
+1 SOUR @S5857@
 0 @I6269@ INDI
 1 NAME Юрий /Неустроев/
 2 GIVN Юрий
@@ -32743,6 +32765,47 @@
 2 SOUR @S5850@
 2 SOUR @S5818@
 2 SOUR @S5566@
+0 @I6278@ INDI
+1 NAME Галина /Неустроева/
+2 GIVN Галина
+2 SURN Неустроева
+2 ROMN Galina /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5853@
+0 @I6279@ INDI
+1 NAME Вера Ивановна /Неустроева/
+2 GIVN Вера Ивановна
+2 SURN Неустроева
+2 ROMN Vera Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Ivanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5854@
+0 @I6280@ INDI
+1 NAME Александр /Неустроев/
+2 GIVN Александр
+2 SURN Неустроев
+2 ROMN Aleksandr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5855@
+1 ASSO @I6264@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5810@
+2 SOUR @S5855@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -35339,4 +35402,34 @@
 1 TITL Битковский совхоз. Отделение № 3, п. Караканский. Март–декабрь 1961 г.
 1 PUBL Муниципальный архив Сузунского района. Ф. 86, оп. 2, д. 6. Каталожное описание ведомости устанавливает только место.
 1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471672395
+0 @S5851@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 55, с. 2. Скан НГОНБ
+1 PUBL 7 мая. Фото М. Шапкина. Михаил Иванович Неустроев, монтёр Битковского радиоузла. Временно заменял механика и вернулся к работе монтёра.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/055/2/
+0 @S5852@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 55, с. 2. Скан НГОНБ
+1 PUBL 7 мая. М. Неустроев, механик среди битковских связистов. Сопоставление по месту и должности.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/055/2/
+0 @S5853@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 36, с. 1. Скан НГОНБ
+1 PUBL 23 марта. Галина Неустроева в числе комсомольцев села Шарчино, участвовавших в очистке семян.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/036/
+0 @S5854@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 77, с. 2. Скан НГОНБ
+1 PUBL 27 июня. Учительница Вера Ивановна Неустроева, летние площадки начальных школ рабочего посёлка.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/077/2/
+0 @S5855@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 95, с. 1. Скан НГОНБ
+1 PUBL 8 августа. П. Демидов, «Работают по-разному». Александр Неустроев на заготовке кормов, шестая полеводческая
+2 CONT бригада колхоза имени Свердлова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/095/
+0 @S5856@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 15, с. 2. Скан НГОНБ
+1 PUBL В районном коммунальном хозяйстве бухгалтер с фамилией Неустроев. Имя в заметке не указано. Для сравнения с
+2 CONT комиссией 1959 г. и бухгалтером 1968 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/015/2/
+0 @S5857@ SOUR
+1 TITL «Колхозная правда», Сузун, 1958, № 86, с. 1. Скан НГОНБ
+1 PUBL В первом отделении Шарчинского совхоза на косовице Геннадий Салыгин и Николай Неустроев. Сопоставлено по имени, отделению и работе.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1958/086/
 0 TRLR
