@@ -117,7 +117,7 @@ test("public owner and p91 have one confirmed relation and no duplicate hypothes
     'from pathlib import Path; import json; from scripts.render import build_data, parse; '+
     'p=Path("data/public.ged"); b=json.loads(p.with_name("public-ids.json").read_text(encoding="utf-8")); '+
     'print(json.dumps(build_data(parse(p.read_text(encoding="utf-8-sig")),public=True,bookmarks=b)))'],
-    {cwd,encoding:"utf8"}));
+    {cwd,encoding:"utf8",maxBuffer:16*1024*1024}));
   assert.equal(model.people.p91.masked,true);
   const adj=graph(model.people,model.families);
   assert.equal(model.people.p91.sex,"F");
