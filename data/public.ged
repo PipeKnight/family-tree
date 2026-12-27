@@ -37480,6 +37480,23 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6347@
+0 @I6543@ INDI
+1 NAME Николай Иванович /Немыкин/
+2 GIVN Николай Иванович
+2 SURN Немыкин
+2 ROMN Nikolay Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6350@
+1 ASSO @I6410@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6350@
+2 SOUR @S6124@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -42505,4 +42522,10 @@
 1 PUBL В записях 14739367 и 14739354 Логин Федорович и Дмитрий Степанович Неустроевы пропали без вести в один день.
 2 CONT У обоих д. Волосата, 03.11.1914. Однополчане. Родство неизвестно. Сведения из указателя, лист не прочитан.
 1 NOTE https://gwar.mil.ru/heroes/document/10024600/?page_id=10228530
+0 @S6350@ SOUR
+1 TITL Поиск.Ре. Немыкин Николай Иванович, старший сержант. Награда № 80653009
+1 PUBL Именной указатель, ЦАМО, ф. 33, оп. 744809, «395; 6». 1924 г. р. Орден Красной Звезды. 72 огсбр.
+2 CONT Поступление на службу 27.09.1942. «Чаинский РВК, Алтайский край» — географическое противоречие.
+2 CONT Место рождения и родители не указаны. Совпадение с записью о спецпоселении 1931 года не доказано.
+1 NOTE https://poisk.re/awards/80653009
 0 TRLR
