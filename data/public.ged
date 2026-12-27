@@ -37194,6 +37194,8 @@
 1 SOUR @S6298@
 1 SOUR @S6299@
 1 SOUR @S6300@
+1 SOUR @S6348@
+1 SOUR @S6349@
 0 @I6527@ INDI
 1 NAME Гавриил Петрович /Мурунов/
 2 GIVN Гавриил Петрович
@@ -37397,6 +37399,87 @@
 3 PAGE Причина выбытия «умер». Интервал в квадратных скобках, точной даты нет.
 1 BURI
 2 PLAC д. Дзинь-Чжоу, Маньчжурия
+0 @I6537@ INDI
+1 NAME Дмитрий Степанович /Неустроев/
+2 GIVN Дмитрий Степанович
+2 SURN Неустроев
+2 ROMN Dmitriy Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6337@
+1 SOUR @S6338@
+1 SOUR @S6339@
+1 SOUR @S6348@
+1 SOUR @S6349@
+0 @I6538@ INDI
+1 NAME Василий Степанович /Неустроев/
+2 GIVN Василий Степанович
+2 SURN Неустроев
+2 ROMN Vasiliy Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6340@
+1 SOUR @S6339@
+1 SOUR @S6348@
+1 SOUR @S6341@
+0 @I6539@ INDI
+1 NAME Михаил Устинович /Неустроев/
+2 GIVN Михаил Устинович
+2 SURN Неустроев
+2 ROMN Mikhail Ustinovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ustinovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6342@
+1 SOUR @S6343@
+1 SOUR @S6344@
+0 @I6540@ INDI
+1 NAME Иван Степанович /Неустроев/
+2 GIVN Иван Степанович
+2 SURN Неустроев
+2 ROMN Ivan Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6345@
+0 @I6541@ INDI
+1 NAME Карп Иванович /Неустроев/
+2 GIVN Карп Иванович
+2 SURN Неустроев
+2 ROMN Karp Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Karp Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6346@
+0 @I6542@ INDI
+1 NAME Александр Андреевич /Неустроев/
+2 GIVN Александр Андреевич
+2 SURN Неустроев
+2 ROMN Aleksandr Andreevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Andreevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6347@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -42360,4 +42443,66 @@
 2 CONT Умер. В поле даты выбытия стоит [1944-1945]. Дзинь-Чжоу указан только как место захоронения.
 2 CONT Члены семьи не названы. Связь с Евдокией Минеевной Неустроевой не установлена.
 1 NOTE https://suzun-spr.ru/residents/pirozhkov_F_M-4734/
+0 @S6337@ SOUR
+1 TITL Сузунский мемориал. Неустроев Дмитрий Степанович, 8496
+1 PUBL Битковская волость Барнаульского уезда Томской губернии. Стрелок, пропал без вести 03.11.1914.
+1 NOTE https://suzun-spr.ru/residents/neustroev_dmi_step-8496/
+0 @S6338@ SOUR
+1 TITL РГВИА. Ф. 16196, оп. 1, д. 803, кадр 10228530. Указатель, 14739354
+1 PUBL Дмитрий Степанович Неустроев. 45-й Сибирский стрелковый полк. Битковская волость.
+2 CONT Пропал без вести 03.11.1914, д. Волосата. Список от 11.02.1915, № 34348.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14739354/
+0 @S6339@ SOUR
+1 TITL РГБ. Именной список № 589, с. 9413, кадр 133. Неустроевы
+1 PUBL Скан печатного списка. Битковская волость. Дм. Степ. пропал без вести 3 ноября, Вас. Степ. 6 декабря 1914 г.
+2 CONT У Дмитрия волость показана знаком повтора после Осинцева. У Василия есть другое чтение по полковому указателю.
+1 NOTE https://viewer.rsl.ru/ru/rsl01004358825?page=133
+0 @S6340@ SOUR
+1 TITL Сузунский мемориал. Неустроев Василий Степанович, 8498
+1 PUBL Битковская волость. Стрелок, пропал без вести 06.12.1914. Не смешивать с тёзкой 1913 г. р. из Маюрова.
+1 NOTE https://suzun-spr.ru/residents/neustroev_vas_step-8498/
+0 @S6341@ SOUR
+1 TITL РГВИА. Ф. 16196, оп. 1, д. 803, кадр 10228530. Указатель, 14739345
+1 PUBL Василий Степанович Неустроев. Стрелок, 45-й Сибирский стрелковый полк. Пропал без вести 06.12.1914, д. Венгловка.
+2 CONT Титовская волость. С печатной строкой совпадают ФИО с учётом сокращений, уезд, чин, событие и дата. Волости расходятся.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14739345/
+0 @S6342@ SOUR
+1 TITL Сузунский мемориал. Неустроев Михаил Устинович, 8494
+1 PUBL Битковская волость Барнаульского уезда Томской губернии. Стрелок, ранен 09.11.1914.
+1 NOTE https://suzun-spr.ru/residents/neustroev_mixa_ustin-8494/
+0 @S6343@ SOUR
+1 TITL РГВИА. Ф. 16196, оп. 1, д. 804, кадр 10242902. Указатель, 14645771
+1 PUBL Михаил Устинович Неустроев, Битковская волость. 46-й Сибирский стрелковый полк. Ранен или контужен 09.11.1914.
+2 CONT Деревня Ясел, 1-й лазарет 12-й Сибирской стрелковой дивизии. Донесение от 11.02.1915, № 34348.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14645771/
+0 @S6344@ SOUR
+1 TITL СВРТ. Именной список № 1120, с. 17918. Указатель, 852378
+1 PUBL Неустроев Мих. Уст., Битковской. Стрелок, православный, женат, ранен 9 ноября 1914 г.
+2 CONT Имя жены не приведено. Изображение печатной страницы не проверено.
+1 NOTE https://1914.svrt.ru/extsearch.php?pg=2&source_nr=1120&source_pg=17918
+0 @S6345@ SOUR
+1 TITL РГВИА. Ящик 2412-Н. Уведомление, кадр 22585605. Указатель, 22219875
+1 PUBL Иван Степанович Неустроев, с. Артамонова Битковской волости. Рядовой, 401-й обозный транспорт.
+2 CONT 25.03.1916, в поле причины стоит «болен». Формуляр о приёме раненого сам по себе не подтверждает ранения.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital22219875/
+0 @S6346@ SOUR
+1 TITL РГВИА. Ф. 16196, оп. 1, д. 34, кадр 10014634. Указатель, 10282153
+1 PUBL Карп Иванович Неустроев, д. Маюрево Битковской волости. Гренадер, 4-й гренадерский Несвижский полк.
+2 CONT Список потерь за 04.07.1915, документ от 19.10.1915, № 268385. Причина выбытия не уточнена.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie10282153/
+0 @S6347@ SOUR
+1 TITL РГВИА. Ф. 16196, оп. 1, д. 740, кадр 10194297. Указатель, 14172403
+1 PUBL Александр Андреевич Неустроев, д. Артамоново Битковской волости. 19-й стрелковый полк. Ранен или контужен 09.06.1915.
+2 CONT Лазарет 5-й стрелковой бригады. В названии документа «Парингово», в поле места события «Порингово».
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14172403/
+0 @S6348@ SOUR
+1 TITL СВРТ. Именной список № 589, с. 9413. Указатель
+1 PUBL Неустроевы, Битковская волость. Васил. Степанов. (852372), Дмитр. Степанов. (852374), Логин Фед. (852376).
+2 CONT Это указатель к той же странице РГБ. Возраст и родство не указаны.
+1 NOTE https://1914.svrt.ru/extsearch.php?pg=2&source_nr=589&source_pg=9413
+0 @S6349@ SOUR
+1 TITL РГВИА. Ф. 16196, оп. 1, д. 803, кадр 10228530. Указатель места выбытия
+1 PUBL В записях 14739367 и 14739354 Логин Федорович и Дмитрий Степанович Неустроевы пропали без вести в один день.
+2 CONT У обоих д. Волосата, 03.11.1914. Однополчане. Родство неизвестно. Сведения из указателя, лист не прочитан.
+1 NOTE https://gwar.mil.ru/heroes/document/10024600/?page_id=10228530
 0 TRLR

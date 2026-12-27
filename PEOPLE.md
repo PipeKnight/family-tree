@@ -49,6 +49,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Акулина Васильева | Akulina Vasilyeva |  |
 | Александр | Aleksandr |  |
 | Александр Андреев | Aleksandr Andreev |  |
+| Александр Андреевич Неустроев | Aleksandr Andreevich Neustroev | Неустроев Александр Андреевич |
 | Александр Васильевич Барышников | Aleksandr Vasilyevich Baryshnikov | Барышников Александр Васильевич |
 | Александр Васильевич Литаврин | Aleksandr Vasilyevich Litavrin | Литаврин Александр Васильевич |
 | Александр Васильевич Неустроев | Aleksandr Vasilevich Neustroev | Неустроев Александр Васильевич |
@@ -464,6 +465,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Ревягин | Dmitriy Revyagin |  |
 | Дмитрий Сергеев | Dmitriy Sergeev |  |
 | Дмитрий Степанов | Dmitriy Stepanov |  |
+| Дмитрий Степанович Неустроев | Dmitriy Stepanovich Neustroev | Неустроев Дмитрий Степанович |
 | Дмитрий Трофимович Немыкин | Dmitriy Trofimovich Nemykin | Немыкин Дмитрий Трофимович |
 | Дмитрий Федорович Неустроев | Dmitriy Fedorovich Neustroev | Неустроев Дмитрий Федорович |
 | Дмитрий Яковлевич Неустроев | Dmitriy Yakovlevich Neustroev | Неустроев Дмитрий Яковлевич |
@@ -650,6 +652,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Сергеев | Ivan Sergeev |  |
 | Иван Сергеевич Лупошин | Ivan Sergeevich Luposhin | Лупошин Иван Сергеевич |
 | Иван Степанов | Ivan Stepanov |  |
+| Иван Степанович Неустроев | Ivan Stepanovich Neustroev | Неустроев Иван Степанович |
 | Иван Феодорович Лупашин | Ivan Feodorovich Lupashin | Лупашин Иван Феодорович |
 | Иван Филатович Немыкин | Ivan Filatovich Nemykin | Немыкин Иван Филатович |
 | Иван Филимонович Немыкин | Ivan Filimonovich Nemykin | Немыкин Иван Филимонович |
@@ -713,6 +716,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Исидор Андреев Губанов | Isidor Andreev Gubanov | Губанов Исидор Андреев |
 | Казимир Иванович Немыкин | Kazimir Ivanovich Nemykin | Немыкин Казимир Иванович |
 | Карнила Васильев | Karnila Vasilev |  |
+| Карп Иванович Неустроев | Karp Ivanovich Neustroev | Неустроев Карп Иванович |
 | Карп Семёнов | Karp Semyonov |  |
 | Катерина Афанасьева | Katerina Afanasyeva |  |
 | Катерина Иванова | Katerina Ivanova |  |
@@ -935,6 +939,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Осипович Лупашин | Mikhail Osipovich Lupashin | Лупашин Михаил Осипович |
 | Михаил Петрович Неустроев | Mikhail Petrovich Neustroev | Неустроев Михаил Петрович |
 | Михаил Сергиевич Кулагин | Mikhail Sergievich | Кулагин Михаил Сергиевич |
+| Михаил Устинович Неустроев | Mikhail Ustinovich Neustroev | Неустроев Михаил Устинович |
 | Михаил Филиппович Немыкин | Mikhail Filippovich Nemykin | Немыкин Михаил Филиппович |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаил Фёдорович Неустроев | Mikhail Fyodorovich Neustroev | Неустроев Михаил Фёдорович |
