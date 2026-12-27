@@ -32979,6 +32979,76 @@
 2 SOUR @S5877@
 2 SOUR @S5813@
 2 SOUR @S5814@
+0 @I6290@ INDI
+1 NAME Василий /Немыкин/
+2 GIVN Василий
+2 SURN Немыкин
+2 ROMN Vasiliy /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5878@
+0 @I6291@ INDI
+1 NAME Ольга /Немыкина/
+2 GIVN Ольга
+2 SURN Немыкина
+2 ROMN Olga /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5879@
+0 @I6292@ INDI
+1 NAME Вера /Неустроева/
+2 GIVN Вера
+2 SURN Неустроева
+2 ROMN Vera /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5880@
+1 ASSO @I6293@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5880@
+2 SOUR @S5881@
+0 @I6293@ INDI
+1 NAME Вера /Неустроева/
+2 GIVN Вера
+2 SURN Неустроева
+2 ROMN Vera /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5881@
+1 ASSO @I6292@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5880@
+2 SOUR @S5881@
+0 @I6294@ INDI
+1 NAME Николай /Неустроев/
+2 GIVN Николай
+2 SURN Неустроев
+2 ROMN Nikolay /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5881@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -35685,4 +35755,20 @@
 1 TITL «Колхозная правда», Сузун, 1957, № 32, с. 4. Скан НГОНБ
 1 PUBL Лыжные соревнования. Слесарь Николай Неустроев из ЦРМ занял второе место после Виктора Ермакова.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/032/4/
+0 @S5878@ SOUR
+1 TITL «Большевистская правда», Сузун, 1941, № 114, с. 2. Скан НГОНБ
+1 PUBL 4 ноября. «В бобровских колхозах». Василий Немыкин среди возчиков зерна в артели имени Урицкого. Фамилия на переносе.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/bolsh_pravda/1941/114/2/
+0 @S5879@ SOUR
+1 TITL «Большевистская правда», Сузун, 1942, № 98, с. 2. Скан НГОНБ
+1 PUBL 24 сентября. П. Волкова, «Достойная дочь комсомола». Ольга Немыкина, колхозница сельхозартели «Искра».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/bolsh_pravda/1942/098/2/
+0 @S5880@ SOUR
+1 TITL «Колхозная правда», Сузун, 1954, № 50, с. 2. Скан НГОНБ
+1 PUBL 6 июня. Г. Палецкий, «Передовики вспашки». Вера Неустроева и Надежда Маштакова, прицепщицы бригады Шкоркина, Шарчинская МТС.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1954/050/2/
+0 @S5881@ SOUR
+1 TITL «Колхозная правда», Сузун, 1954, № 79, с. 1. Скан НГОНБ
+1 PUBL 22 августа. Г. Палецкий. Комбайнер Николай Неустроев и штурвальный Вера Неустроева на С-4, Шарчинская МТС. Родство не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1954/079/
 0 TRLR

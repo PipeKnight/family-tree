@@ -280,6 +280,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Ларионов | Vasiliy Larionov |  |
 | Василий Макарович Семыкин | Vasiliy Makarovich Semykin | Семыкин Василий Макарович |
 | Василий Минеевич Ревягин | Vasiliy Mineevich Revyagin | Ревягин Василий Минеевич |
+| Василий Немыкин | Vasiliy Nemykin |  |
 | Василий Неустроев | Vasiliy Neustroev |  |
 | Василий Осипович Клюкин | Vasiliy Osipovich Klyukin | Клюкин Василий Осипович |
 | Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
@@ -304,6 +305,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Вера Ивановна Неустроева | Vera Ivanovna Neustroeva | Неустроева Вера Ивановна |
 | Вера Ильина | Vera Ilyina |  |
 | Вера Козьминична Волкова | Vera Kozminichna Volkova | Волкова Вера Козьминична |
+| Вера Неустроева | Vera Neustroeva |  |
 | Вера Савиных |  |  |
 | Вера Степановна Барышникова | Vera Stepanovna Baryshnikova | Барышникова Вера Степановна |
 | Виктор Васильевич Лупашин | Viktor Vasilevich | Лупашин Виктор Васильевич |
@@ -909,6 +911,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Нина Степановна Ревягина | Nina Stepanovna Revyagina | Ревягина Нина Степановна |
 | Олимпиада Максимовна Масленникова | Olimpiada Maksimovna | Масленникова Олимпиада Максимовна |
 | Ольга Ефимовна Ломанова | Olga Efimovna | Ломанова Ольга Ефимовна |
+| Ольга Немыкина | Olga Nemykina |  |
 | Ольга Никонова | Olga Nikonova |  |
 | Ольга Павловна | Olga Pavlovna |  |
 | Ольга Стефанова | Olga Stefanova |  |
