@@ -26100,6 +26100,8 @@
 2 SOUR @S5317@
 3 PAGE С. 213, место рождения указано как Верхний Тагил
 1 OCCU Священник в Нейво-Рудянке
+2 SOUR @S6105@
+3 PAGE Протоиерей церкви Рождества Христова в 1937 г.
 2 SOUR @S5317@
 3 PAGE С. 213
 1 EVEN
@@ -31552,6 +31554,8 @@
 2 SOUR @S5651@
 2 SOUR @S5629@
 1 SOUR @S5939@
+1 SOUR @S6110@
+2 PAGE Для сопоставления по месту работы и профессии. В заметке только инициалы Ф. Д.
 0 @I6185@ INDI
 1 NAME Клавдия Тимофеевна /Неустроева/
 2 GIVN Клавдия Тимофеевна
@@ -31704,6 +31708,7 @@
 2 SOUR @S5925@
 1 FAMC @F5826@
 1 FAMS @F5827@
+1 SOUR @S6104@
 0 @I6193@ INDI
 1 NAME Николай Иванович /Неустроев/
 2 GIVN Николай Иванович
@@ -33336,6 +33341,10 @@
 1 SOUR @S5894@
 1 SOUR @S5895@
 1 SOUR @S5948@
+1 SOUR @S6111@
+1 SOUR @S6112@
+1 SOUR @S6113@
+1 SOUR @S6114@
 0 @I6299@ INDI
 1 NAME Леонид Александрович /Арсенов/
 2 GIVN Леонид Александрович
@@ -33581,6 +33590,10 @@
 2 SOUR @S5658@
 2 SOUR @S6023@
 1 FAMS @F5831@
+1 SOUR @S6106@
+1 SOUR @S6107@
+1 SOUR @S6108@
+1 SOUR @S6109@
 0 @I6314@ INDI
 1 NAME Михаил /Неустроев/
 2 GIVN Михаил
@@ -34810,6 +34823,124 @@
 2 SOUR @S6068@
 2 SOUR @S6071@
 2 SOUR @S6072@
+0 @I6398@ INDI
+1 NAME Дмитрий Ефимович /Немыкин/
+2 GIVN Дмитрий Ефимович
+2 SURN Немыкин
+2 ROMN Dmitriy Efimovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Efimovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6100@
+1 BIRT
+2 DATE 1860
+2 SOUR @S6100@
+0 @I6399@ INDI
+1 NAME Иван Эмануилович /Немыкин/
+2 GIVN Иван Эмануилович
+2 SURN Немыкин
+2 ROMN Ivan Emanuilovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Emanuilovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6101@
+1 BIRT
+2 DATE 1889
+2 SOUR @S6101@
+0 @I6400@ INDI
+1 NAME Андрей Артамонович /Немыкин/
+2 GIVN Андрей Артамонович
+2 SURN Немыкин
+2 ROMN Andrey Artamonovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Artamonovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6102@
+1 SOUR @S6103@
+1 BIRT
+2 DATE 1888
+2 SOUR @S6102@
+3 PAGE № 136, с. 214.
+2 SOUR @S6103@
+3 PAGE № 137. С. 216, строка 24. Андрей Артамон., председатель колхоза.
+1 DEAT
+2 DATE 30 SEP 1942
+2 SOUR @S6103@
+3 PAGE № 137. С. 216, строка 24. Андрей Артамон., председатель колхоза.
+1 FAMS @F5837@
+0 @I6401@ INDI
+1 NAME Елена Андреевна /Немыкина/
+2 GIVN Елена Андреевна
+2 SURN Немыкина
+2 ROMN Elena Andreevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Andreevna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6102@
+1 FAMC @F5837@
+0 @I6402@ INDI
+1 NAME Василий Уварович /Немикин/
+2 GIVN Василий Уварович
+2 SURN Немикин
+2 ROMN Vasiliy Uvarovich /Nemikin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Uvarovich
+3 SURN Nemikin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6103@
+1 BIRT
+2 DATE 1888
+2 SOUR @S6103@
+3 PAGE № 137. С. 215, строка 1. В публикации Немикин через и.
+1 DEAT
+2 DATE 18 JUL 1943
+2 SOUR @S6103@
+3 PAGE № 137. С. 215, строка 1. В публикации Немикин через и.
+0 @I6403@ INDI
+1 NAME Прасковья Константин. /Немыкина/
+2 GIVN Прасковья Константин.
+2 SURN Немыкина
+2 ROMN Praskovya Konstantin. /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Konstantin.
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6103@
+1 BIRT
+2 DATE 1924
+2 SOUR @S6103@
+3 PAGE № 137. С. 215, строка 9. Отчество сокращено в публикации.
+1 DEAT
+2 DATE 18 JUL 1943
+2 SOUR @S6103@
+3 PAGE № 137. С. 215, строка 9. Отчество сокращено в публикации.
+0 @I6404@ INDI
+1 NAME Валентина Владимировна /Неустроева/
+2 GIVN Валентина Владимировна
+2 SURN Неустроева
+2 ROMN Valentina Vladimirovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Vladimirovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6114@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -38503,4 +38634,78 @@
 1 TITL «Новая жизнь», Сузун, 1970, № 145, с. 2. Скан НГОНБ
 1 PUBL 5 декабря. Леонид Арсенов, бригадир животноводов, учится в Колыванском сельхозтехникуме. В статье речь о Битковском совхозе.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1970/145/2/
+0 @F5837@ FAM
+1 HUSB @I6400@
+1 CHIL @I6401@
+2 SOUR @S6102@
+3 PAGE № 136, с. 214. В акте Елена Андреевна названа дочерью и сама называет отца по имени, отчеству и фамилии.
+1 _STATUS CONFIRMED
+1 SOUR @S6102@
+0 @S6100@ SOUR
+1 TITL Открытый список. Немыкин Дмитрий Ефимович (1860)
+1 PUBL Указатель по сведениям УВД Белгородской области. В. Ольшанец, Яковлевский район. Спецпоселение, 1929 г.
+2 CONT Реабилитирован 04.06.2001. Место высылки не указано.
+1 NOTE https://ru.openlist.wiki/Немыкин_Дмитрий_Ефимович_(1860)
+0 @S6101@ SOUR
+1 TITL Открытый список. Немыкин Иван Эмануилович (1889)
+1 PUBL Указатель по сведениям УВД Белгородской области. В. Ольшанец, Саженский район. Спецпоселение, 1931 г.
+2 CONT Реабилитирован 16.06.1997. Место высылки не указано.
+1 NOTE https://ru.openlist.wiki/Немыкин_Иван_Эмануилович_(1889)
+0 @S6102@ SOUR
+1 TITL ГАБО. Ф. Р-61, оп. 1, д. 43, л. 113–113 об. Акт Верхне-Ольшанского сельсовета от 29 сентября 1943 г.
+1 PUBL Публикация текста. «Без срока давности», Белгородская область, М., 2020, № 136, с. 214. Елена Андреевна
+2 CONT Немыкина называет отца Андрея Артамоновича, 1888 г. р. Его забрали 13 июля 1942 г.
+1 NOTE https://militera.org/books/pdf/docs/sb_bsd-belgorodskaya-oblast.pdf#page=109
+0 @S6103@ SOUR
+1 TITL ГАБО. Ф. Р-61, оп. 1, д. 43, л. 205–205 об. Список Верхнеольшанского сельсовета от 25 сентября 1943 г.
+1 PUBL Публикация текста. «Без срока давности», Белгородская область, М., 2020, № 137, с. 215–216. Строки 1, 9 и 24. В строке 24 прямо указано 30/IX-42.
+1 NOTE https://militera.org/books/pdf/docs/sb_bsd-belgorodskaya-oblast.pdf#page=110
+0 @S6104@ SOUR
+1 TITL «Новая жизнь», Сузун, 6 мая 1964 г., № 54, с. 3. Скан НГОНБ
+1 PUBL Техник А. Д. Калинин назвал М. И. Неустроева из Битков среди окончивших курсы радистов. Сопоставление по
+2 CONT инициалам, месту и работе. Время учёбы не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1964/054/3/
+0 @S6105@ SOUR
+1 TITL Приход во имя Успения Божией Матери, Нейво-Рудянка. История прихода
+1 PUBL Историческая справка о церкви Рождества Христова. Протоиерей Александр Максимович Масленников, диакон
+2 CONT Сергей Карпович Пометов. Арест в 1937 г. Семья не названа.
+1 NOTE https://n-rudprihod.cerkov.ru/istoriya-prixoda/
+0 @S6106@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 2, с. 1. Скан НГОНБ
+1 PUBL Подпись А. Немыкина, бригадира первой комплексной бригады колхоза «Заветы Ильича».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/002/
+0 @S6107@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 48, с. 1. Скан НГОНБ
+1 PUBL А. Немыкин, бригадир первой бригады колхоза «Заветы Ильича».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/048/
+0 @S6108@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 79, с. 1. Скан НГОНБ
+1 PUBL Среди бригадиров комплексных бригад назван А. Ф. Немыкин. Сопоставлено с № 83.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/079/
+0 @S6109@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 83, с. 1. Скан НГОНБ
+1 PUBL 14 июля. В репортаже из «Заветов Ильича» бригадир первой комплексной бригады А. Ф. Немыкин назван Александром Филипповичем.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/083/
+0 @S6110@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 45, с. 4. Скан НГОНБ
+1 PUBL В. Хохлов о механизаторе третьего отделения Битковского совхоза Ф. Д. Неустроеве. Стаж 30 лет.
+2 CONT Сопоставление по инициалам, профессии и совхозу. Полное имя здесь не дано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/045/4/
+0 @S6111@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 40, с. 1. Скан НГОНБ
+1 PUBL 4 апреля. Л. Арсенов, управляющий вторым отделением Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/040/
+0 @S6112@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 62, с. 1. Скан НГОНБ
+1 PUBL 26 мая. Во втором отделении управляющим назван Л. Ф. Арсенов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/062/
+0 @S6113@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 148, с. 3. Скан НГОНБ
+1 PUBL 12 декабря. Л. Ф. Арсенов, управляющий вторым отделением Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/148/3/
+0 @S6114@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 150, с. 3. Скан НГОНБ
+1 PUBL 17 декабря. В интервью М. Ершову управляющий вторым отделением Битковского совхоза Леонид Федорович
+2 CONT Арсенов. Ниже «Слова благодарности» почтальону Валентине Владимировне Неустроевой.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/150/3/
 0 TRLR

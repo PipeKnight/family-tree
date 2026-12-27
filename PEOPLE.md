@@ -140,6 +140,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анатолий Степанович Ревягин | Anatoliy Stepanovich Revyagin | Ревягин Анатолий Степанович |
 | Андр Тихонович Неустроев | Andr Tikhonovich Neustroev | Неустроев Андр Тихонович |
 | Андрей | Andrey |  |
+| Андрей Артамонович Немыкин | Andrey Artamonovich Nemykin | Немыкин Андрей Артамонович |
 | Андрей Афанасьев Молчанов | Andrey Afanasyev Molchanov | Молчанов Андрей Афанасьев |
 | Андрей Афанасьевич Молчанов | Andrey Afanasyevich Molchanov | Молчанов Андрей Афанасьевич |
 | Андрей Васильевич Глинских | Andrey Vasilyevich Glinskikh | Глинских Андрей Васильевич |
@@ -246,6 +247,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентин Петрович Ломанов | Valentin Petrovich Lomanov | Ломанов Валентин Петрович |
 | Валентина Алексеевна Кулагина | Valentina Alekseevna Kulagina | Кулагина Валентина Алексеевна |
 | Валентина Антоновна Неустроева | Valentina Antonovna Neustroeva | Неустроева Валентина Антоновна |
+| Валентина Владимировна Неустроева | Valentina Vladimirovna Neustroeva | Неустроева Валентина Владимировна |
 | Валентина Григорьевна Немыкина | Valentina Grigoryevna Nemykina | Немыкина Валентина Григорьевна |
 | Валентина Григорьевна Неустроева | Valentina Grigorevna Neustroeva | Неустроева Валентина Григорьевна |
 | Валентина Ивановна Лупашина | Valentina Ivanovna Lupashina | Лупашина Валентина Ивановна |
@@ -307,6 +309,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
 | Василий Степанович Барышников | Vasiliy Stepanovich Baryshnikov | Барышников Василий Степанович |
 | Василий Степанович Неустроев | Vasiliy Stepanovich Neustroev | Неустроев Василий Степанович |
+| Василий Уварович Немикин | Vasiliy Uvarovich Nemikin | Немикин Василий Уварович |
 | Василий Феодоров Барышников | Vasiliy Feodorov Baryshnikov | Барышников Василий Феодоров |
 | Василий Фролов | Vasiliy Frolov |  |
 | Василий Яковлев | Vasiliy Yakovlev |  |
@@ -429,6 +432,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Арсенович Неустроев | Dmitriy Arsenovich Neustroev | Неустроев Дмитрий Арсенович |
 | Дмитрий Артемьевич Неустроев | Dmitriy Artemyevich Neustroev | Неустроев Дмитрий Артемьевич |
 | Дмитрий Васильевич Неустроев | Dmitriy Vasilyevich Neustroev | Неустроев Дмитрий Васильевич |
+| Дмитрий Ефимович Немыкин | Dmitriy Efimovich Nemykin | Немыкин Дмитрий Ефимович |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
 | Дмитрий Неустроев | Dmitriy Neustroev |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
@@ -505,6 +509,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Екатерина Михайлова Шпанова | Ekaterina Mihaylova Shpanova | Шпанова Екатерина Михайлова |
 | Екатерина Никифорова | Ekaterina Nikiforova |  |
 | Елеазар Симеонович | Eleazar Simeonovich |  |
+| Елена Андреевна Немыкина | Elena Andreevna Nemykina | Немыкина Елена Андреевна |
 | Елена Артемьева | Elena Artemyeva |  |
 | Елена Васильева | Elena Vasilyeva |  |
 | Елена Моисеевна Неустроева | Elena Moiseevna Neustroeva | Неустроева Елена Моисеевна |
@@ -618,6 +623,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Фёдоров Меринов | Ivan Fyodorov Merinov | Меринов Иван Фёдоров |
 | Иван Фёдорович Лупашин | Ivan Fyodorovich Lupashin | Лупашин Иван Фёдорович |
 | Иван Фёдорович Меринов | Ivan Fyodorovich Merinov | Меринов Иван Фёдорович |
+| Иван Эмануилович Немыкин | Ivan Emanuilovich Nemykin | Немыкин Иван Эмануилович |
 | Иван Яковлев Кулагин | Ivan Yakovlev Kulagin | Кулагин Иван Яковлев |
 | Игнатий Ефремов | Ignatiy Efremov |  |
 | Игорь Гриднев |  |  |
@@ -1054,6 +1060,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Прасковья Александровна Неустроева | Praskovya Aleksandrovna Neustroeva | Неустроева Прасковья Александровна |
 | Прасковья Андреева | Praskovya Andreyeva |  |
 | Прасковья Ивановна Немыкина | Praskovya Ivanovna Nemykina | Немыкина Прасковья Ивановна |
+| Прасковья Константин. Немыкина | Praskovya Konstantin. Nemykina | Немыкина Прасковья Константин. |
 | Прасковья Матвеева Масленикова | Praskovya Matveeva Maslenikova | Масленикова Прасковья Матвеева |
 | Прасковья Михайловна Арсенова | Praskovya Mikhaylovna Arsenova | Арсенова Прасковья Михайловна |
 | Прасковья Семёнова | Praskovya Semyonova |  |
