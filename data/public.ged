@@ -27276,6 +27276,12 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5327@
 1 FAMC @F5760@
+1 ASSO @I6190@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5327@
+2 SOUR @S5641@
+2 SOUR @S6047@
 0 @I5959@ INDI
 1 NAME Александр Иванович /Носырев/
 2 GIVN Александр Иванович
@@ -30308,6 +30314,10 @@
 2 SOUR @S5957@
 2 SOUR @S5983@
 2 SOUR @S5984@
+1 SOUR @S6023@
+1 SOUR @S6022@
+1 SOUR @S6016@
+1 FAMS @F5831@
 0 @I6114@ INDI
 1 NAME Евгений Иванович /Немыкин/
 2 GIVN Евгений Иванович
@@ -30395,6 +30405,12 @@
 1 SOUR @S5650@
 1 SOUR @S5656@
 1 SOUR @S5658@
+1 ASSO @I6313@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5485@
+2 SOUR @S5658@
+2 SOUR @S6023@
 0 @I6118@ INDI
 1 NAME Кузьма Иванович /Немикин/
 2 GIVN Кузьма Иванович
@@ -31086,6 +31102,8 @@
 1 SOUR @S5897@
 1 SOUR @S5943@
 1 SOUR @S5949@
+1 SOUR @S6037@
+1 SOUR @S6036@
 0 @I6159@ INDI
 1 NAME Тамара /Неустроева/
 2 GIVN Тамара
@@ -31179,6 +31197,10 @@
 1 SOUR @S5962@
 1 SOUR @S5963@
 1 SOUR @S5993@
+1 SOUR @S6039@
+1 SOUR @S6040@
+1 SOUR @S6060@
+1 SOUR @S6061@
 0 @I6165@ INDI
 1 NAME Галина /Неустроева/
 2 GIVN Галина
@@ -31608,6 +31630,13 @@
 1 SOUR @S5803@
 1 SOUR @S5804@
 1 SOUR @S5902@
+1 SOUR @S6047@
+1 ASSO @I5958@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5327@
+2 SOUR @S5641@
+2 SOUR @S6047@
 0 @I6191@ INDI
 1 NAME Иван Дмитриевич /Неустроев/
 2 GIVN Иван Дмитриевич
@@ -31772,6 +31801,8 @@
 1 SOUR @S5776@
 1 SOUR @S5965@
 1 SOUR @S5991@
+1 SOUR @S6026@
+1 FAMS @F5832@
 0 @I6201@ INDI
 1 NAME Наталия Николаевна /Неустроева/
 2 GIVN Наталия Николаевна
@@ -32306,6 +32337,8 @@
 1 SOUR @S5972@
 1 SOUR @S5987@
 1 SOUR @S5988@
+1 SOUR @S6031@
+1 SOUR @S6020@
 0 @I6233@ INDI
 1 NAME Сергей /Неустроев/
 2 GIVN Сергей
@@ -33329,6 +33362,12 @@
 1 SOUR @S5941@
 1 SOUR @S5936@
 1 SOUR @S5969@
+1 ASSO @I6325@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5969@
+2 SOUR @S5970@
+2 SOUR @S6042@
 0 @I6303@ INDI
 1 NAME Галя /Ревягина/
 2 GIVN Галя
@@ -33467,12 +33506,12 @@
 1 SOUR @S5925@
 1 FAMC @F5827@
 0 @I6313@ INDI
-1 NAME А Ф /Немыкин/
-2 GIVN А Ф
+1 NAME Александр Филиппович /Немыкин/
+2 GIVN Александр Филиппович
 2 SURN Немыкин
-2 ROMN A F /Nemykin/
+2 ROMN Aleksandr Filippovich /Nemykin/
 3 TYPE Cyrillic transliteration
-3 GIVN A F
+3 GIVN Aleksandr Filippovich
 3 SURN Nemykin
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -33487,6 +33526,21 @@
 1 SOUR @S5976@
 1 SOUR @S5985@
 1 SOUR @S5986@
+1 SOUR @S6025@
+1 SOUR @S6023@
+1 SOUR @S6022@
+1 ASSO @I6354@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6010@
+2 SOUR @S6023@
+1 ASSO @I6117@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5485@
+2 SOUR @S5658@
+2 SOUR @S6023@
+1 FAMS @F5831@
 0 @I6314@ INDI
 1 NAME Михаил /Неустроев/
 2 GIVN Михаил
@@ -33622,6 +33676,11 @@
 2 SOUR @S5937@
 2 SOUR @S5958@
 2 SOUR @S5975@
+1 ASSO @I6353@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5937@
+2 SOUR @S6023@
 0 @I6324@ INDI
 1 NAME Дмитрий Федорович /Неустроев/
 2 GIVN Дмитрий Федорович
@@ -33635,12 +33694,12 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5938@
 0 @I6325@ INDI
-1 NAME В В /Ревягин/
-2 GIVN В В
+1 NAME Виктор Васильевич /Ревягин/
+2 GIVN Виктор Васильевич
 2 SURN Ревягин
-2 ROMN V V /Revyagin/
+2 ROMN Viktor Vasilevich /Revyagin/
 3 TYPE Cyrillic transliteration
-3 GIVN V V
+3 GIVN Viktor Vasilevich
 3 SURN Revyagin
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -33648,6 +33707,16 @@
 1 SOUR @S5950@
 1 SOUR @S5951@
 1 SOUR @S5970@
+1 SOUR @S6042@
+1 SOUR @S6043@
+1 SOUR @S6044@
+1 SOUR @S6045@
+1 ASSO @I6302@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5969@
+2 SOUR @S5970@
+2 SOUR @S6042@
 0 @I6326@ INDI
 1 NAME Люба
 2 GIVN Люба
@@ -33723,6 +33792,12 @@
 2 SOUR @S5937@
 2 SOUR @S5958@
 2 SOUR @S5975@
+1 ASSO @I6353@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5958@
+2 SOUR @S6022@
+2 SOUR @S6023@
 0 @I6330@ INDI
 1 NAME Сергей /Неустроев/
 2 GIVN Сергей
@@ -33761,6 +33836,14 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5961@
 1 SOUR @S5994@
+1 SOUR @S6030@
+1 ASSO @I6343@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5961@
+2 SOUR @S5994@
+2 SOUR @S6001@
+2 SOUR @S6002@
 0 @I6332@ INDI
 1 NAME Геннадий И /Неустроев/
 2 GIVN Геннадий И
@@ -33811,6 +33894,11 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5966@
+1 ASSO @I6360@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5966@
+2 SOUR @S6027@
 0 @I6335@ INDI
 1 NAME М В /Ревягина/
 2 GIVN М В
@@ -33940,6 +34028,581 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5638@
 2 SOUR @S5996@
+0 @I6343@ INDI
+1 NAME Александр Васильевич /Неустроев/
+2 GIVN Александр Васильевич
+2 SURN Неустроев
+2 ROMN Aleksandr Vasilevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Vasilevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6002@
+1 SOUR @S6001@
+1 SOUR @S6000@
+1 SOUR @S6003@
+1 SOUR @S6004@
+1 SOUR @S6005@
+1 ASSO @I6331@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5961@
+2 SOUR @S5994@
+2 SOUR @S6001@
+2 SOUR @S6002@
+1 FAMS @F5829@
+0 @I6344@ INDI
+1 NAME Александра Дмитриевна /Неустроева/
+2 GIVN Александра Дмитриевна
+2 SURN Неустроева
+2 ROMN Aleksandra Dmitrievna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Dmitrievna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6001@
+1 SOUR @S6002@
+1 FAMS @F5829@
+0 @I6345@ INDI
+1 NAME Василий Александрович /Неустроев/
+2 GIVN Василий Александрович
+2 SURN Неустроев
+2 ROMN Vasiliy Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Aleksandrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6000@
+1 SOUR @S6001@
+1 SOUR @S6018@
+1 SOUR @S6006@
+1 FAMC @F5829@
+1 FAMS @F5830@
+0 @I6346@ INDI
+1 NAME Тамара Леонтьевна /Неустроева/
+2 GIVN Тамара Леонтьевна
+2 SURN Неустроева
+2 ROMN Tamara Leontevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tamara Leontevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6000@
+1 SOUR @S6007@
+1 SOUR @S6008@
+1 ASSO @I6351@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6019@
+2 SOUR @S6000@
+2 SOUR @S6007@
+1 ASSO @I6352@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6048@
+2 SOUR @S6000@
+2 SOUR @S6007@
+1 FAMS @F5830@
+0 @I6347@ INDI
+1 NAME Клавдия Александровна
+2 GIVN Клавдия Александровна
+2 ROMN Klavdiya Aleksandrovna
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Aleksandrovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6001@
+1 FAMC @F5829@
+0 @I6348@ INDI
+1 NAME Мария Александровна
+2 GIVN Мария Александровна
+2 ROMN Mariya Aleksandrovna
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Aleksandrovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6001@
+1 FAMC @F5829@
+0 @I6349@ INDI
+1 NAME Александр Васильевич /Неустроев/
+2 GIVN Александр Васильевич
+2 SURN Неустроев
+2 ROMN Aleksandr Vasilevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Vasilevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6000@
+1 FAMC @F5830@
+0 @I6350@ INDI
+1 NAME Ольга Васильевна /Неустроева/
+2 GIVN Ольга Васильевна
+2 SURN Неустроева
+2 ROMN Olga Vasilevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Vasilevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6000@
+1 FAMC @F5830@
+0 @I6351@ INDI
+1 NAME Тамара Леонидовна /Неустроева/
+2 GIVN Тамара Леонидовна
+2 SURN Неустроева
+2 ROMN Tamara Leonidovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tamara Leonidovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6019@
+1 ASSO @I6346@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6019@
+2 SOUR @S6000@
+2 SOUR @S6007@
+0 @I6352@ INDI
+1 NAME Тамара Васильевна /Неустроева/
+2 GIVN Тамара Васильевна
+2 SURN Неустроева
+2 ROMN Tamara Vasilevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tamara Vasilevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6048@
+1 ASSO @I6346@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6048@
+2 SOUR @S6000@
+2 SOUR @S6007@
+0 @I6353@ INDI
+1 NAME Ольга Александровна /Немыкина/
+2 GIVN Ольга Александровна
+2 SURN Немыкина
+2 ROMN Olga Aleksandrovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Aleksandrovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6023@
+1 SOUR @S6022@
+1 SOUR @S6024@
+1 ASSO @I6329@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5958@
+2 SOUR @S6022@
+2 SOUR @S6023@
+1 ASSO @I6323@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5937@
+2 SOUR @S6023@
+1 FAMC @F5831@
+0 @I6354@ INDI
+1 NAME Александр Филиппович /Немыкин/
+2 GIVN Александр Филиппович
+2 SURN Немыкин
+2 ROMN Aleksandr Filippovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Filippovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6010@
+1 SOUR @S6011@
+1 SOUR @S6012@
+1 SOUR @S6013@
+1 ASSO @I6313@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6010@
+2 SOUR @S6023@
+0 @I6355@ INDI
+1 NAME Олег Александрович /Немыкин/
+2 GIVN Олег Александрович
+2 SURN Немыкин
+2 ROMN Oleg Aleksandrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Oleg Aleksandrovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6014@
+1 SOUR @S6015@
+0 @I6356@ INDI
+1 NAME Олег /Немыкин/
+2 GIVN Олег
+2 SURN Немыкин
+2 ROMN Oleg /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Oleg
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6046@
+0 @I6357@ INDI
+1 NAME Женя /Немыкина/
+2 GIVN Женя
+2 SURN Немыкина
+2 ROMN Zhenya /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Zhenya
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6049@
+0 @I6358@ INDI
+1 NAME Валентин Александрович /Неустроев/
+2 GIVN Валентин Александрович
+2 SURN Неустроев
+2 ROMN Valentin Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentin Aleksandrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6026@
+1 FAMS @F5832@
+0 @I6359@ INDI
+1 NAME И В /Ольховский/
+2 GIVN И В
+2 SURN Ольховский
+2 ROMN I V /Olkhovskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN I V
+3 SURN Olkhovskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6027@
+1 SOUR @S6028@
+1 FAMS @F5833@
+0 @I6360@ INDI
+1 NAME А Г /Неустроев/
+2 GIVN А Г
+2 SURN Неустроев
+2 ROMN A G /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN A G
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6027@
+1 ASSO @I6334@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5966@
+2 SOUR @S6027@
+1 FAMS @F5834@
+0 @I6361@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5833@
+1 FAMS @F5834@
+0 @I6362@ INDI
+1 NAME Августа Дмитриевна /Неустроева/
+2 GIVN Августа Дмитриевна
+2 SURN Неустроева
+2 ROMN Avgusta Dmitrievna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Avgusta Dmitrievna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6032@
+0 @I6363@ INDI
+1 NAME Валентина Григорьевна /Неустроева/
+2 GIVN Валентина Григорьевна
+2 SURN Неустроева
+2 ROMN Valentina Grigorevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Grigorevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6032@
+0 @I6364@ INDI
+1 NAME Н В /Немыкина/
+2 GIVN Н В
+2 SURN Немыкина
+2 ROMN N V /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN N V
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6033@
+0 @I6365@ INDI
+1 NAME Л /Немыкина/
+2 GIVN Л
+2 SURN Немыкина
+2 ROMN L /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN L
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6034@
+0 @I6366@ INDI
+1 NAME Николай Федорович /Неустроев/
+2 GIVN Николай Федорович
+2 SURN Неустроев
+2 ROMN Nikolay Fedorovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Fedorovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6035@
+0 @I6367@ INDI
+1 NAME Леонид Алексеевич /Арсенов/
+2 GIVN Леонид Алексеевич
+2 SURN Арсенов
+2 ROMN Leonid Alekseevich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Alekseevich
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6038@
+0 @I6368@ INDI
+1 NAME Ольга Андреевна /Арсенова/
+2 GIVN Ольга Андреевна
+2 SURN Арсенова
+2 ROMN Olga Andreevna /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Andreevna
+3 SURN Arsenova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6038@
+0 @I6369@ INDI
+1 NAME Елена Моисеевна /Неустроева/
+2 GIVN Елена Моисеевна
+2 SURN Неустроева
+2 ROMN Elena Moiseevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Moiseevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6041@
+0 @I6370@ INDI
+1 NAME Надежда Ивановна /Неустроева/
+2 GIVN Надежда Ивановна
+2 SURN Неустроева
+2 ROMN Nadezhda Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Ivanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6050@
+0 @I6371@ INDI
+1 NAME Наталья Владимировна /Неустроева/
+2 GIVN Наталья Владимировна
+2 SURN Неустроева
+2 ROMN Natalya Vladimirovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Vladimirovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6050@
+0 @I6372@ INDI
+1 NAME Иван Николаевич /Неустроев/
+2 GIVN Иван Николаевич
+2 SURN Неустроев
+2 ROMN Ivan Nikolaevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Nikolaevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6051@
+0 @I6373@ INDI
+1 NAME Сергей М /Неустроев/
+2 GIVN Сергей М
+2 SURN Неустроев
+2 ROMN Sergey M /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey M
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6053@
+1 SOUR @S6052@
+0 @I6374@ INDI
+1 NAME Татьяна Ивановна /Неустроева/
+2 GIVN Татьяна Ивановна
+2 SURN Неустроева
+2 ROMN Tatyana Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Ivanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6054@
+1 SOUR @S6021@
+0 @I6375@ INDI
+1 NAME Тамара Павловна /Неустроева/
+2 GIVN Тамара Павловна
+2 SURN Неустроева
+2 ROMN Tamara Pavlovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tamara Pavlovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6055@
+0 @I6376@ INDI
+1 NAME Лариса Геннадьевна /Неустроева/
+2 GIVN Лариса Геннадьевна
+2 SURN Неустроева
+2 ROMN Larisa Gennadevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Larisa Gennadevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6055@
+0 @I6377@ INDI
+1 NAME Г А /Неустроева/
+2 GIVN Г А
+2 SURN Неустроева
+2 ROMN G A /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN G A
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6055@
+0 @I6378@ INDI
+1 NAME Владимир Иванович /Неустроев/
+2 GIVN Владимир Иванович
+2 SURN Неустроев
+2 ROMN Vladimir Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6017@
+0 @I6379@ INDI
+1 NAME Анжелика /Неустроева/
+2 GIVN Анжелика
+2 SURN Неустроева
+2 ROMN Anzhelika /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anzhelika
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6056@
+0 @I6380@ INDI
+1 NAME Александр Владимирович /Немыкин/
+2 GIVN Александр Владимирович
+2 SURN Немыкин
+2 ROMN Aleksandr Vladimirovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Vladimirovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6057@
+0 @I6381@ INDI
+1 NAME Галина Александровна /Неустроева/
+2 GIVN Галина Александровна
+2 SURN Неустроева
+2 ROMN Galina Aleksandrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina Aleksandrovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6058@
+1 FAMC @F5835@
+0 @I6382@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F5835@
+0 @I6383@ INDI
+1 NAME Н Д /Неустроев/
+2 GIVN Н Д
+2 SURN Неустроев
+2 ROMN N D /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN N D
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6062@
+0 @I6384@ INDI
+1 NAME Н /Неустроева/
+2 GIVN Н
+2 SURN Неустроева
+2 ROMN N /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN N
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6063@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -37224,4 +37887,335 @@
 1 TITL «Новая жизнь», Сузун, 1979, № 146, кадр 2. Скан НГОНБ
 1 PUBL 6 декабря. В. Петляковский, «Заветы Ильича». Бригадир первой бригады назван по фамилии Немыкин. Инициалов нет.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1979/146/2/
+0 @F5829@ FAM
+1 HUSB @I6343@
+1 WIFE @I6344@
+1 CHIL @I6347@
+2 SOUR @S6001@
+1 CHIL @I6348@
+2 SOUR @S6001@
+1 CHIL @I6345@
+2 SOUR @S6001@
+2 SOUR @S6000@
+3 PAGE Василий прямо называет отца Александра Васильевича.
+1 MARR Y
+2 SOUR @S6001@
+1 _STATUS CONFIRMED
+1 SOUR @S6001@
+1 SOUR @S6002@
+1 SOUR @S6000@
+1 NOTE Дети супругов по очерку В. Майстера. Дата свадьбы требует проверки.
+0 @F5830@ FAM
+1 HUSB @I6345@
+1 WIFE @I6346@
+1 CHIL @I6349@
+2 SOUR @S6000@
+1 CHIL @I6350@
+2 SOUR @S6000@
+1 MARR Y
+2 SOUR @S6000@
+1 _STATUS CONFIRMED
+1 SOUR @S6000@
+1 NOTE Саша и Оля также названы Александр и Ольга. Отчества детей по имени отца.
+0 @F5831@ FAM
+1 HUSB @I6313@
+1 WIFE @I6113@
+1 CHIL @I6353@
+2 SOUR @S6023@
+1 MARR Y
+2 SOUR @S6023@
+1 _STATUS CONFIRMED
+1 SOUR @S6023@
+1 SOUR @S6022@
+1 NOTE Семья в хоре Верхнего Сузуна. Отчество Ольги по имени отца. Девичья фамилия матери не установлена.
+0 @F5832@ FAM
+1 HUSB @I6358@
+1 WIFE @I6200@
+1 MARR Y
+2 SOUR @S6026@
+1 _STATUS CONFIRMED
+1 SOUR @S6026@
+1 NOTE Муж назван в соболезновании. Сведения о его работе и родителях отсутствуют.
+0 @F5833@ FAM
+1 HUSB @I6359@
+1 CHIL @I6361@
+2 SOUR @S6027@
+1 _STATUS CONFIRMED
+1 SOUR @S6027@
+1 NOTE В письме читателей И. В. Ольховский назван тестем А. Г. Неустроева. Имя дочери неизвестно.
+0 @F5834@ FAM
+1 HUSB @I6360@
+1 WIFE @I6361@
+1 _STATUS CONFIRMED
+1 SOUR @S6027@
+1 NOTE А. Г. Неустроев назван зятем директора, а директор его тестем. По сообщению читателей.
+0 @F5835@ FAM
+1 WIFE @I6382@
+1 CHIL @I6381@
+2 SOUR @S6058@
+1 _STATUS CONFIRMED
+1 SOUR @S6058@
+1 NOTE В соболезновании названа дочь. Имени матери в нём нет.
+0 @S6000@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 34, кадр 3. Скан НГОНБ
+1 PUBL 24 марта, с. 3. В. Майстер, «На ферму — всей семьей». Василий Александрович Неустроев из Плоского, его отец
+2 CONT Александр Васильевич, жена Тамара Леонтьевна, сын Саша и дочь Оля. В тексте также Александр и Ольга.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/034/3/
+0 @S6001@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 40, кадр 2. Скан НГОНБ
+1 PUBL 7 апреля, с. 2. В. Майстер, «Ветераны Неустроевы». Александр Васильевич и Александра Дмитриевна, дети
+2 CONT Клавдия, Мария и Василий. Семидесятилетие 8 апреля. Указанные 18 лет в 1943 г. расходятся с юбилеем.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/040/2/
+0 @S6002@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 15, кадр 5. Скан НГОНБ
+1 PUBL 11 апреля, с. 5. А. Маштаков, «Их рядом с нами меньше с каждым годом». Александр Васильевич родился 7
+2 CONT апреля 1923 г. в Битках, рос в Плоском. Названа жена Александра Дмитриевна. День расходится с очерком 1993 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/015/5/
+0 @S6006@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 37, кадр 3. Скан НГОНБ
+1 PUBL Василий Александрович Неустроев, скотник в Плоском.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/037/3/
+0 @S6007@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 29, кадр 3. Скан НГОНБ
+1 PUBL Доярка Тамара Леонтьевна Неустроева в Плоском, рядом упомянуты Галина Степановна Лаврентьева и Тамара Федоровна Быкова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/029/3/
+0 @S6008@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 38, кадр 3. Скан НГОНБ
+1 PUBL Т. Л. Неустроева на фотографии с коллегами из Плосковского отделения.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/038/3/
+0 @S6009@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 7, кадр 3. Скан НГОНБ
+1 PUBL Второе отделение, Тамара Неустроева и Быкова. Отчества Тамары нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/007/3/
+0 @S6010@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 33, кадр 1. Скан НГОНБ
+1 PUBL Александр Филиппович Немыкин, главный агроном «Маюровского». Совпадение имени с бригадиром из Верхнего Сузуна требует проверки.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/033/
+0 @S6011@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 31, кадр 1. Скан НГОНБ
+1 PUBL А. Ф. Немыкин, агроном «Маюровского».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/031/
+0 @S6012@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 30, кадр 3. Скан НГОНБ
+1 PUBL А. Немыкин, главный агроном ЗАО «Маюровское».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/030/3/
+0 @S6013@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 24, кадр 3. Скан НГОНБ
+1 PUBL Агроном «Маюровского» Немыкин.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/024/3/
+0 @S6014@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 26, кадр 2. Скан НГОНБ
+1 PUBL Олег Александрович Немыкин.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/026/2/
+0 @S6015@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 29, кадр 3. Скан НГОНБ
+1 PUBL Олег Александрович Немыкин пас лошадей. О. А. Немыкин в подписи к фотографии В. Москвина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/029/3/
+0 @S6016@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 10, кадр 2. Скан НГОНБ
+1 PUBL Валентина Филасовна Немыкина. Ещё одно печатное свидетельство написания отчества.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/010/2/
+0 @S6017@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 49, кадр 3. Скан НГОНБ
+1 PUBL Владимир Иванович Неустроев, ремонт «Кировца».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/049/3/
+0 @S6018@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 18, кадр 3. Скан НГОНБ
+1 PUBL 11 февраля. Василий Александрович Неустроев, скотник в Плоском.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/018/3/
+0 @S6019@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 32, кадр 1. Скан НГОНБ
+1 PUBL Доярка Тамара Леонидовна Неустроева. Написание отличается от «Леонтьевна».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/032/
+0 @S6020@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 33, кадр 1. Скан НГОНБ
+1 PUBL Николай Иннокентьевич Неустроев, фрезеровщик. Рядом упомянута Кондратьева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/033/
+0 @S6021@ SOUR
+1 TITL «Новая жизнь», Сузун, 1988, № 34, кадр 2. Скан НГОНБ
+1 PUBL Т. И. Неустроева, бригадир парикмахеров.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/034/2/
+0 @S6022@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 30, кадр 4. Скан НГОНБ
+1 PUBL 8 марта. Ольга Немыкина поёт с родителями в хоре колхоза «Заветы Ильича» в Верхнем Сузуне.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/030/4/
+0 @S6023@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 83, кадр 2. Скан НГОНБ
+1 PUBL 12 июля, с. 2. А. Муратов, «Сердцу близкая земля». В хоре Верхнего Сузуна семья Немыкиных. Бригадир
+2 CONT Александр Филиппович, жена Валентина Филасовна, учительница, дочь Ольга, пионервожатая. Упомянут телефильм.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/083/2/
+0 @S6024@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 107, кадр 2. Скан НГОНБ
+1 PUBL 6 сентября. Ольга Немыкина и Наталья Иванова. Упомянуты Верхсузунская и вторая средняя школы. Распределение
+2 CONT по школам требует проверки.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/107/2/
+0 @S6025@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 25, кадр 2. Скан НГОНБ
+1 PUBL 26 февраля. А. Ф. Немыкин, бригадир второй бригады колхоза «Заветы Ильича».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/025/2/
+0 @S6026@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 113, кадр 4. Скан НГОНБ
+1 PUBL 20 сентября. Соболезнование Татьяне Михайловне Неустроевой из гостиницы в связи с гибелью мужа Валентина
+2 CONT Александровича. День смерти не указан.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/113/4/
+0 @S6027@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 21, кадр 3. Скан НГОНБ
+1 PUBL Письмо в редакцию. Директор райтопсбыта И. В. Ольховский назван тестем заведующего складом А. Г. Неустроева. Имя дочери не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/021/3/
+0 @S6028@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 45, кадр 3. Скан НГОНБ
+1 PUBL И. В. Ольховский, райтопсбыт.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/045/3/
+0 @S6029@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 38, кадр 2. Скан НГОНБ
+1 PUBL В связи с работой райтопсбыта напечатано И. А. Ольховский. Второй инициал отличается.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/038/2/
+0 @S6030@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 1, кадр 2. Скан НГОНБ
+1 PUBL А. В. Неустроев упомянут вместе с В. А. Колбиным.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/001/2/
+0 @S6031@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 1, кадр 3. Скан НГОНБ
+1 PUBL Николай Иннокентьевич Неустроев, фрезеровщик.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/001/3/
+0 @S6032@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 3, кадр 4. Скан НГОНБ
+1 PUBL Августа Дмитриевна Неустроева упомянута учителями Шарчинской школы, Валентина Григорьевна Неустроева —
+2 CONT коллективом Шарчинского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/003/4/
+0 @S6033@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 20, кадр 2. Скан НГОНБ
+1 PUBL Н. В. Немыкина возглавляла женсовет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/020/2/
+0 @S6034@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 21, кадр 2. Скан НГОНБ
+1 PUBL Л. Немыкина, свинарка колхоза имени Кирова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/021/2/
+0 @S6035@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 25, кадр 1. Скан НГОНБ
+1 PUBL Николай Федорович Неустроев, скотник из Артамонова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/025/
+0 @S6036@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 44, кадр 3. Скан НГОНБ
+1 PUBL Галина Ивановна, зубной врач. Следующий абзац о Битках не указывает её место работы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/044/3/
+0 @S6037@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 101, кадр 4. Скан НГОНБ
+1 PUBL Галина Ивановна Неустроева, зубной врач Шарчинской больницы. Указаны 15 лет работы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/101/4/
+0 @S6038@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 88, кадр 2. Скан НГОНБ
+1 PUBL «Ударник десятой пятилетки». Леонид Алексеевич Арсенов, тракторист Сузунского совхоза, и Ольга Андреевна
+2 CONT Арсенова, доярка Шарчинского совхоза. Родство не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/088/2/
+0 @S6039@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 102, кадр 1. Скан НГОНБ
+1 PUBL Николай Михайлович Неустроев, комбайнер, Плоское.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/102/
+0 @S6040@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 115, кадр 3. Скан НГОНБ
+1 PUBL Комбайнер Николай Михайлович Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/115/3/
+0 @S6041@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 121, кадр 3. Скан НГОНБ
+1 PUBL Елена Моисеевна Неустроева, старший повар Маюровской столовой.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/121/3/
+0 @S6042@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 125, кадр 2. Скан НГОНБ
+1 PUBL Виктор Васильевич Ревягин, главный агроном колхоза имени Ленина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/125/2/
+0 @S6043@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 95, кадр 3. Скан НГОНБ
+1 PUBL Ревягин, агроном колхоза имени Ленина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/095/3/
+0 @S6044@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 111, кадр 1. Скан НГОНБ
+1 PUBL Ревягин, агроном колхоза имени Ленина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/111/
+0 @S6045@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 122, кадр 1. Скан НГОНБ
+1 PUBL Ревягин, агроном колхоза имени Ленина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/122/
+0 @S6046@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 116, кадр 4. Скан НГОНБ
+1 PUBL Олег Немыкин, школьные соревнования, дистанция 1000 метров.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/116/4/
+0 @S6047@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 77, кадр 3. Скан НГОНБ
+1 PUBL А. Казаков, «Правильным курсом». В стенгазете Сузунского леспромхоза упомянут ветеран Валентин
+2 CONT Александрович Неустроев. Родственники не указаны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/077/3/
+0 @S6048@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 25, кадр 1. Скан НГОНБ
+1 PUBL Тамара Васильевна Неустроева. Сверить с другими доярками по табелям отделения.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/025/
+0 @S6049@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 18, кадр 2. Скан НГОНБ
+1 PUBL Десятиклассница Женя Немыкина, материал к 300-летию Битков.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/018/2/
+0 @S6050@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 45, кадр 3. Скан НГОНБ
+1 PUBL Надежда Ивановна Неустроева упомянута центральной конторой агрофирмы «Битки», Наталья Владимировна
+2 CONT Неустроева — Шарчинской больницей.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/045/3/
+0 @S6051@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 47, кадр 4. Скан НГОНБ
+1 PUBL Иван Николаевич Неустроев. Поздравление от четверых без указания родства.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/047/4/
+0 @S6052@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 22, кадр 2. Скан НГОНБ
+1 PUBL Бригадир С. М. Неустроев, МПМК-1, здание налоговой.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/022/2/
+0 @S6053@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 35, кадр 3. Скан НГОНБ
+1 PUBL Бригадир Сергей Неустроев, МПМК-1, строительство здания налоговой.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/035/3/
+0 @S6054@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 52, кадр 3. Скан НГОНБ
+1 PUBL Татьяна Ивановна Неустроева, парикмахер с 22-летним стажем.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/052/3/
+0 @S6055@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 44, кадр 1. Скан НГОНБ
+1 PUBL Тамара Павловна, Лариса Геннадьевна и Г. А. Неустроевы. Родство не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/044/
+0 @S6056@ SOUR
+1 TITL «Новая жизнь», Сузун, 2003, № 12, кадр 1. Скан НГОНБ
+1 PUBL Анжелика Неустроева, телятница второго отделения ЗАО «Шарчинское».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2003/012/
+0 @S6057@ SOUR
+1 TITL «Новая жизнь», Сузун, 2003, № 14, кадр 5. Скан НГОНБ
+1 PUBL Александр Владимирович Немыкин, следователь.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2003/014/5/
+0 @S6058@ SOUR
+1 TITL «Новая жизнь», Сузун, 2003, № 8, кадр 11. Скан НГОНБ
+1 PUBL Сузунская ЦРБ. У Галины Александровны Неустроевой умерла мать. Имя из соседнего сообщения к ней не относится.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2003/008/11/
+0 @S6060@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 141, кадр 1. Скан НГОНБ
+1 PUBL Н. М. Неустроев возглавляет звено по ремонту комбайнов Шарчинского совхоза. Портрет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/141/
+0 @S6061@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 144, кадр 1. Скан НГОНБ
+1 PUBL В звене по ремонту комбайнов назван Николай Михайлович Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/144/
+0 @S6062@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 129, кадр 1. Скан НГОНБ
+1 PUBL Н. Д. Неустроев, бригадир фермы четвёртого отделения.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/129/
+0 @S6063@ SOUR
+1 TITL «Новая жизнь», Сузун, 1980, № 148, кадр 2. Скан НГОНБ
+1 PUBL Н. Неустроева, пионервожатая.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1980/148/2/
+0 @S6003@ SOUR
+1 TITL Александр Васильевич Неустроев. ЦАМО. Указатель «Поиск»
+1 PUBL Картотека награждений, шкаф 61, ящик 20. Ефрейтор Александр Васильевич Неустроев, 1923, Битки. Служба с 1941 г.
+1 NOTE https://poisk.re/awards/cards/1506712165
+0 @S6004@ SOUR
+1 TITL Александр Васильевич Неустроев. ЦАМО. Указатель «Поиск»
+1 PUBL Ф. 33, оп. 686044, д. 626. Ефрейтор, 1923, Искитимский РВК, 13.04.1943, 1133 сп 339 сд. «За отвагу», подвиг 14.09, представление 16.09.1943.
+1 NOTE https://poisk.re/awards/18096853
+0 @S6005@ SOUR
+1 TITL Александр Васильевич Неустроев. ЦАМО. Указатель «Поиск»
+1 PUBL Юбилейная картотека, шкаф 41, ящик 24, № 86. Плоское, 1923. Орден Отечественной войны II степени, 06.04.1985. В очерке I степень.
+1 NOTE https://poisk.re/awards/anniversaries/1512867045
 0 TRLR
