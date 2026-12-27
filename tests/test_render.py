@@ -77,6 +77,28 @@ class RendererTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.build(bad)
 
+    def test_nemykin_repression_records_do_not_identify_lyudmilas_father(self):
+        raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        tree = renderer.build_data(renderer.parse(raw), public=True, bookmarks=bookmarks)
+        people = tree["people"]
+        for pid in ("p1400", "p1401", "p1402"):
+            self.assertEqual(people[pid]["status"], "confirmed")
+            self.assertEqual(people[pid]["death"]["date"], "18 NOV 1937")
+        self.assertEqual(people["p1402"]["birth"]["date"], "1902")
+        self.assertEqual(people["p32"]["death"]["date"], "")
+        group = {f"p{i}" for i in range(1400, 1410)}
+        families = [f for f in tree["families"].values()
+                    if group.intersection(f["partners"] + f["children"])]
+        self.assertCountEqual(
+            [(f["partners"], f["children"], f["status"]) for f in families],
+            [([], ["p1400", "p1401"], "hypothesis"),
+             (["p1401"], ["p1402"], "hypothesis"),
+             ([], ["p1403", "p1404", "p1405"], "hypothesis"),
+             (["p1406", "p1407"], ["p1408"], "hypothesis")])
+        self.assertEqual(people["p1408"]["name"], "Параскева")
+        self.assertEqual(people["p1408"]["birth"]["place"], "")
+
     def test_military_cards_preserve_disagreements_and_masking(self):
         raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))

@@ -29832,6 +29832,166 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5459@
 2 SOUR @S5460@
+0 @I6090@ INDI
+1 NAME Иван Романович /Немыкин/
+2 GIVN Иван Романович
+2 SURN Немыкин
+2 ROMN Ivan Romanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Romanovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5461@
+1 BIRT
+2 DATE 1869
+2 PLAC д. Домановка, Курская губерния
+2 SOUR @S5461@
+1 DEAT
+2 DATE 18 NOV 1937
+2 PLAC Омск, Омская область
+2 SOUR @S5461@
+1 FAMC @F5804@
+0 @I6091@ INDI
+1 NAME Павел Романович /Немыкин/
+2 GIVN Павел Романович
+2 SURN Немыкин
+2 ROMN Pavel Romanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Romanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5462@
+1 BIRT
+2 DATE 1874
+2 PLAC д. Домановка, Курская губерния
+2 SOUR @S5462@
+1 DEAT
+2 DATE 18 NOV 1937
+2 PLAC Омск, Омская область
+2 SOUR @S5462@
+1 FAMC @F5804@
+1 FAMS @F5805@
+0 @I6092@ INDI
+1 NAME Федор Павлович /Немыкин/
+2 GIVN Федор Павлович
+2 SURN Немыкин
+2 ROMN Fedor Pavlovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Pavlovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5463@
+1 BIRT
+2 DATE 1902
+2 PLAC Новопокровка
+2 SOUR @S5463@
+1 DEAT
+2 DATE 18 NOV 1937
+2 PLAC Омск, Омская область
+2 SOUR @S5463@
+1 FAMC @F5805@
+0 @I6093@ INDI
+1 NAME Еремий Иванович /Немыкин/
+2 GIVN Еремий Иванович
+2 SURN Немыкин
+2 ROMN Eremiy Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Eremiy Ivanovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5466@
+1 FAMC @F5806@
+0 @I6094@ INDI
+1 NAME Казимир Иванович /Немыкин/
+2 GIVN Казимир Иванович
+2 SURN Немыкин
+2 ROMN Kazimir Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Kazimir Ivanovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5466@
+1 FAMC @F5806@
+0 @I6095@ INDI
+1 NAME Семен Иванович /Немыкин/
+2 GIVN Семен Иванович
+2 SURN Немыкин
+2 ROMN Semen Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Ivanovich
+3 SURN Nemykin
+1 _STATUS HYPOTHESIS
+1 _PUBLIC Y
+1 SOUR @S5466@
+1 BIRT
+2 DATE 1901
+2 PLAC Призначное
+2 SOUR @S5467@
+2 _STATUS HYPOTHESIS
+2 SOUR @S5466@
+1 FAMC @F5806@
+0 @I6096@ INDI
+1 NAME Иосиф Матвеевич /Немыкин/
+2 GIVN Иосиф Матвеевич
+2 SURN Немыкин
+2 ROMN Iosif Matveevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Iosif Matveevich
+3 SURN Nemykin
+1 _STATUS HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5468@
+1 FAMS @F5807@
+0 @I6097@ INDI
+1 NAME Пелагея Васильевна
+2 GIVN Пелагея Васильевна
+2 ROMN Pelageya Vasilyevna
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Vasilyevna
+1 _STATUS HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5468@
+1 FAMS @F5807@
+0 @I6098@ INDI
+1 NAME Параскева
+2 GIVN Параскева
+2 ROMN Paraskeva
+3 TYPE Cyrillic transliteration
+3 GIVN Paraskeva
+1 _STATUS HYPOTHESIS
+1 _PUBLIC Y
+1 SOUR @S5468@
+1 BIRT
+2 DATE 1898
+2 _STATUS HYPOTHESIS
+2 SOUR @S5468@
+1 FAMC @F5807@
+0 @I6099@ INDI
+1 NAME Иван Филимонович /Немыкин/
+2 GIVN Иван Филимонович
+2 SURN Немыкин
+2 ROMN Ivan Filimonovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Filimonovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5469@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -30670,4 +30830,91 @@
 1 NOTE https://gwar.mil.ru/heroes/document/30498466/?page_id=30996931
 1 NOTE https://gwar.mil.ru/heroes/document/30498466/?page_id=30996932
 1 NOTE Совпадают чин и полк с Мефодием Степановичем. Нет отчества и уезда, нет даты пленения. Нужна сверка с полковым списком.
+0 @F5804@ FAM
+1 CHIL @I6090@
+2 SOUR @S5464@
+1 CHIL @I6091@
+2 SOUR @S5464@
+1 _STATUS HYPOTHESIS
+1 SOUR @S5464@
+2 PAGE Павел назван возможным братом Ивана. Совпадают отчество, Домановка и Новопокровка. Сверить родителей по метрикам.
+1 SOUR @S5461@
+1 SOUR @S5462@
+0 @F5805@ FAM
+1 HUSB @I6091@
+1 CHIL @I6092@
+2 SOUR @S5465@
+3 PAGE Павел указан как возможный отец. Совместное дело не устанавливает родства. Проверить рождение в 1902 г.
+1 _STATUS HYPOTHESIS
+1 SOUR @S5465@
+1 SOUR @S5462@
+1 SOUR @S5463@
+0 @F5806@ FAM
+1 CHIL @I6093@
+2 SOUR @S5466@
+1 CHIL @I6094@
+2 SOUR @S5466@
+1 CHIL @I6095@
+2 SOUR @S5466@
+1 _STATUS HYPOTHESIS
+1 SOUR @S5466@
+2 PAGE Три брата по семейному сообщению. Имена родителей в карточках не даны.
+0 @F5807@ FAM
+1 HUSB @I6096@
+1 WIFE @I6097@
+1 MARR Y
+2 SOUR @S5468@
+3 PAGE Пелагея названа женой Иосифа в сообщении о рождении дочери. Дата и место венчания неизвестны.
+1 CHIL @I6098@
+2 SOUR @S5468@
+3 PAGE Сообщение о рождении Параскевы в 1898 г., л. 147. Нужна проверка записи.
+1 _STATUS HYPOTHESIS
+1 SOUR @S5468@
+0 @S5461@ SOUR
+1 TITL Иван Романович Немыкин. Омская Книга памяти, том 6
+1 PUBL «Забвению не подлежит», перепечатка в «Бессмертном бараке», № 816360. Архивное дело П-501 не просмотрено.
+1 NOTE https://bessmertnybarak.com/books/person/816360/
+1 NOTE Для Домановки в публикации указан Карачевский уезд, в выдаче «Мемориала» Корочанский. Уезд требует сверки.
+1 NOTE https://www.memsearch.org/ru/search?query=Немыкин+Домановка
+0 @S5462@ SOUR
+1 TITL Павел Романович Немыкин. Омская Книга памяти, том 6
+1 PUBL «Забвению не подлежит», перепечатка в «Бессмертном бараке», № 816361. Архивное дело П-501 не просмотрено.
+1 NOTE https://bessmertnybarak.com/books/person/816361/
+1 NOTE Для Домановки в публикации указан Карачевский уезд, в выдаче «Мемориала» Корочанский. Уезд требует сверки.
+1 NOTE https://www.memsearch.org/ru/search?query=Немыкин+Домановка
+0 @S5463@ SOUR
+1 TITL Федор Павлович Немыкин. Омская Книга памяти, том 6
+1 PUBL «Забвению не подлежит», перепечатка в «Бессмертном бараке», № 816362. Архивное дело П-501 не просмотрено.
+1 NOTE https://bessmertnybarak.com/books/person/816362/
+1 NOTE Кузнец из Новопокровки. Умер до рождения Людмилы Фёдоровны. Административное деление 1937 г. на 1902 г. не перенесено.
+0 @S5464@ SOUR
+1 TITL «Открытый список». Иван Романович Немыкин, 1869
+1 PUBL В разделе «Предположительные родственники» указан Павел Романович, 1874. Основание догадки не опубликовано.
+1 NOTE https://ru.openlist.wiki/Немыкин_Иван_Романович_(1869)
+0 @S5465@ SOUR
+1 TITL «Открытый список». Федор Павлович Немыкин, 1902
+1 PUBL В разделе «Предположительные родственники» отцом назван Павел Романович, 1874. Ссылка на метрику не приведена.
+1 NOTE https://ru.openlist.wiki/Немыкин_Федор_Павлович_(1902)
+0 @S5466@ SOUR
+1 TITL Призначное. Еремий, Казимир и Семен Ивановичи Немыкины
+1 PUBL «Открытый список». Семейный архив, две пользовательские карточки с предупреждением об отсутствии документальной проверки.
+1 NOTE https://ru.openlist.wiki/Немыкин_Еремий_Иванович
+1 NOTE https://ru.openlist.wiki/Немыкин_Казимир_Иванович
+1 NOTE Обе карточки называют троих братьями. Это один семейный рассказ. Проверить родителей по метрикам Призначного.
+0 @S5467@ SOUR
+1 TITL Семен Иванович Немыкин. Указатель Memsearch по Призначному
+1 PUBL Строка «Открытого списка» в поисковой выдаче. Место рождения Призначное. Год 1901 взят из ссылок у братьев.
+1 NOTE https://www.memsearch.org/ru/search?query=Немыкин+Прохоровский
+0 @S5468@ SOUR
+1 TITL Призначное. Параскева и её родители, 1898 год
+1 PUBL ВГД, сообщение № 5714117. Выписка читателя, ГАБО, ф. 137, оп. 1, д. 229, л. 147. Запись по оригиналу не сверена.
+1 NOTE https://forum.vgd.ru/post/2160/74680/p5714117.htm
+1 NOTE Опись, с. 46, кадр 51. Покровская церковь с. Призначное. Подтверждены приход и год книги, имён в описи нет.
+1 NOTE https://belarchive.ru/assets/files/bibl/Opisi/F.%20137.%20Tserkvi%20Korochanskogo%20uyezda%20Kurskoy%20gubernii.pdf#page=51
+1 NOTE Проверить обе стороны листа, дату, написания и место жительства. Фамилии жены и дочери в сообщении не приведены.
+0 @S5469@ SOUR
+1 TITL Иван Филимонович Немыкин из Призначного. «Открытый список»
+1 PUBL Указатель со ссылкой на УВД Белгородской области. Спецпоселение, 1930 г. Реабилитация 27 мая 1996 г.
+1 NOTE https://ru.openlist.wiki/Немыкин_Иван_Филимонович
+1 NOTE Призначное указано как место жительства. Не установлены год рождения, пункт назначения и состав семьи.
 0 TRLR
