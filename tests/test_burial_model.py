@@ -31,9 +31,20 @@ class BurialModelTests(unittest.TestCase):
         historical_deaths = {
             "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
         }
-        self.assertEqual(actual, expected | historical_deaths.keys() | {
+        omsk = {
+            "p1400": "Иван Романович Немыкин",
+            "p1401": "Павел Романович Немыкин",
+            "p1402": "Федор Павлович Немыкин",
+        }
+        self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
             "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938",
         })
+        # The Omsk index names the burial city, with no date or cemetery.
+        for ref, name in omsk.items():
+            with self.subTest(ref=ref):
+                self.assertEqual(people[ref]["name"], name)
+                self.assertEqual(people[ref]["death"], {"date": "18 NOV 1937", "place": "Омск, Омская область"})
+                self.assertEqual(people[ref]["burial"], {"date": "", "place": "Омск"})
         # Both casualty lists give the first burial, not the place of death.
         self.assertEqual(people["p1894"]["name"], "Василий Тимофеевич Пирожков")
         self.assertEqual(people["p1894"]["death"], {"date": "15 NOV 1943", "place": ""})
