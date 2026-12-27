@@ -30016,6 +30016,7 @@
 2 DATE MAY 1996
 2 PLAC деревня Давыдово, Старорусский район, Новгородская область, Россия
 1 NOTE Даты призыва и выбытия в биографии расходятся с полковым указателем. См. описания обоих источников.
+1 SOUR @S6510@
 0 @I6082@ INDI
 1 NAME Мария Федоровна /Неустроева/
 2 GIVN Мария Федоровна
@@ -32009,24 +32010,6 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5645@
 1 SOUR @S5689@
-0 @I6194@ INDI
-1 NAME Надежда Ивановна /Неустроева/
-2 GIVN Надежда Ивановна
-2 SURN Неустроева
-2 ROMN Nadezhda Ivanovna /Neustroeva/
-3 TYPE Cyrillic transliteration
-3 GIVN Nadezhda Ivanovna
-3 SURN Neustroeva
-1 _STATUS CONFIRMED
-1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
-1 SOUR @S5646@
-1 ASSO @I6433@
-2 RELA Possible identity match
-2 _HYPOTHESIS IDENTITY
-2 SOUR @S5646@
-2 SOUR @S6156@
-2 SOUR @S6157@
 0 @I6195@ INDI
 1 NAME Ефим Тихонович /Неустроев/
 2 GIVN Ефим Тихонович
@@ -36041,12 +36024,8 @@
 1 SOUR @S6157@
 1 SOUR @S6158@
 1 SOUR @S6159@
-1 ASSO @I6194@
-2 RELA Possible identity match
-2 _HYPOTHESIS IDENTITY
-2 SOUR @S5646@
-2 SOUR @S6156@
-2 SOUR @S6157@
+1 SOUR @S5646@
+1 SOUR @S6509@
 1 ASSO @I6454@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
@@ -45859,4 +45838,14 @@
 1 PUBL УВД Белгородской области. Электронный указатель, копия 2021 г.
 1 NOTE https://web.archive.org/web/20211202072912id_/https://base.memo.ru/person/show/1203807
 1 NOTE https://base.memo.ru/person/show/1203807
+0 @S6509@ SOUR
+1 TITL Елена Земляницкая. Горячие строки. «Новая жизнь», Сузун, 13 января 2023 г.
+1 PUBL Воспоминания печатницы Августы Васильевны Андриановой о работе типографии районной газеты.
+1 NOTE https://suzungazeta.ru/gorjachie-stroki/
+1 NOTE По словам коллеги, руководитель типографии Надежда Ивановна Неустроева раньше была корректором.
+0 @S6510@ SOUR
+1 TITL «Здесь живут дела былые…». «Новая жизнь», Сузун, 26 ноября 2021 г.
+1 PUBL Отчёт о круглом столе в Центре исторической информации. Конкурс «Край родной, навек любимый».
+1 NOTE https://suzungazeta.ru/zdes-zhivut-dela-bylye/
+1 NOTE Иннокентий Дмитриевич Неустроев назван среди участников войны, сведения о которых поступили в районный мемориал.
 0 TRLR
