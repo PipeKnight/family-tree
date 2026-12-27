@@ -30418,6 +30418,9 @@
 1 SOUR @S6016@
 1 FAMS @F5831@
 1 SOUR @S6162@
+1 SOUR @S6329@
+1 DEAT Y
+2 SOUR @S6329@
 0 @I6114@ INDI
 1 NAME Евгений Иванович /Немыкин/
 2 GIVN Евгений Иванович
@@ -31189,6 +31192,7 @@
 1 SOUR @S5580@
 1 SOUR @S5630@
 1 SOUR @S5748@
+1 SOUR @S6335@
 0 @I6158@ INDI
 1 NAME Галина Ивановна /Неустроева/
 2 GIVN Галина Ивановна
@@ -34005,6 +34009,11 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5955@
 2 SOUR @S5982@
+1 ASSO @I6535@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5955@
+2 SOUR @S6330@
 0 @I6328@ INDI
 1 NAME В Ф /Немыкина/
 2 GIVN В Ф
@@ -34207,6 +34216,11 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5981@
 2 SOUR @S5982@
+1 ASSO @I6535@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5981@
+2 SOUR @S6330@
 0 @I6338@ INDI
 1 NAME Иван Николаевич /Неустроев/
 2 GIVN Иван Николаевич
@@ -34258,6 +34272,11 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5982@
 2 SOUR @S6254@
+1 ASSO @I6535@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5982@
+2 SOUR @S6330@
 0 @I6341@ INDI
 1 NAME Г /Неустроев/
 2 GIVN Г
@@ -34526,6 +34545,16 @@
 2 SOUR @S6135@
 2 SOUR @S6023@
 2 SOUR @S6024@
+1 NAME Ольга Александровна /Утешева/
+2 TYPE aka
+2 GIVN Ольга Александровна
+2 SURN Утешева
+2 ROMN Olga Aleksandrovna /Utesheva/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Aleksandrovna
+3 SURN Utesheva
+2 SOUR @S6329@
+1 SOUR @S6329@
 0 @I6354@ INDI
 1 NAME Александр Филиппович /Немыкин/
 2 GIVN Александр Филиппович
@@ -35731,6 +35760,8 @@
 2 SOUR @S6156@
 1 FAMC @F5840@
 1 SOUR @S6266@
+1 SOUR @S6333@
+1 SOUR @S6334@
 0 @I6434@ INDI
 1 NAME Иван Иванович /Казанцев/
 2 GIVN Иван Иванович
@@ -36748,6 +36779,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6258@
+1 SOUR @S6332@
 0 @I6503@ INDI
 1 NAME Н В /Немыкина/
 2 GIVN Н В
@@ -37310,6 +37342,34 @@
 2 TYPE Пропал без вести
 2 DATE 1941
 2 SOUR @S6328@
+0 @I6535@ INDI
+1 NAME Владимир Николаевич /Немыкин/
+2 GIVN Владимир Николаевич
+2 SURN Немыкин
+2 ROMN Vladimir Nikolaevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Nikolaevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6330@
+1 SOUR @S6331@
+1 ASSO @I6327@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5955@
+2 SOUR @S6330@
+1 ASSO @I6337@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5981@
+2 SOUR @S6330@
+1 ASSO @I6340@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5982@
+2 SOUR @S6330@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -40635,12 +40695,14 @@
 1 WIFE @I6113@
 1 CHIL @I6353@
 2 SOUR @S6023@
+2 SOUR @S6329@
+3 PAGE Мать и дочь. Отец в извещении не назван.
 1 MARR Y
 2 SOUR @S6023@
 1 _STATUS CONFIRMED
 1 SOUR @S6023@
 1 SOUR @S6022@
-1 NOTE Семья в хоре Верхнего Сузуна. Отчество Ольги по имени отца. Девичья фамилия матери не установлена.
+1 NOTE Семья в хоре Верхнего Сузуна. Отчество Ольги подтверждено в 2001 г. Девичья фамилия матери не установлена.
 0 @F5832@ FAM
 1 HUSB @I6358@
 1 WIFE @I6200@
@@ -42230,4 +42292,39 @@
 1 TITL «Сузунский Мемориал». Василий Никифорович Литаврин, карточка № 3784
 1 PUBL Родился в 1903 г. в Ершове. Сузунский РВК, 04.10.1939. Пропал без вести в 1941 г.
 1 NOTE https://suzun-spr.ru/residents/litavrin_vas_nic-3784/
+0 @S6329@ SOUR
+1 TITL «Новая жизнь», Сузун, 2001, № 21, с. 12. Скан НГОНБ
+1 PUBL 26 мая, два извещения в левой колонке. Умерла директор Маюровской школы Валентина Филасовна Немыкина.
+2 CONT Верх-Сузунская школа называет Ольгу Александровну Утешеву её дочерью. Даты смерти и причины смены фамилии нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2001/021/12/
+0 @S6330@ SOUR
+1 TITL «Новая жизнь», Сузун, 2001, № 17, с. 4. Скан НГОНБ
+1 PUBL 28 апреля. Владимир Николаевич Немыкин заведует зернотоком в Мышланке. Механизировал загрузку зерна
+2 CONT и выгрузку корма. Связь со сведениями 1978 и 1979 гг. требует проверки по документам хозяйства.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2001/017/4/
+0 @S6331@ SOUR
+1 TITL «Ведомости Новосибирского областного Совета депутатов», 2001, № 19 (530), с. 2. Скан НГОНБ
+1 PUBL 11 мая. «Человек на своем месте». Владимир Немыкин, далее Владимир Николаевич. Сокращение рассказа
+2 CONT о мышланском зернотоке из «Новой жизни» от 28 апреля, № 17, с. 4.
+1 NOTE https://poisk.ngonb.ru/flip/periodika/Vedomosti_zak_sobr_nso/2001/019/2/
+0 @S6332@ SOUR
+1 TITL «Новая жизнь», Сузун, 2001, № 17, с. 3. Скан НГОНБ
+1 PUBL 28 апреля. В воспоминаниях о пожарной части Михаил Александрович Неустроев назван водителем.
+2 CONT В очерке от 5 мая 1987 г. указано, что М. А. Неустроев уже проработал в части 24 года.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2001/017/3/
+0 @S6333@ SOUR
+1 TITL «Новая жизнь», Сузун, 2001, № 15, с. 9. Скан НГОНБ
+1 PUBL 14 апреля. Воспоминания А. Ф. Норкина. Н. И. Неустроева во главе коллектива типографии.
+2 CONT Указаны инициалы. Сопоставление по месту работы и должности в публикациях 1973, 1981 и 1985 гг.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2001/015/9/
+0 @S6334@ SOUR
+1 TITL «Новая жизнь», Сузун, 2001, № 16, с. 1. Скан НГОНБ
+1 PUBL 21 апреля. Фотография В. Москвина к юбилею редакции, во втором ряду подписана Н. И. Неустроева.
+2 CONT Совпадают инициалы и редакционный круг из предыдущего выпуска. Имя в подписи не раскрыто.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2001/016/
+0 @S6335@ SOUR
+1 TITL «Новая жизнь», Сузун, 2001, № 24, с. 7. Скан НГОНБ
+1 PUBL 16 июня. Н. Руцкая из Битковской библиотеки о Галине Тимофеевне Неустроевой. В начале войны ей было
+2 CONT 16 лет. Работала в колхозе, в том числе учётчицей. В наградном документе указан 1925 год рождения.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2001/024/7/
 0 TRLR

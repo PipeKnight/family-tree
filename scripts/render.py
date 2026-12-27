@@ -284,6 +284,14 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 
 
+# One newspaper notice confirms a death without a date and a second surname
+# for the daughter. It does not say why the surname changed.
+REVIEWED_ALIASES = {
+    "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
+}
+REVIEWED_DEATH_NOTICES = {"@I6113@": "@S6329@"}
+
+
 def public_name_parts(name, key, *, romanized=False, name_type='', surname_evidence=False, source_refs=()):
     """Check that optional components do not carry extra identifying data."""
     match = PLAIN_NAME.fullmatch(name.value)
@@ -304,7 +312,7 @@ def public_name_parts(name, key, *, romanized=False, name_type='', surname_evide
     for part in name.children:
         if part.tag == "ROMN" and not romanized and part.tag not in seen:
             public_name_parts(part, key, romanized=True)
-        elif (name_type == "married" and part.tag == "SOUR" and part.tag not in seen
+        elif (name_type in {"married", "aka"} and part.tag == "SOUR" and part.tag not in seen
               and not part.children and part.value in source_refs and XREF.fullmatch(part.value)):
             pass
         elif part.tag not in expected or part.tag in seen or part.children or part.value != expected[part.tag]:
@@ -314,8 +322,8 @@ def public_name_parts(name, key, *, romanized=False, name_type='', surname_evide
         raise ValueError(f"{key}: ROMN requires a TYPE and mirrored name components")
     if name_type and "TYPE" not in seen:
         raise ValueError(f"{key}: additional name must be explicitly typed")
-    if name_type == "married" and "SOUR" not in seen:
-        raise ValueError(f"{key}: a published married name requires a source")
+    if name_type in {"married", "aka"} and "SOUR" not in seen:
+        raise ValueError(f"{key}: a documented alternate surname requires a source")
 
 
 ASSOCIATION_KINDS = {"IDENTITY": "Possible identity match", "KINSHIP": "Possible kinship"}
@@ -433,6 +441,8 @@ def public_mode(node, key, source_refs=()):
         allowed |= {"SEX", "SOUR", "_IDENTITY", "_NAME_EVIDENCE"}
     if mode == "NAMEONLY":
         allowed.add("ASSO")
+        if node.xref in REVIEWED_DEATH_NOTICES:
+            allowed.add("DEAT")
     approved_burial = APPROVED_BURIAL_PLACES.get(node.xref)
     if mode in {"NAMEONLY", "GRANDPARENT"} and approved_burial:
         allowed.add("BURI")
@@ -463,6 +473,11 @@ def public_mode(node, key, source_refs=()):
                 raise ValueError(f"{key}: unsupported name field in MASKED person")
             if mode in {"NAMEONLY", "GRANDPARENT"}:
                 name_type = item.get("TYPE")
+                if mode == "NAMEONLY" and item is not names[0] and name_type == "aka":
+                    if (item.value, item.get("SOUR")) != REVIEWED_ALIASES.get(node.xref):
+                        raise ValueError(f"{key}: unreviewed alternate surname")
+                    public_name_parts(item, key, name_type="aka", source_refs=source_refs)
+                    continue
                 if item is not names[0] and name_type not in {"maiden", "married"}:
                     raise ValueError(f"{key}: unsupported alternate name in {mode} person")
                 public_name_parts(item, key, name_type=name_type if name_type in {"maiden", "married"} else "",
@@ -485,6 +500,12 @@ def public_mode(node, key, source_refs=()):
                     reading=APPROVED_HEADSTONE_READINGS.get((node.xref, item.tag)),
                     detail=APPROVED_DATE_DETAILS.get((node.xref, item.tag)),
                 )
+        elif mode == "NAMEONLY" and item.tag == "DEAT":
+            citation = item.first("SOUR")
+            if (item.value != "Y" or len(node.all("DEAT")) != 1 or len(item.children) != 1
+                    or citation.children or citation.value not in source_refs
+                    or citation.value != REVIEWED_DEATH_NOTICES.get(node.xref)):
+                raise ValueError(f"{key}: invalid death notice")
         elif mode == "NAMEONLY" and item.tag == "FAMC" and item.children:
             # One fixed marker only. No private text or other nested fields.
             pedi = item.children[0]

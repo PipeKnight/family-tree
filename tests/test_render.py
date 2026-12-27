@@ -684,6 +684,30 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
 
+    def test_suzun_notice_only_allows_the_reviewed_facts(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        notice = "0 @S6329@ SOUR\n1 TITL Извещение\n0 @OTHER@ SOUR\n1 TITL Документ\n0 TRLR"
+        fixture = self.example.replace("0 TRLR", notice)
+        mother = fixture.replace(old, "0 @I6113@ INDI\n1 NAME Валентина /Немыкина/\n"
+                                 "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6329@")
+        self.assertTrue(self.build(mother)["people"]["p6"]["deathRecorded"])
+        daughter = fixture.replace(old, "0 @I6353@ INDI\n1 NAME Ольга Александровна /Немыкина/\n"
+                                   "1 _PUBLIC_MODE NAMEONLY\n1 NAME Ольга Александровна /Утешева/\n"
+                                   "2 TYPE aka\n2 SOUR @S6329@")
+        card = self.build(daughter)["people"]["p6"]
+        self.assertIn("Ольга Александровна Утешева", card["aliases"])
+        self.assertFalse(card["maidenNames"])
+        for src in (mother, daughter):
+            for bad in (src.replace("2 SOUR @S6329@", "2 SOUR @OTHER@"),
+                        src.replace("2 SOUR @S6329@", ""),
+                        src.replace("2 SOUR @S6329@", "2 SOUR @S6329@\n3 NOTE Текст"),
+                        src.replace("2 SOUR @S6329@", "2 SOUR @S6329@\n2 DATE 26 MAY 2001"),
+                        re.sub(r"@I(?:6113|6353)@", "@DEMO6@", src)):
+                with self.assertRaises(ValueError):
+                    self.build(bad)
+        with self.assertRaises(ValueError):
+            self.build(daughter.replace("/Утешева/", "/Другая/"))
+
     def test_suzun_public_dates_are_record_specific(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         new = ("0 @I5932@ INDI\n1 NAME Зоя /Примерова/\n1 _PUBLIC_MODE GRANDPARENT"

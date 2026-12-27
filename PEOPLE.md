@@ -1039,6 +1039,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Олег Немыкин | Oleg Nemykin |  |
 | Олимпиада Максимовна Масленникова | Olimpiada Maksimovna | Масленникова Олимпиада Максимовна |
 | Ольга Александровна Немыкина | Olga Aleksandrovna Nemykina | Немыкина Ольга Александровна |
+| Ольга Александровна Утешева | Olga Aleksandrovna Utesheva | Утешева Ольга Александровна |
 | Ольга Андреевна Арсенова | Olga Andreevna Arsenova | Арсенова Ольга Андреевна |
 | Ольга Васильевна Неустроева | Olga Vasilevna Neustroeva | Неустроева Ольга Васильевна |
 | Ольга Ефимовна Ломанова | Olga Efimovna | Ломанова Ольга Ефимовна |
