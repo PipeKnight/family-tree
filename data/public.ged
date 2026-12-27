@@ -26584,6 +26584,8 @@
 1 FAMC @F5752@
 1 BIRT
 2 DATE 14 DEC 1922
+2 SOUR @S6138@
+3 PAGE 14 декабря 1982 г. сказано, что сегодня ему 60 лет.
 2 SOUR @S5332@
 3 PAGE В указателе «Артомоново», район «Сузумский»
 2 SOUR @S5334@
@@ -26631,6 +26633,19 @@
 1 NOTE В Сузуне в декабре 1945 г. назван тёзка от финансово-банковских работников. Для сверки нужны год рождения или личное дело.
 1 SOUR @S5344@
 2 PAGE С. 1, комиссия № 18. Возможное совпадение
+1 SOUR @S6138@
+2 PAGE Статья ко дню шестидесятилетия, школа в Битках и служба под Сталинградом.
+1 ASSO @I6196@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6138@
+2 SOUR @S5652@
+1 ASSO @I6267@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6138@
+2 SOUR @S5815@
+2 SOUR @S5856@
 0 @I5939@ INDI
 1 NAME Ефрем Тихонович /Неустроев/
 2 GIVN Ефрем Тихонович
@@ -31809,6 +31824,11 @@
 2 SOUR @S5815@
 2 SOUR @S5816@
 2 SOUR @S5652@
+1 ASSO @I5938@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6138@
+2 SOUR @S5652@
 0 @I6197@ INDI
 1 NAME Наташа /Неустроева/
 2 GIVN Наташа
@@ -32909,6 +32929,12 @@
 2 SOUR @S5815@
 2 SOUR @S5816@
 2 SOUR @S5652@
+1 ASSO @I5938@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6138@
+2 SOUR @S5815@
+2 SOUR @S5856@
 0 @I6268@ INDI
 1 NAME Николай /Неустроев/
 2 GIVN Николай
@@ -33625,6 +33651,8 @@
 1 SOUR @S6107@
 1 SOUR @S6108@
 1 SOUR @S6109@
+1 SOUR @S6129@
+1 SOUR @S6130@
 0 @I6314@ INDI
 1 NAME Михаил /Неустроев/
 2 GIVN Михаил
@@ -33882,6 +33910,11 @@
 2 SOUR @S5958@
 2 SOUR @S6022@
 2 SOUR @S6023@
+1 ASSO @I6417@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6135@
+2 SOUR @S5958@
 0 @I6330@ INDI
 1 NAME Сергей /Неустроев/
 2 GIVN Сергей
@@ -33928,6 +33961,8 @@
 2 SOUR @S5994@
 2 SOUR @S6001@
 2 SOUR @S6002@
+1 SOUR @S6127@
+1 SOUR @S6132@
 0 @I6332@ INDI
 1 NAME Геннадий И /Неустроев/
 2 GIVN Геннадий И
@@ -34305,6 +34340,12 @@
 2 SOUR @S5937@
 2 SOUR @S6023@
 1 FAMC @F5831@
+1 ASSO @I6417@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6135@
+2 SOUR @S6023@
+2 SOUR @S6024@
 0 @I6354@ INDI
 1 NAME Александр Филиппович /Немыкин/
 2 GIVN Александр Филиппович
@@ -34325,6 +34366,11 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6010@
 2 SOUR @S6023@
+1 ASSO @I6420@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6137@
+2 SOUR @S6010@
 0 @I6355@ INDI
 1 NAME Олег Александрович /Немыкин/
 2 GIVN Олег Александрович
@@ -34559,6 +34605,12 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6053@
 1 SOUR @S6052@
+1 ASSO @I6416@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6134@
+2 SOUR @S6052@
+2 SOUR @S6053@
 0 @I6374@ INDI
 1 NAME Татьяна Ивановна /Неустроева/
 2 GIVN Татьяна Ивановна
@@ -35076,6 +35128,148 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6117@
+0 @I6412@ INDI
+1 NAME Лукерья Евгеньевна /Немыкина/
+2 GIVN Лукерья Евгеньевна
+2 SURN Немыкина
+2 ROMN Lukerya Evgenyevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Lukerya Evgenyevna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6126@
+0 @I6413@ INDI
+1 NAME Алексей Васильевич /Неустроев/
+2 GIVN Алексей Васильевич
+2 SURN Неустроев
+2 ROMN Aleksey Vasilevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Vasilevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6128@
+0 @I6414@ INDI
+1 NAME А А /Немыкина/
+2 GIVN А А
+2 SURN Немыкина
+2 ROMN A A /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN A A
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6131@
+0 @I6415@ INDI
+1 NAME Надежда /Немыкина/
+2 GIVN Надежда
+2 SURN Немыкина
+2 ROMN Nadezhda /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6133@
+0 @I6416@ INDI
+1 NAME Сергей Михайлович /Неустроев/
+2 GIVN Сергей Михайлович
+2 SURN Неустроев
+2 ROMN Sergey Mikhaylovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Mikhaylovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6134@
+1 ASSO @I6373@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6134@
+2 SOUR @S6052@
+2 SOUR @S6053@
+0 @I6417@ INDI
+1 NAME Ольга /Немыкина/
+2 GIVN Ольга
+2 SURN Немыкина
+2 ROMN Olga /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6135@
+1 ASSO @I6329@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6135@
+2 SOUR @S5958@
+1 ASSO @I6353@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6135@
+2 SOUR @S6023@
+2 SOUR @S6024@
+0 @I6418@ INDI
+1 NAME Евгений Александрович /Арсенов/
+2 GIVN Евгений Александрович
+2 SURN Арсенов
+2 ROMN Evgeniy Aleksandrovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniy Aleksandrovich
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6136@
+1 FAMC @F5838@
+0 @I6419@ INDI
+1 NAME Александр Федорович
+2 GIVN Александр Федорович
+2 ROMN Aleksandr Fedorovich
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Fedorovich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6136@
+1 FAMS @F5838@
+0 @I6420@ INDI
+1 NAME А Ф /Немыкин/
+2 GIVN А Ф
+2 SURN Немыкин
+2 ROMN A F /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN A F
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6137@
+1 ASSO @I6354@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6137@
+2 SOUR @S6010@
+0 @I6421@ INDI
+1 NAME М П /Неустроев/
+2 GIVN М П
+2 SURN Неустроев
+2 ROMN M P /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN M P
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6139@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -38890,4 +39084,72 @@
 1 TITL Бессмертный барак. Расстрельные списки. Немыкин Иван Филатович
 1 PUBL Сводная запись. Дата гибели 3 октября 1937 г., реабилитации 10 июня 1960 г. Возможен общий источник с Книгой памяти.
 1 NOTE https://bessmertnybarak.com/rasstrelyannye/nemykin-ivan-filatovich/
+0 @F5838@ FAM
+1 HUSB @I6419@
+1 CHIL @I6418@
+2 SOUR @S6136@
+3 PAGE Женя назван в тексте по имени и фамилии. Отец Александр Федорович давал ему советы. Отчество сына образовано по имени отца.
+1 _STATUS CONFIRMED
+1 SOUR @S6136@
+0 @S6126@ SOUR
+1 TITL «Новая жизнь», Сузун, 2023, № 25, кадр 19. Скан НГОНБ
+1 PUBL 22 июня. С. Кондрашова, «Посёлок трудовой доблести». Лукерья Евгеньевна Немыкина в списке 28 награждённых
+2 CONT работников мебельной фабрики. Пересказ, её строка в актах на снимках не видна.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2023/025/19/
+0 @S6127@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 5, кадр 3. Скан НГОНБ
+1 PUBL 12 января. Скотники в Плоском Шарчинского совхоза Александр Васильевич Неустроев и Виктор Мартынович Виль.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/005/3/
+0 @S6128@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 8, кадр 1. Скан НГОНБ
+1 PUBL 19 января. Алексей Васильевич Неустроев и Сергей Гаврилович Лаврентьев. Плосковская ферма. Не исправлять имя по № 5 и 82.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/008/
+0 @S6129@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 18, кадр 1. Скан НГОНБ
+1 PUBL 11 февраля. Р. Трофимова, «Заветы Ильича». А. Ф. Немыкин, бригадир первой бригады. В 1980 г. указана вторая.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/018/
+0 @S6130@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 59, кадр 2. Скан НГОНБ
+1 PUBL 15 мая. Л. Николаева, «Книги, зовущие на подвиг». А. Ф. Немыкин, бригадир животноводов, Верхсузунская ферма колхоза «Заветы Ильича».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/059/2/
+0 @S6131@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 78, кадр 3. Скан НГОНБ
+1 PUBL 29 июня. А. А. Немыкина, зоотехник-селекционер Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/078/3/
+0 @S6132@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 82, кадр 1. Скан НГОНБ
+1 PUBL 8 июля. «Опережая задания». В Плосковском отделении Шарчинского совхоза скотники Александр Васильевич
+2 CONT Неустроев и Виктор Мартынович Виль.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/082/
+0 @S6133@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 99, кадр 3. Скан НГОНБ
+1 PUBL 17 августа. М. Воротников, председатель колхоза имени Ленина. В числе комсомолок названа Надежда Немыкина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/099/3/
+0 @S6134@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 118, кадр 1. Скан НГОНБ
+1 PUBL 30 сентября. «Благодарность водителям». Водитель Сузунской межколхозной ПМК Сергей Михайлович Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/118/
+0 @S6135@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 120, кадр 1. Скан НГОНБ
+1 PUBL 5 октября. Фотография В. Строганова ко Дню учителя. Ольга Немыкина в центре, выпускница Верхсузунской
+2 CONT школы, студентка Новосибирского пединститута.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/120/
+0 @S6136@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 129, кадр 2. Скан НГОНБ
+1 PUBL 28 октября. В. Майстер, «В начале пути». Битковский комсомолец Евгений Арсенов и его отец Александр Федорович. Фамилии отца нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/129/2/
+0 @S6137@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 143, кадр 1. Скан НГОНБ
+1 PUBL 30 ноября. А. Ф. Немыкин, управляющий отделением № 1 совхоза «Маюровский».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/143/
+0 @S6138@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 149, кадр 4. Скан НГОНБ
+1 PUBL 14 декабря. «Ветеран войны и труда». В день шестидесятилетия Николая Тихоновича Неустроева. Битковская
+2 CONT школа, «Новая заря», командир взвода под Сталинградом, экономист-ревизор в Сузуне.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/149/4/
+0 @S6139@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 150, кадр 1. Скан НГОНБ
+1 PUBL 16 декабря. В обсуждении докладов участвовал механизатор Битковского совхоза М. П. Неустроев. Начальником
+2 CONT станции Сузун назван следующий участник.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/150/
 0 TRLR
