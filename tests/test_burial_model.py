@@ -32,7 +32,13 @@ class BurialModelTests(unittest.TestCase):
             "p923": "2 MAY 1919", "p925": "11 AUG 1919", "p1096": "10 DEC 1919",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894",
+        })
+        # Both casualty lists give the first burial, not the place of death.
+        self.assertEqual(people["p1894"]["name"], "Василий Тимофеевич Пирожков")
+        self.assertEqual(people["p1894"]["death"], {"date": "15 NOV 1943", "place": ""})
+        self.assertEqual(people["p1894"]["burial"], {
+            "date": "", "place": "Турбовка, Корнинский район, Житомирская область, Украинская ССР",
         })
         # Suzun Memorial 4734 gives a date range and only a burial locality.
         self.assertEqual(people["p1846"]["name"], "Федор Минеевич Пирожков")

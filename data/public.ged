@@ -38069,6 +38069,451 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6419@
 2 SOUR @S5327@
+0 @I6581@ INDI
+1 NAME Тимофей Иванович /Пирожков/
+2 GIVN Тимофей Иванович
+2 SURN Пирожков
+2 ROMN Timofey Ivanovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Ivanovich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6420@
+1 SOUR @S6422@
+1 FAMS @F5862@
+1 FAMS @F5863@
+0 @I6582@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F5862@
+0 @I6583@ INDI
+1 NAME Ефим Тимофеевич /Пирожков/
+2 GIVN Ефим Тимофеевич
+2 SURN Пирожков
+2 ROMN Efim Timofeevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Timofeevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6420@
+1 FAMC @F5863@
+1 BIRT
+2 DATE 1911
+2 PLAC Зорино
+2 SOUR @S6420@
+1 DEAT
+2 DATE MAR 1940
+2 SOUR @S6420@
+3 PAGE По указателю погиб на советско-финской войне.
+0 @I6584@ INDI
+1 NAME Василий Тимофеевич /Пирожков/
+2 GIVN Василий Тимофеевич
+2 SURN Пирожков
+2 ROMN Vasiliy Timofeevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Timofeevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6422@
+1 SOUR @S6420@
+1 SOUR @S6421@
+1 SOUR @S6423@
+1 SOUR @S6424@
+1 SOUR @S6425@
+1 FAMC @F5863@
+1 BIRT
+2 DATE 1925
+2 PLAC Зорино
+2 SOUR @S6422@
+2 SOUR @S6421@
+1 EVEN
+2 TYPE Призыв
+2 DATE 2 JAN 1943
+2 SOUR @S6421@
+3 PAGE Сузунский РВК по районному указателю.
+1 DEAT
+2 DATE 15 NOV 1943
+2 SOUR @S6422@
+3 PAGE Убит. В строке № 42 указан отец.
+2 SOUR @S6423@
+1 BURI
+2 PLAC Турбовка, Корнинский район, Житомирская область, Украинская ССР
+1 NOTE Первичное захоронение по двум спискам ЦАМО (кадры 136 и 262).
+2 CONT В списке Корнина у тёзки 1925 г. дата 12.11.1943. Перенос останков из Турбовки не установлен.
+0 @I6585@ INDI
+1 NAME Александр Тимофеевич /Пирожков/
+2 GIVN Александр Тимофеевич
+2 SURN Пирожков
+2 ROMN Aleksandr Timofeevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Timofeevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6420@
+1 FAMC @F5863@
+0 @I6586@ INDI
+1 NAME Пётр Степанович /Пирожков/
+2 GIVN Пётр Степанович
+2 SURN Пирожков
+2 ROMN Pyotr Stepanovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Stepanovich
+3 SURN Pirozhkov
+1 NAME Пётр Степанович /Пирошков/
+2 TYPE aka
+2 GIVN Пётр Степанович
+2 SURN Пирошков
+2 ROMN Pyotr Stepanovich /Piroshkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Stepanovich
+3 SURN Piroshkov
+2 SOUR @S6426@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6426@
+1 SOUR @S6428@
+1 FAMS @F5864@
+1 FAMS @F5865@
+1 BIRT
+2 DATE 1897
+2 SOUR @S6426@
+0 @I6587@ INDI
+1 NAME Прасковья Михайловна /Пирожкова/
+2 GIVN Прасковья Михайловна
+2 SURN Пирожкова
+2 ROMN Praskovya Mikhailovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Mikhailovna
+3 SURN Pirozhkova
+1 NAME Прасковья Михайловна /Пирошкова/
+2 TYPE aka
+2 GIVN Прасковья Михайловна
+2 SURN Пирошкова
+2 ROMN Praskovya Mikhailovna /Piroshkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Mikhailovna
+3 SURN Piroshkova
+2 SOUR @S6426@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6426@
+1 FAMS @F5864@
+1 BIRT
+2 DATE 1895
+2 SOUR @S6426@
+1 NOTE В строке жены сокращённое «Прасков. Мих.». Имя и отчество даны в развёрнутом чтении.
+0 @I6588@ INDI
+1 NAME Леонид Петрович /Пирожков/
+2 GIVN Леонид Петрович
+2 SURN Пирожков
+2 ROMN Leonid Petrovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Petrovich
+3 SURN Pirozhkov
+1 NAME Леонид Петрович /Пирошков/
+2 TYPE aka
+2 GIVN Леонид Петрович
+2 SURN Пирошков
+2 ROMN Leonid Petrovich /Piroshkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Petrovich
+3 SURN Piroshkov
+2 SOUR @S6426@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6426@
+1 SOUR @S6427@
+1 FAMC @F5865@
+1 BIRT
+2 DATE 1923
+2 SOUR @S6426@
+1 EVEN
+2 TYPE Призыв
+2 DATE 8 OCT 1941
+2 SOUR @S6427@
+3 PAGE Сузунский РВК по районному указателю.
+1 DEAT
+2 DATE 18 AUG 1942
+2 SOUR @S6427@
+3 PAGE По указателю. В нём год рождения 1922, место рождения Малышево. В строке 3 книги год 1923.
+1 NOTE Указатель связывает бойца с этим двором. Для сверки года нужен документ о рождении.
+0 @I6589@ INDI
+1 NAME Евлампий Петрович /Пирожков/
+2 GIVN Евлампий Петрович
+2 SURN Пирожков
+2 ROMN Evlampiy Petrovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Evlampiy Petrovich
+3 SURN Pirozhkov
+1 NAME Евлампий Петрович /Пирошков/
+2 TYPE aka
+2 GIVN Евлампий Петрович
+2 SURN Пирошков
+2 ROMN Evlampiy Petrovich /Piroshkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Evlampiy Petrovich
+3 SURN Piroshkov
+2 SOUR @S6426@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6426@
+1 SOUR @S6428@
+1 FAMC @F5865@
+1 BIRT
+2 DATE 1925
+2 SOUR @S6426@
+2 SOUR @S6428@
+1 EVEN
+2 TYPE Призыв
+2 DATE 7 MAR 1943
+2 SOUR @S6426@
+3 PAGE Сузунский РВК по районному указателю.
+1 EVEN
+2 TYPE Пленение
+2 DATE 15 NOV 1943
+2 PLAC Житомир
+2 SOUR @S6428@
+3 PAGE Stalag 319, номер 9437.
+1 DEAT
+2 DATE 29 MAR 1944
+2 SOUR @S6428@
+3 PAGE Запись о смерти в плену на лицевой стороне карты, внизу, вверх ногами.
+1 NOTE В местном указателе пропал без вести в 1943 г., место рождения Малышево. В карте пленного — Новосибирск.
+2 CONT Отец и его деревня совпадают с книгой. Место рождения требует проверки.
+0 @I6590@ INDI
+1 NAME Зоя Петровна /Пирожкова/
+2 GIVN Зоя Петровна
+2 SURN Пирожкова
+2 ROMN Zoya Petrovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Zoya Petrovna
+3 SURN Pirozhkova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6426@
+1 FAMC @F5865@
+1 BIRT
+2 DATE 1930
+0 @I6591@ INDI
+1 NAME Николай Петрович /Пирожков/
+2 GIVN Николай Петрович
+2 SURN Пирожков
+2 ROMN Nikolay Petrovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Petrovich
+3 SURN Pirozhkov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6426@
+1 FAMC @F5865@
+0 @I6592@ INDI
+1 NAME Сергей Петрович /Пирожков/
+2 GIVN Сергей Петрович
+2 SURN Пирожков
+2 ROMN Sergey Petrovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Petrovich
+3 SURN Pirozhkov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6426@
+1 FAMC @F5865@
+0 @I6593@ INDI
+1 NAME Илларион Иванович /Пирожков/
+2 GIVN Илларион Иванович
+2 SURN Пирожков
+2 ROMN Illarion Ivanovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Illarion Ivanovich
+3 SURN Pirozhkov
+1 NAME Ларион Иванович /Пирошков/
+2 TYPE aka
+2 GIVN Ларион Иванович
+2 SURN Пирошков
+2 ROMN Larion Ivanovich /Piroshkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Larion Ivanovich
+3 SURN Piroshkov
+2 SOUR @S6429@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6429@
+1 FAMS @F5866@
+1 FAMS @F5867@
+1 BIRT
+2 DATE 1904
+2 PLAC Малышево
+2 SOUR @S6429@
+1 EVEN
+2 TYPE Призыв
+2 DATE 1 SEP 1941
+2 SOUR @S6429@
+3 PAGE Сузунский РВК по районному указателю.
+1 DEAT
+2 DATE 1945
+2 SOUR @S6429@
+3 PAGE Умер от ран по районному указателю.
+0 @I6594@ INDI
+1 NAME Евдокия Григорьевна /Пирожкова/
+2 GIVN Евдокия Григорьевна
+2 SURN Пирожкова
+2 ROMN Evdokiya Grigoryevna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Grigoryevna
+3 SURN Pirozhkova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6429@
+1 FAMS @F5866@
+1 BIRT
+2 DATE 1903
+2 SOUR @S6429@
+1 NOTE В строке жены «Евдокия Григ.». Отчество раскрыто по сокращению.
+0 @I6595@ INDI
+1 NAME Нина Ларионовна /Пирожкова/
+2 GIVN Нина Ларионовна
+2 SURN Пирожкова
+2 ROMN Nina Larionovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Larionovna
+3 SURN Pirozhkova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6429@
+1 FAMC @F5867@
+1 BIRT
+2 DATE 1925
+0 @I6596@ INDI
+1 NAME Августа Ларионовна /Пирожкова/
+2 GIVN Августа Ларионовна
+2 SURN Пирожкова
+2 ROMN Avgusta Larionovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Avgusta Larionovna
+3 SURN Pirozhkova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6429@
+1 FAMC @F5867@
+1 BIRT
+2 DATE 1939
+0 @I6597@ INDI
+1 NAME Валентина Ларионовна /Пирожкова/
+2 GIVN Валентина Ларионовна
+2 SURN Пирожкова
+2 ROMN Valentina Larionovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Larionovna
+3 SURN Pirozhkova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6429@
+1 FAMC @F5867@
+1 BIRT
+2 DATE 1942
+0 @F5862@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6581@
+1 WIFE @I6582@
+1 MARR Y
+2 SOUR @S6420@
+3 PAGE Строка 2, жена главы. Дата брака неизвестна.
+1 SOUR @S6420@
+0 @F5863@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6581@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6583@
+2 SOUR @S6420@
+3 PAGE Ефим, сын, 1911.
+1 CHIL @I6584@
+2 SOUR @S6420@
+3 PAGE Василий, 1925. В донесении № 42 полностью названы отец и деревня.
+2 SOUR @S6422@
+1 CHIL @I6585@
+2 SOUR @S6420@
+3 PAGE Александр, сын. Строка зачёркнута, есть отметка о смерти.
+1 SOUR @S6420@
+1 NOTE Отношение детей указано к главе двора. Материнство его жены отдельно не установлено.
+0 @F5864@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6586@
+1 WIFE @I6587@
+1 MARR Y
+2 SOUR @S6426@
+3 PAGE Строка 2, жена главы. Дата брака неизвестна.
+1 SOUR @S6426@
+0 @F5865@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6586@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6588@
+2 SOUR @S6426@
+3 PAGE Разворот с л. 179, строка 3, сын.
+1 CHIL @I6589@
+2 SOUR @S6426@
+3 PAGE Разворот с л. 179, строка 4, сын.
+2 SOUR @S6428@
+1 CHIL @I6590@
+2 SOUR @S6426@
+3 PAGE Разворот с л. 179, строка 5, дочь.
+1 CHIL @I6591@
+2 SOUR @S6426@
+3 PAGE Разворот с л. 179, строка 6, сын.
+1 CHIL @I6592@
+2 SOUR @S6426@
+3 PAGE Разворот с л. 179, строка 7, сын.
+1 SOUR @S6426@
+1 NOTE Отношение детей указано к главе двора. Материнство его жены отдельно не установлено.
+0 @F5866@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6593@
+1 WIFE @I6594@
+1 MARR Y
+2 SOUR @S6429@
+3 PAGE Строка 2, жена главы. Дата брака неизвестна.
+1 SOUR @S6429@
+0 @F5867@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6593@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6595@
+2 SOUR @S6429@
+3 PAGE Двор № 94, строка 3, дочь. Отчество по форме имени отца в книге.
+1 CHIL @I6596@
+2 SOUR @S6429@
+3 PAGE Двор № 94, строка 4, дочь. Отчество по форме имени отца в книге.
+1 CHIL @I6597@
+2 SOUR @S6429@
+3 PAGE Двор № 94, строка 5, дочь. Отчество по форме имени отца в книге.
+1 SOUR @S6429@
+1 NOTE Отношение детей указано к главе двора. Материнство его жены отдельно не установлено.
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -43444,4 +43889,44 @@
 1 TITL Поиск.Ре, запись 1522911989. Капустин Илья Михайлович
 1 PUBL Указатель. ЦАМО, юбилейная картотека награждений, шкаф 24, ящик 1, документ 22. Место рождения в записи — р.п. Сузун.
 1 NOTE https://poisk.re/awards/anniversaries/1522911989
+0 @S6420@ SOUR
+1 TITL Сузунский мемориал. Ефим Тимофеевич Пирожков, карточка 514
+1 PUBL Скан подворной книги Зорина, л. 7 об., двор Тимофея Ивановича. Шифр в подписи 46/3/4 спорен. Сведения о войне из указателя.
+1 NOTE https://suzun-spr.ru/residents/pirozhkov-514/
+0 @S6421@ SOUR
+1 TITL Сузунский мемориал. Василий Тимофеевич Пирожков, 4726
+1 PUBL Указатель. Зорино, 1925, Сузунский РВК, 1075 аиптап. Убит 15 ноября 1943 г.
+1 NOTE https://suzun-spr.ru/residents/pirozhkov_VAS_T-4726/
+0 @S6422@ SOUR
+1 TITL ОБД «Мемориал», 4441902. Донесение о потерях, № 42
+1 PUBL ЦАМО, ф. 58, оп. 18003, д. 964, кадр 136. Отец Василия — Пирожков Тимофей Иванович, деревня Зорино.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4441902
+0 @S6423@ SOUR
+1 TITL ОБД «Мемориал», 63134648. Список, 1075 аиптап
+1 PUBL ЦАМО, ф. 58, оп. 977525, д. 274, кадр 262. Строка Василия Тимофеевича. На скане Турбовка, в указателе Дубровка.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=63134648
+0 @S6424@ SOUR
+1 TITL ОБД «Мемориал», 83807760. Турбовка, могила 1136
+1 PUBL Скан списка, строка 34. Рядовой Василий Тимофеевич Пирожков, 1925 г. Даты гибели в строке нет.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=83807760
+0 @S6425@ SOUR
+1 TITL ОБД «Мемориал», 83808409. Корнин, могила 1142
+1 PUBL Скан списка, строка 38. Такое же ФИО и год, другая дата гибели. Тождество не установлено.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=83808409
+0 @S6426@ SOUR
+1 TITL Сузунский мемориал. Евлампий Петрович Пирожков, 4722
+1 PUBL Скан книги Малышева, 1943–1945, разворот с л. 179, двор Петра Степановича. Шифр в подписи 52/3/29 спорен. Отдельно указатель.
+1 NOTE https://suzun-spr.ru/residents/pirozhkov_EV_P-4722/
+0 @S6427@ SOUR
+1 TITL Сузунский мемориал. Леонид Петрович Пирожков, 4724
+1 PUBL Указатель и повтор того же разворота с л. 179, что при карточке 4722. Год рождения в указателе отличается.
+1 NOTE https://suzun-spr.ru/residents/pirozhkov_L_P-4724/
+0 @S6428@ SOUR
+1 TITL ОБД «Мемориал», 300571623. Персональная карта I, Stalag 319, № 9437
+1 PUBL ЦАМО, ф. 58, оп. 977521, д. 1184. Обе стороны. Отец Евлампия — Пётр Пирожков, Малышево Сузунского района.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300571623
+0 @S6429@ SOUR
+1 TITL Сузунский мемориал. Илларион Иванович Пирожков, 4723
+1 PUBL Скан книги Малышева, 1943–1945, разворот с л. 109, двор № 94. Шифр в подписи 52/3/29 спорен. Военные сведения из указателя.
+1 NOTE https://suzun-spr.ru/residents/pirozhkov_IL_IV-4723/
 0 TRLR

@@ -171,6 +171,11 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Malyshevo registers, spreads ending at leaves 179 and 109. Year only.
+    "@I6590@": {"DATE": "1930"},
+    "@I6595@": {"DATE": "1925"},
+    "@I6596@": {"DATE": "1939"},
+    "@I6597@": {"DATE": "1942"},
     # Bitki rural council registers: year only, individually reviewed.
     "@I5929@": {"DATE": "1927"},
     "@I5930@": {"DATE": "1929"},
