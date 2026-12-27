@@ -736,6 +736,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Сергеев | Nikolay Sergeev |  |
 | Николай Сергиевич Кулагин | Nikolay Sergievich | Кулагин Николай Сергиевич |
 | Николай Федорович Зуев | Nikolay Fedorovich Zuev | Зуев Николай Федорович |
+| Николай Фомич Воропеин | Nikolay Fomich Voropein | Воропеин Николай Фомич |
 | Николай Фёдорович Калинин | Nikolay Fyodorovich Kalinin | Калинин Николай Фёдорович |
 | Никон Васильев | Nikon Vasilyev |  |
 | Нил Александров | Nil Aleksandrov |  |
@@ -791,6 +792,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Иванова | Pelagiya Ivanova |  |
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
 | Петр Григорьев | Petr Grigoryev |  |
+| Петр Ефремович Сайданов | Petr Efremovich Saydanov | Сайданов Петр Ефремович |
 | Петр Ларионов | Petr Larionov |  |
 | Петр Михайлович Болдырев | Petr Mikhaylovich Boldyrev | Болдырев Петр Михайлович |
 | Платон Ильин | Platon Ilyin |  |

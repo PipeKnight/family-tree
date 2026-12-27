@@ -2781,6 +2781,8 @@
 1 NOTE В указателе: 1900 г., Базарная Кеньша, Кузнецкий РВК (1941), пропал без вести в декабре 1941 г. Книга памяти указывает Никольский РВК.
 1 NOTE Строка 4, графы 11–13: жена Татьяна Лупашина, Базарная Кеньша. Сокращённое отчество предварительно читается «Вас.», не раскрыто.
 1 NOTE Карточки Татьян ведутся раздельно: эта Татьяна названа женой Ивана, в S54 другая названа женой Егора. Доказательств, что это одно лицо, нет.
+1 NOTE Донесение № 57471, строка 4, графа 4. Под Кузнецким РВК предварительно читается «ст. Селикса». Прибытие и часть не установлены.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=57727212&p=10
 0 @S56@ SOUR
 1 TITL ГАСО: ревизская сказка Верхне-Тагильского завода 1858 года, двор Ефима Ефимова
 1 NOTE Ф. 24, оп. 23, д. 4872, л. 166 об.–167, текущий двор № 120; УР-31.
@@ -28610,4 +28612,83 @@
 2 PAGE № 165, графа родных.
 1 SOUR @S5826@
 2 PAGE Пункт 16, семейное положение.
+0 @S57727376@ SOUR
+1 TITL ЦАМО. Донесение № 57471 от 12 июля 1946 г., Базарная Кеньша
+1 PUBL Ф. 58, оп. 18004, д. 247, кадр 12, № 36. Скан ОБД.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=57727376
+0 @S57727397@ SOUR
+1 TITL ЦАМО. Донесение № 57471 от 12 июля 1946 г., Базарная Кеньша
+1 PUBL Ф. 58, оп. 18004, д. 247, кадр 14, № 57. В указателе Воропеин, в районном своде № 1326 вероятно тот же человек под фамилией Ворожеин.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=57727397
+0 @S1291326@ SOUR
+1 TITL Книга памяти Никольского района, с. 46 и 199
+1 PUBL Сводные записи № 1326 и 6409. Вариант Ворожеин. Военкоматы расходятся с донесением.
+1 NOTE https://km-penza.ru/wp-content/uploads/2022/05/Книга-Памяти-Никольского-района.pdf#page=46
+0 @I6137@ INDI
+1 NAME Петр Ефремович /Сайданов/
+2 GIVN Петр Ефремович
+2 SURN Сайданов
+2 ROMN Petr Efremovich /Saydanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Efremovich
+3 SURN Saydanov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S57727376@
+1 FAMC @F5818@
+0 @I6138@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S57727376@
+1 FAMS @F5818@
+0 @I6139@ INDI
+1 NAME Николай Фомич /Воропеин/
+2 GIVN Николай Фомич
+2 SURN Воропеин
+2 ROMN Nikolay Fomich /Voropein/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Fomich
+3 SURN Voropein
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S57727397@
+1 SOUR @S1291326@
+1 FAMC @F5819@
+0 @I6140@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S57727397@
+1 FAMS @F5819@
+0 @F5818@ FAM
+1 WIFE @I6138@
+1 CHIL @I6137@
+2 SOUR @S57727376@
+3 PAGE № 36. Прямо названа мать. Имя предварительно читается как Анна.
+1 _STATUS CONFIRMED
+1 SOUR @S57727376@
+2 PAGE № 36. Фамилия и отчество матери не установлены.
+0 @F5819@ FAM
+1 WIFE @I6140@
+1 CHIL @I6139@
+2 SOUR @S57727397@
+3 PAGE № 57. Прямо названа мать Мария.
+1 _STATUS CONFIRMED
+1 SOUR @S57727397@
+2 PAGE № 57. Фамилия и отчество матери требуют сверки.
 0 TRLR
