@@ -483,6 +483,12 @@ def public_mode(node, key, source_refs=()):
                     reading=APPROVED_HEADSTONE_READINGS.get((node.xref, item.tag)),
                     detail=APPROVED_DATE_DETAILS.get((node.xref, item.tag)),
                 )
+        elif mode == "NAMEONLY" and item.tag == "FAMC" and item.children:
+            # One fixed marker only. No private text or other nested fields.
+            pedi = item.children[0]
+            if (not XREF.fullmatch(item.value) or len(item.children) != 1 or
+                    pedi.tag != "PEDI" or pedi.value != "other" or pedi.children):
+                raise ValueError(f"{key}: invalid household membership")
         elif item.children:
             raise ValueError(f"{key}: nested fields are not allowed in {mode} person")
         elif item.tag in {"FAMC", "FAMS", "SOUR"} and not XREF.fullmatch(item.value):
@@ -871,8 +877,11 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     # adoption or foster care. These non-birth links do not count as additional
     # biological parents and must not be coalesced with another family route.
     distinct_memberships = set()
+    household_memberships = set()
     for person_ref, person_node in people.items():
         for link in person_node.all("FAMC"):
+            if link.get("PEDI").strip().upper() == "OTHER":
+                household_memberships.add((person_ref, link.value))
             if link.get("PEDI").strip().upper() in {"ADOPTED", "FOSTER", "SEALING", "OTHER"}:
                 distinct_memberships.add((person_ref, link.value))
         for event in person_node.all("ADOP"):
@@ -938,6 +947,9 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                 inferred[(key, child)] = aliases[supported]
             if distinct:
                 tree["families"][key]["distinctParentage"] = True
+                # OTHER documents a child's place in the household only.
+                if (member.value, ref) in household_memberships:
+                    tree["families"][key].setdefault("householdChildren", []).append(child)
             else:
                 if include_ancestors:
                     for part in node.children:

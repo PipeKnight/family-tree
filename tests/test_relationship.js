@@ -193,3 +193,13 @@ test("relationship view puts the role under its owner, before and after swapping
   assert.equal(output.children[0].textContent,"Выбран один и тот же человек");
 });
 
+
+test("household membership alone creates no descent path and preserves marriage",()=>{
+  const {fs,family,routes}=fixture({a:"M",b:"F",c:"?",d:"?"});
+  family(["a","b"],["c","d"],"confirmed",true);
+  fs[0].householdChildren=["d"];
+  assert.equal(routes("c","d").groups.length,0);
+  assert.equal(routes("a","d").groups.length,0);
+  assert.equal(routes("a","b").groups.length,1);
+  assert.equal(routes("a","c").groups.length,1);
+});

@@ -580,6 +580,16 @@ class RendererTests(unittest.TestCase):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 self.build(self.example.replace(old, value))
 
+    def test_household_membership_is_not_birth_or_free_text(self):
+        data = self.example.replace("1 BIRT\n2 DATE 2 OCT 1871", "1 _PUBLIC_MODE NAMEONLY")
+        data = data.replace("1 FAMC @DF1@", "1 FAMC @DF1@\n2 PEDI other")
+        f = self.build(data)["families"]["f1"]
+        self.assertEqual(f["householdChildren"], ["p3"])
+        self.assertTrue(f["distinctParentage"])
+        for bad in ["2 NOTE private", "2 PEDI other\n3 NOTE private", "2 PEDI other\n2 PEDI birth", "2 PEDI private"]:
+            with self.assertRaises(ValueError):
+                self.build(data.replace("2 PEDI other", bad))
+
     def test_nameonly_can_have_no_known_surname(self):
         old = "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         new = ("1 NAME Зоя\n2 GIVN Зоя\n2 ROMN Zoya\n"
@@ -1032,6 +1042,13 @@ assert.equal(kinFor("m").partners.get("f").statuses.size,2);
 families.pair.marriageRecorded=false;
 families.known.marriageRecorded=false;
 assert.equal(kinFor("m").partners.get("f").statuses.size,2);
+families.known.householdChildren=["s"];
+assert.equal(kinFor("s").parents.size,0);
+assert.equal(kinFor("c").siblings.has("s"),false);
+assert.equal(kinFor("s").household.has("m"),true);
+assert.equal(kinFor("m").household.has("s"),true);
+assert.equal(kinFor("m").children.has("s"),false);
+delete families.known.householdChildren;
 families.pair.distinctParentage=true;
 check("c","m",["confirmed","hypothesis"]);
 """

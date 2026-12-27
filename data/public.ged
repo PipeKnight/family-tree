@@ -25839,10 +25839,13 @@
 1 TITL Алексей Филиппович Немыкин. Донесение о потерях 168-й стрелковой дивизии
 1 PUBL ЦАМО, ф. 58, оп. 818884, д. 58, кадр 15 из 16, № 205.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=1135958
+1 NOTE https://www.obd-pobeda.karelia.ru/img/QW/1135754.png
+1 NOTE На скане № 205 у отца читается «Немыкин Филипп Иванович».
 0 @S93069@ SOUR
 1 TITL Карельская база погибших. Алексей Филиппович Немыкин
 1 PUBL Именная выписка из того же донесения, № 93069.
 1 NOTE https://www.obd-pobeda.karelia.ru/soldier/detailed/93069
+1 NOTE В поле родственника указателя «Нмыкин». Приоритет у скана донесения.
 0 @S50903772@ SOUR
 1 TITL Борис Иванович Немыкин. Донесение о безвозвратных потерях
 1 PUBL ЦАМО, ф. 58, оп. 818883, д. 531, кадр 39 из 84, № 480.
@@ -29992,6 +29995,278 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5469@
+0 @I6100@ INDI
+1 NAME Александр Григорьевич /Неустроев/
+2 GIVN Александр Григорьевич
+2 SURN Неустроев
+2 ROMN Aleksandr Grigorevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Grigorevich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 SOUR @S5471@
+1 SOUR @S5472@
+1 SOUR @S5473@
+1 SOUR @S5474@
+1 SOUR @S5483@
+1 FAMS @F5808@
+0 @I6101@ INDI
+1 NAME Евдокия Минеевна /Неустроева/
+2 GIVN Евдокия Минеевна
+2 SURN Неустроева
+2 ROMN Evdokiya Mineevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Mineevna
+3 SURN Neustroeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 SOUR @S5483@
+1 SOUR @S5484@
+1 FAMS @F5808@
+1 ASSO @I28@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5470@
+2 SOUR @S5483@
+2 SOUR @S5484@
+0 @I6102@ INDI
+1 NAME Люда
+2 GIVN Люда
+2 ROMN Lyuda
+3 TYPE Cyrillic transliteration
+3 GIVN Lyuda
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 FAMC @F5808@
+2 PEDI other
+0 @I6103@ INDI
+1 NAME Катя
+2 GIVN Катя
+2 ROMN Katya
+3 TYPE Cyrillic transliteration
+3 GIVN Katya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 FAMC @F5808@
+2 PEDI other
+0 @I6104@ INDI
+1 NAME Галя
+2 GIVN Галя
+2 ROMN Galya
+3 TYPE Cyrillic transliteration
+3 GIVN Galya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 FAMC @F5808@
+2 PEDI other
+0 @I6105@ INDI
+1 NAME Миша
+2 GIVN Миша
+2 ROMN Misha
+3 TYPE Cyrillic transliteration
+3 GIVN Misha
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 FAMC @F5808@
+2 PEDI other
+0 @I6106@ INDI
+1 NAME Коля
+2 GIVN Коля
+2 ROMN Kolya
+3 TYPE Cyrillic transliteration
+3 GIVN Kolya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 FAMC @F5808@
+2 PEDI other
+0 @I6107@ INDI
+1 NAME Валя
+2 GIVN Валя
+2 ROMN Valya
+3 TYPE Cyrillic transliteration
+3 GIVN Valya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 FAMC @F5808@
+2 PEDI other
+0 @I6108@ INDI
+1 NAME Тома
+2 GIVN Тома
+2 ROMN Toma
+3 TYPE Cyrillic transliteration
+3 GIVN Toma
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 FAMC @F5808@
+2 PEDI other
+0 @I6109@ INDI
+1 NAME Шура
+2 GIVN Шура
+2 ROMN Shura
+3 TYPE Cyrillic transliteration
+3 GIVN Shura
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 FAMC @F5808@
+2 PEDI other
+0 @I6110@ INDI
+1 NAME Сережа
+2 GIVN Сережа
+2 ROMN Serezha
+3 TYPE Cyrillic transliteration
+3 GIVN Serezha
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5470@
+1 FAMC @F5808@
+2 PEDI other
+0 @I6111@ INDI
+1 NAME Александр Федорович /Неустроев/
+2 GIVN Александр Федорович
+2 SURN Неустроев
+2 ROMN Aleksandr Fedorovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Fedorovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5471@
+1 FAMS @F5809@
+0 @I6112@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F5809@
+0 @I6113@ INDI
+1 NAME Валентина Филасовна /Немыкина/
+2 GIVN Валентина Филасовна
+2 SURN Немыкина
+2 ROMN Valentina Filasovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Filasovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5475@
+0 @I6114@ INDI
+1 NAME Евгений Иванович /Немыкин/
+2 GIVN Евгений Иванович
+2 SURN Немыкин
+2 ROMN Evgeniy Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniy Ivanovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5476@
+0 @I6115@ INDI
+1 NAME Иван Егорович /Неустроев/
+2 GIVN Иван Егорович
+2 SURN Неустроев
+2 ROMN Ivan Egorovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Egorovich
+3 SURN Neustroev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5477@
+1 ASSO @I6053@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5477@
+2 SOUR @S5428@
+0 @I6116@ INDI
+1 NAME Лидия Петровна /Неустроева/
+2 GIVN Лидия Петровна
+2 SURN Неустроева
+2 ROMN Lidiya Petrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Lidiya Petrovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5478@
+0 @I6117@ INDI
+1 NAME Александр /Немыкин/
+2 GIVN Александр
+2 SURN Немыкин
+2 ROMN Aleksandr /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5479@
+1 SOUR @S5485@
+0 @I6118@ INDI
+1 NAME Кузьма Иванович /Немикин/
+2 GIVN Кузьма Иванович
+2 SURN Немикин
+2 ROMN Kuzma Ivanovich /Nemikin/
+3 TYPE Cyrillic transliteration
+3 GIVN Kuzma Ivanovich
+3 SURN Nemikin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5480@
+1 SOUR @S5481@
+1 FAMS @F5810@
+0 @I6119@ INDI
+1 NAME Николай Кузьмич /Немыкин/
+2 GIVN Николай Кузьмич
+2 SURN Немыкин
+2 ROMN Nikolay Kuzmich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Kuzmich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5480@
+1 SOUR @S5481@
+1 SOUR @S5482@
+1 FAMC @F5810@
+1 DEAT
+2 DATE 27 JUL 1944
+2 SOUR @S5480@
+3 PAGE Кадр 62, № 199
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -30917,4 +31192,126 @@
 1 PUBL Указатель со ссылкой на УВД Белгородской области. Спецпоселение, 1930 г. Реабилитация 27 мая 1996 г.
 1 NOTE https://ru.openlist.wiki/Немыкин_Иван_Филимонович
 1 NOTE Призначное указано как место жительства. Не установлены год рождения, пункт назначения и состав семьи.
+0 @F5808@ FAM
+1 HUSB @I6100@
+1 WIFE @I6101@
+1 MARR Y
+2 SOUR @S5470@
+3 PAGE Названы супругами. Место и дата заключения брака неизвестны.
+1 CHIL @I6102@
+2 SOUR @S5470@
+3 PAGE Старшая дочь. Автор называет Александра отцом. Фамилия, отчество и происхождение Люды не указаны.
+1 CHIL @I6103@
+2 SOUR @S5470@
+3 PAGE В числе школьников в семье Неустроевых.
+1 CHIL @I6104@
+2 SOUR @S5470@
+3 PAGE В числе школьников в семье Неустроевых.
+1 CHIL @I6105@
+2 SOUR @S5470@
+3 PAGE В числе школьников в семье Неустроевых.
+1 CHIL @I6106@
+2 SOUR @S5470@
+3 PAGE В числе младших детей в семье Неустроевых.
+1 CHIL @I6107@
+2 SOUR @S5470@
+3 PAGE В числе младших детей в семье Неустроевых.
+1 CHIL @I6108@
+2 SOUR @S5470@
+3 PAGE В числе младших детей в семье Неустроевых.
+1 CHIL @I6109@
+2 SOUR @S5470@
+3 PAGE В числе младших детей в семье Неустроевых.
+1 CHIL @I6110@
+2 SOUR @S5470@
+3 PAGE В числе младших детей в семье Неустроевых.
+1 _STATUS CONFIRMED
+1 SOUR @S5470@
+1 SOUR @S5483@
+2 PAGE Совпадают имена супругов и совхоз. Перечень имён детей дан в № 104 за 1963 г.
+1 NOTE Для всех девяти подтверждено только место ребёнка в семье по очерку. PEDI other не устанавливает усыновления или родства по крови.
+0 @F5809@ FAM
+1 HUSB @I6111@
+1 WIFE @I6112@
+1 MARR Y
+2 SOUR @S5471@
+3 PAGE Александр Федорович назван работающим вместе с женой. Её имя не указано.
+1 _STATUS CONFIRMED
+1 SOUR @S5471@
+0 @F5810@ FAM
+1 HUSB @I6118@
+1 CHIL @I6119@
+2 SOUR @S5480@
+3 PAGE № 199. Отец Кузьма Иванович назван непосредственно в строке Николая.
+1 _STATUS CONFIRMED
+1 SOUR @S5480@
+0 @S5470@ SOUR
+1 TITL «Новая жизнь», Сузун, 1963, № 104, с. 2. В. Шелохвостов. «Гвардеец семилетки»
+1 PUBL 7 ноября. Скан. Супруги Неустроевы и девять детей. Из Артамонова переехали в Битки. Фамилии и отчества детей не приведены.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1963/104/2/
+1 NOTE Автор называет Александра отцом в рассказе о письме Люды. О происхождении детей и прежних браках сведений нет.
+1 NOTE У Люды есть профессия штукатура, осваивает профессию радиста. Проверить имя и отчество по ф. 40, оп. 3, д. 157 и книгам дворов.
+0 @S5471@ SOUR
+1 TITL «Новая жизнь», Сузун, 1963, № 21, с. 3. М. Колбин. «С трактора — на ферму»
+1 PUBL 24 апреля. Скан. Два Александра Неустроева. Григорьевич сменил Цаплина. Федорович работал с женой в первом отделении.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1963/021/3/
+0 @S5472@ SOUR
+1 TITL «Новая жизнь», Сузун, 1963, № 65, с. 1. Битковский совхоз
+1 PUBL 7 августа. Скан. Пастух А. Г. Неустроев. Сопоставление по инициалам, работе и хозяйству.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1963/065/
+0 @S5473@ SOUR
+1 TITL «Новая жизнь», Сузун, 1963, № 124, с. 1. «Почетное звание животноводам»
+1 PUBL 25 декабря. Скан. А. Г. Неустроев, скотник Битковского совхоза. Имя в этой заметке дано инициалами.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1963/124/
+0 @S5474@ SOUR
+1 TITL «Новая жизнь», Сузун, 1964, № 92, с. 2. К. Васильев. «Коммунисты-маяки»
+1 PUBL 2 августа. Скан. Пастух Александр Григорьевич Неустроев, напарник Карла Моора, моторист на дойке. Первое отделение.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1964/092/2/
+0 @S5475@ SOUR
+1 TITL «Новая жизнь», Сузун, 1963, № 39, с. 2. Педагоги посёлка Искра
+1 PUBL 7 июня. Скан. Валентина Фи-ласовна Немыкина, перенос строки после «Фи». Сохранено написание статьи.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1963/039/2/
+0 @S5476@ SOUR
+1 TITL «Новая жизнь», Сузун, 1963, № 57, с. 1. Л. Седельникова. «В Волчихинском логу»
+1 PUBL 19 июля. Скан. Звеньевому Евгению Ивановичу Немыкину 63 года. Дата рождения и родство с другими Немыкиными неизвестны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1963/057/
+0 @S5477@ SOUR
+1 TITL «Новая жизнь», Сузун, 1964, № 77, с. 3. Артамоновская ферма Битковского совхоза
+1 PUBL 28 июня. Скан. Скотник Иван Егорович Неустроев. Сверить с уроженцем Артамонова 1912 года по книгам дворов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1964/077/3/
+0 @S5478@ SOUR
+1 TITL «Новая жизнь», Сузун, 1964, № 44, с. 2. Шарчинский совхоз
+1 PUBL 10 апреля. Скан. Н. Харитонов называет Лидию Петровну Неустроеву в числе медицинских работников фельдшерского пункта.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1964/044/2/
+0 @S5479@ SOUR
+1 TITL «Новая жизнь», Сузун, 1964, № 43, с. 2. Звено Александра Немыкина
+1 PUBL 8 апреля. Скан. В звене кукурузоводов названы также Михаил Крот-Юрченко и Андрей Алденгов. Отчества Александра нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1964/043/2/
+0 @S5480@ SOUR
+1 TITL Николай Кузьмич Немыкин. Донесение 289-й стрелковой дивизии
+1 PUBL ЦАМО, ф. 58, оп. 18002, д. 743, кадр 62, № 199. В графе родственников отец Немикин Кузьма Иванович. У сына «ы».
+1 NOTE https://www.obd-pobeda.karelia.ru/img/Z/004/058-0018002-0743/00000062.jpg
+0 @S5481@ SOUR
+1 TITL Карельская база, № 27083. Индекс донесения
+1 PUBL В указателе у отца Немыкин через «ы». Саженский район Курской области. Точное чтение деревни требует сверки.
+1 NOTE https://www.obd-pobeda.karelia.ru/soldier/detailed/27083
+0 @S5482@ SOUR
+1 TITL Николай Кузьмич Немыкин. Книга памяти Карелии, т. 4, с. 137
+1 PUBL Совпадают ФИО, район, военкомат и месяц гибели. Разночтение деревни. Информация о захоронении не перенесена в место гибели.
+1 NOTE https://www.obd-pobeda.karelia.ru/img/KPVS/01/KPRespKareliaTom4/00000138.png
+1 NOTE https://www.obd-pobeda.karelia.ru/soldier/detailed/41702
+0 @S5483@ SOUR
+1 TITL «Новая жизнь», Сузун, 1964, № 140, с. 4. «Материнская слава»
+1 PUBL 25 ноября. Скан. Евдокия Минеевна Неустроева, Александр Григорьевич и девять детей. Имена детей не указаны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1964/140/4/
+1 NOTE В заметке четверо школьников и пятеро дошкольников. Эти числа не согласуются с возрастом старшей дочери в очерке 1963 г.
+0 @S5484@ SOUR
+1 TITL Евдокия Минеевна Неустроева. «Награды многодетным матерям»
+1 PUBL «Советская Сибирь», 22 ноября 1964 г., № 277 (13441), с. 1, пункт 5. Скан публикации сообщения об указе, дата указа не приведена.
+1 NOTE https://poisk.ngonb.ru/flip/periodika/sovsib/1964/277/
+1 NOTE Жительница села Битки Сузунского района, домашняя хозяйка. Орден «Материнская слава» I степени. Девичья фамилия неизвестна.
+0 @S5485@ SOUR
+1 TITL «Новая жизнь», Сузун, 1964, № 103, с. 2. Молодёжь колхоза «Пламя»
+1 PUBL 28 августа. Скан. В числе механизаторов снова вместе Андрей Алденгов и Александр Немыкин.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1964/103/2/
 0 TRLR
