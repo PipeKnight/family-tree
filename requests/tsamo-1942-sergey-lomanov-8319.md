@@ -4,7 +4,7 @@
 
 **Адресат** · Центральный архив Министерства обороны Российской Федерации. [142100, Московская область, г. Подольск, ул. Кирова, д. 74](https://www.kovrov-gorod.ru/arhiv.php).
 
-**Цель** · Выяснить, был ли [Сергей Ефимович Ломанов зачислен в 20-ю отдельную стрелковую бригаду](../research/maternal-lomanov-dispatch.ru.md) после направления из Москвы. [Проверка документов бригады](../research/maternal-20-osbr.ru.md) сузила поиск до именного учёта. [Личный кабинет](https://lkg.mil.ru/) и [приёмная](https://letters.mil.ru/electronic_reception.htm) не открылись. Для [заказного письма](https://www.pochta.ru/person/ezp) требуется авторизация.
+**Цель** · Выяснить, был ли [Сергей Ефимович Ломанов зачислен в 20-ю отдельную стрелковую бригаду](../research/maternal-lomanov-dispatch.ru.md) после направления из Москвы. [Проверка документов бригады](../research/maternal-20-osbr.ru.md) сузила поиск до именного учёта. [Личный кабинет](https://lkg.mil.ru/) и [приёмная](https://letters.mil.ru/electronic_reception.htm) не открылись. Для [заказного письма](https://www.pochta.ru/person/ezp) [требуется подтверждённая учётная запись](https://zakaznoe.pochta.ru/help/registration?type=self#requirements). До отправки дело не дошло.
 
 ## Текст обращения
 
