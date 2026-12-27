@@ -1,5 +1,18 @@
 # Школы Базарной Кеньши и Николо-Пестровки, 1917–1927 годы
 
+## Учащиеся в земской переписи 1910 и 1911 годов
+
+В графах 39–41 земство считало учащихся в наличных хозяйствах. Место учёбы каждого ребёнка в этих графах не указано.
+
+| Селение | Мальчики | Девочки | Всего | Школы в самом селе |
+|---|---:|---:|---:|---|
+| Базарная Кеньша, сентябрь 1911 г. | 80 | 20 | 100 | [Земская и церковно-приходская, по одной](https://dl.liblermont.ru/DL/July_20/Itogi_ocenochno_statisticheskogo_issledovaniya_Seriya_III_chast_II_otdel_I_V9_Gorodishch_uezd.pdf/download/Itogi_ocenochno_statisticheskogo_issledovaniya_Seriya_III_chast_II_otdel_I_V9_Gorodishch_uezd.pdf#page=14) |
+| Чернозерье, июнь 1910 г. | 49 | 12 | 61 | [Одна земская](https://dl.liblermont.ru/DL/June_20/Itogi_ocenochno_statisticheskogo_issledovaniya_Seriya_III_chast_II_otdel_I_V10_Mokshans_uezd.pdf/download/Itogi_ocenochno_statisticheskogo_issledovaniya_Seriya_III_chast_II_otdel_I_V10_Mokshans_uezd.pdf#page=21) |
+
+В [Кеньше, с. 23](https://dl.liblermont.ru/DL/July_20/Itogi_ocenochno_statisticheskogo_issledovaniya_Seriya_III_chast_II_otdel_I_V9_Gorodishch_uezd.pdf/download/Itogi_ocenochno_statisticheskogo_issledovaniya_Seriya_III_chast_II_otdel_I_V9_Gorodishch_uezd.pdf#page=24) сложены итоги 13 общин. На четыре государственные общины из бывших помещичьих приходится 13 мальчиков и 6 девочек. По двум Фокинским общинам № 12 и 13 учтены соответственно четыре и два мальчика. Эти числа не позволяют отнести семью Сафрона к конкретной общине или назвать его сына. При поиске учеников проверить оба училища. По [Чернозерью, с. 119](https://dl.liblermont.ru/DL/June_20/Itogi_ocenochno_statisticheskogo_issledovaniya_Seriya_III_chast_II_otdel_I_V10_Mokshans_uezd.pdf/download/Itogi_ocenochno_statisticheskogo_issledovaniya_Seriya_III_chast_II_otdel_I_V10_Mokshans_uezd.pdf#page=73) в строке 649 учтено 58 хозяйств с учащимися, в том числе три ученика сверх числа хозяйств. По сводке неизвестно, как они распределялись между дворами. [Выписка по общинам](penza-surnames/zemstvo-1910-1911.csv).
+
+В [путеводителе ГАПО, раздел 3](https://arhivpnz.ru/upload/documents/2b2/a15l8hxogay0md4iu8kdqo0ouxgwz3rt/putevoditel.doc) в ф. 153, оп. 1 Мокшанской уездной управы за 1910–1917 гг. названы ведомости жалованья учителям и статистика школ. Это путь к именам преподавателей. Свидетельства о рождении учеников следует искать отдельно [в ф. 154](penza-two-villages-1917.ru.md#призыв-и-воинский-учёт-в-чернозерье). Для сведений о строительстве и оснащении школ Кеньши в ф. 158, оп. 1 проверить сметы и переписку об училищах. Заголовки по этим сёлам ещё не установлены.
+
 ## Земское училище в расходах 1912 года
 
 В [отчёте Городищенской уездной земской управы за 1912 г.](https://search.rsl.ru/ru/record/01003847750) Базарная Кеньша дважды появляется в школьных расходах. Назначение обеих сумм устанавливается по предыдущему развороту.
