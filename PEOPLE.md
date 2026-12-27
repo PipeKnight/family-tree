@@ -225,6 +225,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентина Петровна Черепанова |  | Черепанова Валентина Петровна |
 | Валентина Покровская |  |  |
 | Валентина Филасовна Немыкина | Valentina Filasovna Nemykina | Немыкина Валентина Филасовна |
+| Валентина Филасьевна Немыкина | Valentina Filasevna Nemykina | Немыкина Валентина Филасьевна |
 | Валерий Валентинович Масленников | Valerii Valentinovich Maslennikov | Масленников Валерий Валентинович |
 | Валя | Valya |  |
 | Варвара | Varvara |  |
@@ -310,8 +311,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Галина Васильевна Неустроева | Galina Vasilyevna Neustroeva | Неустроева Галина Васильевна |
 | Галина Ивановна Неустроева | Galina Ivanovna Neustroeva | Неустроева Галина Ивановна |
 | Галина Кнутарева |  |  |
+| Галина Неустроева | Galina Neustroeva |  |
 | Галина Павловна Масленникова | Galina Pavlovna Maslennikova | Масленникова Галина Павловна |
 | Галина Петровна Ломанова | Galina Petrovna Lomanova | Ломанова Галина Петровна |
+| Галина Тимофеевна Неустроева | Galina Timofeevna Neustroeva | Неустроева Галина Тимофеевна |
 | Галина Шахнозарова |  |  |
 | Галя | Galya |  |
 | Геннадий Валентинович Масленников | Gennadiy Valentinovich Maslennikov | Масленников Геннадий Валентинович |
@@ -511,6 +514,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Константинов Ломонов | Ivan Konstantinov Lomonov | Ломонов Иван Константинов |
 | Иван Ламанов | Ivan Lamanov |  |
 | Иван Максимов Масленников | Ivan Maksimov Maslennikov | Масленников Иван Максимов |
+| Иван Неустроев | Ivan Neustroev |  |
 | Иван Нефедов | Ivan Nefedov |  |
 | Иван Никандрович Неустроев | Ivan Nikandrovich Neustroev | Неустроев Иван Никандрович |
 | Иван Николаев | Ivan Nikolayev |  |
@@ -634,6 +638,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ларион Родионов | Larion Rodionov |  |
 | Лев Давыдов Фокин | Lev Davydov Fokin | Фокин Лев Давыдов |
 | Лев Тимофеев | Lev Timofeev |  |
+| Лена Неустроева | Lena Neustroeva |  |
 | Леонид Васильевич Неустроев | Leonid Vasilevich Neustroev | Неустроев Леонид Васильевич |
 | Леонид Никандрович Неустроев | Leonid Nikandrovich Neustroev | Неустроев Леонид Никандрович |
 | Леонид Петрович Ломанов | Leonid Petrovich Lomanov | Ломанов Леонид Петрович |
@@ -766,6 +771,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Иванович Неустроев | Mikhail Ivanovich Neustroev | Неустроев Михаил Иванович |
 | Михаил Иоаннов | Mikhail Ioannov |  |
 | Михаил Михайлов Шпанов | Mihail Mihaylov Shpanov | Шпанов Михаил Михайлов |
+| Михаил Неустроев | Mikhail Neustroev |  |
 | Михаил Никандрович Неустроев | Mikhail Nikandrovich Neustroev | Неустроев Михаил Никандрович |
 | Михаил Николаев Неустроев | Mikhail Nikolaev Neustroev | Неустроев Михаил Николаев |
 | Михаил Осипович Лупашин | Mikhail Osipovich Lupashin | Лупашин Михаил Осипович |
@@ -798,6 +804,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Наталья Иванова | Natalya Ivanova |  |
 | Наталья Ивановна Лупашина | Natalya Ivanovna Lupashina | Лупашина Наталья Ивановна |
 | Наталья Кнутарев |  |  |
+| Наташа Неустроева | Natasha Neustroeva |  |
 | Неизвестно Покровская |  |  |
 | Неизвестно Силачёв |  |  |
 | Неизвестно Шабалин |  |  |
@@ -825,6 +832,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Иванович Неустроев | Nikolay Ivanovich Neustroev | Неустроев Николай Иванович |
 | Николай Кузьмич Немыкин | Nikolay Kuzmich Nemykin | Немыкин Николай Кузьмич |
 | Николай Ломанов | Nikolay Lomanov |  |
+| Николай Немыкин | Nikolay Nemykin |  |
+| Николай Неустроев | Nikolay Neustroev |  |
 | Николай Никандрович Неустроев | Nikolay Nikandrovich Neustroev | Неустроев Николай Никандрович |
 | Николай Павлов Шибанов | Nikolay Pavlov Shibanov | Шибанов Николай Павлов |
 | Николай Петров | Nikolay Petrov |  |
@@ -899,7 +908,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Михаилова | Pelagiya Mikhailova |  |
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
 | Петр | Petr |  |
+| Петр Васильевич Неустроев | Petr Vasilevich Neustroev | Неустроев Петр Васильевич |
 | Петр Меринов | Petr Merinov |  |
+| Петр Неустроев | Petr Neustroev |  |
 | Петр Харлампиевич Меринов | Petr Kharlampievich Merinov | Меринов Петр Харлампиевич |
 | Петр Харлампович Меринов | Petr Kharlampovich Merinov | Меринов Петр Харлампович |
 | Платон Ильин | Platon Ilyin |  |
@@ -1022,6 +1033,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Таисья | Taisya |  |
 | Таисья Васильевна Неустроева | Taisya Vasilyevna Neustroeva | Неустроева Таисья Васильевна |
 | Таисья Неустроева | Taisya Neustroeva |  |
+| Тамара Неустроева | Tamara Neustroeva |  |
 | Тамара Петровна Костенко | Tamara Petrovna Kostenko | Костенко Тамара Петровна |
 | Татиана Иванова | Tatiana Ivanova |  |
 | Татиана Ивановна Кулагина | Tatiana Ivanovna | Кулагина Татиана Ивановна |
@@ -1056,6 +1068,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ульяна Кирилова | Ulyana Kirilova |  |
 | Устина Карповна | Ustina Karpovna |  |
 | Фаиза Никит. Неустроева | Faiza Nikit. Neustroeva | Неустроева Фаиза Никит. |
+| Федор Неустроев | Fedor Neustroev |  |
 | Федор Павлович Немыкин | Fedor Pavlovich Nemykin | Немыкин Федор Павлович |
 | Федор Сергеевич Лупашин | Fedor Sergeevich Lupashin | Лупашин Федор Сергеевич |
 | Федосия Арсенова | Fedosija Arsjenova |  |
@@ -1110,6 +1123,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Харлампий Карнилов | Harlampiy Karnilov |  |
 | Харлампий Моисеевич Меринов | Kharlampiy Moiseevich Merinov | Меринов Харлампий Моисеевич |
 | Шура | Shura |  |
+| Юрий Неустроев | Yuriy Neustroev |  |
 | Юрий Покровский |  |  |
 | Юрий Филиппович Отставнов | Yuri Filippovich Otstavnov | Отставнов Юрий Филиппович |
 | Яков | Yakov |  |
