@@ -26384,6 +26384,8 @@
 3 PAGE Документ № 86
 2 SOUR @S5322@
 3 PAGE Именная карточка № 2589, награды
+1 SOUR @S6115@
+2 PAGE Возможное совпадение по ФИО, званию и месту рождения. Без года рождения нельзя выбрать между тёзками.
 0 @I5929@ INDI
 1 NAME Николай Иванович /Неустроев/
 2 GIVN Николай Иванович
@@ -27636,6 +27638,7 @@
 1 FAMC @F5763@
 1 BIRT
 2 DATE 1921
+2 PLAC село Шигаево
 2 SOUR @S5354@
 3 PAGE Д. 33, л. 57 об.–58, хозяйство № 49, строка 3
 2 SOUR @S5355@
@@ -27643,6 +27646,34 @@
 2 SOUR @S5356@
 3 PAGE В карточке другой год рождения, 1920
 2 NOTE В книге и в юбилейной картотеке указан 1921 год. Число и месяц из районной карточки на этот год не перенесены.
+1 SOUR @S6116@
+2 PAGE ФИО, звание и Шигаево совпадают с карточкой № 2401. В описи нет года рождения.
+1 SOUR @S6118@
+1 DEAT
+2 DATE 30 OCT 1995
+2 PLAC село Битки, Сузунский район, Новосибирская область, Россия
+2 SOUR @S5356@
+3 PAGE Карточка № 2401. Причина, дата и место выбытия. Место погребения не указано.
+1 EVEN
+2 _MILITARY Y
+2 TYPE Служба в РККА
+2 DATE 19 DEC 1941
+2 _PUBLIC_DETAIL По книге, с 19 декабря 1941 г. отсутствует по причине службы. В районной карточке год призыва 1939.
+2 SOUR @S5354@
+3 PAGE Двор 49, строка 3, графы 24–27. Отметка об отсутствии на 1 января и 1 июля 1942 г.
+2 SOUR @S5356@
+3 PAGE Рядовой, 808 сп 394 сд. Демобилизация в феврале 1942 г. по карточке. Даты требуют сверки.
+1 EVEN
+2 _MILITARY Y
+2 TYPE Орден Отечественной войны I степени
+2 DATE 23 DEC 1985
+2 SOUR @S5355@
+3 PAGE № 189, дата по указателю
+2 SOUR @S5356@
+3 PAGE Награды
+1 NOTE По карточке № 2401 родился 17.09.1920. На 01.07.1942 в книге повторена дата отсутствия, хотя в карточке указана демобилизация в феврале.
+2 SOUR @S5354@
+2 SOUR @S5356@
 0 @I5968@ INDI
 1 NAME Сергей /Неустроев/
 2 GIVN Сергей
@@ -34941,6 +34972,110 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6114@
+0 @I6405@ INDI
+1 NAME Иван Филатович /Немыкин/
+2 GIVN Иван Филатович
+2 SURN Немыкин
+2 ROMN Ivan Filatovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Filatovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6119@
+1 BIRT
+2 DATE 1896
+2 PLAC село Белоглазово
+2 SOUR @S6119@
+1 DEAT
+2 DATE 3 OCT 1937
+2 SOUR @S6119@
+2 SOUR @S6125@
+0 @I6406@ INDI
+1 NAME Никифор Александрович /Немыкин/
+2 GIVN Никифор Александрович
+2 SURN Немыкин
+2 ROMN Nikifor Aleksandrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Aleksandrovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6120@
+1 BIRT
+2 DATE 1864
+2 SOUR @S6120@
+0 @I6407@ INDI
+1 NAME Никифор Александрович /Немыкин/
+2 GIVN Никифор Александрович
+2 SURN Немыкин
+2 ROMN Nikifor Aleksandrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Aleksandrovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6121@
+1 BIRT
+2 DATE 1865
+2 PLAC Курская губерния
+2 SOUR @S6121@
+0 @I6408@ INDI
+1 NAME Елена Алексеевна /Немыкина/
+2 GIVN Елена Алексеевна
+2 SURN Немыкина
+2 ROMN Elena Alekseevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Alekseevna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6122@
+1 BIRT
+2 DATE 1901
+2 SOUR @S6122@
+0 @I6409@ INDI
+1 NAME Мария Ивановна /Немыкина/
+2 GIVN Мария Ивановна
+2 SURN Немыкина
+2 ROMN Mariya Ivanovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Ivanovna
+3 SURN Nemykina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6123@
+0 @I6410@ INDI
+1 NAME Николай Иванович /Немыкин/
+2 GIVN Николай Иванович
+2 SURN Немыкин
+2 ROMN Nikolay Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6124@
+0 @I6411@ INDI
+1 NAME Федор Мартисович /Арсенов/
+2 GIVN Федор Мартисович
+2 SURN Арсенов
+2 ROMN Fedor Martisovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Martisovich
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6117@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -38708,4 +38843,51 @@
 1 PUBL 17 декабря. В интервью М. Ершову управляющий вторым отделением Битковского совхоза Леонид Федорович
 2 CONT Арсенов. Ниже «Слова благодарности» почтальону Валентине Владимировне Неустроевой.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/150/3/
+0 @S6115@ SOUR
+1 TITL Архив Сузунского района, ф. 1 Ф, оп. 1, д. 835. Описание портрета
+1 PUBL Каталог фотодокументов. Рядовой Михаил Иванович Неустроев, уроженец Битков. После 1945 г. Год рождения и родители не приведены.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471666272
+0 @S6116@ SOUR
+1 TITL Архив Сузунского района, ф. 1 Ф, оп. 1, д. 945. Описание портрета
+1 PUBL Каталог фотодокументов. Рядовой Дмитрий Артемьевич Неустроев, уроженец Шигаева. Крайние даты 1942–1995 не определяют дату съёмки.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471689732
+0 @S6117@ SOUR
+1 TITL Архив Сузунского района, ф. 1 Ф, оп. 1, д. 762. Описание портрета
+1 PUBL Каталог фотодокументов. Рядовой Федор Мартисович Арсенов, уроженец Смоленской области. Не позднее 1942 г. Отчество по каталогу.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471665656
+0 @S6118@ SOUR
+1 TITL Сузунский мемориал. Портрет Дмитрия Артемьевича Неустроева в карточке № 2401
+1 PUBL Именной портрет с подписью. Тождество с архивным снимком из д. 945 не установлено.
+1 NOTE https://suzun-spr.ru/residents/neustroev_dmitry-2401/
+0 @S6119@ SOUR
+1 TITL Открытый список. Немыкин Иван Филатович (1896)
+1 PUBL Именной указатель. УВД Томской области и Книга памяти Томской области. Белоглазово. Спецпоселение в 1931 г.
+2 CONT В 1937 г. статистик в Гореловке. Реабилитирован 10 июня 1960 г.
+1 NOTE https://ru.openlist.wiki/Немыкин_Иван_Филатович_%281896%29
+0 @S6120@ SOUR
+1 TITL Открытый список. Немыкин Никифор Александрович (1864)
+1 PUBL Именной указатель. УВД Томской области. Рубцовский район, спецпоселение в Томской области с 1930 г. Не
+2 CONT установлено, тот ли это человек, что в алтайской записи за 1931 г.
+1 NOTE https://ru.openlist.wiki/Немыкин_Никифор_Александрович_%281864%29
+0 @S6121@ SOUR
+1 TITL Открытый список. Немыкин Никифор Александрович (1865)
+1 PUBL Именной указатель. Книга памяти Алтайского края. Уроженец Курской губернии, жил в Белоглазове. Арестован 24
+2 CONT апреля 1931 г. Дело прекращено 8 июня 1931 г. за отсутствием состава преступления.
+1 NOTE https://ru.openlist.wiki/Немыкин_Никифор_Александрович_%281865%29
+0 @S6122@ SOUR
+1 TITL Открытый список. Немыкина Елена Алексеевна (1901)
+1 PUBL Именной указатель. УВД Томской области. Алтайский край. Спецпоселение в Томской области, 1931 г. Состав семьи не указан.
+1 NOTE https://ru.openlist.wiki/Немыкина_Елена_Алексеевна_%281901%29
+0 @S6123@ SOUR
+1 TITL Открытый список. Немыкина Мария Ивановна (1922)
+1 PUBL Именной указатель. УВД Томской области. Алтайский край. Спецпоселение в Томской области, 1931 г. Родители не названы.
+1 NOTE https://ru.openlist.wiki/Немыкина_Мария_Ивановна_%281922%29
+0 @S6124@ SOUR
+1 TITL Открытый список. Немыкин Николай Иванович (1924)
+1 PUBL Именной указатель. УВД Томской области. Алтайский край. Спецпоселение в Томской области, 1931 г. Родители не названы.
+1 NOTE https://ru.openlist.wiki/Немыкин_Николай_Иванович_%281924%29
+0 @S6125@ SOUR
+1 TITL Бессмертный барак. Расстрельные списки. Немыкин Иван Филатович
+1 PUBL Сводная запись. Дата гибели 3 октября 1937 г., реабилитации 10 июня 1960 г. Возможен общий источник с Книгой памяти.
+1 NOTE https://bessmertnybarak.com/rasstrelyannye/nemykin-ivan-filatovich/
 0 TRLR
