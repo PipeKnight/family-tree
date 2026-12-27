@@ -50,6 +50,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр | Aleksandr |  |
 | Александр Андреев | Aleksandr Andreev |  |
 | Александр Васильевич Барышников | Aleksandr Vasilyevich Baryshnikov | Барышников Александр Васильевич |
+| Александр Васильевич Литаврин | Aleksandr Vasilyevich Litavrin | Литаврин Александр Васильевич |
 | Александр Васильевич Неустроев | Aleksandr Vasilevich Neustroev | Неустроев Александр Васильевич |
 | Александр Васильевич Ревягин | Aleksandr Vasilevich Revyagin | Ревягин Александр Васильевич |
 | Александр Владимирович Немыкин | Aleksandr Vladimirovich Nemykin | Немыкин Александр Владимирович |
@@ -318,6 +319,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Минеевич Ревягин | Vasiliy Mineevich Revyagin | Ревягин Василий Минеевич |
 | Василий Немыкин | Vasiliy Nemykin |  |
 | Василий Неустроев | Vasiliy Neustroev |  |
+| Василий Никифорович Литаврин | Vasiliy Nikiforovich Litavrin | Литаврин Василий Никифорович |
 | Василий Осипович Клюкин | Vasiliy Osipovich Klyukin | Клюкин Василий Осипович |
 | Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
 | Василий Сергеев | Vasiliy Sergeev |  |
@@ -374,6 +376,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гавриил Алексеевич Волков | Gavriil Alekseevich Volkov | Волков Гавриил Алексеевич |
 | Гавриил Евфимиевич Шибанов | Gavriil Yefimiyevich | Шибанов Гавриил Евфимиевич |
 | Гавриил Иванович Сурков | Gavriil Ivanovich | Сурков Гавриил Иванович |
+| Гавриил Петрович Мурунов | Gavriil Petrovich Murunov | Мурунов Гавриил Петрович |
 | Гавриил Степанович Неустроев | Gavriil Stepanovich Neustroev | Неустроев Гавриил Степанович |
 | Гавриил Яковлев Кулагин | Gavriil Yakovlev Kulagin | Кулагин Гавриил Яковлев |
 | Гаврил Алексеевич Волков | Gavril Alekseevich Volkov | Волков Гаврил Алексеевич |
@@ -995,6 +998,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай | Nikolay |  |
 | Николай Алексеевич | Nikolay Alekseyevich |  |
 | Николай Афанасьев | Nikolay Afanasyev |  |
+| Николай Васильевич Литаврин | Nikolay Vasilyevich Litavrin | Литаврин Николай Васильевич |
 | Николай Васильевич Лупашин | Nikolai Vasilevich | Лупашин Николай Васильевич |
 | Николай Васильевич Немыкин | Nikolay Vasilyevich Nemykin | Немыкин Николай Васильевич |
 | Николай Васильевич Неустроев | Nikolay Vasilyevich Neustroev | Неустроев Николай Васильевич |
@@ -1216,6 +1220,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Степан Григорьев | Stepan Grigorev |  |
 | Степан Евгеньевич Немыкин | Stepan Evgenyevich Nemykin | Немыкин Степан Евгеньевич |
 | Степан Иванов Лагуткин | Stepan Ivanov | Лагуткин Степан Иванов |
+| Степан Кузьмич Литаврин | Stepan Kuzmich Litavrin | Литаврин Степан Кузьмич |
 | Степан Матвеев Маслеников | Stepan Matveev Maslenikov | Маслеников Степан Матвеев |
 | Степан Минеевич Ревягин | Stepan Mineevich Revyagin | Ревягин Степан Минеевич |
 | Степан Михайлов Шпанов | Stepan Mihaylov Shpanov | Шпанов Степан Михайлов |

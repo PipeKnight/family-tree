@@ -36573,6 +36573,19 @@
 1 SOUR @S6253@
 1 SOUR @S6264@
 1 FAMS @F5851@
+1 SOUR @S6308@
+1 SOUR @S6309@
+1 SOUR @S6315@
+1 ASSO @I6528@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6248@
+2 SOUR @S6310@
+1 ASSO @I6519@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6248@
+2 SOUR @S6303@
 0 @I6490@ INDI
 1 NAME Мария Давыдовна /Мурунова/
 2 GIVN Мария Давыдовна
@@ -36972,10 +36985,39 @@
 3 SURN Murunov
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6287@
 1 SOUR @S6288@
 1 SOUR @S6280@
+1 SOUR @S6303@
+1 SOUR @S6304@
+1 SOUR @S6305@
+1 SOUR @S6306@
+1 SOUR @S6307@
+1 BIRT
+2 DATE 4 JAN 1923
+2 PLAC Бедрино
+2 SOUR @S6303@
+2 SOUR @S6280@
+3 PAGE Дата без места
+2 SOUR @S6287@
+3 PAGE Село, месяц и год
+2 SOUR @S6288@
+3 PAGE Село и год
+1 DEAT
+2 DATE 19 JUN 2011
+2 PLAC село Болтово, Сузунский район, Новосибирская область, Россия
+2 SOUR @S6303@
+1 OCCU Медник ремонтной мастерской Сузунского совхоза
+2 DATE 12 MAR 1981
+2 SOUR @S6305@
+2 SOUR @S6304@
+3 PAGE Профессия и имя в очерке 1976 г.
+1 FAMC @F5858@
+1 ASSO @I6489@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6303@
+2 SOUR @S6248@
 0 @I6520@ INDI
 1 NAME Дмитрий Логинович /Неустроев/
 2 GIVN Дмитрий Логинович
@@ -37120,6 +37162,154 @@
 1 SOUR @S6298@
 1 SOUR @S6299@
 1 SOUR @S6300@
+0 @I6527@ INDI
+1 NAME Гавриил Петрович /Мурунов/
+2 GIVN Гавриил Петрович
+2 SURN Мурунов
+2 ROMN Gavriil Petrovich /Murunov/
+3 TYPE Cyrillic transliteration
+3 GIVN Gavriil Petrovich
+3 SURN Murunov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6302@
+1 FAMS @F5858@
+0 @I6528@ INDI
+1 NAME Иван Гаврилович /Мурунов/
+2 GIVN Иван Гаврилович
+2 SURN Мурунов
+2 ROMN Ivan Gavrilovich /Murunov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Gavrilovich
+3 SURN Murunov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6310@
+1 SOUR @S6311@
+1 SOUR @S6312@
+1 SOUR @S6313@
+1 SOUR @S6314@
+1 ASSO @I6489@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6310@
+2 SOUR @S6248@
+0 @I6529@ INDI
+1 NAME Николай Васильевич /Литаврин/
+2 GIVN Николай Васильевич
+2 SURN Литаврин
+2 ROMN Nikolay Vasilyevich /Litavrin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Vasilyevich
+3 SURN Litavrin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6316@
+1 SOUR @S6317@
+1 SOUR @S6318@
+1 SOUR @S6319@
+1 ASSO @I6530@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6318@
+2 SOUR @S6320@
+0 @I6530@ INDI
+1 NAME Николай Васильевич /Литаврин/
+2 GIVN Николай Васильевич
+2 SURN Литаврин
+2 ROMN Nikolay Vasilyevich /Litavrin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Vasilyevich
+3 SURN Litavrin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6320@
+1 SOUR @S6321@
+1 ASSO @I6529@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6320@
+2 SOUR @S6318@
+0 @I6531@ INDI
+1 NAME Александр Васильевич /Литаврин/
+2 GIVN Александр Васильевич
+2 SURN Литаврин
+2 ROMN Aleksandr Vasilyevich /Litavrin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Vasilyevich
+3 SURN Litavrin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6322@
+1 SOUR @S6323@
+1 ASSO @I6532@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6322@
+2 SOUR @S6324@
+0 @I6532@ INDI
+1 NAME Александр Васильевич /Литаврин/
+2 GIVN Александр Васильевич
+2 SURN Литаврин
+2 ROMN Aleksandr Vasilyevich /Litavrin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Vasilyevich
+3 SURN Litavrin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6324@
+1 ASSO @I6531@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6324@
+2 SOUR @S6322@
+0 @I6533@ INDI
+1 NAME Степан Кузьмич /Литаврин/
+2 GIVN Степан Кузьмич
+2 SURN Литаврин
+2 ROMN Stepan Kuzmich /Litavrin/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Kuzmich
+3 SURN Litavrin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6325@
+1 SOUR @S6326@
+1 SOUR @S6327@
+1 BIRT
+2 DATE 1919
+2 PLAC Ершово
+2 SOUR @S6325@
+1 DEAT
+2 DATE 5 APR 1942
+2 SOUR @S6326@
+2 SOUR @S6325@
+2 SOUR @S6327@
+0 @I6534@ INDI
+1 NAME Василий Никифорович /Литаврин/
+2 GIVN Василий Никифорович
+2 SURN Литаврин
+2 ROMN Vasiliy Nikiforovich /Litavrin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Nikiforovich
+3 SURN Litavrin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6328@
+1 BIRT
+2 DATE 1903
+2 PLAC Ершово
+2 SOUR @S6328@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE 1941
+2 SOUR @S6328@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -41914,4 +42104,130 @@
 1 PUBL Дмитрий Логинович, 05.11.1922. День и месяц как у лейтенанта из Битков, год как у уроженца Артамонова.
 2 CONT Михаил Дмитриевич, 04.03.1925. Мест рождения в списке нет. Сопоставления предположительны.
 1 NOTE https://www.pobediteli.ru/russia/sibir/novosibirskaya/n/nez-neu/index.html
+0 @F5858@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6527@
+1 CHIL @I6519@
+2 SOUR @S6302@
+3 PAGE Около 1920 г. Гавриил Петрович уже работал в сельсовете Бедрина по воспоминаниям 1950 г.
+2 SOUR @S6303@
+3 PAGE Серафим Гаврилович родился там в 1923 г. Родители в карточке не указаны.
+1 SOUR @S6302@
+1 SOUR @S6303@
+1 NOTE Возможный отец по имени, фамилии и работе в селе в годы рождения Серафима. Другой Гавриил не исключён.
+2 CONT Проверить состав двора по Бедринскому сельсовету, ф. 38, оп. 3, д. 3, затем д. 1 и 2, либо по акту рождения.
+0 @S6302@ SOUR
+1 TITL «Большевистская правда», Сузун, 1950, № 72, с. 2. Скан НГОНБ
+1 PUBL 17 сентября. А. Алексеева, «Три десятилетия». Гавриил Петрович Мурунов, секретарь сельсовета села Бедрино.
+2 CONT В очерке указаны 30 лет работы и 11 лет избрания депутатом. Дети не названы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/bolsh_pravda/1950/072/2/
+0 @S6303@ SOUR
+1 TITL «Сузунский Мемориал». Серафим Гаврилович Мурунов, карточка № 2632
+1 PUBL Родился 04.01.1923 в Бедрине. Призван в 1943 г., старший сержант. Умер 19.06.2011 в Болтове.
+2 CONT Карточка с биографией ссылается на те же наградные указатели. Родители не названы.
+1 NOTE https://suzun-spr.ru/residents/murunov-2632/
+0 @S6304@ SOUR
+1 TITL «Новая жизнь», Сузун, 1976, № 139, с. 3. Скан НГОНБ
+1 PUBL 20 ноября. В. Мурзинцев, «Редкая специальность». С. Г. Мурунов, в тексте Серафим Гаврилович, участник войны.
+2 CONT Был слесарем мехтока. Шестой год работает в мастерской племсовхоза. Есть фотография.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1976/139/3/
+0 @S6305@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 30, с. 3. Скан НГОНБ
+1 PUBL 12 марта. Подпись к фото В. Шадрина. Серафим Гаврилович Мурунов, медник мастерской Сузунского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/030/3/
+0 @S6306@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 17, с. 1. Скан НГОНБ
+1 PUBL 11 февраля. В. Тулин. Серафим Мурунов работал машинистом мехтока в первом отделении Болтовского совхоза.
+2 CONT Недавно переведён медником в ремонтную мастерскую. Отчества в заметке нет. Сопоставление по смене профессии.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/017/
+0 @S6307@ SOUR
+1 TITL ГАНО. Р-1020, оп. 2, д. 1758, л. 14. Скан и указатель
+1 PUBL № 57. Серафим Гаврилович Мурунов, машинист. По указателю Сузунский конный завод. 24.03.1970.
+2 CONT Вероятное совпадение с ветераном по ФИО, району и работе машинистом. Года рождения на листе нет.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-14/?tbd=490512
+0 @S6308@ SOUR
+1 TITL ГАНО. Р-1020, оп. 2, д. 1758, л. 11. Скан и указатель
+1 PUBL № 55. Иван Гаврилович Мурунов, прораб. По указателю Битковский зерносовхоз. 24.03.1970.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-11/?tbd=490330
+0 @S6309@ SOUR
+1 TITL «Новая жизнь», Сузун, 1970, № 32, с. 1. Скан НГОНБ
+1 PUBL 17 марта. И. Г. Мурунов, старший прораб Битковского совхоза. Инициалы и должность сопоставлены со списком ГАНО.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1970/032/
+0 @S6310@ SOUR
+1 TITL ГАНО. Р-1020, оп. 1, д. 993, л. 252. Скан и указатель
+1 PUBL № 89. Иван Гаврилович Мурунов, секретарь Лушниковского сельсовета. В строке 1952 г., смысл графы уточняется.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-252/?tbd=724858
+0 @S6311@ SOUR
+1 TITL «Колхозная правда», Сузун, 1956, № 38, с. 1. Скан НГОНБ
+1 PUBL Подпись И. Мурунова, секретаря Лушниковского сельсовета. Отчество и полное имя по наградному списку.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1956/038/
+0 @S6312@ SOUR
+1 TITL «Колхозная правда», Сузун, 1956, № 58, с. 1. Скан НГОНБ
+1 PUBL Подпись И. Мурунова, секретаря Лушниковского сельсовета. Отчество и полное имя по наградному списку.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1956/058/
+0 @S6313@ SOUR
+1 TITL «Колхозная правда», Сузун, 1956, № 61, с. 3. Скан НГОНБ
+1 PUBL Подпись И. Мурунова, секретаря Лушниковского сельсовета. Отчество и полное имя по наградному списку.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1956/061/3/
+0 @S6314@ SOUR
+1 TITL «Колхозная правда», Сузун, 1956, № 131, с. 4. Скан НГОНБ
+1 PUBL Подпись И. Мурунова, секретаря Лушниковского сельсовета. Отчество и полное имя по наградному списку.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1956/131/4/
+0 @S6315@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 133, с. 1. Скан НГОНБ
+1 PUBL Подпись И. Мурунова, председателя рабочего комитета Битковского совхоза. Инициала отчества нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/133/
+0 @S6316@ SOUR
+1 TITL ГАНО. Р-1020, оп. 1, д. 993, л. 245. Скан и указатель
+1 PUBL Строка 29. Николай Васильевич Литаврин, механик-контролёр Караканской МТС.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-245/?tbd=724783
+0 @S6317@ SOUR
+1 TITL ГАНО. Р-1020, оп. 1, д. 946а, л. 46. Скан и указатель
+1 PUBL Николай Васильевич Литаврин, Караканская МТС. Над машинописным «тракториста» от руки «механика».
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-946a-l-46/?tbd=447894
+0 @S6318@ SOUR
+1 TITL ГАНО. Р-1020, оп. 1, д. 953, л. 104. Скан и указатель
+1 PUBL № 39. Николай Васильевич Литаврин, механик Караканской МТС. Медаль «За трудовую доблесть», 11.01.1957.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-953-l-104/?tbd=855124
+0 @S6319@ SOUR
+1 TITL «Колхозная правда», Сузун, 1957, № 12, с. 2. Скан НГОНБ
+1 PUBL В наградном списке Николай Васильевич Литаврин указан трактористом Караканской МТС.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1957/012/2/
+0 @S6320@ SOUR
+1 TITL ГАНО. Р-1020, оп. 2, д. 1758, л. 11. Скан и указатель
+1 PUBL № 54. Николай Васильевич Литаврин, механик Битковского зерносовхоза. 24.03.1970. В № 55 И. Г. Мурунов.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-11/?tbd=490329
+0 @S6321@ SOUR
+1 TITL «Новая жизнь», Сузун, 1971, № 047-048, с. 4. Скан НГОНБ
+1 PUBL 20 апреля. Николай Васильевич Литаврин, заместитель председателя окружной избирательной комиссии
+2 CONT от рабочих и служащих Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1971/047-048/4/
+0 @S6322@ SOUR
+1 TITL ГАНО. Р-1020, оп. 1, д. 1213, л. 37. Скан и указатель
+1 PUBL № 6. Александр Васильевич Литаврин, комбайнер колхоза имени Ленина Сузунского района. 23.06.1966.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1213-l-37/?tbd=815409
+0 @S6323@ SOUR
+1 TITL «Новая жизнь», Сузун, 1966, № 51, с. 3. Скан НГОНБ
+1 PUBL 29 апреля. Александр Васильевич Литаврин от колхозников сельхозартели имени Ленина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/051/3/
+0 @S6324@ SOUR
+1 TITL ГАНО. Р-1020, оп. 1, д. 993, л. 258. Скан и указатель
+1 PUBL Александр Васильевич Литаврин, шофер. В указателе колхоз им. Андреева Ершовского сельсовета.
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-993-l-258/?tbd=724918
+0 @S6325@ SOUR
+1 TITL «Сузунский Мемориал». Степан Кузьмич Литаврин, карточка № 3785
+1 PUBL Родился в 1919 г. в Ершове. Призван 04.09.1939. Умер от ран 05.04.1942. Указано 1390 ад.
+1 NOTE https://suzun-spr.ru/residents/litavrin_st_kuz-3785/
+0 @S6326@ SOUR
+1 TITL ЦАМО. Ф. 58, оп. 18002, д. 804. Указатель POISK.RE
+1 PUBL Степан Кузьмич Литаврин. Сузунский РВК, сержант, 1390 ад, 1919 г. р. Умер от ран 05.04.1942.
+1 NOTE https://poisk.re/loss/54946884
+0 @S6327@ SOUR
+1 TITL Филиал ЦАМО. Картотека ранений. Указатель POISK.RE
+1 PUBL Степан Кузьмич Литаврин. Совпадают ФИО, год рождения, звание и дата смерти. Номер части иной, 1290 ад.
+1 NOTE https://poisk.re/loss/cards/1910438739
+0 @S6328@ SOUR
+1 TITL «Сузунский Мемориал». Василий Никифорович Литаврин, карточка № 3784
+1 PUBL Родился в 1903 г. в Ершове. Сузунский РВК, 04.10.1939. Пропал без вести в 1941 г.
+1 NOTE https://suzun-spr.ru/residents/litavrin_vas_nic-3784/
 0 TRLR

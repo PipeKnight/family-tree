@@ -727,6 +727,13 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(self.example.replace(old, changed))
 
+        serafim = pair.replace("I5928", "I6519").replace("1 FEB 1925", "4 JAN 1923").replace("25 AUG 2012", "19 JUN 2011")
+        fixture = self.example.replace(old, serafim)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "19 JUN 2011")
+        for changed in (serafim.replace("1923", "1924"), serafim.replace("2011", "2012"), serafim.replace("I6519", "I5928")):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, changed))
+
         petr = pair.replace("I5928", "I5955").replace("1 FEB 1925", "26 AUG 1920").replace("25 AUG 2012", "22 APR 2005")
         fixture = self.example.replace(old, petr)
         self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "22 APR 2005")

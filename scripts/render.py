@@ -24,6 +24,7 @@ HISTORICAL_DEATH = 1975
 # Reviewed dates transcribed from headstones and the Suzun memorial for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
 VETTED_HISTORICAL_DATES = {
+    "@I6519@": ("4 JAN 1923", "19 JUN 2011"),  # Suzun Memorial, record 2632
     "@I5955@": ("26 AUG 1920", "22 APR 2005"),
     "@I5967@": ("1921", "30 OCT 1995"),
     "@I5928@": ("1 FEB 1925", "25 AUG 2012"),
