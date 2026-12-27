@@ -30725,6 +30725,7 @@
 1 SOUR @S5683@
 1 SOUR @S5690@
 1 SOUR @S5715@
+1 SOUR @S5822@
 0 @I6144@ INDI
 1 NAME Зоя Архиповна /Неустроева/
 2 GIVN Зоя Архиповна
@@ -30821,6 +30822,16 @@
 1 SOUR @S5731@
 1 SOUR @S5744@
 1 SOUR @S5765@
+1 SOUR @S5818@
+1 SOUR @S5819@
+1 SOUR @S5820@
+1 SOUR @S5821@
+1 ASSO @I6277@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5850@
+2 SOUR @S5818@
+2 SOUR @S5566@
 0 @I6150@ INDI
 1 NAME Василий /Неустроев/
 2 GIVN Василий
@@ -30887,6 +30898,7 @@
 1 SOUR @S5752@
 1 FAMS @F5816@
 1 SOUR @S5805@
+1 SOUR @S5831@
 0 @I6154@ INDI
 1 NAME Юрий /Неустроев/
 2 GIVN Юрий
@@ -30938,6 +30950,11 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5578@
 2 SOUR @S5706@
+1 ASSO @I6275@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5845@
+2 SOUR @S5578@
 0 @I6157@ INDI
 1 NAME Галина Тимофеевна /Неустроева/
 2 GIVN Галина Тимофеевна
@@ -31050,6 +31067,7 @@
 2 SOUR @S5705@
 2 SOUR @S5618@
 2 SOUR @S5739@
+1 SOUR @S5839@
 0 @I6165@ INDI
 1 NAME Галина /Неустроева/
 2 GIVN Галина
@@ -31973,6 +31991,12 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5578@
 2 SOUR @S5706@
+1 ASSO @I6275@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5845@
+2 SOUR @S5844@
+2 SOUR @S5706@
 0 @I6223@ INDI
 1 NAME Галина /Неустроева/
 2 GIVN Галина
@@ -32339,6 +32363,386 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5809@
+0 @I6251@ INDI
+1 NAME Дмитрий /Ревягин/
+2 GIVN Дмитрий
+2 SURN Ревягин
+2 ROMN Dmitriy /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5812@
+1 FAMS @F5819@
+0 @I6252@ INDI
+1 NAME Анна /Немыкина/
+2 GIVN Анна
+2 SURN Немыкина
+2 ROMN Anna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5812@
+1 FAMS @F5819@
+0 @I6253@ INDI
+1 NAME Степан Минеевич /Ревягин/
+2 GIVN Степан Минеевич
+2 SURN Ревягин
+2 ROMN Stepan Mineevich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Mineevich
+3 SURN Revyagin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5840@
+1 SOUR @S5841@
+1 SOUR @S5836@
+1 FAMS @F5820@
+1 FAMS @F5821@
+0 @I6254@ INDI
+1 NAME Татьяна Васильевна /Ревягина/
+2 GIVN Татьяна Васильевна
+2 SURN Ревягина
+2 ROMN Tatyana Vasilevna /Revyagina/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Vasilevna
+3 SURN Revyagina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5840@
+1 FAMS @F5820@
+0 @I6255@ INDI
+1 NAME Анатолий Степанович /Ревягин/
+2 GIVN Анатолий Степанович
+2 SURN Ревягин
+2 ROMN Anatoliy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Stepanovich
+3 SURN Revyagin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5840@
+1 FAMC @F5821@
+0 @I6256@ INDI
+1 NAME Юрий Степанович /Ревягин/
+2 GIVN Юрий Степанович
+2 SURN Ревягин
+2 ROMN Yuriy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuriy Stepanovich
+3 SURN Revyagin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5840@
+1 FAMC @F5821@
+0 @I6257@ INDI
+1 NAME Нина Степановна /Ревягина/
+2 GIVN Нина Степановна
+2 SURN Ревягина
+2 ROMN Nina Stepanovna /Revyagina/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Stepanovna
+3 SURN Revyagina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5840@
+1 FAMC @F5821@
+0 @I6258@ INDI
+1 NAME Валентина Степановна /Ревягина/
+2 GIVN Валентина Степановна
+2 SURN Ревягина
+2 ROMN Valentina Stepanovna /Revyagina/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Stepanovna
+3 SURN Revyagina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5840@
+1 FAMC @F5821@
+0 @I6259@ INDI
+1 NAME Василий Минеевич /Ревягин/
+2 GIVN Василий Минеевич
+2 SURN Ревягин
+2 ROMN Vasiliy Mineevich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Mineevich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5832@
+1 SOUR @S5833@
+1 SOUR @S5847@
+1 SOUR @S5824@
+1 SOUR @S5825@
+1 SOUR @S5835@
+1 FAMS @F5822@
+0 @I6260@ INDI
+1 NAME Виктор Васильевич /Ревягин/
+2 GIVN Виктор Васильевич
+2 SURN Ревягин
+2 ROMN Viktor Vasilevich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Viktor Vasilevich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5832@
+1 SOUR @S5833@
+1 SOUR @S5834@
+1 SOUR @S5837@
+1 FAMC @F5822@
+0 @I6261@ INDI
+1 NAME Анатолий Васильевич /Ревягин/
+2 GIVN Анатолий Васильевич
+2 SURN Ревягин
+2 ROMN Anatoliy Vasilevich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Vasilevich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5832@
+1 FAMC @F5822@
+0 @I6262@ INDI
+1 NAME Мира Васильевна /Ревягина/
+2 GIVN Мира Васильевна
+2 SURN Ревягина
+2 ROMN Mira Vasilevna /Revyagina/
+3 TYPE Cyrillic transliteration
+3 GIVN Mira Vasilevna
+3 SURN Revyagina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5832@
+1 SOUR @S5838@
+1 FAMC @F5822@
+0 @I6263@ INDI
+1 NAME Света Васильевна /Ревягина/
+2 GIVN Света Васильевна
+2 SURN Ревягина
+2 ROMN Sveta Vasilevna /Revyagina/
+3 TYPE Cyrillic transliteration
+3 GIVN Sveta Vasilevna
+3 SURN Revyagina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5832@
+1 FAMC @F5822@
+0 @I6264@ INDI
+1 NAME Александр /Неустроев/
+2 GIVN Александр
+2 SURN Неустроев
+2 ROMN Aleksandr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5810@
+0 @I6265@ INDI
+1 NAME Александр /Неустроев/
+2 GIVN Александр
+2 SURN Неустроев
+2 ROMN Aleksandr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5811@
+0 @I6266@ INDI
+1 NAME Николай /Неустроев/
+2 GIVN Николай
+2 SURN Неустроев
+2 ROMN Nikolay /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5813@
+1 SOUR @S5814@
+0 @I6267@ INDI
+1 NAME Николай Тихонович /Неустроев/
+2 GIVN Николай Тихонович
+2 SURN Неустроев
+2 ROMN Nikolay Tikhonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Tikhonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5815@
+1 SOUR @S5848@
+1 SOUR @S5816@
+1 SOUR @S5817@
+0 @I6268@ INDI
+1 NAME Николай /Неустроев/
+2 GIVN Николай
+2 SURN Неустроев
+2 ROMN Nikolay /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5823@
+0 @I6269@ INDI
+1 NAME Юрий /Неустроев/
+2 GIVN Юрий
+2 SURN Неустроев
+2 ROMN Yuriy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuriy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5826@
+1 SOUR @S5827@
+0 @I6270@ INDI
+1 NAME Нина /Неустроева/
+2 GIVN Нина
+2 SURN Неустроева
+2 ROMN Nina /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5828@
+0 @I6271@ INDI
+1 NAME Петр /Неустроев/
+2 GIVN Петр
+2 SURN Неустроев
+2 ROMN Petr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5829@
+0 @I6272@ INDI
+1 NAME Петр Александрович /Неустроев/
+2 GIVN Петр Александрович
+2 SURN Неустроев
+2 ROMN Petr Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Aleksandrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5817@
+0 @I6273@ INDI
+1 NAME Семен Степанович /Неустроев/
+2 GIVN Семен Степанович
+2 SURN Неустроев
+2 ROMN Semen Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5830@
+0 @I6274@ INDI
+1 NAME Таисья Ивановна /Неустроева/
+2 GIVN Таисья Ивановна
+2 SURN Неустроева
+2 ROMN Taisya Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Taisya Ivanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5837@
+0 @I6275@ INDI
+1 NAME Коля /Немыкин/
+2 GIVN Коля
+2 SURN Немыкин
+2 ROMN Kolya /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Kolya
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5843@
+1 SOUR @S5845@
+1 SOUR @S5844@
+1 ASSO @I6156@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5845@
+2 SOUR @S5578@
+1 ASSO @I6222@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5845@
+2 SOUR @S5844@
+2 SOUR @S5706@
+0 @I6276@ INDI
+1 NAME Антон /Неустроев/
+2 GIVN Антон
+2 SURN Неустроев
+2 ROMN Anton /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Anton
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5846@
+0 @I6277@ INDI
+1 NAME Петр Владимирович /Неустроев/
+2 GIVN Петр Владимирович
+2 SURN Неустроев
+2 ROMN Petr Vladimirovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Vladimirovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5850@
+1 SOUR @S5849@
+1 ASSO @I6149@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5850@
+2 SOUR @S5818@
+2 SOUR @S5566@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -34717,4 +35121,222 @@
 1 TITL «Новая жизнь», Сузун, 1972, № 140, кадр 2. Скан НГОНБ
 1 PUBL 23 ноября. А. Прохоров. Лена Неустроева избрана старостой литературного кружка средней школы № 1.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1972/140/2/
+0 @F5819@ FAM
+1 HUSB @I6251@
+1 WIFE @I6252@
+1 _STATUS CONFIRMED
+1 SOUR @S5812@
+2 PAGE С. 3. Газета свидетельствует о совместной жизни. Регистрация брака не установлена.
+0 @F5820@ FAM
+1 HUSB @I6253@
+1 WIFE @I6254@
+1 MARR Y
+2 SOUR @S5840@
+3 PAGE Строки 1 и 2. Татьяна указана женой главы двора.
+1 _STATUS CONFIRMED
+1 SOUR @S5840@
+0 @F5821@ FAM
+1 HUSB @I6253@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6255@
+2 SOUR @S5840@
+3 PAGE Строка 3, сын главы двора
+1 CHIL @I6256@
+2 SOUR @S5840@
+3 PAGE Строка 4, сын главы двора
+1 CHIL @I6257@
+2 SOUR @S5840@
+3 PAGE Строка 5, дочь главы двора
+1 CHIL @I6258@
+2 SOUR @S5840@
+3 PAGE Строка 6, дочь главы двора
+1 _STATUS CONFIRMED
+1 SOUR @S5840@
+0 @F5822@ FAM
+1 HUSB @I6259@
+1 CHIL @I6260@
+2 SOUR @S5832@
+3 PAGE С. 2. Сын Виктор, студент третьего курса
+2 SOUR @S5833@
+3 PAGE С. 3. Виктор Васильевич и его отец Василий Минеевич
+1 CHIL @I6261@
+2 SOUR @S5832@
+3 PAGE С. 2. Второй сын Анатолий, студент второго курса
+1 CHIL @I6262@
+2 SOUR @S5832@
+3 PAGE С. 2. Мира, сестра Светы, обе беседуют с отцом
+1 CHIL @I6263@
+2 SOUR @S5832@
+3 PAGE С. 2. Света обращается к отцу в заключении очерка
+1 _STATUS CONFIRMED
+1 SOUR @S5832@
+1 SOUR @S5833@
+0 @S5810@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 4, с. 1. Скан НГОНБ
+1 PUBL 8 января. А. Банников. Александр Неустроев, скотник колхоза имени Свердлова, записался на курсы трактористов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/004/
+0 @S5811@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 135, с. 1. Скан НГОНБ
+1 PUBL 12 ноября. М. Колбин. Александр Неустроев на ДТ-54 вывозит удобрения. Отчества нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/135/
+0 @S5812@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 5, с. 3. Скан НГОНБ
+1 PUBL 11 января. «Разменная монета». Фельетон называет Дмитрия Ревягина и Анну Немыкину парой из Шайдурова. Регистрация брака неизвестна.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/005/3/
+0 @S5813@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 6, с. 2. Скан НГОНБ
+1 PUBL 13 января. Николай Неустроев, комсомолец, слесарь второго цеха ЦРММ.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/006/2/
+0 @S5814@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 67, с. 3. Скан НГОНБ
+1 PUBL 4 июня. Слесарь Николай Неустроев, комсомолец ЦРММ.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/067/3/
+0 @S5815@ SOUR
+1 TITL «Колхозная правда», Сузун, 1959, № 13, с. 3. Скан НГОНБ
+1 PUBL Комиссия участка № 1063. Николай Тихонович Неустроев, райкомхоз.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1959/013/3/
+0 @S5816@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 15, с. 1. Скан НГОНБ
+1 PUBL 3 февраля. Николай Тихонович Неустроев от райкомхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/015/
+0 @S5817@ SOUR
+1 TITL «Колхозная правда», Сузун, 1962, № 15, с. 1. Скан НГОНБ
+1 PUBL 2 февраля. Николай Тихонович Неустроев от Сузунского райкомхоза и Петр Александрович Неустроев от парторганизации путьрема-5.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1962/015/
+0 @S5818@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 22, с. 1. Скан НГОНБ
+1 PUBL 19 февраля. Битковский округ № 150. Петр Васильевич Неустроев, 1913 года рождения, слесарь Шарчинского зерносовхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/022/
+0 @S5819@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 28, с. 1. Скан НГОНБ
+1 PUBL 5 марта. Петр Васильевич Неустроев, кандидат в областной Совет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/028/
+0 @S5820@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 77, с. 1. Скан НГОНБ
+1 PUBL 28 июня. Петр Васильевич Неустроев, слесарь Шарчинского совхоза. Портрет и сообщение об избрании в областной Совет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/077/
+0 @S5821@ SOUR
+1 TITL «Колхозная правда», Сузун, 1962, № 5, с. 1. Скан НГОНБ
+1 PUBL 10 января. И. Рыжков. Петр Неустроев в числе передовиков ремонта в Шарчинском совхозе за декабрь.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1962/005/
+0 @S5822@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 61, с. 2. Скан НГОНБ
+1 PUBL 21 мая. Леонид Неустроев, механизатор первого отделения Шарчинского совхоза. Сев 18 мая.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/061/2/
+0 @S5823@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 92, с. 3. Скан НГОНБ
+1 PUBL 2 августа. С. Карпов. Николай Неустроев, уборка в первом отделении Шарчинского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/092/3/
+0 @S5824@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 105, с. 1. Скан НГОНБ
+1 PUBL 1 сентября. Доска почёта. Василий Минеевич Ревягин, машинист лафетной жатки первого отделения Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/105/
+0 @S5825@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 109, с. 1. Скан НГОНБ
+1 PUBL 10 сентября. Василий Минеевич Ревягин и Илья Егорович Голубенко. У каждого по 500 га.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/109/
+0 @S5826@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 133, с. 2. Скан НГОНБ
+1 PUBL 7 ноября. Скотники Артамоновского отделения Александр Агафонов и Юрий Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/133/2/
+0 @S5827@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 154, с. 3. Скан НГОНБ
+1 PUBL 29 декабря. А. Агафонов и Ю. Неустроев. Сопоставление по паре работников.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/154/3/
+0 @S5828@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 142, с. 2. Скан НГОНБ
+1 PUBL 29 ноября. «Зимний старт». Лыжница Нина Неустроева, Битковская средняя школа.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/142/2/
+0 @S5829@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 152, с. 1. Скан НГОНБ
+1 PUBL 24 декабря. В. Володин, «Семена будут!». Моторист Петр Неустроев из третьего отделения Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/152/
+0 @S5830@ SOUR
+1 TITL «Колхозная правда», Сузун, 1962, № 35, с. 1. Скан НГОНБ
+1 PUBL 21 марта. «За расцвет жизни». Сообщение из Битков. Пенсионер Семен Степанович Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1962/035/
+0 @S5831@ SOUR
+1 TITL «Колхозная правда», Сузун, 1962, № 39, с. 2. Скан НГОНБ
+1 PUBL 30 марта. Виктор Неустроев избран в комиссию партийного контроля мебельной фабрики. Сопоставление по имени,
+2 CONT предприятию и партийной работе.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1962/039/2/
+0 @S5832@ SOUR
+1 TITL «Колхозная правда», Сузун, 1959, № 134, с. 2. Скан НГОНБ
+1 PUBL В. Майстер, «Рулевой страды жаркой». Василий Минеевич Ревягин. Сыновья Виктор и Анатолий, сёстры Мира и Света в разговоре с отцом.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1959/134/2/
+0 @S5833@ SOUR
+1 TITL «Новая жизнь», Сузун, 1966, № 58, с. 3. Скан НГОНБ
+1 PUBL Виктор Васильевич Ревягин и его отец Василий Минеевич. Работа вместе на битковских полях, поступление в институт.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1966/058/3/
+0 @S5834@ SOUR
+1 TITL «Новая жизнь», Сузун, 1963, № 90, с. 2. Скан НГОНБ
+1 PUBL Фото П. Иванова. Виктор Васильевич Ревягин после института стал агрономом второго отделения Битковского совхоза, затем бригадиром.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1963/090/2/
+0 @S5835@ SOUR
+1 TITL «Новая жизнь», Сузун, 1963, № 60, с. 1. Скан НГОНБ
+1 PUBL Коллега называет Василия Минеевича Ревягина участковым механиком бывшей Караканской МТС.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1963/060/
+0 @S5836@ SOUR
+1 TITL «Большевистская правда», Сузун, 1946, № 3, с. 3. Скан НГОНБ
+1 PUBL Степан Минеевич Ревягин, заведующий МТМ. Сопоставление по полному имени и району.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/bolsh_pravda/1946/003/3/
+0 @S5837@ SOUR
+1 TITL «Новая жизнь», Сузун, 1965, № 61, с. 2. Скан НГОНБ
+1 PUBL Таисья Ивановна Неустроева, почтальон села Шарчино. В том же выпуске упомянут агроном Виктор Васильевич Ревягин.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1965/061/2/
+0 @S5838@ SOUR
+1 TITL «Колхозная правда», Сузун, 1961, № 136, с. 2. Скан НГОНБ
+1 PUBL П. Андреев. Мира Ревягина, десятиклассница Битковской средней школы, практика на ферме.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1961/136/2/
+0 @S5839@ SOUR
+1 TITL «Колхозная правда», Сузун, 1960, № 8, с. 3. Скан НГОНБ
+1 PUBL 20 января. М. Фиринец, заведующий МТМ Шарчинского совхоза. Николай Михайлович Неустроев и Геннадий Букоткин, слесари моторного цеха.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1960/008/3/
+0 @S5843@ SOUR
+1 TITL «Колхозная правда», Сузун, 1959, № 95, с. 3. Скан НГОНБ
+1 PUBL 9 августа. «Труд колхозников оплачивается по-новому». Коля Немыкин и Коля Сазонов на каникулах, колхоз имени Сталина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1959/095/3/
+0 @S5844@ SOUR
+1 TITL «Колхозная правда», Сузун, 1959, № 105, с. 3. Скан НГОНБ
+1 PUBL 2 сентября. «Досадные помехи». Третья бригада колхоза имени Сталина расположена в посёлке Земледелец.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1959/105/3/
+0 @S5845@ SOUR
+1 TITL «Колхозная правда», Сузун, 1960, № 86, с. 1. Скан НГОНБ
+1 PUBL 20 июля. Ф. Вист, заместитель бригадира по технике третьей бригады колхоза имени Сталина. На сенокосе школьник Коля Немыкин.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1960/086/
+0 @S5846@ SOUR
+1 TITL «Колхозная правда», Сузун, 1960, № 29, с. 3. Скан НГОНБ
+1 PUBL 9 марта. А. Панасюк. Скотник Антон Неустроев, первое отделение Шарчинского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1960/029/3/
+0 @S5847@ SOUR
+1 TITL «Колхозная правда», Сузун, 1960, № 106, с. 1. Скан НГОНБ
+1 PUBL 4 сентября. В. Майстер. На косовице Леонид Филиппович Палецкий и Василий Минеевич Ревягин.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1960/106/
+0 @S5848@ SOUR
+1 TITL «Колхозная правда», Сузун, 1960, № 148, с. 1. Скан НГОНБ
+1 PUBL 27 ноября. Николай Тихонович Неустроев от рабочих и служащих райкомхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1960/148/
+0 @S5849@ SOUR
+1 TITL «Колхозная правда», Сузун, 1960, № 151, с. 3. Скан НГОНБ
+1 PUBL 4 декабря. И. Рыжков, главный инженер Шарчинского совхоза. Слесарь Петр Неустроев ремонтирует муфты сцепления и валы фрикционов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1960/151/3/
+0 @S5850@ SOUR
+1 TITL «Колхозная правда», Сузун, 1960, № 157, с. 1. Скан НГОНБ
+1 PUBL 21 декабря. И. Алешин. Шарчинский совхоз. Слесарь Петр Владимирович Неустроев, ремонт задних мостов.
+2 CONT Отчество в заметке повторено дважды.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/kolhoznaya_pravda/1960/157/
+0 @S5840@ SOUR
+1 TITL Битковский сельсовет. Двор Степана Минеевича Ревягина. Строки 1–6
+1 PUBL Похозяйственная книга, цифровой образ при карточке Сузунского мемориала. Ф. 40, оп. 3, д. 47, л. 15 по подписи.
+1 NOTE https://suzun-spr.ru/residents/revyagin-2872/
+1 NOTE В имени файла 1945–1947 гг., в каталоге 1943–1945 гг. Проверить нумерацию по обложке. Годы членов двора прочитаны по строкам.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471587489
+0 @S5841@ SOUR
+1 TITL Ревягин Степан Минеевич. Учётная карточка. ЦАМО, шкаф 72, ящик 23
+1 PUBL Указатель POISK.RE. 1903 г., Шайдурово. Сверено с карточкой Сузунского мемориала.
+1 NOTE https://poisk.re/awards/cards/1003820873
+0 @S5842@ SOUR
+1 TITL Битковский совхоз. Отделение № 3, п. Караканский. Март–декабрь 1961 г.
+1 PUBL Муниципальный архив Сузунского района. Ф. 86, оп. 2, д. 6. Каталожное описание ведомости устанавливает только место.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471672395
 0 TRLR
