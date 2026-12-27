@@ -27802,6 +27802,7 @@
 1 BIRT
 2 DATE 1925
 1 SOUR @S5572@
+1 SOUR @S6149@
 0 @I5974@ INDI
 1 NAME Леонид Никандрович /Неустроев/
 2 GIVN Леонид Никандрович
@@ -31178,6 +31179,7 @@
 1 SOUR @S5949@
 1 SOUR @S6037@
 1 SOUR @S6036@
+1 SOUR @S6141@
 0 @I6159@ INDI
 1 NAME Тамара /Неустроева/
 2 GIVN Тамара
@@ -32496,6 +32498,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5760@
 1 SOUR @S5996@
+1 SOUR @S6146@
 0 @I6239@ INDI
 1 NAME Любовь Федоровна /Немыкина/
 2 GIVN Любовь Федоровна
@@ -33402,6 +33405,7 @@
 1 SOUR @S6112@
 1 SOUR @S6113@
 1 SOUR @S6114@
+1 SOUR @S6147@
 0 @I6299@ INDI
 1 NAME Леонид Александрович /Арсенов/
 2 GIVN Леонид Александрович
@@ -33829,6 +33833,12 @@
 2 SOUR @S5969@
 2 SOUR @S5970@
 2 SOUR @S6042@
+1 ASSO @I6427@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6042@
+2 SOUR @S6142@
+2 SOUR @S6144@
 0 @I6326@ INDI
 1 NAME Люба
 2 GIVN Люба
@@ -35044,6 +35054,7 @@
 2 DATE 3 OCT 1937
 2 SOUR @S6119@
 2 SOUR @S6125@
+1 SOUR @S6152@
 0 @I6406@ INDI
 1 NAME Никифор Александрович /Немыкин/
 2 GIVN Никифор Александрович
@@ -35259,17 +35270,135 @@
 2 SOUR @S6137@
 2 SOUR @S6010@
 0 @I6421@ INDI
-1 NAME М П /Неустроев/
-2 GIVN М П
+1 NAME Михаил Петрович /Неустроев/
+2 GIVN Михаил Петрович
 2 SURN Неустроев
-2 ROMN M P /Neustroev/
+2 ROMN Mikhail Petrovich /Neustroev/
 3 TYPE Cyrillic transliteration
-3 GIVN M P
+3 GIVN Mikhail Petrovich
 3 SURN Neustroev
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6139@
+1 SOUR @S6142@
+1 SOUR @S6144@
+0 @I6422@ INDI
+1 NAME Людмила /Неустроева/
+2 GIVN Людмила
+2 SURN Неустроева
+2 ROMN Lyudmila /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Lyudmila
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6148@
+0 @I6423@ INDI
+1 NAME Т Ф /Неустроева/
+2 GIVN Т Ф
+2 SURN Неустроева
+2 ROMN T F /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN T F
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6145@
+0 @I6424@ INDI
+1 NAME Т П /Неустроева/
+2 GIVN Т П
+2 SURN Неустроева
+2 ROMN T P /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN T P
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6140@
+1 SOUR @S6146@
+0 @I6425@ INDI
+1 NAME Н И /Неустроева/
+2 GIVN Н И
+2 SURN Неустроева
+2 ROMN N I /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN N I
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6141@
+0 @I6426@ INDI
+1 NAME И Г /Неустроев/
+2 GIVN И Г
+2 SURN Неустроев
+2 ROMN I G /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN I G
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6143@
+0 @I6427@ INDI
+1 NAME Виталий Васильевич /Ревягин/
+2 GIVN Виталий Васильевич
+2 SURN Ревягин
+2 ROMN Vitaliy Vasilevich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vitaliy Vasilevich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6142@
+1 SOUR @S6144@
+1 ASSO @I6325@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6042@
+2 SOUR @S6142@
+2 SOUR @S6144@
+0 @I6428@ INDI
+1 NAME Тамара /Неустроева/
+2 GIVN Тамара
+2 SURN Неустроева
+2 ROMN Tamara /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tamara
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6148@
+0 @I6429@ INDI
+1 NAME Сергей /Неустроев/
+2 GIVN Сергей
+2 SURN Неустроев
+2 ROMN Sergey /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6150@
+0 @I6430@ INDI
+1 NAME Александр /Неустроев/
+2 GIVN Александр
+2 SURN Неустроев
+2 ROMN Aleksandr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6151@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -39152,4 +39281,62 @@
 1 PUBL 16 декабря. В обсуждении докладов участвовал механизатор Битковского совхоза М. П. Неустроев. Начальником
 2 CONT станции Сузун назван следующий участник.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/150/
+0 @S6140@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 15, кадр 3. Скан НГОНБ
+1 PUBL 4 февраля. Н. Данилов. В обзоре за 1981 г. Т. П. Неустроева, техник Шигаевского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/015/3/
+0 @S6141@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 24, кадр 3. Скан НГОНБ
+1 PUBL 25 февраля. «Спасибо доктору». Галина Ивановна Неустроева работает в Шарчинской участковой больнице. В.
+2 CONT Майстер, «По направлению совхоза». Н. И. Неустроева, заместитель главного бухгалтера.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/024/3/
+0 @S6142@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 63, кадр 2. Скан НГОНБ
+1 PUBL 25 мая. Кандидаты в депутаты. Округ № 58, Михаил Петрович Неустроев, 1954 г. р., тракторист Битковского
+2 CONT совхоза. Округ № 53, Виталий Васильевич Ревягин, 1935 г. р., главный агроном колхоза имени Ленина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/063/2/
+0 @S6143@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 63, кадр 3. Скан НГОНБ
+1 PUBL 25 мая. Таблица результатов животноводов, блок «Битковский». Между Н. П. Чувашовым и В. С. Колбиным указан И. Г. Неустроев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/063/3/
+0 @S6144@ SOUR
+1 TITL «Новая жизнь», Сузун, 1982, № 76, кадр 3. Скан НГОНБ
+1 PUBL 24 июня. Депутаты Сузунского районного совета. Михаил Петрович Неустроев, тракторист Битковского совхоза,
+2 CONT округ № 58. Виталий Васильевич Ревягин, главный агроном колхоза имени Ленина, округ № 53.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1982/076/3/
+0 @S6145@ SOUR
+1 TITL «Новая жизнь», Сузун, 1983, № 36, кадр 3. Скан НГОНБ
+1 PUBL 24 марта. «Служба отчетности не всегда на должном уровне». Т. Ф. Неустроева, заместитель главного бухгалтера совхоза «Шигаевский».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1983/036/3/
+0 @S6146@ SOUR
+1 TITL «Новая жизнь», Сузун, 1985, № 13, кадр 3. Скан НГОНБ
+1 PUBL 29 января. В таблице Т. П. Неустроева, Шигаевский совхоз, и П. И. Неустроев, Маюровский. В тексте на той же
+2 CONT полосе у сотрудницы Шигаевского совхоза инициалы Н. П. Разночтение сохранено.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1985/013/3/
+0 @S6147@ SOUR
+1 TITL «Новая жизнь», Сузун, 1985, № 25, кадр 1. Скан НГОНБ
+1 PUBL 25 февраля. Л. Ф. Арсенов, председатель избирательной комиссии на участке в Битковском доме культуры.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1985/025/
+0 @S6148@ SOUR
+1 TITL «Новая жизнь», Сузун, 1985, № 26, кадр 3. Скан НГОНБ
+1 PUBL 28 февраля. Т. Герасимова, «Наперекор трудностям». Людмила Неустроева в первом отделении Битковского
+2 CONT совхоза. В соседнем материале Т. Виль из Плосковского отделения Шарчинского совхоза названа Тамара Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1985/026/3/
+0 @S6149@ SOUR
+1 TITL «Новая жизнь», Сузун, 1987, № 64, кадр 2. Скан НГОНБ
+1 PUBL 28 мая. Перечень ветеранов Холодненского совхоза. Среди них Михаил Никандрович Неустроев. Год рождения и родители не напечатаны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/064/2/
+0 @S6150@ SOUR
+1 TITL «Новая жизнь», Сузун, 1987, № 77, кадр 1. Скан НГОНБ
+1 PUBL 27 июня. Звенья Сергея Маслова и Сергея Неустроева в Шигаевском совхозе.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/077/
+0 @S6151@ SOUR
+1 TITL «Новая жизнь», Сузун, 1987, № 77, кадр 2. Скан НГОНБ
+1 PUBL 27 июня. Александр Неустроев, водитель Шарчинского совхоза. Отчества нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/077/2/
+0 @S6152@ SOUR
+1 TITL «Последний адрес». Выдача по месту проживания, Иван Филатович Немыкин
+1 PUBL Сводная запись по Книге памяти Томской области. Родился в Белоглазове в 1896 г. Указана Гореловка Чаинского
+2 CONT района. Состав семьи не приведён.
+1 NOTE https://www.poslednyadres.ru/order_sign/isobject/826/?params%5Bdir%5D=d&params%5Blst%5D=products&params%5Bsort%5D=LIVE_PLACE
 0 TRLR
