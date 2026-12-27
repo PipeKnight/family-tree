@@ -35131,6 +35131,11 @@
 2 SOUR @S6119@
 2 SOUR @S6125@
 1 SOUR @S6152@
+1 ASSO @I6470@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6209@
+2 SOUR @S6119@
 0 @I6406@ INDI
 1 NAME Никифор Александрович /Немыкин/
 2 GIVN Никифор Александрович
@@ -35161,6 +35166,11 @@
 1 BIRT
 2 DATE 1865
 2 PLAC Курская губерния
+2 SOUR @S6121@
+1 ASSO @I6469@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6208@
 2 SOUR @S6121@
 0 @I6408@ INDI
 1 NAME Елена Алексеевна /Немыкина/
@@ -35984,6 +35994,171 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6205@
+0 @I6467@ INDI
+1 NAME Иван Никитович /Немыкин/
+2 GIVN Иван Никитович
+2 SURN Немыкин
+2 ROMN Ivan Nikitovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Nikitovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6206@
+1 ASSO @I6477@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6206@
+2 SOUR @S6216@
+2 SOUR @S6217@
+0 @I6468@ INDI
+1 NAME Филипп Никитович /Немышин/
+2 GIVN Филипп Никитович
+2 SURN Немышин
+2 ROMN Filipp Nikitovich /Nemyshin/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Nikitovich
+3 SURN Nemyshin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6207@
+0 @I6469@ INDI
+1 NAME Никифор Александрович /Немыкин/
+2 GIVN Никифор Александрович
+2 SURN Немыкин
+2 ROMN Nikifor Aleksandrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Aleksandrovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6208@
+1 ASSO @I6407@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6208@
+2 SOUR @S6121@
+0 @I6470@ INDI
+1 NAME Александр Филатович /Немыкин/
+2 GIVN Александр Филатович
+2 SURN Немыкин
+2 ROMN Aleksandr Filatovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Filatovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6209@
+1 ASSO @I6405@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6209@
+2 SOUR @S6119@
+0 @I6471@ INDI
+1 NAME Дмитрий Трофимович /Немыкин/
+2 GIVN Дмитрий Трофимович
+2 SURN Немыкин
+2 ROMN Dmitriy Trofimovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Trofimovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6210@
+1 ASSO @I6472@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6210@
+2 SOUR @S6211@
+0 @I6472@ INDI
+1 NAME Трофим Алекс /Нимыкин/
+2 GIVN Трофим Алекс
+2 SURN Нимыкин
+2 ROMN Trofim Aleks /Nimykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Trofim Aleks
+3 SURN Nimykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6211@
+1 ASSO @I6471@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6210@
+2 SOUR @S6211@
+0 @I6473@ INDI
+1 NAME Иван Павлович /Немыкин/
+2 GIVN Иван Павлович
+2 SURN Немыкин
+2 ROMN Ivan Pavlovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Pavlovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6212@
+0 @I6474@ INDI
+1 NAME Лука Парфенович /Неустроев/
+2 GIVN Лука Парфенович
+2 SURN Неустроев
+2 ROMN Luka Parfenovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Luka Parfenovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6213@
+0 @I6475@ INDI
+1 NAME Петр /Немыкин/
+2 GIVN Петр
+2 SURN Немыкин
+2 ROMN Petr /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6214@
+0 @I6476@ INDI
+1 NAME Кузьма Филиппович /Немыкин/
+2 GIVN Кузьма Филиппович
+2 SURN Немыкин
+2 ROMN Kuzma Filippovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Kuzma Filippovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6215@
+0 @I6477@ INDI
+1 NAME Никита Филипов /Немыкин/
+2 GIVN Никита Филипов
+2 SURN Немыкин
+2 ROMN Nikita Filipov /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikita Filipov
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6216@
+1 SOUR @S6217@
+1 ASSO @I6467@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6206@
+2 SOUR @S6216@
+2 SOUR @S6217@
 0 @F5790@ FAM
 1 _STATUS CONFIRMED
 1 WIFE @I6026@
@@ -40238,4 +40413,52 @@
 1 TITL «Новая жизнь», Сузун, 1984, № 111, кадр 3. Скан НГОНБ
 1 PUBL 15 сентября. В таблице по Битковскому совхозу Л. Н. Зиндяева. Полного имени и родных нет.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1984/111/3/
+0 @S6206@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Немыкин Иван Никитович
+1 PUBL Мышланское, Битковская волость, Барнаульский уезд. В поле даты поселения «1887». Анкеты села в ф. 233, оп. 1, д. 232.
+1 NOTE https://altarchives.ru/census1917/672791835
+0 @S6207@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Немышин Филипп Никитович
+1 PUBL Мышланское, Битковская волость, Барнаульский уезд. В поле даты поселения «старожил». Анкеты села в ф. 233, оп. 1, д. 232.
+1 NOTE https://altarchives.ru/census1917/672791115
+0 @S6208@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Немыкин Никифор Александрович
+1 PUBL Белоглазово, Чарышская волость, Змеиногорский уезд. В поле даты поселения «1892».
+1 NOTE https://altarchives.ru/census1917/689468915
+0 @S6209@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Немыкин Александр Филатович
+1 PUBL Белоглазово, Чарышская волость, Змеиногорский уезд. В поле даты поселения «1829».
+1 NOTE https://altarchives.ru/census1917/689468555
+0 @S6210@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Немыкин Дмитрий Трофимович
+1 PUBL Белоглазово, Чарышская волость, Змеиногорский уезд. В поле даты поселения «1893».
+1 NOTE https://altarchives.ru/census1917/689468675
+0 @S6211@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Нимыкин Трофим Алекс.
+1 PUBL Белоглазово, Чарышская волость, Змеиногорский уезд. В поле даты поселения «1884». Отчество сокращено.
+1 NOTE https://altarchives.ru/census1917/689468795
+0 @S6212@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Немыкин Иван Павлович
+1 PUBL Шайдурова, Верх-Чингисская волость, Барнаульский уезд. В поле даты поселения «1907».
+1 NOTE https://altarchives.ru/census1917/673543755
+0 @S6213@ SOUR
+1 TITL ГААК. Перепись 1917 г. Именной указатель. Неустроев Лука Парфенович
+1 PUBL Чингисы, Верх-Чингисская волость, Барнаульский уезд. В поле даты поселения «старожил».
+1 NOTE https://altarchives.ru/census1917/673425755
+0 @S6214@ SOUR
+1 TITL Социалистическая стройка, 6 марта 1932 г., № 14, с. 3
+1 PUBL НГОНБ. Справа, заметка о фураже. Петр Немыкин из села Бобровки, бригадир и возчик. Отчества нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/soc_stroyka/1932/014/3/
+0 @S6215@ SOUR
+1 TITL Социалистическая стройка, 25 ноября 1938 г., № 66 (635), с. 2
+1 PUBL НГОНБ. Подпись «Союзфото». Кузьма Филиппович Немыкин, конюх и ветсанитар «Искры» Шайдуровского сельсовета.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/soc_stroyka/1938/066/2/
+0 @S6216@ SOUR
+1 TITL ГААК, ф. 3, оп. 1, д. 823, л. 38 об. Немыкин Никита Филипов, 1890 г.
+1 PUBL Алтай-генеалогия, выписка из списка переселенцев. Из Авдеевки Корочанского уезда в Мышланское. Лист не просмотрен.
+1 NOTE https://asp.altaigen.ru/altaimap/index.html?place=ch187
+0 @S6217@ SOUR
+1 TITL ГААК, ф. 3, оп. 1, д. 825, л. 182, № 28. Немыкин Никита Филлипов, 1890 г.
+1 PUBL Алтай-генеалогия, выписка из списка переселенцев. Из Авдеевки Корочанского уезда в Мышланское. Лист не просмотрен.
+1 NOTE https://asp.altaigen.ru/altaimap/index.html?place=ch187
 0 TRLR
