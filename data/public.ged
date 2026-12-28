@@ -41052,6 +41052,58 @@
 3 PAGE Валентина, 1929 г. р., сестра Ивана.
 1 SOUR @S6569@
 1 NOTE Иван, три его брата и сестра. Их родители в семейном перечне не указаны.
+0 @I6709@ INDI
+1 NAME Александр Федорович /Немыкин/
+2 GIVN Александр Федорович
+2 SURN Немыкин
+2 ROMN Aleksandr Fedorovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Fedorovich
+3 SURN Nemykin
+2 SOUR @S6592@
+3 PAGE № 18, графа ФИО и именной указатель.
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1925
+2 SOUR @S6592@
+3 PAGE № 18. Район указан в границах военного времени. Село рождения не названо.
+1 DEAT
+2 DATE 29 SEP 1943
+2 SOUR @S6592@
+3 PAGE № 18, повтор даты из строки № 15.
+1 BURI
+2 PLAC село Луковица, Киевская область, Украинская ССР
+1 NOTE № 18. Первичное захоронение, название по указателю ОБД.
+2 SOUR @S6592@
+1 EVEN
+2 TYPE Призыв на военную службу
+2 NOTE Парфеновский РВК Алтайского края. В списке записан стрелком.
+2 SOUR @S6592@
+3 PAGE № 18, графы должности и военкомата.
+1 FAMC @F5906@
+1 SOUR @S6592@
+0 @I6710@ INDI
+1 NAME Пелагея Яковлевна /Немыкина/
+2 GIVN Пелагея Яковлевна
+2 SURN Немыкина
+2 ROMN Pelageya Yakovlevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Yakovlevna
+3 SURN Nemykina
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 FAMS @F5906@
+1 SOUR @S6592@
+0 @F5906@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6710@
+1 CHIL @I6709@
+2 SOUR @S6592@
+3 PAGE № 18, последняя графа. Родство обозначено словом «мать».
+1 SOUR @S6592@
 0 @F5897@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6685@
@@ -47506,4 +47558,9 @@
 1 TITL Иван Прохорович Булышкин. «Бессмертный барак», № 1870458
 1 PUBL Перепечатка того же выпуска 4. Арест, решение тройки, расстрел 11 марта 1930 г., реабилитация.
 1 NOTE https://bessmertnybarak.com/books/person/1870458/
+0 @S6592@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 18002, д. 161. Именной список безвозвратных потерь, форма № 2, № 18
+1 PUBL ОБД «Мемориал», запись 53216404. Просмотрен скан 00000516.jpg и именной указатель.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=53216404
+1 NOTE Фамилия, имя и отчество матери указаны в правой графе. Дата гибели и место погребения повторены знаками.
 0 TRLR

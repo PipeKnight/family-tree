@@ -86,6 +86,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Тимофеевич Пирожков | Aleksandr Timofeevich Pirozhkov | Пирожков Александр Тимофеевич |
 | Александр Трофимович Арсенов | Aleksandr Trofimovich Arsenov | Арсенов Александр Трофимович |
 | Александр Федорович | Aleksandr Fedorovich |  |
+| Александр Федорович Немыкин | Aleksandr Fedorovich Nemykin | Немыкин Александр Федорович |
 | Александр Федорович Неустроев | Aleksandr Fedorovich Neustroev | Неустроев Александр Федорович |
 | Александр Филатович Немыкин | Aleksandr Filatovich Nemykin | Немыкин Александр Филатович |
 | Александр Филиппович Немыкин | Aleksandr Filippovich Nemykin | Немыкин Александр Филиппович |
@@ -1209,6 +1210,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагея Сергиевна Кулагина | Pelageya Sergievna | Кулагина Пелагея Сергиевна |
 | Пелагея Фёдорова Меринова | Pelageya Fyodorova Merinova | Меринова Пелагея Фёдорова |
 | Пелагея Фёдоровна Меринова | Pelageya Fyodorovna Merinova | Меринова Пелагея Фёдоровна |
+| Пелагея Яковлевна Немыкина | Pelageya Yakovlevna Nemykina | Немыкина Пелагея Яковлевна |
 | Пелагия | Pelagiya |  |
 | Пелагия Андреева | Pelagiya Andreeva |  |
 | Пелагия Иванова | Pelagiya Ivanova |  |
