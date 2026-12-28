@@ -4,6 +4,8 @@
 
 **Статус** — черновик, не отправлен. [Публикация, с. 153](https://dl.liblermont.ru/DL/April_19/Gonenie_na_pravoslavie_Mokshanskij_rajon.pdf/download/Gonenie_na_pravoslavie_Mokshanskij_rajon.pdf#page=154) и [примечание 7 к разделу «Чернозерье»](https://dl.liblermont.ru/DL/April_19/Gonenie_na_pravoslavie_Mokshanskij_rajon.pdf/download/Gonenie_na_pravoslavie_Mokshanskij_rajon.pdf#page=169).
 
+**После ответа.** Если возраст и семейное положение совместимы с одной из дочерей Василия Алексеевича в хозяйстве № 340, проверить [четыре позиции метрик](../research/penza-chernozerye-metrics-gulynin.tsv) и брак. Отчество само по себе не доказывает родство. Этот поиск в обращение не включён.
+
 ### Текст обращения
 
 Здравствуйте!
