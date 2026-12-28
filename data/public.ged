@@ -25983,6 +25983,7 @@
 2 SOUR @S5429@
 2 SOUR @S5430@
 2 SOUR @S1135958@
+1 SOUR @S6853@
 0 @I6046@ INDI
 1 NAME Филипп Иванович /Немыкин/
 2 GIVN Филипп Иванович
@@ -26029,6 +26030,7 @@
 2 NOTE В Книге памяти иная дата — 12 января 1942 г. Дата смерти не установлена.
 2 SOUR @S405085808@
 3 PAGE С. 299
+1 SOUR @S6854@
 0 @I6048@ INDI
 1 NAME Аксинья Петровна /Немыкина/
 2 GIVN Аксинья Петровна
@@ -26084,6 +26086,7 @@
 3 PAGE Пункты 7, 12–15
 2 SOUR @S405085808@
 3 PAGE С. 299
+1 SOUR @S6855@
 0 @I5920@ INDI
 1 NAME Ксенья Петровна /Немыкина/
 2 GIVN Ксенья Петровна
@@ -26519,6 +26522,7 @@
 2 PAGE Строка 2, для различения
 1 NOTE В карточке № 4378 местом захоронения назван Красный Бор Ленинградской области. Проверить по извещению семье.
 1 SOUR @S5323@
+1 SOUR @S6875@
 0 @I5934@ INDI
 1 NAME Анастасия /Неустроева/
 2 GIVN Анастасия
@@ -26845,6 +26849,7 @@
 2 SOUR @S5341@
 3 PAGE Кадр 433, графы 8–10
 1 NOTE В уточнениях Книги Памяти 2003 г. год рождения изменён с 1910 на 1908. Основание поправки не указано.
+1 SOUR @S6888@
 0 @I5946@ INDI
 1 NAME Наталия Герасимовна /Неустроева/
 2 GIVN Наталия Герасимовна
@@ -27642,6 +27647,7 @@
 1 NOTE В карточке военкомата стоит выбытие 08.02.1942. Личность по ней отдельно не установлена.
 1 SOUR @S5352@
 2 PAGE Запись с другим сроком выбытия, без имени жены
+1 SOUR @S6873@
 0 @I5964@ INDI
 1 NAME Просковья Фёдоровна /Неустроева/
 2 GIVN Просковья Фёдоровна
@@ -27860,6 +27866,7 @@
 1 FAMC @F5765@
 1 BIRT
 2 DATE 1923
+1 SOUR @S6876@
 0 @I5973@ INDI
 1 NAME Михаил Никандрович /Неустроев/
 2 GIVN Михаил Никандрович
@@ -29692,6 +29699,7 @@
 2 SOUR @S5441@
 2 SOUR @S5442@
 2 SOUR @S5455@
+1 SOUR @S6886@
 0 @I6062@ INDI
 1 NAME Анна Тим.
 2 GIVN Анна Тим.
@@ -29899,6 +29907,7 @@
 2 _HYPOTHESIS KINSHIP
 2 SOUR @S5437@
 2 SOUR @S5446@
+1 SOUR @S6870@
 0 @I6073@ INDI
 1 NAME Василий Степанович /Неустроев/
 2 GIVN Василий Степанович
@@ -29940,6 +29949,7 @@
 2 TYPE Пропал без вести
 2 DATE FEB 1945
 2 SOUR @S5447@
+1 SOUR @S6866@
 0 @I6074@ INDI
 1 NAME Василий Дмитриевич /Неустроев/
 2 GIVN Василий Дмитриевич
@@ -29970,6 +29980,7 @@
 2 DATE 18 JUL 1942
 2 SOUR @S5450@
 3 PAGE 462 сп 168 сд
+1 SOUR @S6863@
 0 @I6075@ INDI
 1 NAME Фаиза Никит. /Неустроева/
 2 GIVN Фаиза Никит.
@@ -30102,6 +30113,7 @@
 2 PLAC деревня Давыдово, Старорусский район, Новгородская область, Россия
 1 NOTE Даты призыва и выбытия в биографии расходятся с полковым указателем. См. описания обоих источников.
 1 SOUR @S6510@
+1 SOUR @S6878@
 0 @I6082@ INDI
 1 NAME Мария Федоровна /Неустроева/
 2 GIVN Мария Федоровна
@@ -37048,6 +37060,7 @@
 2 _HYPOTHESIS KINSHIP
 2 SOUR @S6233@
 2 SOUR @S6232@
+1 FAMS @F6027@
 0 @I6486@ INDI
 1 NAME Афанасий Анастасьевич /Ревягин/
 2 GIVN Афанасий Анастасьевич
@@ -37711,6 +37724,7 @@
 2 _HYPOTHESIS KINSHIP
 2 SOUR @S6297@
 2 SOUR @S6291@
+1 SOUR @S6865@
 0 @I6526@ INDI
 1 NAME Логин Федорович /Неустроев/
 2 GIVN Логин Федорович
@@ -56950,4 +56964,803 @@
 1 NOTE https://iaoo.ru/files/books/pdf/Spravochnik_ATD.pdf#page=106
 1 NOTE https://iaoo.ru/files/books/pdf/Spravochnik_ATD.pdf#page=115
 1 NOTE https://iaoo.ru/files/books/pdf/Spravochnik_ATD.pdf#page=116
+0 @I7058@ INDI
+1 NAME Павел Данилович /Ревягин/
+2 GIVN Павел Данилович
+2 SURN Ревягин
+2 ROMN Pavel Danilovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Danilovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6891@
+1 BIRT
+2 DATE 1903
+2 SOUR @S6891@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE NOV 1942
+2 SOUR @S6891@
+1 NOTE Указание места рождения в областной книге — «с. Шайдурове». Призван Сузунским РВК 20 ноября 1941.
+2 SOUR @S6891@
+1 FAMC @F6027@
+0 @I7059@ INDI
+1 NAME Анатолий Степанович /Ревягин/
+2 GIVN Анатолий Степанович
+2 SURN Ревягин
+2 ROMN Anatoliy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Stepanovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6890@
+1 ASSO @I6255@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6890@
+2 SOUR @S5840@
+0 @I7060@ INDI
+1 NAME Степан Минеевич /Ревякин/
+2 GIVN Степан Минеевич
+2 SURN Ревякин
+2 ROMN Stepan Mineevich /Revyakin/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Mineevich
+3 SURN Revyakin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6892@
+1 BIRT
+2 DATE 1903
+2 SOUR @S6892@
+1 EVEN
+2 TYPE Демобилизован
+2 DATE 24 AUG 1945
+2 SOUR @S6892@
+1 NOTE Указание места рождения в областной книге — «с. Битки». Призван Сузунским РВК в июне 1941.
+2 SOUR @S6892@
+1 ASSO @I6253@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6892@
+2 SOUR @S6245@
+0 @I7061@ INDI
+1 NAME Николай Павлович /Ревякин/
+2 GIVN Николай Павлович
+2 SURN Ревякин
+2 ROMN Nikolay Pavlovich /Revyakin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Pavlovich
+3 SURN Revyakin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6893@
+1 BIRT
+2 DATE 1923
+2 SOUR @S6893@
+1 DEAT
+2 DATE NOV 1942
+2 SOUR @S6893@
+1 NOTE Указание места рождения в областной книге — «с. Шайдурове». Призван Сузунским РВК 19 декабря 1941.
+2 SOUR @S6893@
+1 ASSO @I7062@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6893@
+2 SOUR @S6894@
+1 ASSO @I7058@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6893@
+2 SOUR @S6891@
+0 @I7062@ INDI
+1 NAME Николай Павлович /Ревякин/
+2 GIVN Николай Павлович
+2 SURN Ревякин
+2 ROMN Nikolay Pavlovich /Revyakin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Pavlovich
+3 SURN Revyakin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6894@
+1 BIRT
+2 DATE 1923
+2 SOUR @S6894@
+1 DEAT
+2 DATE JUN 1942
+2 SOUR @S6894@
+1 NOTE В указателе интервал с 10 по 20 июня 1942 г. У тёзки в областной книге ноябрь.
+2 SOUR @S6894@
+0 @I7063@ INDI
+1 NAME Иван Егорович /Немыкин/
+2 GIVN Иван Егорович
+2 SURN Немыкин
+2 ROMN Ivan Egorovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Egorovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6856@
+1 SOUR @S405085808@
+2 PAGE С. 299. Мышланка.
+1 BIRT
+2 DATE 1905
+2 SOUR @S6856@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE SEP 1941
+2 SOUR @S6856@
+1 NOTE Указание места рождения в областной книге — «с. Мышланка». Призван Сузунским РВК в 1941.
+2 SOUR @S6856@
+0 @I7064@ INDI
+1 NAME Александр Дмитриевич /Неустроев/
+2 GIVN Александр Дмитриевич
+2 SURN Неустроев
+2 ROMN Aleksandr Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Dmitrievich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6857@
+1 BIRT
+2 DATE 1925
+2 SOUR @S6857@
+1 DEAT
+2 DATE 17 JUL 1942
+2 SOUR @S6857@
+1 NOTE Указание места рождения в областной книге — «с. Шигаеве». Призван Сузунским РВК 9 декабря 1941.
+2 SOUR @S6857@
+0 @I7065@ INDI
+1 NAME Александр Нефедович /Неустроев/
+2 GIVN Александр Нефедович
+2 SURN Неустроев
+2 ROMN Aleksandr Nefedovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Nefedovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6858@
+0 @I7066@ INDI
+1 NAME Александр Нефедович /Неустроев/
+2 GIVN Александр Нефедович
+2 SURN Неустроев
+2 ROMN Aleksandr Nefedovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Nefedovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6859@
+1 BIRT
+2 DATE 1910
+2 SOUR @S6859@
+1 DEAT
+2 DATE 5 MAR 1943
+2 SOUR @S6859@
+1 NOTE Указание места рождения в областной книге — «д. Шарчино». Призван Дзержинским РВК 11 января 1942.
+2 SOUR @S6859@
+0 @I7067@ INDI
+1 NAME Андрей Дмитриевич /Неустроев/
+2 GIVN Андрей Дмитриевич
+2 SURN Неустроев
+2 ROMN Andrey Dmitrievich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Dmitrievich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6860@
+1 BIRT
+2 DATE 1920
+2 SOUR @S6860@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE MAR 1942
+2 SOUR @S6860@
+1 NOTE Указание места рождения в областной книге — «с. Шипаеве». Призван Сузунским РВК 26 октября 1940.
+2 SOUR @S6860@
+0 @I7068@ INDI
+1 NAME Антон Егорович /Неустроев/
+2 GIVN Антон Егорович
+2 SURN Неустроев
+2 ROMN Anton Egorovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Anton Egorovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6861@
+1 BIRT
+2 DATE 1910
+2 SOUR @S6861@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE APR 1944
+2 SOUR @S6861@
+1 NOTE Указание места рождения в областной книге — «с. Артамонове». Призван Сузунским РВК 17 февраля 1943.
+2 SOUR @S6861@
+0 @I7069@ INDI
+1 NAME Василий Васильевич /Неустроев/
+2 GIVN Василий Васильевич
+2 SURN Неустроев
+2 ROMN Vasiliy Vasilevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Vasilevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6862@
+1 BIRT
+2 DATE 1927
+2 SOUR @S6862@
+1 DEAT
+2 DATE JUN 1945
+2 SOUR @S6862@
+1 NOTE Указание места рождения в областной книге — «д. Шарчино». Призван Сузунским РВК 16 января 1945.
+2 SOUR @S6862@
+0 @I7070@ INDI
+1 NAME Василий Иванович /Неустроев/
+2 GIVN Василий Иванович
+2 SURN Неустроев
+2 ROMN Vasiliy Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6864@
+1 BIRT
+2 DATE 1923
+2 SOUR @S6864@
+1 DEAT
+2 DATE 20 AUG 1942
+2 SOUR @S6864@
+1 NOTE Указание места рождения в областной книге — «д. Шарчино». Призван Сузунским РВК 1 мая 1942.
+2 SOUR @S6864@
+0 @I7071@ INDI
+1 NAME Василий Филиппович /Неустроев/
+2 GIVN Василий Филиппович
+2 SURN Неустроев
+2 ROMN Vasiliy Filippovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Filippovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6867@
+1 BIRT
+2 DATE 1913
+2 SOUR @S6867@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE 28 DEC 1944
+2 SOUR @S6867@
+1 NOTE Указание места рождения в областной книге — «с. Шигаеве». Призван Сузунским РВК 23 марта 1942.
+2 SOUR @S6867@
+0 @I7072@ INDI
+1 NAME Владимир Алексеевич /Неустроев/
+2 GIVN Владимир Алексеевич
+2 SURN Неустроев
+2 ROMN Vladimir Alekseevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Alekseevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6868@
+1 BIRT
+2 DATE 1907
+2 SOUR @S6868@
+1 DEAT
+2 DATE 19 AUG 1942
+2 SOUR @S6868@
+1 NOTE Указание места рождения в областной книге — «Сузуне». Призван Сузунским РВК 26 июля 1941.
+2 SOUR @S6868@
+0 @I7073@ INDI
+1 NAME Владимир Андреевич /Неустроев/
+2 GIVN Владимир Андреевич
+2 SURN Неустроев
+2 ROMN Vladimir Andreevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Andreevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6869@
+1 BIRT
+2 DATE 1917
+2 SOUR @S6869@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE 18 SEP 1942
+2 SOUR @S6869@
+1 NOTE Указание места рождения в областной книге — «Владивостоке». Призван Сузунским РВК.
+2 SOUR @S6869@
+0 @I7074@ INDI
+1 NAME Григорий Антонович /Неустроев/
+2 GIVN Григорий Антонович
+2 SURN Неустроев
+2 ROMN Grigoriy Antonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Antonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6871@
+1 BIRT
+2 DATE 1914
+2 SOUR @S6871@
+1 DEAT
+2 DATE 3 MAR 1944
+2 SOUR @S6871@
+1 NOTE Указание места рождения в областной книге — «п. Первомайском». Призван Сузунским РВК 23 июня 1940.
+2 SOUR @S6871@
+0 @I7075@ INDI
+1 NAME Дмитрий Иванович /Неустроев/
+2 GIVN Дмитрий Иванович
+2 SURN Неустроев
+2 ROMN Dmitriy Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6872@
+0 @I7076@ INDI
+1 NAME Иван Иванович /Неустроев/
+2 GIVN Иван Иванович
+2 SURN Неустроев
+2 ROMN Ivan Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6874@
+1 BIRT
+2 DATE 1909
+2 SOUR @S6874@
+1 DEAT
+2 DATE 10 MAY 1943
+2 SOUR @S6874@
+1 NOTE Указание места рождения в областной книге — «Сузунском р-не». Призван Искитимским РВК 25 августа 1941.
+2 SOUR @S6874@
+0 @I7077@ INDI
+1 NAME Иван Семенович /Неустроев/
+2 GIVN Иван Семенович
+2 SURN Неустроев
+2 ROMN Ivan Semenovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Semenovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6877@
+0 @I7078@ INDI
+1 NAME Леонид Семенович /Неустроев/
+2 GIVN Леонид Семенович
+2 SURN Неустроев
+2 ROMN Leonid Semenovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Semenovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6879@
+1 BIRT
+2 DATE 1911
+2 SOUR @S6879@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE MAR 1944
+2 SOUR @S6879@
+1 NOTE Указание места рождения в областной книге — «с. Артамонове». Призван Дзержинским РВК.
+2 SOUR @S6879@
+1 ASSO @I6308@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6879@
+2 SOUR @S5923@
+0 @I7079@ INDI
+1 NAME Николай Васильевич /Неустроев/
+2 GIVN Николай Васильевич
+2 SURN Неустроев
+2 ROMN Nikolay Vasilevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Vasilevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6880@
+1 BIRT
+2 DATE 1908
+2 SOUR @S6880@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE FEB 1943
+2 SOUR @S6880@
+1 NOTE Указание места рождения в областной книге — «с. Шарчине». Призван Сузунским РВК в 1941.
+2 SOUR @S6880@
+0 @I7080@ INDI
+1 NAME Николай Захарович /Неустроев/
+2 GIVN Николай Захарович
+2 SURN Неустроев
+2 ROMN Nikolay Zakharovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Zakharovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6881@
+1 BIRT
+2 DATE 1909
+2 SOUR @S6881@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE AUG 1941
+2 SOUR @S6881@
+1 NOTE Указание места рождения в областной книге — «Сузунском р-не». Призван Искитимским РВК 24 июня 1941.
+2 SOUR @S6881@
+0 @I7081@ INDI
+1 NAME Николай Иванович /Неустроев/
+2 GIVN Николай Иванович
+2 SURN Неустроев
+2 ROMN Nikolay Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6882@
+1 BIRT
+2 DATE 1914
+2 SOUR @S6882@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE AUG 1942
+2 SOUR @S6882@
+1 NOTE Указание места рождения в областной книге — «Сузунском р-не». Призван Заельцовским РВК 24 апреля 1942.
+2 SOUR @S6882@
+0 @I7082@ INDI
+1 NAME Николай Михайлович /Неустроев/
+2 GIVN Николай Михайлович
+2 SURN Неустроев
+2 ROMN Nikolay Mikhaylovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Mikhaylovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6883@
+1 BIRT
+2 DATE 1924
+2 SOUR @S6883@
+1 DEAT
+2 DATE 14 DEC 1944
+2 SOUR @S6883@
+1 NOTE Указание места рождения в областной книге — «с. Майюрове». Призван Сузунским РВК 18 августа 1942.
+2 SOUR @S6883@
+0 @I7083@ INDI
+1 NAME Петр Захарович /Неустроев/
+2 GIVN Петр Захарович
+2 SURN Неустроев
+2 ROMN Petr Zakharovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Zakharovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6884@
+1 DEAT
+2 DATE 26 SEP 1942
+2 SOUR @S6884@
+1 NOTE Указание места рождения в областной книге — «Сузуне». Призван Сузунским РВК.
+2 SOUR @S6884@
+0 @I7084@ INDI
+1 NAME Петр Павлович /Неустроев/
+2 GIVN Петр Павлович
+2 SURN Неустроев
+2 ROMN Petr Pavlovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Pavlovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6885@
+1 BIRT
+2 DATE 1917
+2 SOUR @S6885@
+1 DEAT
+2 DATE 23 JUL 1943
+2 SOUR @S6885@
+1 NOTE Указание места рождения в областной книге — «с. Артамонове». Призван Искитимским РВК 12 октября 1941.
+2 SOUR @S6885@
+0 @I7085@ INDI
+1 NAME Серафим Андреевич /Неустроев/
+2 GIVN Серафим Андреевич
+2 SURN Неустроев
+2 ROMN Serafim Andreevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Serafim Andreevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6887@
+1 BIRT
+2 DATE 1900
+2 SOUR @S6887@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE DEC 1941
+2 SOUR @S6887@
+1 NOTE Указание места рождения в областной книге — «д. Шарчино». Призван Дзержинским РВК в 1941.
+2 SOUR @S6887@
+0 @I7086@ INDI
+1 NAME Федор Семенович /Неустроев/
+2 GIVN Федор Семенович
+2 SURN Неустроев
+2 ROMN Fedor Semenovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Semenovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6889@
+1 BIRT
+2 DATE 1918
+2 SOUR @S6889@
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE APR 1942
+2 SOUR @S6889@
+1 NOTE Указание места рождения в областной книге — «с. Артамонове». Призван Сузунским РВК 2 декабря 1938.
+2 SOUR @S6889@
+0 @F6027@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6485@
+1 CHIL @I7058@
+2 SOUR @S6891@
+3 PAGE Павел Данилович, Шайдурово, 1903 г. Имени отца в Книге памяти нет.
+2 SOUR @S6233@
+3 PAGE Среди четырёх глав дворов Ревягиных в Шайдуровой один Даниил, старожил.
+1 NOTE Возраст Даниила неизвестен. Возможен тёзка, не возглавлявший двор. Проверить сына около 14 лет
+2 CONT в ГААК 233/1/331 и рождение в ГАНО Д-156/1/3406. Дед по отчеству отца не установлен.
+1 SOUR @S6891@
+1 SOUR @S6233@
+1 SOUR @S6236@
+1 SOUR @S6237@
+0 @S6853@ SOUR
+1 TITL Новосибирская книга памяти. Немыкин Алексей Филиппович, 1919
+1 PUBL Электронная запись. Место по изданию «с. Мышланка». Призван Сузунским РВК 23 июня 1940.
+1 NOTE Пропал без вести 8 августа 1941 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%AB%D0%9A%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6854@ SOUR
+1 TITL Новосибирская книга памяти. Немыкин Борис Иванович, 1913
+1 PUBL Электронная запись. Место по изданию «с. Мышланка». Призван Сузунским РВК 2 июля 1941.
+1 NOTE Пропал без вести 12 января 1942 г.
+1 NOTE В донесении другая дата выбытия. Дату в древе не заменять по электронной книге.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%AB%D0%9A%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6855@ SOUR
+1 TITL Новосибирская книга памяти. Немыкин Василий Иванович, 1919
+1 PUBL Электронная запись. Место по изданию «с. Мышланка». Призван Сузунским РВК 4 сентября 1939.
+1 NOTE Пропал без вести 1 сентября 1941 г.
+1 NOTE Сопоставить с анкетой матери и датой в ОБД. Пропажа без вести не равнозначна гибели.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%AB%D0%9A%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6856@ SOUR
+1 TITL Новосибирская книга памяти. Немыкин Иван Егорович, 1905
+1 PUBL Электронная запись. Место по изданию «с. Мышланка». Призван Сузунским РВК в 1941.
+1 NOTE Пропал без вести в сентябре 1941 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%AB%D0%9A%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6857@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Александр Дмитриевич, 1925
+1 PUBL Электронная запись. Место по изданию «с. Шигаеве». Призван Сузунским РВК 9 декабря 1941.
+1 NOTE Погиб 17 июля 1942 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6858@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Александр Нефедович, 1922
+1 PUBL Электронная запись. Место по изданию «Новосибирская обл.». Призван Сузунским РВК в 1943.
+1 NOTE Пропал без вести 5 марта 1945 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6859@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Александр Нефедович, 1910
+1 PUBL Электронная запись. Место по изданию «д. Шарчино». Призван Дзержинским РВК 11 января 1942.
+1 NOTE Погиб 5 марта 1943 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6860@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Андрей Дмитриевич, 1920
+1 PUBL Электронная запись. Место по изданию «с. Шипаеве». Призван Сузунским РВК 26 октября 1940.
+1 NOTE Пропал без вести в марте 1942 г.
+1 NOTE В публикации «Шипаеве». Проверить по донесению, прежде чем отождествлять с Шигаевом.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6861@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Антон Егорович, 1910
+1 PUBL Электронная запись. Место по изданию «с. Артамонове». Призван Сузунским РВК 17 февраля 1943.
+1 NOTE Пропал без вести в апреле 1944 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6862@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Василий Васильевич, 1927
+1 PUBL Электронная запись. Место по изданию «д. Шарчино». Призван Сузунским РВК 16 января 1945.
+1 NOTE Погиб в июне 1945 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6863@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Василий Дмитриевич, 1903
+1 PUBL Электронная запись. Место по изданию «д. Шарчино». Призван Сузунским РВК 19 августа 1941.
+1 NOTE Пропал без вести 18 июля 1942 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6864@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Василий Иванович, 1923
+1 PUBL Электронная запись. Место по изданию «д. Шарчино». Призван Сузунским РВК 1 мая 1942.
+1 NOTE Погиб 20 августа 1942 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6865@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Василий Логинович, 1915
+1 PUBL Электронная запись. Место по изданию «Сузуне». Призван Сузунским РВК 2 августа 1941.
+1 NOTE Погиб 6 марта 1943 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6866@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Василий Степанович, 1913
+1 PUBL Электронная запись. Место по изданию «с. Маюрове». Призван Сузунским РВК 20 марта 1942.
+1 NOTE Пропал без вести в феврале 1945 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6867@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Василий Филиппович, 1913
+1 PUBL Электронная запись. Место по изданию «с. Шигаеве». Призван Сузунским РВК 23 марта 1942.
+1 NOTE Пропал без вести 28 декабря 1944 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6868@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Владимир Алексеевич, 1907
+1 PUBL Электронная запись. Место по изданию «Сузуне». Призван Сузунским РВК 26 июля 1941.
+1 NOTE Погиб 19 августа 1942 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6869@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Владимир Андреевич, 1917
+1 PUBL Электронная запись. Место по изданию «Владивостоке». Призван Сузунским РВК.
+1 NOTE Пропал без вести 18 сентября 1942 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6870@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Гавриил Степанович, 1917
+1 PUBL Электронная запись. Место по изданию «с. Плоском». Призван Сузунским РВК 13 февраля 1943.
+1 NOTE Пропал без вести в марте 1944 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6871@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Григорий Антонович, 1914
+1 PUBL Электронная запись. Место по изданию «п. Первомайском». Призван Сузунским РВК 23 июня 1940.
+1 NOTE Умер от ран 3 марта 1944 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6872@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Дмитрий Иванович, 1925
+1 PUBL Электронная запись. Место по изданию «с. Шарчине». Призван Сузунским РВК 15 апреля 1943.
+1 NOTE Пропал без вести 1 марта 1945 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6873@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Иван Дмитриевич, 1910
+1 PUBL Электронная запись. Место по изданию «с. Битки». Призван Октябрьским РВК в 1941.
+1 NOTE Погиб 15 марта 1943 г.
+1 NOTE Указан Коровий Ручей. В первичном донесении другое место захоронения.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6874@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Иван Иванович, 1909
+1 PUBL Электронная запись. Место по изданию «Сузунском р-не». Призван Искитимским РВК 25 августа 1941.
+1 NOTE Погиб 10 мая 1943 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6875@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Иван Иванович, 1896
+1 PUBL Электронная запись. Место по изданию «с. Артамонове». Призван Сузунским РВК 3 ноября 1941.
+1 NOTE Погиб 10 мая 1942 г.
+1 NOTE В книге двора 1904 г. В районной записи встречаются оба года. Совпадают даты призыва и гибели.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6876@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Иван Никандрович, 1923
+1 PUBL Электронная запись. Место по изданию «п. Первомайском». Призван Сузунским РВК 14 марта 1942.
+1 NOTE Пропал без вести в октябре 1942 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6877@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Иван Семенович, 1922
+1 PUBL Электронная запись. Место по изданию «Сузунском р-не». Призван Искитимским РВК в 1941.
+1 NOTE Пропал без вести в январе 1943 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6878@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Иннокентий Дмитриевич, 1900
+1 PUBL Электронная запись. Место по изданию «Сузуне». Призван Сузунским РВК 17 декабря 1942.
+1 NOTE Погиб 4 мая 1943 г.
+1 NOTE По районной карточке гибель 5 мая, в областной книге 4 мая. Уточнить по полковому документу.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6879@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Леонид Семенович, 1911
+1 PUBL Электронная запись. Место по изданию «с. Артамонове». Призван Дзержинским РВК.
+1 NOTE Пропал без вести в марте 1944 г.
+1 NOTE Отдельно от умершего в 1976 году мужа Г. Неустроевой из Битков. Судьба после марта 1944 г. неизвестна.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6880@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Николай Васильевич, 1908
+1 PUBL Электронная запись. Место по изданию «с. Шарчине». Призван Сузунским РВК в 1941.
+1 NOTE Пропал без вести в феврале 1943 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6881@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Николай Захарович, 1909
+1 PUBL Электронная запись. Место по изданию «Сузунском р-не». Призван Искитимским РВК 24 июня 1941.
+1 NOTE Пропал без вести в августе 1941 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6882@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Николай Иванович, 1914
+1 PUBL Электронная запись. Место по изданию «Сузунском р-не». Призван Заельцовским РВК 24 апреля 1942.
+1 NOTE Пропал без вести в августе 1942 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6883@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Николай Михайлович, 1924
+1 PUBL Электронная запись. Место по изданию «с. Майюрове». Призван Сузунским РВК 18 августа 1942.
+1 NOTE Умер от ран 14 декабря 1944 г.
+1 NOTE В публикации «Майюрове». Требуется сверка названия с документом.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6884@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Петр Захарович
+1 PUBL Электронная запись. Место по изданию «Сузуне». Призван Сузунским РВК.
+1 NOTE Умер 26 сентября 1942 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6885@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Петр Павлович, 1917
+1 PUBL Электронная запись. Место по изданию «с. Артамонове». Призван Искитимским РВК 12 октября 1941.
+1 NOTE Погиб 23 июля 1943 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6886@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Семен Никитич, 1910
+1 PUBL Электронная запись. Место по изданию «с. Шарчине». Призван Сузунским РВК 16 мая 1943.
+1 NOTE Пропал без вести 20 октября 1944 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6887@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Серафим Андреевич, 1900
+1 PUBL Электронная запись. Место по изданию «д. Шарчино». Призван Дзержинским РВК в 1941.
+1 NOTE Пропал без вести в декабре 1941 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6888@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Федор Иванович, 1908
+1 PUBL Электронная запись. Место по изданию «с. Артамонове». Призван Сузунским РВК 15 августа 1941.
+1 NOTE Пропал без вести в январе 1942 г.
+1 NOTE В книге двора 1910 г. В плену умер 4 января 1942 г. Пропажа относится к учёту военкомата.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6889@ SOUR
+1 TITL Новосибирская книга памяти. Неустроев Федор Семенович, 1918
+1 PUBL Электронная запись. Место по изданию «с. Артамонове». Призван Сузунским РВК 2 декабря 1938.
+1 NOTE Пропал без вести в апреле 1942 г.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6890@ SOUR
+1 TITL Новосибирская книга памяти. Ревягин Анатолий Степанович, 1925
+1 PUBL Электронная запись. Место по изданию «Баевском р-не Алтайского края». Призван Сузунским РВК в 1943.
+1 NOTE Умер в 1978 г. Демобилизация в сентябре 1945 г.
+1 NOTE Баевский район, 310 сп 8 сд. Не переносить 1978 год на тёзок из Битков и наградной картотеки.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%A0%D0%95%D0%92%D0%AF%D0%93%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=1
+0 @S6891@ SOUR
+1 TITL Новосибирская книга памяти. Ревягин Павел Данилович, 1903
+1 PUBL Электронная запись. Место по изданию «с. Шайдурове». Призван Сузунским РВК 20 ноября 1941.
+1 NOTE Пропал без вести в ноябре 1942 г.
+1 NOTE Сопоставить с двором Даниила Филипповича из Шайдуровой. Состав семьи в указателе не приведён.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%A0%D0%95%D0%92%D0%AF%D0%93%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+0 @S6892@ SOUR
+1 TITL Новосибирская книга памяти. Ревякин Степан Минеевич, 1903
+1 PUBL Электронная запись. Место по изданию «с. Битки». Призван Сузунским РВК в июне 1941.
+1 NOTE Демобилизован 24 августа 1945 г.
+1 NOTE Ср. Степана Ревягина. Совпадают год и точная дата демобилизации. Различаются место рождения и военкомат.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%A0%D0%95%D0%92%D0%AF%D0%9A%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+0 @S6893@ SOUR
+1 TITL Новосибирская книга памяти. Ревякин Николай Павлович, 1923
+1 PUBL Электронная запись. Место по изданию «с. Шайдурове». Призван Сузунским РВК 19 декабря 1941.
+1 NOTE Погиб в ноябре 1942 г.
+1 NOTE 806 сп 235 сд. В публикации Вийко. Сверить с донесением о потерях в июне, ОБД № 1657982.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%A0%D0%95%D0%92%D0%AF%D0%9A%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+0 @S6894@ SOUR
+1 TITL ОБД «Мемориал», № 1657982. Ревякин Николай Павлович, 1923 г. р.
+1 PUBL ЦАМО, ф. 58, оп. 818883, д. 501. Указатель донесения, скан не открылся. Сузунский РВК, 235 сд.
+1 NOTE Погиб между 10 и 20 июня 1942 г. Первичное захоронение в указателе у д. Вайно Демянского района.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1657982
+1 NOTE https://poisk.re/loss/1657982
 0 TRLR
