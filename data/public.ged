@@ -52663,4 +52663,362 @@
 1 NOTE https://ru.openlist.wiki/Немыкин_Петр_Прокофьевич_%281882%29
 1 NOTE https://web.archive.org/web/20250811022114id_/https://lists.memo.ru/d24/f223.htm#n165
 1 NOTE В карточке указана реабилитация 7 июля 1998 г. Обе публикации восходят к одному источнику.
+0 @I6898@ INDI
+1 NAME Андрей Иванович /Немыкин/
+2 GIVN Андрей Иванович
+2 SURN Немыкин
+2 ROMN Andrey Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6746@
+1 BIRT
+2 DATE 1 OCT 1897
+2 SOUR @S6746@
+1 FAMC @F5976@
+1 ASSO @I6901@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6746@
+1 NOTE Антонина названа в графе ближайших родственников. Степень родства не указана. Уезд рождения неизвестен.
+0 @I6899@ INDI
+1 NAME Иван
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6746@
+1 FAMS @F5976@
+0 @I6900@ INDI
+1 NAME /Авдеева/
+2 SURN Авдеева
+2 ROMN /Avdeeva/
+3 TYPE Cyrillic transliteration
+3 SURN Avdeeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6746@
+1 FAMS @F5976@
+0 @I6901@ INDI
+1 NAME Антонина /Немыкина/
+2 GIVN Антонина
+2 SURN Немыкина
+2 ROMN Antonina /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Antonina
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6746@
+0 @I6902@ INDI
+1 NAME Василий Федорович /Немыкин/
+2 GIVN Василий Федорович
+2 SURN Немыкин
+2 ROMN Vasiliy Fedorovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Fedorovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6747@
+1 BIRT
+2 DATE 1912
+2 SOUR @S6747@
+1 FAMC @F5977@
+1 NOTE Лагерный номер 12429. В документах расходится чтение месяца рождения. В строке об отце указано только имя.
+0 @I6903@ INDI
+1 NAME Федор
+2 GIVN Федор
+2 ROMN Fedor
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6747@
+1 FAMS @F5977@
+0 @I6904@ INDI
+1 NAME Алексей Федорович /Немыкин/
+2 GIVN Алексей Федорович
+2 SURN Немыкин
+2 ROMN Aleksey Fedorovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Fedorovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6748@
+1 BIRT
+2 DATE 1913
+2 PLAC станица Терновская
+2 SOUR @S6748@
+1 FAMC @F5978@
+1 FAMS @F5979@
+1 DEAT
+2 DATE 5 JAN 1944
+2 SOUR @S6748@
+1 BURI
+2 PLAC Скробов
+1 SOUR @S6748@
+2 PAGE Первичное захоронение по указателю ОБД. Дата погребения не указана.
+1 NOTE Лагерный номер 599. В адресной графе указаны Терновская и Тихорецкий район.
+0 @I6905@ INDI
+1 NAME Федор
+2 GIVN Федор
+2 ROMN Fedor
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6748@
+1 FAMS @F5978@
+0 @I6906@ INDI
+1 NAME Феодосия /Никифорова/
+2 GIVN Феодосия
+2 SURN Никифорова
+2 ROMN Feodosiya /Nikiforova/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodosiya
+3 SURN Nikiforova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6748@
+1 FAMS @F5978@
+0 @I6907@ INDI
+1 NAME Татьяна /Немыкина/
+2 GIVN Татьяна
+2 SURN Немыкина
+2 ROMN Tatyana /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6748@
+1 FAMS @F5979@
+0 @I6908@ INDI
+1 NAME Федор Михайлович /Немыкин/
+2 GIVN Федор Михайлович
+2 SURN Немыкин
+2 ROMN Fedor Mikhaylovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Mikhaylovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6749@
+1 BIRT
+2 DATE 1909
+2 PLAC деревня Новоселовка
+2 SOUR @S6749@
+1 FAMS @F5980@
+1 DEAT
+2 DATE 31 MAR 1944
+2 SOUR @S6749@
+1 BURI
+2 PLAC у деревни Красная Буда, Чаусский район, Могилёвская область, Белорусская ССР
+1 SOUR @S6749@
+2 PAGE Первичное захоронение по ОБД, братская могила № 1. Дата погребения не указана.
+1 NOTE Сержант, 290-я стрелковая дивизия. Нельзя отождествлять с лейтенантом из новосибирского протокола по одному имени.
+0 @I6909@ INDI
+1 NAME Просковья Борисовна
+2 GIVN Просковья Борисовна
+2 ROMN Proskovya Borisovna
+3 TYPE Cyrillic transliteration
+3 GIVN Proskovya Borisovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6749@
+1 FAMS @F5980@
+0 @F5976@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6899@
+1 WIFE @I6900@
+1 CHIL @I6898@
+1 SOUR @S6746@
+2 PAGE Оборот, графы 9 и 10. Указаны родители. У матери неясно, повторено ли место рождения.
+0 @F5977@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6903@
+1 CHIL @I6902@
+1 SOUR @S6747@
+2 PAGE Скан 420, п. 9. Указано имя отца.
+0 @F5978@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6905@
+1 WIFE @I6906@
+1 CHIL @I6904@
+1 SOUR @S6748@
+2 PAGE Скан 28. Родители по лагерной карточке. Написание фамилии матери требует сверки.
+0 @F5979@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6904@
+1 WIFE @I6907@
+1 SOUR @S6748@
+2 PAGE Скан 28, графа уведомления. Жена Татьяна.
+0 @F5980@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6908@
+1 WIFE @I6909@
+1 SOUR @S6749@
+2 PAGE Строка 16, графа 10. Указана жена.
+0 @S6746@ SOUR
+1 TITL Немыкин Андрей Иванович. Лагерный № 71885. Архив ФСБ по Краснодарскому краю, д. 22_01_а
+1 PUBL ОБД № 915769012, сканы 493–494. 1 октября 1897 г. Оборот, п. 9 Иван, п. 10 «Авдеева», п. 11 Антонина, Майкоп.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=915769012
+1 NOTE Антонина указана как близкая родственница. Конкретное родство неизвестно. В указателе место рождения «Авдиевка».
+1 NOTE В графе матери возможно повторение названия деревни. Нужна проверка по метрике. Фамилия при рождении не установлена.
+0 @S6747@ SOUR
+1 TITL Немыкин Василий Федорович. Лагерный № 12429. Архив ФСБ по Курску, д. 959_31
+1 PUBL ОБД № 915589422, сканы 418–420. Год рождения 1912. В п. 9 отец Fedor. В пп. 4 и 10 сходное написание.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=915589422
+1 NOTE На одном листе 3.12.12, в п. 3 другого похоже на 3.3.12. В указателе 03.12.1912. Для точной даты нужна метрика.
+0 @S6748@ SOUR
+1 TITL Немыкин Алексей Федорович. ЦАМО, ф. 58, оп. 977521, д. 979
+1 PUBL ОБД № 300513860. Personalkarte I, сканы 28–29. Терновская, 1913. Отец Fjodor. Чтение матери Nikifarowa Feodossija предположительно.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300513860
+1 NOTE В графе уведомления Frau Nemykina Tatiana. Есть русская приписка о жене. Дата смерти и Скробов по ОБД.
+1 NOTE Фамилия матери передана как Никифорова. Точная русская орфография требует сверки. Это не указание на девичью фамилию.
+0 @S6749@ SOUR
+1 TITL Немыкин Федор Михайлович. Потери 290-й стрелковой дивизии. ЦАМО, ф. 58, оп. 18002, д. 227
+1 PUBL ОБД № 56233142, скан 260, № 16. 1909 г., Новоселовка, Таганский РВК. В графе 10 жена, предположительно Просковья Борисовна.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=56233142
+1 NOTE Фамилия жены перед именем неразборчива. В графах 8 и 9 знаки повтора к № 14. Место первичного погребения по ОБД.
+0 @I6910@ INDI
+1 NAME Иван Николаевич /Немыкин/
+2 GIVN Иван Николаевич
+2 SURN Немыкин
+2 ROMN Ivan Nikolaevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Nikolaevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6750@
+1 BIRT
+2 DATE 1876
+2 SOUR @S6750@
+1 RESI
+2 PLAC станица Терновская
+2 SOUR @S6750@
+1 ASSO @I6911@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6750@
+2 SOUR @S6751@
+1 NOTE Совпадают станица, место спецпоселения и дата освобождения. Имя согласуется с отчеством. Родство требует проверки.
+0 @I6911@ INDI
+1 NAME Яков Иванович /Немыкин/
+2 GIVN Яков Иванович
+2 SURN Немыкин
+2 ROMN Yakov Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6751@
+1 BIRT
+2 DATE 1909
+2 SOUR @S6751@
+1 RESI
+2 PLAC станица Терновская
+2 SOUR @S6751@
+1 ASSO @I6913@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6751@
+2 SOUR @S6753@
+1 NOTE Совпадают станица, место спецпоселения и дата освобождения. Имя согласуется с отчеством. Родство требует проверки.
+0 @I6912@ INDI
+1 NAME Пелагея Васильевна /Немыкина/
+2 GIVN Пелагея Васильевна
+2 SURN Немыкина
+2 ROMN Pelageya Vasilevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Vasilevna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6752@
+1 BIRT
+2 DATE 1909
+2 SOUR @S6752@
+1 RESI
+2 PLAC станица Терновская
+2 SOUR @S6752@
+0 @I6913@ INDI
+1 NAME Нина Яковлевна /Немыкина/
+2 GIVN Нина Яковлевна
+2 SURN Немыкина
+2 ROMN Nina Yakovlevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Yakovlevna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6753@
+0 @I6914@ INDI
+1 NAME Петр Николаевич /Немыкин/
+2 GIVN Петр Николаевич
+2 SURN Немыкин
+2 ROMN Petr Nikolaevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Nikolaevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6754@
+1 BIRT
+2 DATE 1887
+2 PLAC станица Терновская
+2 SOUR @S6754@
+1 RESI
+2 PLAC станица Терновская
+2 SOUR @S6754@
+0 @S6750@ SOUR
+1 TITL Иван Николаевич Немыкин, 1876. Сведения ГУВД Краснодарского края
+1 PUBL Терновская. Решение 1930 г., спецпоселение в Свердловской области. Дата освобождения 15.04.1947 по «Открытому списку».
+1 NOTE https://ru.openlist.wiki/Немыкин_Иван_Николаевич_%281876%29
+1 NOTE https://web.archive.org/web/20250811022114id_/https://lists.memo.ru/d24/f223.htm#n147
+1 NOTE Ссылки на публикации одних сведений. Степень родства и состав двора не указаны.
+0 @S6751@ SOUR
+1 TITL Яков Иванович Немыкин, 1909. Сведения ГУВД Краснодарского края
+1 PUBL Терновская. Решение 1930 г., спецпоселение в Свердловской области. Дата освобождения 15.04.1947 по «Открытому списку».
+1 NOTE https://ru.openlist.wiki/Немыкин_Яков_Иванович_%281909%29
+1 NOTE https://web.archive.org/web/20250811022114id_/https://lists.memo.ru/d24/f223.htm#n172
+1 NOTE Ссылки на публикации одних сведений. Степень родства и состав двора не указаны.
+0 @S6752@ SOUR
+1 TITL Пелагея Васильевна Немыкина, 1909. Сведения ГУВД Краснодарского края
+1 PUBL Терновская. Решение 1930 г., спецпоселение в Свердловской области. Дата освобождения 15.04.1947 по «Открытому списку».
+1 NOTE https://ru.openlist.wiki/Немыкина_Пелагея_Васильевна_%281909%29
+1 NOTE https://web.archive.org/web/20250811022114id_/https://lists.memo.ru/d24/f223.htm#n179
+1 NOTE Ссылки на публикации одних сведений. Степень родства и состав двора не указаны.
+0 @S6753@ SOUR
+1 TITL Нина Яковлевна Немыкина, 1931. Сведения ГУВД Краснодарского края
+1 PUBL Терновская. Решение 1930 г., спецпоселение в Свердловской области. Дата освобождения 15.04.1947 по «Открытому списку».
+1 NOTE https://ru.openlist.wiki/Немыкина_Нина_Яковлевна_%281931%29
+1 NOTE https://web.archive.org/web/20250811022114id_/https://lists.memo.ru/d24/f223.htm#n178
+1 NOTE Второй вариант фамилии Ефанова. Год рождения позже решения. Личная дата высылки неизвестна.
+0 @S6754@ SOUR
+1 TITL Петр Николаевич Немыкин, 1887. Материалы Книги памяти Краснодарского края, дело 62233
+1 PUBL Открытый список. Родился и жил в станице Терновской. Военный трибунал Тихорецкого гарнизона, 26.03.1942, десять лет ИТЛ.
+1 NOTE https://ru.openlist.wiki/Немыкин_Петр_Николаевич_%281887%29
+1 NOTE Дело не просмотрено. Нет данных об участии в той же группе спецпереселенцев.
 0 TRLR

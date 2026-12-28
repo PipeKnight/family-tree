@@ -37,7 +37,7 @@ class BurialModelTests(unittest.TestCase):
             "p1402": "Федор Павлович Немыкин",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218",
         })
         # OBD 3568149 and 1151536956 disagree on the dates and burial localities.
         for key, born, died, village in (
@@ -52,6 +52,16 @@ class BurialModelTests(unittest.TestCase):
                     "date": "",
                     "place": f"деревня {village}, Чаусский район, Могилёвская область, Белорусская ССР",
                 })
+        # OBD 300513860 and 56233142 give burial places without dates of burial.
+        for key, name, died, place in (
+            ("p2214", "Алексей Федорович Немыкин", "5 JAN 1944", "Скробов"),
+            ("p2218", "Федор Михайлович Немыкин", "31 MAR 1944",
+             "у деревни Красная Буда, Чаусский район, Могилёвская область, Белорусская ССР"),
+        ):
+            with self.subTest(key=key):
+                self.assertEqual(people[key]["name"], name)
+                self.assertEqual(people[key]["death"], {"date": died, "place": ""})
+                self.assertEqual(people[key]["burial"], {"date": "", "place": place})
         # OBD 1738126 and 50270609 disagree on the village. Only the region is common.
         semyon = people["p2206"]
         self.assertEqual(semyon["name"], "Семен Иванович Немыкин")
