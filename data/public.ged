@@ -2370,6 +2370,7 @@
 1 SOUR @S31@
 1 SOUR @S34@
 1 SOUR @S76@
+1 SOUR @S6843@
 0 @I89@ INDI
 1 NAME Константин Осипов /Масленников/
 2 GIVN Константин Осипов
@@ -2410,6 +2411,7 @@
 2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
 2 SOUR @S79@
 2 NOTE В метрике 19 июня по старому стилю.
+1 SOUR @S6843@
 0 @I82@ INDI
 1 NAME Александр Максимов /Масленников/
 2 GIVN Александр Максимов
@@ -2515,6 +2517,9 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 FAMS @F45@
+1 SOUR @S6843@
+1 SOUR @S6844@
+1 FAMC @F6022@
 0 @I87@ INDI
 1 NAME Григорий Федотов
 2 GIVN Григорий Федотов
@@ -2542,8 +2547,13 @@
 1 SOUR @S32@
 1 HUSB @I81@
 1 WIFE @I86@
-1 MARR Y
+1 MARR
+2 DATE 11 MAR 1882
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 27 февраля 1882 года по старому стилю.
+2 SOUR @S6843@
 2 SOUR @S32@
+1 SOUR @S6843@
 0 @F46@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S32@
@@ -49223,6 +49233,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6661@
 1 FAMS @F5920@
+1 SOUR @S6839@
 0 @I6754@ INDI
 1 NAME Евдокия Антониева
 2 GIVN Евдокия Антониева
@@ -49235,6 +49246,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6661@
 1 FAMS @F5920@
+1 SOUR @S6839@
 0 @I6755@ INDI
 1 NAME Алексий Александрович /Глинских/
 2 GIVN Алексий Александрович
@@ -49757,10 +49769,14 @@
 1 HUSB @I6753@
 1 WIFE @I6754@
 1 MARR Y
+2 SOUR @S6839@
 2 SOUR @S6661@
 1 CHIL @I6755@
 2 SOUR @S6661@
 1 SOUR @S6661@
+1 CHIL @I7029@
+2 SOUR @S6839@
+1 SOUR @S6839@
 0 @F5921@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6756@
@@ -51354,6 +51370,7 @@
 1 SOUR @S6801@
 1 FAMS @F5960@
 1 SOUR @S6819@
+1 SOUR @S6838@
 0 @I6848@ INDI
 1 NAME Афанасия Кузмина
 2 GIVN Афанасия Кузмина
@@ -51369,6 +51386,7 @@
 1 SOUR @S6801@
 1 FAMS @F5960@
 1 SOUR @S6819@
+1 SOUR @S6838@
 0 @I6849@ INDI
 1 NAME Матрона Ивановна /Глинских/
 2 GIVN Матрона Ивановна
@@ -51753,6 +51771,7 @@
 1 HUSB @I6847@
 1 WIFE @I6848@
 1 MARR Y
+2 SOUR @S6838@
 2 SOUR @S6819@
 2 SOUR @S6801@
 2 SOUR @S6693@
@@ -51765,6 +51784,9 @@
 1 CHIL @I6984@
 2 SOUR @S6819@
 1 SOUR @S6819@
+1 CHIL @I7028@
+2 SOUR @S6838@
+1 SOUR @S6838@
 0 @F5961@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6850@
@@ -54232,7 +54254,9 @@
 2 SOUR @S6812@
 2 SOUR @S6798@
 2 SOUR @S5378@
+2 SOUR @S6837@
 1 FAMS @F5995@
+1 SOUR @S6837@
 0 @I6957@ INDI
 1 NAME Иоанн Харлампиевич /Меринов/
 2 GIVN Иоанн Харлампиевич
@@ -54276,11 +54300,15 @@
 1 HUSB @I6956@
 1 WIFE @I6976@
 1 MARR Y
+2 SOUR @S6837@
 2 SOUR @S6812@
 1 CHIL @I6957@
 2 SOUR @S6812@
 1 SOUR @S6812@
 1 SOUR @S6798@
+1 CHIL @I7027@
+2 SOUR @S6837@
+1 SOUR @S6837@
 0 @S6798@ SOUR
 1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн, сын Харлампия Моисеева Меринова, 1884
 1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 629 об.–630, м. № 31. Цифровой образ.
@@ -54858,6 +54886,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6812@
 1 FAMS @F5995@
+1 SOUR @S6837@
 0 @S6812@ SOUR
 1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн Меринов, 1883
 1 PUBL Ф. 6, оп. 7, д. 118, ч. I, л. 522 об.–523, м. № 41. Цифровой образ.
@@ -56183,4 +56212,525 @@
 1 BURI
 2 DATE 11 JAN 1891
 1 SOUR @S6836@
+0 @S6837@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Ольга Меринова, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. I, л. 322 об., ж. № 48. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562608/
+1 NOTE 25 июня. Харлампий Моисеев Меринов и законная жена Пелагия Иларионова. У Иоанна в 1883 г. отчество матери дано как Ларионова.
+1 NOTE Восприемники на л. 323. Василий Кириллов и Ксения Иларионова. Имена родителей Петра в этой записи не устанавливаются.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562618/
+0 @I7027@ INDI
+1 NAME Ольга Харлампиевна /Меринова/
+2 GIVN Ольга Харлампиевна
+2 SURN Меринова
+2 ROMN Olga Kharlampievna /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Kharlampievna
+3 SURN Merinova
+1 NAME Ольга
+2 TYPE aka
+2 GIVN Ольга
+2 ROMN Olga
+3 TYPE Cyrillic transliteration
+3 GIVN Olga
+2 SOUR @S6837@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6837@
+1 BIRT
+2 DATE 7 JUL 1888
+2 NOTE 25.06.1888 по старому стилю.
+2 SOUR @S6837@
+1 CHR
+2 DATE 7 JUL 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 25.06.1888 по старому стилю.
+2 SOUR @S6837@
+1 NOTE Имя в метрике — Ольга. Отчество и фамилия приведены по отцу.
+1 FAMC @F5995@
+0 @S6838@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Агрипина Глинских, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. I, л. 322 об., ж. № 47. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562608/
+1 NOTE 18 и 19 июня. Иоанн Иоаннов Глинских и Афанасия Космина. Та же пара в записи об Иоанне 1891 года.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562618/
+0 @I7028@ INDI
+1 NAME Агрипина Ивановна /Глинских/
+2 GIVN Агрипина Ивановна
+2 SURN Глинских
+2 ROMN Agripina Ivanovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Agripina Ivanovna
+3 SURN Glinskikh
+1 NAME Агрипина
+2 TYPE aka
+2 GIVN Агрипина
+2 ROMN Agripina
+3 TYPE Cyrillic transliteration
+3 GIVN Agripina
+2 SOUR @S6838@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6838@
+1 BIRT
+2 DATE 30 JUN 1888
+2 NOTE 18.06.1888 по старому стилю.
+2 SOUR @S6838@
+1 CHR
+2 DATE 1 JUL 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 19.06.1888 по старому стилю.
+2 SOUR @S6838@
+1 NOTE Имя в метрике — Агрипина. Отчество и фамилия приведены по отцу.
+1 FAMC @F5960@
+0 @S6839@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Василий Глинских, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. I, л. 325 об., м. № 57. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562944/
+1 NOTE 15 и 17 июля. Александр Глинских и Евдокия Антониева. Сходное написание отчества отца в записи об Алексии 1894 года.
+1 NOTE Предварительное чтение Иосимов или Зосимов. Нужна запись о венчании.
+1 NOTE https://metriki.gaso-ural.ru/show/images/563045/
+0 @I7029@ INDI
+1 NAME Василий Александрович /Глинских/
+2 GIVN Василий Александрович
+2 SURN Глинских
+2 ROMN Vasiliy Aleksandrovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Aleksandrovich
+3 SURN Glinskikh
+1 NAME Василий
+2 TYPE aka
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+2 SOUR @S6839@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6839@
+1 BIRT
+2 DATE 27 JUL 1888
+2 NOTE 15.07.1888 по старому стилю.
+2 SOUR @S6839@
+1 CHR
+2 DATE 29 JUL 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 17.07.1888 по старому стилю.
+2 SOUR @S6839@
+1 NOTE Имя в метрике — Василий. Отчество и фамилия приведены по отцу.
+1 FAMC @F5920@
+0 @S6840@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн Глинских, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. I, л. 303 об., м. № 4. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562971/
+1 NOTE 2 и 3 января. Григорий Глинских и Мария Димитриева. Отчество отца напоминает Евстигиев, требует сверки.
+1 NOTE https://metriki.gaso-ural.ru/show/images/563060/
+0 @I7030@ INDI
+1 NAME Григорий /Глинских/
+2 GIVN Григорий
+2 SURN Глинских
+2 ROMN Grigoriy /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6840@
+1 FAMS @F6018@
+0 @I7031@ INDI
+1 NAME Мария Димитриева
+2 GIVN Мария Димитриева
+2 ROMN Mariya Dimitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Dimitrieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6840@
+1 FAMS @F6018@
+0 @I7032@ INDI
+1 NAME Иоанн Григорьевич /Глинских/
+2 GIVN Иоанн Григорьевич
+2 SURN Глинских
+2 ROMN Ioann Grigorevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Grigorevich
+3 SURN Glinskikh
+1 NAME Иоанн
+2 TYPE aka
+2 GIVN Иоанн
+2 ROMN Ioann
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+2 SOUR @S6840@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6840@
+1 BIRT
+2 DATE 14 JAN 1888
+2 NOTE 02.01.1888 по старому стилю.
+2 SOUR @S6840@
+1 CHR
+2 DATE 15 JAN 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 03.01.1888 по старому стилю.
+2 SOUR @S6840@
+1 NOTE Имя в метрике — Иоанн. Отчество и фамилия приведены по отцу.
+1 FAMC @F6018@
+0 @F6018@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7030@
+1 WIFE @I7031@
+1 MARR Y
+2 SOUR @S6840@
+1 CHIL @I7032@
+2 SOUR @S6840@
+1 SOUR @S6840@
+0 @S6841@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Алексий Глинских, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. I, л. 310 об., м. № 20. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562651/
+1 NOTE 12 и 14 февраля. Иустин Алексиев Глинских и Афинасия Петрова. Написание имени матери предварительное.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562851/
+0 @I7033@ INDI
+1 NAME Иустин Алексиев /Глинских/
+2 GIVN Иустин Алексиев
+2 SURN Глинских
+2 ROMN Iustin Aleksiev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Iustin Aleksiev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6841@
+1 FAMS @F6019@
+0 @I7034@ INDI
+1 NAME Афинасия Петрова
+2 GIVN Афинасия Петрова
+2 ROMN Afinasiya Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Afinasiya Petrova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6841@
+1 FAMS @F6019@
+0 @I7035@ INDI
+1 NAME Алексий Иустинович /Глинских/
+2 GIVN Алексий Иустинович
+2 SURN Глинских
+2 ROMN Aleksiy Iustinovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy Iustinovich
+3 SURN Glinskikh
+1 NAME Алексий
+2 TYPE aka
+2 GIVN Алексий
+2 ROMN Aleksiy
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy
+2 SOUR @S6841@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6841@
+1 BIRT
+2 DATE 24 FEB 1888
+2 NOTE 12.02.1888 по старому стилю.
+2 SOUR @S6841@
+1 CHR
+2 DATE 26 FEB 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 14.02.1888 по старому стилю.
+2 SOUR @S6841@
+1 NOTE Имя в метрике — Алексий. Отчество и фамилия приведены по отцу.
+1 FAMC @F6019@
+0 @F6019@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7033@
+1 WIFE @I7034@
+1 MARR Y
+2 SOUR @S6841@
+1 CHIL @I7035@
+2 SOUR @S6841@
+1 SOUR @S6841@
+0 @S6842@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Анна Глинских, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. I, л. 324 об., ж. № 54. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/563003/
+1 NOTE 13 и 14 июля. Авакум Кирилов Глинских и Матрона Моисеева. Имя отца разделено переносом. Его чтение и отчество дочери предварительные.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562369/
+0 @I7036@ INDI
+1 NAME Авакум Кирилов /Глинских/
+2 GIVN Авакум Кирилов
+2 SURN Глинских
+2 ROMN Avakum Kirilov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Avakum Kirilov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6842@
+1 FAMS @F6020@
+0 @I7037@ INDI
+1 NAME Матрона Моисеева
+2 GIVN Матрона Моисеева
+2 ROMN Matrona Moiseeva
+3 TYPE Cyrillic transliteration
+3 GIVN Matrona Moiseeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6842@
+1 FAMS @F6020@
+0 @I7038@ INDI
+1 NAME Анна Авакумовна /Глинских/
+2 GIVN Анна Авакумовна
+2 SURN Глинских
+2 ROMN Anna Avakumovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Avakumovna
+3 SURN Glinskikh
+1 NAME Анна
+2 TYPE aka
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+2 SOUR @S6842@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _PUBLIC Y
+1 SOUR @S6842@
+1 BIRT
+2 DATE 25 JUL 1888
+2 NOTE 13.07.1888 по старому стилю.
+2 SOUR @S6842@
+1 CHR
+2 DATE 26 JUL 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 14.07.1888 по старому стилю.
+2 SOUR @S6842@
+1 NOTE Имя в метрике — Анна. Отчество и фамилия приведены по отцу.
+1 FAMC @F6020@
+0 @F6020@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7036@
+1 WIFE @I7037@
+1 MARR Y
+2 SOUR @S6842@
+1 CHIL @I7038@
+2 SOUR @S6842@
+1 SOUR @S6842@
+0 @I7039@ INDI
+1 NAME Исак Иванов /Черных/
+2 GIVN Исак Иванов
+2 SURN Черных
+2 ROMN Isak Ivanov /Chernykh/
+3 TYPE Cyrillic transliteration
+3 GIVN Isak Ivanov
+3 SURN Chernykh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6843@
+1 SOUR @S6844@
+1 SOUR @S6845@
+1 FAMS @F6021@
+1 FAMS @F6022@
+0 @I7040@ INDI
+1 NAME Анисья Ефимова
+2 GIVN Анисья Ефимова
+2 ROMN Anisya Efimova
+3 TYPE Cyrillic transliteration
+3 GIVN Anisya Efimova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6844@
+1 FAMS @F6021@
+0 @I7041@ INDI
+1 NAME Степан Исакович /Черных/
+2 GIVN Степан Исакович
+2 SURN Черных
+2 ROMN Stepan Isakovich /Chernykh/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Isakovich
+3 SURN Chernykh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6844@
+1 FAMC @F6022@
+0 @I7042@ INDI
+1 NAME Антипа Исакович /Черных/
+2 GIVN Антипа Исакович
+2 SURN Черных
+2 ROMN Antipa Isakovich /Chernykh/
+3 TYPE Cyrillic transliteration
+3 GIVN Antipa Isakovich
+3 SURN Chernykh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6844@
+1 FAMC @F6022@
+0 @I7043@ INDI
+1 NAME Марко Исакович /Черных/
+2 GIVN Марко Исакович
+2 SURN Черных
+2 ROMN Marko Isakovich /Chernykh/
+3 TYPE Cyrillic transliteration
+3 GIVN Marko Isakovich
+3 SURN Chernykh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6844@
+1 FAMC @F6022@
+0 @I7044@ INDI
+1 NAME Карп Исакович /Черных/
+2 GIVN Карп Исакович
+2 SURN Черных
+2 ROMN Karp Isakovich /Chernykh/
+3 TYPE Cyrillic transliteration
+3 GIVN Karp Isakovich
+3 SURN Chernykh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6844@
+1 FAMC @F6022@
+0 @I7045@ INDI
+1 NAME Марья Исаковна
+2 GIVN Марья Исаковна
+2 ROMN Marya Isakovna
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Isakovna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6844@
+1 FAMC @F6022@
+0 @I7046@ INDI
+1 NAME Игнатей Терентьев
+2 GIVN Игнатей Терентьев
+2 ROMN Ignatey Terentev
+3 TYPE Cyrillic transliteration
+3 GIVN Ignatey Terentev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6844@
+1 FAMS @F6023@
+1 FAMC @F6024@
+0 @I7047@ INDI
+1 NAME Устинья Семенова
+2 GIVN Устинья Семенова
+2 ROMN Ustinya Semenova
+3 TYPE Cyrillic transliteration
+3 GIVN Ustinya Semenova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6844@
+1 FAMS @F6023@
+0 @I7048@ INDI
+1 NAME Наталья
+2 GIVN Наталья
+2 ROMN Natalya
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6844@
+1 FAMC @F6024@
+0 @F6021@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7039@
+1 WIFE @I7040@
+1 MARR Y
+2 SOUR @S6844@
+1 SOUR @S6844@
+0 @F6022@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7039@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7041@
+2 SOUR @S6844@
+1 CHIL @I7042@
+2 SOUR @S6844@
+1 CHIL @I7043@
+2 SOUR @S6844@
+1 CHIL @I7044@
+2 SOUR @S6844@
+1 CHIL @I7045@
+2 SOUR @S6844@
+1 CHIL @I86@
+2 SOUR @S6843@
+2 SOUR @S6844@
+1 SOUR @S6844@
+1 SOUR @S6843@
+1 NOTE В ревизии две дочери Марьи. Младшая сопоставлена с невестой по возрасту, отцу и именам поручителей. Мать детей не названа.
+0 @F6023@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7046@
+1 WIFE @I7047@
+1 MARR Y
+2 SOUR @S6844@
+1 SOUR @S6844@
+0 @F6024@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I7046@
+2 SOUR @S6844@
+1 CHIL @I7048@
+2 SOUR @S6844@
+1 SOUR @S6844@
+1 NOTE Наталья названа сестрой Игнатея Терентьева. Родители не указаны.
+0 @S6843@ SOUR
+1 TITL ГАСО. Венчание Ивана, сына Максима Федотова, и Марии, дочери Исака Иванова Черных, 1882
+1 PUBL Ф. 6, оп. 7, д. 103, л. 54 об.–55, ч. II, № 9. Знаменская церковь Верхне-Тагильского завода. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2298726/
+1 NOTE 27 февраля по старому стилю. Иван, сын Максима Федотова Маслянникова, первым браком, 25 лет. Девица Мария, 24 года.
+1 NOTE У невесты поручители Карп и Антипа Черных. Ср. сыновей Исака во дворе № 266 и имя жены Ивана в завещании 1885 года.
+1 NOTE Фамилия Черных записана при отце. Для Марьи сохранена форма имени из завещания. Вариант написания фамилии жениха дан по отцу.
+0 @S6844@ SOUR
+1 TITL ГАСО. Ревизская сказка Верхне-Тагильского завода, семья Исака Иванова Черных, 1858
+1 PUBL Ф. 24, оп. 23, д. 4872, л. 218 об.–219. 1 марта ст. ст. № 251 по девятой ревизии, № 266 по десятой. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2210255/
+1 NOTE Исак Иванов Черных и его жена Анисья Ефимова. Сыновья Исака Степан, Антипа, Марко и Карп, две дочери Марьи, 15½ и ½ года.
+1 NOTE Отчества детей дополнены по отцу. У младшей Марьи сохранено отчество из завещания. Жена Исака не обозначена матерью детей.
+1 NOTE Племянник Исака Игнатей Терентьев, жена Игнатея Устинья Семенова, сестра Игнатея Наталья. Связующее звено неизвестно.
+0 @S6845@ SOUR
+1 TITL ГАСО. Алфавит семей Верхне-Тагильского завода, Черных, 1858
+1 PUBL Ф. 24, оп. 23, д. 4872, л. 285. Указатель к той же ревизии.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2210321/
+1 NOTE Исак Иванов в группе Черных, № 251 и 266. Состав семьи приведён на л. 218 об.–219.
 0 TRLR
