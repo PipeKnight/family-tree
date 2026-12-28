@@ -752,6 +752,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пётр | Pyotr |  |
 | Пётр Алексеевич Кулагин | Pyotr Alekseevich | Кулагин Пётр Алексеевич |
 | Пётр Васильев | Pyotr Vasilyev |  |
+| Пётр Дмитриевич Мац | Petr Dmitrievich Mats | Мац Пётр Дмитриевич |
 | Пётр Евдокимович Волков | Pyotr Evdokimovich | Волков Пётр Евдокимович |
 | Пётр Евфимиевич Шибанов | Pyotr Yefimiyevich | Шибанов Пётр Евфимиевич |
 | Пётр Ефимов | Pyotr Efimov |  |
