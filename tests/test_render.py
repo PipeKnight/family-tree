@@ -227,7 +227,13 @@ class RendererTests(unittest.TestCase):
         self.assertIn("41874683", award["source"])
         self.assertTrue(people["p1272"]["deathRecorded"])
         self.assertEqual(people["p1272"]["death"]["date"], "")
-        self.assertEqual(people["p1238"]["birth"]["place"], "Битки")
+        self.assertEqual(people["p1229"]["birth"]["place"], "Мышланка")
+        self.assertEqual(people["p1238"]["birth"]["date"], "1 FEB 1925")
+        self.assertEqual(
+            people["p1238"]["birth"]["place"],
+            "село Битки, Битковский район, Черепановский уезд, "
+            "Новониколаевская губерния, РСФСР, СССР",
+        )
         self.assertCountEqual(
             [(e["title"], e["date"]) for e in people["p1265"]["militaryEvents"][1:3]],
             [("Демобилизация", "SEP 1945"), ("Медаль «За боевые заслуги»", "12 SEP 1945")],
