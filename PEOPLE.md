@@ -816,9 +816,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иоанн Александрович Глинских | Ioann Aleksandrovich Glinskikh | Глинских Иоанн Александрович |
 | Иоанн Алексеевич | Ioann Alekseevich |  |
 | Иоанн Алексиев Глинских | Ioann Aleksiev Glinskikh | Глинских Иоанн Алексиев |
+| Иоанн Антонович Глинских | Ioann Antonovich Glinskikh | Глинских Иоанн Антонович |
 | Иоанн Артемиев Меринов | Ioann Artemiev Merinov | Меринов Иоанн Артемиев |
 | Иоанн Гаврилович Кулагин | Ioann Gavrilovich | Кулагин Иоанн Гаврилович |
-| Иоанн Глинских | Ioann Glinskikh |  |
 | Иоанн Григорьевич Горшков | Ioann Grigorievich | Горшков Иоанн Григорьевич |
 | Иоанн Иванов | Ioann Ivanov |  |
 | Иоанн Иванович Сурков | Ioann Ivanovich | Сурков Иоанн Иванович |

@@ -50763,15 +50763,16 @@
 1 SOUR @S6688@
 1 FAMS @F5955@
 0 @I6833@ INDI
-1 NAME Иоанн /Глинских/
-2 GIVN Иоанн
+1 NAME Иоанн Антонович /Глинских/
+2 GIVN Иоанн Антонович
 2 SURN Глинских
-2 ROMN Ioann /Glinskikh/
+2 ROMN Ioann Antonovich /Glinskikh/
 3 TYPE Cyrillic transliteration
-3 GIVN Ioann
+3 GIVN Ioann Antonovich
 3 SURN Glinskikh
 1 SEX M
 1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 SOUR @S6688@
 1 BIRT
@@ -50783,7 +50784,7 @@
 2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
 2 NOTE 15.10.1883 по старому стилю.
 2 SOUR @S6688@
-1 NOTE Фамилия по отцу. Отчество отложено до сверки имени отца.
+1 NOTE Фамилия по отцу. Отчество предположительное по чтению «Антон». Проверить по второму экземпляру книги.
 1 FAMC @F5955@
 0 @F5938@ FAM
 1 _STATUS CONFIRMED
