@@ -725,6 +725,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елена Никифоровна Киркина | Elena Nikiforovna Kirkina | Киркина Елена Никифоровна |
 | Елена Степанова | Elena Stepanova |  |
 | Елена Феодоровна | Elena Feodorovna |  |
+| Елизавета | Elizaveta |  |
 | Елизавета Григорьевна Барышникова |  | Барышникова Елизавета Григорьевна |
 | Елизавета Григорьевна Горшкова | Elizaveta Grigoryevna Gorshkova | Горшкова Елизавета Григорьевна |
 | Елизавета Иннокентьевна Неустроева | Elizaveta Innokentyevna Neustroeva | Неустроева Елизавета Иннокентьевна |
@@ -1486,12 +1487,15 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Петр Степанович Глинских | Petr Stepanovich Glinskikh | Глинских Петр Степанович |
 | Петр Харлампиевич Меринов | Petr Kharlampievich Merinov | Меринов Петр Харлампиевич |
 | Петр Харлампович Меринов | Petr Kharlampovich Merinov | Меринов Петр Харлампович |
+| Петр Яковлевич | Petr Yakovlevich |  |
+| Петр Яковлевич Ревягин | Petr Yakovlevich Revyagin | Ревягин Петр Яковлевич |
 | Платон Ильин | Platon Ilyin |  |
 | Полиевкт Иванович Неустроев | Polievkt Ivanovich Neustroev | Неустроев Полиевкт Иванович |
 | Полиект Иванович Неустроев | Poliekt Ivanovich Neustroev | Неустроев Полиект Иванович |
 | Понкрат Спиридонов | Ponkrat Spiridonov |  |
 | Потап Алексеевич Глинских | Potap Alekseevich Glinskikh | Глинских Потап Алексеевич |
 | Потап Глинских | Potap Glinskikh |  |
+| Прасковья | Praskovya |  |
 | Прасковья Александрова | Praskovya Aleksandrova |  |
 | Прасковья Александровна Неустроева | Praskovya Aleksandrovna Neustroeva | Неустроева Прасковья Александровна |
 | Прасковья Андреева | Praskovya Andreyeva |  |
@@ -1823,6 +1827,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Яков Елисеев | Yakov Eliseev |  |
 | Яков Иванов | Yakov Ivanov |  |
 | Яков Иванович Немыкин | Yakov Ivanovich Nemykin | Немыкин Яков Иванович |
+| Яков Иванович Ревягин | Yakov Ivanovich Revyagin | Ревягин Яков Иванович |
 | Яков Игнатьев | Yakov Ignatev |  |
 | Яков Никифорович Ждановских | Yakov Nikiforovich Zhdanovskikh | Ждановских Яков Никифорович |
 | Яков Николаев | Yakov Nikolaev |  |
