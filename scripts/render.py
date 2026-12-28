@@ -319,9 +319,10 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 
 
-# One newspaper notice confirms a death without a date and a second surname
-# for the daughter. It does not say why the surname changed.
+# Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    # Second settlement list, 1890, GAAK 3/1/825, fol. 182, entry 28.
+    "@I6477@": ("Никита Филлипов /Немыкин/", "@S6217@"),
     "@I6483@": ("Анфея Ефимовна /Мингалева/", "@S6474@"),
     "@I6601@": ("Анисия Михайловна /Левина/", "@S6434@"),
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),

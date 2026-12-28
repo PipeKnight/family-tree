@@ -715,6 +715,21 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
 
+    def test_myshlanka_patronymic_variant_is_bound_to_the_second_list(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        lists = "0 @S6216@ SOUR\n1 TITL Дело 823\n0 @S6217@ SOUR\n1 TITL Дело 825\n0 TRLR"
+        fixture = self.example.replace("0 TRLR", lists).replace(
+            old, "0 @I6477@ INDI\n1 NAME Никита Филипов /Немыкин/\n1 _PUBLIC_MODE NAMEONLY\n"
+                 "1 NAME Никита Филлипов /Немыкин/\n2 TYPE aka\n2 SOUR @S6217@")
+        card = self.build(fixture)["people"]["p6"]
+        self.assertIn("Никита Филлипов Немыкин", card["aliases"])
+        self.assertFalse(card["maidenNames"])
+        for bad in (fixture.replace("@I6477@", "@DEMO6@"),
+                    fixture.replace("2 SOUR @S6217@", "2 SOUR @S6216@"),
+                    fixture.replace("Филлипов", "Филиппов")):
+            with self.assertRaises(ValueError):
+                self.build(bad)
+
     def test_suzun_notice_only_allows_the_reviewed_facts(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         notice = "0 @S6329@ SOUR\n1 TITL Извещение\n0 @OTHER@ SOUR\n1 TITL Документ\n0 TRLR"

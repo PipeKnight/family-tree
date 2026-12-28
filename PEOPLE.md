@@ -1196,6 +1196,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Никита Петров Брицын | Nikita Petrov Britsyn | Брицын Никита Петров |
 | Никита Родионов | Nikita Rodionov |  |
 | Никита Филипов Немыкин | Nikita Filipov Nemykin | Немыкин Никита Филипов |
+| Никита Филлипов Немыкин | Nikita Fillipov Nemykin | Немыкин Никита Филлипов |
 | Никифор Александрович Немыкин | Nikifor Aleksandrovich Nemykin | Немыкин Никифор Александрович |
 | Никифор Дмитриев | Nikifor Dmitriev |  |
 | Никифор Егоров Ждановских | Nikifor Egorov Zhdanovskikh | Ждановских Никифор Егоров |
