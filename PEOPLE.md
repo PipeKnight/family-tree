@@ -781,9 +781,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Константинович Безсонов | Ivan Konstantinovich Bezsonov | Безсонов Иван Константинович |
 | Иван Константинович Бессонов | Ivan Konstantinovich Bessonov | Бессонов Иван Константинович |
 | Иван Ламанов | Ivan Lamanov |  |
+| Иван М Неустроев | Ivan M Neustroev | Неустроев Иван М |
 | Иван Максимов Масленников | Ivan Maksimov Maslennikov | Масленников Иван Максимов |
 | Иван Минеевич Пирожков | Ivan Mineevich Pirozhkov | Пирожков Иван Минеевич |
 | Иван Михайлович Сумин | Ivan Mikhaylovich Sumin | Сумин Иван Михайлович |
+| Иван Михеевич Неустроев | Ivan Mikheevich Neustroev | Неустроев Иван Михеевич |
 | Иван Немыкин | Ivan Nemykin |  |
 | Иван Неустроев | Ivan Neustroev |  |
 | Иван Нефедов | Ivan Nefedov |  |
@@ -902,6 +904,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Катерина Фролова | Katerina Frolova |  |
 | Катя | Katya |  |
 | Кирилл Феодоров | Kirill Feodorov |  |
+| Кит Минеевич Неустроев | Kit Mineevich Neustroev | Неустроев Кит Минеевич |
 | Клавд Неустроева | Klavd Neustroeva |  |
 | Клавдия Александровна | Klavdiya Aleksandrovna |  |
 | Клавдия Александровна Неустроева | Klavdiya Aleksandrovna Neustroeva | Неустроева Клавдия Александровна |
@@ -986,6 +989,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Лука Аксенов Позняков | Luka Aksenov Poznyakov | Позняков Лука Аксенов |
 | Лука Парфенович Неустроев | Luka Parfenovich Neustroev | Неустроев Лука Парфенович |
 | Лука Симеонович | Luka Simeonovich |  |
+| Лука Филиппов Черепанов | Luka Filippov Cherepanov | Черепанов Лука Филиппов |
 | Лукерья Васильева | Lukerya Vasilyeva |  |
 | Лукерья Евгеньевна Немыкина | Lukerya Evgenyevna Nemykina | Немыкина Лукерья Евгеньевна |
 | Лукерья Егорова | Lukerya Yegorova |  |
@@ -1121,9 +1125,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Матрёна Яковлева | Matryona Yakovleva |  |
 | Меланья Егорова Масленикова | Melanya Egorova Maslenikova | Масленикова Меланья Егорова |
 | Меланья Егоровна Неустроева | Melanya Egorovna Neustroeva | Неустроева Меланья Егоровна |
+| Мелентий Неустроев | Melentiy Neustroev |  |
 | Мефодий Неустроев | Mefodiy Neustroev |  |
 | Мефодий Степанович Неустроев | Mefodiy Stepanovich Neustroev | Неустроев Мефодий Степанович |
 | Миней Филиппович Ревягин | Miney Filippovich Revyagin | Ревягин Миней Филиппович |
+| Минодора Михайлова Неустроева | Minodora Mikhaylova Neustroeva | Неустроева Минодора Михайлова |
 | Минодора Фёдорова Меринова | Minodora Fyodorova Merinova | Меринова Минодора Фёдорова |
 | Минодора Фёдорова Сапожникова | Minodora Fyodorova Sapozhnikova | Сапожникова Минодора Фёдорова |
 | Мира Васильевна Ревягина | Mira Vasilevna Revyagina | Ревягина Мира Васильевна |
@@ -1620,6 +1626,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Устина Карповна | Ustina Karpovna |  |
 | Устинья Егорова | Ustinya Egorova |  |
 | Устинья Пирожкова | Ustinya Pirozhkova |  |
+| Ф Л Неустроев | F L Neustroev | Неустроев Ф Л |
 | Ф Пирожников | F Pirozhnikov |  |
 | Фаиза Никит. Неустроева | Faiza Nikit. Neustroeva | Неустроева Фаиза Никит. |
 | Феврония | Fevroniya |  |

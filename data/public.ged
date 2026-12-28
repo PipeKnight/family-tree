@@ -53745,4 +53745,141 @@
 1 NOTE Имена различаются. Ни отчества, ни возраста нет. Проверить по списку членов артели за 1949 г.
 1 NOTE https://www.lib.tsu.ru/mminfo/2012/000024359/1949/1949_218.pdf#page=2
 1 NOTE https://www.lib.tsu.ru/mminfo/2012/000024359/1949/1949_162.pdf#page=1
+0 @I6942@ INDI
+1 NAME Кит Минеевич /Неустроев/
+2 GIVN Кит Минеевич
+2 SURN Неустроев
+2 ROMN Kit Mineevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Kit Mineevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6783@
+0 @I6943@ INDI
+1 NAME Минодора Михайлова /Неустроева/
+2 GIVN Минодора Михайлова
+2 SURN Неустроева
+2 ROMN Minodora Mikhaylova /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Minodora Mikhaylova
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6784@
+1 FAMS @F5992@
+0 @I6944@ INDI
+1 NAME Лука Филиппов /Черепанов/
+2 GIVN Лука Филиппов
+2 SURN Черепанов
+2 ROMN Luka Filippov /Cherepanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Luka Filippov
+3 SURN Cherepanov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6784@
+1 FAMS @F5992@
+0 @F5992@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6944@
+1 WIFE @I6943@
+1 MARR
+2 DATE 20 JAN 1895
+2 PLAC село Тюменцево, Кулундинская волость, Барнаульский уезд
+2 NOTE Дата по опубликованной выписке без пересчёта календаря. Жениху 20 лет, возраст невесты не прочитан.
+2 SOUR @S6784@
+2 SOUR @S6785@
+1 SOUR @S6784@
+1 NOTE Венчание по выписке из книги Троицкой церкви. Лист и номер записи не указаны.
+0 @S6783@ SOUR
+1 TITL ГААК, именной указатель сельскохозяйственной переписи 1917 г. Неустроев Кит Минеевич
+1 PUBL Тюменцевское, Тюменцевская волость, Каменский уезд, Томская губерния. Имя воспроизведено по указателю.
+1 NOTE Анкета не просмотрена. Возраст, состав семьи и связь с Евдокией Минеевной не установлены.
+1 NOTE https://altarchives.ru/census1917/690128595
+0 @S6784@ SOUR
+1 TITL Тюменцево. Браки за 1895 год, 20 января. Выписка на ВГД из ГААК, ф. 144, оп. 5, д. 508
+1 PUBL Сообщение 5029183. Лука Филиппов Черепанов из деревни Черемшанки и Минодора Михайлова Неустроева из села Тюменцева.
+1 NOTE Авторская выборка. Оригинал записи не просмотрен, возраст невесты отмечен вопросительным знаком.
+1 NOTE https://forum.vgd.ru/post/4129/156985/p5029183.htm#pp5029183
+0 @S6785@ SOUR
+1 TITL ГААК, ф. 144, оп. 5, д. 508. Метрическая книга Троицкой церкви с. Тюменцево, 1892–1895
+1 PUBL Описание дела. Кулундинская волость, Барнаульский уезд. В заголовке упомянут раздел о бракосочетавшихся.
+1 NOTE Каталог подтверждает приход и охват книги. Имена супругов и дата приведены только в выписке.
+1 NOTE https://altarchives.ru/case/527625759
+0 @I6945@ INDI
+1 NAME Иван М /Неустроев/
+2 GIVN Иван М
+2 SURN Неустроев
+2 ROMN Ivan M /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan M
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6786@
+1 ASSO @I6946@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6786@
+2 SOUR @S6787@
+0 @I6946@ INDI
+1 NAME Иван Михеевич /Неустроев/
+2 GIVN Иван Михеевич
+2 SURN Неустроев
+2 ROMN Ivan Mikheevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Mikheevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6787@
+0 @I6947@ INDI
+1 NAME Ф Л /Неустроев/
+2 GIVN Ф Л
+2 SURN Неустроев
+2 ROMN F L /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN F L
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6788@
+0 @I6948@ INDI
+1 NAME Мелентий /Неустроев/
+2 GIVN Мелентий
+2 SURN Неустроев
+2 ROMN Melentiy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Melentiy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6789@
+0 @S6786@ SOUR
+1 TITL ГААК, Р-647, оп. 1. Опись личных дел, кадр 12, № 603, в соседней графе 176. Неустроев Иван М.
+1 PUBL 1928–1932, 55 л. В строке нет полного отчества и селения. Прочитан скан описи Тюменцевского райисполкома.
+1 NOTE В переписи по Андроновой совпадают фамилия, имя и инициал. Для отождествления нужны селение, возраст и семья.
+1 NOTE https://altarchives.ru/inventory/466052719
+0 @S6787@ SOUR
+1 TITL ГААК. Сельскохозяйственная перепись 1917 г. Неустроев Иван Михеевич
+1 PUBL Именной указатель. Андронова, Тюменцевская волость, Каменский уезд, Томская губерния. Анкета не просмотрена.
+1 NOTE https://altarchives.ru/census1917/690022675
+0 @S6788@ SOUR
+1 TITL ГААК, Р-647, оп. 1. Опись личных дел, кадр 12, № 604, в соседней графе 175. Неустроев Ф. Л.
+1 PUBL 1929–1931, 29 л. Фамилия повторена знаком под строкой Ивана М. Второй инициал читается как Л.
+1 NOTE Скан описи. Имена полностью и родство с Иваном не установлены.
+1 NOTE https://altarchives.ru/inventory/466052719
+0 @S6789@ SOUR
+1 TITL ГААК, Р-647, оп. 1. Опись личных дел, кадр 12, № 598. Неустроев Мелентий
+1 PUBL 1929–1930, 20 л. Скан описи. В записи о приёме на кадре 21 есть исключение для номеров 581–599.
+1 NOTE Сохранность дела не проверена. В заверительной записи на кадре 27 снятым с учёта указан № 446.
+1 NOTE https://altarchives.ru/inventory/466052719
 0 TRLR
