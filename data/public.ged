@@ -52319,4 +52319,221 @@
 1 PUBL Краеведческая статья. Абзац о выходцах из Шарчина и Урюпина после упоминания списка жителей Шигаева за 1835 г.
 1 NOTE https://suzungazeta.ru/uvazhenie-k-minuvshemu/
 1 NOTE Автор называет супругов. Дата свадьбы и шифр записи о браке в статье не указаны.
+0 @I6885@ INDI
+1 NAME Фома Федосеевич /Неустроев/
+2 GIVN Фома Федосеевич
+2 SURN Неустроев
+2 ROMN Foma Fedoseevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Foma Fedoseevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6731@
+1 SOUR @S6732@
+1 SOUR @S6734@
+1 BIRT
+2 DATE 1908
+2 PLAC деревня Андронова, Томская губерния
+2 SOUR @S6731@
+2 SOUR @S6740@
+1 FAMS @F5974@
+1 DEAT
+2 DATE 28 NOV 1943
+2 SOUR @S6731@
+2 SOUR @S6732@
+1 BURI
+2 PLAC деревня Высокое, Чаусский район, Могилёвская область, Белорусская ССР
+1 SOUR @S6731@
+2 PAGE Строка 14, графа 9. Первичное погребение. Дата погребения не указана.
+1 NOTE В донесении указаны Парабельский РВК и 3 июня 1942 г. Наградная запись даёт начало службы в 1941 г.
+2 CONT В другом списке тот же полк, но 1903 г. рождения и 5 декабря 1943 г. Две записи оставлены отдельно.
+1 ASSO @I6887@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6731@
+2 SOUR @S6735@
+2 SOUR @S6736@
+1 ASSO @I6889@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6731@
+2 SOUR @S6733@
+0 @I6886@ INDI
+1 NAME Анна Григорьевна /Неустроева/
+2 GIVN Анна Григорьевна
+2 SURN Неустроева
+2 ROMN Anna Grigorevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Grigorevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6731@
+1 FAMS @F5974@
+1 ASSO @I6888@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6731@
+2 SOUR @S6735@
+2 SOUR @S6736@
+0 @I6887@ INDI
+1 NAME Фома Федосеевич /Неустроев/
+2 GIVN Фома Федосеевич
+2 SURN Неустроев
+2 ROMN Foma Fedoseevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Foma Fedoseevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6735@
+1 SOUR @S6739@
+1 BIRT
+2 DATE 1907
+2 SOUR @S6735@
+1 NOTE В учётной группе есть и Анна Григорьевна. Сходство с семьёй из донесения требует проверки по документам комендатуры.
+0 @I6888@ INDI
+1 NAME Анна Григорьевна /Неустроева/
+2 GIVN Анна Григорьевна
+2 SURN Неустроева
+2 ROMN Anna Grigorevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Grigorevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6736@
+1 SOUR @S6739@
+1 BIRT
+2 DATE 1915
+2 SOUR @S6736@
+0 @I6889@ INDI
+1 NAME Фома Федосеевич /Неустроев/
+2 GIVN Фома Федосеевич
+2 SURN Неустроев
+2 ROMN Foma Fedoseevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Foma Fedoseevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6733@
+1 BIRT
+2 DATE 1903
+2 PLAC деревня Андронова, Томская губерния
+2 SOUR @S6733@
+2 SOUR @S6740@
+1 DEAT
+2 DATE 5 DEC 1943
+2 SOUR @S6733@
+1 BURI
+2 PLAC деревня Красная Буда, Чаусский район, Могилёвская область, Белорусская ССР
+1 SOUR @S6733@
+2 PAGE Строка 1501, место погребения. Дата погребения не указана.
+1 NOTE Возможен повтор записи о старшем сержанте 1908 г. рождения. В этом списке указан рядовой.
+0 @I6890@ INDI
+1 NAME Полиевкт Иванович /Неустроев/
+2 GIVN Полиевкт Иванович
+2 SURN Неустроев
+2 ROMN Polievkt Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Polievkt Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6737@
+1 ASSO @I6891@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6737@
+2 SOUR @S6738@
+0 @I6891@ INDI
+1 NAME Полиект Иванович /Неустроев/
+2 GIVN Полиект Иванович
+2 SURN Неустроев
+2 ROMN Poliekt Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Poliekt Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6738@
+1 BIRT
+2 DATE 1862
+2 SOUR @S6738@
+1 NOTE В переписи 1917 г. сходное имя и то же отчество. Нужна проверка возраста и состава двора.
+0 @I6892@ INDI
+1 NAME Федосей Иванович /Неустроев/
+2 GIVN Федосей Иванович
+2 SURN Неустроев
+2 ROMN Fedosey Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosey Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6739@
+1 BIRT
+2 DATE 1885
+2 SOUR @S6739@
+1 NOTE Глава учётной группы. Отцовство по отношению к Фоме Федосеевичу прямо не указано.
+0 @F5974@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6885@
+1 WIFE @I6886@
+1 SOUR @S6731@
+2 PAGE 1270 сп, строка 14, графа 10. Анна Григорьевна названа женой.
+0 @S6731@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 18001, д. 1259. Потери 1270 сп 385 сд. Фома Федосеевич Неустроев
+1 PUBL ОБД «Мемориал» № 3568149, скан 297, строка 14. Старший сержант. В графе 10 жена Анна Григорьевна Неустроева.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=3568149
+1 NOTE В графе 8 дата гибели. В графе 9 «там же», место первичного погребения по строке 9 и указателю ОБД.
+0 @S6732@ SOUR
+1 TITL «Вспомним всех поименно», Томск, т. 3, 1994, с. 173, слева. Фома Федосеевич Неустроев
+1 PUBL Скан печатной книги. 1908 г., старший сержант, 28 ноября 1943 г., Высокое. Жена не названа.
+1 NOTE https://elib.tomsk.ru/elib/data/2026/2026-4141-web/10173.jpg
+0 @S6733@ SOUR
+1 TITL ЦАМО, ф. 1707, оп. 2, д. 88. Фома Неустроев. Список потерь
+1 PUBL ОБД «Мемориал» № 1151536956, скан 34, строка 1501. Рядовой, 1270 сп 385 сд. Могила № 70.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1151536956
+1 NOTE Отчество по указателю. В рукописи сокращено. Число 05.12.1943 относится к графе выбытия.
+0 @S6734@ SOUR
+1 TITL Фома Федосеевич Неустроев. ЦАМО, ф. 33, оп. 686044, д. 1570. Медаль «За отвагу»
+1 PUBL Наградной указатель Поиск.Ре. 1270 сп 385 сд, Парабельский РВК, сержант. 22.02.1943 относится к подвигу.
+1 NOTE https://poisk.re/awards/21077809
+1 NOTE https://poisk.re/awards/cards/1506714789
+1 NOTE Учётная картотека, шкаф 61, ящик 20. Начало службы в 1941 г. В донесении указан призыв в 1942 г.
+0 @S6735@ SOUR
+1 TITL Фома Федосеевич Неустроев, 1907. «Мемориал», карточка № 2209124 по сведениям УВД Томской области
+1 PUBL Семейный перечень на 19 человек. Алтай, спецпоселение, 1931 г. Супруги и родители поимённо не обозначены.
+1 NOTE https://web.archive.org/web/20211130124044id_/https://base.memo.ru/person/show/2209124
+1 NOTE https://web.archive.org/web/20230127142507id_/https://lists.memo.ru/d24/f256.htm#n102
+1 NOTE В раннем алфавите стоит 12.12.1931. День фактической высылки не установлен.
+0 @S6736@ SOUR
+1 TITL Анна Григорьевна Неустроева, 1915. «Мемориал», карточка № 2209129 по сведениям УВД Томской области
+1 PUBL Семейный перечень на 19 человек. Алтай, спецпоселение, 1931 г. Супруги и родители поимённо не обозначены.
+1 NOTE https://web.archive.org/web/20211130124039id_/https://base.memo.ru/person/show/2209129
+1 NOTE https://web.archive.org/web/20230128100209id_/https://lists.memo.ru/d24/f257.htm#n3
+1 NOTE В раннем алфавите стоит 12.12.1931. День фактической высылки не установлен.
+0 @S6737@ SOUR
+1 TITL ГААК. Указатель анкет переписи 1917 г. Полиевкт Иванович Неустроев
+1 PUBL Деревня Андронова, Тюменцевская волость, Каменский уезд. В поле поселения «старожил». Анкета не просмотрена.
+1 NOTE https://altarchives.ru/census1917/690022915
+0 @S6738@ SOUR
+1 TITL Полиект Иванович Неустроев, 1862. «Мемориал», № 2318946, сведения УВД Томской области
+1 PUBL Андроново Каменского района. Глава группы из пяти человек. Решение 13 июля 1931 г.
+1 NOTE https://web.archive.org/web/20211130001511id_/https://base.memo.ru/person/show/2318946
+1 NOTE https://web.archive.org/web/20230127142507id_/https://lists.memo.ru/d24/f256.htm#n79
+0 @S6739@ SOUR
+1 TITL Федосей Иванович Неустроев, 1885. «Мемориал», № 2209122, сведения УВД Томской области
+1 PUBL Назван главой семьи из 19 человек. Отдельные родственные роли не указаны. Село не названо.
+1 NOTE https://web.archive.org/web/20211130124046id_/https://base.memo.ru/person/show/2209122
+0 @S6740@ SOUR
+1 TITL Андронова и Тюменцевский приход. Карта источников «Алтай-генеалогия»
+1 PUBL В сводке справочников за 1902 и 1911 гг. Андронова указана в Тюменцевском приходе. В военных записях форма Андроново.
+1 NOTE https://asp.altaigen.ru/altaimap/selo/andronovo-vl114/
+1 NOTE https://asp.altaigen.ru/altaimap/cerkov/troitskaya-tyumentsevo-ch100/
 0 TRLR

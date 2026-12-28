@@ -225,6 +225,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Григорьева Меринова | Anna Grigoreva Merinova | Меринова Анна Григорьева |
 | Анна Григорьевна Горшкова | Anna Grigoryevna Gorshkova | Горшкова Анна Григорьевна |
 | Анна Григорьевна Меринова | Anna Grigorevna Merinova | Меринова Анна Григорьевна |
+| Анна Григорьевна Неустроева | Anna Grigorevna Neustroeva | Неустроева Анна Григорьевна |
 | Анна Григорьевна Покровская |  | Покровская Анна Григорьевна |
 | Анна Григорьевна Ритт |  | Ритт Анна Григорьевна |
 | Анна Евдокимовна Волкова | Anna Evdokimovna | Волкова Анна Евдокимовна |
@@ -1358,6 +1359,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Петр Харлампиевич Меринов | Petr Kharlampievich Merinov | Меринов Петр Харлампиевич |
 | Петр Харлампович Меринов | Petr Kharlampovich Merinov | Меринов Петр Харлампович |
 | Платон Ильин | Platon Ilyin |  |
+| Полиевкт Иванович Неустроев | Polievkt Ivanovich Neustroev | Неустроев Полиевкт Иванович |
+| Полиект Иванович Неустроев | Poliekt Ivanovich Neustroev | Неустроев Полиект Иванович |
 | Понкрат Спиридонов | Ponkrat Spiridonov |  |
 | Потап Алексеевич Глинских | Potap Alekseevich Glinskikh | Глинских Потап Алексеевич |
 | Потап Глинских | Potap Glinskikh |  |
@@ -1591,6 +1594,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федор Пирожков | Fedor Pirozhkov |  |
 | Федор Сергеевич Лупашин | Fedor Sergeevich Lupashin | Лупашин Федор Сергеевич |
 | Федора Давыдовна | Fedora Davydovna |  |
+| Федосей Иванович Неустроев | Fedosey Ivanovich Neustroev | Неустроев Федосей Иванович |
 | Федосия Арсенова | Fedosija Arsjenova |  |
 | Федосья Иванова | Fedosya Ivanova |  |
 | Федосья Ивановна Немыкина | Fedosya Ivanovna Nemykina | Немыкина Федосья Ивановна |
@@ -1619,6 +1623,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Филипп Никонов | Filipp Nikonov |  |
 | Филицата Авдиевна | Filitsata Avdievna |  |
 | Фома Тимофеевич Арсенов | Foma Timofeyevich Arsenov | Арсенов Фома Тимофеевич |
+| Фома Федосеевич Неустроев | Foma Fedoseevich Neustroev | Неустроев Фома Федосеевич |
 | Фома Федотов Рышков | Foma Fedotov Ryshkov | Рышков Фома Федотов |
 | Фома Федотов Сапожников | Foma Fedotov Sapozhnikov | Сапожников Фома Федотов |
 | Фрол Романов | Frol Romanov |  |

@@ -37,8 +37,21 @@ class BurialModelTests(unittest.TestCase):
             "p1402": "Федор Павлович Немыкин",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2195", "p2199",
         })
+        # OBD 3568149 and 1151536956 disagree on the dates and burial localities.
+        for key, born, died, village in (
+            ("p2195", "1908", "28 NOV 1943", "Высокое"),
+            ("p2199", "1903", "5 DEC 1943", "Красная Буда"),
+        ):
+            with self.subTest(key=key):
+                self.assertEqual(people[key]["name"], "Фома Федосеевич Неустроев")
+                self.assertEqual(people[key]["birth"]["date"], born)
+                self.assertEqual(people[key]["death"], {"date": died, "place": ""})
+                self.assertEqual(people[key]["burial"], {
+                    "date": "",
+                    "place": f"деревня {village}, Чаусский район, Могилёвская область, Белорусская ССР",
+                })
         # OBD 51985756 gives the initial burial site without a burial date or place of death.
         self.assertEqual(people["p2041"]["name"], "Николай Петрович Немыкин")
         nikolay = people["p2041"]
