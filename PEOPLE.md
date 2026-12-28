@@ -78,6 +78,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексей Иванов Кулагин | Aleksey Ivanov Kulagin | Кулагин Алексей Иванов |
 | Алексей Николаев | Aleksey Nikolaev |  |
 | Алексей Степанов | Aleksey Stepanov |  |
+| Алексей Федорович Елчанинов | Aleksey Fedorovich Elchaninov | Елчанинов Алексей Федорович |
 | Алексей Феодоров | Aleksey Feodorov |  |
 | Алексей Феодорович | Aleksey Feodorovich |  |
 | Ананий Андреев | Ananiy Andreev |  |
@@ -114,6 +115,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анисья Степанова Масленикова | Anisya Stepanova Maslenikova | Масленикова Анисья Степанова |
 | Анна | Anna |  |
 | Анна Адрианова Шибанова | Anna Adrianova Shibanova | Шибанова Анна Адрианова |
+| Анна Алексеевна Елчанинова | Anna Alekseevna Elchaninova | Елчанинова Анна Алексеевна |
+| Анна Алексеевна Мац | Anna Alekseevna Mats | Мац Анна Алексеевна |
 | Анна Афанасьева | Anna Afanasyeva |  |
 | Анна Васильевна Барышникова | Anna Vasilyevna | Барышникова Анна Васильевна |
 | Анна Григорьева Меринова | Anna Grigoreva Merinova | Меринова Анна Григорьева |
@@ -302,6 +305,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Андреевич Молчанов | Dmitriy Andreevich Molchanov | Молчанов Дмитрий Андреевич |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
+| Дмитрий Петрович Мац | Dmitriy Petrovich Mats | Мац Дмитрий Петрович |
 | Дмитрий Покровский |  |  |
 | Дмитрий Сергеев | Dmitriy Sergeev |  |
 | Дмитрий Степанов | Dmitriy Stepanov |  |
@@ -352,6 +356,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Егор Осипович Лупашин | Egor Osipovich Lupashin | Лупашин Егор Осипович |
 | Егор Павлов Сапожников | Egor Pavlov Sapozhnikov | Сапожников Егор Павлов |
 | Екатерина Алексеевна Волкова | Ekaterina Alekseevna Volkova | Волкова Екатерина Алексеевна |
+| Екатерина Алексеевна Елчанинова | Ekaterina Alekseevna Elchaninova | Елчанинова Екатерина Алексеевна |
 | Екатерина Андреева | Ekaterina Andreeva |  |
 | Екатерина Карпова | Ekaterina Karpova |  |
 | Екатерина Максимовна Масленникова | Ekaterina Maksimovna | Масленникова Екатерина Максимовна |
@@ -364,6 +369,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елена Никифоровна Киркина | Elena Nikiforovna Kirkina | Киркина Елена Никифоровна |
 | Елена Степанова | Elena Stepanova |  |
 | Елена Феодоровна | Elena Feodorovna |  |
+| Елизавета Алексеевна Ельчанинова | Elizaveta Alekseevna Yelchaninova | Ельчанинова Елизавета Алексеевна |
 | Елизавета Григорьевна Барышникова |  | Барышникова Елизавета Григорьевна |
 | Елизавета Григорьевна Горшкова | Elizaveta Grigoryevna Gorshkova | Горшкова Елизавета Григорьевна |
 | Елизавета Кайкова | Elizaveta Kaikova |  |
@@ -598,6 +604,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марфа Карпова Жданова | Marfa Karpova Zhdanova | Жданова Марфа Карпова |
 | Марфа Константиновна Ломанова | Marfa Konstantinovna Lomanova | Ломанова Марфа Константиновна |
 | Марья | Marya |  |
+| Марья Александровна Ельчанинова | Marya Aleksandrovna Yelchaninova | Ельчанинова Марья Александровна |
 | Марья Григорьева | Marya Grigoreva |  |
 | Марья Иванова Меринова | Marya Ivanova Merinova | Меринова Марья Иванова |
 | Марья Исаева | Marya Isaeva |  |

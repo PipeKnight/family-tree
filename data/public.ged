@@ -25842,4 +25842,160 @@
 1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1154512289/
 1 NOTE https://obd-memorial.ru/html/info.htm?id=1154512289
 1 NOTE Л. 29, строка 974. Ломанов Павел Ефим., 1903 г. Прибытие 12 июня 1943 г. Географическая графа требует уточнения.
+0 @I5919@ INDI
+1 NAME Дмитрий Петрович /Мац/
+2 GIVN Дмитрий Петрович
+2 SURN Мац
+2 ROMN Dmitriy Petrovich /Mats/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Petrovich
+3 SURN Mats
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX M
+1 _STATUS CONFIRMED
+1 FAMS @F5744@
+1 SOUR @S2049590087@
+0 @I5920@ INDI
+1 NAME Анна Алексеевна /Мац/
+2 GIVN Анна Алексеевна
+2 SURN Мац
+2 ROMN Anna Alekseevna /Mats/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Alekseevna
+3 SURN Mats
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMS @F5744@
+1 SOUR @S2050559653@
+1 ASSO @I5923@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S2050559653@
+2 SOUR @S1699601052@
+2 SOUR @S5790@
+0 @I5921@ INDI
+1 NAME Алексей Федорович /Елчанинов/
+2 GIVN Алексей Федорович
+2 SURN Елчанинов
+2 ROMN Aleksey Fedorovich /Elchaninov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Fedorovich
+3 SURN Elchaninov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX M
+1 _STATUS CONFIRMED
+1 FAMS @F5745@
+1 FAMS @F5746@
+1 SOUR @S1699601052@
+1 SOUR @S364522299@
+1 SOUR @S1699597780@
+1 SOUR @S1625068916@
+0 @I5922@ INDI
+1 NAME Марья Александровна /Ельчанинова/
+2 GIVN Марья Александровна
+2 SURN Ельчанинова
+2 ROMN Marya Aleksandrovna /Yelchaninova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Aleksandrovna
+3 SURN Yelchaninova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMS @F5745@
+1 SOUR @S364522299@
+0 @I5923@ INDI
+1 NAME Анна Алексеевна /Елчанинова/
+2 GIVN Анна Алексеевна
+2 SURN Елчанинова
+2 ROMN Anna Alekseevna /Elchaninova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Alekseevna
+3 SURN Elchaninova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F5746@
+1 SOUR @S1699601052@
+0 @I5924@ INDI
+1 NAME Екатерина Алексеевна /Елчанинова/
+2 GIVN Екатерина Алексеевна
+2 SURN Елчанинова
+2 ROMN Ekaterina Alekseevna /Elchaninova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Alekseevna
+3 SURN Elchaninova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F5746@
+1 SOUR @S1699597780@
+0 @I5925@ INDI
+1 NAME Елизавета Алексеевна /Ельчанинова/
+2 GIVN Елизавета Алексеевна
+2 SURN Ельчанинова
+2 ROMN Elizaveta Alekseevna /Yelchaninova/
+3 TYPE Cyrillic transliteration
+3 GIVN Elizaveta Alekseevna
+3 SURN Yelchaninova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 FAMC @F5746@
+1 SOUR @S1625068916@
+0 @F5744@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5919@
+1 WIFE @I5920@
+1 SOUR @S2050559653@
+0 @F5745@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5921@
+1 WIFE @I5922@
+1 SOUR @S364522299@
+0 @F5746@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5921@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5923@
+2 SOUR @S1699601052@
+1 CHIL @I5924@
+2 SOUR @S1699597780@
+1 CHIL @I5925@
+2 SOUR @S1625068916@
+0 @S2049590087@ SOUR
+1 TITL ГАКО. Именной указатель. Мац Дмитрий Петрович
+1 NOTE https://archive.admoblkaluga.ru/gako/object/2049590087
+1 NOTE Мац Дмитрий Петрович, капитан
+0 @S2050559653@ SOUR
+1 TITL ГАКО. Именной указатель. Мац Анна Алексеевна
+1 NOTE https://archive.admoblkaluga.ru/gako/object/2050559653
+1 NOTE Мац Анна Алексеевна, жена капитана Мац Дмитрия Петровича
+0 @S1699601052@ SOUR
+1 TITL ГАКО. Именной указатель. Елчанинова Анна Алексеевна
+1 NOTE https://archive.admoblkaluga.ru/gako/object/1699601052
+1 NOTE Елчанинова Анна Алексеевна, девица, дочь покойного капитана Алексея Федоровича Елчанинова
+0 @S364522299@ SOUR
+1 TITL ГАКО. Именной указатель. Ельчанинова Марья Александровна
+1 NOTE https://archive.admoblkaluga.ru/gako/object/364522299
+1 NOTE Ельчанинова (Елчанинова) Марья Александровна, жена капитана Алексея Федоровича Ельчанинова
+0 @S1699597780@ SOUR
+1 TITL ГАКО. Именной указатель. Елчанинова Екатерина Алексеевна
+1 NOTE https://archive.admoblkaluga.ru/gako/object/1699597780
+1 NOTE Елчанинова Екатерина Алексеевна, девица, дочь покойного капитана Алексея Федоровича Елчанинова
+0 @S1625068916@ SOUR
+1 TITL ГАКО. Именной указатель. Ельчанинова Елизавета Алексеевна
+1 NOTE https://archive.admoblkaluga.ru/gako/object/1625068916
+1 NOTE Ельчанинова (Елчанинова) Елизавета Алексеевна, девица из дворян, дочь покойного капитана Алексея Федоровича Ельчанинова (Елчанинова)
+0 @S5790@ SOUR
+1 TITL Боровский уезд. Проверка возможного совпадения Анны Мац и Анны Елчаниновой
+1 NOTE https://github.com/PipeKnight/family-tree/blob/main/research/lukyanovo-anna-mats.ru.md
+1 NOTE Ф-437/1/177 и Ф-30/1/2175. Один топоним у двух семей в разные годы. Фамилии не соединены актом о браке или наследстве.
 0 TRLR
