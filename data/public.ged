@@ -51880,4 +51880,62 @@
 1 PUBL Описание дела о трудоустройстве спецпоселенцев, 93 л. Указано приложение со списком. Фамилии в заголовке не приведены.
 1 NOTE https://archtomsk.tomica.ru/object/2371142
 1 NOTE https://archtomsk.tomica.ru/object/943796
+0 @I6873@ INDI
+1 NAME Г В /Немыкин/
+2 GIVN Г В
+2 SURN Немыкин
+2 ROMN G V /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN G V
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6703@
+0 @I6874@ INDI
+1 NAME Андрей Иванович /Немыкин/
+2 GIVN Андрей Иванович
+2 SURN Немыкин
+2 ROMN Andrei Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrei Ivanovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6704@
+1 BIRT
+2 DATE 1876
+2 PLAC Корочанский уезд, Курская губерния
+2 SOUR @S6704@
+1 RESI
+2 PLAC село Святославка, Ижморский район
+2 SOUR @S6704@
+1 EVEN
+2 TYPE Арест
+2 DATE 12 FEB 1938
+2 SOUR @S6704@
+1 EVEN
+2 TYPE Приговор тройки УНКВД по Новосибирской области
+2 DATE 4 MAR 1938
+2 SOUR @S6704@
+3 PAGE Высшая мера наказания. Дата исполнения в указателе не приведена.
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 1957
+2 SOUR @S6704@
+1 NOTE Населённый пункт рождения не установлен. Связь с семьёй из Авдеевки требует отдельного документа.
+0 @S6703@ SOUR
+1 TITL ГАТО, ф. 196, оп. 15, д. 3051. Семья переселенца Г. В. Немыкина из Курской губернии. 22.05.1909–08.05.1910, 7 л.
+1 PUBL Заголовок в каталоге. Причисление к п. Успенскому Почитанской волости Мариинского уезда. Старый номер 8-149.
+1 NOTE https://archtomsk.tomica.ru/object/1172526
+1 NOTE Инициалы не раскрыты. Даты относятся к делу. Именной список и свидетельства не просмотрены.
+0 @S6704@ SOUR
+1 TITL Книга памяти Кемеровской области. Немыкин Андрей Иванович, 1876 г. р. В указателе названо дело П-2826.
+1 PUBL Производные записи одной книги. Даты ареста, приговора и реабилитации по «Открытому списку». Само дело не просмотрено.
+1 NOTE https://ru.openlist.wiki/Немыкин_Андрей_Иванович_%281876%29
+1 NOTE https://web.archive.org/web/20250811022114id_/https://lists.memo.ru/d24/f223.htm#n138
+1 NOTE https://www.poslednyadres.ru/order_sign/7896/?params%5Bdir%5D=d&params%5Blst%5D=products&params%5Bsort%5D=LOCATION
+1 NOTE https://svyatoslavka.ru/index/istorija_sela_1926_1945_g_g/0-30
+1 NOTE На сайте села сведения о деле даны в подсказке при фамилии. Область проживания в указателе обозначена ретроспективно.
 0 TRLR

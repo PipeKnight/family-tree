@@ -1,5 +1,24 @@
 # Указатель источников семейного древа
 
+## Немыкины. Почитанская волость и Святославка
+
+[Поиск семей](research/bitki-uspenskoe.ru.md) · [ЗАГС по годам](research/bitki-uspenskoe-zags.tsv) · [65 запросов и ограничения](research/bitki-uspenskoe-search.tsv)
+
+**Книга памяти и производные указатели**
+
+- Андрей Иванович Немыкин, 1876 г. р., Корочанский уезд, житель Святославки. [«Открытый список»](https://ru.openlist.wiki/Немыкин_Андрей_Иванович_%281876%29), [копия «Мемориала»](https://web.archive.org/web/20250811022114id_/https://lists.memo.ru/d24/f223.htm#n138), [«Последний адрес»](https://www.poslednyadres.ru/order_sign/7896/?params%5Bdir%5D=d&params%5Blst%5D=products&params%5Bsort%5D=LOCATION), [краеведческая публикация, подсказка к фамилии](https://svyatoslavka.ru/index/istorija_sela_1926_1945_g_g/0-30). Арест 12 февраля, приговор 4 марта 1938 г., дело П-2826, реабилитация в 1957 г. Повторы одной записи Книги памяти Кемеровской области. Дата смерти и родство с семьёй из Авдеевки неизвестны. Отличать от [тёзки 1897 г. р.](https://obd-memorial.ru/html/info.htm?id=915769012).
+- [«Бессмертный барак», № 294185](https://bessmertnybarak.com/books/person/294185/), [№ 849110](https://bessmertnybarak.com/books/person/849110/). Георгий Васильевич из Тахты родился в 1903 г. Нет оснований отождествлять его с Г. В. из переселенческого дела.
+
+**Каталог ГАТО**
+
+- [196/15/3051](https://archtomsk.tomica.ru/object/1172526) — Г. В. Немыкин, исходная губерния Курская, причисление к Успенскому. [196/15/1890](https://archtomsk.tomica.ru/object/1170204) — несколько семей того же направления, 1909–1910 гг. В заголовке второго дела фамилий нет.
+- [3/44/3741](https://archtomsk.tomica.ru/object/1018050), [3742](https://archtomsk.tomica.ru/object/1018052) — списки крестьян Успенского и Яйско-Борского, по 5 л. [196/19/232](https://archtomsk.tomica.ru/object/1177070), [28](https://archtomsk.tomica.ru/object/1176646), [3/44/654](https://archtomsk.tomica.ru/object/1012174), [Р-213/1/357](https://archtomsk.tomica.ru/object/1364630) — ссуды. [170/9/841](https://archtomsk.tomica.ru/object/30467964) — книга за 1863 г., вариант названия прихода. Листы дел не прочитаны.
+
+**Справочники и фамильные указатели**
+
+- [Справка библиотеки № 3476](https://kraeved.lib.tomsk.ru/page/885/?id=0&nom=3476&sw=Успенки), [А. М. Адаменко, с. 22](https://www.arhiv42.ru/pictures/20240229063243Metrika%201.pdf#page=22), [54](https://www.arhiv42.ru/pictures/20240229063243Metrika%201.pdf#page=54) — Успенка и Дмитриевская церковь села Почитанского. [С. 23](https://www.arhiv42.ru/pictures/20240229063243Metrika%201.pdf#page=23) и [56](https://www.arhiv42.ru/pictures/20240229063243Metrika%201.pdf#page=56) — Николаевская церковь Святославского. ГАК Р-1239/1, [Успенка, с. 30](https://www.arhiv42.ru/pictures/20180904061823geograficheski.pdf#page=30) и [Яя-Борик, с. 194](https://www.arhiv42.ru/pictures/20180904061823geograficheski.pdf#page=194). [Указатели](https://www.arhiv42.ru/Ukazateli__Nauchnospravochniy_apparat_1533.htm), [путеводитель](https://arhiv42.ru/PUTEVODITEL_CHAST_1_OTDEL_DOSOVETSKIH_FONDOV__Putevoditeli_53.htm), [перечень сканов](https://www.arhiv42.ru/Spisok_otskanirovannih_dokumentov__Elektronnie_dokumenti_1381.htm), [бесплатные фонды](https://arhiv42.ru/Dokumenti_Gosudarstvennogo_arhiva_Kuzbassa___dlya_svobodnogo_besplatnogo_dostupa_v_EAIS__Arhiv_novos.htm), [условия просмотра в ЕАИС](https://www.arhiv42.ru/EAIS_2090.htm). Это сведения об охвате, без проверки имён в книгах.
+- ВГД, [выборки по метрикам](https://forum.vgd.ru/9534/136724/0.htm). Фамилия есть в [Успенке](https://forum.vgd.ru/post/17/136724/p4368919.htm#pp4368919) и [Яя-Борике](https://forum.vgd.ru/post/17/136724/p4369288.htm#pp4369288), а также в [списке избирателей Яя-Борика за 1917 г.](https://forum.vgd.ru/post/17/138780/p4435917.htm#pp4435917). Ссылки на контрольные выборки приведены в [разборе](research/bitki-uspenskoe.ru.md). Связь между семьями не установлена.
+
 ## Тогур. Поиск Матрёны и Ефима Неустроевых после решения о высылке
 
 [Разбор](research/bitki-togur-1931.ru.md) · [73 описания с прямыми ссылками](research/bitki-togur-1931.tsv) · [Журнал 29 запросов](research/bitki-togur-catalogue.tsv)
