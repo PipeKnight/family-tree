@@ -27052,6 +27052,9 @@
 1 PUBL Каменский районный архив, ф. Д-92, оп. 1, д. 3. Частичная расшифровка проекта «Родиновед».
 1 NOTE https://rodinoved.ru/bitki/dokumenty/6745-2/
 1 NOTE Л. 58, 79, 210, 214, 322 перечислены для подборки в целом. Привязка записей к листам не опубликована. Скан не сверялся.
+1 NOTE Сопоставление по приходу, номеру и годам. В ГААК ф. 92, оп. 1, д. 3 охватывает 1874–1877 гг.
+1 NOTE https://altarchives.ru/case/799659795
+1 NOTE Тождество с книгой из публикации Каменского архива по листам не проверено.
 0 @I5950@ INDI
 1 NAME Михаил Николаев /Неустроев/
 2 GIVN Михаил Николаев
@@ -53622,4 +53625,100 @@
 1 PUBL «Бессмертный барак», запись 704481. Электронная публикация по книге памяти. Следственное дело не просмотрено.
 1 NOTE https://bessmertnybarak.com/books/person/704481/
 1 NOTE https://bessmertnybarak.com/books/tomsk_2/
+0 @I6936@ INDI
+1 NAME Григорий /Немыкин/
+2 GIVN Григорий
+2 SURN Немыкин
+2 ROMN Grigoriy /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6777@
+0 @I6937@ INDI
+1 NAME Никифор /Немыкин/
+2 GIVN Никифор
+2 SURN Немыкин
+2 ROMN Nikifor /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6778@
+0 @I6938@ INDI
+1 NAME Иван /Немыкин/
+2 GIVN Иван
+2 SURN Немыкин
+2 ROMN Ivan /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6779@
+0 @I6939@ INDI
+1 NAME Григорий /Неустроев/
+2 GIVN Григорий
+2 SURN Неустроев
+2 ROMN Grigoriy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6780@
+0 @S6777@ SOUR
+1 TITL ГААК, ф. Р-704, оп. 1, д. 433. Личное дело Немыкина Григория
+1 PUBL Белоглазовский райисполком. Опись личных дел лиц, лишённых избирательных прав. Даты дела — 1931.
+1 NOTE В заголовке нет отчества, возраста, селения и родственников. Листы дела не просмотрены.
+1 NOTE https://altarchives.ru/case/531674179
+1 NOTE https://altarchives.ru/inventory/466061719
+0 @S6778@ SOUR
+1 TITL ГААК, ф. Р-704, оп. 1, д. 444. Личное дело Немыкина Никифора
+1 PUBL Белоглазовский райисполком. Опись личных дел лиц, лишённых избирательных прав. Даты дела — 1931.
+1 NOTE В заголовке нет отчества, возраста, селения и родственников. Листы дела не просмотрены.
+1 NOTE https://altarchives.ru/case/531675019
+1 NOTE https://altarchives.ru/inventory/466061719
+0 @S6779@ SOUR
+1 TITL ГААК, ф. Р-704, оп. 1, д. 457. Личное дело Немыкина Ивана
+1 PUBL Белоглазовский райисполком. Опись личных дел лиц, лишённых избирательных прав. Даты дела — 1935–1936.
+1 NOTE В заголовке нет отчества, возраста, селения и родственников. Листы дела не просмотрены.
+1 NOTE https://altarchives.ru/case/531676039
+1 NOTE https://altarchives.ru/inventory/466061719
+0 @S6780@ SOUR
+1 TITL «Красное знамя», Томск, 19 августа 1949 г., № 162, с. 1. «Досрочно выполним план хлебосдачи»
+1 PUBL Григорий Неустроев в подписях под письмом молодёжи колхоза «Красный восток» Асиновского района.
+1 NOTE Сверено по скану ТГУ. Отчества, возраста и родственных связей нет.
+1 NOTE https://www.lib.tsu.ru/mminfo/2012/000024359/1949/1949_162.pdf#page=1
+0 @I6940@ INDI
+1 NAME Иван Ф /Немыкин/
+2 GIVN Иван Ф
+2 SURN Немыкин
+2 ROMN Ivan F /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan F
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6781@
+1 ASSO @I6405@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6781@
+2 SOUR @S6119@
+2 SOUR @S6476@
+0 @S6781@ SOUR
+1 TITL ГААК, ф. Р-704, оп. 1, д. 798. Личное дело Немыкина Ивана Ф.
+1 PUBL Белоглазовский райисполком. Опись личных дел лиц, лишённых избирательных прав. Даты дела — 1932.
+1 NOTE В заголовке только инициал. Дело относится к району рождения Ивана Филатовича и датировано годом после высылки.
+1 NOTE Село и состав семьи в карточке не указаны. Проверить отчество, год рождения и сведения об отправке семьи.
+1 NOTE https://altarchives.ru/case/531716959
+1 NOTE https://altarchives.ru/inventory/466061719?page=40&size=20
 0 TRLR
