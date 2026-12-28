@@ -51766,4 +51766,111 @@
 1 NOTE https://metriki.gaso-ural.ru/show/images/250567/
 1 NOTE https://metriki.gaso-ural.ru/show/images/250706/
 1 NOTE Обоим по 19. Жених вступает в первый брак. Имя невесты читается предварительно. Сведения об отце требуют сверки.
+0 @I6869@ INDI
+1 NAME Авдий Никитин /Глинских/
+2 GIVN Авдий Никитин
+2 SURN Глинских
+2 ROMN Avdiy Nikitin /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Avdiy Nikitin
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6701@
+1 DEAT Y
+2 SOUR @S6701@
+1 ASSO @I6821@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6701@
+2 SOUR @S6685@
+1 FAMS @F5970@
+0 @I6870@ INDI
+1 NAME Василий Авдиевич /Глинских/
+2 GIVN Василий Авдиевич
+2 SURN Глинских
+2 ROMN Vasiliy Avdievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Avdievich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6701@
+1 FAMC @F5970@
+1 ASSO @I6789@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6701@
+2 SOUR @S6674@
+1 FAMS @F5972@
+0 @I6871@ INDI
+1 NAME Егор Иванов /Шадрин/
+2 GIVN Егор Иванов
+2 SURN Шадрин
+2 ROMN Egor Ivanov /Shadrin/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Ivanov
+3 SURN Shadrin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6701@
+1 FAMS @F5971@
+0 @I6872@ INDI
+1 NAME Татиана Егоровна
+2 GIVN Татиана Егоровна
+2 ROMN Tatiana Egorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Tatiana Egorovna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6701@
+1 FAMC @F5971@
+1 ASSO @I6790@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6701@
+2 SOUR @S6674@
+1 FAMS @F5972@
+0 @F5970@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6869@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6870@
+2 SOUR @S6701@
+1 SOUR @S6701@
+0 @F5971@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6871@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6872@
+2 SOUR @S6701@
+1 SOUR @S6701@
+0 @F5972@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6870@
+1 WIFE @I6872@
+1 MARR
+2 DATE 24 NOV 1878
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 12 ноября 1878 г. по старому стилю.
+2 SOUR @S6701@
+1 SOUR @S6701@
+0 @S6701@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Венчание № 34, 12 ноября 1878 г. ст. ст.
+1 PUBL Ф. 6, оп. 7, д. 83, л. 427 об.–428, ч. II. Цифровые образы.
+1 NOTE https://metriki.gaso-ural.ru/show/images/569298/
+1 NOTE https://metriki.gaso-ural.ru/show/images/568904/
+1 NOTE https://metriki.gaso-ural.ru/show/images/569460/
+1 NOTE Жениху 23, невесте 16. Отец жениха назван умершим, его отчество читается предположительно.
+1 NOTE Имена отцов даны в записи. Отчества супругов и фамилия жениха приведены по отцам.
+1 NOTE Пара сопоставляется с родителями Андрея в 1895 г. У матери в той записи отчество Георгиева.
 0 TRLR

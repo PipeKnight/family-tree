@@ -19,6 +19,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Августа Дмитриевна Неустроева | Avgusta Dmitrievna Neustroeva | Неустроева Августа Дмитриевна |
 | Августа Ларионовна Пирожкова | Avgusta Larionovna Pirozhkova | Пирожкова Августа Ларионовна |
 | Авдий Глинских | Avdiy Glinskikh |  |
+| Авдий Никитин Глинских | Avdiy Nikitin Glinskikh | Глинских Авдий Никитин |
 | Авдотья | Avdotya |  |
 | Авдотья Андреева | Avdotya Andreyeva |  |
 | Авдотья Иванова | Avdotya Ivanova |  |
@@ -348,6 +349,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василей Павлов Сапожников | Vasiley Pavlov Sapozhnikov | Сапожников Василей Павлов |
 | Василий | Vasiliy |  |
 | Василий Авдиев Глинских | Vasiliy Avdiev Glinskikh | Глинских Василий Авдиев |
+| Василий Авдиевич Глинских | Vasiliy Avdievich Glinskikh | Глинских Василий Авдиевич |
 | Василий Александрович Неустроев | Vasiliy Aleksandrovich Neustroev | Неустроев Василий Александрович |
 | Василий Алексеевич Лупашин | Vasily Alexeyevich Lupashin | Лупашин Василий Алексеевич |
 | Василий Алексеевич Неустроев | Vasiliy Alekseevich Neustroev | Неустроев Василий Алексеевич |
@@ -631,6 +633,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Егор Григорьевич Матвеев | Egor Grigoryevich Matveev | Матвеев Егор Григорьевич |
 | Егор Давыдов | Yegor Davydov |  |
 | Егор Дмитриевич Левин | Egor Dmitrievich Levin | Левин Егор Дмитриевич |
+| Егор Иванов Шадрин | Egor Ivanov Shadrin | Шадрин Егор Иванов |
 | Егор Матвеев Маслеников | Egor Matveev Maslenikov | Маслеников Егор Матвеев |
 | Егор Никифоров | Egor Nikiforov |  |
 | Егор Осипович Лупашин | Egor Osipovich Lupashin | Лупашин Егор Осипович |
@@ -1514,6 +1517,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Тамара Федоровна Неустроева | Tamara Fedorovna Neustroeva | Неустроева Тамара Федоровна |
 | Таня Ревягина | Tanya Revyagina |  |
 | Татиана Георгиева | Tatiana Georgieva |  |
+| Татиана Егоровна | Tatiana Egorovna |  |
 | Татиана Иванова | Tatiana Ivanova |  |
 | Татиана Ивановна Кулагина | Tatiana Ivanovna | Кулагина Татиана Ивановна |
 | Татиана Иларионова | Tatiana Ilarionova |  |

@@ -17,7 +17,7 @@
 
 ## Глинских в Верхнем Тагиле. Семьи Димитрия и Потапа
 
-[Выводы и границы проверки](research/upper-tagil-glinskikh-1877-1883.ru.md) · [Журнал со ссылками на 131 образ](research/upper-tagil-glinskikh-1877-1883.tsv)
+[Выводы и границы проверки](research/upper-tagil-glinskikh-1877-1883.ru.md) · [Журнал со ссылками на 132 образа](research/upper-tagil-glinskikh-1877-1883.tsv)
 
 ### Лишение избирательных прав и трудпереселенцы
 
@@ -30,6 +30,7 @@
 
 - [1877, 6/6/65в](https://metriki.gaso-ural.ru/show/cases/907/) · [описание](https://inv.velikie.org/archive/gaso-ural/6/6/#case1404061). В браках № 1–27 искомая пара не найдена.
 - [1878, 6/7/83](https://metriki.gaso-ural.ru/show/cases/763/) · [описание](https://inv.velikie.org/archive/gaso-ural/6/7/#case2290918). В № 1–35 найдены [Семен и Александра, дочь Ивана Яковлева Глинских](https://metriki.gaso-ural.ru/show/images/569348/) и [Яков и Филицата, дочь Авдия Глинских](https://metriki.gaso-ural.ru/show/images/569114/). Отцы женихов — Сидор Харитонов Киселев и Никифор Егоров Ждановских (фамилия под вопросом). Для сравнения написания [№ 43](https://metriki.gaso-ural.ru/show/images/728483/), [№ 55](https://metriki.gaso-ural.ru/show/images/728020/) за 1879 г. и [справка Familio](https://familio.org/surnames/e002f7e6-5a82-48b6-bc44-2872cf8acf02). Справка не доказывает родство.
+- [Венчание № 34 от 12 ноября 1878 года](https://metriki.gaso-ural.ru/show/images/569298/) и [правая страница](https://metriki.gaso-ural.ru/show/images/568904/), 6/7/83, л. 427 об.–428. Василий, сын покойного Авдия Глинских, и Татиана, дочь Егора Иванова Шадрина. [Сравнение с родителями Андрея в 1895 году](research/upper-tagil-glinskikh-1895.ru.md#венчание-василия-и-татианы). Сопоставление Авдия с отцом Филицаты из № 19 тоже предварительное.
 - [1879, 6/6/100](https://metriki.gaso-ural.ru/show/cases/1018/) · [описание](https://inv.velikie.org/archive/gaso-ural/6/6/#case1404935). № 1–60. [Потап и Анна](https://metriki.gaso-ural.ru/show/images/728047/), отцы Алексий Григорьев Глинских и Михаил Павлов. [Нестор и Пелагия](https://metriki.gaso-ural.ru/show/images/728503/), отцы Евсевий Еремеев Глинских и Димитрий Михайлов (Новиков?). Потап не отождествлён с отцом Григория.
 - [1883, 6/7/118](https://metriki.gaso-ural.ru/show/cases/3780/) · [описание](https://inv.velikie.org/archive/gaso-ural/6/7/#case2291874). [Клавдия, ж. № 23](https://metriki.gaso-ural.ru/show/images/2291834/), родители Димитрий Иванов Глинских и Фелицата Спиридонова. Сверены [Владимир](https://metriki.gaso-ural.ru/show/images/550716/) и [восприемники](https://metriki.gaso-ural.ru/show/images/551389/) за 1881 г. [Иоанн, м. № 91](https://metriki.gaso-ural.ru/show/images/2291878/) — другая семья, Антон (?) Иванов Глинских и Ольга Иванова. Отчество Иоанна «Антонович» предположительное по чтению имени отца. Запись Григория Потаповича не определена.
 
