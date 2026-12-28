@@ -73,6 +73,9 @@ class RendererTests(unittest.TestCase):
         for unsafe in (mpvo + "?PRIVATE", mpvo + "#PRIVATE", mpvo.replace("ru/", "ru.example/"),
                        mpvo.replace("ломанов", "../ломанов"), "https://vov.mos.ru/media/filer_public/file.jpg"):
             self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
+        for unsafe in ("https://poisk.re/person/nominal/123?name=PRIVATE",
+                       "https://elib.tomsk.ru/elib/data/2026/2026-4141-web/PRIVATE.jpg"):
+            self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
         for unsafe in ("javascript:alert(1)", url+"#PRIVATE", url+" PRIVATE", url+"\n2 RESN privacy"):
             self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
         for bad in (src.replace("1 TITL", "1 RESN privacy\n1 TITL"),
@@ -122,6 +125,12 @@ class RendererTests(unittest.TestCase):
         prisoner = people["p1399"]
         self.assertEqual(prisoner["militaryEvents"][0]["date"], "MAY 1915")
         self.assertEqual(people["p2032"]["militaryEvents"][0]["date"], "1916")
+        grigoriy = people["p2040"]
+        self.assertEqual([e["date"] for e in grigoriy["militaryEvents"]], ["27 SEP 1942", "19 DEC 1942", "MAY 1943"])
+        self.assertEqual(grigoriy["militaryEvents"][0]["source"], "https://poisk.re/person/nominal/8776100")
+        self.assertEqual(grigoriy["militaryEvents"][2]["source"], "https://elib.tomsk.ru/elib/data/2026/2026-4141-web/10168.jpg")
+        self.assertFalse(grigoriy.get("deathRecorded", False))
+        self.assertEqual(people["p2041"]["militaryEvents"][0]["source"], "https://obd-memorial.ru/html/info.htm?id=51985756")
         for left, right in (("p1849", "p2032"), ("p2033", "p2034")):
             for x, y in ((left, right), (right, left)):
                 self.assertIn({"id": y, "kind": "IDENTITY"}, people[x]["researchLinks"])
@@ -179,6 +188,14 @@ class RendererTests(unittest.TestCase):
         boris = people["p1357"]["militaryEvents"][0]
         self.assertEqual(boris["date"], "26 OCT 1941")
         self.assertIn("12 января 1942", boris["detail"])
+        self.assertIn("Жихарево", boris["place"])
+        self.assertFalse(people["p1357"].get("deathRecorded", False))
+        ivan = people["p2042"]
+        self.assertEqual(ivan["birth"], {"date": "1917", "place": "Авдеевка"})
+        self.assertEqual([e["source"] for e in ivan["militaryEvents"]], [
+            "https://poisk.re/awards/cards/1274506905",
+            "https://poisk.re/awards/anniversaries/1512830657",
+        ])
         self.assertEqual(people["p1248"]["militaryEvents"][0]["date"], "29 MAR 1944")
         self.assertEqual(people["p1265"]["militaryEvents"][0]["date"], "SEP 1940")
         fyodor = people["p1255"]

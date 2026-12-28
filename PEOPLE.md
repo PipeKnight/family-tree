@@ -467,6 +467,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Степанов | Grigoriy Stepanov |  |
 | Григорий Степанов | Grigory Stepanov |  |
 | Григорий Степанов Горшков | Grigoriy Stepanov Gorshkov | Горшков Григорий Степанов |
+| Григорий Трофимович Немыкин | Grigoriy Trofimovich Nemykin | Немыкин Григорий Трофимович |
 | Григорий Федотов | Grigorii Fedotov |  |
 | Давыд Ефимов Маслеников | Davyd Efimov Maslenikov | Маслеников Давыд Ефимов |
 | Давыд Никитин | Davyd Nikitin |  |
@@ -1144,6 +1145,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Петров | Nikolay Petrov |  |
 | Николай Петров Иванов | Nikolay Petrov Ivanov | Иванов Николай Петров |
 | Николай Петрович Иванов | Nikolay Petrovich Ivanov | Иванов Николай Петрович |
+| Николай Петрович Немыкин | Nikolay Petrovich Nemykin | Немыкин Николай Петрович |
 | Николай Петрович Пирожков | Nikolay Petrovich Pirozhkov | Пирожков Николай Петрович |
 | Николай Романович Неустроев | Nikolay Romanovich Neustroev | Неустроев Николай Романович |
 | Николай Сергеев | Nikolay Sergeev |  |

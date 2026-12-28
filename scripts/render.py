@@ -725,6 +725,8 @@ MILITARY_RECORD = re.compile(
     r"|gwar\.mil\.ru/(?:heroes/[a-z_0-9]+/|cdn/imagesfww/KartotekaPoter/[0-9]+_[A-Z]/[0-9]+\.jpg)"
     r"|archive\.admoblkaluga\.ru/gako/object/[0-9]+"
     r"|ais\.arhivpnz\.ru/Pages/StorageFiles/StorageFilesList\.aspx\?ItemId=[0-9]+&ItemType=5"
+    r"|poisk\.re/(?:person/nominal|awards/(?:cards|anniversaries))/[0-9]+"
+    r"|elib\.tomsk\.ru/elib/data/[0-9]{4}/[0-9]{4}-[0-9]{4}-web/[0-9]+\.jpg"
     r"|suzun-spr\.ru/residents/[A-Za-z_]+-[0-9]+/"
     r"|metriki\.gaso-ural\.ru/show/images/[0-9]+/)"
 )

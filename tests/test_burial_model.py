@@ -37,8 +37,13 @@ class BurialModelTests(unittest.TestCase):
             "p1402": "Федор Павлович Немыкин",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041",
         })
+        # OBD 51985756 gives the initial burial site without a burial date or place of death.
+        self.assertEqual(people["p2041"]["name"], "Николай Петрович Немыкин")
+        nikolay = people["p2041"]
+        self.assertEqual(nikolay["death"], {"date": "3 FEB 1942", "place": ""})
+        self.assertEqual(nikolay["burial"], {"date": "", "place": "д. Сычово, Ленинградская область"})
         # TsAMO 58/18002/161, entry 18 repeats the burial locality and date of death from entry 15.
         self.assertEqual(people["p2019"]["name"], "Александр Федорович Немыкин")
         self.assertEqual(people["p2019"]["death"], {"date": "29 SEP 1943", "place": ""})
