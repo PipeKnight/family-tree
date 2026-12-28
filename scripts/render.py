@@ -327,6 +327,9 @@ REVIEWED_ALIASES = {
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
+    # Sikov names both fallen soldiers, but dates only the presentation.
+    "@I6803@": "@S6680@",
+    "@I6805@": "@S6680@",
     "@I6601@": "@S6431@",
     "@I6113@": "@S6329@",
     "@I6489@": "@S6352@",

@@ -755,6 +755,24 @@ class RendererTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.build(bad)
 
+    def test_tagil_cross_presentation_is_not_a_death_date(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        notice = ("0 @S6680@ SOUR\n1 TITL Вручение крестов\n"
+                  "0 @S6670@ SOUR\n1 TITL Присоединение\n0 TRLR")
+        for ref, name in (("@I6803@", "Василий Дмитриевич /Глинских/"),
+                          ("@I6805@", "Иоанн Лазаревич /Драчев/")):
+            fixture = self.example.replace("0 TRLR", notice).replace(
+                old, f"0 {ref} INDI\n1 NAME {name}\n"
+                     "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6680@")
+            card = self.build(fixture)["people"]["p6"]
+            self.assertTrue(card["deathRecorded"])
+            self.assertFalse(card["death"]["date"])
+            for bad in (fixture.replace(ref, "@I6781@"),
+                        fixture.replace("2 SOUR @S6680@", "2 SOUR @S6670@"),
+                        fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 20 DEC 1915")):
+                with self.assertRaises(ValueError):
+                    self.build(bad)
+
     def test_sharchino_notice_allows_only_the_cited_undated_death(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         notice = ("0 @S6406@ SOUR\n1 TITL Извещение\n"

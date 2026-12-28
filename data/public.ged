@@ -49262,31 +49262,43 @@
 1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
 1 FAMC @F5922@
 0 @I6762@ INDI
-1 NAME Димитрий /Глинских/
-2 GIVN Димитрий
+1 NAME Димитрий Иоаннов /Глинских/
+2 GIVN Димитрий Иоаннов
 2 SURN Глинских
-2 ROMN Dimitriy /Glinskikh/
+2 ROMN Dimitriy Ioannov /Glinskikh/
 3 TYPE Cyrillic transliteration
-3 GIVN Dimitriy
+3 GIVN Dimitriy Ioannov
 3 SURN Glinskikh
 1 SEX M
 1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6664@
 1 FAMS @F5923@
+1 ASSO @I6795@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6664@
+2 SOUR @S6676@
 0 @I6763@ INDI
-1 NAME Елисавета Спиридонова
-2 GIVN Елисавета Спиридонова
-2 ROMN Elisaveta Spiridonova
+1 NAME Фелицата Спиридонова
+2 GIVN Фелицата Спиридонова
+2 ROMN Felitsata Spiridonova
 3 TYPE Cyrillic transliteration
-3 GIVN Elisaveta Spiridonova
+3 GIVN Felitsata Spiridonova
 1 SEX F
 1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6664@
 1 FAMS @F5923@
+1 ASSO @I6796@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6664@
+2 SOUR @S6676@
 0 @I6764@ INDI
 1 NAME Александр Дмитриевич /Глинских/
 2 GIVN Александр Дмитриевич
@@ -49558,12 +49570,12 @@
 1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
 1 FAMC @F5928@
 0 @I6780@ INDI
-1 NAME Димитрий /Глинских/
-2 GIVN Димитрий
+1 NAME Димитрий Савинов /Глинских/
+2 GIVN Димитрий Савинов
 2 SURN Глинских
-2 ROMN Dimitriy /Glinskikh/
+2 ROMN Dimitriy Savinov /Glinskikh/
 3 TYPE Cyrillic transliteration
-3 GIVN Dimitriy
+3 GIVN Dimitriy Savinov
 3 SURN Glinskikh
 1 SEX M
 1 _STATUS CONFIRMED
@@ -49783,7 +49795,8 @@
 1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Александр Глинских, 1894
 1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 638 об.–639, м. № 42.
 1 NOTE https://metriki.gaso-ural.ru/show/images/1296254/
-1 NOTE Отчество отца требует сверки. Восприемник Павел Димитриев Глинских.
+1 NOTE Восприемник Павел Димитриев Глинских.
+1 NOTE Отец предположительно Иоаннов, мать — Фелицата Спиридонова. Прежнее чтение имени — Елисавета.
 0 @S6665@ SOUR
 1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Антонина Глинских, 1894
 1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 641 об.–642, ж. № 54.
@@ -49814,13 +49827,13 @@
 1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 672 об.–673, м. № 1.
 1 NOTE https://metriki.gaso-ural.ru/show/images/1296018/
 1 NOTE Присоединение 14 апреля 1894 г. по старому стилю (26 апреля по новому). Возраст 6 лет.
-1 NOTE Чтение отчества отца требует сверки. Мать не указана.
+1 NOTE В обеих записях отец в родительном падеже — Димитрия Савинова Глинских. Мать не указана.
 0 @S6671@ SOUR
 1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Присоединение, Феоктиста Глинских, 1894
 1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 672 об.–673, ж. № 2.
 1 NOTE https://metriki.gaso-ural.ru/show/images/1296018/
 1 NOTE Присоединение 14 апреля 1894 г. по старому стилю (26 апреля по новому). Возраст 7 лет.
-1 NOTE Чтение отчества отца требует сверки. Мать не указана.
+1 NOTE В обеих записях отец в родительном падеже — Димитрия Савинова Глинских. Мать не указана.
 0 @I6783@ INDI
 1 NAME Михайло /Меринов/
 2 GIVN Михайло
@@ -50266,4 +50279,95 @@
 1 PUBL Цифровые образы метрической книги. Ф. 6, оп. 7, д. 95, ч. III, л. 512 об.–513, м. № 42.
 1 NOTE https://metriki.gaso-ural.ru/show/images/550174/
 1 NOTE https://metriki.gaso-ural.ru/show/images/550278/
+0 @I6802@ INDI
+1 NAME Димитрий Савинов /Глинских/
+2 GIVN Димитрий Савинов
+2 SURN Глинских
+2 ROMN Dimitriy Savinov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy Savinov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6680@
+1 ASSO @I6780@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6670@
+2 SOUR @S6671@
+2 SOUR @S6680@
+1 FAMS @F5936@
+0 @I6803@ INDI
+1 NAME Василий Дмитриевич /Глинских/
+2 GIVN Василий Дмитриевич
+2 SURN Глинских
+2 ROMN Vasiliy Dmitrievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Dmitrievich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6680@
+1 DEAT Y
+2 SOUR @S6680@
+1 ASSO @I6781@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6670@
+2 SOUR @S6680@
+1 FAMC @F5936@
+0 @I6804@ INDI
+1 NAME Лазарь Петрович /Драчев/
+2 GIVN Лазарь Петрович
+2 SURN Драчев
+2 ROMN Lazar Petrovich /Drachev/
+3 TYPE Cyrillic transliteration
+3 GIVN Lazar Petrovich
+3 SURN Drachev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6680@
+1 FAMS @F5937@
+0 @I6805@ INDI
+1 NAME Иоанн Лазаревич /Драчев/
+2 GIVN Иоанн Лазаревич
+2 SURN Драчев
+2 ROMN Ioann Lazarevich /Drachev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Lazarevich
+3 SURN Drachev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6680@
+1 DEAT Y
+2 SOUR @S6680@
+1 FAMC @F5937@
+0 @F5936@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6802@
+1 CHIL @I6803@
+2 SOUR @S6680@
+1 SOUR @S6680@
+0 @F5937@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6804@
+1 CHIL @I6805@
+2 SOUR @S6680@
+1 SOUR @S6680@
+0 @S6680@ SOUR
+1 TITL Иосиф Сиков. В Верхне-Тагильском заводе. Вручение Георгиевских крестов
+1 PUBL Екатеринбургские епархиальные ведомости, 3 января 1916 г., № 1, с. 17–18. Экземпляр РНБ, кадры 23–24.
+1 NOTE https://vivaldi.nlr.ru/ap000000472/details
+1 NOTE https://vivaldi.nlr.ru/ap000000472/page/23/image/206
+1 NOTE https://vivaldi.nlr.ru/ap000000472/page/24/image/206
+1 NOTE 20 декабря в Знаменском храме кресты получили отцы погибших. Даты гибели в заметке нет.
+1 NOTE Отчества сыновей даны по названным отцам. Номера крестов, степени и полки в тексте не указаны.
 0 TRLR

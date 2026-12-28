@@ -514,10 +514,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Димитрий Алексеевич Волков | Dimitriy Alekseyevich Volkov | Волков Димитрий Алексеевич |
 | Димитрий Андреев | Dimitriy Andreev |  |
 | Димитрий Васильевич Барышников | Dimitriy Vasilyevich | Барышников Димитрий Васильевич |
-| Димитрий Глинских | Dimitriy Glinskikh |  |
 | Димитрий Иванов | Dimitriy Ivanov |  |
 | Димитрий Иванов Глинских | Dimitriy Ivanov Glinskikh | Глинских Димитрий Иванов |
+| Димитрий Иоаннов Глинских | Dimitriy Ioannov Glinskikh | Глинских Димитрий Иоаннов |
 | Димитрий Потапов Петров | Dimitriy Potapov Petrov | Петров Димитрий Потапов |
+| Димитрий Савинов Глинских | Dimitriy Savinov Glinskikh | Глинских Димитрий Савинов |
 | Димитрий Тимофеев Ломанов | Dimitriy Timofeyev Lomanov | Ломанов Димитрий Тимофеев |
 | Димитрий Тимофеев Ломонов | Dimitriy Timofeyev Lomonov | Ломонов Димитрий Тимофеев |
 | Димитрий Тимофеев Романов | Dimitriy Timofeyev Romanov | Романов Димитрий Тимофеев |
@@ -649,7 +650,6 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Еликонида Петровна Глинских | Elikonida Petrovna Glinskikh | Глинских Еликонида Петровна |
 | Елисавета Андреева | Elisaveta Andreeva |  |
 | Елисавета Евдокимовна Волкова | Elisaveta Evdokimovna | Волкова Елисавета Евдокимовна |
-| Елисавета Спиридонова | Elisaveta Spiridonova |  |
 | Елисей Степанов | Elisey Stepanov |  |
 | Енакентий Геблер |  |  |
 | Еремий Иванович Немыкин | Eremiy Ivanovich Nemykin | Немыкин Еремий Иванович |
@@ -811,6 +811,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иоанн Иванов | Ioann Ivanov |  |
 | Иоанн Иванович Сурков | Ioann Ivanovich | Сурков Иоанн Иванович |
 | Иоанн Константинович Ломанов | Ioann Konstantinovich Lomanov | Ломанов Иоанн Константинович |
+| Иоанн Лазаревич Драчев | Ioann Lazarevich Drachev | Драчев Иоанн Лазаревич |
 | Иоанн Матвеевич Меринов | Ioann Matveevich Merinov | Меринов Иоанн Матвеевич |
 | Иоанн Степанович Барышников | Ioann Stepanovich | Барышников Иоанн Степанович |
 | Иов Матвеев Маслеников | Iov Matveev Maslenikov | Маслеников Иов Матвеев |
@@ -891,6 +892,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Л Немыкина | L Nemykina |  |
 | Лаврентий Горбанов | Lavrentiy Gorbanov |  |
 | Лаврентий Евфимиевич Шибанов | Lavrentiy Evfimievich | Шибанов Лаврентий Евфимиевич |
+| Лазарь Петрович Драчев | Lazar Petrovich Drachev | Драчев Лазарь Петрович |
 | Ларион Иванов Меринов | Larion Ivanov Merinov | Меринов Ларион Иванов |
 | Ларион Иванович Пирошков | Larion Ivanovich Piroshkov | Пирошков Ларион Иванович |
 | Ларион Родионов | Larion Rodionov |  |
@@ -1533,6 +1535,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федот Стефанов Маслеников | Fedot Stefanov Maslenikov | Маслеников Федот Стефанов |
 | Фекла Иеротеева | Fekla Ieroteeva |  |
 | Фекла Степановна Горшкова | Fekla Stepanovna | Горшкова Фекла Степановна |
+| Фелицата Спиридонова | Felitsata Spiridonova |  |
 | Феодор | Feodor |  |
 | Феодор Григорьев Барышников | Feodor Grigoryev Baryshnikov | Барышников Феодор Григорьев |
 | Феодор Ермолаев Глинских | Feodor Ermolaev Glinskikh | Глинских Феодор Ермолаев |
