@@ -651,6 +651,20 @@ class RendererTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.build(self.example.replace(old, new + "\n2 SURN invented"))
 
+    def test_nameonly_can_have_only_a_recorded_surname(self):
+        old = "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        new = ("1 NAME /Примерова/\n2 SURN Примерова\n2 ROMN /Primerova/\n"
+               "3 TYPE Cyrillic transliteration\n3 SURN Primerova\n1 _PUBLIC_MODE NAMEONLY")
+        person = self.build(self.example.replace(old, new))["people"]["p6"]
+        self.assertEqual(person["name"], "Примерова")
+        self.assertEqual(person["romanized"], ["Primerova"])
+        for bad in ("", "2 SURN Другая\n", "2 SURN Примерова\n2 GIVN Зоя\n",
+                    "2 SURN Примерова\n3 NOTE private\n", "2 SURN Примерова\n2 TYPE maiden\n"):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, new.replace("2 SURN Примерова\n", bad)))
+        with self.assertRaises(ValueError):
+            self.build(self.example.replace(old, new.replace("/Primerova/", "Zoya /Primerova/")))
+
     def grandparent_fixture(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         new = ("0 @I44@ INDI\n1 NAME Зоя /Примерова/\n"
