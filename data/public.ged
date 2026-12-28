@@ -40726,6 +40726,332 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE MASKED
 1 FAMC @F5902@
+0 @I6698@ INDI
+1 NAME Иван Иванович /Булышкин/
+2 GIVN Иван Иванович
+2 SURN Булышкин
+2 ROMN Ivan Ivanovich /Bulyshkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanovich
+3 SURN Bulyshkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6569@
+1 SOUR @S6570@
+1 SOUR @S6580@
+1 BIRT
+2 DATE 1913
+2 SOUR @S6569@
+2 SOUR @S6570@
+2 SOUR @S6580@
+1 RESI
+2 PLAC село Артамоново
+2 SOUR @S6570@
+3 PAGE В указателе Битковский район Новосибирского округа. Точная дата проживания неизвестна.
+1 EVEN
+2 TYPE Высылка на спецпоселение
+2 DATE 1931
+2 SOUR @S6569@
+2 SOUR @S6570@
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1948
+2 SOUR @S6569@
+1 FAMS @F5903@
+1 FAMS @F5904@
+1 FAMC @F5905@
+0 @I6699@ INDI
+1 NAME Евдокия Кондратьевна /Булышкина/
+2 GIVN Евдокия Кондратьевна
+2 SURN Булышкина
+2 ROMN Evdokiya Kondratevna /Bulyshkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Kondratevna
+3 SURN Bulyshkina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6569@
+1 SOUR @S6571@
+1 SOUR @S6581@
+1 BIRT
+2 DATE 1911
+2 SOUR @S6569@
+2 SOUR @S6571@
+2 SOUR @S6581@
+1 RESI
+2 PLAC село Артамоново
+2 SOUR @S6571@
+3 PAGE В указателе Битковский район Новосибирского округа. Точная дата проживания неизвестна.
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1948
+2 SOUR @S6569@
+1 FAMS @F5903@
+0 @I6700@ INDI
+1 NAME Николай Иванович /Булышкин/
+2 GIVN Николай Иванович
+2 SURN Булышкин
+2 ROMN Nikolay Ivanovich /Bulyshkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanovich
+3 SURN Bulyshkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6569@
+1 SOUR @S6572@
+1 SOUR @S6582@
+1 BIRT
+2 DATE 1938
+1 FAMC @F5904@
+0 @I6701@ INDI
+1 NAME Александр Иванович /Булышкин/
+2 GIVN Александр Иванович
+2 SURN Булышкин
+2 ROMN Aleksandr Ivanovich /Bulyshkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ivanovich
+3 SURN Bulyshkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6569@
+1 SOUR @S6573@
+1 SOUR @S6583@
+1 BIRT
+2 DATE 1940
+1 FAMC @F5904@
+0 @I6702@ INDI
+1 NAME Юлия Ивановна /Булышкина/
+2 GIVN Юлия Ивановна
+2 SURN Булышкина
+2 ROMN Yuliya Ivanovna /Bulyshkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuliya Ivanovna
+3 SURN Bulyshkina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6569@
+1 SOUR @S6574@
+1 SOUR @S6584@
+1 BIRT
+2 DATE 1941
+1 FAMC @F5904@
+0 @I6703@ INDI
+1 NAME Петр Иванович /Булышкин/
+2 GIVN Петр Иванович
+2 SURN Булышкин
+2 ROMN Petr Ivanovich /Bulyshkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Ivanovich
+3 SURN Bulyshkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6569@
+1 SOUR @S6575@
+1 SOUR @S6585@
+1 BIRT
+2 DATE 1919
+2 SOUR @S6569@
+2 SOUR @S6575@
+2 SOUR @S6585@
+1 RESI
+2 PLAC село Артамоново
+2 SOUR @S6575@
+3 PAGE В указателе Битковский район Новосибирского округа. Точная дата проживания неизвестна.
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1940
+2 SOUR @S6569@
+1 FAMC @F5905@
+0 @I6704@ INDI
+1 NAME Михаил Иванович /Булышкин/
+2 GIVN Михаил Иванович
+2 SURN Булышкин
+2 ROMN Mikhail Ivanovich /Bulyshkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanovich
+3 SURN Bulyshkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6569@
+1 SOUR @S6576@
+1 SOUR @S6586@
+1 BIRT
+2 DATE 1923
+1 FAMC @F5905@
+0 @I6705@ INDI
+1 NAME Анатолий Иванович /Булышкин/
+2 GIVN Анатолий Иванович
+2 SURN Булышкин
+2 ROMN Anatoliy Ivanovich /Bulyshkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Ivanovich
+3 SURN Bulyshkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6569@
+1 SOUR @S6577@
+1 SOUR @S6587@
+1 BIRT
+2 DATE 1926
+1 FAMC @F5905@
+0 @I6706@ INDI
+1 NAME Валентина Ивановна /Булышкина/
+2 GIVN Валентина Ивановна
+2 SURN Булышкина
+2 ROMN Valentina Ivanovna /Bulyshkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Ivanovna
+3 SURN Bulyshkina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6569@
+1 SOUR @S6578@
+1 SOUR @S6588@
+1 BIRT
+2 DATE 1929
+1 FAMC @F5905@
+0 @I6707@ INDI
+1 NAME Мария Ивановна /Булышкина/
+2 GIVN Мария Ивановна
+2 SURN Булышкина
+2 ROMN Mariya Ivanovna /Bulyshkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Ivanovna
+3 SURN Bulyshkina
+2 SOUR @S6579@
+2 SOUR @S6589@
+1 NAME Мария Ивановна /Артамонова/
+2 TYPE aka
+2 GIVN Мария Ивановна
+2 SURN Артамонова
+2 ROMN Mariya Ivanovna /Artamonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Ivanovna
+3 SURN Artamonova
+2 SOUR @S6569@
+2 SOUR @S6579@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6569@
+1 SOUR @S6579@
+1 SOUR @S6589@
+1 BIRT
+2 DATE 1882
+2 SOUR @S6569@
+2 SOUR @S6579@
+2 SOUR @S6589@
+1 RESI
+2 PLAC село Артамоново
+2 SOUR @S6579@
+3 PAGE В указателе Битковский район Новосибирского округа. Точная дата проживания неизвестна.
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1946
+2 SOUR @S6569@
+1 ASSO @I6698@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6569@
+2 SOUR @S6579@
+1 NOTE В одном списке с Иваном. Вид родства не указан. Последовательность фамилий неизвестна.
+0 @I6708@ INDI
+1 NAME Иван Прохорович /Булышкин/
+2 GIVN Иван Прохорович
+2 SURN Булышкин
+2 ROMN Ivan Prokhorovich /Bulyshkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Prokhorovich
+3 SURN Bulyshkin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6590@
+1 SOUR @S6591@
+1 BIRT
+2 DATE 1888
+2 PLAC Смоленская губерния
+2 SOUR @S6590@
+2 SOUR @S6591@
+1 RESI
+2 PLAC село Артамоново
+2 SOUR @S6590@
+2 SOUR @S6591@
+1 OCCU Крестьянин
+2 SOUR @S6590@
+1 EVEN
+2 TYPE Арест
+2 DATE 14 FEB 1930
+2 SOUR @S6590@
+2 SOUR @S6591@
+1 EVEN
+2 TYPE Решение тройки ПП ОГПУ Сибкрая
+2 DATE 8 MAR 1930
+2 SOUR @S6590@
+2 SOUR @S6591@
+1 DEAT
+2 DATE 11 MAR 1930
+2 SOUR @S6591@
+3 PAGE Дата расстрела из перепечатки. В указателе ГАНО дата отсутствует.
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 9 DEC 1988
+2 SOUR @S6590@
+2 SOUR @S6591@
+1 ASSO @I6698@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6590@
+2 SOUR @S6570@
+2 SOUR @S6569@
+1 NOTE То же село, подходят имя и возраст. Для проверки родства нужны метрики Булышкиных.
+0 @F5903@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6698@
+1 WIFE @I6699@
+1 MARR Y
+2 SOUR @S6569@
+3 PAGE В составе семьи прямо названа жена Евдокия Кондратьевна, 1911 г. р.
+1 SOUR @S6569@
+0 @F5904@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6698@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6700@
+2 SOUR @S6569@
+3 PAGE В числе детей Ивана. Николай, 1938 г. р.
+1 CHIL @I6701@
+2 SOUR @S6569@
+3 PAGE В числе детей Ивана. Александр, 1940 г. р.
+1 CHIL @I6702@
+2 SOUR @S6569@
+3 PAGE В числе детей Ивана. Юлия, 1941 г. р.
+1 SOUR @S6569@
+1 NOTE Мать детей прямо не названа. Проверить акты о рождении за 1938, 1940 и 1941 гг.
+0 @F5905@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6698@
+2 SOUR @S6569@
+3 PAGE Иван, 1913 г. р., глава записи.
+1 CHIL @I6703@
+2 SOUR @S6569@
+3 PAGE Петр, 1919 г. р., брат Ивана.
+1 CHIL @I6704@
+2 SOUR @S6569@
+3 PAGE Михаил, 1923 г. р., брат Ивана.
+1 CHIL @I6705@
+2 SOUR @S6569@
+3 PAGE Анатолий, 1926 г. р., брат Ивана.
+1 CHIL @I6706@
+2 SOUR @S6569@
+3 PAGE Валентина, 1929 г. р., сестра Ивана.
+1 SOUR @S6569@
+1 NOTE Иван, три его брата и сестра. Их родители в семейном перечне не указаны.
 0 @F5897@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6685@
@@ -47087,4 +47413,97 @@
 1 TITL «Новая жизнь», Сузун, 2018, № 13, с. 11. 29 марта. Воспоминания выпускника. Текст НГОНБ
 1 PUBL Ольга Александровна Утешева названа среди учителей Битковской школы.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2018/013/11/
+0 @S6569@ SOUR
+1 TITL Семья Ивана Ивановича Булышкина. «Мемориал», № 1597269, копия от 04.12.2021
+1 PUBL Книга памяти Новосибирской области, т. 3. Состав семьи и годы снятия с учёта. Поле родства с Марией не заполнено.
+1 NOTE https://web.archive.org/web/20211204072950id_/https://base.memo.ru/person/show/1597269
+1 NOTE https://base.memo.ru/person/show/1597269
+0 @S6570@ SOUR
+1 TITL «Мемориал». Булышкин Иван Иванович (1913)
+1 PUBL Алфавит по сведениям УВД Томской области. Дата решения 12.12.1931 повторяется и у родившихся позднее.
+1 NOTE https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n82
+0 @S6580@ SOUR
+1 TITL Томский список. Булышкин Иван Иванович, 1913
+1 PUBL «Бессмертный барак». Именная запись. В ней нет указаний на родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1280907/
+0 @S6571@ SOUR
+1 TITL «Мемориал». Булышкина Евдокия Кондратьевна (1911)
+1 PUBL Алфавит по сведениям УВД Томской области. Дата решения 12.12.1931 повторяется и у родившихся позднее.
+1 NOTE https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n90
+0 @S6581@ SOUR
+1 TITL Томский список. Булышкина Евдокия Кондратьевна, 1911
+1 PUBL «Бессмертный барак». Именная запись. В ней нет указаний на родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1280912/
+0 @S6572@ SOUR
+1 TITL «Мемориал». Булышкин Николай Иванович (1938)
+1 PUBL Алфавит по сведениям УВД Томской области. Дата решения 12.12.1931 повторяется и у родившихся позднее.
+1 NOTE https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n84
+0 @S6582@ SOUR
+1 TITL Томский список. Булышкин Николай Иванович, 1938
+1 PUBL «Бессмертный барак». Именная запись. В ней нет указаний на родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1280909/
+0 @S6573@ SOUR
+1 TITL «Мемориал». Булышкин Александр Иванович (1940)
+1 PUBL Алфавит по сведениям УВД Томской области. Дата решения 12.12.1931 повторяется и у родившихся позднее.
+1 NOTE https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n79
+0 @S6583@ SOUR
+1 TITL Томский список. Булышкин Александр Иванович, 1940
+1 PUBL «Бессмертный барак». Именная запись. В ней нет указаний на родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1280905/
+0 @S6574@ SOUR
+1 TITL «Мемориал». Булышкина Юлия Ивановна (1941)
+1 PUBL Алфавит по сведениям УВД Томской области. Дата решения 12.12.1931 повторяется и у родившихся позднее.
+1 NOTE https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n92
+0 @S6584@ SOUR
+1 TITL Томский список. Булышкина Юлия Ивановна, 1941
+1 PUBL «Бессмертный барак». Именная запись. В ней нет указаний на родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1280915/
+0 @S6575@ SOUR
+1 TITL «Мемориал». Булышкин Петр Иванович (1919)
+1 PUBL Алфавит по сведениям УВД Томской области. Дата решения 12.12.1931 повторяется и у родившихся позднее.
+1 NOTE https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n85
+0 @S6585@ SOUR
+1 TITL Томский список. Булышкин Петр Иванович, 1919
+1 PUBL «Бессмертный барак». Именная запись. В ней нет указаний на родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1280910/
+0 @S6576@ SOUR
+1 TITL «Мемориал». Булышкин Михаил Иванович (1923)
+1 PUBL Алфавит по сведениям УВД Томской области. Дата решения 12.12.1931 повторяется и у родившихся позднее.
+1 NOTE https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n83
+0 @S6586@ SOUR
+1 TITL Томский список. Булышкин Михаил Иванович, 1923
+1 PUBL «Бессмертный барак». Именная запись. В ней нет указаний на родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1280908/
+0 @S6577@ SOUR
+1 TITL «Мемориал». Булышкин Анатолий Иванович (1926)
+1 PUBL Алфавит по сведениям УВД Томской области. Дата решения 12.12.1931 повторяется и у родившихся позднее.
+1 NOTE https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n80
+0 @S6587@ SOUR
+1 TITL Томский список. Булышкин Анатолий Иванович, 1926
+1 PUBL «Бессмертный барак». Именная запись. В ней нет указаний на родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1280906/
+0 @S6578@ SOUR
+1 TITL «Мемориал». Булышкина Валентина Ивановна (1929)
+1 PUBL Алфавит по сведениям УВД Томской области. Дата решения 12.12.1931 повторяется и у родившихся позднее.
+1 NOTE https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n89
+0 @S6588@ SOUR
+1 TITL Томский список. Булышкина Валентина Ивановна, 1929
+1 PUBL «Бессмертный барак». Именная запись. В ней нет указаний на родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1280911/
+0 @S6579@ SOUR
+1 TITL «Мемориал». Булышкина Мария Иван. (Артамонова), 1882
+1 PUBL Алфавит по сведениям УВД Томской области. Дата решения 12.12.1931 повторяется и у родившихся позднее.
+1 NOTE https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n91
+0 @S6589@ SOUR
+1 TITL Томский список. Булышкина Мария Ивановна, 1882
+1 PUBL «Бессмертный барак». Именная запись. В ней нет указаний на родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1280914/
+0 @S6590@ SOUR
+1 TITL Иван Прохорович Булышкин, 1888. ГАНО, № 376943
+1 PUBL Книга памяти Новосибирской области, вып. 4. Село Артамоново. В указателе дата расстрела не заполнена.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/376943/
+0 @S6591@ SOUR
+1 TITL Иван Прохорович Булышкин. «Бессмертный барак», № 1870458
+1 PUBL Перепечатка того же выпуска 4. Арест, решение тройки, расстрел 11 марта 1930 г., реабилитация.
+1 NOTE https://bessmertnybarak.com/books/person/1870458/
 0 TRLR

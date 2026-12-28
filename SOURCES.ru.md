@@ -1,5 +1,32 @@
 # Указатель источников семейного древа
 
+## Из Артамонова на спецпоселение. Семья Булышкиных
+
+[Сопоставление десяти записей](research/bitki-bulyshkin.ru.md) · [Имена и ссылки](research/bitki-bulyshkin.tsv) · [Журнал поиска](research/bitki-bulyshkin-search.tsv)
+
+**Книга памяти и именные указатели.** [Семейная запись Ивана Ивановича, т. 3, № 1597269](https://web.archive.org/web/20211204072950id_/https://base.memo.ru/person/show/1597269) ([адрес в базе](https://base.memo.ru/person/show/1597269)) устанавливает брак с Евдокией Кондратьевной, отцовство Ивана, имена братьев и сестры, годы снятия с учёта. Материнство жены и родство с Марией не указаны. В таблице ссылки на [алфавит по сведениям томского УВД](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n82) и перепечатки. Они позволяют восстановить полные ФИО и место проживания. Это не три независимых подтверждения. Дополнительно у [Ивана](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n81) нет названия села, у [Марии](https://bessmertnybarak.com/books/person/1280913/) сокращено отчество. [Тёзка Марии Артамоновой](https://web.archive.org/web/20250326212617id_/https://lists.memo.ru/d2/f238.htm#n112) родилась в 1919 г.
+
+| По семейной записи | Год рождения | Снятие с учёта | Томский список |
+|---|---:|---:|---|
+| [Иван Иванович](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n82), основная запись | 1913 | 1948 | [№ 1280907](https://bessmertnybarak.com/books/person/1280907/) |
+| [Евдокия Кондратьевна](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n90), жена Ивана | 1911 | 1948 | [№ 1280912](https://bessmertnybarak.com/books/person/1280912/) |
+| [Николай Иванович](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n84), ребёнок Ивана | 1938 | 1949 | [№ 1280909](https://bessmertnybarak.com/books/person/1280909/) |
+| [Александр Иванович](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n79), ребёнок Ивана | 1940 | 1949 | [№ 1280905](https://bessmertnybarak.com/books/person/1280905/) |
+| [Юлия Ивановна](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n92), ребёнок Ивана | 1941 | 1949 | [№ 1280915](https://bessmertnybarak.com/books/person/1280915/) |
+| [Петр Иванович](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n85), брат Ивана | 1919 | 1940 | [№ 1280910](https://bessmertnybarak.com/books/person/1280910/) |
+| [Михаил Иванович](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n83), брат Ивана | 1923 | 1940 | [№ 1280908](https://bessmertnybarak.com/books/person/1280908/) |
+| [Анатолий Иванович](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n80), брат Ивана | 1926 | 1943 | [№ 1280906](https://bessmertnybarak.com/books/person/1280906/) |
+| [Валентина Ивановна](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n89), сестра Ивана | 1929 | 1945 | [№ 1280911](https://bessmertnybarak.com/books/person/1280911/) |
+| [Мария Ивановна](https://web.archive.org/web/20250424035249id_/https://lists.memo.ru/d5/f404.htm#n91), степень родства не указана | 1882 | 1946 | [№ 1280914](https://bessmertnybarak.com/books/person/1280914/) |
+
+**Каталог ГАНО.** Книги Свято-Троицкой церкви Артамонова, Д-156/1. [Д. 3477](https://gisarchive.nso.ru/archives/novosib/documents/417929962) и [д. 3478](https://gisarchive.nso.ru/archives/novosib/documents/417929963) за 1919 г. — для проверки родителей Петра Булышкина. [Д. 3478 А](https://gisarchive.nso.ru/archives/novosib/documents/419106975) — Михаила за 1923 г. Записи о рождении в этих делах пока не найдены, известны заголовки.
+
+**Репрессии в Артамонове.** [ГАНО](https://archportal.nso.ru/tematicheskie-bazy-dannykh/376943/) и [«Бессмертный барак»](https://bessmertnybarak.com/books/person/1870458/) передают выпуск 4 одной книги. У Ивана Прохоровича Булышкина дата расстрела есть только во второй из этих карточек. Сравнение с [Фомой Тимофеевичем](https://bessmertnybarak.com/books/person/1870330/) и [Фёдором Фёдоровичем Арсеновыми](https://bessmertnybarak.com/books/person/1870329/) даёт ту же дату. Принадлежность к одному делу не проверена.
+
+**Поселение и воспоминания.** [Ведомость СибЛАГа, декабрь 1931 г.](https://istmat.org/node/58277), ГАНО, ф. 47, оп. 1, д. 1853, л. 218–229, публикация для сверки комендатуры. [Справка Томской областной библиотеки № 2723](https://kraeved.lib.tomsk.ru/page/885/?id=0&nom=&pn=321&sw=) по индексированному тексту и [Г. А. Петров, с. 2](https://nkvd.tomsk.ru/content/editor/DOCUMENTS/WOPOMINANIA/PetrovGA/Petrov-G-A-Vospominanie.pdf#page=2) дают фамилии жителей Карасей. Петров называет отца Николая Булышкина. [Гавриил Иванович Малышев, 1906](https://bessmertnybarak.com/books/person/1361204/) совпадает по имени и отчеству с возможным соседом, связь с районом не доказана.
+
+**Военные документы и музей.** [Парабельский музей, 24.06.2025, № 2](https://museum-parabel.ucoz.ru/news/vystavka_akcija_za_togo_parnja_2025_spiski_zashhitnikov_otechestva/2025-06-24-888) связывает Александра Константиновича Бессонова с Битковским районом и Карасями. Индексы расходятся в дате гибели. [ЦАМО, 58/18002/806](https://poisk.re/loss/54948023) и [7902/64540с/1](https://poisk.re/loss/1152526473). [Бессонов Александр Федорович](https://web.archive.org/web/20250515042126id_/https://lists.memo.ru/d4/f255.htm#n24) из Алтайского края исключён по отчеству. Ссылки для проверки оригиналов — [ОБД, 54948023](https://obd-memorial.ru/html/info.htm?id=54948023), [1152526473](https://obd-memorial.ru/html/info.htm?id=1152526473), [«Память народа», 54948023](https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie54948023/) и [1152526473](https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie1152526473/). Сканы по этим адресам не прочитаны.
+
 ## Выходцы из Сузунского и Битковского районов в Парабельской комендатуре
 
 [Результаты по Шпалозаводу, Карасям и Талиновке](research/bitki-parabel-routes.ru.md) · [154 запроса и охват выдачи](research/bitki-parabel-search.tsv) · [43 именные записи со ссылками](research/bitki-parabel-cards.tsv). Это записи разных указателей с повторами и контрольными примерами. Повторные публикации одной Книги памяти не считаются независимыми источниками.

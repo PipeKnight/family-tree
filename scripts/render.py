@@ -172,6 +172,13 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Bulyshkin family, Novosibirsk Book of Memory, vol. 3, entry 1597269. Years only.
+    "@I6700@": {"DATE": "1938"},
+    "@I6701@": {"DATE": "1940"},
+    "@I6702@": {"DATE": "1941"},
+    "@I6704@": {"DATE": "1923"},
+    "@I6705@": {"DATE": "1926"},
+    "@I6706@": {"DATE": "1929"},
     # Book of Memory, Novosibirsk, vol. 3, entries 1600273–1600275. Year only.
     "@I6661@": {"DATE": "1929"},
     "@I6665@": {"DATE": "1926"},

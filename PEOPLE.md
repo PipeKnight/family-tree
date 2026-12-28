@@ -63,6 +63,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Димитриев | Aleksandr Dimitriev |  |
 | Александр Дмитриев | Aleksandr Dmitriev |  |
 | Александр Ефимов | Aleksandr Efimov |  |
+| Александр Иванович Булышкин | Aleksandr Ivanovich Bulyshkin | Булышкин Александр Иванович |
 | Александр Иванович Неустроев | Aleksandr Ivanovich Neustroev | Неустроев Александр Иванович |
 | Александр Иванович Носырев | Aleksandr Ivanovich Nosyrev | Носырев Александр Иванович |
 | Александр Карнилов | Aleksandr Karnilov |  |
@@ -151,6 +152,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анастасия Фёдоровна Арсенова | Anastasiya Fyodorovna Arsenova | Арсенова Анастасия Фёдоровна |
 | Анастасия Яковлева | Anastasia Yakovleva |  |
 | Анатолий Васильевич Ревягин | Anatoliy Vasilevich Revyagin | Ревягин Анатолий Васильевич |
+| Анатолий Иванович Булышкин | Anatoliy Ivanovich Bulyshkin | Булышкин Анатолий Иванович |
 | Анатолий Иванович Пирожков | Anatoliy Ivanovich Pirozhkov | Пирожков Анатолий Иванович |
 | Анатолий Михайлович Врясов | Anatoliy Mikhaylovich Vryasov | Врясов Анатолий Михайлович |
 | Анатолий Неустроев | Anatoliy Neustroev |  |
@@ -284,6 +286,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентина Владимировна Неустроева | Valentina Vladimirovna Neustroeva | Неустроева Валентина Владимировна |
 | Валентина Григорьевна Немыкина | Valentina Grigoryevna Nemykina | Немыкина Валентина Григорьевна |
 | Валентина Григорьевна Неустроева | Valentina Grigorevna Neustroeva | Неустроева Валентина Григорьевна |
+| Валентина Ивановна Булышкина | Valentina Ivanovna Bulyshkina | Булышкина Валентина Ивановна |
 | Валентина Ивановна Литаврина | Valentina Ivanovna Litavrina | Литаврина Валентина Ивановна |
 | Валентина Ивановна Лупашина | Valentina Ivanovna Lupashina | Лупашина Валентина Ивановна |
 | Валентина Ивановна Масленникова | Valentina Ivanovna Maslennikova | Масленникова Валентина Ивановна |
@@ -529,6 +532,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евдокия Ефимова Меринова | Evdokiya Efimova Merinova | Меринова Евдокия Ефимова |
 | Евдокия Ефремова | Yevdokiya Yefremova |  |
 | Евдокия Иванова Губанова | Evdokiya Ivanova Gubanova | Губанова Евдокия Иванова |
+| Евдокия Кондратьевна Булышкина | Evdokiya Kondratevna Bulyshkina | Булышкина Евдокия Кондратьевна |
 | Евдокия Макарова | Evdokiya Makarova |  |
 | Евдокия Максимова | Evdokiya Maksimova |  |
 | Евдокия Матвеева Масленикова | Evdokiya Matveeva Maslenikova | Масленикова Евдокия Матвеева |
@@ -680,6 +684,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Иванов Лагуткин | Ivan Ivanov Lagutkin | Лагуткин Иван Иванов |
 | Иван Иванов Маслеников | Ivan Ivanov Maslenikov | Маслеников Иван Иванов |
 | Иван Иванов Меринов | Ivan Ivanov Merinov | Меринов Иван Иванов |
+| Иван Иванович Булышкин | Ivan Ivanovich Bulyshkin | Булышкин Иван Иванович |
 | Иван Иванович Казанцев | Ivan Ivanovich Kazantsev | Казанцев Иван Иванович |
 | Иван Иванович Лупашин | Ivan Ivanovich Lupashin | Лупашин Иван Иванович |
 | Иван Иванович Неустроев | Ivan Ivanovich Neustroev | Неустроев Иван Иванович |
@@ -705,6 +710,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Петров | Ivan Petrov |  |
 | Иван Петров Сурков | Ivan Petrov Surkov | Сурков Иван Петров |
 | Иван Покровский |  |  |
+| Иван Прохорович Булышкин | Ivan Prokhorovich Bulyshkin | Булышкин Иван Прохорович |
 | Иван Родионов | Ivan Rodionov |  |
 | Иван Романович Немыкин | Ivan Romanovich Nemykin | Немыкин Иван Романович |
 | Иван Саввич Меринов | Ivan Savvich Merinov | Меринов Иван Саввич |
@@ -939,6 +945,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Ефимовна Барышникова | Mariya Efimovna Baryshnikova | Барышникова Мария Ефимовна |
 | Мария Ефимовна Ломанова | Mariya Efimovna Lomanova | Ломанова Мария Ефимовна |
 | Мария Иванова | Mariya Ivanova |  |
+| Мария Ивановна Артамонова | Mariya Ivanovna Artamonova | Артамонова Мария Ивановна |
+| Мария Ивановна Булышкина | Mariya Ivanovna Bulyshkina | Булышкина Мария Ивановна |
 | Мария Ивановна Кулагина | Mariya Ivanovna | Кулагина Мария Ивановна |
 | Мария Ивановна Немыкина | Mariya Ivanovna Nemykina | Немыкина Мария Ивановна |
 | Мария Исидорова | Mariya Isidorova |  |
@@ -1011,6 +1019,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Егорович Левин | Mikhail Egorovich Levin | Левин Михаил Егорович |
 | Михаил Егорович Храбсков | Mikhail Yegorovich Khrabskov | Храбсков Михаил Егорович |
 | Михаил Ефимович Ломанов | Mikhail Efimovich | Ломанов Михаил Ефимович |
+| Михаил Иванович Булышкин | Mikhail Ivanovich Bulyshkin | Булышкин Михаил Иванович |
 | Михаил Иванович Лупашин | Mikhail Ivanovich Lupashin | Лупашин Михаил Иванович |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Михаил Иванович Неустроев | Mikhail Ivanovich Neustroev | Неустроев Михаил Иванович |
@@ -1101,6 +1110,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Ефимов | Nikolay Efimov |  |
 | Николай Ефремов | Nikolay Efremov |  |
 | Николай Иванов | Nikolay Ivanov |  |
+| Николай Иванович Булышкин | Nikolay Ivanovich Bulyshkin | Булышкин Николай Иванович |
 | Николай Иванович Немыкин | Nikolay Ivanovich Nemykin | Немыкин Николай Иванович |
 | Николай Иванович Неустроев | Nikolay Ivanovich Neustroev | Неустроев Николай Иванович |
 | Николай Иннокентьевич Неустроев | Nikolay Innokentyevich Neustroev | Неустроев Николай Иннокентьевич |
@@ -1208,6 +1218,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Петр Александрович Неустроев | Petr Aleksandrovich Neustroev | Неустроев Петр Александрович |
 | Петр Васильевич Неустроев | Petr Vasilevich Neustroev | Неустроев Петр Васильевич |
 | Петр Владимирович Неустроев | Petr Vladimirovich Neustroev | Неустроев Петр Владимирович |
+| Петр Иванович Булышкин | Petr Ivanovich Bulyshkin | Булышкин Петр Иванович |
 | Петр Иванович Неустроев | Petr Ivanovich Neustroev | Неустроев Петр Иванович |
 | Петр Меринов | Petr Merinov |  |
 | Петр Немыкин | Petr Nemykin |  |
@@ -1482,6 +1493,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Харлампий Карнилов | Harlampiy Karnilov |  |
 | Харлампий Моисеевич Меринов | Kharlampiy Moiseevich Merinov | Меринов Харлампий Моисеевич |
 | Шура | Shura |  |
+| Юлия Ивановна Булышкина | Yuliya Ivanovna Bulyshkina | Булышкина Юлия Ивановна |
 | Юлия Ивановна Ревягина | Yuliya Ivanovna Revyagina | Ревягина Юлия Ивановна |
 | Юля | Yulya |  |
 | Юра Неустроев | Yura Neustroev |  |
