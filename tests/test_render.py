@@ -120,7 +120,11 @@ class RendererTests(unittest.TestCase):
         self.assertTrue(capture["source"].endswith("/chelovek_plen30196431/"))
         self.assertIn({"id": "p1371", "kind": "KINSHIP"}, nikita["researchLinks"])
         prisoner = people["p1399"]
-        self.assertEqual(prisoner["militaryEvents"][0]["date"], "1 MAY 1915")
+        self.assertEqual(prisoner["militaryEvents"][0]["date"], "MAY 1915")
+        self.assertEqual(people["p2032"]["militaryEvents"][0]["date"], "1916")
+        for left, right in (("p1849", "p2032"), ("p2033", "p2034")):
+            for x, y in ((left, right), (right, left)):
+                self.assertIn({"id": y, "kind": "IDENTITY"}, people[x]["researchLinks"])
         self.assertIn({"id": "p1398", "kind": "IDENTITY"}, prisoner["researchLinks"])
         for pid in ("p1394", "p1398", "p1399"):
             self.assertFalse(people[pid].get("deathRecorded", False))

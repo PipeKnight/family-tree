@@ -129,6 +129,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексей Иванов Кулагин | Aleksey Ivanov Kulagin | Кулагин Алексей Иванов |
 | Алексей Иванович Неустроев | Aleksey Ivanovich Neustroev | Неустроев Алексей Иванович |
 | Алексей Иванович Нустроев | Aleksey Ivanovich Nustroev | Нустроев Алексей Иванович |
+| Алексей Максимович Неустроев | Aleksey Maksimovich Neustroev | Неустроев Алексей Максимович |
+| Алексей Михаилович Неуструев | Aleksey Mikhailovich Neustruev | Неуструев Алексей Михаилович |
 | Алексей Неустроев | Aleksey Neustroev |  |
 | Алексей Николаев | Aleksey Nikolaev |  |
 | Алексей Павлович Арсенов | Aleksey Pavlovich Arsenov | Арсенов Алексей Павлович |
