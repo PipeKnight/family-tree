@@ -18015,6 +18015,7 @@
 2 SOUR @S5268@
 3 PAGE Кадр 886, муж. № 27
 2 NOTE В книге по старому стилю: 19 OCT 1909.
+2 NOTE Восприемники по выписке из д. 1360, кадр 328 — Иван Андреев Молчанов и Екатерина Фёдорова.
 1 FAMC @F5276@
 0 @I5494@ INDI
 1 NAME Николай Сергиевич /Кулагин/
@@ -25668,6 +25669,10 @@
 3 PAGE Сверка имени по приходскому экземпляру, 1892, кадр 41
 1 NOTE В Синодике есть упоминания о службе после 1892 года. Они противоречат записи о смерти и требуют проверки.
 1 FAMS @F5748@
+1 FAMC @F5751@
+1 SOUR @S5787@
+2 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 FAMS @F5753@
 0 @I5916@ INDI
 1 NAME Евдокия Макарова
 2 GIVN Евдокия Макарова
@@ -26230,6 +26235,9 @@
 3 PAGE Статья об Андрее Афанасьевиче, сын Василий 1878 года, учитель
 1 SOUR @S5787@
 2 PAGE Статья об Андрее Афанасьевиче Молчанове
+1 CHIL @I5937@
+2 SOUR @S5787@
+3 PAGE Статья об Андрее Афанасьевиче Молчанове, дочь Параскева и её муж Евлампий
 0 @F5749@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I5929@
@@ -26251,4 +26259,391 @@
 1 CHIL @I5933@
 2 SOUR @S5793@
 3 PAGE № 1516, дочь Юлия, 16 лет. Отчество по отцу.
+0 @S5796@ SOUR
+1 TITL Алфавит населённым местам Калужской губернии с указанием волости и уезда
+1 NOTE Электронная публикация «Моё семейное древо». Деревня Старое Рыбино, Ильинская волость, Боровский уезд.
+1 NOTE https://pomnirod.ru/materialy-k-statyam/administrativno-territorialnoe-delenie-rossijskoj-imperii/gubernii-rossii/kaluzhskaya
+2 CONC -guberniya/уезды-калужской-губернии/metricheskie-knigi-materialy-v-pomoshh-genealogicheskih-issledovaniyah-svoih-rodoslo
+2 CONC vnyh-poiskam-predkov-sostavleniyu-semejnyh-derevev1/alfavit-naselennym-mestam-kaluzhskoj-gubernii-s-ukazaniem-volosti-i-uezda.html
+0 @I5934@ INDI
+1 NAME Афанасий /Ульянов/
+2 GIVN Афанасий
+2 SURN Ульянов
+2 ROMN Afanasiy /Ulyanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy
+3 SURN Ulyanov
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5787@
+2 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 FAMS @F5751@
+1 BIRT
+2 DATE 1798
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 OCCU Дьячок Фёдоровской церкви села Лукьянова Боровского уезда
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 NOTE По Синодику в 1863 году оставил должность и жил на содержании сына Андрея Молчанова. Причина различия фамилий неизвестна.
+0 @I5935@ INDI
+1 NAME Анастасия
+2 GIVN Анастасия
+2 ROMN Anastasiya
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 NAME Анастасия Афанасьевна
+2 TYPE aka
+2 GIVN Анастасия Афанасьевна
+2 ROMN Anastasiya Afanasyevna
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Afanasyevna
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+2 NOTE Отчество по названному отцу.
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5787@
+2 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 FAMC @F5751@
+1 BIRT
+2 DATE 1833
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+0 @I5936@ INDI
+1 NAME Гавриил
+2 GIVN Гавриил
+2 ROMN Gavriil
+3 TYPE Cyrillic transliteration
+3 GIVN Gavriil
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 NAME Гавриил Афанасьевич
+2 TYPE aka
+2 GIVN Гавриил Афанасьевич
+2 ROMN Gavriil Afanasyevich
+3 TYPE Cyrillic transliteration
+3 GIVN Gavriil Afanasyevich
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+2 NOTE Отчество по названному отцу.
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5787@
+2 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 FAMC @F5751@
+1 BIRT
+2 DATE 1845
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 EDUC Учился в духовной семинарии
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+0 @I5937@ INDI
+1 NAME Параскева
+2 GIVN Параскева
+2 ROMN Paraskeva
+3 TYPE Cyrillic transliteration
+3 GIVN Paraskeva
+2 SOUR @S5787@
+3 PAGE Статья об Андрее Афанасьевиче Молчанове, дочь Параскева и её муж Евлампий
+1 NAME Параскева Андреевна
+2 TYPE aka
+2 GIVN Параскева Андреевна
+2 ROMN Paraskeva Andreevna
+3 TYPE Cyrillic transliteration
+3 GIVN Paraskeva Andreevna
+2 SOUR @S5787@
+3 PAGE Статья об Андрее Афанасьевиче Молчанове, дочь Параскева и её муж Евлампий
+2 NOTE Отчество по названному отцу.
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5787@
+2 PAGE Статья об Андрее Афанасьевиче Молчанове, дочь Параскева и её муж Евлампий
+1 FAMC @F5748@
+1 FAMS @F5752@
+1 BIRT
+2 DATE 1874
+2 SOUR @S5787@
+3 PAGE Статья об Андрее Афанасьевиче Молчанове, дочь Параскева и её муж Евлампий
+1 NOTE В Синодике дана дата 10 октября 1874 года. В 1910 году уже вдова. В выписке за 1873 год у дочери дьячка другая дата.
+1 ASSO @I5940@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5787@
+3 PAGE Статья об Андрее Афанасьевиче Молчанове, дочь Параскева и её муж Евлампий
+2 SOUR @S5010@
+3 PAGE Выписка, 1873, жен. № 28, кадр 127, дочь дьячка Андрея Молчанова
+2 NOTE Совпадают имя, отец, его должность и приход. Расходятся год и день рождения. Проверить клировые ведомости и венчание 1898 года.
+0 @I5938@ INDI
+1 NAME Евлампий /Смирнов/
+2 GIVN Евлампий
+2 SURN Смирнов
+2 ROMN Evlampiy /Smirnov/
+3 TYPE Cyrillic transliteration
+3 GIVN Evlampiy
+3 SURN Smirnov
+1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5787@
+1 FAMS @F5752@
+0 @I5939@ INDI
+1 NAME Евдокия Александрова
+2 GIVN Евдокия Александрова
+2 ROMN Evdokiya Aleksandrova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Aleksandrova
+1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5010@
+1 FAMS @F5753@
+0 @I5940@ INDI
+1 NAME Параскева
+2 GIVN Параскева
+2 ROMN Paraskeva
+3 TYPE Cyrillic transliteration
+3 GIVN Paraskeva
+2 SOUR @S5010@
+3 PAGE Выписка, 1873, жен. № 28, кадр 127, дочь дьячка Андрея Молчанова
+1 NAME Параскева Андреевна
+2 TYPE aka
+2 GIVN Параскева Андреевна
+2 ROMN Paraskeva Andreevna
+3 TYPE Cyrillic transliteration
+3 GIVN Paraskeva Andreevna
+2 SOUR @S5010@
+3 PAGE Выписка, 1873, жен. № 28, кадр 127, дочь дьячка Андрея Молчанова
+2 NOTE Отчество по названному отцу.
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5010@
+2 PAGE Выписка, 1873, жен. № 28, кадр 127, дочь дьячка Андрея Молчанова
+1 FAMC @F5753@
+1 BIRT
+2 DATE 17 OCT 1873
+2 PLAC село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Выписка, 1873, жен. № 28, кадр 127, дочь дьячка Андрея Молчанова
+2 NOTE По старому стилю 5 OCT 1873.
+1 CHR
+2 DATE 18 OCT 1873
+2 SOUR @S5010@
+3 PAGE Выписка, 1873, жен. № 28, кадр 127, дочь дьячка Андрея Молчанова
+2 NOTE По старому стилю 6 OCT 1873.
+0 @I5941@ INDI
+1 NAME Симеон Акимов /Иванов/
+2 GIVN Симеон Акимов
+2 SURN Иванов
+2 ROMN Simeon Akimov /Ivanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Simeon Akimov
+3 SURN Ivanov
+1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+1 SOUR @S5020@
+1 SOUR @S5270@
+1 SOUR @S5016@
+1 FAMS @F5754@
+0 @I5942@ INDI
+1 NAME Анна Васильева
+2 GIVN Анна Васильева
+2 ROMN Anna Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Vasilyeva
+1 _PUBLIC_MODE NAMEONLY
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+1 SOUR @S5020@
+1 SOUR @S5270@
+1 SOUR @S5016@
+1 FAMS @F5754@
+0 @I5943@ INDI
+1 NAME Анастасия
+2 GIVN Анастасия
+2 ROMN Anastasiya
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya
+2 SOUR @S5013@
+3 PAGE Выписка, 1908, жен. № 3, кадр 270. Фамилия отца читается неуверенно.
+2 SOUR @S5020@
+3 PAGE Выписка, 1908, жен. № 3, кадр 640
+1 NAME Анастасия Симеоновна
+2 TYPE aka
+2 GIVN Анастасия Симеоновна
+2 ROMN Anastasiya Simeonovna
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Simeonovna
+2 SOUR @S5013@
+3 PAGE Выписка, 1908, жен. № 3, кадр 270. Фамилия отца читается неуверенно.
+2 SOUR @S5020@
+3 PAGE Выписка, 1908, жен. № 3, кадр 640
+2 NOTE Отчество по названному отцу.
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5013@
+2 PAGE Выписка, 1908, жен. № 3, кадр 270. Фамилия отца читается неуверенно.
+1 SOUR @S5020@
+2 PAGE Выписка, 1908, жен. № 3, кадр 640
+1 FAMC @F5754@
+1 BIRT
+2 DATE 22 MAR 1908
+2 PLAC деревня Старое Рыбино, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Выписка, 1908, жен. № 3, кадр 270. Фамилия отца читается неуверенно.
+2 SOUR @S5020@
+3 PAGE Выписка, 1908, жен. № 3, кадр 640
+2 SOUR @S5796@
+3 PAGE Статья «Старое Рыбино», волость и уезд. В метрике указано селение родителей.
+2 NOTE По старому стилю 9 MAR 1908.
+1 CHR
+2 DATE 23 MAR 1908
+2 SOUR @S5013@
+3 PAGE Выписка, 1908, жен. № 3, кадр 270. Фамилия отца читается неуверенно.
+2 SOUR @S5020@
+3 PAGE Выписка, 1908, жен. № 3, кадр 640
+2 NOTE По старому стилю 10 MAR 1908. Восприемники по выписке — Афанасий Степанов Горшков и Акилина Артемонова.
+0 @I5944@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+2 SOUR @S5270@
+3 PAGE Выписка, 1911, жен. № 2, кадр 722
+1 NAME Мария Симеоновна
+2 TYPE aka
+2 GIVN Мария Симеоновна
+2 ROMN Mariya Simeonovna
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Simeonovna
+2 SOUR @S5270@
+3 PAGE Выписка, 1911, жен. № 2, кадр 722
+2 NOTE Отчество по названному отцу.
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5270@
+2 PAGE Выписка, 1911, жен. № 2, кадр 722
+1 FAMC @F5754@
+1 BIRT
+2 DATE 30 JAN 1911
+2 PLAC деревня Старое Рыбино, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5270@
+3 PAGE Выписка, 1911, жен. № 2, кадр 722
+2 SOUR @S5796@
+3 PAGE Статья «Старое Рыбино», волость и уезд. В метрике указано селение родителей.
+2 NOTE По старому стилю 17 JAN 1911.
+1 CHR
+2 DATE 31 JAN 1911
+2 SOUR @S5270@
+3 PAGE Выписка, 1911, жен. № 2, кадр 722
+2 NOTE По старому стилю 18 JAN 1911. Восприемники по выписке — Иосиф Акимов Иванов и Параскева Тимофеева.
+0 @I5945@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+2 SOUR @S5016@
+3 PAGE Выписка, 1913, жен. № 3, кадр 700
+1 NAME Анна Симеоновна
+2 TYPE aka
+2 GIVN Анна Симеоновна
+2 ROMN Anna Simeonovna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Simeonovna
+2 SOUR @S5016@
+3 PAGE Выписка, 1913, жен. № 3, кадр 700
+2 NOTE Отчество по названному отцу.
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5016@
+2 PAGE Выписка, 1913, жен. № 3, кадр 700
+1 FAMC @F5754@
+1 BIRT
+2 DATE 19 FEB 1913
+2 PLAC деревня Старое Рыбино, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5016@
+3 PAGE Выписка, 1913, жен. № 3, кадр 700
+2 SOUR @S5796@
+3 PAGE Статья «Старое Рыбино», волость и уезд. В метрике указано селение родителей.
+2 NOTE По старому стилю 6 FEB 1913.
+1 CHR
+2 DATE 20 FEB 1913
+2 SOUR @S5016@
+3 PAGE Выписка, 1913, жен. № 3, кадр 700
+2 NOTE По старому стилю 7 FEB 1913. Восприемники по выписке — Устин Акимов Иванов? и Анисья Васильева.
+0 @F5751@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5934@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5935@
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 CHIL @I5915@
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 CHIL @I5936@
+2 SOUR @S5787@
+3 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+1 SOUR @S5787@
+2 PAGE Статья «Ульянов Афанасий», отсылка к ГАКО, Ф-33, оп. 3, д. 622, л. 40 об. за 1863 год
+0 @F5752@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5938@
+1 WIFE @I5937@
+1 SOUR @S5787@
+2 PAGE Статья об Андрее Афанасьевиче Молчанове, дочь Параскева и её муж Евлампий
+0 @F5753@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5915@
+1 WIFE @I5939@
+1 CHIL @I5940@
+2 SOUR @S5010@
+3 PAGE Выписка, 1873, жен. № 28, кадр 127, дочь дьячка Андрея Молчанова
+1 SOUR @S5010@
+2 PAGE Выписка, 1873, жен. № 28, кадр 127, дочь дьячка Андрея Молчанова
+0 @F5754@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5941@
+1 WIFE @I5942@
+1 CHIL @I5943@
+2 SOUR @S5013@
+3 PAGE Выписка, 1908, жен. № 3, кадр 270. Фамилия отца читается неуверенно.
+2 SOUR @S5020@
+3 PAGE Выписка, 1908, жен. № 3, кадр 640
+1 CHIL @I5944@
+2 SOUR @S5270@
+3 PAGE Выписка, 1911, жен. № 2, кадр 722
+1 CHIL @I5945@
+2 SOUR @S5016@
+3 PAGE Выписка, 1913, жен. № 3, кадр 700
+1 SOUR @S5013@
+2 PAGE Выписка, 1908, жен. № 3, кадр 270. Фамилия отца читается неуверенно.
+1 SOUR @S5020@
+2 PAGE Выписка, 1908, жен. № 3, кадр 640
+1 SOUR @S5270@
+2 PAGE Выписка, 1911, жен. № 2, кадр 722
+1 SOUR @S5016@
+2 PAGE Выписка, 1913, жен. № 3, кадр 700
 0 TRLR
