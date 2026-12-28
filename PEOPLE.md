@@ -70,7 +70,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексей | Aleksey |  |
 | Алексей Андреев | Aleksey Andreev |  |
 | Алексей Антонович Егоров | Aleksey Antonovich | Егоров Алексей Антонович |
-| Алексей Васильевич Горшков | Aleksey Vasilyevich | Горшков Алексей Васильевич |
+| Алексей Васильев Горшков | Aleksey Vasilyev Gorshkov | Горшков Алексей Васильев |
+| Алексей Васильевич Горшков | Aleksey Vasilyevich Gorshkov | Горшков Алексей Васильевич |
 | Алексей Евдокимов Волков |  | Волков Алексей Евдокимов |
 | Алексей Евдокимович Волков | Aleksey Evdokimovich Volkov | Волков Алексей Евдокимович |
 | Алексей Евфимиевич Шибанов | Aleksey Yefimiyevich | Шибанов Алексей Евфимиевич |

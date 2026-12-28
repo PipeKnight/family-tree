@@ -16299,11 +16299,27 @@
 0 @I5458@ INDI
 1 NAME Алексей Васильевич /Горшков/
 2 SURN Горшков
-2 _NAME_EVIDENCE HYPOTHESIS
 2 GIVN Алексей Васильевич
-2 ROMN Aleksey Vasilyevich
+2 ROMN Aleksey Vasilyevich /Gorshkov/
 3 TYPE Cyrillic transliteration
 3 GIVN Aleksey Vasilyevich
+3 SURN Gorshkov
+2 SOUR @S5013@
+3 PAGE Л. 277 об.–278, кадр 288, венчание № 3, 7 января 1908 г. ст. ст.
+2 SOUR @S5020@
+3 PAGE Л. 654 об.–655, кадр 656, венчание № 3
+1 NAME Алексей Васильев /Горшков/
+2 TYPE aka
+2 GIVN Алексей Васильев
+2 SURN Горшков
+2 ROMN Aleksey Vasilyev /Gorshkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Vasilyev
+3 SURN Gorshkov
+2 SOUR @S5013@
+3 PAGE Кадр 288, венчание № 3, 1908 г. Кадр 328, отец Иоанна, муж. № 27, 1909 г.
+2 SOUR @S5268@
+3 PAGE Л. 875 об.–876, кадр 886, муж. № 27, 1909 г.
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED
