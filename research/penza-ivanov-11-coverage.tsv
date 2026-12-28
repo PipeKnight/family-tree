@@ -1,0 +1,12 @@
+Раздел POISK.RE	Страницы	Заголовки	Точные ФИО	С вариантом отчества	Ссылка на поиск
+add_guk	1	0	0	0	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=add_guk
+add_recruitment	1	6	2	0	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=add_recruitment
+loss_burial	3	60	9	0	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=loss_burial
+loss_exhumation	1	0	0	0	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=loss_exhumation
+person_card_officers	8	152	36	1	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=person_card_officers
+person_card_sailors	3	51	9	1	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=person_card_sailors
+add_memory_road	2	24	6	0	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=add_memory_road
+awarded_cards	12	232	34	1	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=awarded_cards
+awarded_recommends	2	23	7	0	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=awarded_recommends
+awarded	25	495	85	1	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=awarded
+awarded_anniversaries	8	151	20	0	https://poisk.re/search?query=Иванов%20Сергей%20Андреевич&type=awarded_anniversaries
