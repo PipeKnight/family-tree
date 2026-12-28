@@ -49819,4 +49819,132 @@
 1 NOTE https://metriki.gaso-ural.ru/show/images/1296018/
 1 NOTE Присоединение 14 апреля 1894 г. по старому стилю (26 апреля по новому). Возраст 7 лет.
 1 NOTE Чтение отчества отца требует сверки. Мать не указана.
+0 @I6783@ INDI
+1 NAME Михайло /Меринов/
+2 GIVN Михайло
+2 SURN Меринов
+2 ROMN Mikhaylo /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhaylo
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6672@
+1 FAMS @F5930@
+0 @I6784@ INDI
+1 NAME Евдокия Григорьева
+2 GIVN Евдокия Григорьева
+2 ROMN Evdokiya Grigoreva
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Grigoreva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6672@
+1 FAMS @F5930@
+0 @I6785@ INDI
+1 NAME Евдокия Михайловна /Меринова/
+2 GIVN Евдокия Михайловна
+2 SURN Меринова
+2 ROMN Evdokiya Mikhaylovna /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Mikhaylovna
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6672@
+1 BIRT
+2 DATE 06 MAR 1874
+2 NOTE 22.02.1874 по старому стилю.
+2 SOUR @S6672@
+1 CHR
+2 DATE 08 MAR 1874
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 24.02.1874 по старому стилю.
+2 SOUR @S6672@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5930@
+0 @I6786@ INDI
+1 NAME Иван Васильев /Глинских/
+2 GIVN Иван Васильев
+2 SURN Глинских
+2 ROMN Ivan Vasilev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6673@
+1 FAMS @F5931@
+0 @I6787@ INDI
+1 NAME Устинья Егорова
+2 GIVN Устинья Егорова
+2 ROMN Ustinya Egorova
+3 TYPE Cyrillic transliteration
+3 GIVN Ustinya Egorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6673@
+1 FAMS @F5931@
+0 @I6788@ INDI
+1 NAME Евгения Ивановна /Глинских/
+2 GIVN Евгения Ивановна
+2 SURN Глинских
+2 ROMN Evgeniya Ivanovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniya Ivanovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6673@
+1 BIRT
+2 DATE 03 JAN 1875
+2 NOTE 22.12.1874 по старому стилю.
+2 SOUR @S6673@
+1 CHR
+2 DATE 04 JAN 1875
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 23.12.1874 по старому стилю.
+2 SOUR @S6673@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5931@
+0 @F5930@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6783@
+1 WIFE @I6784@
+1 MARR Y
+2 SOUR @S6672@
+1 CHIL @I6785@
+2 SOUR @S6672@
+1 SOUR @S6672@
+0 @F5931@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6786@
+1 WIFE @I6787@
+1 MARR Y
+2 SOUR @S6673@
+1 CHIL @I6788@
+2 SOUR @S6673@
+1 SOUR @S6673@
+0 @S6672@ SOUR
+1 TITL ГАСО. Пророко-Ильинская церковь Верхне-Тагильского завода. Рождение и крещение, Евдокия Меринова, 1874
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 1, д. 271, ч. I, л. 187 об., ж. № 19.
+1 NOTE https://metriki.gaso-ural.ru/show/images/242651/
+1 NOTE Фамилия отца читается предположительно как Меринов. Отчество отца требует сверки.
+0 @S6673@ SOUR
+1 TITL ГАСО. Пророко-Ильинская церковь Верхне-Тагильского завода. Рождение и крещение, Евгения Глинских, 1874
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 1, д. 271, ч. I, л. 216 об., ж. № 69.
+1 NOTE https://metriki.gaso-ural.ru/show/images/243007/
+1 NOTE Отца зовут Иван. Это не запись Евгении, дочери Филиппа Полякова из венчания № 41 за 1890 г.
 0 TRLR
