@@ -30260,6 +30260,7 @@
 2 TYPE Реабилитация президиумом Омского областного суда
 2 DATE 8 DEC 1963
 2 SOUR @S6528@
+1 SOUR @S6650@
 0 @I6092@ INDI
 1 NAME Федор Павлович /Немыкин/
 2 GIVN Федор Павлович
@@ -30314,6 +30315,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5466@
 1 FAMC @F5806@
+1 SOUR @S6645@
 0 @I6094@ INDI
 1 NAME Казимир Иванович /Немыкин/
 2 GIVN Казимир Иванович
@@ -30328,6 +30330,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5466@
 1 FAMC @F5806@
+1 SOUR @S6645@
 0 @I6095@ INDI
 1 NAME Семен Иванович /Немыкин/
 2 GIVN Семен Иванович
@@ -30338,14 +30341,16 @@
 3 SURN Nemykin
 1 _STATUS HYPOTHESIS
 1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5466@
-1 BIRT
-2 DATE 1901
-2 PLAC Призначное
-2 SOUR @S5467@
-2 _STATUS HYPOTHESIS
-2 SOUR @S5466@
+1 SOUR @S5467@
 1 FAMC @F5806@
+1 SOUR @S6645@
+1 ASSO @I6733@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6645@
+2 SOUR @S6646@
 0 @I6096@ INDI
 1 NAME Иосиф Матвеевич /Немыкин/
 2 GIVN Иосиф Матвеевич
@@ -41807,6 +41812,112 @@
 2 DATE 6 APR 1985
 2 _PUBLIC_DETAIL Дата представления по юбилейной картотеке, документ № 87.
 2 SOUR @S6626@
+0 @I6733@ INDI
+1 NAME Сергей Иванович /Немыкин/
+2 GIVN Сергей Иванович
+2 SURN Немыкин
+2 ROMN Sergey Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6646@
+1 BIRT
+2 DATE 1901
+2 SOUR @S6646@
+1 RESI
+2 PLAC Призначное
+2 SOUR @S6646@
+1 EVEN
+2 TYPE Приговор о спецпоселении
+2 DATE 1930
+2 SOUR @S6646@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 9 AUG 1996
+2 SOUR @S6646@
+1 NOTE В указателе Призначное указано как место жительства. Место рождения и пункт высылки неизвестны.
+2 SOUR @S6646@
+0 @I6734@ INDI
+1 NAME Василий Никитович /Немыкин/
+2 GIVN Василий Никитович
+2 SURN Немыкин
+2 ROMN Vasiliy Nikitovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Nikitovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6648@
+1 BIRT
+2 DATE 1909
+2 PLAC Призначное
+2 SOUR @S6648@
+1 SOUR @S6647@
+2 PAGE Прохоровский район, № 3380. Призначенский сельсовет. Дата направления 7 сентября 1941 г.
+1 EVEN
+2 TYPE Начало военной службы
+2 _MILITARY Y
+2 DATE 1941
+2 _PUBLIC_DETAIL По наградной карточке. Даты в двух представлениях расходятся.
+2 SOUR @S6648@
+0 @I6735@ INDI
+1 NAME Федор Ильич /Немыкин/
+2 GIVN Федор Ильич
+2 SURN Немыкин
+2 ROMN Fedor Ilyich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Ilyich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6649@
+1 BIRT
+2 DATE 1917
+2 PLAC Призначная
+2 SOUR @S6649@
+1 SOUR @S6647@
+2 PAGE Прохоровский район, № 3431. Призначенский сельсовет. Дата направления не указана.
+1 EVEN
+2 TYPE Начало военной службы
+2 _MILITARY Y
+2 DATE 1941
+2 _PUBLIC_DETAIL Старший сержант. Призван Прохоровским РВК.
+2 SOUR @S6649@
+0 @I6736@ INDI
+1 NAME Сергей Иванович /Немыкин/
+2 GIVN Сергей Иванович
+2 SURN Немыкин
+2 ROMN Sergey Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6651@
+1 SOUR @S6647@
+2 PAGE Прохоровский район, № 3424. Призначенский сельсовет. Направлен 7 сентября 1941 г.
+1 BIRT
+2 DATE 1901
+2 PLAC Призначное
+2 SOUR @S6651@
+1 EVEN
+2 TYPE Начало военной службы
+2 _MILITARY Y
+2 DATE 7 SEP 1941
+2 _PUBLIC_DETAIL Прохоровский РВК. Красноармеец 319-й стрелковой дивизии по наградному указателю.
+2 SOUR @S6652@
+2 SOUR @S6647@
+3 PAGE № 3424. Дата направления совпадает с датой начала службы в наградной записи.
+1 ASSO @I6733@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6646@
+2 SOUR @S6651@
+2 SOUR @S6647@
+2 NOTE Совпадают полное имя, год рождения и село. В выписке УВД дано место жительства, в картотеке место рождения.
+3 CONT Нужны данные о семье или сведения о возвращении из ссылки к моменту призыва.
 0 @F5911@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6539@
@@ -43093,6 +43204,7 @@
 1 _STATUS HYPOTHESIS
 1 SOUR @S5466@
 2 PAGE Три брата по семейному сообщению. Имена родителей в карточках не даны.
+1 SOUR @S6645@
 0 @F5807@ FAM
 1 HUSB @I6096@
 1 WIFE @I6097@
@@ -48647,4 +48759,43 @@
 1 PUBL Ольга Васильевна, её старший брат Александр и оба родителя работали на ферме.
 1 NOTE В статье 1993 г. совпадают Плоское, состав семьи и работа Ольги санитаром. Имена родителей приведены там.
 1 NOTE https://suzungazeta.ru/sekret-trudoljubija-olgi-neustroevoj/
+0 @S6645@ SOUR
+1 TITL «Открытый список». История карточки Семена Ивановича Немыкина
+1 PUBL Семейное сообщение 4 мая 2018 г. без года рождения. 6 мая добавлены данные о Сергее, затем ссылки на братьев.
+1 NOTE https://ru.openlist.wiki/index.php?title=Немыкин_Семен_Иванович_%281901%29&oldid=29328400
+1 NOTE https://ru.openlist.wiki/index.php?title=Немыкин_Семен_Иванович_%281901%29&oldid=29328589
+1 NOTE https://ru.openlist.wiki/index.php?title=Немыкин_Семен_Иванович_%281901%29&oldid=29328593
+1 NOTE https://ru.openlist.wiki/Немыкин_Семен_Иванович_%281901%29
+0 @S6646@ SOUR
+1 TITL «Мемориал». Сергей Иванович Немыкин, 1901. Указатель по сведениям УВД Белгородской области
+1 PUBL Алфавитный список, запись n166. Призначное, спецпоселение в 1930 г., реабилитация 9 августа 1996 г.
+1 NOTE https://web.archive.org/web/20250811022114id_/https://lists.memo.ru/d24/f223.htm#n166
+0 @S6647@ SOUR
+1 TITL ГАБО. «Они ушли на фронт». Списки мобилизованных, Прохоровский район
+1 PUBL Электронная публикация списка, № 3380, 3424 и 3431. Последняя графа указывает населённый пункт или сельсовет.
+1 NOTE http://front.belgorod-archive.ru/index.php/spiski-belgorodtsev-mobilizovannykh-v-ryady-krasnoj-armii-po-prokhorovskomu-bolshetroitskomu-shebekinskomu-rajonam
+0 @S6648@ SOUR
+1 TITL ЦАМО. Василий Никитович Немыкин. Картотека награждений, шкаф 61, ящик 13
+1 PUBL Указатели «Поиск». В карточке указан 1941 г. В ф. 33, оп. 717037, д. 113 и 114 даты начала службы различаются.
+1 NOTE https://poisk.re/awards/cards/1274506423
+1 NOTE https://poisk.re/awards/150857477
+1 NOTE https://poisk.re/awards/150866487
+0 @S6649@ SOUR
+1 TITL ЦАМО. Федор Ильич Немыкин. Учётно-послужная картотека, шкаф 112, ящик 22
+1 PUBL Указатель «Поиск», № 6146422. Место рождения в записи дано в форме «Призначная».
+1 NOTE https://poisk.re/person/sailors/6146422
+1 NOTE В № 6146421 с теми же ФИО и годом указаны Харьков и Харьковский ГВК. Тождество требует проверки.
+1 NOTE https://poisk.re/person/sailors/6146421
+0 @S6650@ SOUR
+1 TITL «Открытый список». Павел Романович Немыкин, 1874. Книга памяти Омской области
+1 PUBL Указатель по делу П-501. Родство с Иваном Романовичем и Федором Павловичем отмечено как предположение.
+1 NOTE https://ru.openlist.wiki/Немыкин_Павел_Романович_%281874%29
+0 @S6651@ SOUR
+1 TITL ЦАМО. Сергей Иванович Немыкин. Картотека награждений, шкаф 61, ящик 13
+1 PUBL Указатель «Поиск», № 1274507688. Родился в 1901 г. в Призначном, поступил на службу в 1941 г.
+1 NOTE https://poisk.re/awards/cards/1274507688
+0 @S6652@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 690155, д. 6416. Сергей Иванович Немыкин
+1 PUBL Наградной указатель «Поиск», № 35473008. Медаль «За боевые заслуги». Дата начала службы 7 сентября 1941 г.
+1 NOTE https://poisk.re/awards/35473008
 0 TRLR

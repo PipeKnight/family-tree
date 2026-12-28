@@ -353,6 +353,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Минеевич Ревягин | Vasiliy Mineevich Revyagin | Ревягин Василий Минеевич |
 | Василий Немыкин | Vasiliy Nemykin |  |
 | Василий Неустроев | Vasiliy Neustroev |  |
+| Василий Никитович Немыкин | Vasiliy Nikitovich Nemykin | Немыкин Василий Никитович |
 | Василий Никифорович Литаврин | Vasiliy Nikiforovich Litavrin | Литаврин Василий Никифорович |
 | Василий Осипович Клюкин | Vasiliy Osipovich Klyukin | Клюкин Василий Осипович |
 | Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
@@ -1333,6 +1334,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Ефимович Неустроев | Sergey Efimovich Neustroev | Неустроев Сергей Ефимович |
 | Сергей Иванов | Sergey Ivanov |  |
 | Сергей Иванович Лупашин | Sergei Ivanovich Lupashin | Лупашин Сергей Иванович |
+| Сергей Иванович Немыкин | Sergey Ivanovich Nemykin | Немыкин Сергей Иванович |
 | Сергей Иванович Покровский |  | Покровский Сергей Иванович |
 | Сергей Игнатьев | Sergey Ignatev |  |
 | Сергей Кнутарев |  |  |
@@ -1458,6 +1460,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фаиза Никит. Неустроева | Faiza Nikit. Neustroeva | Неустроева Фаиза Никит. |
 | Федор Дмитриевич Неустроев | Fedor Dmitrievich Neustroev | Неустроев Федор Дмитриевич |
 | Федор Иванович Матвеев | Fedor Ivanovich Matveev | Матвеев Федор Иванович |
+| Федор Ильич Немыкин | Fedor Ilyich Nemykin | Немыкин Федор Ильич |
 | Федор Мартисович Арсенов | Fedor Martisovich Arsenov | Арсенов Федор Мартисович |
 | Федор Минеевич Пирожков | Fedor Mineevich Pirozhkov | Пирожков Федор Минеевич |
 | Федор Михайлович Немыкин | Fedor Mikhaylovich Nemykin | Немыкин Федор Михайлович |
