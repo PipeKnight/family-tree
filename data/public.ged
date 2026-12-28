@@ -28774,4 +28774,462 @@
 1 CHIL @I6242@
 1 SOUR @S880001@
 2 PAGE Раздел «Состав семьи», Василий назван братом Андрея. Родители не названы.
+0 @S880011@ SOUR
+1 TITL ГАСО. Раскулаченные, Свердловская область. Именной указатель, карточка № 82720
+1 PUBL Верхний Тагил. ГАНИСО, Р-1, оп. 2, № 16769 (15644), л. 27 по указателю. Состав семьи по карточке. Подлинники не просмотрены.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/82720/
+0 @I6251@ INDI
+1 NAME Иван Дмитриевич /Болотов/
+2 GIVN Иван Дмитриевич
+2 SURN Болотов
+2 ROMN Ivan Dmitrievich /Bolotov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dmitrievich
+3 SURN Bolotov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880011@
+1 FAMS @F5951@
+1 FAMS @F5952@
+1 FAMC @F5953@
+0 @I6252@ INDI
+1 NAME Анастасия Осиповна /Болотова/
+2 GIVN Анастасия Осиповна
+2 SURN Болотова
+2 ROMN Anastasiya Osipovna /Bolotova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Osipovna
+3 SURN Bolotova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880011@
+1 FAMS @F5951@
+0 @I6253@ INDI
+1 NAME Иван Иванович /Болотов/
+2 GIVN Иван Иванович
+2 SURN Болотов
+2 ROMN Ivan Ivanovich /Bolotov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanovich
+3 SURN Bolotov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880011@
+1 FAMC @F5952@
+0 @I6254@ INDI
+1 NAME Зинаида Ивановна /Болотова/
+2 GIVN Зинаида Ивановна
+2 SURN Болотова
+2 ROMN Zinaida Ivanovna /Bolotova/
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida Ivanovna
+3 SURN Bolotova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880011@
+1 FAMC @F5952@
+0 @I6255@ INDI
+1 NAME Степанида Дмитриевна /Болотова/
+2 GIVN Степанида Дмитриевна
+2 SURN Болотова
+2 ROMN Stepanida Dmitrievna /Bolotova/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepanida Dmitrievna
+3 SURN Bolotova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880011@
+1 FAMC @F5953@
+0 @F5951@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6251@
+1 WIFE @I6252@
+1 MARR Y
+2 SOUR @S880011@
+3 PAGE Состав семьи. Прямо названа жена.
+1 SOUR @S880011@
+0 @F5952@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6251@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6253@
+2 SOUR @S880011@
+1 CHIL @I6254@
+2 SOUR @S880011@
+1 SOUR @S880011@
+2 PAGE Дети перечислены по отношению к главе семьи. Мать не указана.
+0 @F5953@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6251@
+1 CHIL @I6255@
+1 SOUR @S880011@
+2 PAGE Степанида Дмитриевна названа сестрой Ивана Дмитриевича. Родители не названы.
+0 @S880012@ SOUR
+1 TITL ГАСО. Раскулаченные, Свердловская область. Именной указатель, карточка № 82721
+1 PUBL Верхний Тагил. ГАНИСО, Р-1, оп. 2, № 16769 (15644), л. 26, 33, 55 по указателю. Состав семьи по карточке. Подлинники не просмотрены.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/82721/
+1 NOTE Внук Ефима Андреевича Якорнова назван Иваном. Имён его родителей и его фамилии в записи нет.
+0 @I6256@ INDI
+1 NAME Ефим Андреевич /Якорнов/
+2 GIVN Ефим Андреевич
+2 SURN Якорнов
+2 ROMN Efim Andreevich /Yakornov/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Andreevich
+3 SURN Yakornov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880012@
+1 FAMS @F5954@
+1 FAMS @F5955@
+0 @I6257@ INDI
+1 NAME Ольга Абрамовна /Якорнова/
+2 GIVN Ольга Абрамовна
+2 SURN Якорнова
+2 ROMN Olga Abramovna /Yakornova/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Abramovna
+3 SURN Yakornova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880012@
+1 FAMS @F5954@
+0 @I6258@ INDI
+1 NAME Леонтий Ефимович /Якорнов/
+2 GIVN Леонтий Ефимович
+2 SURN Якорнов
+2 ROMN Leontii Efimovich /Yakornov/
+3 TYPE Cyrillic transliteration
+3 GIVN Leontii Efimovich
+3 SURN Yakornov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880012@
+1 FAMC @F5955@
+0 @I6259@ INDI
+1 NAME Николай Ефимович /Якорнов/
+2 GIVN Николай Ефимович
+2 SURN Якорнов
+2 ROMN Nikolai Efimovich /Yakornov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolai Efimovich
+3 SURN Yakornov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880012@
+1 FAMC @F5955@
+0 @I6260@ INDI
+1 NAME Иван
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880012@
+0 @F5954@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6256@
+1 WIFE @I6257@
+1 MARR Y
+2 SOUR @S880012@
+3 PAGE Состав семьи. Прямо названа жена.
+1 SOUR @S880012@
+0 @F5955@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6256@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6258@
+2 SOUR @S880012@
+1 CHIL @I6259@
+2 SOUR @S880012@
+1 SOUR @S880012@
+2 PAGE Дети перечислены по отношению к главе семьи. Мать не указана.
+0 @S880013@ SOUR
+1 TITL ГАСО. Раскулаченные, Свердловская область. Именной указатель, карточка № 15135
+1 PUBL Верхний Тагил. ГАНИСО, Р-1, оп. 2, № 16769 (15644), л. 28 по указателю. Состав семьи по карточке. Подлинники не просмотрены.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/15135/
+1 NOTE Также ГАСО Р-88, оп. 21, д. 55а, л. 89 об., 158 и д. 55, л. 71.
+0 @I6261@ INDI
+1 NAME Иван Павлович /Мельников/
+2 GIVN Иван Павлович
+2 SURN Мельников
+2 ROMN Ivan Pavlovich /Melnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Pavlovich
+3 SURN Melnikov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880013@
+1 FAMS @F5957@
+1 FAMS @F5958@
+0 @I6262@ INDI
+1 NAME Лукерья Григорьевна /Мельникова/
+2 GIVN Лукерья Григорьевна
+2 SURN Мельникова
+2 ROMN Lukerya Grigorevna /Melnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Lukerya Grigorevna
+3 SURN Melnikova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880013@
+1 FAMS @F5957@
+0 @I6263@ INDI
+1 NAME Федор Иванович /Мельников/
+2 GIVN Федор Иванович
+2 SURN Мельников
+2 ROMN Fedor Ivanovich /Melnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Ivanovich
+3 SURN Melnikov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880013@
+1 FAMC @F5958@
+0 @I6264@ INDI
+1 NAME Илья Иванович /Мельников/
+2 GIVN Илья Иванович
+2 SURN Мельников
+2 ROMN Ilya Ivanovich /Melnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Ivanovich
+3 SURN Melnikov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880013@
+1 FAMC @F5958@
+0 @I6265@ INDI
+1 NAME Алексей Иванович /Мельников/
+2 GIVN Алексей Иванович
+2 SURN Мельников
+2 ROMN Aleksei Ivanovich /Melnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksei Ivanovich
+3 SURN Melnikov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880013@
+1 FAMC @F5958@
+0 @I6266@ INDI
+1 NAME Петр Иванович /Мельников/
+2 GIVN Петр Иванович
+2 SURN Мельников
+2 ROMN Petr Ivanovich /Melnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Ivanovich
+3 SURN Melnikov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880013@
+1 FAMC @F5958@
+0 @F5957@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6261@
+1 WIFE @I6262@
+1 MARR Y
+2 SOUR @S880013@
+3 PAGE Состав семьи. Прямо названа жена.
+1 SOUR @S880013@
+0 @F5958@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6261@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6263@
+2 SOUR @S880013@
+1 CHIL @I6264@
+2 SOUR @S880013@
+1 CHIL @I6265@
+2 SOUR @S880013@
+1 CHIL @I6266@
+2 SOUR @S880013@
+1 SOUR @S880013@
+2 PAGE Дети перечислены по отношению к главе семьи. Мать не указана.
+0 @S880014@ SOUR
+1 TITL ГАСО. Раскулаченные, Свердловская область. Именной указатель, карточка № 70692
+1 PUBL Верхний Тагил. ГАНИСО, Р-1, оп. 2, № 16769 (15644), л. 25, 32 по указателю. Состав семьи по карточке. Подлинники не просмотрены.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/70692/
+1 NOTE Также ГАСО Р-88, оп. 6, д. 3837, л. 1–18 и д. 3836, л. 1–23, оп. 9, д. 264, л. 3. Разбивка сведений по листам не проверена.
+0 @I6267@ INDI
+1 NAME Иван Ильич /Корюков/
+2 GIVN Иван Ильич
+2 SURN Корюков
+2 ROMN Ivan Ilich /Koryukov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ilich
+3 SURN Koryukov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880014@
+1 FAMS @F5960@
+1 FAMS @F5961@
+0 @I6268@ INDI
+1 NAME Антонина Никандровна /Корюкова/
+2 GIVN Антонина Никандровна
+2 SURN Корюкова
+2 ROMN Antonina Nikandrovna /Koryukova/
+3 TYPE Cyrillic transliteration
+3 GIVN Antonina Nikandrovna
+3 SURN Koryukova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880014@
+1 FAMS @F5960@
+0 @I6269@ INDI
+1 NAME Михаил Иванович /Корюков/
+2 GIVN Михаил Иванович
+2 SURN Корюков
+2 ROMN Mikhail Ivanovich /Koryukov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanovich
+3 SURN Koryukov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880014@
+1 FAMC @F5961@
+0 @I6270@ INDI
+1 NAME Николай Иванович /Корюков/
+2 GIVN Николай Иванович
+2 SURN Корюков
+2 ROMN Nikolai Ivanovich /Koryukov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolai Ivanovich
+3 SURN Koryukov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880014@
+1 FAMC @F5961@
+0 @I6271@ INDI
+1 NAME Нина Ивановна /Корюкова/
+2 GIVN Нина Ивановна
+2 SURN Корюкова
+2 ROMN Nina Ivanovna /Koryukova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Ivanovna
+3 SURN Koryukova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880014@
+1 FAMC @F5961@
+0 @I6272@ INDI
+1 NAME Василий Иванович /Корюков/
+2 GIVN Василий Иванович
+2 SURN Корюков
+2 ROMN Vasilii Ivanovich /Koryukov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasilii Ivanovich
+3 SURN Koryukov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880014@
+1 FAMC @F5961@
+0 @I6273@ INDI
+1 NAME Александр Иванович
+2 GIVN Александр Иванович
+2 ROMN Aleksandr Ivanovich
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ivanovich
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880014@
+1 FAMC @F5961@
+0 @F5960@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6267@
+1 WIFE @I6268@
+1 MARR Y
+2 SOUR @S880014@
+3 PAGE Состав семьи. Прямо названа жена.
+1 SOUR @S880014@
+0 @F5961@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6267@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6269@
+2 SOUR @S880014@
+1 CHIL @I6270@
+2 SOUR @S880014@
+1 CHIL @I6271@
+2 SOUR @S880014@
+1 CHIL @I6272@
+2 SOUR @S880014@
+1 CHIL @I6273@
+2 SOUR @S880014@
+1 SOUR @S880014@
+2 PAGE Дети перечислены по отношению к главе семьи. Мать не указана.
+0 @S880015@ SOUR
+1 TITL ГАНИСО, Р-1, оп. 2, т. 15, кадр 122. Скан описи архивно-следственных дел
+1 PUBL № 54089, по журналу 36823, 67 л. Маслеников (Масленников) Александр Максимович, 1867 г. р. Контрольное дело № 54090, 21 л.
+1 NOTE https://xn--80afqtgr.xn--p1ai/wp-content/uploads/2023/04/R-1_2-15.pdf#page=122
+0 @S880016@ SOUR
+1 TITL Открытый список. Масленников Александр Максимович, 1867. По Книге памяти Свердловской области
+1 PUBL Именная запись. Место рождения — Верхний Тагил, проживание — Нейво-Рудянка. Дата рождения до дня и состав семьи не приведены.
+1 NOTE https://ru.openlist.wiki/Масленников_Александр_Максимович_(1867)
+0 @S880017@ SOUR
+1 TITL Православная газета, № 41 (218), 01.11.2002. Священнослужители Екатеринбургской епархии, репрессированные в 1918–1944 годах
+1 PUBL Раздел за 1937 год. Протоиерей Александр Максимович Масленников, 70 лет, Христорождественская церковь Нейво-Рудянки.
+1 NOTE https://orthodox-newspaper.ru/numbers/at29064
+0 @I6274@ INDI
+1 NAME Александр Максимович /Масленников/
+2 GIVN Александр Максимович
+2 SURN Масленников
+2 ROMN Aleksandr Maksimovich /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Maksimovich
+3 SURN Maslennikov
+1 NAME Александр Максимович /Маслеников/
+2 GIVN Александр Максимович
+2 SURN Маслеников
+2 ROMN Aleksandr Maksimovich /Maslenikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Maksimovich
+3 SURN Maslenikov
+2 SOUR @S880015@
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S880015@
+1 SOUR @S880016@
+1 SOUR @S880017@
+1 BIRT
+2 DATE 1867
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 SOUR @S880016@
+3 PAGE В указателе Верхний Тагил в позднем административном делении.
+2 SOUR @S880015@
+3 PAGE По описи только год рождения.
+1 OCCU Протоиерей Христорождественской церкви в Нейво-Рудянке
+2 SOUR @S880017@
+1 NOTE 28 августа 1937 г. арестован. 17 октября 1937 г. приговорён к десяти годам лагерей. Реальный срок и место отбытия не установлены.
+2 SOUR @S880016@
+2 SOUR @S880017@
+1 ASSO @I82@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S880016@
+2 SOUR @S75@
+2 SOUR @S53@
+2 NOTE Совпадают ФИО, год и место рождения. Проверить в деле № 36823 дату 19 августа ст. ст. и сведения о жене Евгении Филипповне.
 0 TRLR
