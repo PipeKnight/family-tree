@@ -176,9 +176,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Андрей Артамонович Немыкин | Andrey Artamonovich Nemykin | Немыкин Андрей Артамонович |
 | Андрей Афанасьев Молчанов | Andrey Afanasyev Molchanov | Молчанов Андрей Афанасьев |
 | Андрей Афанасьевич Молчанов | Andrey Afanasyevich Molchanov | Молчанов Андрей Афанасьевич |
+| Андрей Васильевич Глинских | Andrey Vasilevich Glinskikh | Глинских Андрей Васильевич |
 | Андрей Васильевич Глинских | Andrey Vasilyevich Glinskikh | Глинских Андрей Васильевич |
 | Андрей Дмитриевич Левин | Andrey Dmitrievich Levin | Левин Андрей Дмитриевич |
 | Андрей Евдокимов Волков | Andrey Evdokimov Volkov | Волков Андрей Евдокимов |
+| Андрей Евсевиев Глинских | Andrey Evseviev Glinskikh | Глинских Андрей Евсевиев |
 | Андрей Ефремов Меринов | Andrey Efremov Merinov | Меринов Андрей Ефремов |
 | Андрей Иванов | Andrey Ivanov |  |
 | Андрей Иванович Глинских | Andrey Ivanovich Glinskikh | Глинских Андрей Иванович |
@@ -335,10 +337,12 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Варвара Яковлевна | Varvara Yakovlevna |  |
 | Василей Павлов Сапожников | Vasiley Pavlov Sapozhnikov | Сапожников Василей Павлов |
 | Василий | Vasiliy |  |
+| Василий Авдиев Глинских | Vasiliy Avdiev Glinskikh | Глинских Василий Авдиев |
 | Василий Александрович Неустроев | Vasiliy Aleksandrovich Neustroev | Неустроев Василий Александрович |
 | Василий Алексеевич Лупашин | Vasily Alexeyevich Lupashin | Лупашин Василий Алексеевич |
 | Василий Алексеевич Неустроев | Vasiliy Alekseevich Neustroev | Неустроев Василий Алексеевич |
 | Василий Андреев | Vasiliy Andreev |  |
+| Василий Андреевич Глинских | Vasiliy Andreevich Glinskikh | Глинских Василий Андреевич |
 | Василий Андреевич Левин | Vasiliy Andreevich Levin | Левин Василий Андреевич |
 | Василий Андреевич Мурунов | Vasiliy Andreevich Murunov | Мурунов Василий Андреевич |
 | Василий Васильевич Барышников | Vasiliy Vasilyevich | Барышников Василий Васильевич |
@@ -866,6 +870,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Константин Степанович Горшков | Konstantin Stepanovich | Горшков Константин Степанович |
 | Константин Тимофеев Ломанов | Konstantin Timofeev Lomanov | Ломанов Константин Тимофеев |
 | Ксения | Kseniya |  |
+| Ксения Васильева | Kseniya Vasileva |  |
 | Ксения Васильевна Горшкова | Kseniya Vasilyevna | Горшкова Ксения Васильевна |
 | Ксения Григорьева | Kseniya Grigoreva |  |
 | Ксения Димитриева | Kseniya Dimitrieva |  |
@@ -1456,6 +1461,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Тамара Петровна Костенко | Tamara Petrovna Kostenko | Костенко Тамара Петровна |
 | Тамара Федоровна Неустроева | Tamara Fedorovna Neustroeva | Неустроева Тамара Федоровна |
 | Таня Ревягина | Tanya Revyagina |  |
+| Татиана Георгиева | Tatiana Georgieva |  |
 | Татиана Иванова | Tatiana Ivanova |  |
 | Татиана Ивановна Кулагина | Tatiana Ivanovna | Кулагина Татиана Ивановна |
 | Татиана Иларионова | Tatiana Ilarionova |  |

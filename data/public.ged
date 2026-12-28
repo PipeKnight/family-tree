@@ -25925,6 +25925,8 @@
 1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/58070/
 1 NOTE ГАСО, Р-88, оп. 6, т. 1, л. 76 описи, № 1773. Андрей Васильевич Глинских. В графе делопроизводства № 2062. Брат назван в карточке, а не в строке описи.
 1 NOTE https://opisi.gaso-ural.ru/show/images/3121693/
+1 NOTE В карточке названы выписки из протоколов № 67 от 26.04.1928 и № 157 от 15.01.1929.
+1 NOTE В графе о восстановлении прав указан проект № 39 от 03.03.1930. Окончательное решение не проверено.
 0 @S5320@ SOUR
 1 TITL ГАСО. Именная карточка Владимира Дмитриевича Глинских
 1 PUBL Ф. Р-88, оп. 7, д. 951, л. 1–5. Описание проекта постановления 1929 г.
@@ -49947,4 +49949,138 @@
 1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 1, д. 271, ч. I, л. 216 об., ж. № 69.
 1 NOTE https://metriki.gaso-ural.ru/show/images/243007/
 1 NOTE Отца зовут Иван. Это не запись Евгении, дочери Филиппа Полякова из венчания № 41 за 1890 г.
+0 @I6789@ INDI
+1 NAME Василий Авдиев /Глинских/
+2 GIVN Василий Авдиев
+2 SURN Глинских
+2 ROMN Vasiliy Avdiev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Avdiev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6674@
+1 FAMS @F5932@
+0 @I6790@ INDI
+1 NAME Татиана Георгиева
+2 GIVN Татиана Георгиева
+2 ROMN Tatiana Georgieva
+3 TYPE Cyrillic transliteration
+3 GIVN Tatiana Georgieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6674@
+1 FAMS @F5932@
+0 @I6791@ INDI
+1 NAME Андрей Васильевич /Глинских/
+2 GIVN Андрей Васильевич
+2 SURN Глинских
+2 ROMN Andrey Vasilevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Vasilevich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6674@
+1 BIRT
+2 DATE 28 OCT 1895
+2 NOTE 16.10.1895 по старому стилю.
+2 SOUR @S6674@
+1 CHR
+2 DATE 28 OCT 1895
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 16.10.1895 по старому стилю.
+2 SOUR @S6674@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 ASSO @I5922@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6674@
+2 SOUR @S5319@
+2 NOTE Совпадают ФИО, год и местность. Для проверки нужны дата рождения или родители в деле Р-88/6/1773.
+1 FAMC @F5932@
+0 @I6792@ INDI
+1 NAME Андрей Евсевиев /Глинских/
+2 GIVN Андрей Евсевиев
+2 SURN Глинских
+2 ROMN Andrey Evseviev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Evseviev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6675@
+1 FAMS @F5933@
+0 @I6793@ INDI
+1 NAME Ксения Васильева
+2 GIVN Ксения Васильева
+2 ROMN Kseniya Vasileva
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Vasileva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6675@
+1 FAMS @F5933@
+0 @I6794@ INDI
+1 NAME Василий Андреевич /Глинских/
+2 GIVN Василий Андреевич
+2 SURN Глинских
+2 ROMN Vasiliy Andreevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Andreevich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6675@
+1 BIRT
+2 DATE 17 APR 1895
+2 NOTE 05.04.1895 по старому стилю.
+2 SOUR @S6675@
+1 CHR
+2 DATE 17 APR 1895
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 05.04.1895 по старому стилю.
+2 SOUR @S6675@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5933@
+0 @F5932@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6789@
+1 WIFE @I6790@
+1 MARR Y
+2 SOUR @S6674@
+1 CHIL @I6791@
+2 SOUR @S6674@
+1 SOUR @S6674@
+0 @F5933@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6792@
+1 WIFE @I6793@
+1 MARR Y
+2 SOUR @S6675@
+1 CHIL @I6794@
+2 SOUR @S6675@
+1 SOUR @S6675@
+0 @S6674@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Андрей Глинских, 1895
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 229, ч. I, л. 156 об.–157, м. № 91.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1723755/
+1 NOTE Чтение отчества отца «Авдиев» предварительное. Брат Василий здесь не указан.
+0 @S6675@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Василий Глинских, 1895
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 229, ч. I, л. 129 об.–130, м. № 40.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1723728/
+1 NOTE Чтение отчества отца «Евсевиев» предварительное. Ребёнок не подходит по отчеству к брату Андрея из дела 1773.
 0 TRLR
