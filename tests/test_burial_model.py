@@ -37,13 +37,19 @@ class BurialModelTests(unittest.TestCase):
             "p1402": "Федор Павлович Немыкин",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027",
         })
         # TsAMO 58/18002/161, entry 18 repeats the burial locality and date of death from entry 15.
         self.assertEqual(people["p2019"]["name"], "Александр Федорович Немыкин")
         self.assertEqual(people["p2019"]["death"], {"date": "29 SEP 1943", "place": ""})
         self.assertEqual(people["p2019"]["burial"], {
             "date": "", "place": "село Луковица, Киевская область, Украинская ССР",
+        })
+        # TsAMO 58/18002/806 and 7902/64540s/1 conflict on the day. Keep only the month of death.
+        self.assertEqual(people["p2027"]["name"], "Александр Константинович Безсонов")
+        self.assertEqual(people["p2027"]["death"], {"date": "AUG 1944", "place": ""})
+        self.assertEqual(people["p2027"]["burial"], {
+            "date": "", "place": "окрестности посёлка Суни",
         })
         # The Omsk index names the burial city, with no date or cemetery.
         for ref, name in omsk.items():

@@ -172,6 +172,10 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Bezsonov family, Novosibirsk Book of Memory, vol. 3, entry 1875224. Years only.
+    "@I6719@": {"DATE": "1940"},
+    "@I6720@": {"DATE": "1941"},
+    "@I6721@": {"DATE": "1940"},
     # Bulyshkin family, Novosibirsk Book of Memory, vol. 3, entry 1597269. Years only.
     "@I6700@": {"DATE": "1938"},
     "@I6701@": {"DATE": "1940"},

@@ -41104,6 +41104,487 @@
 2 SOUR @S6592@
 3 PAGE № 18, последняя графа. Родство обозначено словом «мать».
 1 SOUR @S6592@
+0 @I6711@ INDI
+1 NAME Константин Алексеевич /Безсонов/
+2 GIVN Константин Алексеевич
+2 SURN Безсонов
+2 ROMN Konstantin Alekseevich /Bezsonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Konstantin Alekseevich
+3 SURN Bezsonov
+2 SOUR @S6594@
+2 SOUR @S6605@
+1 NAME Константин Алексеевич /Бессонов/
+2 TYPE aka
+2 GIVN Константин Алексеевич
+2 SURN Бессонов
+2 ROMN Konstantin Alekseevich /Bessonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Konstantin Alekseevich
+3 SURN Bessonov
+2 SOUR @S6594@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6593@
+1 SOUR @S6594@
+1 SOUR @S6605@
+1 BIRT
+2 DATE 1870
+2 SOUR @S6593@
+2 SOUR @S6594@
+2 SOUR @S6605@
+1 EVEN
+2 TYPE Спецпоселение по сведениям УВД
+2 DATE 1931
+2 NOTE В алфавите указан Битковский район. Год относится к учёту семьи, точное время выезда неизвестно.
+2 SOUR @S6594@
+2 SOUR @S6593@
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1950
+2 SOUR @S6593@
+1 FAMS @F5907@
+1 FAMS @F5908@
+1 RESI
+2 PLAC посёлок Караси, Парабельский район
+2 SOUR @S6616@
+2 SOUR @S6617@
+0 @I6712@ INDI
+1 NAME Мавра Нефедовна /Безсонова/
+2 GIVN Мавра Нефедовна
+2 SURN Безсонова
+2 ROMN Mavra Nefedovna /Bezsonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Nefedovna
+3 SURN Bezsonova
+2 SOUR @S6595@
+2 SOUR @S6606@
+1 NAME Мавра Нефедовна /Бессонова/
+2 TYPE aka
+2 GIVN Мавра Нефедовна
+2 SURN Бессонова
+2 ROMN Mavra Nefedovna /Bessonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Nefedovna
+3 SURN Bessonova
+2 SOUR @S6595@
+1 NAME Мавра Никифоровна /Бессонова/
+2 TYPE aka
+2 GIVN Мавра Никифоровна
+2 SURN Бессонова
+2 ROMN Mavra Nikiforovna /Bessonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Nikiforovna
+3 SURN Bessonova
+2 _NAME_EVIDENCE HYPOTHESIS
+2 SOUR @S6593@
+2 SOUR @S6595@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6593@
+1 SOUR @S6595@
+1 SOUR @S6606@
+1 BIRT
+2 DATE 1880
+2 SOUR @S6593@
+2 SOUR @S6595@
+2 SOUR @S6606@
+1 EVEN
+2 TYPE Спецпоселение по сведениям УВД
+2 DATE 1931
+2 NOTE В алфавите указан Битковский район. Год относится к учёту семьи, точное время выезда неизвестно.
+2 SOUR @S6595@
+2 SOUR @S6593@
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1950
+2 SOUR @S6593@
+1 FAMS @F5907@
+1 NOTE В семейной записи второй вариант отчества Никифоровна дан с вопросом.
+0 @I6713@ INDI
+1 NAME Михаил Константинович /Безсонов/
+2 GIVN Михаил Константинович
+2 SURN Безсонов
+2 ROMN Mikhail Konstantinovich /Bezsonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Konstantinovich
+3 SURN Bezsonov
+2 SOUR @S6596@
+2 SOUR @S6607@
+1 NAME Михаил Константинович /Бессонов/
+2 TYPE aka
+2 GIVN Михаил Константинович
+2 SURN Бессонов
+2 ROMN Mikhail Konstantinovich /Bessonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Konstantinovich
+3 SURN Bessonov
+2 SOUR @S6596@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6593@
+1 SOUR @S6596@
+1 SOUR @S6607@
+1 BIRT
+2 DATE 1914
+2 SOUR @S6593@
+2 SOUR @S6596@
+2 SOUR @S6607@
+1 EVEN
+2 TYPE Спецпоселение по сведениям УВД
+2 DATE 1931
+2 NOTE В алфавите указан Битковский район. Год относится к учёту семьи, точное время выезда неизвестно.
+2 SOUR @S6596@
+2 SOUR @S6593@
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1948
+2 SOUR @S6593@
+1 FAMC @F5908@
+1 FAMS @F5909@
+0 @I6714@ INDI
+1 NAME Николай Константинович /Безсонов/
+2 GIVN Николай Константинович
+2 SURN Безсонов
+2 ROMN Nikolay Konstantinovich /Bezsonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Konstantinovich
+3 SURN Bezsonov
+2 SOUR @S6597@
+2 SOUR @S6608@
+1 NAME Николай Константинович /Бессонов/
+2 TYPE aka
+2 GIVN Николай Константинович
+2 SURN Бессонов
+2 ROMN Nikolay Konstantinovich /Bessonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Konstantinovich
+3 SURN Bessonov
+2 SOUR @S6597@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6593@
+1 SOUR @S6597@
+1 SOUR @S6608@
+1 BIRT
+2 DATE 1915
+2 SOUR @S6593@
+2 SOUR @S6597@
+2 SOUR @S6608@
+1 EVEN
+2 TYPE Спецпоселение по сведениям УВД
+2 DATE 1931
+2 NOTE В алфавите указан Битковский район. Год относится к учёту семьи, точное время выезда неизвестно.
+2 SOUR @S6597@
+2 SOUR @S6593@
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1942
+2 SOUR @S6593@
+1 FAMC @F5908@
+1 FAMS @F5910@
+0 @I6715@ INDI
+1 NAME Иван Константинович /Безсонов/
+2 GIVN Иван Константинович
+2 SURN Безсонов
+2 ROMN Ivan Konstantinovich /Bezsonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Konstantinovich
+3 SURN Bezsonov
+2 SOUR @S6598@
+2 SOUR @S6609@
+1 NAME Иван Константинович /Бессонов/
+2 TYPE aka
+2 GIVN Иван Константинович
+2 SURN Бессонов
+2 ROMN Ivan Konstantinovich /Bessonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Konstantinovich
+3 SURN Bessonov
+2 SOUR @S6598@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6593@
+1 SOUR @S6598@
+1 SOUR @S6609@
+1 BIRT
+2 DATE 1916
+2 SOUR @S6593@
+2 SOUR @S6598@
+2 SOUR @S6609@
+1 EVEN
+2 TYPE Спецпоселение по сведениям УВД
+2 DATE 1931
+2 NOTE В алфавите указан Битковский район. Год относится к учёту семьи, точное время выезда неизвестно.
+2 SOUR @S6598@
+2 SOUR @S6593@
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1940
+2 SOUR @S6593@
+1 FAMC @F5908@
+0 @I6716@ INDI
+1 NAME Ульяна Константиновна /Безсонова/
+2 GIVN Ульяна Константиновна
+2 SURN Безсонова
+2 ROMN Ulyana Konstantinovna /Bezsonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana Konstantinovna
+3 SURN Bezsonova
+2 SOUR @S6599@
+2 SOUR @S6610@
+1 NAME Ульяна Константиновна /Бессонова/
+2 TYPE aka
+2 GIVN Ульяна Константиновна
+2 SURN Бессонова
+2 ROMN Ulyana Konstantinovna /Bessonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana Konstantinovna
+3 SURN Bessonova
+2 SOUR @S6599@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6593@
+1 SOUR @S6599@
+1 SOUR @S6610@
+1 BIRT
+2 DATE 1920
+2 SOUR @S6593@
+2 SOUR @S6599@
+2 SOUR @S6610@
+1 EVEN
+2 TYPE Спецпоселение по сведениям УВД
+2 DATE 1931
+2 NOTE В алфавите указан Битковский район. Год относится к учёту семьи, точное время выезда неизвестно.
+2 SOUR @S6599@
+2 SOUR @S6593@
+1 FAMC @F5908@
+0 @I6717@ INDI
+1 NAME Александр Константинович /Безсонов/
+2 GIVN Александр Константинович
+2 SURN Безсонов
+2 ROMN Aleksandr Konstantinovich /Bezsonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Konstantinovich
+3 SURN Bezsonov
+2 SOUR @S6600@
+2 SOUR @S6611@
+1 NAME Александр Константинович /Бессонов/
+2 TYPE aka
+2 GIVN Александр Константинович
+2 SURN Бессонов
+2 ROMN Aleksandr Konstantinovich /Bessonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Konstantinovich
+3 SURN Bessonov
+2 SOUR @S6600@
+2 SOUR @S6616@
+2 SOUR @S6617@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6593@
+1 SOUR @S6600@
+1 SOUR @S6611@
+1 SOUR @S6616@
+1 SOUR @S6617@
+1 SOUR @S6618@
+1 BIRT
+2 DATE BET 1921 AND 1922
+2 SOUR @S6593@
+2 SOUR @S6600@
+2 SOUR @S6611@
+2 SOUR @S6616@
+2 SOUR @S6617@
+2 SOUR @S6618@
+2 NOTE В алфавите 1921 г., в семейной записи 1921 (1922?), в документах полка и у музея 1922 г.
+1 EVEN
+2 TYPE Спецпоселение по сведениям УВД
+2 DATE 1931
+2 NOTE В алфавите указан Битковский район. Год относится к учёту семьи, точное время выезда неизвестно.
+2 SOUR @S6600@
+2 SOUR @S6593@
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1940
+2 SOUR @S6593@
+1 FAMC @F5908@
+1 EVEN
+2 TYPE Призыв из посёлка Караси
+2 DATE 9 JUN 1942
+2 SOUR @S6618@
+2 NOTE Парабельский РВК. В списке потерь приведён только год призыва.
+2 SOUR @S6616@
+1 EVEN
+2 TYPE Военная служба
+2 NOTE Ефрейтор, стрелок 1259 стрелкового полка 381 стрелковой дивизии.
+2 SOUR @S6616@
+2 SOUR @S6617@
+1 DEAT
+2 DATE AUG 1944
+2 SOUR @S6616@
+2 SOUR @S6618@
+2 NOTE В списке потерь 8 августа. В книге погребений стоит более ранняя дата, поэтому день требует сверки.
+1 BURI
+2 PLAC окрестности посёлка Суни
+1 NOTE Первичное погребение в могиле № 62. Указанные в книге 2 августа противоречат дате гибели.
+2 SOUR @S6617@
+2 SOUR @S6616@
+0 @I6718@ INDI
+1 NAME Татьяна Васильевна /Безсонова/
+2 GIVN Татьяна Васильевна
+2 SURN Безсонова
+2 ROMN Tatyana Vasilyevna /Bezsonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Vasilyevna
+3 SURN Bezsonova
+2 SOUR @S6601@
+2 SOUR @S6612@
+1 NAME Татьяна Васильевна /Бессонова/
+2 TYPE aka
+2 GIVN Татьяна Васильевна
+2 SURN Бессонова
+2 ROMN Tatyana Vasilyevna /Bessonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Vasilyevna
+3 SURN Bessonova
+2 SOUR @S6601@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6593@
+1 SOUR @S6601@
+1 SOUR @S6612@
+1 BIRT
+2 DATE 1918
+2 SOUR @S6593@
+2 SOUR @S6601@
+2 SOUR @S6612@
+1 EVEN
+2 TYPE Спецпоселение по сведениям УВД
+2 DATE 1931
+2 NOTE В алфавите указан Битковский район. Год относится к учёту семьи, точное время выезда неизвестно.
+2 SOUR @S6601@
+2 SOUR @S6593@
+1 EVEN
+2 TYPE Снятие с учёта спецпоселенцев
+2 DATE 1940
+2 SOUR @S6593@
+1 ASSO @I6711@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6593@
+2 SOUR @S6601@
+1 NOTE Сноха в записи Константина. Какому сыну приходилась женой, неизвестно.
+0 @I6719@ INDI
+1 NAME Нина Михайловна /Безсонова/
+2 GIVN Нина Михайловна
+2 SURN Безсонова
+2 ROMN Nina Mikhaylovna /Bezsonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Mikhaylovna
+3 SURN Bezsonova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6593@
+1 SOUR @S6602@
+1 SOUR @S6613@
+1 BIRT
+2 DATE 1940
+1 FAMC @F5909@
+0 @I6720@ INDI
+1 NAME Галина Михайловна /Безсонова/
+2 GIVN Галина Михайловна
+2 SURN Безсонова
+2 ROMN Galina Mikhaylovna /Bezsonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina Mikhaylovna
+3 SURN Bezsonova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6593@
+1 SOUR @S6603@
+1 SOUR @S6614@
+1 BIRT
+2 DATE 1941
+1 FAMC @F5909@
+0 @I6721@ INDI
+1 NAME Владимир Николаевич /Безсонов/
+2 GIVN Владимир Николаевич
+2 SURN Безсонов
+2 ROMN Vladimir Nikolaevich /Bezsonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Nikolaevich
+3 SURN Bezsonov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S6593@
+1 SOUR @S6604@
+1 SOUR @S6615@
+1 BIRT
+2 DATE 1940
+1 FAMC @F5910@
+0 @F5907@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6711@
+1 WIFE @I6712@
+1 MARR Y
+2 SOUR @S6593@
+3 PAGE В составе семьи Константина Алексеевича Мавра прямо названа женой.
+1 SOUR @S6593@
+0 @F5908@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6711@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6713@
+2 SOUR @S6593@
+3 PAGE В перечне детей Константина. Мать в этой графе не названа.
+1 CHIL @I6714@
+2 SOUR @S6593@
+3 PAGE В перечне детей Константина. Мать в этой графе не названа.
+1 CHIL @I6715@
+2 SOUR @S6593@
+3 PAGE В перечне детей Константина. Мать в этой графе не названа.
+1 CHIL @I6716@
+2 SOUR @S6593@
+3 PAGE В перечне детей Константина. Мать в этой графе не названа.
+1 CHIL @I6717@
+2 SOUR @S6616@
+3 PAGE Отец Константин Алексеевич, посёлок Караси.
+2 SOUR @S6617@
+3 PAGE Запись 298, графа о родстве.
+2 SOUR @S6593@
+3 PAGE В перечне детей Константина. Мать в этой графе не названа.
+1 SOUR @S6593@
+1 NOTE Материнство Мавры не установлено. У Александра отец назван и в военных документах.
+0 @F5909@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6713@
+1 CHIL @I6719@
+2 SOUR @S6593@
+2 SOUR @S6596@
+2 SOUR @S6602@
+3 PAGE Общий год снятия с учёта — 1948. Прямой записи об отце нет.
+1 CHIL @I6720@
+2 SOUR @S6593@
+2 SOUR @S6596@
+2 SOUR @S6603@
+3 PAGE Общий год снятия с учёта — 1948. Прямой записи об отце нет.
+1 SOUR @S6593@
+1 NOTE Нина и Галина названы внучками Константина. В семье один сын Михаил. Отчества обеих — Михайловна.
+2 CONT Проверить по акту рождения и семейной карточке спецпоселенцев. Совпадение срока учёта не доказывает родство.
+0 @F5910@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6714@
+1 CHIL @I6721@
+2 SOUR @S6593@
+2 SOUR @S6597@
+2 SOUR @S6604@
+3 PAGE Общий год снятия с учёта — 1942. Прямой записи об отце нет.
+1 SOUR @S6593@
+1 NOTE Владимир Николаевич в той же семье. Николай — единственный сын с этим именем. Роль Владимира не указана.
+2 CONT Проверить по акту рождения и семейной карточке спецпоселенцев. Совпадение срока учёта не доказывает родство.
 0 @F5897@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6685@
@@ -47563,4 +48044,108 @@
 1 PUBL ОБД «Мемориал», запись 53216404. Просмотрен скан 00000516.jpg и именной указатель.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=53216404
 1 NOTE Фамилия, имя и отчество матери указаны в правой графе. Дата гибели и место погребения повторены знаками.
+0 @S6593@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 3. Безсонов (Бессонов) Константин Алексеевич
+1 PUBL Семейный перечень, опубликованный «Бессмертным бараком», № 1875224. Высылка 1931 г. и снятие с учёта.
+1 NOTE https://bessmertnybarak.com/books/person/1875224/
+0 @S6594@ SOUR
+1 TITL «Мемориал». Безсонов Константин Алексеевич, 1870
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250717000828id_/https://lists.memo.ru/d3/f487.htm#n182
+0 @S6605@ SOUR
+1 TITL Томский список. Безсонов Константин Алексеевич, 1870
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270906/
+0 @S6595@ SOUR
+1 TITL «Мемориал». Безсонова Мавра Нефедовна, 1880
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250813073643id_/https://lists.memo.ru/d3/f488.htm#n3
+0 @S6606@ SOUR
+1 TITL Томский список. Безсонова Мавра Нефедовна, 1880
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270911/
+0 @S6596@ SOUR
+1 TITL «Мемориал». Безсонов Михаил Константинович, 1914
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250717000828id_/https://lists.memo.ru/d3/f487.htm#n189
+0 @S6607@ SOUR
+1 TITL Томский список. Безсонов Михаил Константинович, 1914
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270907/
+0 @S6597@ SOUR
+1 TITL «Мемориал». Безсонов Николай Константин., 1915
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250717000828id_/https://lists.memo.ru/d3/f487.htm#n191
+0 @S6608@ SOUR
+1 TITL Томский список. Безсонов Николай Константинович, 1915
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270909/
+0 @S6598@ SOUR
+1 TITL «Мемориал». Безсонов Иван Константинович, 1916
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250717000828id_/https://lists.memo.ru/d3/f487.htm#n179
+0 @S6609@ SOUR
+1 TITL Томский список. Безсонов Иван Константинович, 1916
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270905/
+0 @S6599@ SOUR
+1 TITL «Мемориал». Безсонова Ульяна Константиновна, 1920
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250813073643id_/https://lists.memo.ru/d3/f488.htm#n8
+0 @S6610@ SOUR
+1 TITL Томский список. Безсонова Ульяна Константиновна, 1920
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270914/
+0 @S6600@ SOUR
+1 TITL «Мемориал». Безсонов Александр Константинович, 1921
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250717000828id_/https://lists.memo.ru/d3/f487.htm#n163
+0 @S6611@ SOUR
+1 TITL Томский список. Безсонов Александр Константинович, 1921
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270903/
+0 @S6601@ SOUR
+1 TITL «Мемориал». Безсонова Татьяна Васильевна, 1918
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250813073643id_/https://lists.memo.ru/d3/f488.htm#n7
+0 @S6612@ SOUR
+1 TITL Томский список. Безсонова Татьяна Васильевна, 1918
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270913/
+0 @S6602@ SOUR
+1 TITL «Мемориал». Безсонова Нина Михайловна, 1940
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250813073643id_/https://lists.memo.ru/d3/f488.htm#n5
+0 @S6613@ SOUR
+1 TITL Томский список. Безсонова Нина Михайловна, 1940
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270912/
+0 @S6603@ SOUR
+1 TITL «Мемориал». Безсонова Галина Михайловна, 1941
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250813073643id_/https://lists.memo.ru/d3/f488.htm#n1
+0 @S6614@ SOUR
+1 TITL Томский список. Безсонова Галина Михайловна, 1941
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270910/
+0 @S6604@ SOUR
+1 TITL «Мемориал». Безсонов Владимир Николаевич, 1940
+1 PUBL Алфавит по сведениям УВД Томской области. Дата 12.12.1931 проставлена и у детей, родившихся позднее.
+1 NOTE https://web.archive.org/web/20250717000828id_/https://lists.memo.ru/d3/f487.htm#n172
+0 @S6615@ SOUR
+1 TITL Томский список. Безсонов Владимир Николаевич, 1940
+1 PUBL «Бессмертный барак». Именной указатель, без указания родителей.
+1 NOTE https://bessmertnybarak.com/books/person/1270904/
+0 @S6616@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 18002, д. 806, скан 00000183, Бессонов Александр Константинович
+1 PUBL ОБД «Мемориал». Список потерь 1259 сп 381 сд за 1–10 августа 1944 г. Просмотрен оригинал в цифровой копии.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54948023
+0 @S6617@ SOUR
+1 TITL ЦАМО, ф. 7902, оп. 64540с, д. 1, скан 00000031, № 298
+1 PUBL ОБД «Мемориал». Полковая книга, запись о погребении Александра Бессонова. Просмотрен разворот.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1152526473
+0 @S6618@ SOUR
+1 TITL Парабельский музей. Выставка «За того парня», 24 июня 2025 г., № 2
+1 PUBL Музейный список. Александр Бессонов, спецпереселенец, призван из Карасей 9 июня 1942 г.
+1 NOTE https://museum-parabel.ucoz.ru/news/vystavka_akcija_za_togo_parnja_2025_spiski_zashhitnikov_otechestva/2025-06-24-888
 0 TRLR
