@@ -25667,6 +25667,7 @@
 2 SOUR @S5012@
 3 PAGE Сверка имени по приходскому экземпляру, 1892, кадр 41
 1 NOTE В Синодике есть упоминания о службе после 1892 года. Они противоречат записи о смерти и требуют проверки.
+1 FAMS @F5748@
 0 @I5916@ INDI
 1 NAME Евдокия Макарова
 2 GIVN Евдокия Макарова
@@ -25787,6 +25788,20 @@
 2 SOUR @S5789@
 3 PAGE Т. 2, с. 385, Молчанов Дмитрий Андреевич
 2 NOTE По справочнику назначено пять лет ссылки в Казахстан. Даты поездки и возвращения неизвестны.
+1 FAMS @F5747@
+1 SOUR @S5792@
+2 PAGE № 1518, жена Мария Дмитриевна и двое детей без имён
+1 NOTE В 1938 году у Дмитрия указаны двое детей. Имена и материнство по этой записи не установлены.
+1 EVEN
+2 TYPE Арест
+2 DATE 29 APR 1938
+2 SOUR @S5792@
+3 PAGE № 1518, Тарусский РО УНКВД
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 31 JUL 1989
+2 SOUR @S5792@
+3 PAGE № 1518, заключение прокуратуры Калужской области, П-4975
 0 @F5743@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I5915@
@@ -26043,4 +26058,197 @@
 1 NOTE https://github.com/PipeKnight/family-tree/blob/main/research/lukyanovo-petr-mats.ru.md
 1 NOTE ГАКО, Ф-30/1/1427 и 2175. Фамилия, отчество Петра и владения Мац в том же уезде допускают родство.
 1 NOTE В докладе нет имён родителей. Проверить основание наследования и запись о рождении Петра.
+0 @S5792@ SOUR
+1 TITL В. Овчинников. По ком звонят боровские колокола. Молчанов Дмитрий Андреевич
+1 NOTE http://www.borovsk-repression.ru/?letter=12
+1 NOTE Карточка 1518, состав семьи в 1938 году. Ссылка автора на УФСБ, П-4975. Дело не просмотрено.
+0 @S5793@ SOUR
+1 TITL В. Овчинников. По ком звонят боровские колокола. Молчанов Василий Андреевич
+1 NOTE http://www.borovsk-repression.ru/?letter=12
+1 NOTE Карточка 1516, семья в 1938 году. У автора указан шифр П-11574. Дело не просмотрено.
+1 NOTE В карточке 1521 рядом с Василием указана Анна Андреевна без обозначения родства. В 1516 жена Анна Николаевна.
+0 @S5794@ SOUR
+1 TITL Центр «Бутово». Василий Андреевич Молчанов, № 89327
+1 NOTE https://www.sinodik.ru/index.php?q=bio&id=89327
+1 NOTE Биографическая карточка. Отяково, 1878 год. Место работы перед арестом дано иначе, чем у Овчинникова.
+0 @S5795@ SOUR
+1 TITL ГАКО. Указатель населённых пунктов Боровского уезда
+1 NOTE https://archive.admoblkaluga.ru/gako/object/366800446
+1 NOTE Отяково, варианты названия. Только для исторической привязки места.
+0 @I5927@ INDI
+1 NAME Мария Дмитриевна /Молчанова/
+2 GIVN Мария Дмитриевна
+2 SURN Молчанова
+2 ROMN Mariya Dmitrievna /Molchanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Dmitrievna
+3 SURN Molchanova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5792@
+1 FAMS @F5747@
+0 @I5928@ INDI
+1 NAME Василий Андреевич /Молчанов/
+2 GIVN Василий Андреевич
+2 SURN Молчанов
+2 ROMN Vasiliy Andreevich /Molchanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Andreevich
+3 SURN Molchanov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5787@
+1 FAMC @F5748@
+1 BIRT
+2 DATE 1878
+2 SOUR @S5787@
+3 PAGE Статья об Андрее Афанасьевиче Молчанове, сын Василий
+1 EDUC Медынское городское училище
+2 SOUR @S5787@
+3 PAGE Статья об отце
+1 OCCU Учитель Сергиевской школы Боровского уезда
+2 SOUR @S5787@
+3 PAGE Статья об отце
+1 ASSO @I5929@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5787@
+2 SOUR @S5793@
+2 SOUR @S5794@
+2 NOTE Совпадают имя, отчество, год, уезд и педагогическая работа. У Василия из Отякова отец не указан. Проверить ГАКО, Р-2151/1/88.
+0 @I5929@ INDI
+1 NAME Василий Андреевич /Молчанов/
+2 GIVN Василий Андреевич
+2 SURN Молчанов
+2 ROMN Vasiliy Andreevich /Molchanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Andreevich
+3 SURN Molchanov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5793@
+1 FAMS @F5749@
+1 FAMS @F5750@
+1 BIRT
+2 DATE 1878
+2 PLAC деревня Отяково, Боровский уезд, Калужская губерния
+2 SOUR @S5793@
+3 PAGE № 1516, уроженец Отякова
+2 SOUR @S5794@
+3 PAGE № 89327, только год и деревня
+2 SOUR @S5795@
+3 PAGE Уезд и название селения
+2 NOTE В книге памяти напечатано «Отяхово».
+2 SOUR @S5789@
+3 PAGE Т. 2, с. 385, вариант названия
+1 OCCU Педагог, священнослужитель
+2 SOUR @S5793@
+3 PAGE № 1516, профессия
+1 DEAT
+2 DATE 17 FEB 1938
+2 PLAC Бутовский полигон
+2 SOUR @S5794@
+3 PAGE № 89327, дата и место расстрела
+2 SOUR @S5793@
+3 PAGE № 1516, дата исполнения постановления
+1 EVEN
+2 TYPE Арест
+2 DATE 21 JAN 1938
+2 SOUR @S5793@
+3 PAGE № 1516, Боровский РО УНКВД
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 28 MAR 1964
+2 SOUR @S5794@
+3 PAGE № 89327
+0 @I5930@ INDI
+1 NAME Анна Николаевна /Молчанова/
+2 GIVN Анна Николаевна
+2 SURN Молчанова
+2 ROMN Anna Nikolaevna /Molchanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Nikolaevna
+3 SURN Molchanova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5793@
+1 FAMS @F5749@
+0 @I5931@ INDI
+1 NAME Алексей Васильевич
+2 GIVN Алексей Васильевич
+2 ROMN Aleksey Vasilyevich
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Vasilyevich
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5793@
+1 FAMC @F5750@
+0 @I5932@ INDI
+1 NAME Анастасия Васильевна
+2 GIVN Анастасия Васильевна
+2 ROMN Anastasiya Vasilyevna
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Vasilyevna
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5793@
+1 FAMC @F5750@
+0 @I5933@ INDI
+1 NAME Юлия Васильевна
+2 GIVN Юлия Васильевна
+2 ROMN Yuliya Vasilyevna
+3 TYPE Cyrillic transliteration
+3 GIVN Yuliya Vasilyevna
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S5793@
+1 FAMC @F5750@
+0 @F5747@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5918@
+1 WIFE @I5927@
+1 SOUR @S5792@
+2 PAGE № 1518, жена Мария Дмитриевна. У Дмитрия упомянуты двое детей без имён.
+0 @F5748@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5915@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5928@
+2 SOUR @S5787@
+3 PAGE Статья об Андрее Афанасьевиче, сын Василий 1878 года, учитель
+1 SOUR @S5787@
+2 PAGE Статья об Андрее Афанасьевиче Молчанове
+0 @F5749@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5929@
+1 WIFE @I5930@
+1 SOUR @S5793@
+2 PAGE № 1516, жена Анна Николаевна
+0 @F5750@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5929@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5793@
+2 PAGE № 1516, дети Василия в 1938 году. Мать прямо не названа.
+1 CHIL @I5931@
+2 SOUR @S5793@
+3 PAGE № 1516, сын Алексей, 24 года. Отчество по отцу.
+1 CHIL @I5932@
+2 SOUR @S5793@
+3 PAGE № 1516, дочь Анастасия, 18 лет. Отчество по отцу.
+1 CHIL @I5933@
+2 SOUR @S5793@
+3 PAGE № 1516, дочь Юлия, 16 лет. Отчество по отцу.
 0 TRLR

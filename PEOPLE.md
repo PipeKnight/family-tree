@@ -71,6 +71,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексей Андреев | Aleksey Andreev |  |
 | Алексей Антонович Егоров | Aleksey Antonovich | Егоров Алексей Антонович |
 | Алексей Васильев Горшков | Aleksey Vasilyev Gorshkov | Горшков Алексей Васильев |
+| Алексей Васильевич | Aleksey Vasilyevich |  |
 | Алексей Васильевич Горшков | Aleksey Vasilyevich Gorshkov | Горшков Алексей Васильевич |
 | Алексей Евдокимов Волков |  | Волков Алексей Евдокимов |
 | Алексей Евдокимович Волков | Aleksey Evdokimovich Volkov | Волков Алексей Евдокимович |
@@ -84,6 +85,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексей Феодорович | Aleksey Feodorovich |  |
 | Ананий Андреев | Ananiy Andreev |  |
 | Анастасия | Anastasiya |  |
+| Анастасия Васильевна | Anastasiya Vasilyevna |  |
 | Анастасия Димитриева | Anastasiya Dimitrieva |  |
 | Анастасия Евфимиевна Шибанова | Anastasia Evfimievna | Шибанова Анастасия Евфимиевна |
 | Анастасия Ивановна Отставнова | Anastasiya Ivanovna Otstavnova | Отставнова Анастасия Ивановна |
@@ -140,6 +142,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Никитина | Anna Nikitina |  |
 | Анна Николаева Масленикова | Anna Nikolaeva Maslenikova | Масленикова Анна Николаева |
 | Анна Николаевна Масленикова | Anna Nikolaevna Maslenikova | Масленикова Анна Николаевна |
+| Анна Николаевна Молчанова | Anna Nikolaevna Molchanova | Молчанова Анна Николаевна |
 | Анна Осиповна Масленикова | Anna Osipovna Maslenikova | Масленикова Анна Осиповна |
 | Анна Павловна Масленникова | Anna Pavlovna Maslennikova | Масленникова Анна Павловна |
 | Анна Петрова | Anna Petrova |  |
@@ -199,6 +202,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий | Vasiliy |  |
 | Василий Алексеевич Лупашин | Vasily Alexeyevich Lupashin | Лупашин Василий Алексеевич |
 | Василий Андреев | Vasiliy Andreev |  |
+| Василий Андреевич Молчанов | Vasiliy Andreevich Molchanov | Молчанов Василий Андреевич |
 | Василий Васильевич Барышников | Vasiliy Vasilyevich | Барышников Василий Васильевич |
 | Василий Григорьев | Vasiliy Grigoryev |  |
 | Василий Гриднев |  |  |
@@ -583,6 +587,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Григорьевна Горшкова | Maria Grigoryevna Gorshkova | Горшкова Мария Григорьевна |
 | Мария Григорьевна Ломанова | Mariya Grigorevna Lomanova | Ломанова Мария Григорьевна |
 | Мария Димитриева | Mariya Dimitrieva |  |
+| Мария Дмитриевна Молчанова | Mariya Dmitrievna Molchanova | Молчанова Мария Дмитриевна |
 | Мария Евдокимова Петропавлова | Mariya Evdokimova Petropavlova | Петропавлова Мария Евдокимова |
 | Мария Евдокимовна Волкова | Mariya Evdokimovna | Волкова Мария Евдокимовна |
 | Мария Ефимовна Барышникова | Mariya Efimovna Baryshnikova | Барышникова Мария Ефимовна |
@@ -911,6 +916,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фёдор Степанович Барышников | Fyodor Stepanovich Baryshnikov | Барышников Фёдор Степанович |
 | Хавронья Данилова | Khavronya Danilova |  |
 | Харлампий Карнилов | Harlampiy Karnilov |  |
+| Юлия Васильевна | Yuliya Vasilyevna |  |
 | Юрий Покровский |  |  |
 | Юрий Филиппович Отставнов | Yuri Filippovich Otstavnov | Отставнов Юрий Филиппович |
 | Яков | Yakov |  |
