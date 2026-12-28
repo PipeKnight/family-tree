@@ -1,5 +1,12 @@
 # Указатель источников семейного древа
 
+## Орден Красной Звезды и место призыва Николая Немыкина
+
+[Индекс награды](https://poisk.re/awards/80653009) · [Результат сверки](research/bitki-nemykin-chaya.ru.md#наградные-листы-в-томске) · [Страницы выставки](research/bitki-tomsk-star.tsv)
+
+- **Томский областной краеведческий музей.** В заголовках [проекта](https://tomskmuseum.ru/projects/Proekt/) нет фамилии Немыкин. Дополнительно сверены биографии [Василия Сергеевича Матвеева](https://tomskmuseum.ru/projects/Proekt/matveev-vasilij-sergeevich/) из Инкина и [Леонида Сергеевича Коновалова](https://tomskmuseum.ru/projects/Proekt/konovalov-leonid-sergeevich/) из Колпашева. Родство с семьями из Сузунского и Битковского районов не установлено.
+- **Томская областная библиотека, тот же проект.** Просмотрены имена на индексированных страницах [1](https://lib.tomsk.ru/krasnaya-zvezda/), [2](https://lib.tomsk.ru/krasnaya-zvezda/?PAGEN_1=2) и [3](https://lib.tomsk.ru/krasnaya-zvezda/?PAGEN_1=3). Не прочитаны [4](https://lib.tomsk.ru/krasnaya-zvezda/?PAGEN_1=4), [5](https://lib.tomsk.ru/krasnaya-zvezda/?PAGEN_1=5) и [фильтр «Н»](https://lib.tomsk.ru/krasnaya-zvezda/?LETTER=%D0%9D). Наградной лист Николая Ивановича эта проверка не дала.
+
 ## Из Артамонова на спецпоселение. Семья Булышкиных
 
 [Сопоставление десяти записей](research/bitki-bulyshkin.ru.md) · [Имена и ссылки](research/bitki-bulyshkin.tsv) · [Журнал поиска](research/bitki-bulyshkin-search.tsv)
