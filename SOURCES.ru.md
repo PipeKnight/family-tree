@@ -339,6 +339,46 @@
 - [Красноярский архив](requests/krasnoyarsk-1943-lomanov-profintern.md) · [ответ библиотеки № 5741](https://kraeved.lib.tomsk.ru/page/885/?nom=5741&pn=4) и [справка о запросах](https://zeydele.com/archives/gakk-krasnoyarsk) для предварительного уточнения места хранения и цены. [Формы ГАКК](https://красноярские-архивы.рф/gosudarstvennyi-arkh/ispolnenie-zaprosov/zaprosy-spravki/52) не открылись.
 - [Филиал ЦАМО](requests/tsamo-1944-gavriil-volkov-345.md) · [Военно-медицинский музей](https://milmed.spb.ru/arkhivnye-spravki/) и [«Бессмертный полк»](https://www.moypolk.ru/page/archives) указывают адрес. На ВГД опубликованы [уведомление о закрытии ящика](https://forum.vgd.ru/post/188/32321/p5538177.htm) и [опыт подачи через Минобороны](https://forum.vgd.ru/post/188/32321/p5745962.htm). [Кабинет](https://lkg.mil.ru/) и [приёмная](https://letters.mil.ru/electronic_reception.htm) при повторной проверке недоступны из-за сертификатов. [Сервис заказных писем](https://zakaznoe.pochta.ru/) открывается и предлагает подключение через Госуслуги. Возможность доставки в филиал не установлена. [Порядок почтовой отправки в госорганы](https://info.pochta.ru/support/letters/to-government).
 
+### Мариинский РВК и Кемеровский пересыльный пункт
+
+[Сравнение строк](research/maternal-mariinsk.ru.md) · [Журнал проверок, включая запросы без результата](research/maternal-mariinsk-checks.tsv)
+
+**ЦАМО, Кемеровский ВПП, оп. 573043.** Изображения прочитаны в «Памяти народа». ОБД индексирует те же документы. По четырём соседним строкам можно сопоставить призыв 18 мая 1943 года, прибытие 20 мая по ОБД и отправку 21–22 мая в в/ч 280. Происхождение Павла из Лукьянова не установлено.
+
+| Сопоставление | Д. 1, скан 200 (для Благовещенского 204) | Д. 6, скан 82, л. 60 |
+| --- | --- | --- |
+| 1907 · Мариинский РВК | [Ильин В. С.](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150783940/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1150783940) | [№ 3 Ильин](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150707695/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1150707695) |
+| 1922 · Мариинский РВК | [Чуков Н. И.](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150783941/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1150783941) | [№ 4 Чуков](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150707696/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1150707696) |
+| 1903 · Мариинский РВК | [Доманов П. Е.](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150783942/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1150783942) | [№ 5 Ломанов](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150707697/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1150707697) |
+| 1899 · Мариинский РВК | [Курнин П. В.](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150783943/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1150783943) | [№ 6 Курнин](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150707698/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1150707698) |
+| 1924 · Ленинск-Кузнецкий ГВК, 19 мая | [Благовещенский Ю. Н.](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150783951/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1150783951) | [№ 9 Благовещенский](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1150707778/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1150707778) |
+
+[Д. 9, скан 11, № 416–419](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp33571470/) · Павел под № 418. [Сводка Чукова](https://pamyat-naroda.ru/heroes/person-hero11105644/) и [сводка Курнина](https://pamyat-naroda.ru/heroes/person-hero20298943/) служат для перехода к отдельным документам.
+
+**Государственный архив Кемеровской области.** [Путеводитель, с. 122](https://arhiv42.ru/pictures/20190117110322PutevoditelPnew.pdf#page=122) описывает Мариинский уездный военкомат, ф. Р-398, оп. 1, за 1920–1922 годы. [Ф. П-2437](https://arhiv42.ru/KRATKIY_SPRAVOCHNIK_CHAST_I_FONDI_PARTIYNIH_I_KOMSOMOLSKIH_STRUKTUR__Putevoditeli_52.htm?st=47) относится к партийной организации городского отдела военкомата за 1944–1962 годы. Эти описания не дают шифра книги призыва за май 1943 года. [Строка 273 справочника](https://www.usaaa.ru/students/voinskii-uchet/voennye-komissariaty/rf.pdf#page=15) указывает контакт военкомата для [уточнения места хранения](requests/mariinsk-1943-pavel-lomanov.md).
+
+**ЦАМО, Красноярский ВПП, оп. 174660.** Призыв Курнина в сентябре расходится с маем ([д. 24, скан 406, № 2](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1155022214/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1155022214)). Курнин из в/ч 34110 направлен в Бийск 6 декабря ([д. 24, скан 541, № 8](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1155022660/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1155022660)). Журнал также называет Курнина в декабре ([д. 54, скан 29](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1154612884/) / [ОБД](https://obd-memorial.ru/html/info.htm?id=1154612884)). Это не доказывает, что в/ч 280 и 34110 совпадают или что [Ломанов в июне, д. 49, л. 29, № 974](https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1154512289/), был в майской группе.
+
+[Всекузбасская книга памяти, т. 6, с. 128–129](https://pamyat-naroda.ru/heroes/memorial-chelovek_pechatnoi_knigi_pamyati411707197/) · Доманов в просмотренном алфавитном отрезке не встречается. Вход через карточку Лобанова.
+
+**Arolsen Archives.** [Domanow](https://collections.arolsen-archives.org/en/search?s=Domanow) — 121 результат, включая географические совпадения. [Rylowa](https://collections.arolsen-archives.org/en/search?s=Rylowa) — 24 результата, пять с этой фамилией, связи с Волковыми не видно. [Lomanow](https://collections.arolsen-archives.org/en/search?s=Lomanow) — 44 результата, Пётр не выделен. [Lomonow](https://collections.arolsen-archives.org/en/search?s=Lomonow) — 8 результатов, Пётр не выделен. [Pawel Domanow, 77172393](https://collections.arolsen-archives.org/en/document/77172393) · в указателе 29.06.1908. На сканах [70791080](https://collections.arolsen-archives.org/en/document/70791080) и [70791081](https://collections.arolsen-archives.org/en/document/70791081) одна строка шталага 326 о смерти Paul Lomonow из Тамбова в 1942 году. Оба кандидата расходятся по году рождения с Павлом 1903 года.
+
+**ГАКО, опись и каталог.**
+
+* [Ф-506](https://archive.admoblkaluga.ru/gako/object/6110563) · Боровское уездное по воинской повинности присутствие, карточка указывает 1915–1917.
+* [Ф-506, оп. 1, кадры 1–19](https://archive.admoblkaluga.ru/gako/object/6372262) · 1915–1918, 46 дел с учётом выбывшего № 29, нет заголовка о призыве 1909 года и подходящих записей о Горшкове либо Ломановых.
+* [Ф-53, оп. 1](https://archive.admoblkaluga.ru/gako/object/6340809) · По каталогу до 1892 года.
+* [Ф-32, оп. 6](https://archive.admoblkaluga.ru/gako/object/6337621) · По каталогу до 1892 года.
+* [Ф-33, оп. 2, д. 104, 11 л.](https://archive.admoblkaluga.ru/gako/object/660774223) · 03.02–07.04.1831, пономарь Матвеев из Лукьянова и прошение диакона Никольского о замещении места в Оболенском. В заголовке упомянуто свидетельство о браке, дата венчания и родство с нашей семьёй не установлены.
+* [Ф-32, оп. 4, д. 153](https://archive.admoblkaluga.ru/gako/object/157873804) · 1894–1895, земские повинности Горбунова из д. Замытской Ильинской волости.
+* [Ф-32, оп. 2, д. 1091](https://archive.admoblkaluga.ru/gako/object/117199203) · 1903, прошение Коротаева о покупке земли и постройке богадельни. Имение Лукьяново Ильинской волости.
+
+За исключением сканов описи Ф-506 проверялись только описания. Совпадение волости не устанавливает родство.
+
+**Сталиногорская ГРЭС.** [История ГРЭС, с. 200–201](https://www.mosenergo-museum.ru/upload/iblock/a3d/a3d9252d89e6618acc0fb82ae7623266.pdf#page=54) · Училище № 52 и включение подстанции 27 июля 1942 года. [Мосэнерго 1941–1945, с. 59](https://www.mosenergo-museum.ru/upload/uf/79b/79b6b82b42af63d94c2e95be38c52ecc.pdf#page=61) · Пуск агрегата № 6 26 октября 1942 года. Именного подтверждения прибытия Сергея Ломанова не найдено.
+
+При повторной проверке [база остарбайтеров](https://ost-west.memo.ru/) и [опись 2б «Сибтяжмаша»](https://catalog.krasarh.ru/object/1100536) не открылись.
+
 ### Кемерово, Красноярск и 345-й медсанбат
 
 [Сопоставление записей о Павле Ломанове и маршрут Гавриила Волкова](research/maternal-pavel-krasnoyarsk.ru.md) · [Журнал проверок ОБД](research/maternal-obd-check.tsv)
