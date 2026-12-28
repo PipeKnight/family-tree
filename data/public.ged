@@ -50083,4 +50083,187 @@
 1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 229, ч. I, л. 129 об.–130, м. № 40.
 1 NOTE https://metriki.gaso-ural.ru/show/images/1723728/
 1 NOTE Чтение отчества отца «Евсевиев» предварительное. Ребёнок не подходит по отчеству к брату Андрея из дела 1773.
+0 @I6795@ INDI
+1 NAME Димитрий Иванов /Глинских/
+2 GIVN Димитрий Иванов
+2 SURN Глинских
+2 ROMN Dimitriy Ivanov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy Ivanov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6676@
+1 FAMS @F5934@
+0 @I6796@ INDI
+1 NAME Филицата Спиридонова
+2 GIVN Филицата Спиридонова
+2 ROMN Filitsata Spiridonova
+3 TYPE Cyrillic transliteration
+3 GIVN Filitsata Spiridonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6676@
+1 FAMS @F5934@
+0 @I6797@ INDI
+1 NAME Владимир Дмитриевич /Глинских/
+2 GIVN Владимир Дмитриевич
+2 SURN Глинских
+2 ROMN Vladimir Dmitrievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Dmitrievich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6676@
+1 BIRT
+2 DATE 26 JUL 1881
+2 NOTE 14.07.1881 по старому стилю.
+2 SOUR @S6676@
+1 CHR
+2 DATE 26 JUL 1881
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 14.07.1881 по старому стилю.
+2 SOUR @S6676@
+1 NOTE Отчество и фамилия ребёнка приведены по отцу.
+1 NOTE Имя матери читается предварительно. Для сверки нужно венчание родителей.
+1 ASSO @I6798@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6676@
+2 SOUR @S6677@
+2 NOTE ФИО, год и Верхний Тагил совпадают. В книге 14 июля, в описании автобиографии 15 июля, стиль не указан.
+1 FAMC @F5934@
+0 @I6798@ INDI
+1 NAME Владимир Дмитриевич /Глинских/
+2 GIVN Владимир Дмитриевич
+2 SURN Глинских
+2 ROMN Vladimir Dmitrievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Dmitrievich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6677@
+1 BIRT
+2 DATE 1881
+2 NOTE В музейном описании указано 15 июля 1881 года. Стиль даты неизвестен.
+2 SOUR @S6677@
+1 NOTE Автор автобиографии из Верхнего Тагила. Состав семьи по описанию не установлен.
+1 ASSO @I5924@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6677@
+2 SOUR @S5320@
+2 NOTE Совпадают ФИО и местность. В карточке 1929 года нет возраста. Сверить автобиографию с делом Р-88/7/951.
+1 ASSO @I14@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6677@
+2 NOTE ФИО и возраст подходят к семейной версии. Проверить, названы ли жена Клавдия и дочь Мария в рукописи.
+0 @I6799@ INDI
+1 NAME Николай Иванов /Глинских/
+2 GIVN Николай Иванов
+2 SURN Глинских
+2 ROMN Nikolay Ivanov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6678@
+1 SOUR @S6679@
+1 FAMS @F5935@
+0 @I6800@ INDI
+1 NAME Анастасия
+2 GIVN Анастасия
+2 ROMN Anastasiya
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6678@
+1 FAMS @F5935@
+0 @I6801@ INDI
+1 NAME Павел Николаевич /Глинских/
+2 GIVN Павел Николаевич
+2 SURN Глинских
+2 ROMN Pavel Nikolaevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Nikolaevich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6678@
+1 BIRT
+2 DATE AUG 1881
+2 NOTE Дни рождения и крещения читаются предварительно как 11 и 16 августа по старому стилю.
+2 SOUR @S6678@
+1 CHR
+2 DATE AUG 1881
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 SOUR @S6678@
+1 DEAT
+2 DATE 08 SEP 1881
+2 NOTE 27.08.1881 по старому стилю.
+2 SOUR @S6679@
+1 BURI
+2 DATE 10 SEP 1881
+1 SOUR @S6679@
+2 PAGE Погребение 29.08.1881 по старому стилю, ч. III, м. № 42.
+1 NOTE Отчество и фамилия ребёнка приведены по отцу.
+1 NOTE Сопоставлены имя ребёнка, отец, приход и возраст в две недели. Отчество матери требует сверки.
+1 FAMC @F5935@
+0 @F5934@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6795@
+1 WIFE @I6796@
+1 MARR Y
+2 SOUR @S6676@
+1 CHIL @I6797@
+2 SOUR @S6676@
+1 SOUR @S6676@
+0 @F5935@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6799@
+1 WIFE @I6800@
+1 MARR Y
+2 SOUR @S6678@
+1 CHIL @I6801@
+2 SOUR @S6678@
+1 SOUR @S6678@
+0 @S6676@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Владимир Глинских, 1881
+1 PUBL Цифровые образы метрической книги. Ф. 6, оп. 7, д. 95, ч. I, л. 454 об.–455, м. № 59.
+1 NOTE https://metriki.gaso-ural.ru/show/images/550716/
+1 NOTE https://metriki.gaso-ural.ru/show/images/551389/
+1 NOTE https://metriki.gaso-ural.ru/show/images/549967/
+0 @S6677@ SOUR
+1 TITL Верхнетагильский музей. Автобиография Владимира Дмитриевича Глинских
+1 PUBL Описание в каталоге Музейного фонда РФ по данным Минкультуры. № 12423702, ВТМ 1028, ПИ 34 ДК 19.
+1 NOTE https://exponat-online.ru/exhibit/2425738/
+1 NOTE Каталог называет автора участником Гражданской войны. Пять листов рукописи не прочитаны.
+0 @S6678@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Павел Глинских, 1881
+1 PUBL Цифровые образы метрической книги. Ф. 6, оп. 7, д. 95, ч. I, л. 460 об.–461, м. № 66.
+1 NOTE https://metriki.gaso-ural.ru/show/images/550732/
+1 NOTE https://metriki.gaso-ural.ru/show/images/551291/
+1 NOTE https://metriki.gaso-ural.ru/show/images/549967/
+0 @S6679@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Смерть и погребение Павла Глинских, 1881
+1 PUBL Цифровые образы метрической книги. Ф. 6, оп. 7, д. 95, ч. III, л. 512 об.–513, м. № 42.
+1 NOTE https://metriki.gaso-ural.ru/show/images/550174/
+1 NOTE https://metriki.gaso-ural.ru/show/images/550278/
 0 TRLR

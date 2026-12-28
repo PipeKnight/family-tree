@@ -516,6 +516,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Димитрий Васильевич Барышников | Dimitriy Vasilyevich | Барышников Димитрий Васильевич |
 | Димитрий Глинских | Dimitriy Glinskikh |  |
 | Димитрий Иванов | Dimitriy Ivanov |  |
+| Димитрий Иванов Глинских | Dimitriy Ivanov Glinskikh | Глинских Димитрий Иванов |
 | Димитрий Потапов Петров | Dimitriy Potapov Petrov | Петров Димитрий Потапов |
 | Димитрий Тимофеев Ломанов | Dimitriy Timofeyev Lomanov | Ломанов Димитрий Тимофеев |
 | Димитрий Тимофеев Ломонов | Dimitriy Timofeyev Lomonov | Ломонов Димитрий Тимофеев |
@@ -1167,6 +1168,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Ефимов | Nikolay Efimov |  |
 | Николай Ефремов | Nikolay Efremov |  |
 | Николай Иванов | Nikolay Ivanov |  |
+| Николай Иванов Глинских | Nikolay Ivanov Glinskikh | Глинских Николай Иванов |
 | Николай Иванович Булышкин | Nikolay Ivanovich Bulyshkin | Булышкин Николай Иванович |
 | Николай Иванович Немыкин | Nikolay Ivanovich Nemykin | Немыкин Николай Иванович |
 | Николай Иванович Неустроев | Nikolay Ivanovich Neustroev | Неустроев Николай Иванович |
@@ -1243,6 +1245,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Павел Ильин | Pavel Ilyin |  |
 | Павел Михайлович Неустроев | Pavel Mikhailovich Neustroev | Неустроев Павел Михайлович |
 | Павел Николаев | Pavel Nikolaev |  |
+| Павел Николаевич Глинских | Pavel Nikolaevich Glinskikh | Глинских Павел Николаевич |
 | Павел Осипович Масленников | Pavel Osipovich Maslennikov | Масленников Павел Осипович |
 | Павел Панфилов | Pavel Panfilov |  |
 | Павел Романович Немыкин | Pavel Romanovich Nemykin | Немыкин Павел Романович |
@@ -1548,6 +1551,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Филипп Иванович Отставнов | Filipp Ivanovich Otstavnov | Отставнов Филипп Иванович |
 | Филипп Никитович Немышин | Filipp Nikitovich Nemyshin | Немышин Филипп Никитович |
 | Филипп Никонов | Filipp Nikonov |  |
+| Филицата Спиридонова | Filitsata Spiridonova |  |
 | Фома Тимофеевич Арсенов | Foma Timofeyevich Arsenov | Арсенов Фома Тимофеевич |
 | Фома Федотов Рышков | Foma Fedotov Ryshkov | Рышков Фома Федотов |
 | Фома Федотов Сапожников | Foma Fedotov Sapozhnikov | Сапожников Фома Федотов |
