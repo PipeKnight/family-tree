@@ -31458,6 +31458,7 @@
 1 SOUR @S6177@
 1 SOUR @S6273@
 1 SOUR @S6378@
+1 SOUR @S6561@
 0 @I6159@ INDI
 1 NAME Тамара /Неустроева/
 2 GIVN Тамара
@@ -40517,6 +40518,274 @@
 1 NOTE По Книге памяти родился и жил в деревне Тихомировке Асиновского района.
 2 CONT Реабилитирован 29 октября 1992 г.
 2 SOUR @S6555@
+0 @I6680@ INDI
+1 NAME Александр /Неустроев/
+2 GIVN Александр
+2 SURN Неустроев
+2 ROMN Aleksandr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6558@
+0 @I6681@ INDI
+1 NAME Галина Андреевна /Неустроева/
+2 GIVN Галина Андреевна
+2 SURN Неустроева
+2 ROMN Galina Andreevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina Andreevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6559@
+1 ASSO @I6377@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6559@
+2 SOUR @S6055@
+0 @I6682@ INDI
+1 NAME Тамара Павловна /Неустроева/
+2 GIVN Тамара Павловна
+2 SURN Неустроева
+2 ROMN Tamara Pavlovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tamara Pavlovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6560@
+1 ASSO @I6375@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6560@
+2 SOUR @S6055@
+2 SOUR @S6387@
+0 @I6683@ INDI
+1 NAME Василий Андреевич /Мурунов/
+2 GIVN Василий Андреевич
+2 SURN Мурунов
+2 ROMN Vasiliy Andreevich /Murunov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Andreevich
+3 SURN Murunov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6560@
+0 @I6684@ INDI
+1 NAME Ольга Александровна /Утешева/
+2 GIVN Ольга Александровна
+2 SURN Утешева
+2 ROMN Olga Aleksandrovna /Utesheva/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Aleksandrovna
+3 SURN Utesheva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6049@
+1 SOUR @S6566@
+1 SOUR @S6567@
+1 SOUR @S6568@
+1 ASSO @I6353@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6566@
+2 SOUR @S6329@
+2 SOUR @S6023@
+0 @I6685@ INDI
+1 NAME Владимир Васильевич /Неустроев/
+2 GIVN Владимир Васильевич
+2 SURN Неустроев
+2 ROMN Vladimir Vasilevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Vasilevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6561@
+1 FAMS @F5897@
+0 @I6686@ INDI
+1 NAME Елена Владимировна /Гладышева/
+2 GIVN Елена Владимировна
+2 SURN Гладышева
+2 ROMN Elena Vladimirovna /Gladysheva/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Vladimirovna
+3 SURN Gladysheva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6561@
+1 SOUR @S6563@
+1 SOUR @S6564@
+1 FAMC @F5897@
+1 FAMS @F5899@
+0 @I6687@ INDI
+1 NAME Ольга Владимировна /Ермошкина/
+2 GIVN Ольга Владимировна
+2 SURN Ермошкина
+2 ROMN Olga Vladimirovna /Ermoshkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Vladimirovna
+3 SURN Ermoshkina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6561@
+1 SOUR @S6562@
+1 FAMC @F5897@
+1 FAMS @F5898@
+0 @I6688@ INDI
+1 NAME Денис
+2 GIVN Денис
+2 ROMN Denis
+3 TYPE Cyrillic transliteration
+3 GIVN Denis
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6561@
+1 FAMS @F5898@
+0 @I6689@ INDI
+1 NAME И***я
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5898@
+0 @I6690@ INDI
+1 NAME Е***р
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5898@
+0 @I6691@ INDI
+1 NAME Ю***я
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5899@
+0 @I6692@ INDI
+1 NAME Владимир Васильевич /Неустроев/
+2 GIVN Владимир Васильевич
+2 SURN Неустроев
+2 ROMN Vladimir Vasilevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Vasilevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6565@
+1 FAMC @F5900@
+1 FAMS @F5901@
+1 FAMS @F5902@
+1 ASSO @I6685@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6565@
+2 SOUR @S6561@
+1 ASSO @I6160@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6565@
+2 SOUR @S5583@
+0 @I6693@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F5900@
+0 @I6694@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F5900@
+0 @I6695@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F5901@
+0 @I6696@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5902@
+0 @I6697@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5902@
+0 @F5897@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6685@
+1 WIFE @I6158@
+1 CHIL @I6686@
+2 SOUR @S6561@
+3 PAGE С. 2. Старшая дочь Елена. Ольга называет общих родителей и сестру.
+1 CHIL @I6687@
+2 SOUR @S6561@
+3 PAGE С. 2. Ольга говорит о своих родителях, Галине Ивановне и Владимире Васильевиче.
+1 SOUR @S6561@
+0 @F5898@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6688@
+1 WIFE @I6687@
+1 MARR Y
+2 SOUR @S6561@
+3 PAGE С. 2. Ольга прямо называет мужа.
+1 CHIL @I6689@
+2 SOUR @S6561@
+3 PAGE С. 2. Рассказ о семейном альбоме и двух сыновьях.
+1 CHIL @I6690@
+2 SOUR @S6561@
+3 PAGE С. 2. Рассказ о семейном альбоме и двух сыновьях.
+1 SOUR @S6561@
+0 @F5899@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6686@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6691@
+2 SOUR @S6561@
+3 PAGE С. 2. В рассказе Ольги о старшей сестре прямо обозначена дочь Елены.
+1 SOUR @S6561@
+0 @F5900@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6693@
+1 WIFE @I6694@
+1 CHIL @I6692@
+2 SOUR @S6565@
+3 PAGE С. 2. Отец Владимира умер после возвращения с фронта, у матери на руках осталось пятеро детей.
+1 SOUR @S6565@
+0 @F5901@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6692@
+1 WIFE @I6695@
+1 MARR Y
+2 SOUR @S6565@
+3 PAGE С. 2. В очерке о поездках Владимира Васильевича названа жена без имени.
+1 SOUR @S6565@
+0 @F5902@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6692@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6696@
+2 SOUR @S6565@
+3 PAGE С. 2. У Владимира Васильевича упомянуты две дочери. Имена в очерке не указаны.
+1 CHIL @I6697@
+2 SOUR @S6565@
+3 PAGE С. 2. Вторая из двух дочерей. Порядок рождения в очерке не указан.
+1 SOUR @S6565@
 0 @F5888@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6655@
@@ -44326,6 +44595,7 @@
 0 @S6049@ SOUR
 1 TITL «Новая жизнь», Сузун, 1993, № 18, кадр 2. Скан НГОНБ
 1 PUBL Десятиклассница Женя Немыкина, материал к 300-летию Битков.
+2 CONT 13 февраля. Т. Герасимова, «Биткам — триста лет». Команда «Рябинушка», ведущая О. А. Утешева.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/018/2/
 0 @S6050@ SOUR
 1 TITL «Новая жизнь», Сузун, 1993, № 45, кадр 3. Скан НГОНБ
@@ -46773,4 +47043,48 @@
 1 TITL Дислокация трудпосёлков УНКВД по Новосибирской области на 1 января 1938 г.
 1 PUBL ГАНО, ф. 11, оп. 4а, д. 16, л. 16–32. Публикация заверенной копии. Кривошеинский район, строка 281.
 1 NOTE https://istmat.org/node/58455
+0 @S6558@ SOUR
+1 TITL «Новая жизнь», Сузун, 1983, № 52, с. 2. 28 апреля. И. Плотницкий, «Сданы экзамены». Скан
+1 PUBL Александр Неустроев из Битковского совхоза окончил одиннадцатый класс вечерней школы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1983/052/2/
+0 @S6559@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 25, с. 3. 20 июня. С. Михайлов, «На утренней дойке». Скан
+1 PUBL Галина Андреевна Неустроева, доярка первого отделения у Битков. Звено А. В. Коромыслова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/025/3/
+0 @S6560@ SOUR
+1 TITL «Новая жизнь», Сузун, 1998, № 19, с. 8. 9 мая. Список по постановлению от 26 марта 1998 г. № 174. Скан
+1 PUBL Тамара Павловна Неустроева и Василий Андреевич Мурунов среди ветеранов труда Сузунского района.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1998/019/8/
+0 @S6561@ SOUR
+1 TITL «Новая жизнь», Сузун, 2008, № 10, с. 2. 6 марта. Семья Неустроевых. Текст НГОНБ, без сверки изображения
+1 PUBL Галина Ивановна, зубной врач из Шарчина, Владимир Васильевич, дочери Елена и Ольга. Рассказ Ольги.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2008/010/2/
+0 @S6562@ SOUR
+1 TITL «Новая жизнь», Сузун, 2008, № 10, с. 1. 6 марта. Анонс очерка. Текст НГОНБ
+1 PUBL Ольга Владимировна Ермошкина. Начало того же материала, что и на с. 2.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2008/010/
+0 @S6563@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 19, с. 3. 17 февраля. Текст НГОНБ
+1 PUBL Елена Владимировна Гладышева, стоматолог Битковской участковой больницы. Сверка фамилии.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/019/3/
+0 @S6564@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 27, с. 4. 6 марта. Текст НГОНБ
+1 PUBL Стоматолог Елена Владимировна Гладышева. В тексте 2008 г. распознано «Гпадышевой».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/027/4/
+0 @S6565@ SOUR
+1 TITL «Новая жизнь», Сузун, 1981, № 113, с. 2. 22 сентября. И. Сергеев, очерк о водителе. Текст НГОНБ
+1 PUBL Владимир Васильевич Неустроев, Шарчинский совхоз. В очерке упомянуты родители, жена и две дочери.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1981/113/2/
+0 @S6566@ SOUR
+1 TITL «Новая жизнь», Сузун, 1993, № 29, с. 2. 12 марта. Вечер о Сталинградской битве. Текст НГОНБ
+1 PUBL Учитель истории Битковской средней школы Ольга Александровна Утешева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/029/2/
+0 @S6567@ SOUR
+1 TITL «Новая жизнь», Сузун, 2018, № 17, с. 10. 26 апреля. Материал о семинаре школьных музеев. Текст НГОНБ
+1 PUBL По инициативе Е. А. Домниной и О. А. Утешевой ученики собирали материалы по истории Битков. Музей «Родник».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2018/017/10/
+0 @S6568@ SOUR
+1 TITL «Новая жизнь», Сузун, 2018, № 13, с. 11. 29 марта. Воспоминания выпускника. Текст НГОНБ
+1 PUBL Ольга Александровна Утешева названа среди учителей Битковской школы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2018/013/11/
 0 TRLR

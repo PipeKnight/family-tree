@@ -321,6 +321,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Алексеевич Неустроев | Vasiliy Alekseevich Neustroev | Неустроев Василий Алексеевич |
 | Василий Андреев | Vasiliy Andreev |  |
 | Василий Андреевич Левин | Vasiliy Andreevich Levin | Левин Василий Андреевич |
+| Василий Андреевич Мурунов | Vasiliy Andreevich Murunov | Мурунов Василий Андреевич |
 | Василий Васильевич Барышников | Vasiliy Vasilyevich | Барышников Василий Васильевич |
 | Василий Васильевич Глинских | Vasiliy Vasilyevich Glinskikh | Глинских Василий Васильевич |
 | Василий Григорьев | Vasiliy Grigoryev |  |
@@ -387,6 +388,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Владимир Александрович Неустроев | Vladimir Aleksandrovich Neustroev | Неустроев Владимир Александрович |
 | Владимир Артемьевич Неустроев | Vladimir Artemyevich Neustroev | Неустроев Владимир Артемьевич |
 | Владимир Валентинович Масленников | Vladimir Valentinovich Maslennikov | Масленников Владимир Валентинович |
+| Владимир Васильевич Неустроев | Vladimir Vasilevich Neustroev | Неустроев Владимир Васильевич |
 | Владимир Гриднев |  |  |
 | Владимир Дмитриев | Vladimir Dmitriev |  |
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
@@ -419,6 +421,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гаврила Родионов | Gavrila Rodionov |  |
 | Гаврила Сергеев | Gavrila Sergeev |  |
 | Галина Александровна Неустроева | Galina Aleksandrovna Neustroeva | Неустроева Галина Александровна |
+| Галина Андреевна Неустроева | Galina Andreevna Neustroeva | Неустроева Галина Андреевна |
 | Галина Васильевна Неустроева | Galina Vasilyevna Neustroeva | Неустроева Галина Васильевна |
 | Галина Ивановна Неустроева | Galina Ivanovna Neustroeva | Неустроева Галина Ивановна |
 | Галина Кнутарева |  |  |
@@ -591,6 +594,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елена Андреевна Немыкина | Elena Andreevna Nemykina | Немыкина Елена Андреевна |
 | Елена Артемьева | Elena Artemyeva |  |
 | Елена Васильева | Elena Vasilyeva |  |
+| Елена Владимировна Гладышева | Elena Vladimirovna Gladysheva | Гладышева Елена Владимировна |
 | Елена Моисеевна Неустроева | Elena Moiseevna Neustroeva | Неустроева Елена Моисеевна |
 | Елена Неустроева | Elena Neustroeva |  |
 | Елена Никифоровна Волкова | Elena Nikiforovna Volkova | Волкова Елена Никифоровна |
@@ -1137,6 +1141,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ольга Александровна Утешева | Olga Aleksandrovna Utesheva | Утешева Ольга Александровна |
 | Ольга Андреевна Арсенова | Olga Andreevna Arsenova | Арсенова Ольга Андреевна |
 | Ольга Васильевна Неустроева | Olga Vasilevna Neustroeva | Неустроева Ольга Васильевна |
+| Ольга Владимировна Ермошкина | Olga Vladimirovna Ermoshkina | Ермошкина Ольга Владимировна |
 | Ольга Ефимовна Ломанова | Olga Efimovna | Ломанова Ольга Ефимовна |
 | Ольга Немыкина | Olga Nemykina |  |
 | Ольга Никитична Ревягина | Olga Nikitichna Revyagina | Ревягина Ольга Никитична |
