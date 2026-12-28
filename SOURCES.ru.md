@@ -1,5 +1,20 @@
 # Указатель источников семейного древа
 
+## Тогур. Поиск Матрёны и Ефима Неустроевых после решения о высылке
+
+[Разбор](research/bitki-togur-1931.ru.md) · [73 описания с прямыми ссылками](research/bitki-togur-1931.tsv) · [Журнал 29 запросов](research/bitki-togur-catalogue.tsv)
+
+**Описи и каталог Государственного архива Томской области**
+
+- [Фонд Р-614](https://archtomsk.tomica.ru/object/11058), [оп. 1](https://archtomsk.tomica.ru/object/943796), [предисловие](https://archtomsk.tomica.ru/file?objectId=943796&attributeId=1972&sn=30036981&fileName=Р-614-1-Титульный%2BПредисловие.doc). Колпашевская промысловая контора создана 5 ноября 1931 г. для организации труда спецпереселенцев. [Д. 6](https://archtomsk.tomica.ru/object/2371142) — переписка с Тогурской комендатурой за 1931–1932 гг. со списком, 93 л. [Д. 80](https://archtomsk.tomica.ru/object/2371294) — именные списки за 1935–1936 гг. [Оп. 2](https://archtomsk.tomica.ru/object/943798), [д. 7](https://archtomsk.tomica.ru/object/2371380) и [11](https://archtomsk.tomica.ru/object/2371388) — список рабочих и служащих, ведомости зарплаты. Присутствие Неустроевых в делах пока не проверено.
+- [Р-1340/1](https://archtomsk.tomica.ru/object/945788), [титул](https://archtomsk.tomica.ru/file?objectId=945788&attributeId=1972&sn=30122131&fileName=Р-1340-1%20тит.doc), [д. 1](https://archtomsk.tomica.ru/object/1745004) — подворная книга колхоза «Тогур» за 1928–1934 гг. [Р-748/1](https://archtomsk.tomica.ru/object/944126), [титул](https://archtomsk.tomica.ru/file?objectId=944126&attributeId=1972&sn=30037692&fileName=Р-748-1-Титульный.doc) — другой колхоз, им. Сталина. [Путеводитель, 2001](https://rgakfd.ru/guides/127/2110/gosudarstvennyy-arhiv-tomskoy-oblasti-putevoditel-2001?page=12) и [его раздел об артелях](https://rgakfd.ru/funds/127/kolhozy-selskohozyaystvennye-arteli-1928-1993-gg-4) представляют один справочник. В каталоге под [№ 46](https://archtomsk.tomica.ru/object/1512630) стоит перепечатанная опись. Членство семьи в этих хозяйствах неизвестно.
+- [Именной указатель, Т. П. Мингалева](https://archtomsk.tomica.ru/object/253246) — другие имя и отчество, чем у Анфеи. Заголовки [196/15/3051](https://archtomsk.tomica.ru/object/1172526) о семье Г. В. Немыкина из Курской губернии, [3/26/2349](https://archtomsk.tomica.ru/object/25016717) о пособии для Н. Неустроева и [196/4/550](https://archtomsk.tomica.ru/object/1160090) об усыновлении Е. Рогозина В. С. Неустроевым дают три отдельных направления поиска. Сами листы не прочитаны. Связь с Битками не установлена.
+
+**Публикации документов и периодика**
+
+- [Доклад 22 июня 1931 г.](https://istmat.org/node/51267) и [сводка 11 июля 1932 г.](https://istmat.org/node/58243) дают ориентиры по названиям комендатур. В [«Бийских епархиальных ведомостях», 2024, № 3 (54), с. 26](https://biysk-eparhia.ru/upload/iblock/553/oizud03crziztp7r9i02xtpynzl5vo4q/%D0%91%D0%95%D0%92%203%20%2854%29.pdf#page=26) сведения о 12 посёлках даны в редакционном примечании. Конкретный посёлок семьи неизвестен.
+- [«Советский Север», 1933, 28 выпусков](research/bitki-sovetsky-sever-1933.tsv). [№ 112, с. 1](https://www.lib.tsu.ru/mminfo/2017/000025100/1933/1933_112.pdf#page=1) — исправление даты в [меню ТГУ](https://www.lib.tsu.ru/mminfo/2017/000025100/menu.html). [№ 116, с. 1](https://www.lib.tsu.ru/mminfo/2017/000025100/1933/1933_116.pdf#page=1) — село Тогур. [№ 127, с. 3](https://www.lib.tsu.ru/mminfo/2017/000025100/1933/1933_127.pdf#page=3) — колхоз им. Сталина Тогурского сельсовета. Упоминаний семьи при поиске по распознанному тексту не установлено.
+
 ## Верхний Тагил. Екатерина Максимова, Глинских и Клюкины
 
 [Разбор](research/upper-tagil-glinskikh-1884.ru.md) · [Постраничный указатель, 203 образа](research/upper-tagil-glinskikh-1884.tsv)
@@ -297,7 +312,7 @@
 
 ## Спецпоселенцы в Томской области и призыв в Чаинском районе
 
-[Разбор и порядок проверки](research/bitki-tomsk-1937-1942.ru.md) · [97 описаний дел, прямые ссылки и файлы описей](research/bitki-tomsk-mobilization.tsv) · [24 записи именного указателя и ссылки на дела](research/bitki-tomsk-people.tsv) · [41 дело из общего поиска](research/bitki-tomsk-search.tsv)
+[Разбор и порядок проверки](research/bitki-tomsk-1937-1942.ru.md) · [97 описаний дел, прямые ссылки и файлы описей](research/bitki-tomsk-mobilization.tsv) · [24 записи именного указателя и ссылки на дела](research/bitki-tomsk-people.tsv) · [44 дела из общего поиска](research/bitki-tomsk-search.tsv)
 
 - [ГАТО, д. 302, примеры кодов](https://archtomsk.tomica.ru/object/1356538). Важенины «к 1494» и Волковы «к 1431» показывают группировку записей по отношению к главе семьи. [Общий поиск по коду Владимира](https://archtomsk.tomica.ru/search?p0.v=%D0%BA+1516&type=simple&p0.t=&p0.d=&p0.c=1582&p0.a=7506) не воспроизводит известную карточку.
 - [Николай Никит. Неуструев](https://archtomsk.tomica.ru/object/271844) в указателе связан с [Баткатским](https://archtomsk.tomica.ru/object/2074864) и [Парабельским](https://archtomsk.tomica.ru/object/2074880) детдомами. Перевод между ними не доказан. Все девять записей по написанию «Неуструев» приведены в таблице.
