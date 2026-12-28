@@ -2444,6 +2444,7 @@
 2 SOUR @S5317@
 3 PAGE С. 213, левый столбец
 2 NOTE Совпадают имя, фамилия, отчество, год и место рождения. Проверить в клировой ведомости дату и жену Евгению Филипповну Полякову.
+1 SOUR @S6653@
 0 @I83@ INDI
 1 NAME Екатерина Максимовна /Масленникова/
 2 TYPE maiden
@@ -2831,6 +2832,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 FAMS @F61@
 1 FAMC @F62@
+1 SOUR @S6653@
 0 @I112@ INDI
 1 NAME Филипп Димитриев /Поляков/
 2 GIVN Филипп Димитриев
@@ -2854,6 +2856,9 @@
 1 MARR
 2 DATE 14 NOV 1890
 2 SOUR @S53@
+1 CHIL @I6737@
+2 SOUR @S6653@
+1 SOUR @S6653@
 0 @F62@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I112@
@@ -28201,6 +28206,7 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5388@
 2 SOUR @S5387@
+1 SOUR @S6656@
 0 @I5996@ INDI
 1 NAME Татиана Иларионова
 2 GIVN Татиана Иларионова
@@ -28214,6 +28220,7 @@
 1 SOUR @S5388@
 1 FAMS @F5771@
 1 FAMC @F5773@
+1 SOUR @S6656@
 0 @I5997@ INDI
 1 NAME Фёдор Иванов /Меринов/
 2 GIVN Фёдор Иванов
@@ -28417,6 +28424,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5392@
 1 FAMS @F5779@
+1 SOUR @S6655@
 0 @I6010@ INDI
 1 NAME Пелагия Михаилова
 2 GIVN Пелагия Михаилова
@@ -28430,6 +28438,7 @@
 1 SOUR @S5392@
 1 FAMS @F5779@
 1 FAMC @F5780@
+1 SOUR @S6655@
 0 @I6011@ INDI
 1 NAME Михаил Иоаннов
 2 GIVN Михаил Иоаннов
@@ -28456,6 +28465,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5393@
 1 FAMS @F5781@
+1 SOUR @S6654@
 0 @I6013@ INDI
 1 NAME Мария Евгениева
 2 GIVN Мария Евгениева
@@ -28469,6 +28479,7 @@
 1 SOUR @S5393@
 1 FAMS @F5781@
 1 FAMC @F5782@
+1 SOUR @S6654@
 0 @I6014@ INDI
 1 NAME Евгений Григорьев
 2 GIVN Евгений Григорьев
@@ -28613,6 +28624,9 @@
 2 SOUR @S5388@
 1 SOUR @S5388@
 1 NOTE Венчание подтверждено. У родившегося в декабре 1870 г. Севастиана совпал отец, но в день венчания ему было бы 22 года вместо 21. Нужна роспись двора.
+1 CHIL @I6740@
+2 SOUR @S6656@
+1 SOUR @S6656@
 0 @F5772@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I5997@
@@ -28677,6 +28691,9 @@
 2 NOTE 17.01.1893 по старому стилю.
 2 SOUR @S5392@
 1 SOUR @S5392@
+1 CHIL @I6739@
+2 SOUR @S6655@
+1 SOUR @S6655@
 0 @F5780@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6011@
@@ -28693,6 +28710,9 @@
 2 NOTE 18.04.1893 по старому стилю.
 2 SOUR @S5393@
 1 SOUR @S5393@
+1 CHIL @I6738@
+2 SOUR @S6654@
+1 SOUR @S6654@
 0 @F5782@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6014@
@@ -48798,4 +48818,1005 @@
 1 TITL ЦАМО, ф. 33, оп. 690155, д. 6416. Сергей Иванович Немыкин
 1 PUBL Наградной указатель «Поиск», № 35473008. Медаль «За боевые заслуги». Дата начала службы 7 сентября 1941 г.
 1 NOTE https://poisk.re/awards/35473008
+0 @I6737@ INDI
+1 NAME Ольга Александровна /Масленникова/
+2 GIVN Ольга Александровна
+2 SURN Масленникова
+2 ROMN Olga Aleksandrovna /Maslennikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Aleksandrovna
+3 SURN Maslennikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6653@
+1 BIRT
+2 DATE 16 JUN 1894
+2 NOTE 04.06.1894 по старому стилю.
+2 SOUR @S6653@
+1 CHR
+2 DATE 17 JUN 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 05.06.1894 по старому стилю.
+2 SOUR @S6653@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F61@
+0 @I6738@ INDI
+1 NAME Григорий Вуколович /Меринов/
+2 GIVN Григорий Вуколович
+2 SURN Меринов
+2 ROMN Grigoriy Vukolovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Vukolovich
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6654@
+1 BIRT
+2 DATE 03 FEB 1894
+2 NOTE 22.01.1894 по старому стилю.
+2 SOUR @S6654@
+1 CHR
+2 DATE 03 FEB 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 22.01.1894 по старому стилю.
+2 SOUR @S6654@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5781@
+0 @I6739@ INDI
+1 NAME Иоанн Матвеевич /Меринов/
+2 GIVN Иоанн Матвеевич
+2 SURN Меринов
+2 ROMN Ioann Matveevich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Matveevich
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6655@
+1 BIRT
+2 DATE 18 FEB 1894
+2 NOTE 06.02.1894 по старому стилю.
+2 SOUR @S6655@
+1 CHR
+2 DATE 19 FEB 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 07.02.1894 по старому стилю.
+2 SOUR @S6655@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5779@
+0 @I6740@ INDI
+1 NAME Петр Севастианович /Меринов/
+2 GIVN Петр Севастианович
+2 SURN Меринов
+2 ROMN Petr Sevastianovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Sevastianovich
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6656@
+1 BIRT
+2 DATE 20 DEC 1894
+2 NOTE 08.12.1894 по старому стилю.
+2 SOUR @S6656@
+1 CHR
+2 DATE 20 DEC 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 08.12.1894 по старому стилю.
+2 SOUR @S6656@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5771@
+0 @I6741@ INDI
+1 NAME Филипп Димитриев /Поляков/
+2 GIVN Филипп Димитриев
+2 SURN Поляков
+2 ROMN Filipp Dimitriev /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Dimitriev
+3 SURN Polyakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6657@
+1 ASSO @I112@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S53@
+2 SOUR @S6657@
+1 FAMS @F5916@
+0 @I6742@ INDI
+1 NAME Аполлинария Петрова
+2 GIVN Аполлинария Петрова
+2 ROMN Apollinariya Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Apollinariya Petrova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6657@
+1 FAMS @F5916@
+0 @I6743@ INDI
+1 NAME Ольга Филипповна /Полякова/
+2 GIVN Ольга Филипповна
+2 SURN Полякова
+2 ROMN Olga Filippovna /Polyakova/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Filippovna
+3 SURN Polyakova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6657@
+1 BIRT
+2 DATE 19 JUL 1894
+2 NOTE 07.07.1894 по старому стилю.
+2 SOUR @S6657@
+1 CHR
+2 DATE 19 JUL 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 07.07.1894 по старому стилю.
+2 SOUR @S6657@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5916@
+0 @I6744@ INDI
+1 NAME Алексий Димитриев /Поляков/
+2 GIVN Алексий Димитриев
+2 SURN Поляков
+2 ROMN Aleksiy Dimitriev /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy Dimitriev
+3 SURN Polyakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6658@
+1 FAMS @F5917@
+0 @I6745@ INDI
+1 NAME Павла
+2 GIVN Павла
+2 ROMN Pavla
+3 TYPE Cyrillic transliteration
+3 GIVN Pavla
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6658@
+1 FAMS @F5917@
+0 @I6746@ INDI
+1 NAME Мария Алексеевна /Полякова/
+2 GIVN Мария Алексеевна
+2 SURN Полякова
+2 ROMN Mariya Alekseevna /Polyakova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Alekseevna
+3 SURN Polyakova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6658@
+1 BIRT
+2 DATE 23 MAR 1894
+2 NOTE 11.03.1894 по старому стилю.
+2 SOUR @S6658@
+1 CHR
+2 DATE 23 MAR 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 11.03.1894 по старому стилю.
+2 SOUR @S6658@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5917@
+0 @I6747@ INDI
+1 NAME Петр Афанасиев /Меринов/
+2 GIVN Петр Афанасиев
+2 SURN Меринов
+2 ROMN Petr Afanasiev /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Afanasiev
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6659@
+1 FAMS @F5918@
+0 @I6748@ INDI
+1 NAME Наталия Прокопьева
+2 GIVN Наталия Прокопьева
+2 ROMN Nataliya Prokopeva
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Prokopeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6659@
+1 FAMS @F5918@
+0 @I6749@ INDI
+1 NAME Николай Петрович /Меринов/
+2 GIVN Николай Петрович
+2 SURN Меринов
+2 ROMN Nikolay Petrovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Petrovich
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6659@
+1 BIRT
+2 DATE 17 MAY 1894
+2 NOTE 05.05.1894 по старому стилю.
+2 SOUR @S6659@
+1 CHR
+2 DATE 18 MAY 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 06.05.1894 по старому стилю.
+2 SOUR @S6659@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5918@
+0 @I6750@ INDI
+1 NAME Феодор Ермолаев /Глинских/
+2 GIVN Феодор Ермолаев
+2 SURN Глинских
+2 ROMN Feodor Ermolaev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Ermolaev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6660@
+1 FAMS @F5919@
+0 @I6751@ INDI
+1 NAME Домника Иаковлева
+2 GIVN Домника Иаковлева
+2 ROMN Domnika Iakovleva
+3 TYPE Cyrillic transliteration
+3 GIVN Domnika Iakovleva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6660@
+1 FAMS @F5919@
+0 @I6752@ INDI
+1 NAME Александр Фёдорович /Глинских/
+2 GIVN Александр Фёдорович
+2 SURN Глинских
+2 ROMN Aleksandr Fyodorovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Fyodorovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6660@
+1 BIRT
+2 DATE 19 MAR 1894
+2 NOTE 07.03.1894 по старому стилю.
+2 SOUR @S6660@
+1 CHR
+2 DATE 19 MAR 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 07.03.1894 по старому стилю.
+2 SOUR @S6660@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5919@
+0 @I6753@ INDI
+1 NAME Александр /Глинских/
+2 GIVN Александр
+2 SURN Глинских
+2 ROMN Aleksandr /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6661@
+1 FAMS @F5920@
+0 @I6754@ INDI
+1 NAME Евдокия Антониева
+2 GIVN Евдокия Антониева
+2 ROMN Evdokiya Antonieva
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Antonieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6661@
+1 FAMS @F5920@
+0 @I6755@ INDI
+1 NAME Алексий Александрович /Глинских/
+2 GIVN Алексий Александрович
+2 SURN Глинских
+2 ROMN Aleksiy Aleksandrovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy Aleksandrovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6661@
+1 BIRT
+2 DATE 23 MAR 1894
+2 NOTE 11.03.1894 по старому стилю.
+2 SOUR @S6661@
+1 CHR
+2 DATE 24 MAR 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 12.03.1894 по старому стилю.
+2 SOUR @S6661@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5920@
+0 @I6756@ INDI
+1 NAME Петр Евсевиев /Глинских/
+2 GIVN Петр Евсевиев
+2 SURN Глинских
+2 ROMN Petr Evseviev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Evseviev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6662@
+1 FAMS @F5921@
+0 @I6757@ INDI
+1 NAME Мария Зотикова
+2 GIVN Мария Зотикова
+2 ROMN Mariya Zotikova
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Zotikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6662@
+1 FAMS @F5921@
+0 @I6758@ INDI
+1 NAME Иосип Петрович /Глинских/
+2 GIVN Иосип Петрович
+2 SURN Глинских
+2 ROMN Iosip Petrovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Iosip Petrovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6662@
+1 BIRT
+2 DATE 04 APR 1894
+2 NOTE 23.03.1894 по старому стилю.
+2 SOUR @S6662@
+1 CHR
+2 DATE 05 APR 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 24.03.1894 по старому стилю.
+2 SOUR @S6662@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5921@
+0 @I6759@ INDI
+1 NAME Петр Алексиев /Глинских/
+2 GIVN Петр Алексиев
+2 SURN Глинских
+2 ROMN Petr Aleksiev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Aleksiev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6663@
+1 FAMS @F5922@
+0 @I6760@ INDI
+1 NAME Ксения Григорьева
+2 GIVN Ксения Григорьева
+2 ROMN Kseniya Grigoreva
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Grigoreva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6663@
+1 FAMS @F5922@
+0 @I6761@ INDI
+1 NAME Еликонида Петровна /Глинских/
+2 GIVN Еликонида Петровна
+2 SURN Глинских
+2 ROMN Elikonida Petrovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Elikonida Petrovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6663@
+1 BIRT
+2 DATE 07 JUN 1894
+2 NOTE 26.05.1894 по старому стилю.
+2 SOUR @S6663@
+1 CHR
+2 DATE 07 JUN 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 26.05.1894 по старому стилю.
+2 SOUR @S6663@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5922@
+0 @I6762@ INDI
+1 NAME Димитрий /Глинских/
+2 GIVN Димитрий
+2 SURN Глинских
+2 ROMN Dimitriy /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6664@
+1 FAMS @F5923@
+0 @I6763@ INDI
+1 NAME Елисавета Спиридонова
+2 GIVN Елисавета Спиридонова
+2 ROMN Elisaveta Spiridonova
+3 TYPE Cyrillic transliteration
+3 GIVN Elisaveta Spiridonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6664@
+1 FAMS @F5923@
+0 @I6764@ INDI
+1 NAME Александр Дмитриевич /Глинских/
+2 GIVN Александр Дмитриевич
+2 SURN Глинских
+2 ROMN Aleksandr Dmitrievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Dmitrievich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6664@
+1 BIRT
+2 DATE 09 JUN 1894
+2 NOTE 28.05.1894 по старому стилю.
+2 SOUR @S6664@
+1 CHR
+2 DATE 10 JUN 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 29.05.1894 по старому стилю.
+2 SOUR @S6664@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5923@
+0 @I6765@ INDI
+1 NAME Николай Авдиев /Глинских/
+2 GIVN Николай Авдиев
+2 SURN Глинских
+2 ROMN Nikolay Avdiev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Avdiev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6665@
+1 FAMS @F5924@
+0 @I6766@ INDI
+1 NAME Феврония
+2 GIVN Феврония
+2 ROMN Fevroniya
+3 TYPE Cyrillic transliteration
+3 GIVN Fevroniya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6665@
+1 FAMS @F5924@
+0 @I6767@ INDI
+1 NAME Антонина Николаевна /Глинских/
+2 GIVN Антонина Николаевна
+2 SURN Глинских
+2 ROMN Antonina Nikolaevna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Antonina Nikolaevna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6665@
+1 BIRT
+2 DATE 22 JUN 1894
+2 NOTE 10.06.1894 по старому стилю.
+2 SOUR @S6665@
+1 CHR
+2 DATE 22 JUN 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 10.06.1894 по старому стилю.
+2 SOUR @S6665@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5924@
+0 @I6768@ INDI
+1 NAME Иоанн Алексиев /Глинских/
+2 GIVN Иоанн Алексиев
+2 SURN Глинских
+2 ROMN Ioann Aleksiev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Aleksiev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6666@
+1 FAMS @F5925@
+0 @I6769@ INDI
+1 NAME Пелагия Титова
+2 GIVN Пелагия Титова
+2 ROMN Pelagiya Titova
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Titova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6666@
+1 FAMS @F5925@
+0 @I6770@ INDI
+1 NAME Андрей Иванович /Глинских/
+2 GIVN Андрей Иванович
+2 SURN Глинских
+2 ROMN Andrey Ivanovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Ivanovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6666@
+1 BIRT
+2 DATE 16 JUL 1894
+2 NOTE 04.07.1894 по старому стилю.
+2 SOUR @S6666@
+1 CHR
+2 DATE 16 JUL 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 04.07.1894 по старому стилю.
+2 SOUR @S6666@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5925@
+0 @I6771@ INDI
+1 NAME Трофим Иоаннов /Глинских/
+2 GIVN Трофим Иоаннов
+2 SURN Глинских
+2 ROMN Trofim Ioannov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Trofim Ioannov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6667@
+1 FAMS @F5926@
+0 @I6772@ INDI
+1 NAME Васса Михаилова
+2 GIVN Васса Михаилова
+2 ROMN Vassa Mikhailova
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa Mikhailova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6667@
+1 FAMS @F5926@
+0 @I6773@ INDI
+1 NAME Иосип Трофимович /Глинских/
+2 GIVN Иосип Трофимович
+2 SURN Глинских
+2 ROMN Iosip Trofimovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Iosip Trofimovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6667@
+1 BIRT
+2 DATE 18 AUG 1894
+2 NOTE 06.08.1894 по старому стилю.
+2 SOUR @S6667@
+1 CHR
+2 DATE 18 AUG 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 06.08.1894 по старому стилю.
+2 SOUR @S6667@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5926@
+0 @I6774@ INDI
+1 NAME Александр Иоаннов /Глинских/
+2 GIVN Александр Иоаннов
+2 SURN Глинских
+2 ROMN Aleksandr Ioannov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ioannov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6668@
+1 FAMS @F5927@
+0 @I6775@ INDI
+1 NAME Параскева Михаилова
+2 GIVN Параскева Михаилова
+2 ROMN Paraskeva Mikhailova
+3 TYPE Cyrillic transliteration
+3 GIVN Paraskeva Mikhailova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6668@
+1 FAMS @F5927@
+0 @I6776@ INDI
+1 NAME Иоанн Александрович /Глинских/
+2 GIVN Иоанн Александрович
+2 SURN Глинских
+2 ROMN Ioann Aleksandrovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Aleksandrovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6668@
+1 BIRT
+2 DATE 22 OCT 1894
+2 NOTE 10.10.1894 по старому стилю.
+2 SOUR @S6668@
+1 CHR
+2 DATE 23 OCT 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 11.10.1894 по старому стилю.
+2 SOUR @S6668@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5927@
+0 @I6777@ INDI
+1 NAME Николай Иоаннов /Глинских/
+2 GIVN Николай Иоаннов
+2 SURN Глинских
+2 ROMN Nikolay Ioannov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ioannov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6669@
+1 FAMS @F5928@
+0 @I6778@ INDI
+1 NAME Анастасия Дионисиева
+2 GIVN Анастасия Дионисиева
+2 ROMN Anastasiya Dionisieva
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Dionisieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6669@
+1 FAMS @F5928@
+0 @I6779@ INDI
+1 NAME Александра Николаевна /Глинских/
+2 GIVN Александра Николаевна
+2 SURN Глинских
+2 ROMN Aleksandra Nikolaevna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Nikolaevna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6669@
+1 BIRT
+2 DATE 09 NOV 1894
+2 NOTE 28.10.1894 по старому стилю.
+2 SOUR @S6669@
+1 CHR
+2 DATE 11 NOV 1894
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 30.10.1894 по старому стилю.
+2 SOUR @S6669@
+1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
+1 FAMC @F5928@
+0 @I6780@ INDI
+1 NAME Димитрий /Глинских/
+2 GIVN Димитрий
+2 SURN Глинских
+2 ROMN Dimitriy /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6670@
+1 SOUR @S6671@
+1 FAMS @F5929@
+0 @I6781@ INDI
+1 NAME Василий Дмитриевич /Глинских/
+2 GIVN Василий Дмитриевич
+2 SURN Глинских
+2 ROMN Vasiliy Dmitrievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Dmitrievich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6670@
+1 FAMC @F5929@
+0 @I6782@ INDI
+1 NAME Феоктиста Дмитриевна /Глинских/
+2 GIVN Феоктиста Дмитриевна
+2 SURN Глинских
+2 ROMN Feoktista Dmitrievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Feoktista Dmitrievna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6671@
+1 FAMC @F5929@
+0 @F5916@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6741@
+1 WIFE @I6742@
+1 MARR Y
+2 SOUR @S6657@
+1 CHIL @I6743@
+2 SOUR @S6657@
+1 SOUR @S6657@
+0 @F5917@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6744@
+1 WIFE @I6745@
+1 MARR Y
+2 SOUR @S6658@
+1 CHIL @I6746@
+2 SOUR @S6658@
+1 SOUR @S6658@
+0 @F5918@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6747@
+1 WIFE @I6748@
+1 MARR Y
+2 SOUR @S6659@
+1 CHIL @I6749@
+2 SOUR @S6659@
+1 SOUR @S6659@
+0 @F5919@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6750@
+1 WIFE @I6751@
+1 MARR Y
+2 SOUR @S6660@
+1 CHIL @I6752@
+2 SOUR @S6660@
+1 SOUR @S6660@
+0 @F5920@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6753@
+1 WIFE @I6754@
+1 MARR Y
+2 SOUR @S6661@
+1 CHIL @I6755@
+2 SOUR @S6661@
+1 SOUR @S6661@
+0 @F5921@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6756@
+1 WIFE @I6757@
+1 MARR Y
+2 SOUR @S6662@
+1 CHIL @I6758@
+2 SOUR @S6662@
+1 SOUR @S6662@
+0 @F5922@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6759@
+1 WIFE @I6760@
+1 MARR Y
+2 SOUR @S6663@
+1 CHIL @I6761@
+2 SOUR @S6663@
+1 SOUR @S6663@
+0 @F5923@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6762@
+1 WIFE @I6763@
+1 MARR Y
+2 SOUR @S6664@
+1 CHIL @I6764@
+2 SOUR @S6664@
+1 SOUR @S6664@
+0 @F5924@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6765@
+1 WIFE @I6766@
+1 MARR Y
+2 SOUR @S6665@
+1 CHIL @I6767@
+2 SOUR @S6665@
+1 SOUR @S6665@
+0 @F5925@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6768@
+1 WIFE @I6769@
+1 MARR Y
+2 SOUR @S6666@
+1 CHIL @I6770@
+2 SOUR @S6666@
+1 SOUR @S6666@
+0 @F5926@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6771@
+1 WIFE @I6772@
+1 MARR Y
+2 SOUR @S6667@
+1 CHIL @I6773@
+2 SOUR @S6667@
+1 SOUR @S6667@
+0 @F5927@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6774@
+1 WIFE @I6775@
+1 MARR Y
+2 SOUR @S6668@
+1 CHIL @I6776@
+2 SOUR @S6668@
+1 SOUR @S6668@
+0 @F5928@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6777@
+1 WIFE @I6778@
+1 MARR Y
+2 SOUR @S6669@
+1 CHIL @I6779@
+2 SOUR @S6669@
+1 SOUR @S6669@
+0 @F5929@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6780@
+1 NOTE Василий и Феоктиста названы детьми Димитрия. Отчества и фамилии детей даны по отцу.
+1 CHIL @I6781@
+2 SOUR @S6670@
+1 CHIL @I6782@
+2 SOUR @S6671@
+1 SOUR @S6670@
+1 SOUR @S6671@
+0 @S6653@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Ольга Масленникова, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 640 об.–641, ж. № 52.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295869/
+1 NOTE Девичья фамилия матери известна из венчания № 41 за 1890 г.
+0 @S6654@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Григорий Меринов, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 617 об.–618, м. № 5.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295674/
+1 NOTE Родители венчались в 1893 г., № 16.
+0 @S6655@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Иоанн Меринов, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 622 об.–623, м. № 12.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1296030/
+1 NOTE Отец записан запасным рядовым. Отчество не разобрано. Венчание 1893 г., № 6.
+0 @S6656@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Петр Меринов, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 668 об.–669, м. № 95.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1296005/
+1 NOTE Венчание 1893 г., № 13. Восприемники читаются как Иоанн Адрианов Мыльников и Екатерина Феодорова Меринова.
+0 @S6657@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Ольга Полякова, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 646 об.–647, ж. № 61.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1296322/
+1 NOTE Совпадают ФИО и завод с отцом Евгении в венчании 1890 г. Для отождествления нужна запись о её рождении.
+0 @S6658@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Мария Полякова, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 627 об.–628, ж. № 22.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295719/
+1 NOTE Отец записан запасным рядовым. Чтение отчества матери требует сверки.
+0 @S6659@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Николай Меринов, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 634 об.–635, м. № 35.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1296237/
+0 @S6660@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Александр Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 626 об.–627, м. № 22.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295357/
+0 @S6661@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Алексий Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 627 об.–628, м. № 24.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295719/
+1 NOTE Отчество отца не разобрано уверенно. Другая супружеская пара в № 76.
+0 @S6662@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Иосип Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 629 об.–630, м. № 25.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295261/
+1 NOTE Имя ребёнка предварительно прочитано как Иосип.
+0 @S6663@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Еликонида Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 637 об.–638, ж. № 43.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295459/
+0 @S6664@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Александр Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 638 об.–639, м. № 42.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1296254/
+1 NOTE Отчество отца требует сверки. Восприемник Павел Димитриев Глинских.
+0 @S6665@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Антонина Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 641 об.–642, ж. № 54.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1296142/
+1 NOTE Чтение отчества отца предварительное, отчество матери требует сверки.
+0 @S6666@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Андрей Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 645 об.–646, м. № 54.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295366/
+1 NOTE Восприемник Петр Алексиев Глинских.
+0 @S6667@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Иосип Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 648 об.–649, м. № 62.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295883/
+1 NOTE Имя ребёнка предварительно прочитано как Иосип.
+0 @S6668@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Иоанн Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 657 об.–658, м. № 76.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295461/
+1 NOTE Восприемники Василий Александров и Елисавета Александрова Глинских.
+0 @S6669@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Рождение и крещение, Александра Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 662 об.–663, ж. № 92.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1295447/
+1 NOTE Восприемник Александр Николаев Глинских.
+0 @S6670@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Присоединение, Василий Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 672 об.–673, м. № 1.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1296018/
+1 NOTE Присоединение 14 апреля 1894 г. по старому стилю (26 апреля по новому). Возраст 6 лет.
+1 NOTE Чтение отчества отца требует сверки. Мать не указана.
+0 @S6671@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Присоединение, Феоктиста Глинских, 1894
+1 PUBL Цифровой образ метрической книги. Ф. 6, оп. 7, д. 222, ч. I, л. 672 об.–673, ж. № 2.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1296018/
+1 NOTE Присоединение 14 апреля 1894 г. по старому стилю (26 апреля по новому). Возраст 7 лет.
+1 NOTE Чтение отчества отца требует сверки. Мать не указана.
 0 TRLR
