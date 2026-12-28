@@ -25998,4 +25998,33 @@
 1 TITL Боровский уезд. Проверка возможного совпадения Анны Мац и Анны Елчаниновой
 1 NOTE https://github.com/PipeKnight/family-tree/blob/main/research/lukyanovo-anna-mats.ru.md
 1 NOTE Ф-437/1/177 и Ф-30/1/2175. Один топоним у двух семей в разные годы. Фамилии не соединены актом о браке или наследстве.
+0 @I5926@ INDI
+1 NAME Пётр Дмитриевич /Мац/
+2 GIVN Пётр Дмитриевич
+2 SURN Мац
+2 ROMN Petr Dmitrievich /Mats/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Dmitrievich
+3 SURN Mats
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S5921206@
+1 ASSO @I5919@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5921206@
+2 SOUR @S2049590087@
+2 SOUR @S5791@
+0 @S5921206@ SOUR
+1 TITL РГИА, ф. 592, оп. 12, д. 6. Доклад об имении Петра Дмитриевича Маца, октябрь 1912 г.
+1 NOTE https://f.velikie.org/rgia-592/rgia-592-12-kaluzhskaya--borovskij.zip
+1 NOTE IMG_8492, 8500–8501, 8504, 8512. Дело отделения № 5469. Константиновка, Ильинская волость Боровского уезда.
+1 NOTE С. 9, отдел III, п. 1. Единоличное владение по наследству. Прежний владелец не назван.
+0 @S5791@ SOUR
+1 TITL Мац в Боровском уезде. Проверка родства Петра Дмитриевича с капитаном Дмитрием Петровичем
+1 NOTE https://github.com/PipeKnight/family-tree/blob/main/research/lukyanovo-petr-mats.ru.md
+1 NOTE ГАКО, Ф-30/1/1427 и 2175. Фамилия, отчество Петра и владения Мац в том же уезде допускают родство.
+1 NOTE В докладе нет имён родителей. Проверить основание наследования и запись о рождении Петра.
 0 TRLR
