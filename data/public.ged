@@ -28691,4 +28691,87 @@
 1 _STATUS CONFIRMED
 1 SOUR @S57727397@
 2 PAGE № 57. Фамилия и отчество матери требуют сверки.
+0 @S880001@ SOUR
+1 TITL ГАСО. Раскулаченные, Свердловская область. Именной указатель, карточка № 58070
+1 PUBL Р-88, оп. 6, д. 1773, л. 1–30 по указателю. Брат назван в разделе «Состав семьи». Личные документы не просмотрены.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/58070/
+0 @S880002@ SOUR
+1 TITL ГАСО, Р-88, оп. 6, т. 1, скан описи, кадр 155
+1 PUBL Порядковый № 1773, делопроизводственный № 2062. Глинских Андрей Васильевич.
+1 NOTE https://opisi.gaso-ural.ru/upload/images/lists_auto/%D0%A0-88_6-1/155.jpg
+0 @S880003@ SOUR
+1 TITL ГАСО. Раскулаченные, Свердловская область. Именной указатель, карточка № 15134
+1 PUBL Р-88, оп. 6, д. 4967 и 4979, оп. 9, д. 267, оп. 21, д. 55 и 55а. В разделе «Состав семьи» вид родства не указан.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/15134/
+0 @S880004@ SOUR
+1 TITL ГАСО, Р-88, оп. 6, т. 1, скан описи, кадр 424
+1 PUBL № 4967, делопроизводственный № 7524, 26 л. Вариант записи в заголовке дела, указанного в карточке № 15134.
+1 NOTE https://opisi.gaso-ural.ru/upload/images/lists_auto/%D0%A0-88_6-1/424.jpg
+0 @S880005@ SOUR
+1 TITL ГАСО, Р-88, оп. 6, т. 1, скан описи, кадр 425
+1 PUBL № 4979, делопроизводственный № 6435, 5 л. Вариант записи в заголовке дела, указанного в карточке № 15134.
+1 NOTE https://opisi.gaso-ural.ru/upload/images/lists_auto/%D0%A0-88_6-1/425.jpg
+0 @I6241@ INDI
+1 NAME Андрей Васильевич /Глинских/
+2 GIVN Андрей Васильевич
+2 SURN Глинских
+2 ROMN Andrei Vasilevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrei Vasilevich
+3 SURN Glinskikh
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880001@
+1 FAMC @F5941@
+1 SOUR @S880002@
+0 @I6242@ INDI
+1 NAME Василий Васильевич /Глинских/
+2 GIVN Василий Васильевич
+2 SURN Глинских
+2 ROMN Vasilii Vasilevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasilii Vasilevich
+3 SURN Glinskikh
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880001@
+1 FAMC @F5941@
+0 @I6243@ INDI
+1 NAME Петр Харлампович /Меринов/
+2 GIVN Петр Харлампович
+2 SURN Меринов
+2 ROMN Petr Harlampovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Harlampovich
+3 SURN Merinov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880003@
+1 SOUR @S880004@
+1 SOUR @S880005@
+1 ASSO @I6244@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S880003@
+0 @I6244@ INDI
+1 NAME Харлампий Моисеевич /Меринов/
+2 GIVN Харлампий Моисеевич
+2 SURN Меринов
+2 ROMN Harlampii Moiseevich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Harlampii Moiseevich
+3 SURN Merinov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880003@
+0 @F5941@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6241@
+1 CHIL @I6242@
+1 SOUR @S880001@
+2 PAGE Раздел «Состав семьи», Василий назван братом Андрея. Родители не названы.
 0 TRLR

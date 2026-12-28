@@ -102,6 +102,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Андрей | Andrey |  |
 | Андрей Афанасьев Молчанов | Andrey Afanasyev Molchanov | Молчанов Андрей Афанасьев |
 | Андрей Афанасьевич Молчанов | Andrey Afanasyevich Molchanov | Молчанов Андрей Афанасьевич |
+| Андрей Васильевич Глинских | Andrei Vasilevich Glinskikh | Глинских Андрей Васильевич |
 | Андрей Евдокимов Волков | Andrey Evdokimov Volkov | Волков Андрей Евдокимов |
 | Андрей Иванов | Andrey Ivanov |  |
 | Андрей Иванович Болдырев | Andrej Ivanovich Boldarew | Болдырев Андрей Иванович |
@@ -208,6 +209,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Андреев | Vasiliy Andreev |  |
 | Василий Андреев Маркин | Vasiliy Andreyev Markin | Маркин Василий Андреев |
 | Василий Васильевич Барышников | Vasiliy Vasilyevich | Барышников Василий Васильевич |
+| Василий Васильевич Глинских | Vasilii Vasilevich Glinskikh | Глинских Василий Васильевич |
 | Василий Григорьев | Vasiliy Grigoryev |  |
 | Василий Григорьевич Грачев | Vasily Grigoryevich Grachev | Грачев Василий Григорьевич |
 | Василий Гриднев |  |  |
@@ -795,6 +797,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Петр Ефремович Сайданов | Petr Efremovich Saydanov | Сайданов Петр Ефремович |
 | Петр Ларионов | Petr Larionov |  |
 | Петр Михайлович Болдырев | Petr Mikhaylovich Boldyrev | Болдырев Петр Михайлович |
+| Петр Харлампович Меринов | Petr Harlampovich Merinov | Меринов Петр Харлампович |
 | Платон Ильин | Platon Ilyin |  |
 | Понкрат Спиридонов | Ponkrat Spiridonov |  |
 | Прасковья | Praskovya |  |
@@ -986,6 +989,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фёдор Степанович Барышников | Fyodor Stepanovich Baryshnikov | Барышников Фёдор Степанович |
 | Хавронья Данилова | Khavronya Danilova |  |
 | Харлампий Карнилов | Harlampiy Karnilov |  |
+| Харлампий Моисеевич Меринов | Harlampii Moiseevich Merinov | Меринов Харлампий Моисеевич |
 | Юрий Покровский |  |  |
 | Юрий Филиппович Отставнов | Yuri Filippovich Otstavnov | Отставнов Юрий Филиппович |
 | Яков | Yakov |  |
