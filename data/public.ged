@@ -53421,4 +53421,150 @@
 1 PUBL Сотрудница Сузунского краеведческого музея пересказывает семейную историю из Болтовской школы.
 2 CONT Серафим Гаврилович Мурунов привёз с фронта солдатский фотоальбом. В музее он хранился временно.
 1 NOTE https://suzungazeta.ru/semejnye-relikvii/
+0 @I6929@ INDI
+1 NAME Абакум Прокопьевич /Пирожков/
+2 GIVN Абакум Прокопьевич
+2 SURN Пирожков
+2 ROMN Abakum Prokopyevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Abakum Prokopyevich
+3 SURN Pirozhkov
+2 SOUR @S6770@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6770@
+1 BIRT
+2 DATE 1894
+2 SOUR @S6770@
+1 FAMS @F5989@
+0 @I6930@ INDI
+1 NAME Прасковья /Пирожкова/
+2 GIVN Прасковья
+2 SURN Пирожкова
+2 ROMN Praskovya /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya
+3 SURN Pirozhkova
+2 SOUR @S6771@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6771@
+1 BIRT
+2 DATE 1894
+2 SOUR @S6771@
+1 FAMS @F5989@
+0 @I6931@ INDI
+1 NAME Василий /Пирожков/
+2 GIVN Василий
+2 SURN Пирожков
+2 ROMN Vasiliy /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+3 SURN Pirozhkov
+2 SOUR @S6772@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6772@
+1 BIRT
+2 DATE 1887
+2 SOUR @S6772@
+1 FAMS @F5990@
+1 FAMS @F5991@
+0 @I6932@ INDI
+1 NAME Устинья /Пирожкова/
+2 GIVN Устинья
+2 SURN Пирожкова
+2 ROMN Ustinya /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ustinya
+3 SURN Pirozhkova
+2 SOUR @S6773@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6773@
+1 BIRT
+2 DATE 1889
+2 SOUR @S6773@
+1 FAMS @F5990@
+0 @I6933@ INDI
+1 NAME Капитолина Васильевна /Пирожкова/
+2 GIVN Капитолина Васильевна
+2 SURN Пирожкова
+2 ROMN Kapitolina Vasilyevna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Kapitolina Vasilyevna
+3 SURN Pirozhkova
+2 SOUR @S6774@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6774@
+1 BIRT
+2 DATE 1910
+2 SOUR @S6774@
+1 FAMC @F5991@
+0 @F5989@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6929@
+1 WIFE @I6930@
+1 MARR Y
+2 SOUR @S6770@
+2 SOUR @S6771@
+1 NOTE Кенгинский сельсовет. У обеих записей код г574. Прасковья названа женой главы семьи.
+1 SOUR @S6770@
+1 SOUR @S6771@
+0 @F5990@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6931@
+1 WIFE @I6932@
+1 MARR Y
+2 SOUR @S6772@
+2 SOUR @S6773@
+1 NOTE Пудинский сельсовет. У обеих записей код г575. Устинья названа женой главы семьи.
+1 SOUR @S6772@
+1 SOUR @S6773@
+0 @F5991@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6931@
+1 CHIL @I6933@
+2 SOUR @S6772@
+2 SOUR @S6774@
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Капитолина названа дочерью главы семьи г575. Мать в её записи не указана.
+1 SOUR @S6772@
+1 SOUR @S6774@
+0 @S6770@ SOUR
+1 TITL ГАТО. Пирожков Абакум Прокопьевич. БД «Репрессированные», № 925586
+1 PUBL Именной указатель к ф. Р-737, оп. 4, д. 1. Каргасокский район [1210]. Код семьи г574.
+1 NOTE Кенгинский сельсовет. Год рождения 1894. Глава семьи.
+2 CONT Указатель к списку за 1925–1932 гг. Номер листа не указан. Подлинник не просмотрен.
+1 NOTE https://archtomsk.tomica.ru/object/925586
+1 NOTE https://archtomsk.tomica.ru/object/1511090
+0 @S6771@ SOUR
+1 TITL ГАТО. Пирожкова Прасковья. БД «Репрессированные», № 925594
+1 PUBL Именной указатель к ф. Р-737, оп. 4, д. 1. Каргасокский район [1211]. Код семьи г574.
+1 NOTE Кенгинский сельсовет. Год рождения 1894. Отношение к главе семьи — жена.
+2 CONT Указатель к списку за 1925–1932 гг. Номер листа не указан. Подлинник не просмотрен.
+1 NOTE https://archtomsk.tomica.ru/object/925594
+1 NOTE https://archtomsk.tomica.ru/object/1511090
+0 @S6772@ SOUR
+1 TITL ГАТО. Пирожков Василий. БД «Репрессированные», № 925588
+1 PUBL Именной указатель к ф. Р-737, оп. 4, д. 1. Каргасокский район [1212]. Код семьи г575.
+1 NOTE Пудинский сельсовет. Год рождения 1887. Глава семьи.
+2 CONT Указатель к списку за 1925–1932 гг. Номер листа не указан. Подлинник не просмотрен.
+1 NOTE https://archtomsk.tomica.ru/object/925588
+1 NOTE https://archtomsk.tomica.ru/object/1511090
+0 @S6773@ SOUR
+1 TITL ГАТО. Пирожкова Устинья. БД «Репрессированные», № 925596
+1 PUBL Именной указатель к ф. Р-737, оп. 4, д. 1. Каргасокский район [1213]. Код семьи г575.
+1 NOTE Пудинский сельсовет. Год рождения 1889. Отношение к главе семьи — жена.
+2 CONT Указатель к списку за 1925–1932 гг. Номер листа не указан. Подлинник не просмотрен.
+1 NOTE https://archtomsk.tomica.ru/object/925596
+1 NOTE https://archtomsk.tomica.ru/object/1511090
+0 @S6774@ SOUR
+1 TITL ГАТО. Пирожкова Капитолина Васильевна. БД «Репрессированные», № 925592
+1 PUBL Именной указатель к ф. Р-737, оп. 4, д. 1. Каргасокский район [1214]. Код семьи г575.
+1 NOTE Пудинский сельсовет. Год рождения 1910. Отношение к главе семьи — дочь.
+2 CONT Указатель к списку за 1925–1932 гг. Номер листа не указан. Подлинник не просмотрен.
+1 NOTE https://archtomsk.tomica.ru/object/925592
+1 NOTE https://archtomsk.tomica.ru/object/1511090
 0 TRLR

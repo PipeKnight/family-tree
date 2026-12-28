@@ -16,6 +16,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | А Ф Немыкин | A F Nemykin | Немыкин А Ф |
 | А-др Васильевич Неустроев | A-dr Vasilyevich Neustroev | Неустроев А-др Васильевич |
 | А-др Никандрович Неустроев | A-dr Nikandrovich Neustroev | Неустроев А-др Никандрович |
+| Абакум Прокопьевич Пирожков | Abakum Prokopyevich Pirozhkov | Пирожков Абакум Прокопьевич |
 | Августа Дмитриевна Неустроева | Avgusta Dmitrievna Neustroeva | Неустроева Августа Дмитриевна |
 | Августа Ларионовна Пирожкова | Avgusta Larionovna Pirozhkova | Пирожкова Августа Ларионовна |
 | Авдеева | Avdeeva |  |
@@ -394,6 +395,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Никитович Немыкин | Vasiliy Nikitovich Nemykin | Немыкин Василий Никитович |
 | Василий Никифорович Литаврин | Vasiliy Nikiforovich Litavrin | Литаврин Василий Никифорович |
 | Василий Осипович Клюкин | Vasiliy Osipovich Klyukin | Клюкин Василий Осипович |
+| Василий Пирожков | Vasiliy Pirozhkov |  |
 | Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
 | Василий Сергеев | Vasiliy Sergeev |  |
 | Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
@@ -885,6 +887,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ирина Степановна Неустроева | Irina Stepanovna Neustroeva | Неустроева Ирина Степановна |
 | Исидор Андреев Губанов | Isidor Andreev Gubanov | Губанов Исидор Андреев |
 | Казимир Иванович Немыкин | Kazimir Ivanovich Nemykin | Немыкин Казимир Иванович |
+| Капитолина Васильевна Пирожкова | Kapitolina Vasilyevna Pirozhkova | Пирожкова Капитолина Васильевна |
 | Карнила Васильев | Karnila Vasilev |  |
 | Карп Иванович Неустроев | Karp Ivanovich Neustroev | Неустроев Карп Иванович |
 | Карп Семёнов | Karp Semyonov |  |
@@ -1397,6 +1400,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Прасковья Михайловна Арсенова | Praskovya Mikhaylovna Arsenova | Арсенова Прасковья Михайловна |
 | Прасковья Михайловна Пирожкова | Praskovya Mikhailovna Pirozhkova | Пирожкова Прасковья Михайловна |
 | Прасковья Михайловна Пирошкова | Praskovya Mikhailovna Piroshkova | Пирошкова Прасковья Михайловна |
+| Прасковья Пирожкова | Praskovya Pirozhkova |  |
 | Прасковья Семёнова | Praskovya Semyonova |  |
 | Просковья Борисовна | Proskovya Borisovna |  |
 | Просковья Фёдоровна Неустроева | Proskovya Fyodorovna Neustroeva | Неустроева Просковья Фёдоровна |
@@ -1607,6 +1611,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ульяна Константиновна Бессонова | Ulyana Konstantinovna Bessonova | Бессонова Ульяна Константиновна |
 | Устина Карповна | Ustina Karpovna |  |
 | Устинья Егорова | Ustinya Egorova |  |
+| Устинья Пирожкова | Ustinya Pirozhkova |  |
 | Ф Пирожников | F Pirozhnikov |  |
 | Фаиза Никит. Неустроева | Faiza Nikit. Neustroeva | Неустроева Фаиза Никит. |
 | Феврония | Fevroniya |  |
