@@ -53567,4 +53567,59 @@
 2 CONT Указатель к списку за 1925–1932 гг. Номер листа не указан. Подлинник не просмотрен.
 1 NOTE https://archtomsk.tomica.ru/object/925592
 1 NOTE https://archtomsk.tomica.ru/object/1511090
+0 @I6934@ INDI
+1 NAME Абакум Трифонович /Пирожков/
+2 GIVN Абакум Трифонович
+2 SURN Пирожков
+2 ROMN Abakum Trifonovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Abakum Trifonovich
+3 SURN Pirozhkov
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6775@
+1 ASSO @I6929@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6775@
+2 SOUR @S6770@
+1 ASSO @I6935@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6775@
+2 SOUR @S6776@
+0 @I6935@ INDI
+1 NAME Прокопий Трифонович /Пирожков/
+2 GIVN Прокопий Трифонович
+2 SURN Пирожков
+2 ROMN Prokopiy Trifonovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Prokopiy Trifonovich
+3 SURN Pirozhkov
+2 SOUR @S6776@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6776@
+1 BIRT
+2 DATE 1905
+2 PLAC д. Ключи
+2 SOUR @S6776@
+2 NOTE В мартирологе указано «Барнаульского окр». Волость на 1905 год не установлена.
+1 NOTE В мартирологе место жительства — пос. Кудрявчик Кенгинского сельсовета Парабельского района Нарымского округа.
+1 NOTE По той же записи арестован в 1937 году.
+0 @S6775@ SOUR
+1 TITL ГАТО. Пирожков Абакум Трифонович. БД «Репрессированные», № 299130
+1 PUBL Ф. Р-1023, оп. 3, д. 85. Парабельский район [466], б220. Именной указатель, лист не указан.
+1 NOTE Глава семьи. В графе «Откуда выслан» указана д. Кудрявчик Кенгинского сельсовета Парабельского района.
+1 NOTE У Абакума Прокопьевича совпадают имя, фамилия и сельсовет. Проверить год рождения и имя жены.
+1 NOTE У Прокопия совпадают отчество и фамилия, Кудрявчик и сельсовет. Нужны имена родителей обоих мужчин.
+1 NOTE Дата начала дела 31.10.1935. В графе о восстановлении или отказе 01.02.1932. Листы дела не просмотрены.
+1 NOTE https://archtomsk.tomica.ru/object/299130
+1 NOTE https://archtomsk.tomica.ru/object/1674136
+0 @S6776@ SOUR
+1 TITL Пирожков Прокопий Трифонович. «Боль людская», том 2, мартиролог К–П
+1 PUBL «Бессмертный барак», запись 704481. Электронная публикация по книге памяти. Следственное дело не просмотрено.
+1 NOTE https://bessmertnybarak.com/books/person/704481/
+1 NOTE https://bessmertnybarak.com/books/tomsk_2/
 0 TRLR

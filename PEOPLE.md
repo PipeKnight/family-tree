@@ -17,6 +17,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | А-др Васильевич Неустроев | A-dr Vasilyevich Neustroev | Неустроев А-др Васильевич |
 | А-др Никандрович Неустроев | A-dr Nikandrovich Neustroev | Неустроев А-др Никандрович |
 | Абакум Прокопьевич Пирожков | Abakum Prokopyevich Pirozhkov | Пирожков Абакум Прокопьевич |
+| Абакум Трифонович Пирожков | Abakum Trifonovich Pirozhkov | Пирожков Абакум Трифонович |
 | Августа Дмитриевна Неустроева | Avgusta Dmitrievna Neustroeva | Неустроева Августа Дмитриевна |
 | Августа Ларионовна Пирожкова | Avgusta Larionovna Pirozhkova | Пирожкова Августа Ларионовна |
 | Авдеева | Avdeeva |  |
@@ -1402,6 +1403,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Прасковья Михайловна Пирошкова | Praskovya Mikhailovna Piroshkova | Пирошкова Прасковья Михайловна |
 | Прасковья Пирожкова | Praskovya Pirozhkova |  |
 | Прасковья Семёнова | Praskovya Semyonova |  |
+| Прокопий Трифонович Пирожков | Prokopiy Trifonovich Pirozhkov | Пирожков Прокопий Трифонович |
 | Просковья Борисовна | Proskovya Borisovna |  |
 | Просковья Фёдоровна Неустроева | Proskovya Fyodorovna Neustroeva | Неустроева Просковья Фёдоровна |
 | Пётр | Pyotr |  |
