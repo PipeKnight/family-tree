@@ -28842,6 +28842,7 @@
 1 SOUR @S5606@
 1 SOUR @S6496@
 1 SOUR @S6498@
+1 SOUR @S6705@
 0 @I6027@ INDI
 1 NAME Марфа Фоминична /Ипокова/
 2 GIVN Марфа Фоминична
@@ -28865,6 +28866,7 @@
 2 TYPE Снятие с учёта спецпереселенцев
 2 DATE 1939
 2 SOUR @S6496@
+1 SOUR @S6706@
 0 @I6028@ INDI
 1 NAME Евдокия Фоминична /Арсенова/
 2 GIVN Евдокия Фоминична
@@ -28888,6 +28890,7 @@
 2 TYPE Снятие с учёта спецпереселенцев
 2 DATE 1939
 2 SOUR @S6496@
+1 SOUR @S6707@
 0 @I6029@ INDI
 1 NAME Александра Фоминична /Арсенова/
 2 GIVN Александра Фоминична
@@ -28907,6 +28910,7 @@
 1 FAMC @F5790@
 1 SOUR @S6496@
 1 SOUR @S6501@
+1 SOUR @S6708@
 0 @I6030@ INDI
 1 NAME Прасковья Михайловна /Арсенова/
 2 GIVN Прасковья Михайловна
@@ -28931,6 +28935,7 @@
 1 SOUR @S5607@
 1 SOUR @S6481@
 1 SOUR @S6497@
+1 SOUR @S6709@
 0 @I6031@ INDI
 1 NAME Анна Фёдоровна /Арсенова/
 2 GIVN Анна Фёдоровна
@@ -28954,6 +28959,7 @@
 2 TYPE Снятие с учёта спецпереселенцев
 2 DATE 1940
 2 SOUR @S6497@
+1 SOUR @S6710@
 0 @I6032@ INDI
 1 NAME Степан Фёдорович /Арсенов/
 2 GIVN Степан Фёдорович
@@ -28972,6 +28978,7 @@
 1 FAMC @F5791@
 1 SOUR @S6484@
 1 SOUR @S6497@
+1 SOUR @S6711@
 0 @I6033@ INDI
 1 NAME Анастасия Фёдоровна /Арсенова/
 2 GIVN Анастасия Фёдоровна
@@ -28990,6 +28997,7 @@
 1 FAMC @F5791@
 1 SOUR @S6483@
 1 SOUR @S6497@
+1 SOUR @S6712@
 0 @I6034@ INDI
 1 NAME Аркадий Фёдорович /Арсенов/
 2 GIVN Аркадий Фёдорович
@@ -29008,6 +29016,7 @@
 1 FAMC @F5791@
 1 SOUR @S6485@
 1 SOUR @S6497@
+1 SOUR @S6713@
 0 @I6035@ INDI
 1 NAME Павел Алексеевич /Арсенов/
 2 GIVN Павел Алексеевич
@@ -29027,6 +29036,11 @@
 1 FAMS @F5792@
 1 FAMS @F5793@
 1 SOUR @S5608@
+1 SOUR @S6714@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1950
+2 SOUR @S5412@
 0 @I6036@ INDI
 1 NAME Наталья Егоровна
 2 GIVN Наталья Егоровна
@@ -29041,6 +29055,10 @@
 2 DATE 1891
 2 SOUR @S5412@
 1 FAMS @F5792@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1950
+2 SOUR @S5412@
 0 @I6037@ INDI
 1 NAME Алексей Павлович /Арсенов/
 2 GIVN Алексей Павлович
@@ -29073,6 +29091,7 @@
 1 BIRT
 2 DATE 1929
 1 FAMC @F5793@
+1 SOUR @S6717@
 0 @I6039@ INDI
 1 NAME Нина Павловна /Арсенова/
 2 GIVN Нина Павловна
@@ -29092,6 +29111,7 @@
 2 DATE 1938
 2 SOUR @S5412@
 1 FAMC @F5793@
+1 SOUR @S6718@
 0 @I6040@ INDI
 1 NAME Тамара Петровна /Костенко/
 2 GIVN Тамара Петровна
@@ -29106,6 +29126,7 @@
 1 SOUR @S5412@
 1 BIRT
 2 DATE 1933
+1 SOUR @S6719@
 0 @I6041@ INDI
 1 NAME Михаил Егорович /Арапов/
 2 GIVN Михаил Егорович
@@ -29122,6 +29143,11 @@
 2 DATE 1918
 2 SOUR @S5412@
 1 NOTE Указан состав семьи Павла Арсенова. Точная степень родства не установлена.
+1 SOUR @S6720@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1942
+2 SOUR @S5412@
 0 @I6042@ INDI
 1 NAME Павел Алексеевич /Арсенов/
 2 GIVN Павел Алексеевич
@@ -51952,4 +51978,308 @@
 1 NOTE https://www.poslednyadres.ru/order_sign/7896/?params%5Bdir%5D=d&params%5Blst%5D=products&params%5Bsort%5D=LOCATION
 1 NOTE https://svyatoslavka.ru/index/istorija_sela_1926_1945_g_g/0-30
 1 NOTE На сайте села сведения о деле даны в подсказке при фамилии. Область проживания в указателе обозначена ретроспективно.
+0 @I6875@ INDI
+1 NAME Степан Федорович /Арсенов/
+2 GIVN Степан Федорович
+2 SURN Арсенов
+2 ROMN Stepan Fedorovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Fedorovich
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6727@
+1 SOUR @S6728@
+1 SOUR @S6729@
+0 @I6876@ INDI
+1 NAME Алексей Петрович /Арсенов/
+2 GIVN Алексей Петрович
+2 SURN Арсенов
+2 ROMN Aleksey Petrovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Petrovich
+3 SURN Arsenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6716@
+0 @I6877@ INDI
+1 NAME Наталья Егоровна /Арсенова/
+2 GIVN Наталья Егоровна
+2 SURN Арсенова
+2 ROMN Natalya Egorovna /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Egorovna
+3 SURN Arsenova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6715@
+1 BIRT
+2 DATE 1891
+2 SOUR @S6715@
+1 ASSO @I6036@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5412@
+2 SOUR @S6715@
+0 @I6878@ INDI
+1 NAME Пелагея Михайловна /Арапова/
+2 GIVN Пелагея Михайловна
+2 SURN Арапова
+2 ROMN Pelageya Mikhaylovna /Arapova/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Mikhaylovna
+3 SURN Arapova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6722@
+1 SOUR @S6726@
+1 BIRT
+2 DATE 1882
+2 SOUR @S6722@
+1 RESI
+2 PLAC деревня Милованово, Ордынский район
+2 SOUR @S6722@
+1 EVEN
+2 TYPE Высылка на спецпоселение
+2 DATE 1931
+2 SOUR @S6726@
+1 EVEN
+2 TYPE Передача на иждивение
+2 DATE 1937
+2 SOUR @S6726@
+0 @I6879@ INDI
+1 NAME Нина Егоровна /Арапова/
+2 GIVN Нина Егоровна
+2 SURN Арапова
+2 ROMN Nina Egorovna /Arapova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Egorovna
+3 SURN Arapova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6723@
+1 SOUR @S6726@
+0 @I6880@ INDI
+1 NAME Ефимия Евсеевна /Арапова/
+2 GIVN Ефимия Евсеевна
+2 SURN Арапова
+2 ROMN Efimiya Evseevna /Arapova/
+3 TYPE Cyrillic transliteration
+3 GIVN Efimiya Evseevna
+3 SURN Arapova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6724@
+1 SOUR @S6726@
+1 BIRT
+2 DATE 1914
+2 SOUR @S6724@
+1 NOTE УВД даёт Евсеевна. В перепечатке семейного списка стоит «Евсесвна». Проверить по книге.
+1 RESI
+2 PLAC деревня Милованово, Ордынский район
+2 SOUR @S6724@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1943
+2 SOUR @S6726@
+1 ASSO @I6878@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6726@
+0 @I6881@ INDI
+1 NAME Сергей Михайлович /Арапов/
+2 GIVN Сергей Михайлович
+2 SURN Арапов
+2 ROMN Sergey Mikhaylovich /Arapov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Mikhaylovich
+3 SURN Arapov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6725@
+1 SOUR @S6726@
+0 @I6882@ INDI
+1 NAME Михаил Егорович /Арапов/
+2 GIVN Михаил Егорович
+2 SURN Арапов
+2 ROMN Mikhail Egorovich /Arapov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Egorovich
+3 SURN Arapov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6721@
+1 SOUR @S6726@
+1 BIRT
+2 DATE 1918
+2 SOUR @S6721@
+1 RESI
+2 PLAC деревня Милованово, Ордынский район
+2 SOUR @S6721@
+1 EVEN
+2 TYPE Снятие с учёта спецпереселенцев
+2 DATE 1942
+2 SOUR @S6726@
+1 ASSO @I6878@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6726@
+1 ASSO @I6041@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5412@
+2 SOUR @S6720@
+2 SOUR @S6721@
+2 SOUR @S6726@
+0 @S6705@ SOUR
+1 TITL Арсенова Мария Климентьевна, 1882. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n67
+0 @S6706@ SOUR
+1 TITL Ипокова Марфа Фоминична, 1914. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250216211541id_/https://lists.memo.ru/d14/f343.htm#n129
+1 NOTE https://bessmertnybarak.com/books/person/1325698/
+1 NOTE https://ru.openlist.wiki/Ипокова_Марфа_Фоминична_%281914%29
+0 @S6707@ SOUR
+1 TITL Арсенова Евдокия Фоминична, 1917. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n63
+1 NOTE https://bessmertnybarak.com/books/person/1265115/
+0 @S6708@ SOUR
+1 TITL Арсенова Александра Фоминична, 1924. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n58
+1 NOTE https://bessmertnybarak.com/books/person/1265112/
+0 @S6709@ SOUR
+1 TITL Арсенова Прасковья Михайловна, 1897. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n70
+1 NOTE https://bessmertnybarak.com/books/person/1265119/
+0 @S6710@ SOUR
+1 TITL Арсенова Анна Федоровна, 1919. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n60
+1 NOTE https://bessmertnybarak.com/books/person/1265114/
+0 @S6711@ SOUR
+1 TITL Арсенов Степан Федорович, 1922. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n52
+1 NOTE https://bessmertnybarak.com/books/person/1265111/
+1 NOTE https://ru.openlist.wiki/Арсенов_Степан_Федорович_%281922%29
+0 @S6712@ SOUR
+1 TITL Арсенова Анастасия Федоровна, 1923. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n59
+1 NOTE https://bessmertnybarak.com/books/person/1265113/
+0 @S6713@ SOUR
+1 TITL Арсенов Аркадий Федорович, 1927. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n30
+1 NOTE https://bessmertnybarak.com/books/person/1265108/
+0 @S6714@ SOUR
+1 TITL Арсенов Павел Алексеевич, 1890. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1930 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n50
+1 NOTE https://bessmertnybarak.com/books/person/1265110/
+1 NOTE https://ru.openlist.wiki/Арсенов_Павел_Алексеевич_%281890%29
+0 @S6715@ SOUR
+1 TITL Арсенова Наталья Егоровна, 1891. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1930 г. Дата отправки по этой графе не установлена.
+1 NOTE В списке Павла у жены фамилии нет. Совпадение имени, отчества и года рождения требует проверки.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n68
+1 NOTE https://bessmertnybarak.com/books/person/1265117/
+1 NOTE https://ru.openlist.wiki/Арсенова_Наталья_Егоровна_%281891%29
+0 @S6716@ SOUR
+1 TITL Арсенов Алексей Петрович, 1925. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1930 г. Дата отправки по этой графе не установлена.
+1 NOTE В записи Павла у Алексея нет отчества. Связь с Алексеем Петровичем из алфавита не доказана.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n27
+1 NOTE https://bessmertnybarak.com/books/person/1265107/
+1 NOTE https://ru.openlist.wiki/Арсенов_Алексей_Петрович_%281925%29
+0 @S6717@ SOUR
+1 TITL Арсенов Евгений Павлович, 1929. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1930 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n37
+1 NOTE https://bessmertnybarak.com/books/person/1265109/
+1 NOTE https://ru.openlist.wiki/Арсенов_Евгений_Павлович_%281929%29
+0 @S6718@ SOUR
+1 TITL Арсенова Нина Павловна, 1930. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1930 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250421174202id_/https://lists.memo.ru/d2/f228.htm#n69
+1 NOTE https://bessmertnybarak.com/books/person/1265118/
+1 NOTE https://ru.openlist.wiki/Арсенова_Нина_Павловна_%281930%29
+0 @S6719@ SOUR
+1 TITL Костенко Тамара Петровна, 1933. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1930 г. Дата отправки по этой графе не установлена.
+1 NOTE Дата в графе решения раньше рождения. В записи говорится о рождении на спецпоселении.
+1 NOTE https://web.archive.org/web/20250316214008id_/https://lists.memo.ru/d17/f468.htm#n155
+1 NOTE https://bessmertnybarak.com/books/person/1343096/
+1 NOTE https://ru.openlist.wiki/Костенко_Тамара_Петровна_%281933%29
+0 @S6720@ SOUR
+1 TITL Арапов Михаил Егорович, 1918. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 12 декабря 1930 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250216212455id_/https://lists.memo.ru/d2/f184.htm#n72
+1 NOTE https://bessmertnybarak.com/books/person/1264769/
+1 NOTE https://ru.openlist.wiki/Арапов_Михаил_Егорович_%281918%29
+0 @S6721@ SOUR
+1 TITL Арапов Михаил Егорович, 1918. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 5 мая 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250216212455id_/https://lists.memo.ru/d2/f184.htm#n73
+1 NOTE https://bessmertnybarak.com/books/person/1264769/
+1 NOTE https://ru.openlist.wiki/Арапов_Михаил_Егорович_%281918%29
+0 @S6722@ SOUR
+1 TITL Арапова Пелагея Михайловна, 1882. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 5 мая 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250326142751id_/https://lists.memo.ru/d2/f185.htm#n35
+1 NOTE https://bessmertnybarak.com/books/person/1264780/
+1 NOTE https://ru.openlist.wiki/Арапова_Пелагея_Михайловна_%281882%29
+0 @S6723@ SOUR
+1 TITL Арапова Нина Егоровна, 1927. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 5 мая 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250326142751id_/https://lists.memo.ru/d2/f185.htm#n31
+1 NOTE https://bessmertnybarak.com/books/person/1264779/
+1 NOTE https://ru.openlist.wiki/Арапова_Нина_Егоровна_%281927%29
+0 @S6724@ SOUR
+1 TITL Арапова Ефимия Евсеевна, 1914. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 5 мая 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE https://web.archive.org/web/20250326142751id_/https://lists.memo.ru/d2/f185.htm#n20
+1 NOTE https://bessmertnybarak.com/books/person/1264776/
+1 NOTE https://ru.openlist.wiki/Арапова_Ефимия_Евсеевна_%281914%29
+0 @S6725@ SOUR
+1 TITL Арапов Сергей Михайлович, 1940. Алфавит «Жертвы политического террора в СССР», сведения УВД Томской области
+1 PUBL Копия указателя. В графе решения стоит 5 мая 1931 г. Дата отправки по этой графе не установлена.
+1 NOTE Дата в графе решения раньше рождения. В записи говорится о рождении на спецпоселении.
+1 NOTE https://web.archive.org/web/20250216212455id_/https://lists.memo.ru/d2/f184.htm#n113
+1 NOTE https://ru.openlist.wiki/Арапов_Сергей_Михайлович_%281940%29
+0 @S6726@ SOUR
+1 TITL Арапова Пелагея Михайловна. Книга памяти жертв политических репрессий в Новосибирской области, вып. 3
+1 PUBL «Бессмертный барак», перепечатка № 1875087. Милованово, 1931 г. В составе семьи ещё четыре человека. Родство не уточнено.
+1 NOTE https://bessmertnybarak.com/books/person/1875087/
+1 NOTE При Михаиле Егоровиче в обеих семьях стоит знак 1. Текст примечания не проверен.
+0 @S6727@ SOUR
+1 TITL Степан Федорович Арсенов. ЦАМО, учётно-послужная картотека, шкаф 9, ящик 12
+1 PUBL Поиск.Ре, № 2712542. Указатель, не снимок. 96 зсп СибВО, 190 гв. сп 63 гв. сд ЛенФ. Мать не названа.
+1 NOTE https://poisk.re/person/officers/2712542
+1 NOTE 29.09.1957 указано как окончание службы. В разделе потерь та же картотека передана с пометой «Погиб». Требуется оригинал.
+1 NOTE https://poisk.re/loss/cards/38429516
+0 @S6728@ SOUR
+1 TITL Степан Федорович Арсенов. ЦАМО, картотека награждений, шкаф 5, ящик 3
+1 PUBL Поиск.Ре, № 1421971702. ФИО, Артамоново, 1922 г., начало службы в 1941 г. Район и область названы ретроспективно.
+1 NOTE https://poisk.re/awards/cards/1421971702
+0 @S6729@ SOUR
+1 TITL Степан Федорович Арсенов. ЦАМО 33/686196/4970. Медаль «За отвагу»
+1 PUBL Указатель Поиск.Ре, № 26871534. Дзержинский РВК, 190 гв. сп, 63 гв. сд. Февраль и март 1945 г. относятся к подвигу.
+1 NOTE https://poisk.re/awards/26871534
 0 TRLR
