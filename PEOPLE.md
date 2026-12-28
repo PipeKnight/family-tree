@@ -294,6 +294,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Матвеев Маслеников | Grigory Matveev Maslenikov | Маслеников Григорий Матвеев |
 | Григорий Петрович Лупашин | Grigory Petrovich Lupashin | Лупашин Григорий Петрович |
 | Григорий Семенов | Grigoriy Semenov |  |
+| Григорий Семенович Тащаев | Grigoriy Semenovich Tashchaev | Тащаев Григорий Семенович |
 | Григорий Степанов | Grigoriy Stepanov |  |
 | Григорий Степанов | Grigory Stepanov |  |
 | Григорий Степанов Горшков | Grigoriy Stepanov Gorshkov | Горшков Григорий Степанов |
@@ -646,6 +647,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Никитична | Mariya Nikitichna |  |
 | Мария Николаевна | Mariya Nikolaevna |  |
 | Мария Павловна Масленникова | Mariya Pavlovna Maslennikova | Масленникова Мария Павловна |
+| Мария Семеновна Тащаева | Mariya Semenovna Tashchaeva | Тащаева Мария Семеновна |
 | Мария Степанова Барышникова | Maria Stepanova Baryshnikova | Барышникова Мария Степанова |
 | Мария Степановна Иванова |  | Иванова Мария Степановна |
 | Мария Фёдоровна Меринова | Mariya Fyodorovna Merinova | Меринова Мария Фёдоровна |

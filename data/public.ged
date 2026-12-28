@@ -29232,4 +29232,42 @@
 2 SOUR @S75@
 2 SOUR @S53@
 2 NOTE Совпадают ФИО, год и место рождения. Проверить в деле № 36823 дату 19 августа ст. ст. и сведения о жене Евгении Филипповне.
+0 @S880018@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 686196, д. 4777, л. 230. Наградной лист Григория Семеновича Тащаева от 31 мая 1945 г.
+1 PUBL «Подвиг народа», приказ № 165/н, кадр 115 из 140, п. 9. Скан. Мать указана прямо.
+1 NOTE https://podvignaroda.ru/?#id=26323325&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=26323266&tab=navDetailDocument
+0 @I6275@ INDI
+1 NAME Григорий Семенович /Тащаев/
+2 GIVN Григорий Семенович
+2 SURN Тащаев
+2 ROMN Grigoriy Semenovich /Tashchaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Semenovich
+3 SURN Tashchaev
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880018@
+1 FAMC @F5962@
+0 @I6276@ INDI
+1 NAME Мария Семеновна /Тащаева/
+2 GIVN Мария Семеновна
+2 SURN Тащаева
+2 ROMN Mariya Semenovna /Tashchaeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Semenovna
+3 SURN Tashchaeva
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880018@
+1 FAMS @F5962@
+0 @F5962@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6276@
+1 CHIL @I6275@
+2 SOUR @S880018@
+3 PAGE Л. 230, п. 9. У Григория Семеновича названа мать Мария Семеновна Тащаева.
+1 SOUR @S880018@
 0 TRLR
