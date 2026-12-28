@@ -49281,6 +49281,7 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6664@
 2 SOUR @S6676@
+2 SOUR @S6681@
 0 @I6763@ INDI
 1 NAME Фелицата Спиридонова
 2 GIVN Фелицата Спиридонова
@@ -49299,6 +49300,7 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6664@
 2 SOUR @S6676@
+2 SOUR @S6681@
 0 @I6764@ INDI
 1 NAME Александр Дмитриевич /Глинских/
 2 GIVN Александр Дмитриевич
@@ -50109,19 +50111,20 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6676@
+1 SOUR @S6681@
 1 FAMS @F5934@
 0 @I6796@ INDI
-1 NAME Филицата Спиридонова
-2 GIVN Филицата Спиридонова
-2 ROMN Filitsata Spiridonova
+1 NAME Фелицата Спиридонова
+2 GIVN Фелицата Спиридонова
+2 ROMN Felitsata Spiridonova
 3 TYPE Cyrillic transliteration
-3 GIVN Filitsata Spiridonova
+3 GIVN Felitsata Spiridonova
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
-1 _NAME_EVIDENCE HYPOTHESIS
 1 SOUR @S6676@
+1 SOUR @S6681@
 1 FAMS @F5934@
 0 @I6797@ INDI
 1 NAME Владимир Дмитриевич /Глинских/
@@ -50145,7 +50148,8 @@
 2 NOTE 14.07.1881 по старому стилю.
 2 SOUR @S6676@
 1 NOTE Отчество и фамилия ребёнка приведены по отцу.
-1 NOTE Имя матери читается предварительно. Для сверки нужно венчание родителей.
+1 NOTE Чтение имени матери уточнено по записи сестры Клавдии, 1883 г.
+1 SOUR @S6681@
 1 ASSO @I6798@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
@@ -50244,10 +50248,14 @@
 1 HUSB @I6795@
 1 WIFE @I6796@
 1 MARR Y
+2 SOUR @S6681@
 2 SOUR @S6676@
 1 CHIL @I6797@
 2 SOUR @S6676@
+1 CHIL @I6806@
+2 SOUR @S6681@
 1 SOUR @S6676@
+1 SOUR @S6681@
 0 @F5935@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6799@
@@ -50370,4 +50378,612 @@
 1 NOTE https://vivaldi.nlr.ru/ap000000472/page/24/image/206
 1 NOTE 20 декабря в Знаменском храме кресты получили отцы погибших. Даты гибели в заметке нет.
 1 NOTE Отчества сыновей даны по названным отцам. Номера крестов, степени и полки в тексте не указаны.
+0 @I6806@ INDI
+1 NAME Клавдия Дмитриевна /Глинских/
+2 GIVN Клавдия Дмитриевна
+2 SURN Глинских
+2 ROMN Klavdiya Dmitrievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Dmitrievna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6681@
+1 BIRT
+2 DATE 16 MAR 1883
+2 NOTE 04.03.1883 по старому стилю.
+2 SOUR @S6681@
+1 CHR
+2 DATE 16 MAR 1883
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 04.03.1883 по старому стилю.
+2 SOUR @S6681@
+1 NOTE Отчество и фамилия приведены по отцу.
+1 FAMC @F5934@
+0 @I6807@ INDI
+1 NAME Потап /Глинских/
+2 GIVN Потап
+2 SURN Глинских
+2 ROMN Potap /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Potap
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6682@
+1 FAMS @F5940@
+1 ASSO @I6824@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6682@
+2 SOUR @S6686@
+1 FAMS @F5938@
+0 @I6808@ INDI
+1 NAME Григорий Потапович /Глинских/
+2 GIVN Григорий Потапович
+2 SURN Глинских
+2 ROMN Grigoriy Potapovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Potapovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6682@
+1 SOUR @S6683@
+1 NAME Григорий Потапович /Глинский/
+2 TYPE aka
+2 GIVN Григорий Потапович
+2 SURN Глинский
+2 ROMN Grigoriy Potapovich /Glinskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Potapovich
+3 SURN Glinskiy
+2 SOUR @S6682@
+1 BIRT
+2 DATE 1883
+2 SOUR @S6682@
+1 NOTE Год по карточке ГАСО. Место рождения не установлено.
+1 FAMC @F5938@
+1 FAMC @F5939@
+1 FAMS @F5942@
+1 FAMS @F5941@
+0 @I6809@ INDI
+1 NAME Егор Потапович /Глинских/
+2 GIVN Егор Потапович
+2 SURN Глинских
+2 ROMN Egor Potapovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Potapovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6682@
+1 FAMC @F5940@
+1 FAMC @F5939@
+0 @I6810@ INDI
+1 NAME Наталья Андриановна /Глинских/
+2 GIVN Наталья Андриановна
+2 SURN Глинских
+2 ROMN Natalya Andrianovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Andrianovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6682@
+1 FAMS @F5941@
+0 @I6811@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5942@
+0 @I6812@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5942@
+0 @I6813@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5942@
+0 @I6814@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5942@
+0 @I6815@ INDI
+1 NAME Сидор Харитонов /Киселев/
+2 GIVN Сидор Харитонов
+2 SURN Киселев
+2 ROMN Sidor Kharitonov /Kiselev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sidor Kharitonov
+3 SURN Kiselev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6684@
+1 DEAT Y
+2 SOUR @S6684@
+1 FAMS @F5943@
+0 @I6816@ INDI
+1 NAME Семен Сидорович /Киселев/
+2 GIVN Семен Сидорович
+2 SURN Киселев
+2 ROMN Semen Sidorovich /Kiselev/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Sidorovich
+3 SURN Kiselev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6684@
+1 FAMC @F5943@
+1 FAMS @F5945@
+0 @I6817@ INDI
+1 NAME Иван Яковлев /Глинских/
+2 GIVN Иван Яковлев
+2 SURN Глинских
+2 ROMN Ivan Yakovlev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Yakovlev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6684@
+1 FAMS @F5944@
+0 @I6818@ INDI
+1 NAME Александра Ивановна
+2 GIVN Александра Ивановна
+2 ROMN Aleksandra Ivanovna
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Ivanovna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6684@
+1 FAMC @F5944@
+1 FAMS @F5945@
+0 @I6819@ INDI
+1 NAME Никифор Егоров /Ждановских/
+2 GIVN Никифор Егоров
+2 SURN Ждановских
+2 ROMN Nikifor Egorov /Zhdanovskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Egorov
+3 SURN Zhdanovskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6685@
+1 FAMS @F5946@
+0 @I6820@ INDI
+1 NAME Яков Никифорович /Ждановских/
+2 GIVN Яков Никифорович
+2 SURN Ждановских
+2 ROMN Yakov Nikiforovich /Zhdanovskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Nikiforovich
+3 SURN Zhdanovskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6685@
+1 FAMC @F5946@
+1 FAMS @F5948@
+0 @I6821@ INDI
+1 NAME Авдий /Глинских/
+2 GIVN Авдий
+2 SURN Глинских
+2 ROMN Avdiy /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Avdiy
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6685@
+1 DEAT Y
+2 SOUR @S6685@
+1 FAMS @F5947@
+0 @I6822@ INDI
+1 NAME Филицата Авдиевна
+2 GIVN Филицата Авдиевна
+2 ROMN Filitsata Avdievna
+3 TYPE Cyrillic transliteration
+3 GIVN Filitsata Avdievna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6685@
+1 FAMC @F5947@
+1 FAMS @F5948@
+0 @I6823@ INDI
+1 NAME Алексий Григорьев /Глинских/
+2 GIVN Алексий Григорьев
+2 SURN Глинских
+2 ROMN Aleksiy Grigorev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy Grigorev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6686@
+1 DEAT Y
+2 SOUR @S6686@
+1 FAMS @F5949@
+0 @I6824@ INDI
+1 NAME Потап Алексеевич /Глинских/
+2 GIVN Потап Алексеевич
+2 SURN Глинских
+2 ROMN Potap Alekseevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Potap Alekseevich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6686@
+1 FAMC @F5949@
+1 FAMS @F5951@
+0 @I6825@ INDI
+1 NAME Михаил Павлов
+2 GIVN Михаил Павлов
+2 ROMN Mikhail Pavlov
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Pavlov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6686@
+1 FAMS @F5950@
+0 @I6826@ INDI
+1 NAME Анна Михайловна
+2 GIVN Анна Михайловна
+2 ROMN Anna Mikhaylovna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Mikhaylovna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6686@
+1 FAMC @F5950@
+1 FAMS @F5951@
+0 @I6827@ INDI
+1 NAME Евсевий Еремеев /Глинских/
+2 GIVN Евсевий Еремеев
+2 SURN Глинских
+2 ROMN Evseviy Eremeev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Evseviy Eremeev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6687@
+1 FAMS @F5952@
+0 @I6828@ INDI
+1 NAME Нестор Евсевиевич /Глинских/
+2 GIVN Нестор Евсевиевич
+2 SURN Глинских
+2 ROMN Nestor Evsevievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nestor Evsevievich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6687@
+1 FAMC @F5952@
+1 FAMS @F5954@
+0 @I6829@ INDI
+1 NAME Димитрий Михайлов /Новиков/
+2 GIVN Димитрий Михайлов
+2 SURN Новиков
+2 ROMN Dimitriy Mikhaylov /Novikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy Mikhaylov
+3 SURN Novikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6687@
+1 FAMS @F5953@
+0 @I6830@ INDI
+1 NAME Пелагия Дмитриевна
+2 GIVN Пелагия Дмитриевна
+2 ROMN Pelagiya Dmitrievna
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Dmitrievna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6687@
+1 FAMC @F5953@
+1 FAMS @F5954@
+0 @I6831@ INDI
+1 NAME Антон Иванов /Глинских/
+2 GIVN Антон Иванов
+2 SURN Глинских
+2 ROMN Anton Ivanov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Anton Ivanov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S6688@
+1 FAMS @F5955@
+0 @I6832@ INDI
+1 NAME Ольга Иванова
+2 GIVN Ольга Иванова
+2 ROMN Olga Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6688@
+1 FAMS @F5955@
+0 @I6833@ INDI
+1 NAME Иоанн /Глинских/
+2 GIVN Иоанн
+2 SURN Глинских
+2 ROMN Ioann /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6688@
+1 BIRT
+2 DATE 26 OCT 1883
+2 NOTE 14.10.1883 по старому стилю.
+2 SOUR @S6688@
+1 CHR
+2 DATE 27 OCT 1883
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 15.10.1883 по старому стилю.
+2 SOUR @S6688@
+1 NOTE Фамилия по отцу. Отчество отложено до сверки имени отца.
+1 FAMC @F5955@
+0 @F5938@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6807@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6808@
+2 SOUR @S6682@
+1 SOUR @S6682@
+0 @F5939@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6808@
+2 SOUR @S6682@
+1 CHIL @I6809@
+2 SOUR @S6682@
+1 SOUR @S6682@
+1 NOTE Егор прямо назван братом Григория. Общая мать не установлена.
+0 @F5940@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I6807@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6809@
+2 SOUR @S6682@
+1 SOUR @S6682@
+1 NOTE Егор назван братом Григория и записан Потаповичем. Проверить по метрике Егора, тот ли это Потап.
+0 @F5941@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6808@
+1 WIFE @I6810@
+1 MARR Y
+2 SOUR @S6682@
+1 SOUR @S6682@
+0 @F5942@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6808@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6811@
+2 SOUR @S6682@
+1 CHIL @I6812@
+2 SOUR @S6682@
+1 CHIL @I6813@
+2 SOUR @S6682@
+1 CHIL @I6814@
+2 SOUR @S6682@
+1 SOUR @S6682@
+1 NOTE В семье Григория указаны четверо детей без имён. Мать каждого в карточке не указана.
+0 @F5943@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6815@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6816@
+2 SOUR @S6684@
+1 SOUR @S6684@
+0 @F5944@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6817@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6818@
+2 SOUR @S6684@
+1 SOUR @S6684@
+0 @F5945@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6816@
+1 WIFE @I6818@
+1 MARR
+2 DATE 20 JAN 1878
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 8 января 1878 г. по старому стилю.
+2 SOUR @S6684@
+1 SOUR @S6684@
+0 @F5946@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6819@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6820@
+2 SOUR @S6685@
+1 SOUR @S6685@
+0 @F5947@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6821@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6822@
+2 SOUR @S6685@
+1 SOUR @S6685@
+0 @F5948@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6820@
+1 WIFE @I6822@
+1 MARR
+2 DATE 17 FEB 1878
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 5 февраля 1878 г. по старому стилю.
+2 SOUR @S6685@
+1 SOUR @S6685@
+0 @F5949@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6823@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6824@
+2 SOUR @S6686@
+1 SOUR @S6686@
+0 @F5950@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6825@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6826@
+2 SOUR @S6686@
+1 SOUR @S6686@
+0 @F5951@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6824@
+1 WIFE @I6826@
+1 MARR
+2 DATE 4 JUN 1879
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 23 мая 1879 г. по старому стилю.
+2 SOUR @S6686@
+1 SOUR @S6686@
+0 @F5952@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6827@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6828@
+2 SOUR @S6687@
+1 SOUR @S6687@
+0 @F5953@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6829@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6830@
+2 SOUR @S6687@
+1 SOUR @S6687@
+0 @F5954@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6828@
+1 WIFE @I6830@
+1 MARR
+2 DATE 5 OCT 1879
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 23 сентября 1879 г. по старому стилю.
+2 SOUR @S6687@
+1 SOUR @S6687@
+0 @F5955@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6831@
+1 WIFE @I6832@
+1 MARR Y
+2 SOUR @S6688@
+1 CHIL @I6833@
+2 SOUR @S6688@
+1 SOUR @S6688@
+0 @S6681@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Клавдия, 1883
+1 PUBL Ф. 6, оп. 7, д. 118, ч. I, л. 505 об.–506, ж. № 23. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2291834/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2291819/
+1 NOTE Совпадают родители и имена с отчествами обоих восприемников у Владимира в 1881 г. и Клавдии в 1883 г.
+1 NOTE В 1881 г. имя матери предварительно читалось как Филицата. В 1883 г. читается Фелицата. Девичья фамилия неизвестна.
+0 @S6682@ SOUR
+1 TITL ГАСО. Глинских (Глинский) Григорий Потапович. Состав семьи
+1 PUBL Раскулаченные. Свердловская область. Именная карточка № 58071. Верхне-Тагильский поссовет.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/58071/
+1 NOTE Ф. Р-88, оп. 6, д. 1774, л. 1–20 и д. 1775, л. 1–5. Оп. 9, д. 267, л. 90 об. и д. 284, л. 97.
+1 NOTE Григорий, 47 лет на 1930 г., жена Наталья Андриановна, 45 лет, четверо детей 4–13 лет, отец Потап, брат Егор.
+1 NOTE Указано лишение избирательных прав. Нет основания утверждать высылку. Листы дел не прочитаны.
+0 @S6683@ SOUR
+1 TITL ГАСО. Два дела на имя Григория Потаповича Глинских
+1 PUBL Ф. Р-88, оп. 6, т. 1, л. 76, кадр 155. Скан описи. № 1774 (7486) и № 1775 (5092).
+1 NOTE https://opisi.gaso-ural.ru/show/images/3121693/
+0 @S6684@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Венчание № 2, 8 января 1878 г. ст. ст.
+1 PUBL Ф. 6, оп. 7, д. 83, л. 416 об.–417, ч. II. Цифровые образы.
+1 NOTE https://metriki.gaso-ural.ru/show/images/569348/
+1 NOTE https://metriki.gaso-ural.ru/show/images/569197/
+1 NOTE Жениху 22 года, невесте 17. Отец жениха назван умершим.
+1 NOTE Отчества супругов и фамилия жениха приведены по названным отцам. Фамилия невесты не присвоена.
+0 @S6685@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Венчание № 19, 5 февраля 1878 г. ст. ст.
+1 PUBL Ф. 6, оп. 7, д. 83, л. 421 об.–422, ч. II. Цифровые образы.
+1 NOTE https://metriki.gaso-ural.ru/show/images/569114/
+1 NOTE https://metriki.gaso-ural.ru/show/images/569281/
+1 NOTE Обоим по 20 лет. Отец невесты умер. Его отчество неясно. Фамилия жениха предварительна.
+1 NOTE Отчества супругов и фамилия жениха приведены по названным отцам. Фамилия невесты не присвоена.
+0 @S6686@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Венчание № 29, 23 мая 1879 г. ст. ст.
+1 PUBL Ф. 6, оп. 6, д. 100, л. 531 об.–532, ч. II. Цифровые образы.
+1 NOTE https://metriki.gaso-ural.ru/show/images/728047/
+1 NOTE https://metriki.gaso-ural.ru/show/images/727831/
+1 NOTE Жениху 22 года, невесте 20. Отец жениха умер. Фамилия отца невесты требует сверки.
+1 NOTE Отчества супругов и фамилия жениха приведены по названным отцам. Фамилия невесты не присвоена.
+0 @S6687@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Венчание № 45, 23 сентября 1879 г. ст. ст.
+1 PUBL Ф. 6, оп. 6, д. 100, л. 537 об.–538, ч. II. Цифровые образы.
+1 NOTE https://metriki.gaso-ural.ru/show/images/728503/
+1 NOTE https://metriki.gaso-ural.ru/show/images/728893/
+1 NOTE Жениху 21 год, невесте 16. Чтение фамилии отца невесты предварительно.
+1 NOTE Отчества супругов и фамилия жениха приведены по названным отцам. Фамилия невесты не присвоена.
+0 @S6688@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн, 1883
+1 PUBL Ф. 6, оп. 7, д. 118, ч. I, л. 548 об.–549, м. № 91. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2291878/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2291819/
+1 NOTE Мать Ольга Иванова. Имя отца предварительно читается как Антон. Восприемница Марина Иванова Глинских.
 0 TRLR

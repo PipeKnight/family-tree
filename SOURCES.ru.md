@@ -1,5 +1,29 @@
 # Указатель источников семейного древа
 
+## Глинских в Верхнем Тагиле. Семьи Димитрия и Потапа
+
+[Выводы и границы проверки](research/upper-tagil-glinskikh-1877-1883.ru.md) · [Журнал со ссылками на 131 образ](research/upper-tagil-glinskikh-1877-1883.tsv)
+
+### Лишение избирательных прав и трудпереселенцы
+
+- ГАСО, [карточка № 58071](https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/58071/), [указатель](https://xn--80aapawgqaulx4c1c.xn--p1ai/categories/show/_/42012), [география](https://xn--80aapawgqaulx4c1c.xn--p1ai/categories/show/31/81/13700), [другой путь к указателю](https://xn--80aapawgqaulx4c1c.xn--p1ai/categories/show/_/81/13700). Григорий Потапович Глинских (Глинский), 1883, отец Потап, брат Егор, жена Наталья Андриановна, четверо детей без имён. Лишение прав, сведения о ходатайстве. Высылка и итог восстановления не установлены.
+- Сканы описей ГАСО. [Р-88/6, т. 1, л. 76](https://opisi.gaso-ural.ru/show/images/3121693/) — дела Григория 1774 и 1775. [Оп. 9](https://opisi.gaso-ural.ru/show/lists/2891/), [л. 23](https://opisi.gaso-ural.ru/show/images/3136898/) и [л. 24](https://opisi.gaso-ural.ru/show/images/3136826/) — постановления 1933 и 1935 годов. Листы 90 об. в д. 267 и 97 в д. 284 пока известны по карточке. В д. 284 [Клюкин Василий Осипович](https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/68232/) указан на другом листе. Дело 280 от 27.05.1934 о семьях трудпереселенцев в золотоплатиновой промышленности известно только по заголовку.
+- [Журнал дополнительных проверок](research/upper-tagil-glinskikh-search.tsv). В «Открытом списке» 34 запроса, дважды найден один [Михаил Константинович Глинских](https://ru.openlist.wiki/Глинских_Михаил_Константинович). В Memsearch 26 запросов без строк и четыре контрольных замера. Нули не исключают записей в других описаниях или под иной фамилией.
+- Указатель Первой мировой войны. Егор Потапович Глинский, Верхне-Тагильская волость, 541-й пехотный Велижский полк, [6 марта](https://gwar.mil.ru/heroes/chelovek_gospital735080/) и [3 апреля 1917](https://gwar.mil.ru/heroes/chelovek_gospital669844/). Кандидат на совпадение с братом Григория, идентичность не установлена.
+
+### Знаменская церковь, цифровые образы ГАСО
+
+- [1877, 6/6/65в](https://metriki.gaso-ural.ru/show/cases/907/) · [описание](https://inv.velikie.org/archive/gaso-ural/6/6/#case1404061). В браках № 1–27 искомая пара не найдена.
+- [1878, 6/7/83](https://metriki.gaso-ural.ru/show/cases/763/) · [описание](https://inv.velikie.org/archive/gaso-ural/6/7/#case2290918). В № 1–35 найдены [Семен и Александра, дочь Ивана Яковлева Глинских](https://metriki.gaso-ural.ru/show/images/569348/) и [Яков и Филицата, дочь Авдия Глинских](https://metriki.gaso-ural.ru/show/images/569114/). Отцы женихов — Сидор Харитонов Киселев и Никифор Егоров Ждановских (фамилия под вопросом). Для сравнения написания [№ 43](https://metriki.gaso-ural.ru/show/images/728483/), [№ 55](https://metriki.gaso-ural.ru/show/images/728020/) за 1879 г. и [справка Familio](https://familio.org/surnames/e002f7e6-5a82-48b6-bc44-2872cf8acf02). Справка не доказывает родство.
+- [1879, 6/6/100](https://metriki.gaso-ural.ru/show/cases/1018/) · [описание](https://inv.velikie.org/archive/gaso-ural/6/6/#case1404935). № 1–60. [Потап и Анна](https://metriki.gaso-ural.ru/show/images/728047/), отцы Алексий Григорьев Глинских и Михаил Павлов. [Нестор и Пелагия](https://metriki.gaso-ural.ru/show/images/728503/), отцы Евсевий Еремеев Глинских и Димитрий Михайлов (Новиков?). Потап не отождествлён с отцом Григория.
+- [1883, 6/7/118](https://metriki.gaso-ural.ru/show/cases/3780/) · [описание](https://inv.velikie.org/archive/gaso-ural/6/7/#case2291874). [Клавдия, ж. № 23](https://metriki.gaso-ural.ru/show/images/2291834/), родители Димитрий Иванов Глинских и Фелицата Спиридонова. Сверены [Владимир](https://metriki.gaso-ural.ru/show/images/550716/) и [восприемники](https://metriki.gaso-ural.ru/show/images/551389/) за 1881 г. [Иоанн, м. № 91](https://metriki.gaso-ural.ru/show/images/2291878/) — другая семья, Антон (?) Иванов Глинских и Ольга Иванова. Запись Григория Потаповича не определена.
+
+### Каталоги и непроверенные книги
+
+- [Опись 6, 1877](https://metriki.gaso-ural.ru/show/lists/12/cases/120) и [1879](https://metriki.gaso-ural.ru/show/lists/12/cases/200). Дополнительные книги в описи 8 за [1877](https://inv.velikie.org/archive/gaso-ural/6/8/#case1430168), [1878](https://inv.velikie.org/archive/gaso-ural/6/8/#case1430169) и [1879](https://inv.velikie.org/archive/gaso-ural/6/8/#case1430171) требуют сверки.
+- За 1880 г. [6/5/2б](https://inv.velikie.org/archive/gaso-ural/6/5/#case1383099) и [6/8/94](https://inv.velikie.org/archive/gaso-ural/6/8/#case1430181) известны по описаниям. Проверены открытые перечни [оп. 5](https://metriki.gaso-ural.ru/show/lists/11/) и [оп. 8](https://metriki.gaso-ural.ru/show/lists/29/). Для проверки Григория остаются [6/7/103](https://metriki.gaso-ural.ru/show/cases/3789/) за [1882](https://inv.velikie.org/archive/gaso-ural/6/7/#case2291608), [6/7/127](https://metriki.gaso-ural.ru/show/cases/3479/) за [1884](https://inv.velikie.org/archive/gaso-ural/6/7/#case2291977), [6/8/96](https://inv.velikie.org/archive/gaso-ural/6/8/#case1430184) и [6/8/97](https://inv.velikie.org/archive/gaso-ural/6/8/#case1430185).
+- Отдельный единоверческий приход. [6/6/87](https://metriki.gaso-ural.ru/show/cases/962/), [87а](https://metriki.gaso-ural.ru/show/cases/948/), [87б](https://metriki.gaso-ural.ru/show/cases/910/), [87в](https://metriki.gaso-ural.ru/show/cases/899/), [6/7/98](https://inv.velikie.org/archive/gaso-ural/6/7/#case2291459) и [6/8/79](https://inv.velikie.org/archive/gaso-ural/6/8/#case1430132). В результаты Знаменской церкви не включены.
+
 ## Владимир Дмитриевич Глинских. Верхний Тагил, 1881 год
 
 [Сопоставление четырёх записей](research/upper-tagil-glinskikh-1881.ru.md) · [Журнал просмотра 1881, 1893 и 1896 гг. со ссылками на каждый лист](research/upper-tagil-glinskikh-1881.tsv).

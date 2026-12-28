@@ -755,6 +755,26 @@ class RendererTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.build(bad)
 
+    def test_tagil_weddings_identify_only_the_deceased_fathers(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        sources = "".join(f"0 @S{i}@ SOUR\n1 TITL Венчание\n" for i in range(6684, 6688))
+        for ref, name, source in (
+            ("@I6815@", "Сидор Харитонов /Киселев/", "@S6684@"),
+            ("@I6821@", "Авдий /Глинских/", "@S6685@"),
+            ("@I6823@", "Алексий Григорьев /Глинских/", "@S6686@"),
+        ):
+            fixture = self.example.replace("0 TRLR", sources + "0 TRLR").replace(
+                old, f"0 {ref} INDI\n1 NAME {name}\n"
+                     f"1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR {source}")
+            card = self.build(fixture)["people"]["p6"]
+            self.assertTrue(card["deathRecorded"])
+            self.assertFalse(card["death"]["date"])
+            for bad in (fixture.replace(ref, "@I6824@"),
+                        fixture.replace(f"2 SOUR {source}", "2 SOUR @S6687@"),
+                        fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 1878")):
+                with self.assertRaises(ValueError):
+                    self.build(bad)
+
     def test_tagil_cross_presentation_is_not_a_death_date(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         notice = ("0 @S6680@ SOUR\n1 TITL Вручение крестов\n"
