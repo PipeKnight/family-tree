@@ -729,6 +729,30 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
 
+    def test_sharchino_approved_dates_alias_and_death_are_scoped(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        sources = ("0 @S6761@ SOUR\n1 TITL Выписка 1946–1948\n"
+                   "0 @S6762@ SOUR\n1 TITL Выписка 1949–1960\n0 TRLR")
+        base = self.example.replace("0 TRLR", sources)
+        veteran = base.replace(old, "0 @I6916@ INDI\n1 NAME Александр Максимович /Мальков/\n"
+                                "1 BIRT\n2 DATE 1923\n1 DEAT\n2 DATE 19 SEP 1979")
+        wife = base.replace(old, "0 @I6924@ INDI\n1 NAME Таисья Никитична /Малькова/\n"
+                             "1 _PUBLIC_MODE NAMEONLY\n1 NAME Таисия Никитична /Малькова/\n"
+                             "2 TYPE aka\n2 SOUR @S6762@")
+        notice = base.replace(old, "0 @I6922@ INDI\n1 NAME Нина Гуреевна /Белоусова/\n"
+                               "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6761@")
+        self.assertEqual(self.build(veteran)["people"]["p6"]["death"]["date"], "19 SEP 1979")
+        self.assertIn("Таисия Никитична Малькова", self.build(wife)["people"]["p6"]["aliases"])
+        self.assertTrue(self.build(notice)["people"]["p6"]["deathRecorded"])
+        for bad in (veteran.replace("@I6916@", "@DEMO6@"), veteran.replace("1923", "1924"),
+                    veteran.replace("19 SEP", "20 SEP"), wife.replace("@I6924@", "@DEMO6@"),
+                    wife.replace("2 SOUR @S6762@", "2 SOUR @S6761@"),
+                    wife.replace("Таисия Никитична", "Таисия Николаевна"),
+                    notice.replace("@I6922@", "@DEMO6@"),
+                    notice.replace("2 SOUR @S6761@", "2 SOUR @S6762@")):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                self.build(bad)
+
     def test_myshlanka_patronymic_variant_is_bound_to_the_second_list(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         lists = "0 @S6216@ SOUR\n1 TITL Дело 823\n0 @S6217@ SOUR\n1 TITL Дело 825\n0 TRLR"

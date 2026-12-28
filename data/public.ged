@@ -30719,6 +30719,7 @@
 1 SOUR @S6329@
 1 DEAT Y
 2 SOUR @S6329@
+1 SOUR @S6766@
 0 @I6114@ INDI
 1 NAME Евгений Иванович /Немыкин/
 2 GIVN Евгений Иванович
@@ -53083,4 +53084,324 @@
 1 PUBL Указатель «Поиск.Ре», № 1512830761. Год рождения 1918, станица Терновская Тихорецкого района по записи.
 1 NOTE https://poisk.re/awards/anniversaries/1512830761
 1 NOTE Район указан в поздней картотеке. Скан не просмотрен. Сведения о родителях отсутствуют в указателе.
+0 @I6916@ INDI
+1 NAME Александр Максимович /Мальков/
+2 GIVN Александр Максимович
+2 SURN Мальков
+2 ROMN Aleksandr Maksimovich /Malkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Maksimovich
+3 SURN Malkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6760@
+1 BIRT
+2 DATE 1923
+2 PLAC Шарчино
+2 SOUR @S6760@
+2 SOUR @S6761@
+2 NOTE В биографии 25 августа, в книге 1946–1948 гг. 6 июля, в поздней выписке октябрь 1923 г.
+2 NOTE Книга 1949–1951 гг. и военные указатели дают 1924 год. Нужна запись о рождении.
+2 SOUR @S6762@
+2 SOUR @S6765@
+1 DEAT
+2 DATE 19 SEP 1979
+2 PLAC Шарчино
+2 SOUR @S6760@
+1 EVEN
+2 TYPE Начало службы в РККА
+2 DATE 16 DEC 1942
+2 _MILITARY Y
+2 _PUBLIC_DETAIL Сузунский РВК. В наградном указателе указан 774-й стрелковый полк 222-й стрелковой дивизии.
+2 SOUR @S6763@
+2 SOUR @S6764@
+1 EVEN
+2 TYPE Медаль «За боевые заслуги»
+2 DATE 3 MAY 1944
+2 _MILITARY Y
+2 SOUR @S6760@
+2 SOUR @S6763@
+1 EVEN
+2 TYPE Медаль «За отвагу»
+2 DATE 22 JUL 1944
+2 _MILITARY Y
+2 SOUR @S6760@
+2 SOUR @S6764@
+1 FAMC @F5981@
+1 FAMC @F5982@
+1 FAMC @F5983@
+1 FAMC @F5984@
+1 FAMS @F5985@
+1 FAMS @F5986@
+1 FAMS @F5987@
+1 FAMS @F5988@
+0 @I6917@ INDI
+1 NAME Максим Васил. /Мальков/
+2 GIVN Максим Васил.
+2 SURN Мальков
+2 ROMN Maksim Vasil. /Malkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Vasil.
+3 SURN Malkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6761@
+1 BIRT
+2 DATE 1 AUG 1876
+2 SOUR @S6761@
+1 FAMS @F5981@
+0 @I6918@ INDI
+1 NAME Липатура Филип.
+2 GIVN Липатура Филип.
+2 ROMN Lipatura Filip.
+3 TYPE Cyrillic transliteration
+3 GIVN Lipatura Filip.
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6761@
+1 BIRT
+2 DATE 8 OCT 1899
+2 SOUR @S6761@
+1 FAMS @F5981@
+0 @I6919@ INDI
+1 NAME Мария Алексеевна
+2 GIVN Мария Алексеевна
+2 ROMN Mariya Alekseevna
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Alekseevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6761@
+1 FAMC @F5982@
+0 @I6920@ INDI
+1 NAME Елена Алексеевна
+2 GIVN Елена Алексеевна
+2 ROMN Elena Alekseevna
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Alekseevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6761@
+1 FAMC @F5983@
+0 @I6921@ INDI
+1 NAME Зинаида /Малькова/
+2 GIVN Зинаида
+2 SURN Малькова
+2 ROMN Zinaida /Malkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida
+3 SURN Malkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6761@
+1 SOUR @S6762@
+1 FAMC @F5984@
+0 @I6922@ INDI
+1 NAME Нина Гуреевна /Белоусова/
+2 GIVN Нина Гуреевна
+2 SURN Белоусова
+2 ROMN Nina Gureevna /Belousova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Gureevna
+3 SURN Belousova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6761@
+1 DEAT Y
+2 SOUR @S6761@
+1 FAMS @F5985@
+0 @I6923@ INDI
+1 NAME Т Н /Неустроева/
+2 GIVN Т Н
+2 SURN Неустроева
+2 ROMN T N /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN T N
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6761@
+1 ASSO @I6924@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6761@
+2 SOUR @S6762@
+1 FAMS @F5986@
+0 @I6924@ INDI
+1 NAME Таисья Никитична /Малькова/
+2 GIVN Таисья Никитична
+2 SURN Малькова
+2 ROMN Taisya Nikitichna /Malkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Taisya Nikitichna
+3 SURN Malkova
+1 NAME Таисия Никитична /Малькова/
+2 GIVN Таисия Никитична
+2 SURN Малькова
+2 ROMN Taisiya Nikitichna /Malkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Taisiya Nikitichna
+3 SURN Malkova
+2 TYPE aka
+2 SOUR @S6762@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6762@
+1 ASSO @I6061@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6760@
+2 SOUR @S6761@
+2 SOUR @S6762@
+2 SOUR @S5442@
+1 FAMS @F5987@
+0 @I6925@ INDI
+1 NAME Валентина Александровна /Малькова/
+2 GIVN Валентина Александровна
+2 SURN Малькова
+2 ROMN Valentina Aleksandrovna /Malkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Aleksandrovna
+3 SURN Malkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6762@
+1 FAMC @F5988@
+0 @I6926@ INDI
+1 NAME Галина Александровна /Малькова/
+2 GIVN Галина Александровна
+2 SURN Малькова
+2 ROMN Galina Aleksandrovna /Malkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina Aleksandrovna
+3 SURN Malkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6762@
+1 FAMC @F5988@
+0 @I6927@ INDI
+1 NAME Виктор Александрович /Мальков/
+2 GIVN Виктор Александрович
+2 SURN Мальков
+2 ROMN Viktor Aleksandrovich /Malkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Viktor Aleksandrovich
+3 SURN Malkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6762@
+1 FAMC @F5988@
+0 @I6928@ INDI
+1 NAME София Александровна /Шпет/
+2 GIVN София Александровна
+2 SURN Шпет
+2 ROMN Sofiya Aleksandrovna /Shpet/
+3 TYPE Cyrillic transliteration
+3 GIVN Sofiya Aleksandrovna
+3 SURN Shpet
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6760@
+1 FAMC @F5988@
+0 @F5981@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6917@
+1 WIFE @I6918@
+1 CHIL @I6916@
+1 NOTE Отец и мать названы относительно Александра. Сведения о браке родителей отсутствуют.
+1 SOUR @S6761@
+0 @F5982@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6916@
+1 CHIL @I6919@
+1 NOTE Мария Алексеевна названа сестрой Александра. Общий родитель не указан.
+1 SOUR @S6761@
+0 @F5983@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6916@
+1 CHIL @I6920@
+1 NOTE Елена Алексеевна названа сестрой Александра. Общий родитель не указан.
+1 SOUR @S6761@
+0 @F5984@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6916@
+1 CHIL @I6921@
+1 NOTE Зинаида названа сестрой Александра. Уточнить её родителей и годы рождения по актам.
+1 SOUR @S6761@
+0 @F5985@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6916@
+1 WIFE @I6922@
+1 NOTE Нина Гуреевна названа женой. В выписке есть отметка о смерти без даты.
+1 SOUR @S6761@
+0 @F5986@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6916@
+1 WIFE @I6923@
+1 NOTE Т. Н. Неустроева названа женой. Возможно, это Таисья из следующей книги. Не считать записи числом браков.
+1 SOUR @S6761@
+0 @F5987@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6916@
+1 WIFE @I6924@
+1 NOTE Жена в книгах 1949–1960 гг. Для сопоставления с Т. Н. Неустроевой нужны запись о браке и исходный разворот.
+1 SOUR @S6762@
+0 @F5988@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6916@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6925@
+2 SOUR @S6762@
+1 CHIL @I6926@
+2 SOUR @S6762@
+1 CHIL @I6927@
+2 SOUR @S6762@
+1 CHIL @I6928@
+2 SOUR @S6760@
+1 NOTE Валентина, Галина и Виктор названы детьми главы в выписке. София названа дочерью в биографической карточке. Мать не указана.
+1 SOUR @S6762@
+1 SOUR @S6760@
+0 @S6760@ SOUR
+1 TITL «Сузунский Мемориал». Александр Максимович Мальков, карточка № 7250
+1 PUBL Сводная районная биография. Поля о рождении, призыве, службе, наградах, смерти и родстве.
+1 NOTE https://www.suzun-spr.ru/residents/malkov_alexandr-7250/
+1 NOTE Сведения о датах рождения в заголовке карточки и в выписках различаются.
+0 @S6761@ SOUR
+1 TITL Шарчино и 5-е отделение. Семья Александра Максимовича Малькова, 1946–1948
+1 PUBL Районная архивная выписка в карточке № 7250. Ф. 31/67-Л, оп. 3. Состав семьи по отношению к главе.
+1 NOTE https://www.suzun-spr.ru/residents/malkov_alexandr-7250/
+1 NOTE В конце публикации приведены общие ссылки на д. 20, 33, 54, 74 и 77а. Привязка по годам требует сверки.
+1 NOTE В тексте есть оговорка о зачёркивании. Какие строки затронуты, не видно.
+0 @S6762@ SOUR
+1 TITL Шарчино и 5-е отделение. Семья Александра Максимовича Малькова, 1949–1951 и 1952–1960
+1 PUBL Архивная выписка в карточке № 7250. Ф. 31/67-Л, оп. 3, д. 20, л. 57 об.–58, д. 33, л. 2 об.–3,
+2 CONT д. 54, л. 32 об.–33, д. 74, л. 21 об.–22, д. 77а, л. 74 об.–75. Шифры даны вместе за 1946–1960 гг.
+1 NOTE https://www.suzun-spr.ru/residents/malkov_alexandr-7250/
+1 NOTE В первой книге жена записана как Таисья Никитич., в поздних книгах Таисья или Таисия Никитична.
+0 @S6763@ SOUR
+1 TITL Александр Максимович Мальков. Медаль «За боевые заслуги»
+1 PUBL ЦАМО, ф. 33, оп. 690155, д. 3294. Наградной указатель «Поиск.Ре» № 34593679. 774 сп 222 сд.
+1 NOTE https://poisk.re/awards/34593679
+0 @S6764@ SOUR
+1 TITL Александр Максимович Мальков. Медаль «За отвагу»
+1 PUBL ЦАМО, ф. 33, оп. 690155, д. 2270. Наградной указатель «Поиск.Ре» № 31340053.
+1 NOTE https://poisk.re/awards/31340053
+0 @S6765@ SOUR
+1 TITL Александр Максимович Мальков. Учётная картотека награждений
+1 PUBL ЦАМО, шкаф 55, ящик 1. Указатель «Поиск.Ре» № 1378826642. Шарчино, 1924 г.
+1 NOTE https://poisk.re/awards/cards/1378826642
+0 @S6766@ SOUR
+1 TITL Энциклопедия Сузунского района. Школа средняя, с. Маюрово
+1 PUBL Хроника руководства, № 6. Валентина Филасовна Немыкина, директор с июня 1988 по май 2001 г.
+1 NOTE https://www.suzun-spr.ru/articles/khronograf/shkola-srednyaya-s-mayurovo.php
 0 TRLR

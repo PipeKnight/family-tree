@@ -24,6 +24,7 @@ HISTORICAL_DEATH = 1975
 # Reviewed dates transcribed from headstones and regional memorial records for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
 VETTED_HISTORICAL_DATES = {
+    "@I6916@": ("1923", "19 SEP 1979"),  # Suzun Memorial 7250, birth variants in GEDCOM
     "@I6629@": ("1927", "21 NOV 2014"),  # Iskitim Book of Memory, record 659
     "@I6536@": ("1927", "BET 1944 AND 1945"),  # Suzun Memorial, record 4734
     "@I6519@": ("4 JAN 1923", "19 JUN 2011"),  # Suzun Memorial, record 2632
@@ -322,6 +323,7 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    "@I6924@": ("Таисия Никитична /Малькова/", "@S6762@"),
     # Second settlement list, 1890, GAAK 3/1/825, fol. 182, entry 28.
     "@I6477@": ("Никита Филлипов /Немыкин/", "@S6217@"),
     "@I6483@": ("Анфея Ефимовна /Мингалева/", "@S6474@"),
@@ -329,6 +331,7 @@ REVIEWED_ALIASES = {
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
+    "@I6922@": "@S6761@",  # Sharchino household extract, death noted without date
     # Fathers explicitly deceased by the wedding. No date of death given.
     "@I6869@": "@S6701@",
     "@I6862@": "@S6698@",

@@ -81,6 +81,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Ларионов | Aleksandr Larionov |  |
 | Александр Леонидович Арсенов | Aleksandr Leonidovich Arsenov | Арсенов Александр Леонидович |
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
+| Александр Максимович Мальков | Aleksandr Maksimovich Malkov | Мальков Александр Максимович |
 | Александр Максимович Маслеников | Aleksandr Maksimovich Maslenikov | Маслеников Александр Максимович |
 | Александр Максимович Масленников | Aleksandr Maksimovich Maslennikov | Масленников Александр Максимович |
 | Александр Михайлов Шпанов | Aleksandr Mihaylov Shpanov | Шпанов Александр Михайлов |
@@ -318,6 +319,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентин Васильевич Лупашин | Valentin Vasilevich Lupashin | Лупашин Валентин Васильевич |
 | Валентин Павлович Масленников | Valentin Pavlovich Maslennikov | Масленников Валентин Павлович |
 | Валентин Петрович Ломанов | Valentin Petrovich Lomanov | Ломанов Валентин Петрович |
+| Валентина Александровна Малькова | Valentina Aleksandrovna Malkova | Малькова Валентина Александровна |
 | Валентина Алексеевна Кулагина | Valentina Alekseevna Kulagina | Кулагина Валентина Алексеевна |
 | Валентина Антоновна Неустроева | Valentina Antonovna Neustroeva | Неустроева Валентина Антоновна |
 | Валентина Владимировна Неустроева | Valentina Vladimirovna Neustroeva | Неустроева Валентина Владимировна |
@@ -425,6 +427,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Вера Неустроева | Vera Neustroeva |  |
 | Вера Савиных |  |  |
 | Вера Степановна Барышникова | Vera Stepanovna Baryshnikova | Барышникова Вера Степановна |
+| Виктор Александрович Мальков | Viktor Aleksandrovich Malkov | Мальков Виктор Александрович |
 | Виктор В Неустроев | Viktor V Neustroev | Неустроев Виктор В |
 | Виктор Васильевич Лупашин | Viktor Vasilevich | Лупашин Виктор Васильевич |
 | Виктор Васильевич Ревягин | Viktor Vasilevich Revyagin | Ревягин Виктор Васильевич |
@@ -469,6 +472,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гаврила Карнилов | Gavrila Karnilov |  |
 | Гаврила Родионов | Gavrila Rodionov |  |
 | Гаврила Сергеев | Gavrila Sergeev |  |
+| Галина Александровна Малькова | Galina Aleksandrovna Malkova | Малькова Галина Александровна |
 | Галина Александровна Неустроева | Galina Aleksandrovna Neustroeva | Неустроева Галина Александровна |
 | Галина Андреевна Неустроева | Galina Andreevna Neustroeva | Неустроева Галина Андреевна |
 | Галина Васильевна Неустроева | Galina Vasilyevna Neustroeva | Неустроева Галина Васильевна |
@@ -662,6 +666,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Екатерина Михайлова Шпанова | Ekaterina Mihaylova Shpanova | Шпанова Екатерина Михайлова |
 | Екатерина Никифорова | Ekaterina Nikiforova |  |
 | Елеазар Симеонович | Eleazar Simeonovich |  |
+| Елена Алексеевна | Elena Alekseevna |  |
 | Елена Алексеевна Немыкина | Elena Alekseevna Nemykina | Немыкина Елена Алексеевна |
 | Елена Андреевна Немыкина | Elena Andreevna Nemykina | Немыкина Елена Андреевна |
 | Елена Артемьева | Elena Artemyeva |  |
@@ -722,6 +727,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Зинаида Иванова | Zinaida Ivanova |  |
 | Зинаида Ивановна Пирожкова | Zinaida Ivanovna Pirozhkova | Пирожкова Зинаида Ивановна |
 | Зинаида Ивановна Суркова | Zinaida Ivanovna Surkova | Суркова Зинаида Ивановна |
+| Зинаида Малькова | Zinaida Malkova |  |
 | Зинаида Покровская |  |  |
 | Зоя Архиповна Неустроева | Zoya Arkhipovna Neustroeva | Неустроева Зоя Архиповна |
 | Зоя Петровна Пирожкова | Zoya Petrovna Pirozhkova | Пирожкова Зоя Петровна |
@@ -965,6 +971,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Лидия Петровна Неустроева | Lidiya Petrovna Neustroeva | Неустроева Лидия Петровна |
 | Лидия Филипповна Отставнова | Lidiya Filippovna Otstavnova | Отставнова Лидия Филипповна |
 | Лидия Филипповна Фалькова | Lidiya Filippovna Falkova | Фалькова Лидия Филипповна |
+| Липатура Филип. | Lipatura Filip. |  |
 | Логин Ефимов Маслеников | Login Efimov Maslenikov | Маслеников Логин Ефимов |
 | Логин Федорович Неустроев | Login Fedorovich Neustroev | Неустроев Логин Федорович |
 | Лука Аксенов Позняков | Luka Aksenov Poznyakov | Позняков Лука Аксенов |
@@ -1002,6 +1009,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Макар Фёдоров Меринов | Makar Fyodorov Merinov | Меринов Макар Фёдоров |
 | Макарий Иванов Лупашин | Makarii Ivanov Lupashin | Лупашин Макарий Иванов |
 | Максим | Maksim |  |
+| Максим Васил. Мальков | Maksim Vasil. Malkov | Мальков Максим Васил. |
 | Максим Данилов Лаптев | Maksim Danilov Laptev | Лаптев Максим Данилов |
 | Максим Димитриев Ломонов | Maksim Dimitriev Lomonov | Ломонов Максим Димитриев |
 | Максим Дмитриевич Левин | Maksim Dmitrievich Levin | Левин Максим Дмитриевич |
@@ -1024,6 +1032,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария | Mariya |  |
 | Мария Адамовна Неустроева | Mariya Adamovna Neustroeva | Неустроева Мария Адамовна |
 | Мария Александровна | Mariya Aleksandrovna |  |
+| Мария Алексеевна | Mariya Alekseevna |  |
 | Мария Алексеевна Полякова | Mariya Alekseevna Polyakova | Полякова Мария Алексеевна |
 | Мария Андреева | Mariya Andreeva |  |
 | Мария Андреевна | Mariya Andreevna |  |
@@ -1256,6 +1265,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Фёдорович Калинин | Nikolay Fyodorovich Kalinin | Калинин Николай Фёдорович |
 | Никон Васильев | Nikon Vasilyev |  |
 | Нил Александров | Nil Aleksandrov |  |
+| Нина Гуреевна Белоусова | Nina Gureevna Belousova | Белоусова Нина Гуреевна |
 | Нина Егоровна Арапова | Nina Egorovna Arapova | Арапова Нина Егоровна |
 | Нина Ларионовна Пирожкова | Nina Larionovna Pirozhkova | Пирожкова Нина Ларионовна |
 | Нина Михайловна Безсонова | Nina Mikhaylovna Bezsonova | Безсонова Нина Михайловна |
@@ -1490,6 +1500,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сидор Харитонов Киселев | Sidor Kharitonov Kiselev | Киселев Сидор Харитонов |
 | Симеон Агапович Глинских | Simeon Agapovich Glinskikh | Глинских Симеон Агапович |
 | Симеон Антонов | Simeon Antonov |  |
+| София Александровна Шпет | Sofiya Aleksandrovna Shpet | Шпет София Александровна |
 | София Козьминична Волкова | Sofiya Kozminichna Volkova | Волкова София Козьминична |
 | София Сергиева | Sofiya Sergieva |  |
 | Степан Александров | Stepan Aleksandrov |  |
@@ -1529,11 +1540,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Т Н Неустроева | T N Neustroeva | Неустроева Т Н |
 | Т П Неустроева | T P Neustroeva | Неустроева Т П |
 | Т Ф Неустроева | T F Neustroeva | Неустроева Т Ф |
+| Таисия Никитична Малькова | Taisiya Nikitichna Malkova | Малькова Таисия Никитична |
 | Таисия Отставнова | Taisiya Otstavnova |  |
 | Таисья | Taisya |  |
 | Таисья Васильевна Неустроева | Taisya Vasilyevna Neustroeva | Неустроева Таисья Васильевна |
 | Таисья Ивановна Неустроева | Taisya Ivanovna Neustroeva | Неустроева Таисья Ивановна |
 | Таисья Неустроева | Taisya Neustroeva |  |
+| Таисья Никитична Малькова | Taisya Nikitichna Malkova | Малькова Таисья Никитична |
 | Тамара Васильевна Неустроева | Tamara Vasilevna Neustroeva | Неустроева Тамара Васильевна |
 | Тамара Ивановна Врясова | Tamara Ivanovna Vryasova | Врясова Тамара Ивановна |
 | Тамара Леонидовна Неустроева | Tamara Leonidovna Neustroeva | Неустроева Тамара Леонидовна |
