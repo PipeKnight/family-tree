@@ -52282,4 +52282,41 @@
 1 TITL Степан Федорович Арсенов. ЦАМО 33/686196/4970. Медаль «За отвагу»
 1 PUBL Указатель Поиск.Ре, № 26871534. Дзержинский РВК, 190 гв. сп, 63 гв. сд. Февраль и март 1945 г. относятся к подвигу.
 1 NOTE https://poisk.re/awards/26871534
+0 @I6883@ INDI
+1 NAME Параскева Савельевна /Неустроева/
+2 GIVN Параскева Савельевна
+2 SURN Неустроева
+2 ROMN Paraskeva Savelyevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Paraskeva Savelyevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6730@
+1 FAMS @F5973@
+0 @I6884@ INDI
+1 NAME Андрей Фадеевич /Богомолов/
+2 GIVN Андрей Фадеевич
+2 SURN Богомолов
+2 ROMN Andrey Fadeevich /Bogomolov/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Fadeevich
+3 SURN Bogomolov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6730@
+1 FAMS @F5973@
+0 @F5973@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6884@
+1 WIFE @I6883@
+1 SOUR @S6730@
+2 PAGE В рассказе о переселениях в Шигаево Параскева Савельевна прямо названа женой Андрея Фадеевича.
+0 @S6730@ SOUR
+1 TITL Игорь Багаев. «Уважение к минувшему». Сузунская районная газета, 2 апреля 2024 г.
+1 PUBL Краеведческая статья. Абзац о выходцах из Шарчина и Урюпина после упоминания списка жителей Шигаева за 1835 г.
+1 NOTE https://suzungazeta.ru/uvazhenie-k-minuvshemu/
+1 NOTE Автор называет супругов. Дата свадьбы и шифр записи о браке в статье не указаны.
 0 TRLR
