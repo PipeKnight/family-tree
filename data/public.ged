@@ -39733,12 +39733,15 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Fedor Ivanovich
 3 SURN Matveev
+1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 SOUR @S6494@
+1 SOUR @S6635@
 1 BIRT
 2 DATE 1892
 2 SOUR @S6494@
+2 SOUR @S6635@
 1 FAMS @F5885@
 1 FAMS @F5887@
 1 EVEN
@@ -39780,17 +39783,30 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6493@
 0 @I6645@ INDI
+1 NAME Парасковья Андреевна /Матвеева/
+2 GIVN Парасковья Андреевна
+2 SURN Матвеева
+2 ROMN Paraskovya Andreevna /Matveeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Paraskovya Andreevna
+3 SURN Matveeva
+2 SOUR @S6636@
 1 NAME Прасковья Андреевна
+2 TYPE aka
 2 GIVN Прасковья Андреевна
 2 ROMN Praskovya Andreevna
 3 TYPE Cyrillic transliteration
 3 GIVN Praskovya Andreevna
+2 SOUR @S6494@
+1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 SOUR @S6494@
+1 SOUR @S6636@
 1 BIRT
 2 DATE 1892
 2 SOUR @S6494@
+2 SOUR @S6636@
 1 FAMS @F5885@
 1 FAMC @F5886@
 1 ASSO @I6639@
@@ -39798,6 +39814,9 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6493@
 2 SOUR @S6494@
+1 NOTE В перечне семьи — Прасковья Андреевна. В указателе УВД — Парасковья Андреевна Матвеева. Девичья фамилия неизвестна.
+2 SOUR @S6494@
+2 SOUR @S6636@
 0 @I6646@ INDI
 1 NAME Андрей Поликарпович /Чернышов/
 2 GIVN Андрей Поликарпович
@@ -39806,12 +39825,15 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Andrey Polikarpovich
 3 SURN Chernyshov
+1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 SOUR @S6494@
+1 SOUR @S6637@
 1 BIRT
 2 DATE 1872
 2 SOUR @S6494@
+2 SOUR @S6637@
 1 FAMS @F5886@
 0 @I6647@ INDI
 1 NAME Евдокия Антоновна /Чернышова/
@@ -39821,12 +39843,15 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Evdokiya Antonovna
 3 SURN Chernyshova
+1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 SOUR @S6494@
+1 SOUR @S6638@
 1 BIRT
 2 DATE 1872
 2 SOUR @S6494@
+2 SOUR @S6638@
 1 FAMS @F5886@
 1 ASSO @I6637@
 2 RELA Possible identity match
@@ -39834,57 +39859,81 @@
 2 SOUR @S6493@
 2 SOUR @S6494@
 0 @I6648@ INDI
-1 NAME Михаил Фёдорович
-2 GIVN Михаил Фёдорович
-2 ROMN Mikhail Fyodorovich
+1 NAME Михаил Федорович /Матвеев/
+2 GIVN Михаил Федорович
+2 SURN Матвеев
+2 ROMN Mikhail Fedorovich /Matveev/
 3 TYPE Cyrillic transliteration
-3 GIVN Mikhail Fyodorovich
+3 GIVN Mikhail Fedorovich
+3 SURN Matveev
+2 SOUR @S6639@
+1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 SOUR @S6494@
+1 SOUR @S6639@
 1 BIRT
 2 DATE 1916
 2 SOUR @S6494@
+2 SOUR @S6639@
 1 FAMC @F5887@
-1 NOTE В перечне детей записано только имя «Михаил». Отчество восстановлено по имени отца Федора.
-2 SOUR @S6494@
 0 @I6649@ INDI
-1 NAME Иван Фёдорович
-2 GIVN Иван Фёдорович
-2 ROMN Ivan Fyodorovich
+1 NAME Иван Федорович /Матвеев/
+2 GIVN Иван Федорович
+2 SURN Матвеев
+2 ROMN Ivan Fedorovich /Matveev/
 3 TYPE Cyrillic transliteration
-3 GIVN Ivan Fyodorovich
+3 GIVN Ivan Fedorovich
+3 SURN Matveev
+2 SOUR @S6640@
+1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 SOUR @S6494@
+1 SOUR @S6640@
 1 BIRT
 2 DATE 1921
 2 SOUR @S6494@
+2 SOUR @S6640@
 1 FAMC @F5887@
-1 NOTE В перечне детей записано только имя «Иван». Отчество восстановлено по имени отца Федора.
-2 SOUR @S6494@
 0 @I6650@ INDI
-1 NAME Василий Фёдорович
-2 GIVN Василий Фёдорович
-2 ROMN Vasiliy Fyodorovich
+1 NAME Василий Федорович /Матвеев/
+2 GIVN Василий Федорович
+2 SURN Матвеев
+2 ROMN Vasiliy Fedorovich /Matveev/
 3 TYPE Cyrillic transliteration
-3 GIVN Vasiliy Fyodorovich
+3 GIVN Vasiliy Fedorovich
+3 SURN Matveev
+1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6494@
+1 SOUR @S6641@
 1 FAMC @F5887@
 0 @I6651@ INDI
-1 NAME Мария Фёдоровна
-2 GIVN Мария Фёдоровна
-2 ROMN Mariya Fyodorovna
+1 NAME Мария Федоровна /Матвеева/
+2 GIVN Мария Федоровна
+2 SURN Матвеева
+2 ROMN Mariya Fedorovna /Matveeva/
 3 TYPE Cyrillic transliteration
-3 GIVN Mariya Fyodorovna
+3 GIVN Mariya Fedorovna
+3 SURN Matveeva
+2 SOUR @S6642@
+1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6494@
+1 SOUR @S6642@
 1 FAMC @F5887@
+1 BIRT
+2 DATE 1931
+2 SOUR @S6494@
+2 SOUR @S6642@
+1 DEAT
+2 DATE 1939
+2 SOUR @S6494@
+2 SOUR @S6642@
 0 @F5882@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I6405@
@@ -39955,6 +40004,16 @@
 3 PAGE Дети, Мария
 1 SOUR @S6494@
 1 NOTE Четверо детей в справке Федора. Рядом названа жена, но для каждого ребёнка отдельно мать не указана.
+1 NOTE Восемь карточек Битковского района за 16 мая 1931 г. совпадают с составом семьи по именам и годам рождения.
+2 CONT Родство указано в перечне семьи. В отдельных карточках УВД родственные роли не названы.
+2 SOUR @S6635@
+2 SOUR @S6636@
+2 SOUR @S6637@
+2 SOUR @S6638@
+2 SOUR @S6639@
+2 SOUR @S6640@
+2 SOUR @S6641@
+2 SOUR @S6642@
 0 @I6652@ INDI
 1 NAME Ирина Андреевна /Матвеева/
 2 GIVN Ирина Андреевна
@@ -47891,7 +47950,7 @@
 1 PUBL Книга памяти Новосибирской области, т. 3. Электронный указатель, копия 2021 г.
 1 NOTE https://web.archive.org/web/20211203100120id_/https://base.memo.ru/person/show/1599592
 1 NOTE https://base.memo.ru/person/show/1599592
-1 NOTE В перечне детей записаны Михаил, Иван, Василий и Мария. Отчества в древе восстановлены по имени отца.
+1 NOTE В перечне только имена детей. Фамилии и отчества даны по отдельным карточкам УВД Томской области.
 0 @S6495@ SOUR
 1 TITL Немыкин Иван Филатович, 1896. Гореловка. «Мемориал», № 2384010
 1 PUBL Книга памяти Томской области. Электронный указатель, копия 2021 г.
@@ -47947,6 +48006,8 @@
 1 PUBL УВД Томской области. Электронный указатель, копия 2021 г.
 1 NOTE https://web.archive.org/web/20211202032344id_/https://base.memo.ru/person/show/2206639
 1 NOTE https://base.memo.ru/person/show/2206639
+1 NOTE Та же запись УВД в алфавите «Мемориала», 12 декабря 1931 г.
+1 NOTE https://web.archive.org/web/20230127170919id_/https://lists.memo.ru/d22/f93.htm#n70
 0 @S6506@ SOUR
 1 TITL Неустроев Григорий Васильевич, 1912. «Мемориал», № 3101832
 1 PUBL Книга памяти Новосибирской области, т. 5. Электронный указатель, копия 2021 г.
@@ -48510,4 +48571,62 @@
 1 TITL «Роддом: однажды и навсегда». Е. Земляницкая. «Новая жизнь», Сузун
 1 PUBL 26 июня 2026 г. Интервью. Галина Александровна Неустроева, старший акушер. Стаж в Сузунской ЦРБ 40 лет.
 1 NOTE https://suzungazeta.ru/roddom-odnazhdy-i-navsegda/
+0 @S6635@ SOUR
+1 TITL «Открытый список». Матвеев Федор Иванович, 1892
+1 PUBL Указатель по сведениям УВД Томской области. Также Книга памяти Новосибирской области.
+2 CONT Шарчино, Широкое, снятие с учёта в 1949 г.
+1 NOTE https://ru.openlist.wiki/Матвеев_Федор_Иванович_%281892%29
+1 NOTE Битковский район. В графе «Осуждение» 16 мая 1931 г. Дата отправки не установлена.
+1 NOTE Та же запись УВД в алфавите «Мемориала».
+1 NOTE https://web.archive.org/web/20220817125933id_/https://lists.memo.ru/d22/f89.htm#n33
+0 @S6636@ SOUR
+1 TITL «Открытый список». Матвеева Парасковья Андреевна, 1892
+1 PUBL Указатель по сведениям УВД Томской области.
+1 NOTE https://ru.openlist.wiki/Матвеева_Парасковья_Андреевна_%281892%29
+1 NOTE Битковский район. В графе «Осуждение» 16 мая 1931 г. Дата отправки не установлена.
+1 NOTE Та же запись УВД в алфавите «Мемориала».
+1 NOTE https://web.archive.org/web/20230209120830id_/https://lists.memo.ru/d22/f94.htm#n17
+0 @S6637@ SOUR
+1 TITL «Открытый список». Чернышов Андрей Поликарпович, 1872
+1 PUBL Указатель по сведениям УВД Томской области.
+1 NOTE https://ru.openlist.wiki/Чернышов_Андрей_Поликарпович_%281872%29
+1 NOTE Битковский район. В графе «Осуждение» 16 мая 1931 г. Дата отправки не установлена.
+1 NOTE Та же запись УВД в алфавите «Мемориала».
+1 NOTE https://web.archive.org/web/20220815212243id_/https://lists.memo.ru/d35/f477.htm#n38
+0 @S6638@ SOUR
+1 TITL «Открытый список». Чернышова Евдокия Антоновна, 1872
+1 PUBL Указатель по сведениям УВД Томской области.
+1 NOTE https://ru.openlist.wiki/Чернышова_Евдокия_Антоновна_%281872%29
+1 NOTE Битковский район. В графе «Осуждение» 16 мая 1931 г. Дата отправки не установлена.
+1 NOTE Та же запись УВД в алфавите «Мемориала».
+1 NOTE https://web.archive.org/web/20250427033204id_/https://lists.memo.ru/d35/f480.htm#n42
+0 @S6639@ SOUR
+1 TITL «Открытый список». Матвеев Михаил Федорович, 1916
+1 PUBL Указатель по сведениям УВД Томской области.
+1 NOTE https://ru.openlist.wiki/Матвеев_Михаил_Федорович_%281916%29
+1 NOTE Битковский район. В графе «Осуждение» 16 мая 1931 г. Дата отправки не установлена.
+1 NOTE Та же запись УВД в алфавите «Мемориала».
+1 NOTE https://web.archive.org/web/20230128035103id_/https://lists.memo.ru/d22/f85.htm#n138
+0 @S6640@ SOUR
+1 TITL «Открытый список». Матвеев Иван Федорович, 1921
+1 PUBL Указатель по сведениям УВД Томской области.
+1 NOTE https://ru.openlist.wiki/Матвеев_Иван_Федорович_%281921%29
+1 NOTE Битковский район. В графе «Осуждение» 16 мая 1931 г. Дата отправки не установлена.
+1 NOTE Та же запись УВД в алфавите «Мемориала».
+1 NOTE https://web.archive.org/web/20230131001533id_/https://lists.memo.ru/d22/f84.htm#n40
+0 @S6641@ SOUR
+1 TITL «Открытый список». Матвеев Василий Федорович, 1928
+1 PUBL Указатель по сведениям УВД Томской области.
+1 NOTE https://ru.openlist.wiki/Матвеев_Василий_Федорович_%281928%29
+1 NOTE Битковский район. В графе «Осуждение» 16 мая 1931 г. Дата отправки не установлена.
+1 NOTE Та же запись УВД в алфавите «Мемориала».
+1 NOTE https://web.archive.org/web/20230130215702id_/https://lists.memo.ru/d22/f80.htm#n158
+0 @S6642@ SOUR
+1 TITL «Открытый список». Матвеева Мария Федоровна, 1931
+1 PUBL Указатель по сведениям УВД Томской области.
+1 NOTE https://ru.openlist.wiki/Матвеева_Мария_Федоровна_%281931%29
+1 NOTE Битковский район. В графе «Осуждение» 16 мая 1931 г. Дата отправки не установлена.
+1 NOTE Смерть в 1939 г. совпадает с записью о дочери в перечне Федора Ивановича.
+1 NOTE Та же запись УВД в алфавите «Мемориала».
+1 NOTE https://web.archive.org/web/20230127170919id_/https://lists.memo.ru/d22/f93.htm#n122
 0 TRLR
