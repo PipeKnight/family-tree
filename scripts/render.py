@@ -328,6 +328,8 @@ REVIEWED_ALIASES = {
 }
 REVIEWED_DEATH_NOTICES = {
     # Fathers explicitly deceased by the wedding. No date of death given.
+    "@I6862@": "@S6698@",
+    "@I6865@": "@S6699@",
     "@I6815@": "@S6684@",
     "@I6821@": "@S6685@",
     "@I6823@": "@S6686@",
