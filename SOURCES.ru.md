@@ -339,6 +339,10 @@
 - [Красноярский архив](requests/krasnoyarsk-1943-lomanov-profintern.md) · [ответ библиотеки № 5741](https://kraeved.lib.tomsk.ru/page/885/?nom=5741&pn=4) и [справка о запросах](https://zeydele.com/archives/gakk-krasnoyarsk) для предварительного уточнения места хранения и цены. [Формы ГАКК](https://красноярские-архивы.рф/gosudarstvennyi-arkh/ispolnenie-zaprosov/zaprosy-spravki/52) не открылись.
 - [Филиал ЦАМО](requests/tsamo-1944-gavriil-volkov-345.md) · [Военно-медицинский музей](https://milmed.spb.ru/arkhivnye-spravki/) и [«Бессмертный полк»](https://www.moypolk.ru/page/archives) указывают адрес. На ВГД опубликованы [уведомление о закрытии ящика](https://forum.vgd.ru/post/188/32321/p5538177.htm) и [опыт подачи через Минобороны](https://forum.vgd.ru/post/188/32321/p5745962.htm). [Кабинет](https://lkg.mil.ru/) и [приёмная](https://letters.mil.ru/electronic_reception.htm) при повторной проверке недоступны из-за сертификатов. [Сервис заказных писем](https://zakaznoe.pochta.ru/) открывается и предлагает подключение через Госуслуги. Возможность доставки в филиал не установлена. [Порядок почтовой отправки в госорганы](https://info.pochta.ru/support/letters/to-government).
 
+### Проверка прибытия из части 34110
+
+Красноярский ВПП, оп. 174660, д. 49. В [журнале по каждой из 44 карточек ОБД](research/maternal-mats-checks.tsv) приведены дата прибытия и отправитель, если он указан. 12 июня 1943 года из п/п 34110 прибыли [Ломанов](https://obd-memorial.ru/html/info.htm?id=1154512289), [Лукацкий](https://obd-memorial.ru/html/info.htm?id=1154512290) и [Степанов](https://obd-memorial.ru/html/info.htm?id=1154512291). 13 июня из в/ч 34110 прибыли [Малькова](https://obd-memorial.ru/html/info.htm?id=1154512294) и [Зобнов](https://obd-memorial.ru/html/info.htm?id=1154512295). К. И. Зубов по этому участку указателя не найден. [Известная запись Зубова](https://obd-memorial.ru/html/info.htm?id=1154758981) относится к убытию. Пустая выдача «Поиск.Ре» даже на [контрольное имя](https://poisk.re/search?query=Ломанов%20П%20Е&type=person_vpp) не устанавливает полноту базы.
+
 ### Попутчики Павла и проверка однофамильцев
 
 [Мариинск](research/maternal-mariinsk.ru.md) · [Красноярск](research/maternal-pavel-krasnoyarsk.ru.md) · [Журнал с поисковыми запросами, шифрами и условиями доступа](research/maternal-after-mariinsk-checks.tsv). Указатели к одному документу учитываются вместе.
@@ -482,6 +486,19 @@
 **Каталоги и ограничения.** [ГАКО](https://archive.admoblkaluga.ru/) не ответил на поиск по именам Петра Ломанова и Гавриила Волкова. В [Яндекс Архиве](https://yandex.ru/archive) и [FamilySearch](https://www.familysearch.org/search/catalog) свободный образ записи Юрьевского за 1903 год не найден. [ГА РФ](https://statearchive.ru/1324) упоминает [коллекцию воспоминаний](https://ost-west.memo.ru/). Доступ к материалам не подтверждён.
 
 **Контекст военного времени.** [Рассказ о медсестре М. И. Сучевой](https://ruskline.ru/analitika/2024/05/07/345_medsanbat) упоминает эвакуационное отделение 345 ОМСБ, но не Гавриила. [Очерк о Малоярославецком районе, с. 15](https://geoportal40.ru/memorial/about/doc/Malojaroslaveckij%20rajon.pdf#page=15) позволяет проверить географию Лукьянова и Рылова в октябре 1941 года. [Том 12](https://obd-memorial.ru/html/info.htm?id=406396245) остаётся библиографическим ориентиром. Поимённая проверка не завершена.
+
+### Межевание Лукьянова и Астреева
+
+[Девять частей села и проверка версии о дворе Шишкина](research/lukyanovo-mezhevanie.ru.md) · [Журнал, включая контрольные чтения и отказы доступа](research/maternal-mats-checks.tsv).
+
+| Источник | Наблюдение |
+| --- | --- |
+| РГАДА, ф. 1354, оп. 150, [ч. 1, кадр 6](https://rgada.info/poisk/index2.php?str=1354-opis_150-1&page=6&view=osd), [кадр 29](https://rgada.info/poisk/index2.php?str=1354-opis_150-1&page=29&view=osd) · [атлас 1782 года, с. 49](https://elib.shpl.ru/ru/nodes/100474#mode/inspect/page/295) | В описи у Астреева Лев Шишкин, у Лукьянова Григорий Замыцкий с прочими. Атлас среди совладельцев Лукьянова называет Льва Кондратьевича Шишкина. Отчества владельца Астреева в описи нет. |
+| РГАДА, ф. 1354, оп. 150, ч. 2, [кадры 33](https://rgada.info/poisk/index2.php?str=1354-opis_150-2&page=33&view=osd) и [34](https://rgada.info/poisk/index2.php?str=1354-opis_150-2&page=34&view=osd) | В рукописной описи на «Л» № 23–31 охватывают девять частей. Межи утверждены в 1848 году. Во второй и девятой частях Шишкина, в четвёртой и седьмой Безбородов, в пятой Замыцкий. Владелец двора Анны по этим строкам неизвестен. |
+| [Указатель ревизий](https://disk.yandex.ru/d/vr_2K20ce3-7xA), C470 · [ГАКО Ф-86/3/221](https://archive.admoblkaluga.ru/gako/object/435197437) · [Ф-273/1/226, двор 21](https://archive.admoblkaluga.ru/gako/object/97007687) | Для 1834 года Шишкин, л. 3, и Ельчанинов, л. 754, требуют проверки по подлиннику. В ведомости 1862 года двор относится к Мац. В указателе C258, C308, C353, C719 описан другой уезд, C683 упоминает Юрьевское. |
+| ГАКО, Ф-30, оп. 1, [д. 784](https://inv.velikie.org/archive/gako-kaluga/f-30/1/#case2923107), [2287](https://inv.velikie.org/archive/gako-kaluga/f-30/1/page3.htm#case2968650), [2288](https://inv.velikie.org/archive/gako-kaluga/f-30/1/page3.htm#case2968651) | В электронных описаниях Кудиново и Мац. Жалоба крестьян на надел и две уставные грамоты. Пока нет свидетельства перехода двора из Кудинова. |
+| [РГАДА, ф. 1354, оп. 252, ч. 1, PDF 41](https://rgada.info/opisi/1354-opis_252-1.pdf#page=41) | Справочная опись по Звенигородскому уезду, № 318, поз. 251. Сочетание «Рылова» и «Боровского уезда» требует географической проверки из-за указания на прежний Верейский уезд. |
+| [Справочные контакты ГАКО](https://archive.admoblkaluga.ru/gako/contacts) · [Порядок обращений](https://archive.admoblkaluga.ru/gako/rq/8157101) | Справочный адрес для уточнения стоимости. Для подачи заявления перечислены личный кабинет, личное обращение и Почта России. |
 
 ### Земельные дела Лукьянова и Рылова
 
