@@ -390,6 +390,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Владимир Гриднев |  |  |
 | Владимир Дмитриев | Vladimir Dmitriev |  |
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
+| Владимир Егорович Неустроев | Vladimir Egorovich Neustroev | Неустроев Владимир Егорович |
 | Владимир Иванович Неустроев | Vladimir Ivanovich Neustroev | Неустроев Владимир Иванович |
 | Владимир Немыкин | Vladimir Nemykin |  |
 | Владимир Неустроев | Vladimir Neustroev |  |
@@ -562,6 +563,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евфросиния Феодоровна | Evfrosiniya Feodorovna |  |
 | Евфросиния Яковлева | Evfrosiniya Yakovleva |  |
 | Егор | Egor |  |
+| Егор Алексеевич Неустроев | Egor Alekseevich Neustroev | Неустроев Егор Алексеевич |
 | Егор Анастасьевич Ревягин | Egor Anastasevich Revyagin | Ревягин Егор Анастасьевич |
 | Егор Андреевич Неустроев | Egor Andreevich Neustroev | Неустроев Егор Андреевич |
 | Егор Афанасьев | Yegor Afanasyev |  |
@@ -695,6 +697,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Павлов Сапожников | Ivan Pavlov Sapozhnikov | Сапожников Иван Павлов |
 | Иван Павлович Масленников | Ivan Pavlovich Maslennikov | Масленников Иван Павлович |
 | Иван Павлович Немыкин | Ivan Pavlovich Nemykin | Немыкин Иван Павлович |
+| Иван Павлович Неустроев | Ivan Pavlovich Neustroev | Неустроев Иван Павлович |
 | Иван Петров | Ivan Petrov |  |
 | Иван Петров Сурков | Ivan Petrov Surkov | Сурков Иван Петров |
 | Иван Покровский |  |  |

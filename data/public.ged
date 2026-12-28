@@ -40455,6 +40455,58 @@
 1 BIRT
 2 DATE 1941
 1 FAMC @F5896@
+0 @I6677@ INDI
+1 NAME Владимир Егорович /Неустроев/
+2 GIVN Владимир Егорович
+2 SURN Неустроев
+2 ROMN Vladimir Egorovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Egorovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6554@
+1 BIRT
+2 DATE 1915
+2 SOUR @S6554@
+1 NOTE В 1931 г. выслан из Рубцовского района в Кривошеинский. Указана Могочинская комендатура.
+2 CONT С 1931 г. работал на Усть-Чулымской лесобазе. Записан сыном главы семьи, код «к 1516».
+2 CONT Имя главы в карточке не приведено. Исход рассмотрения вопроса о правах 04.09.1936 требует сверки.
+2 SOUR @S6554@
+0 @I6678@ INDI
+1 NAME Егор Алексеевич /Неустроев/
+2 GIVN Егор Алексеевич
+2 SURN Неустроев
+2 ROMN Egor Alekseevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Alekseevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6555@
+1 BIRT
+2 DATE 1874
+2 SOUR @S6555@
+1 NOTE По Книге памяти родился в селе Золотуха, жил в спецпосёлке Федоровском Кривошеинского района.
+2 CONT Рабочий Кривошеинского леспромхоза. Оправдан и освобождён в декабре 1933 г.
+2 SOUR @S6555@
+0 @I6679@ INDI
+1 NAME Иван Павлович /Неустроев/
+2 GIVN Иван Павлович
+2 SURN Неустроев
+2 ROMN Ivan Pavlovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Pavlovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6555@
+1 BIRT
+2 DATE 1911
+2 SOUR @S6555@
+1 NOTE По Книге памяти родился и жил в деревне Тихомировке Асиновского района.
+2 CONT Реабилитирован 29 октября 1992 г.
+2 SOUR @S6555@
 0 @F5888@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6655@
@@ -46694,4 +46746,13 @@
 1 TITL «Мемориал». Алфавит по данным УВД Томской области. Пирожкова Варвара Яковлевна, 1905 г. р.
 1 PUBL Сузунский район. Спецпоселение в Томской области. В графе решения 12 декабря 1931 г.
 1 NOTE https://web.archive.org/web/20240223171012id_/https://lists.memo.ru/d26/f304.htm#n13
+0 @S6554@ SOUR
+1 TITL ГАТО. БД «Репрессированные». Неустроев Владимир Егорович, 1915 г. р.
+1 PUBL Указатель к ф. Р-193, оп. 1, д. 302. Могочинская комендатура, код семьи «к 1516».
+1 NOTE https://archtomsk.tomica.ru/object/922770
+1 NOTE https://archtomsk.tomica.ru/object/1356538
+0 @S6555@ SOUR
+1 TITL «Боль людская». Книга памяти. 2-е изд. Томск, 2016. Т. 2, с. 441.
+1 PUBL Статьи о Егоре Алексеевиче и Иване Павловиче Неустроевых. Печатный указатель.
+1 NOTE https://elib.tomsk.ru/elib/data/2018/2018-1598/2018-1598.pdf#page=442
 0 TRLR
