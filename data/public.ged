@@ -49479,6 +49479,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6666@
+1 SOUR @S6805@
 1 FAMS @F5925@
 0 @I6769@ INDI
 1 NAME Пелагия Титова
@@ -49491,6 +49492,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6666@
+1 SOUR @S6805@
 1 FAMS @F5925@
 0 @I6770@ INDI
 1 NAME Андрей Иванович /Глинских/
@@ -49792,10 +49794,14 @@
 1 HUSB @I6768@
 1 WIFE @I6769@
 1 MARR Y
+2 SOUR @S6805@
 2 SOUR @S6666@
 1 CHIL @I6770@
 2 SOUR @S6666@
 1 SOUR @S6666@
+1 CHIL @I6964@
+2 SOUR @S6805@
+1 SOUR @S6805@
 0 @F5926@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6771@
@@ -50204,6 +50210,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6676@
 1 SOUR @S6681@
+1 SOUR @S6795@
 1 FAMS @F5934@
 0 @I6796@ INDI
 1 NAME Фелицата Спиридонова
@@ -50217,6 +50224,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6676@
 1 SOUR @S6681@
+1 SOUR @S6795@
 1 FAMS @F5934@
 0 @I6797@ INDI
 1 NAME Владимир Дмитриевич /Глинских/
@@ -50342,12 +50350,16 @@
 1 MARR Y
 2 SOUR @S6681@
 2 SOUR @S6676@
+2 SOUR @S6795@
 1 CHIL @I6797@
 2 SOUR @S6676@
 1 CHIL @I6806@
 2 SOUR @S6681@
+1 CHIL @I6953@
+2 SOUR @S6795@
 1 SOUR @S6676@
 1 SOUR @S6681@
+1 SOUR @S6795@
 0 @F5935@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6799@
@@ -51315,6 +51327,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6693@
+1 SOUR @S6801@
 1 FAMS @F5960@
 0 @I6848@ INDI
 1 NAME Афанасия Кузмина
@@ -51328,6 +51341,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 _NAME_EVIDENCE HYPOTHESIS
 1 SOUR @S6693@
+1 SOUR @S6801@
 1 FAMS @F5960@
 0 @I6849@ INDI
 1 NAME Матрона Ивановна /Глинских/
@@ -51461,6 +51475,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6696@
+1 SOUR @S6803@
 1 FAMS @F5963@
 0 @I6857@ INDI
 1 NAME Евфимия Семенова
@@ -51472,8 +51487,8 @@
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
-1 _NAME_EVIDENCE HYPOTHESIS
 1 SOUR @S6696@
+1 SOUR @S6803@
 1 FAMS @F5963@
 0 @I6858@ INDI
 1 NAME Петр Степанович /Глинских/
@@ -51700,10 +51715,14 @@
 1 HUSB @I6847@
 1 WIFE @I6848@
 1 MARR Y
+2 SOUR @S6801@
 2 SOUR @S6693@
 1 CHIL @I6849@
 2 SOUR @S6693@
 1 SOUR @S6693@
+1 CHIL @I6962@
+2 SOUR @S6801@
+1 SOUR @S6801@
 0 @F5961@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6850@
@@ -51727,10 +51746,14 @@
 1 HUSB @I6856@
 1 WIFE @I6857@
 1 MARR Y
+2 SOUR @S6803@
 2 SOUR @S6696@
 1 CHIL @I6858@
 2 SOUR @S6696@
 1 SOUR @S6696@
+1 CHIL @I6963@
+2 SOUR @S6803@
+1 SOUR @S6803@
 0 @F5964@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6859@
@@ -53909,4 +53932,964 @@
 1 PUBL 1929–1930, 20 л. Скан описи. В записи о приёме на кадре 21 есть исключение для номеров 581–599.
 1 NOTE Сохранность дела не проверена. В заверительной записи на кадре 27 снятым с учёта указан № 446.
 1 NOTE https://altarchives.ru/inventory/466052719
+0 @I6949@ INDI
+1 NAME Иван Еремеевич /Клюкин/
+2 GIVN Иван Еремеевич
+2 SURN Клюкин
+2 ROMN Ivan Eremeevich /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Eremeevich
+3 SURN Klyukin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6790@
+1 SOUR @S6791@
+1 SOUR @S6792@
+1 SOUR @S6793@
+1 BIRT
+2 DATE 1884
+2 SOUR @S6790@
+1 OCCU Заведующий Светительским прииском «Кочкарьзолото»
+2 SOUR @S6792@
+1 EVEN
+2 TYPE Арест
+2 DATE 21 NOV 1937
+2 SOUR @S6792@
+1 DEAT
+2 DATE 9 JAN 1938
+2 NOTE Расстрелян в день приговора Военной коллегии Верховного суда СССР.
+2 SOUR @S6792@
+2 SOUR @S6793@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 19 JUL 1957
+2 SOUR @S6793@
+1 ASSO @I6950@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6790@
+2 SOUR @S6794@
+1 NOTE Проверить по делу Р-467/4/1593 точное место рождения, дату и имена родителей. В списке их нет.
+0 @I6950@ INDI
+1 NAME Иоанн Иеремиевич /Клюкин/
+2 GIVN Иоанн Иеремиевич
+2 SURN Клюкин
+2 ROMN Ioann Ieremievich /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Ieremievich
+3 SURN Klyukin
+1 NAME Иоанн
+2 TYPE aka
+2 GIVN Иоанн
+2 ROMN Ioann
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+2 SOUR @S6794@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6794@
+1 BIRT
+2 DATE 7 MAY 1884
+2 NOTE 25.04.1884 по старому стилю.
+2 SOUR @S6794@
+1 CHR
+2 DATE 8 MAY 1884
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 26.04.1884 по старому стилю.
+2 SOUR @S6794@
+1 NOTE В графе ребёнка Иоанн. Отчество и фамилия даны по отцу. Отождествление с Иваном Еремеевичем открыто.
+1 FAMC @F5993@
+0 @I6951@ INDI
+1 NAME Иеремия /Клюкин/
+2 GIVN Иеремия
+2 SURN Клюкин
+2 ROMN Ieremiya /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ieremiya
+3 SURN Klyukin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6794@
+1 FAMS @F5993@
+0 @I6952@ INDI
+1 NAME Ксения Ларионова
+2 GIVN Ксения Ларионова
+2 ROMN Kseniya Larionova
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Larionova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6794@
+1 FAMS @F5993@
+0 @I6953@ INDI
+1 NAME Иоанн Дмитриевич /Глинских/
+2 GIVN Иоанн Дмитриевич
+2 SURN Глинских
+2 ROMN Ioann Dmitrievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Dmitrievich
+3 SURN Glinskikh
+1 NAME Иоанн
+2 TYPE aka
+2 GIVN Иоанн
+2 ROMN Ioann
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+2 SOUR @S6795@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6795@
+1 BIRT
+2 DATE 21 SEP 1884
+2 NOTE 09.09.1884 по старому стилю.
+2 SOUR @S6795@
+1 CHR
+2 DATE 21 SEP 1884
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 09.09.1884 по старому стилю.
+2 SOUR @S6795@
+1 NOTE В графе ребёнка Иоанн. Отчество и фамилия приведены по отцу.
+1 FAMC @F5934@
+0 @F5993@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6951@
+1 WIFE @I6952@
+1 MARR Y
+2 SOUR @S6794@
+1 CHIL @I6950@
+2 SOUR @S6794@
+1 SOUR @S6794@
+0 @S6790@ SOUR
+1 TITL Объединённый государственный архив Челябинской области. Книга памяти жертв политических репрессий
+1 PUBL Именной указатель, Клюкин Иван Еремеевич, 1884. Поиск «Клюкин», строка 5 из 8.
+1 NOTE Место рождения в поздних границах, «Свердловская обл., Кировоградский район, В - Тагильский сельсовет».
+1 NOTE https://dbases.archive74.ru/victim/victim/index?VictimSearch%5Bsearch%5D=%D0%9A%D0%BB%D1%8E%D0%BA%D0%B8%D0%BD
+0 @S6791@ SOUR
+1 TITL РГАСПИ, ф. 17, оп. 171, д. 414, л. 123, с. 2, № 27. Клюкин Иван Еремеевич
+1 PUBL Список по Челябинской области. Первая категория. Датировка 3 января 1938 г. по Международному Мемориалу.
+1 NOTE Цифровой образ. Здесь назван человек, дата исполнения приговора на листе не указана.
+1 NOTE https://web.archive.org/web/20211124022346id_/https://stalin.memo.ru/disk/pictures/v06/17-171-414-123.jpg
+1 NOTE https://web.archive.org/web/20211124010202id_/https://stalin.memo.ru/lists/list348/#person-123-27-6
+0 @S6792@ SOUR
+1 TITL Международный Мемориал. Сталинские расстрельные списки. Клюкин Иван Еремеевич
+1 PUBL Карточка со ссылками на 7-й фонд ЦА ФСБ и Книгу памяти Челябинской области.
+1 NOTE Сессия Военной коллегии и расстрел 09.01.1938. Само дело не просмотрено.
+1 NOTE https://web.archive.org/web/20211124022345id_/https://stalin.memo.ru/persons/p20941/
+0 @S6793@ SOUR
+1 TITL Открытый список. Клюкин Иван Еремеевич (1884)
+1 PUBL По Книге памяти Челябинской области. Архивная ссылка в карточке — ГУ ОГАЧО, ф. Р-467, оп. 4, д. 1593.
+1 NOTE Реабилитация Военной коллегией Верховного суда СССР 19.07.1957. Подлинник решения не прочитан.
+1 NOTE https://ru.openlist.wiki/Клюкин_Иван_Еремеевич_%281884%29
+0 @S6794@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн, сын Иеремии Клюкина
+1 PUBL Ф. 6, оп. 7, д. 127, ч. I, л. 534 об.–535, м. № 38, 25 и 26 апреля 1884 г. Цифровой образ.
+1 NOTE Крестьянин Иеремия Клюкин и законная жена Ксения Ларионова. Девичья фамилия матери неизвестна.
+1 NOTE Отчество отца похоже на «Мокіевъ». Требуется сверка с венчанием, в имя не внесено.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049738/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049736/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049700/
+0 @S6795@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн, сын Димитрия Глинских
+1 PUBL Ф. 6, оп. 7, д. 127, ч. I, л. 560 об.–561, м. № 71, 9 сентября 1884 г. Цифровой образ.
+1 NOTE Димитрий Иоаннов Глинских и законная жена Фелицата Спиридонова. В 1881 и 1883 гг. у отца «Иванов».
+1 NOTE Совпадают супруги и восприемник Иван (Иоанн) Спиридонов. Восприемница здесь Мария Дмитриева Корюкова.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049780/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049700/
+0 @I6954@ INDI
+1 NAME Антоний Феодоров /Клюкин/
+2 GIVN Антоний Феодоров
+2 SURN Клюкин
+2 ROMN Antoniy Feodorov /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Antoniy Feodorov
+3 SURN Klyukin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6796@
+1 SOUR @S6797@
+1 DEAT
+2 DATE 15 DEC 1884
+2 NOTE 03.12.1884 по старому стилю.
+2 SOUR @S6797@
+1 NOTE Погребение 05.12.1884 по старому стилю.
+1 BURI
+2 DATE 17 DEC 1884
+1 SOUR @S6797@
+1 FAMS @F5994@
+0 @I6955@ INDI
+1 NAME Николай Антонович /Клюкин/
+2 GIVN Николай Антонович
+2 SURN Клюкин
+2 ROMN Nikolay Antonovich /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Antonovich
+3 SURN Klyukin
+1 NAME Николай
+2 TYPE aka
+2 GIVN Николай
+2 ROMN Nikolay
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay
+2 SOUR @S6796@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6796@
+1 DEAT
+2 DATE 17 MAY 1884
+2 NOTE 05.05.1884 по старому стилю.
+2 SOUR @S6796@
+1 NOTE Погребение 07.05.1884 по старому стилю.
+1 BURI
+2 DATE 19 MAY 1884
+1 SOUR @S6796@
+1 NOTE Имя в метрике — Николай. Отчество и фамилия приведены по отцу.
+1 FAMC @F5994@
+0 @F5994@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6954@
+1 CHIL @I6955@
+2 SOUR @S6796@
+1 SOUR @S6796@
+0 @S6796@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Николай, сын Антония Феодорова Клюкина, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 624 об.–625, м. № 26. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049943/
+1 NOTE 5 и 7 мая. Возраст два часа. Мать не указана.
+0 @S6797@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Антоний Феодоров Клюкин, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 646 об.–647, м. № 61. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049987/
+1 NOTE 3 и 5 декабря. Возраст 48 лет. ФИО, сословие и завод совпадают с записью о Николае.
+0 @I6956@ INDI
+1 NAME Харлампий Моисеев /Меринов/
+2 GIVN Харлампий Моисеев
+2 SURN Меринов
+2 ROMN Kharlampiy Moiseev /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Kharlampiy Moiseev
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6812@
+1 SOUR @S6798@
+1 ASSO @I5988@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6812@
+2 SOUR @S6798@
+2 SOUR @S5378@
+1 FAMS @F5995@
+0 @I6957@ INDI
+1 NAME Иоанн Харлампиевич /Меринов/
+2 GIVN Иоанн Харлампиевич
+2 SURN Меринов
+2 ROMN Ioann Kharlampievich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Kharlampievich
+3 SURN Merinov
+1 NAME Иоанн
+2 TYPE aka
+2 GIVN Иоанн
+2 ROMN Ioann
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+2 SOUR @S6812@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6812@
+1 BIRT
+2 DATE 12 JUN 1883
+2 NOTE 31.05.1883 по старому стилю.
+2 SOUR @S6812@
+1 CHR
+2 DATE 12 JUN 1883
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 31.05.1883 по старому стилю.
+2 SOUR @S6812@
+1 DEAT
+2 DATE 14 JUN 1884
+2 NOTE 02.06.1884 по старому стилю.
+2 SOUR @S6798@
+1 NOTE Погребение 04.06.1884 по старому стилю.
+1 BURI
+2 DATE 16 JUN 1884
+1 SOUR @S6798@
+1 NOTE Имя в метрике — Иоанн. Отчество и фамилия приведены по отцу.
+1 FAMC @F5995@
+0 @F5995@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6956@
+1 WIFE @I6976@
+1 MARR Y
+2 SOUR @S6812@
+1 CHIL @I6957@
+2 SOUR @S6812@
+1 SOUR @S6812@
+1 SOUR @S6798@
+0 @S6798@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн, сын Харлампия Моисеева Меринова, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 629 об.–630, м. № 31. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049955/
+1 NOTE 2 и 4 июня. Один год. Мать не записана. Отчество отца в рукописи читается как Моисеев.
+1 NOTE Совпадение отца с Харлампием из карточки 15134 требует сверки. Родство с Петром из записи не следует.
+0 @I6958@ INDI
+1 NAME Андриан Иоаннов /Меринов/
+2 GIVN Андриан Иоаннов
+2 SURN Меринов
+2 ROMN Andrian Ioannov /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrian Ioannov
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6799@
+1 ASSO @I6017@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6799@
+2 SOUR @S5394@
+1 FAMS @F5996@
+0 @I6959@ INDI
+1 NAME Александра Андриановна /Меринова/
+2 GIVN Александра Андриановна
+2 SURN Меринова
+2 ROMN Aleksandra Andrianovna /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Andrianovna
+3 SURN Merinova
+1 NAME Александра
+2 TYPE aka
+2 GIVN Александра
+2 ROMN Aleksandra
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra
+2 SOUR @S6799@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _PUBLIC Y
+1 SOUR @S6799@
+1 DEAT
+2 DATE 25 MAY 1884
+2 NOTE 13.05.1884 по старому стилю.
+2 SOUR @S6799@
+1 NOTE Погребение 15.05.1884 по старому стилю.
+1 BURI
+2 DATE 27 MAY 1884
+1 SOUR @S6799@
+1 NOTE Имя в метрике — Александра. Отчество и фамилия приведены по отцу.
+1 FAMC @F5996@
+0 @F5996@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6958@
+1 CHIL @I6959@
+2 SOUR @S6799@
+1 SOUR @S6799@
+0 @S6799@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Александра, дочь Меринова, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 625 об., продолжение на л. 627, ж. № 19. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049945/
+1 NOTE 13 и 15 мая. Имя отца читается как Андриан Иоаннов. Отчество дочери предварительное.
+1 NOTE Сопоставить с отцом Матвея из венчания 1894 г. В нумерации пропущен л. 626.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049947/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049948/
+0 @I6960@ INDI
+1 NAME Антония Афанасиева /Меринова/
+2 GIVN Антония Афанасиева
+2 SURN Меринова
+2 ROMN Antoniya Afanasieva /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Antoniya Afanasieva
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6800@
+1 FAMS @F5997@
+0 @I6961@ INDI
+1 NAME Адриан /Меринов/
+2 GIVN Адриан
+2 SURN Меринов
+2 ROMN Adrian /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Adrian
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6800@
+1 DEAT
+2 DATE 20 DEC 1884
+2 NOTE 08.12.1884 по старому стилю.
+2 SOUR @S6800@
+1 NOTE Погребение 10.12.1884 по старому стилю.
+1 BURI
+2 DATE 22 DEC 1884
+1 SOUR @S6800@
+1 NOTE Фамилия по матери. Отец не назван.
+1 FAMC @F5997@
+0 @F5997@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6960@
+1 CHIL @I6961@
+2 SOUR @S6800@
+1 SOUR @S6800@
+0 @S6800@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Адриан, сын Антонии Афанасиевой Мериновой, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 647 об.–648, м. № 63. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049989/
+1 NOTE 8 и 10 декабря. Возраст один год. Названа только мать.
+0 @I6962@ INDI
+1 NAME Павел Иванович /Глинских/
+2 GIVN Павел Иванович
+2 SURN Глинских
+2 ROMN Pavel Ivanovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Ivanovich
+3 SURN Glinskikh
+1 NAME Павел
+2 TYPE aka
+2 GIVN Павел
+2 ROMN Pavel
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel
+2 SOUR @S6801@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6801@
+1 SOUR @S6802@
+1 BIRT
+2 DATE 27 DEC 1884
+2 NOTE 15.12.1884 по старому стилю.
+2 SOUR @S6801@
+1 CHR
+2 DATE 27 DEC 1884
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 15.12.1884 по старому стилю.
+2 SOUR @S6801@
+1 DEAT
+2 DATE 5 JAN 1885
+2 NOTE 24.12.1884 по старому стилю.
+2 SOUR @S6802@
+1 NOTE Погребение 26.12.1884 по старому стилю.
+1 BURI
+2 DATE 7 JAN 1885
+1 SOUR @S6802@
+1 NOTE Имя в метрике — Павел. Отчество и фамилия приведены по отцу.
+1 FAMC @F5960@
+0 @S6801@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Павел Глинских, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. I, л. 580 об.–581, м. № 105. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049825/
+1 NOTE 15 декабря. Иоанн Иоаннов Глинских и его законная жена Афанасия Кузмина.
+1 NOTE Ср. Матрону в 1882 г. Уточняется чтение имени и отчества матери.
+0 @S6802@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Павел, сын Иоанна Иоаннова Глинских, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 649 об.–650, м. № 68. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049993/
+1 NOTE 24 и 26 декабря. Возраст одна неделя, по датам девять дней. Сопоставлены отец и рождение № 105.
+0 @I6963@ INDI
+1 NAME Мария Степановна /Глинских/
+2 GIVN Мария Степановна
+2 SURN Глинских
+2 ROMN Mariya Stepanovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Stepanovna
+3 SURN Glinskikh
+1 NAME Мария
+2 TYPE aka
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+2 SOUR @S6803@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6803@
+1 SOUR @S6804@
+1 BIRT
+2 DATE 3 APR 1884
+2 NOTE 22.03.1884 по старому стилю.
+2 SOUR @S6803@
+1 CHR
+2 DATE 6 APR 1884
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 25.03.1884 по старому стилю.
+2 SOUR @S6803@
+1 DEAT
+2 DATE 31 DEC 1884
+2 NOTE 19.12.1884 по старому стилю.
+2 SOUR @S6804@
+1 NOTE Погребение 21.12.1884 по старому стилю.
+1 BURI
+2 DATE 2 JAN 1885
+1 SOUR @S6804@
+1 NOTE Имя в метрике — Мария. Отчество и фамилия приведены по отцу.
+1 FAMC @F5963@
+0 @S6803@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Мария, дочь Стефана Глинских, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. I, л. 526 об.–527, ж. № 14. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049722/
+1 NOTE 22 и 25 марта. Стефан Иоаннов Глинских и его законная жена Евфимия Симеонова.
+1 NOTE В 1882 г. у Петра в этом приходе формы Степан Иванов и Евфимия Семенова.
+0 @S6804@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Мария, дочь Стефана Иоаннова Глинских, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 647 об.–648, ж. № 49. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049989/
+1 NOTE 19 и 21 декабря. Возраст девять месяцев, совпадает с мартовским рождением № 14.
+0 @I6964@ INDI
+1 NAME Стефан Иванович /Глинских/
+2 GIVN Стефан Иванович
+2 SURN Глинских
+2 ROMN Stefan Ivanovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan Ivanovich
+3 SURN Glinskikh
+1 NAME Стефан
+2 TYPE aka
+2 GIVN Стефан
+2 ROMN Stefan
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan
+2 SOUR @S6805@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6805@
+1 BIRT
+2 DATE 5 APR 1884
+2 NOTE 24.03.1884 по старому стилю.
+2 SOUR @S6805@
+1 CHR
+2 DATE 6 APR 1884
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 25.03.1884 по старому стилю.
+2 SOUR @S6805@
+1 NOTE Имя в метрике — Стефан. Отчество и фамилия приведены по отцу.
+1 FAMC @F5925@
+0 @S6805@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Стефан, сын Иоанна Глинских, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. I, л. 526 об.–527, м. № 26. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049722/
+1 NOTE 24 и 25 марта. Иоанн Алексиев Глинских и Пелагия Титова, те же родители у Андрея в 1894 г.
+0 @I6965@ INDI
+1 NAME Егор Васильев /Глинских/
+2 GIVN Егор Васильев
+2 SURN Глинских
+2 ROMN Egor Vasilev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Vasilev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6806@
+1 SOUR @S6807@
+1 FAMS @F5998@
+0 @I6966@ INDI
+1 NAME Неонилла Исидорова
+2 GIVN Неонилла Исидорова
+2 ROMN Neonilla Isidorova
+3 TYPE Cyrillic transliteration
+3 GIVN Neonilla Isidorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6806@
+1 SOUR @S6807@
+1 FAMS @F5998@
+0 @I6967@ INDI
+1 NAME Ксения Егоровна /Глинских/
+2 GIVN Ксения Егоровна
+2 SURN Глинских
+2 ROMN Kseniya Egorovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Egorovna
+3 SURN Glinskikh
+1 NAME Ксения
+2 TYPE aka
+2 GIVN Ксения
+2 ROMN Kseniya
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya
+2 SOUR @S6806@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6806@
+1 BIRT
+2 DATE 25 JAN 1883
+2 NOTE 13.01.1883 по старому стилю.
+2 SOUR @S6806@
+1 CHR
+2 DATE 26 JAN 1883
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 14.01.1883 по старому стилю.
+2 SOUR @S6806@
+1 NOTE Имя в метрике — Ксения. Отчество и фамилия приведены по отцу.
+1 FAMC @F5998@
+0 @I6968@ INDI
+1 NAME Мария Георгиевна /Глинских/
+2 GIVN Мария Георгиевна
+2 SURN Глинских
+2 ROMN Mariya Georgievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Georgievna
+3 SURN Glinskikh
+1 NAME Мария
+2 TYPE aka
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+2 SOUR @S6807@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6807@
+1 BIRT
+2 DATE 2 APR 1884
+2 NOTE 21.03.1884 по старому стилю.
+2 SOUR @S6807@
+1 CHR
+2 DATE 3 APR 1884
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 22.03.1884 по старому стилю.
+2 SOUR @S6807@
+1 NOTE Имя в метрике — Мария. Отчество и фамилия приведены по отцу.
+1 FAMC @F5998@
+0 @F5998@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6965@
+1 WIFE @I6966@
+1 MARR Y
+2 SOUR @S6806@
+2 SOUR @S6807@
+1 CHIL @I6967@
+2 SOUR @S6806@
+1 CHIL @I6968@
+2 SOUR @S6807@
+1 SOUR @S6806@
+1 SOUR @S6807@
+0 @S6806@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Ксения Глинских, 1883
+1 PUBL Ф. 6, оп. 7, д. 118, ч. I, л. 492 об.–493, ж. № 3. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2291821/
+1 NOTE 13 и 14 января. Егор Васильев Глинских и законная жена Неонилла Исидорова.
+0 @S6807@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Мария, дочь Георгия Васильева Глинских, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. I, л. 525 об.–526, ж. № 13. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049721/
+1 NOTE 21 и 22 марта. Та же супружеская пара, что в № 3 за 1883 г. Здесь отец Георгий, мать Неонилла Исидорова.
+0 @I6969@ INDI
+1 NAME Георгий Иоаннов /Глинских/
+2 GIVN Георгий Иоаннов
+2 SURN Глинских
+2 ROMN Georgiy Ioannov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy Ioannov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6808@
+1 FAMS @F5999@
+0 @I6970@ INDI
+1 NAME Мария Георгиевна /Глинских/
+2 GIVN Мария Георгиевна
+2 SURN Глинских
+2 ROMN Mariya Georgievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Georgievna
+3 SURN Glinskikh
+1 NAME Мария
+2 TYPE aka
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+2 SOUR @S6808@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6808@
+1 DEAT
+2 DATE 30 AUG 1884
+2 NOTE 18.08.1884 по старому стилю.
+2 SOUR @S6808@
+1 NOTE Погребение 20.08.1884 по старому стилю.
+1 BURI
+2 DATE 1 SEP 1884
+1 SOUR @S6808@
+1 NOTE Имя в метрике — Мария. Отчество и фамилия приведены по отцу.
+1 FAMC @F5999@
+0 @F5999@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6969@
+1 CHIL @I6970@
+2 SOUR @S6808@
+1 SOUR @S6808@
+0 @S6808@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Мария, дочь Георгия Иоаннова Глинских, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 638 об.–639, ж. № 35. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049973/
+1 NOTE 18 и 20 августа. Указано 10 лет. У отца мартовской Марии другое отчество.
+0 @I6971@ INDI
+1 NAME Тарасий Прокопиев /Глинских/
+2 GIVN Тарасий Прокопиев
+2 SURN Глинских
+2 ROMN Tarasiy Prokopiev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Tarasiy Prokopiev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6809@
+1 FAMS @F6000@
+0 @I6972@ INDI
+1 NAME Мария Тарасовна /Глинских/
+2 GIVN Мария Тарасовна
+2 SURN Глинских
+2 ROMN Mariya Tarasovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Tarasovna
+3 SURN Glinskikh
+1 NAME Мария
+2 TYPE aka
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+2 SOUR @S6809@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _PUBLIC Y
+1 SOUR @S6809@
+1 DEAT
+2 DATE 6 DEC 1884
+2 NOTE 24.11.1884 по старому стилю.
+2 SOUR @S6809@
+1 NOTE Погребение 26.11.1884 по старому стилю.
+1 BURI
+2 DATE 8 DEC 1884
+1 SOUR @S6809@
+1 NOTE Имя в метрике — Мария. Отчество и фамилия приведены по отцу.
+1 FAMC @F6000@
+0 @F6000@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6971@
+1 CHIL @I6972@
+2 SOUR @S6809@
+1 SOUR @S6809@
+0 @S6809@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Мария, дочь Глинских, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 644 об.–645, ж. № 44. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049984/
+1 NOTE 24 и 26 ноября. Имя отца предварительно читается как Тарасий Прокопиев. Отчество дочери по этому чтению.
+0 @I6973@ INDI
+1 NAME Иоанн /Поляков/
+2 GIVN Иоанн
+2 SURN Поляков
+2 ROMN Ioann /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+3 SURN Polyakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6810@
+1 SOUR @S6811@
+1 FAMS @F6001@
+1 FAMS @F6002@
+0 @I6974@ INDI
+1 NAME Александра Кирилова
+2 GIVN Александра Кирилова
+2 ROMN Aleksandra Kirilova
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Kirilova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6810@
+1 DEAT
+2 DATE 10 JUL 1884
+2 NOTE 28.06.1884 по старому стилю.
+2 SOUR @S6810@
+1 NOTE Погребение 30.06.1884 по старому стилю.
+1 BURI
+2 DATE 12 JUL 1884
+1 SOUR @S6810@
+1 FAMS @F6001@
+0 @I6975@ INDI
+1 NAME Александр Иванович /Поляков/
+2 GIVN Александр Иванович
+2 SURN Поляков
+2 ROMN Aleksandr Ivanovich /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ivanovich
+3 SURN Polyakov
+1 NAME Александр
+2 TYPE aka
+2 GIVN Александр
+2 ROMN Aleksandr
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+2 SOUR @S6811@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _PUBLIC Y
+1 SOUR @S6811@
+1 DEAT
+2 DATE 10 AUG 1884
+2 NOTE 29.07.1884 по старому стилю.
+2 SOUR @S6811@
+1 NOTE Погребение 31.07.1884 по старому стилю.
+1 BURI
+2 DATE 12 AUG 1884
+1 SOUR @S6811@
+1 NOTE Имя в метрике — Александр. Отчество и фамилия приведены по отцу.
+1 FAMC @F6002@
+0 @F6001@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6973@
+1 WIFE @I6974@
+1 MARR Y
+2 SOUR @S6810@
+1 SOUR @S6810@
+0 @F6002@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6973@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6975@
+2 SOUR @S6811@
+1 SOUR @S6811@
+0 @S6810@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Александра Кирилова, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 632 об.–633, ж. № 27. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049961/
+1 NOTE 28 и 30 июня. Жена Иоанна, фамилия мужа читается как Поляков. Его отчество требует уточнения.
+1 NOTE Её материнство по отношению к Александру не установлено. Проверить рождение в июне.
+0 @S6811@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Александр, сын Иоанна, 1884
+1 PUBL Ф. 6, оп. 7, д. 127, ч. III, л. 635 об.–636, м. № 40. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2049966/
+1 NOTE 29 и 31 июля. Один месяц. У отца совпадает написание имени, отчества и фамилии с мужем в № 27.
+1 NOTE Чтение фамилии Поляков предварительное. Имя матери не приведено.
+0 @I6976@ INDI
+1 NAME Пелагия Ларионова
+2 GIVN Пелагия Ларионова
+2 ROMN Pelagiya Larionova
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Larionova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6812@
+1 FAMS @F5995@
+0 @S6812@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн Меринов, 1883
+1 PUBL Ф. 6, оп. 7, д. 118, ч. I, л. 522 об.–523, м. № 41. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2291852/
+1 NOTE 31 мая. Крестьянин Харлампий Моисеев Меринов и законная жена Пелагия Ларионова. Девичья фамилия неизвестна.
+1 NOTE Имя сына, ФИО отца, завод и возраст согласуются с записью о смерти № 31 в июне 1884 г.
+0 @I6977@ INDI
+1 NAME Всеволод Алексеев /Меринов/
+2 GIVN Всеволод Алексеев
+2 SURN Меринов
+2 ROMN Vsevolod Alekseev /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vsevolod Alekseev
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6813@
+1 FAMS @F6003@
+0 @I6978@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6813@
+1 FAMS @F6003@
+0 @I6979@ INDI
+1 NAME Петр Всеволодович /Меринов/
+2 GIVN Петр Всеволодович
+2 SURN Меринов
+2 ROMN Petr Vsevolodovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Vsevolodovich
+3 SURN Merinov
+1 NAME Петр
+2 TYPE aka
+2 GIVN Петр
+2 ROMN Petr
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+2 SOUR @S6813@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6813@
+1 BIRT
+2 DATE 6 JUL 1883
+2 NOTE 24.06.1883 по старому стилю.
+2 SOUR @S6813@
+1 CHR
+2 DATE 7 JUL 1883
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 25.06.1883 по старому стилю.
+2 SOUR @S6813@
+1 NOTE Имя в метрике — Петр. Отчество и фамилия приведены по отцу.
+1 FAMC @F6003@
+0 @F6003@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6977@
+1 WIFE @I6978@
+1 MARR Y
+2 SOUR @S6813@
+1 CHIL @I6979@
+2 SOUR @S6813@
+1 SOUR @S6813@
+0 @S6813@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Петр Меринов, 1883
+1 PUBL Ф. 6, оп. 7, д. 118, ч. I, л. 528 об.–529, м. № 51. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2291858/
+1 NOTE 24 и 25 июня. Крестьянин Всеволод Алексеев Меринов и законная жена Анна.
+1 NOTE Отчество матери похоже на Авраамиева, в имя не перенесено. У Петра из карточки 15134 другое отчество.
 0 TRLR
