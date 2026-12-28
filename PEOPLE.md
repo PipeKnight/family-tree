@@ -500,6 +500,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Георгий Григорьевич Матвеев | Georgiy Grigoryevich Matveev | Матвеев Георгий Григорьевич |
 | Георгий Иванов | Georgiy Ivanov |  |
 | Георгий Иванович Глинских | Georgiy Ivanovich Glinskikh | Глинских Георгий Иванович |
+| Георгий Неустроев | Georgiy Neustroev |  |
 | Глафира Семеновна Лупашина | Glafira Semenovna Lupashina | Лупашина Глафира Семеновна |
 | Глафира Семеновна Хохлова | Glafira Semenovna Khokhlova | Хохлова Глафира Семеновна |
 | Гликерия Васильевна Горшкова | Glikeriya Vasilyevna | Горшкова Гликерия Васильевна |

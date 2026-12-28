@@ -53721,4 +53721,28 @@
 1 NOTE Село и состав семьи в карточке не указаны. Проверить отчество, год рождения и сведения об отправке семьи.
 1 NOTE https://altarchives.ru/case/531716959
 1 NOTE https://altarchives.ru/inventory/466061719?page=40&size=20
+0 @I6941@ INDI
+1 NAME Георгий /Неустроев/
+2 GIVN Георгий
+2 SURN Неустроев
+2 ROMN Georgiy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6782@
+1 ASSO @I6939@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6782@
+2 SOUR @S6780@
+0 @S6782@ SOUR
+1 TITL «Красное знамя», Томск, № 218 от 5 ноября 1949 г., с. 2. М. Кузнецов, «Выше урожайность — больше хлеба государству»
+1 PUBL Георгий Неустроев и Аня Хорева в семеноводческом звене колхоза «Красный восток», Тихомировка Асиновского района.
+1 NOTE В № 162 от 19 августа в том же колхозе среди молодёжи указаны Григорий Неустроев и Анна Хорева.
+1 NOTE Имена различаются. Ни отчества, ни возраста нет. Проверить по списку членов артели за 1949 г.
+1 NOTE https://www.lib.tsu.ru/mminfo/2012/000024359/1949/1949_218.pdf#page=2
+1 NOTE https://www.lib.tsu.ru/mminfo/2012/000024359/1949/1949_162.pdf#page=1
 0 TRLR
