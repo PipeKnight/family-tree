@@ -766,7 +766,7 @@ MILITARY_RECORD = re.compile(
     r"https://(?:obd-memorial\.ru/html/info\.htm\?id=[0-9]+"
     r"|pamyat-naroda\.ru/heroes/[a-z_0-9-]+/"
     r"|vov\.mos\.ru/collections/moscow-defense/local-air-defense-soldiers/[а-яё]+(?:-[а-яё]+)*_[0-9a-f]{5}"
-    r"|podvignaroda\.ru/\?#id=[0-9]+&tab=navDetailManAward"
+    r"|podvignaroda\.ru/\?#id=[0-9]+&tab=navDetailMan(?:Award|Card|Ubil)"
     r"|gwar\.mil\.ru/(?:heroes/[a-z_0-9]+/|cdn/imagesfww/KartotekaPoter/[0-9]+_[A-Z]/[0-9]+\.jpg)"
     r"|archive\.admoblkaluga\.ru/gako/object/[0-9]+"
     r"|ais\.arhivpnz\.ru/Pages/StorageFiles/StorageFilesList\.aspx\?ItemId=[0-9]+&ItemType=5"

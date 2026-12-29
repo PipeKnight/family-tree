@@ -190,6 +190,23 @@ class RendererTests(unittest.TestCase):
         self.assertIn("12 января 1942", boris["detail"])
         self.assertIn("Жихарево", boris["place"])
         self.assertFalse(people["p1357"].get("deathRecorded", False))
+        mikhail = people["p1364"]
+        self.assertEqual(mikhail["name"], "Михаил Филиппович Немыкин")
+        events = {e["date"]: e for e in mikhail["militaryEvents"]}
+        for day, record, tab in (
+            ("1936", 1274507234, "Card"),
+            ("25 JUN 1941", 29637764, "Award"),
+            ("29 AUG 1943", 21136092, "Award"),
+            ("20 MAY 1945", 29637764, "Award"),
+            ("6 APR 1985", 1512830741, "Ubil"),
+        ):
+            url = f"https://podvignaroda.ru/?#id={record}&tab=navDetailMan{tab}"
+            self.assertEqual(events[day]["source"], url)
+            for bad in (url + "&extra=1", url + "Other", url.replace(".ru/", ".ru.example/")):
+                self.assertIsNone(renderer.MILITARY_RECORD.fullmatch(bad))
+        self.assertIn("22856050", events["4 AUG 1944"]["source"])
+        self.assertIn("Раменского", events["4 AUG 1944"]["title"])
+        self.assertNotIn("29 AUG 1943", [e["date"] for e in people["p1355"]["militaryEvents"]])
         ivan = people["p2042"]
         self.assertEqual(ivan["birth"], {"date": "1917", "place": "Авдеевка"})
         self.assertEqual([e["source"] for e in ivan["militaryEvents"]], [
