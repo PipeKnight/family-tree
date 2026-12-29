@@ -37161,6 +37161,7 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6221@
 2 SOUR @S6222@
+1 SOUR @S7378@
 0 @I6479@ INDI
 1 NAME Ефим Петрович /Неустроев/
 2 GIVN Ефим Петрович
@@ -69392,12 +69393,15 @@
 1 SOUR @S7355@
 1 BIRT
 2 DATE 1911
+2 SOUR @S7368@
 2 SOUR @S7355@
 1 EVEN
 2 TYPE Высылка из села Битки в плотбище Победа
 2 DATE 1931
 2 SOUR @S7355@
 1 FAMC @F6157@
+1 SEX F
+1 SOUR @S7368@
 0 @I7533@ INDI
 1 NAME Александр /Слоботчиков/
 2 GIVN Александр
@@ -69500,4 +69504,252 @@
 3 PAGE С. 3, «Семьи маяков». Супруги Пирожковы. Дата и место брака не приведены.
 1 _STATUS CONFIRMED
 1 SOUR @S7367@
+0 @S7368@ SOUR
+1 TITL Мяхотина Валентина Сергеевна, 1911. Битки
+1 PUBL ГАНО, № 386875. Указатель по Книге памяти Новосибирской области, вып. 3.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/386875/
+1 NOTE Битки указаны как место проживания. Это другое представление того же издания, что в № 1599756 «Мемориала».
+0 @S7369@ SOUR
+1 TITL Слободчиков Иннокентий Сергеевич, 1915
+1 PUBL ГАНО, № 388196. Указатель по Книге памяти Новосибирской области, вып. 3.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/388196/
+1 NOTE Графа о проживании указывает село Битковское Барнаульского уезда. Место рождения не заполнено.
+0 @S7370@ SOUR
+1 TITL Слободчиков Иннокентий Сергеевич, 1915. Парабельский район
+1 PUBL «Открытый список» по Книге памяти Новосибирской области и сведениям УВД Томской области.
+1 NOTE https://ru.openlist.wiki/Слободчиков_Иннокентий_Сергеевич_%281915%29
+1 NOTE В 1931 г. выслан в Парабельский район, снят с учёта в 1941 г. В записи Валентины Мяхотиной другой район.
+0 @S7371@ SOUR
+1 TITL Слободчиков Иннокентий Серг., 1915
+1 PUBL «Бессмертный барак». Томский список репрессированных. Отчество сокращено.
+1 NOTE https://bessmertnybarak.com/books/person/1411048/
+0 @S7372@ SOUR
+1 TITL Ненахов Мелентий Ефимович и его жена Евдокия Потаповна
+1 PUBL «Мемориал», № 1599806. Книга памяти Новосибирской области, вып. 3. Сохранённая копия карточки.
+1 NOTE https://web.archive.org/web/20211128140655id_/https://base.memo.ru/person/show/1599806
+1 NOTE Малышево Сузунского района, 1931 г. Муж снят с учёта в 1932 г. Жена передана на иждивение в 1932 г.
+0 @S7373@ SOUR
+1 TITL Ненахов Мелентий Ефимович, 1866
+1 PUBL ГАНО, № 386932. Указатель по Книге памяти Новосибирской области, вып. 3. Та же публикация.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/386932/
+0 @S7374@ SOUR
+1 TITL Ненахов Мелентий Ефимович, 1866
+1 PUBL «Бессмертный барак». Томский список репрессированных. Именная запись без указания семьи.
+1 NOTE https://bessmertnybarak.com/books/person/1375137/
+0 @S7375@ SOUR
+1 TITL Ненахова Евдокия Потаповна, 1868
+1 PUBL «Бессмертный барак». Томский список репрессированных. Именная запись без указания мужа.
+1 NOTE https://bessmertnybarak.com/books/person/1375142/
+0 @S7376@ SOUR
+1 TITL Мелентий Ефимович Ненахов. Анкеты 1917 года
+1 PUBL ГААК, именной указатель переписи. Малышево Малышевской волости Барнаульского уезда.
+1 NOTE https://altarchives.ru/census1917/675344535
+1 NOTE Дата поселения по указателю — 1906. Имена членов двора и возраст главы не указаны. Анкета не просмотрена.
+0 @S7377@ SOUR
+1 TITL ГАНО, ф. Р-47, оп. 3, д. 1463. Ненахов Мелентий Ефимович
+1 PUBL Запсибкрайисполком, 1936 г., 28 л. Заголовок в каталоге, без села и возраста.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/documents/417086469
+0 @S7378@ SOUR
+1 TITL ГАНО, ф. Р-47, оп. 3. Именные дела, страница 74
+1 PUBL Каталог Запсибкрайисполкома. Дела 1461–1463. Территориальная привязка требует проверки.
+1 NOTE https://gisarchive.nso.ru/archives/novosib/inventories/414522491?page=74
+1 NOTE Ефим Петрович Неустроев, Михаил Носов и Мелентий Ефимович Ненахов. Порядок дел не устанавливает родство.
+0 @S7379@ SOUR
+1 TITL Битковское, Благовещенская церковь
+1 PUBL Справочник приходов «Алтай-генеалогия». Битковское и Битки.
+1 NOTE https://asp.altaigen.ru/altaimap/cerkov/blagoveshchenskaya-bitkovskoe-ch185/
+0 @I7539@ INDI
+1 NAME Иннокентий Сергеевич /Слободчиков/
+2 GIVN Иннокентий Сергеевич
+2 SURN Слободчиков
+2 ROMN Innokentiy Sergeevich /Slobodchikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Innokentiy Sergeevich
+3 SURN Slobodchikov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7369@
+1 SOUR @S7370@
+1 SOUR @S7371@
+1 SOUR @S7379@
+1 SEX M
+1 BIRT
+2 DATE 1915
+2 SOUR @S7369@
+2 SOUR @S7371@
+1 EVEN
+2 TYPE Высылка в Парабельский район
+2 DATE 1931
+2 SOUR @S7370@
+1 EVEN
+2 TYPE Снятие с учёта
+2 DATE 1941
+2 SOUR @S7370@
+1 NOTE В ГАНО место проживания — село Битковское. Связь со Слоботчиковым из семьи Валентины Мяхотиной не установлена.
+0 @I7540@ INDI
+1 NAME Мелентий Ефимович /Ненахов/
+2 GIVN Мелентий Ефимович
+2 SURN Ненахов
+2 ROMN Melentiy Efimovich /Nenakhov/
+3 TYPE Cyrillic transliteration
+3 GIVN Melentiy Efimovich
+3 SURN Nenakhov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7372@
+1 SOUR @S7373@
+1 SOUR @S7374@
+1 SEX M
+1 BIRT
+2 DATE 1866
+2 SOUR @S7372@
+2 SOUR @S7373@
+1 EVEN
+2 TYPE Высылка из Малышева
+2 DATE 1931
+2 SOUR @S7372@
+1 EVEN
+2 TYPE Снятие с учёта
+2 DATE 1932
+2 SOUR @S7372@
+1 FAMS @F6160@
+1 ASSO @I7545@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7377@
+2 SOUR @S7372@
+2 SOUR @S7378@
+1 ASSO @I7546@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7376@
+2 SOUR @S7372@
+0 @I7541@ INDI
+1 NAME Евдокия Потаповна /Ненахова/
+2 GIVN Евдокия Потаповна
+2 SURN Ненахова
+2 ROMN Evdokiya Potapovna /Nenakhova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Potapovna
+3 SURN Nenakhova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7372@
+1 SOUR @S7375@
+1 BIRT
+2 DATE 1868
+2 SOUR @S7372@
+2 SOUR @S7375@
+1 EVEN
+2 TYPE Передана на иждивение
+2 DATE 1932
+2 SOUR @S7372@
+1 FAMS @F6160@
+0 @I7542@ INDI
+1 NAME Алексей Никитин /Слободчиков/
+2 GIVN Алексей Никитин
+2 SURN Слободчиков
+2 ROMN Aleksey Nikitin /Slobodchikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Nikitin
+3 SURN Slobodchikov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5326@
+1 FAMS @F6161@
+0 @I7543@ INDI
+1 NAME Ксения Андреева
+2 GIVN Ксения Андреева
+2 ROMN Kseniya Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Andreeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5326@
+1 FAMS @F6161@
+0 @I7544@ INDI
+1 NAME Иоанн Алексеевич
+2 GIVN Иоанн Алексеевич
+2 ROMN Ioann Alekseevich
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Alekseevich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5326@
+2 PAGE 1875, ч. I, январь, муж. № 2, село Битковское
+1 SEX M
+1 FAMC @F6161@
+1 NAME Иоанн
+2 GIVN Иоанн
+2 TYPE aka
+2 SOUR @S5326@
+3 PAGE 1875, ч. I, январь, муж. № 2, село Битковское
+1 NOTE В записи «Иоанн». Отчество по прямо названному отцу. Фамилии в графе имени ребёнка нет.
+1 BIRT
+2 DATE 12 JAN 1875
+2 SOUR @S5326@
+3 PAGE 1875, ч. I, январь, муж. № 2, село Битковское
+2 NOTE 31 декабря по старому стилю. Год 1874 следует из крещения в январе 1875 г.
+1 CHR
+2 DATE 14 JAN 1875
+2 SOUR @S5326@
+3 PAGE 1875, ч. I, январь, муж. № 2, село Битковское
+2 NOTE 2 января 1875 г. по старому стилю.
+0 @I7545@ INDI
+1 NAME Мелентий Ефимович /Ненахов/
+2 GIVN Мелентий Ефимович
+2 SURN Ненахов
+2 ROMN Melentiy Efimovich /Nenakhov/
+3 TYPE Cyrillic transliteration
+3 GIVN Melentiy Efimovich
+3 SURN Nenakhov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7377@
+1 ASSO @I7540@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7377@
+2 SOUR @S7372@
+2 SOUR @S7378@
+0 @I7546@ INDI
+1 NAME Мелентий Ефимович /Ненахов/
+2 GIVN Мелентий Ефимович
+2 SURN Ненахов
+2 ROMN Melentiy Efimovich /Nenakhov/
+3 TYPE Cyrillic transliteration
+3 GIVN Melentiy Efimovich
+3 SURN Nenakhov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7376@
+1 ASSO @I7540@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7376@
+2 SOUR @S7372@
+0 @F6160@ FAM
+1 HUSB @I7540@
+1 WIFE @I7541@
+1 MARR Y
+2 SOUR @S7372@
+3 PAGE Состав семьи. Евдокия Потаповна названа женой Мелентия Ефимовича.
+1 _STATUS CONFIRMED
+1 SOUR @S7372@
+0 @F6161@ FAM
+1 HUSB @I7542@
+1 WIFE @I7543@
+1 MARR Y
+2 SOUR @S5326@
+3 PAGE 1875, ч. I, январь, муж. № 2, село Битковское
+1 CHIL @I7544@
+2 SOUR @S5326@
+3 PAGE 1875, ч. I, январь, муж. № 2, село Битковское
+1 _STATUS CONFIRMED
+1 SOUR @S5326@
+2 PAGE 1875, ч. I, январь, муж. № 2, село Битковское
 0 TRLR
