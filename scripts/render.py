@@ -327,6 +327,9 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    "@I7171@": ("Александра Павловна /Шатоба/", "@S7040@"),
+    "@I7178@": ("Клавдия Яковлевна /Лыкова/", "@S7041@"),
+    "@I7181@": ("Александра Яковлевна /Зеляева/", "@S7041@"),
     "@I6564@": ("Т /Неустроева/", "@S6995@"),
     "@I6113@": ("Валентина Фисовна /Немыкина/", "@S6987@"),
     "@I6362@": ("Августа Дмитриевна /Палецкая/", "@S6964@"),

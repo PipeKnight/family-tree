@@ -41244,6 +41244,8 @@
 1 FAMS @F5903@
 1 FAMS @F5904@
 1 FAMC @F5905@
+1 NOTE В ГАНО для полного тёзки 1913 г. р. указан иной район с искажённым названием. Сверить лист и дело.
+2 SOUR @S7048@
 0 @I6699@ INDI
 1 NAME Евдокия Кондратьевна /Булышкина/
 2 GIVN Евдокия Кондратьевна
@@ -41452,6 +41454,15 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Ivan Prokhorovich
 3 SURN Bulyshkin
+1 NAME Иван Прохорович /Булыжкин/
+2 TYPE aka
+2 GIVN Иван Прохорович
+2 SURN Булыжкин
+2 ROMN Ivan Prokhorovich /Bulyzhkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Prokhorovich
+3 SURN Bulyzhkin
+2 SOUR @S7049@
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -41480,6 +41491,8 @@
 2 SOUR @S6591@
 1 DEAT
 2 DATE 11 MAR 1930
+2 SOUR @S7049@
+3 PAGE Электронный текст издания, с. 45. Чтение фамилии через «ж».
 2 SOUR @S6591@
 3 PAGE Дата расстрела из перепечатки. В указателе ГАНО дата отсутствует.
 1 EVEN
@@ -44329,6 +44342,13 @@
 1 TITL Книга памяти Новосибирской области, вып. 3. Неустроева Матрена Петровна
 1 PUBL Именной указатель ГАНО. 1885 г. р. Плоская Чингинской волости. Дата 14.04.1905 спорна. О высылке в Тогур см. томскую запись.
 1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/386953/
+1 NOTE В сопоставленных статьях тома 3 числа 1930–1935 в поле даты дают 13–18 апреля 1905 г. при отсчёте от 30.12.1899.
+1 NOTE Вероятная ошибка переноса года. Точный день высылки так установить нельзя.
+1 NOTE Сверка по высылкам 1932 и 1935 гг. И. Ф. Неупокоев и С. Т. Нефедов (Нефедьев).
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/386950/
+1 NOTE https://web.archive.org/web/20211129041532id_/https://base.memo.ru/person/show/1599824
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/386955/
+1 NOTE https://web.archive.org/web/20211130123333id_/https://base.memo.ru/person/show/1599832
 0 @S5604@ SOUR
 1 TITL Книга памяти Новосибирской области, вып. 6. Неустроев Степан Спиридонович
 1 PUBL Именной указатель ГАНО. Плоское, 1882 г. р. Арест 16.02.1938, решение 07.03.1938, расстрел 13.03.1938, реабилитация 09.01.1960.
@@ -44341,14 +44361,23 @@
 1 TITL Книга памяти Новосибирской области, вып. 3. Арсенова Мария Климентьевна
 1 PUBL Именной указатель ГАНО. 1882 г. р. Артамоново. Сомнительную дату 14.04.1905 сверять с записью о высылке в 1931 г.
 1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/384017/
+1 NOTE В сопоставленных статьях тома 3 числа 1930–1935 в поле даты дают 13–18 апреля 1905 г. при отсчёте от 30.12.1899.
+1 NOTE Вероятная ошибка переноса года. Точный день высылки так установить нельзя.
+1 NOTE https://web.archive.org/web/20211202005139id_/https://base.memo.ru/person/show/1596923
 0 @S5607@ SOUR
 1 TITL Книга памяти Новосибирской области, вып. 3. Арсенова Прасковья Михайловна
 1 PUBL Именной указатель ГАНО. 1897 г. р. Бывший Новосибирский округ. Дата 14.04.1905 расходится с описанием высылки в 1931 г.
 1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/384018/
+1 NOTE В сопоставленных статьях тома 3 числа 1930–1935 в поле даты дают 13–18 апреля 1905 г. при отсчёте от 30.12.1899.
+1 NOTE Вероятная ошибка переноса года. Точный день высылки так установить нельзя.
+1 NOTE https://web.archive.org/web/20211202005133id_/https://base.memo.ru/person/show/1596924
 0 @S5608@ SOUR
 1 TITL Книга памяти Новосибирской области, вып. 3. Арсенов Павел Алексеевич
 1 PUBL Именной указатель ГАНО. 1890 г. р. Бывший Новосибирский округ. Дату 13.04.1905 проверить по делу о высылке. Семья здесь не названа.
 1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/384016/
+1 NOTE В сопоставленных статьях тома 3 числа 1930–1935 в поле даты дают 13–18 апреля 1905 г. при отсчёте от 30.12.1899.
+1 NOTE Вероятная ошибка переноса года. Точный день высылки так установить нельзя.
+1 NOTE https://web.archive.org/web/20211202005132id_/https://base.memo.ru/person/show/1596922
 0 @S5609@ SOUR
 1 TITL Книга памяти Новосибирской области, вып. 4. Арсенов Павел Алексеевич
 1 PUBL Именной указатель ГАНО. Артамоново, 1890 г. р. Решение 25.03.1930, реабилитация 09.06.1989. Возможный тёзка из выпуска 3.
@@ -59363,6 +59392,8 @@
 1 PUBL По выпуску 3 Книги памяти. Битки, 1898 г. р. В графе «Осуждение» стоит «14.04.1905».
 1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/387206/
 1 NOTE Спорную дату не переносим в хронологию. Сверить протокол районной пятёрки.
+1 NOTE В сопоставленных статьях тома 3 числа 1930–1935 в поле даты дают 13–18 апреля 1905 г. при отсчёте от 30.12.1899.
+1 NOTE Вероятная ошибка переноса года. Точный день высылки так установить нельзя.
 0 @S6992@ SOUR
 1 TITL «Открытый список». Павел Иванович Палецкий, 1898
 1 PUBL Битки. Выслан по решению районной пятёрки в 1931 г. Источник тот же, том 3 областной Книги памяти.
@@ -59405,6 +59436,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6990@
+1 SOUR @S7042@
 0 @I7135@ INDI
 1 NAME Павел Иванович /Палецкий/
 2 GIVN Павел Иванович
@@ -59418,6 +59450,11 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6991@
 1 SOUR @S6992@
+1 SOUR @S7040@
+1 FAMC @F6050@
+1 FAMS @F6051@
+1 FAMS @F6052@
+1 FAMS @F6053@
 0 @I7136@ INDI
 1 NAME Яков Алексеевич /Палецкий/
 2 GIVN Яков Алексеевич
@@ -59431,6 +59468,9 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6993@
 1 SOUR @S6994@
+1 SOUR @S7041@
+1 FAMS @F6054@
+1 FAMS @F6055@
 0 @I7137@ INDI
 1 NAME Александра Минеевна /Некрасова/
 2 GIVN Александра Минеевна
@@ -60095,4 +60135,392 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7039@
+0 @S7040@ SOUR
+1 TITL «Мемориал», № 1600074. Палецкий Павел Иванович, Битки, 1898 г. р.
+1 PUBL Новосибирская Книга памяти, т. 3. Семейный перечень. В ГАНО № 387206 состав семьи не приведён.
+1 NOTE https://web.archive.org/web/20211130173932id_/https://base.memo.ru/person/show/1600074
+1 NOTE Клавдия Платоновна названа женой. Четверо детей перечислены по именам, о сыне 1922 г. р. сказано с оговоркой.
+1 NOTE В скобках у Александры стоит «Шатоба». Назначение второй фамилии не указано. Мать детей прямо не названа.
+0 @S7041@ SOUR
+1 TITL «Мемориал», № 1600075. Палецкий Яков Алексеевич, Битки, 1889 г. р.
+1 PUBL Новосибирская Книга памяти, т. 3. Решение 21 мая 1932 г. с вариантом 1931 г. Состав семьи.
+1 NOTE https://web.archive.org/web/20211130173929id_/https://base.memo.ru/person/show/1600075
+1 NOTE Матрена Максимовна названа женой. Перечислено шесть детей. Мать детей прямо не названа.
+1 NOTE Фамилии Лыкова и Зеляева стоят в скобках. В каком порядке менялись фамилии, неизвестно.
+0 @S7042@ SOUR
+1 TITL Алфавит «Жертвы политического террора в СССР». Иван Степанович Палецкий
+1 PUBL По данным УВД Томской области. Артамоново, решение 12 декабря 1930 г., спецпоселение. Родство не указано.
+1 NOTE https://web.archive.org/web/20250601194610id_/https://lists.memo.ru/d25/f394.htm#n33
+1 NOTE «Открытый список» по тому же источнику даёт год. Дату решения не переносим на день отправки.
+1 NOTE https://ru.openlist.wiki/Палецкий_Иван_Степанович_%281882%29
+0 @S7043@ SOUR
+1 TITL Алфавит «Жертвы политического террора в СССР». Вера Ивановна Палецкая
+1 PUBL По данным УВД Томской области. Артамоново, решение 12 декабря 1930 г., спецпоселение. Родство не указано.
+1 NOTE https://web.archive.org/web/20250601194610id_/https://lists.memo.ru/d25/f394.htm#n20
+1 NOTE «Открытый список» по тому же источнику даёт год. Дату решения не переносим на день отправки.
+1 NOTE https://ru.openlist.wiki/Палецкая_Вера_Ивановна_%281916%29
+0 @S7044@ SOUR
+1 TITL Алфавит «Жертвы политического террора в СССР». Екатерина Ивановна Палецкая
+1 PUBL По данным УВД Томской области. Артамоново, решение 12 декабря 1930 г., спецпоселение. Родство не указано.
+1 NOTE https://web.archive.org/web/20250601194610id_/https://lists.memo.ru/d25/f394.htm#n21
+1 NOTE «Открытый список» по тому же источнику даёт год. Дату решения не переносим на день отправки.
+1 NOTE https://ru.openlist.wiki/Палецкая_Екатерина_Ивановна_%281923%29
+0 @S7045@ SOUR
+1 TITL Алфавит «Жертвы политического террора в СССР». Ксения Поликарповна Палецкая
+1 PUBL По данным УВД Томской области. Артамоново, решение 12 декабря 1930 г., спецпоселение. Родство не указано.
+1 NOTE https://web.archive.org/web/20250601194610id_/https://lists.memo.ru/d25/f394.htm#n23
+1 NOTE «Открытый список» по тому же источнику даёт год. Дату решения не переносим на день отправки.
+1 NOTE https://ru.openlist.wiki/Палецкая_Ксения_Поликарповна_%281882%29
+0 @S7046@ SOUR
+1 TITL Алфавит «Жертвы политического террора в СССР». Александр Иванович Палецкий
+1 PUBL По данным УВД Томской области. Артамоново, решение 12 декабря 1930 г., спецпоселение. Родство не указано.
+1 NOTE https://web.archive.org/web/20250601194610id_/https://lists.memo.ru/d25/f394.htm#n26
+1 NOTE «Открытый список» по тому же источнику даёт год. Дату решения не переносим на день отправки.
+1 NOTE https://ru.openlist.wiki/Палецкий_Александр_Иванович
+0 @S7047@ SOUR
+1 TITL Алфавит «Жертвы политического террора в СССР». Михаил Иванович Палецкий
+1 PUBL По данным УВД Томской области. Артамоново, решение 12 декабря 1930 г., спецпоселение. Родство не указано.
+1 NOTE https://web.archive.org/web/20250601194610id_/https://lists.memo.ru/d25/f394.htm#n34
+1 NOTE «Открытый список» по тому же источнику даёт год. Дату решения не переносим на день отправки.
+1 NOTE https://ru.openlist.wiki/Палецкий_Михаил_Иванович_%281921%29
+0 @S7048@ SOUR
+1 TITL ГАНО, № 384363. Булышкин Иван Иванович, 1913 г. р.
+1 PUBL Выпуск 3. В поле проживания стоит «Каргатскосо р-на.». В алфавите по данным УВД указано Артамоново.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/384363/
+1 NOTE Сопоставление по ФИО, году и соседним статьям. Уточнить исходное место по делу. Дату 14.04.1905 не использовать.
+0 @S7049@ SOUR
+1 TITL Книга памяти жертв политических репрессий в Новосибирской области, вып. 4, Новосибирск, 2014
+1 PUBL Поисковый текст, указатель на с. 45. Иван Прохорович Булыжкин. В перепечатке и ГАНО указано «Булышкин».
+1 NOTE https://nkvd.tomsk.ru/content/editor/Knigi%20Pamati/Nowosib._obl/4-Kniga-Pamyati-Novosibirskoj-obl-Tom-4.pdf#page=45
+1 NOTE Совпадают 1888 год, Смоленская губерния, Артамоново, даты ареста, решения, расстрела и реабилитации.
+1 NOTE Чтение через «ж» проверить по изображению страницы и делу. Это варианты одной записи.
+1 NOTE https://ru.openlist.wiki/Булышкин_Иван_Прохорович_%281888%29
+0 @I7168@ INDI
+1 NAME Иван Кириллович
+2 GIVN Иван Кириллович
+2 ROMN Ivan Kirillovich
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Kirillovich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7040@
+1 FAMS @F6050@
+0 @I7169@ INDI
+1 NAME Евдокия Марковна
+2 GIVN Евдокия Марковна
+2 ROMN Evdokiya Markovna
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Markovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7040@
+1 FAMS @F6050@
+0 @I7170@ INDI
+1 NAME Клавдия Платоновна
+2 GIVN Клавдия Платоновна
+2 ROMN Klavdiya Platonovna
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Platonovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7040@
+1 FAMS @F6051@
+0 @I7171@ INDI
+1 NAME Александра Павловна /Палецкая/
+2 GIVN Александра Павловна
+2 SURN Палецкая
+2 ROMN Aleksandra Pavlovna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Pavlovna
+3 SURN Paletskaya
+1 NAME Александра Павловна /Шатоба/
+2 TYPE aka
+2 GIVN Александра Павловна
+2 SURN Шатоба
+2 ROMN Aleksandra Pavlovna /Shatoba/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Pavlovna
+3 SURN Shatoba
+2 SOUR @S7040@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7040@
+1 FAMC @F6052@
+0 @I7172@ INDI
+1 NAME Михаил Павлович
+2 GIVN Михаил Павлович
+2 ROMN Mikhail Pavlovich
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Pavlovich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7040@
+1 FAMC @F6052@
+0 @I7173@ INDI
+1 NAME Надежда Павловна
+2 GIVN Надежда Павловна
+2 ROMN Nadezhda Pavlovna
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Pavlovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7040@
+1 FAMC @F6052@
+0 @I7174@ INDI
+1 NAME Анатолий Павлович
+2 GIVN Анатолий Павлович
+2 ROMN Anatoliy Pavlovich
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Pavlovich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7040@
+1 FAMC @F6052@
+0 @I7175@ INDI
+1 NAME Имя неизвестно
+1 _STATUS HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6053@
+0 @I7176@ INDI
+1 NAME Матрена Максимовна
+2 GIVN Матрена Максимовна
+2 ROMN Matrena Maksimovna
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena Maksimovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7041@
+1 FAMS @F6054@
+0 @I7177@ INDI
+1 NAME Иван Яковлевич
+2 GIVN Иван Яковлевич
+2 ROMN Ivan Yakovlevich
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Yakovlevich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7041@
+1 FAMC @F6055@
+0 @I7178@ INDI
+1 NAME Клавдия Яковлевна /Палецкая/
+2 GIVN Клавдия Яковлевна
+2 SURN Палецкая
+2 ROMN Klavdiya Yakovlevna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Yakovlevna
+3 SURN Paletskaya
+1 NAME Клавдия Яковлевна /Лыкова/
+2 TYPE aka
+2 GIVN Клавдия Яковлевна
+2 SURN Лыкова
+2 ROMN Klavdiya Yakovlevna /Lykova/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Yakovlevna
+3 SURN Lykova
+2 SOUR @S7041@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7041@
+1 FAMC @F6055@
+0 @I7179@ INDI
+1 NAME Мария Яковлевна
+2 GIVN Мария Яковлевна
+2 ROMN Mariya Yakovlevna
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Yakovlevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7041@
+1 FAMC @F6055@
+0 @I7180@ INDI
+1 NAME Татьяна Яковлевна
+2 GIVN Татьяна Яковлевна
+2 ROMN Tatyana Yakovlevna
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Yakovlevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7041@
+1 FAMC @F6055@
+0 @I7181@ INDI
+1 NAME Александра Яковлевна /Палецкая/
+2 GIVN Александра Яковлевна
+2 SURN Палецкая
+2 ROMN Aleksandra Yakovlevna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Yakovlevna
+3 SURN Paletskaya
+1 NAME Александра Яковлевна /Зеляева/
+2 TYPE aka
+2 GIVN Александра Яковлевна
+2 SURN Зеляева
+2 ROMN Aleksandra Yakovlevna /Zelyaeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Yakovlevna
+3 SURN Zelyaeva
+2 SOUR @S7041@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7041@
+1 FAMC @F6055@
+0 @I7182@ INDI
+1 NAME Леонид Яковлевич
+2 GIVN Леонид Яковлевич
+2 ROMN Leonid Yakovlevich
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Yakovlevich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7041@
+1 FAMC @F6055@
+0 @I7183@ INDI
+1 NAME Вера Ивановна /Палецкая/
+2 GIVN Вера Ивановна
+2 SURN Палецкая
+2 ROMN Vera Ivanovna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Ivanovna
+3 SURN Paletskaya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7043@
+0 @I7184@ INDI
+1 NAME Екатерина Ивановна /Палецкая/
+2 GIVN Екатерина Ивановна
+2 SURN Палецкая
+2 ROMN Ekaterina Ivanovna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Ivanovna
+3 SURN Paletskaya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7044@
+0 @I7185@ INDI
+1 NAME Ксения Поликарповна /Палецкая/
+2 GIVN Ксения Поликарповна
+2 SURN Палецкая
+2 ROMN Kseniya Polikarpovna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Polikarpovna
+3 SURN Paletskaya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7045@
+0 @I7186@ INDI
+1 NAME Александр Иванович /Палецкий/
+2 GIVN Александр Иванович
+2 SURN Палецкий
+2 ROMN Aleksandr Ivanovich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ivanovich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7046@
+0 @I7187@ INDI
+1 NAME Михаил Иванович /Палецкий/
+2 GIVN Михаил Иванович
+2 SURN Палецкий
+2 ROMN Mikhail Ivanovich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanovich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7047@
+0 @F6050@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7168@
+1 WIFE @I7169@
+1 CHIL @I7135@
+2 SOUR @S7040@
+3 PAGE Иван Кириллович и Евдокия Марковна прямо названы отцом и матерью Павла. Их фамилии и брак не указаны.
+1 SOUR @S7040@
+0 @F6051@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7135@
+1 WIFE @I7170@
+1 MARR Y
+2 SOUR @S7040@
+3 PAGE Клавдия Платоновна названа женой Павла.
+1 SOUR @S7040@
+0 @F6052@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7135@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7171@
+2 SOUR @S7040@
+3 PAGE Александра. В записи Палецкая (Шатоба).
+1 CHIL @I7172@
+2 SOUR @S7040@
+3 PAGE Михаил в перечне детей Павла.
+1 CHIL @I7173@
+2 SOUR @S7040@
+3 PAGE Надежда Павловна. Отчество указано прямо.
+1 CHIL @I7174@
+2 SOUR @S7040@
+3 PAGE Анатолий в перечне детей Павла.
+1 SOUR @S7040@
+1 NOTE Мать детей не обозначена. Проверить акты рождения. Кроме Надежды отчества восстановлены по отцу.
+0 @F6053@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I7135@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7175@
+2 SOUR @S7040@
+3 PAGE В конце статьи отдельно и с оговоркой упомянут сын 1922 года рождения.
+1 SOUR @S7040@
+1 NOTE Имя и мать не указаны. Для подтверждения проверить семейное дело и запись о рождении за 1922 год.
+0 @F6054@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7136@
+1 WIFE @I7176@
+1 MARR Y
+2 SOUR @S7041@
+3 PAGE Матрена Максимовна названа женой Якова.
+1 SOUR @S7041@
+0 @F6055@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7136@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7177@
+2 SOUR @S7041@
+3 PAGE В перечне детей Якова. Иван.
+1 CHIL @I7178@
+2 SOUR @S7041@
+3 PAGE В перечне детей Якова. Клавдия, в записи Палецкая (Лыкова).
+1 CHIL @I7179@
+2 SOUR @S7041@
+3 PAGE В перечне детей Якова. Мария.
+1 CHIL @I7180@
+2 SOUR @S7041@
+3 PAGE В перечне детей Якова. Татьяна.
+1 CHIL @I7181@
+2 SOUR @S7041@
+3 PAGE В перечне детей Якова. Александра, в записи Палецкая (Зеляева).
+1 CHIL @I7182@
+2 SOUR @S7041@
+3 PAGE В перечне детей Якова. Леонид.
+1 SOUR @S7041@
+1 NOTE Отчества образованы по имени отца. Мать детей не указана. Проверить записи о рождении.
 0 TRLR
