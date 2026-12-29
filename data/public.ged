@@ -22533,6 +22533,8 @@
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
 2 SOUR @S5301@
 3 PAGE Л. 818 об.–819, кадр 821, 1866, муж. № 24
+2 SOUR @S5864@
+3 PAGE Л. 818 об.–819, кадр 821, муж. № 24. Восприемники Тимофей Васильев и Татьяна Лаврентьева.
 0 @I5824@ INDI
 1 NAME Евсей
 2 GIVN Евсей
@@ -31424,4 +31426,48 @@
 3 PAGE Третья ветвь, поколения 1 и 2
 1 SOUR @S5862@
 2 PAGE Третья ветвь, поколения 1 и 2
+0 @S5864@ SOUR
+1 TITL ГАКО, Ф-33, оп. 4, д. 245. Лукьяново. Восприемники Якова, 14 октября 1866 года ст. ст.
+1 PUBL Выписка из записи о рождении, муж. № 24, л. 818 об.–819, кадр 821. Сын Ивана Васильева и Прасковьи Никитиной. Восприемники Тимофей Васильев и Татьяна Лаврентьева.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37391156
+1 NOTE Тот же документ, что и у записи о крещении. Степень родства восприемницы не установлена.
+0 @I6115@ INDI
+1 NAME Татьяна Лаврентьева
+2 GIVN Татьяна Лаврентьева
+2 ROMN Tatyana Lavrentyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Lavrentyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5864@
+1 ASSO @I6116@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5864@
+2 SOUR @S5262@
+0 @I6116@ INDI
+1 NAME Татиана Лаврентьева
+2 GIVN Татиана Лаврентьева
+2 ROMN Tatiana Lavrentyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Tatiana Lavrentyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1817
+2 SOUR @S5262@
+3 PAGE 1892 г., жен. № 50, кадр 182
+2 NOTE Расчёт по возрасту вдовы при смерти, 75 лет.
+1 DEAT
+2 DATE 2 DEC 1892
+2 SOUR @S5262@
+3 PAGE 1892 г., жен. № 50, кадр 182
+2 NOTE В выписке 20 ноября ст. ст. Указана вдова из села Лукьянова.
+1 BURI
+2 DATE 4 DEC 1892
+1 SOUR @S5262@
+2 PAGE Лукьяново, 1892 г., жен. № 50, кадр 182. Смерть 20 ноября, погребение 22 ноября по старому стилю.
 0 TRLR

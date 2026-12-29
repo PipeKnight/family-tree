@@ -1025,6 +1025,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Татиана Иванова | Tatiana Ivanova |  |
 | Татиана Ивановна Кулагина | Tatiana Ivanovna | Кулагина Татиана Ивановна |
 | Татиана Иларионова | Tatiana Ilarionova |  |
+| Татиана Лаврентьева | Tatiana Lavrentyeva |  |
 | Татьяна | Tatyana |  |
 | Татьяна Андреева | Tatyana Andreeva |  |
 | Татьяна Васильева | Tatyana Vasilyeva |  |
@@ -1034,6 +1035,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Татьяна Дмитриева | Tatyana Dmitrieva |  |
 | Татьяна Иванова | Tatyana Ivanova |  |
 | Татьяна Келдушева |  |  |
+| Татьяна Лаврентьева | Tatyana Lavrentyeva |  |
 | Татьяна Лупашина | Tatyana Lupashina |  |
 | Татьяна Покровская |  |  |
 | Терентей Антонович | Terentey Antonovich |  |
