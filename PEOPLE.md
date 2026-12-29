@@ -197,6 +197,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алена | Alena |  |
 | Ананий Андреев | Ananiy Andreev |  |
 | Анастасия | Anastasiya |  |
+| Анастасия Алексеевна Неустроева | Anastasiya Alekseevna Neustroeva | Неустроева Анастасия Алексеевна |
 | Анастасия Димитриева | Anastasiya Dimitrieva |  |
 | Анастасия Дионисиева | Anastasiya Dionisieva |  |
 | Анастасия Евфимиевна Шибанова | Anastasia Evfimievna | Шибанова Анастасия Евфимиевна |
@@ -1176,6 +1177,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Лукия Андреевна | Lukiya Andreevna |  |
 | Люба | Lyuba |  |
 | Любовь Анатольевна Немыкина | Lyubov Anatolyevna Nemykina | Немыкина Любовь Анатольевна |
+| Любовь Архипова | Lyubov Arkhipova |  |
 | Любовь Васильевна Неустроева | Lyubov Vasilyevna Neustroeva | Неустроева Любовь Васильевна |
 | Любовь Петровна | Lyubov Petrovna |  |
 | Любовь Федоровна Немыкина | Lyubov Fedorovna Nemykina | Немыкина Любовь Федоровна |
@@ -1549,11 +1551,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ольга Александровна Утешева | Olga Aleksandrovna Utesheva | Утешева Ольга Александровна |
 | Ольга Андреевна Арсенова | Olga Andreevna Arsenova | Арсенова Ольга Андреевна |
 | Ольга Валентиновна | Olga Valentinovna |  |
+| Ольга Валентиновна Неустроева | Olga Valentinovna Neustroeva | Неустроева Ольга Валентиновна |
 | Ольга Васильевна Неустроева | Olga Vasilevna Neustroeva | Неустроева Ольга Васильевна |
 | Ольга Владимировна Ермошкина | Olga Vladimirovna Ermoshkina | Ермошкина Ольга Владимировна |
 | Ольга Ефимовна Ломанова | Olga Efimovna | Ломанова Ольга Ефимовна |
 | Ольга Иванова | Olga Ivanova |  |
 | Ольга Немыкина | Olga Nemykina |  |
+| Ольга Неустроева | Olga Neustroeva |  |
 | Ольга Никитична Ревягина | Olga Nikitichna Revyagina | Ревягина Ольга Никитична |
 | Ольга Никонова | Olga Nikonova |  |
 | Ольга Павловна | Olga Pavlovna |  |
