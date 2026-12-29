@@ -110,6 +110,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Степанович Барышников | Aleksandr Stepanovich | Барышников Александр Степанович |
 | Александр Тимофеевич Пирожков | Aleksandr Timofeevich Pirozhkov | Пирожков Александр Тимофеевич |
 | Александр Трофимович Арсенов | Aleksandr Trofimovich Arsenov | Арсенов Александр Трофимович |
+| Александр Устинович Немыкин | Aleksandr Ustinovich Nemykin | Немыкин Александр Устинович |
 | Александр Федорович | Aleksandr Fedorovich |  |
 | Александр Федорович Немыкин | Aleksandr Fedorovich Nemykin | Немыкин Александр Федорович |
 | Александр Федорович Неустроев | Aleksandr Fedorovich Neustroev | Неустроев Александр Федорович |

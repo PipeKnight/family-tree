@@ -174,6 +174,8 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Novosibirsk election commission, district 171, 1963 (S7016). Year only.
+    "@I7152@": {"DATE": "1928"},
     # Bezsonov family, Novosibirsk Book of Memory, vol. 3, entry 1875224. Years only.
     "@I6719@": {"DATE": "1940"},
     "@I6720@": {"DATE": "1941"},
