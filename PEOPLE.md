@@ -513,6 +513,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Г Н Неустроева | G N Neustroeva | Неустроева Г Н |
 | Г Неустроев | G Neustroev |  |
 | Г Неустроева | G Neustroeva |  |
+| Гавр Ильич Полецкий | Gavr Ilich Poletskiy | Полецкий Гавр Ильич |
 | Гавриил Алексеевич Волков | Gavriil Alekseevich Volkov | Волков Гавриил Алексеевич |
 | Гавриил Евфимиевич Шибанов | Gavriil Yefimiyevich | Шибанов Гавриил Евфимиевич |
 | Гавриил Иванович Сурков | Gavriil Ivanovich | Сурков Гавриил Иванович |
@@ -1467,6 +1468,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Павел Данилович Ревягин | Pavel Danilovich Revyagin | Ревягин Павел Данилович |
 | Павел Ефимов | Pavel Efimov |  |
 | Павел Ефимович Ломанов | Pavel Efimovich | Ломанов Павел Ефимович |
+| Павел Ив Полецкий | Pavel Iv Poletskiy | Полецкий Павел Ив |
 | Павел Иванович Глинских | Pavel Ivanovich Glinskikh | Глинских Павел Иванович |
 | Павел Иванович Палецкий | Pavel Ivanovich Paletskiy | Палецкий Павел Иванович |
 | Павел Ильин | Pavel Ilyin |  |

@@ -59666,4 +59666,68 @@
 2 SOUR @S7013@
 1 _STATUS CONFIRMED
 1 SOUR @S7013@
+0 @S7014@ SOUR
+1 TITL СВРТ. Именной список № 943, с. 15088. Указатель, запись 854347
+1 PUBL «Полецкий, Павел Ив.», Битковская волость Барнаульского уезда Томской губернии. Женат. Ранен 7 марта 1915 г.
+1 NOTE https://1914.svrt.ru/extsearch.php?source_nr=943&source_pg=15088&pg=2
+1 NOTE Отчество сокращено. Жена по имени не указана. Село, возраст и воинское звание в этой строке не приведены.
+0 @S7015@ SOUR
+1 TITL СВРТ. Именной список № 943, с. 15088. Указатель, запись 854346
+1 PUBL «Полецкий, Гавр. Ильич», Битковская волость Барнаульского уезда Томской губернии. Рядовой. Женат. Ранен 7 марта 1915 г.
+1 NOTE https://1914.svrt.ru/extsearch.php?source_nr=943&source_pg=15088&pg=2
+1 NOTE Имя сокращено. Жена по имени не указана. Родство с Павлом из соседней строки не установлено.
+0 @I7148@ INDI
+1 NAME Павел Ив /Полецкий/
+2 GIVN Павел Ив
+2 SURN Полецкий
+2 ROMN Pavel Iv /Poletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Iv
+3 SURN Poletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7014@
+1 FAMS @F6045@
+0 @I7149@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6045@
+0 @I7150@ INDI
+1 NAME Гавр Ильич /Полецкий/
+2 GIVN Гавр Ильич
+2 SURN Полецкий
+2 ROMN Gavr Ilich /Poletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Gavr Ilich
+3 SURN Poletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7015@
+1 FAMS @F6046@
+0 @I7151@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6046@
+0 @F6045@ FAM
+1 HUSB @I7148@
+1 WIFE @I7149@
+1 MARR Y
+2 SOUR @S7014@
+3 PAGE С. 15088. В графе семейного положения стоит «Женат». Дата брака не установлена.
+1 _STATUS CONFIRMED
+1 SOUR @S7014@
+0 @F6046@ FAM
+1 HUSB @I7150@
+1 WIFE @I7151@
+1 MARR Y
+2 SOUR @S7015@
+3 PAGE С. 15088. В графе семейного положения стоит «Женат». Дата брака не установлена.
+1 _STATUS CONFIRMED
+1 SOUR @S7015@
 0 TRLR
