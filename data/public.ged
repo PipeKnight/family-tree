@@ -31653,6 +31653,7 @@
 1 FAMC @F6038@
 1 FAMS @F5897@
 1 SOUR @S6966@
+1 SOUR @S7094@
 0 @I6159@ INDI
 1 NAME Тамара /Неустроева/
 2 GIVN Тамара
@@ -41124,6 +41125,7 @@
 1 SOUR @S6939@
 1 SOUR @S6966@
 1 SOUR @S6985@
+1 SOUR @S7094@
 0 @I6687@ INDI
 1 NAME Ольга Владимировна /Ермошкина/
 2 GIVN Ольга Владимировна
@@ -41142,6 +41144,7 @@
 1 FAMS @F5898@
 1 SOUR @S6939@
 1 SOUR @S6966@
+1 SOUR @S7094@
 0 @I6688@ INDI
 1 NAME Денис
 2 GIVN Денис
@@ -42445,6 +42448,8 @@
 1 HUSB @I6685@
 1 WIFE @I6158@
 1 CHIL @I6686@
+2 SOUR @S7094@
+3 PAGE С. 9. Старшая сестра Ольги. Упоминание отца отсутствует.
 2 SOUR @S6966@
 3 PAGE С. 1, две дочери супругов. Елена работает в Битках, Оля учится.
 2 SOUR @S6939@
@@ -42456,6 +42461,8 @@
 2 SOUR @S6561@
 3 PAGE С. 2. Старшая дочь Елена. Ольга называет общих родителей и сестру.
 1 CHIL @I6687@
+2 SOUR @S7094@
+3 PAGE С. 9. Прямо названа мать Ольги.
 2 SOUR @S6966@
 3 PAGE С. 1, две дочери супругов. Елена работает в Битках, Оля учится.
 2 SOUR @S6939@
@@ -42469,6 +42476,7 @@
 1 MARR Y
 2 SOUR @S6966@
 1 SOUR @S6966@
+1 SOUR @S7094@
 0 @F5898@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6688@
@@ -61269,4 +61277,533 @@
 3 PAGE Вторая взрослая дочь по имени не названа.
 1 SOUR @S7074@
 2 PAGE Отец дочерей не указан.
+0 @S7075@ SOUR
+1 TITL ГАНО. Книга памяти Новосибирской области, вып. 6. Налимов Миней Родионович
+1 PUBL Указатель № 390786. Сузун. Арестован 15.12.1937, решение 27.12.1937, реабилитирован 10.11.1955.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/390786/
+0 @S7076@ SOUR
+1 TITL ГАНО. Книга памяти Новосибирской области, вып. 6. Быков Федор Маркелович
+1 PUBL Указатель № 390072. Сузун. Арестован 15.12.1937, решение 27.12.1937, реабилитирован 10.11.1955.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/390072/
+0 @S7077@ SOUR
+1 TITL ВГД. Налимовы, сообщение № 4970666 от 31 мая 2024 г.
+1 PUBL Семейный рассказ о Минее Родионовиче, его жене, дочери и зяте. Документы о родстве не приведены.
+1 NOTE https://forum.vgd.ru/post/232/104724/p4970666.htm
+0 @I7216@ INDI
+1 NAME Миней Родионович /Налимов/
+2 GIVN Миней Родионович
+2 SURN Налимов
+2 ROMN Miney Rodionovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Miney Rodionovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7075@
+1 SOUR @S7077@
+1 BIRT
+2 DATE 1873
+2 PLAC с. Усть-Каменка, Барнаульский уезд, Томская губерния
+2 SOUR @S7075@
+1 RESI
+2 DATE 1937
+2 PLAC с. Сузун, Новосибирская область
+2 SOUR @S7075@
+1 DEAT
+2 DATE 8 JAN 1938
+2 SOUR @S7075@
+1 FAMS @F6061@
+1 FAMS @F6062@
+1 ASSO @I7219@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE Назван зятем. Совпали Сузун и четыре даты. Не установлено, на ком именно был женат Быков.
+2 SOUR @S7077@
+2 SOUR @S7075@
+2 SOUR @S7076@
+1 ASSO @I7220@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Усть-Калманка в рассказе и переписи. При общем отчестве имена различны. Сверить возраст и состав двора.
+2 SOUR @S7075@
+2 SOUR @S7077@
+2 SOUR @S7078@
+0 @I7219@ INDI
+1 NAME Федор Маркелович /Быков/
+2 GIVN Федор Маркелович
+2 SURN Быков
+2 ROMN Fedor Markelovich /Bykov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Markelovich
+3 SURN Bykov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7076@
+1 SOUR @S7077@
+1 BIRT
+2 DATE 20 JUN 1891
+2 PLAC с. Ивановское, Курская губерния
+2 SOUR @S7076@
+1 RESI
+2 DATE 1937
+2 PLAC с. Сузун, Новосибирская область
+2 SOUR @S7076@
+1 DEAT
+2 DATE 8 JAN 1938
+2 SOUR @S7076@
+1 OCCU Заведующий глубинным пунктом Сузунского заготзерно
+2 SOUR @S7076@
+0 @I7217@ INDI
+1 NAME Милодора Терентьевна
+2 GIVN Милодора Терентьевна
+2 ROMN Milodora Terentevna
+3 TYPE Cyrillic transliteration
+3 GIVN Milodora Terentevna
+1 _STATUS HYPOTHESIS
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7077@
+1 FAMS @F6061@
+0 @I7218@ INDI
+1 NAME Агафья Минеевна
+2 GIVN Агафья Минеевна
+2 ROMN Agafya Mineevna
+3 TYPE Cyrillic transliteration
+3 GIVN Agafya Mineevna
+1 _STATUS HYPOTHESIS
+1 _PUBLIC Y
+1 SOUR @S7077@
+1 BIRT
+2 DATE 1893
+2 SOUR @S7077@
+1 FAMC @F6062@
+0 @S7078@ SOUR
+1 TITL ГААК. Перепись 1917 г. Налимов Михей Родионович
+1 PUBL Указатель. Старожил, Усть-Калманка, Калманская волость, Бийский уезд. Состав двора не проверен.
+1 NOTE https://altarchives.ru/census1917/682365535
+0 @I7220@ INDI
+1 NAME Михей Родионович /Налимов/
+2 GIVN Михей Родионович
+2 SURN Налимов
+2 ROMN Mikhey Rodionovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhey Rodionovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7078@
+0 @S7079@ SOUR
+1 TITL ГААК. Перепись 1917 г. Налимов Петр Родионович
+1 PUBL Указатель. Старожил, Усть-Калманка, Калманская волость, Бийский уезд. Состав двора не проверен.
+1 NOTE https://altarchives.ru/census1917/682366975
+0 @I7221@ INDI
+1 NAME Петр Родионович /Налимов/
+2 GIVN Петр Родионович
+2 SURN Налимов
+2 ROMN Petr Rodionovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Rodionovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7079@
+1 ASSO @I7220@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7078@
+2 SOUR @S7079@
+0 @S7080@ SOUR
+1 TITL ГААК. Перепись 1917 г. Налимов Яков Родионович
+1 PUBL Указатель. Старожил, Усть-Калманка, Калманская волость, Бийский уезд. Состав двора не проверен.
+1 NOTE https://altarchives.ru/census1917/682365835
+0 @I7222@ INDI
+1 NAME Яков Родионович /Налимов/
+2 GIVN Яков Родионович
+2 SURN Налимов
+2 ROMN Yakov Rodionovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Rodionovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7080@
+1 ASSO @I7220@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7078@
+2 SOUR @S7080@
+0 @S7081@ SOUR
+1 TITL ГААК. Перепись 1917 г. Налимов Федор Родионович
+1 PUBL Указатель. Старожил, Усть-Калманка, Калманская волость, Бийский уезд. Состав двора не проверен.
+1 NOTE https://altarchives.ru/census1917/682365955
+0 @I7223@ INDI
+1 NAME Федор Родионович /Налимов/
+2 GIVN Федор Родионович
+2 SURN Налимов
+2 ROMN Fedor Rodionovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Rodionovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7081@
+1 ASSO @I7220@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7078@
+2 SOUR @S7081@
+0 @S7082@ SOUR
+1 TITL «Открытый список». Петр Родионович Налимов
+1 PUBL Биографическая запись. Для проверки семьи — ГААК, ф. Р-2000, оп. 7, д. 7944. Прочитан только заголовок дела.
+1 NOTE https://ru.openlist.wiki/Налимов_Петр_Родионович_%281869%29
+1 NOTE https://altarchives.ru/case/539649499
+0 @I7224@ INDI
+1 NAME Петр Родионович /Налимов/
+2 GIVN Петр Родионович
+2 SURN Налимов
+2 ROMN Petr Rodionovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Rodionovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7082@
+1 BIRT
+2 DATE 1869
+2 PLAC Томская губерния
+2 SOUR @S7082@
+1 RESI
+2 DATE 1937
+2 PLAC Усть-Калманка
+2 SOUR @S7082@
+1 DEAT
+2 DATE 18 SEP 1937
+2 PLAC г. Барнаул
+2 SOUR @S7082@
+1 ASSO @I7221@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Совпали ФИО и Усть-Калманка. Для отождествления нужны возраст и семья из анкеты 1917 г.
+2 SOUR @S7082@
+2 SOUR @S7079@
+0 @S7083@ SOUR
+1 TITL «Открытый список». Яков Родионович Налимов
+1 PUBL Биографическая запись. Для проверки семьи — ГААК, ф. Р-2000, оп. 7, д. 15735. Прочитан только заголовок дела.
+1 NOTE https://ru.openlist.wiki/Налимов_Яков_Родионович_%281869%29
+1 NOTE https://altarchives.ru/case/540169719
+0 @I7225@ INDI
+1 NAME Яков Родионович /Налимов/
+2 GIVN Яков Родионович
+2 SURN Налимов
+2 ROMN Yakov Rodionovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Rodionovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7083@
+1 BIRT
+2 DATE 1869
+2 PLAC Томская губерния
+2 SOUR @S7083@
+1 RESI
+2 DATE 1937
+2 PLAC Усть-Калманка
+2 SOUR @S7083@
+1 DEAT
+2 DATE 18 SEP 1937
+2 SOUR @S7083@
+1 ASSO @I7222@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Совпали ФИО и Усть-Калманка. Для отождествления нужны возраст и семья из анкеты 1917 г.
+2 SOUR @S7083@
+2 SOUR @S7080@
+0 @S7084@ SOUR
+1 TITL «Открытый список». Василий Михайлович Налимов
+1 PUBL Биографическая запись. Для проверки семьи — ГААК, ф. Р-2000, оп. 7, д. 7098. Прочитан только заголовок дела.
+1 NOTE https://ru.openlist.wiki/Налимов_Василий_Михайлович_%281904%29
+1 NOTE https://altarchives.ru/case/539580399
+0 @I7226@ INDI
+1 NAME Василий Михайлович /Налимов/
+2 GIVN Василий Михайлович
+2 SURN Налимов
+2 ROMN Vasiliy Mikhaylovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Mikhaylovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7084@
+1 BIRT
+2 DATE 1904
+2 PLAC Томская губерния
+2 SOUR @S7084@
+1 RESI
+2 DATE 1937
+2 PLAC Солонешное
+2 SOUR @S7084@
+1 DEAT
+2 DATE 27 SEP 1937
+2 SOUR @S7084@
+1 NAME Василий Минеевич /Налимов/
+2 TYPE aka
+2 GIVN Василий Минеевич
+2 SURN Налимов
+2 ROMN Vasiliy Mineevich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Mineevich
+3 SURN Nalimov
+2 SOUR @S7084@
+2 PAGE Вариант в указателе и отчество в заголовке дела 7098.
+0 @S7085@ SOUR
+1 TITL Книга памяти Алтайского края, т. 4. «Бессмертный барак». Иван Тимофеевич Немыкин
+1 PUBL Биографическая запись. Для проверки семьи — ГААК, ф. Р-2000, оп. 7, д. 22262. Прочитан только заголовок дела.
+1 NOTE https://bessmertnybarak.com/books/person/2443670/
+1 NOTE https://altarchives.ru/case/538905979
+0 @I7227@ INDI
+1 NAME Иван Тимофеевич /Немыкин/
+2 GIVN Иван Тимофеевич
+2 SURN Немыкин
+2 ROMN Ivan Timofeevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Timofeevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7085@
+1 BIRT
+2 DATE 1909
+2 PLAC Курская губерния
+2 SOUR @S7085@
+1 RESI
+2 DATE 1938
+2 PLAC с. Порошино, Кытмановский район
+2 SOUR @S7085@
+0 @S7086@ SOUR
+1 TITL Книга памяти Алтайского края, т. 3, ч. 2. «Бессмертный барак». Григорий Ефремович Неустроев
+1 PUBL Биографическая запись. Для проверки семьи — ГААК, ф. Р-2000, оп. 7, д. 1734. Прочитан только заголовок дела.
+1 NOTE https://bessmertnybarak.com/books/person/2433002/
+1 NOTE https://altarchives.ru/case/539168559
+0 @I7228@ INDI
+1 NAME Григорий Ефремович /Неустроев/
+2 GIVN Григорий Ефремович
+2 SURN Неустроев
+2 ROMN Grigoriy Efremovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Efremovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7086@
+1 BIRT
+2 DATE 1872
+2 PLAC Томская губерния
+2 SOUR @S7086@
+1 RESI
+2 DATE 1937
+2 PLAC р. п. Павловск, Павловский район
+2 SOUR @S7086@
+1 ASSO @I7199@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE Павловск и отчество Григорьевич. Известен также Григорий Адрианович. Проверить запись рождения.
+2 SOUR @S7086@
+2 SOUR @S7069@
+2 SOUR @S7070@
+1 ASSO @I7229@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE Павловск и отчество Григорьевич. Известен также Григорий Адрианович. Проверить запись рождения.
+2 SOUR @S7086@
+2 SOUR @S7087@
+2 SOUR @S7070@
+0 @S7087@ SOUR
+1 TITL Книга памяти Алтайского края, т. 6. «Бессмертный барак». Яков Григорьевич Неустроев
+1 PUBL Биографическая запись. Для проверки семьи — ГААК, ф. Р-2000, оп. 7, д. 24588. Прочитан только заголовок дела.
+1 NOTE https://bessmertnybarak.com/books/person/2453571/
+1 NOTE https://altarchives.ru/case/539063019
+0 @I7229@ INDI
+1 NAME Яков Григорьевич /Неустроев/
+2 GIVN Яков Григорьевич
+2 SURN Неустроев
+2 ROMN Yakov Grigorevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Grigorevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7087@
+1 BIRT
+2 DATE 1898
+2 PLAC Томская губерния
+2 SOUR @S7087@
+1 RESI
+2 DATE 1941
+2 PLAC р. п. Павловск, Павловский район
+2 SOUR @S7087@
+1 DEAT
+2 DATE 23 MAR 1942
+2 SOUR @S7087@
+1 OCCU Печник
+2 SOUR @S7087@
+1 ASSO @I7200@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE Павловск и отчество Григорьевич. Есть другой кандидат, Григорий Ефремович. Нужна метрика 1898 г.
+2 SOUR @S7070@
+2 SOUR @S7087@
+2 SOUR @S7086@
+0 @S7088@ SOUR
+1 TITL Книга памяти Алтайского края, т. 3, ч. 2. «Бессмертный барак». Василий Алексеевич Неустроев
+1 PUBL Биографическая запись. Для проверки семьи — ГААК, ф. Р-2000, оп. 7, д. 7451. Прочитан только заголовок дела.
+1 NOTE https://bessmertnybarak.com/books/person/2433001/
+1 NOTE https://altarchives.ru/case/539609039
+0 @I7230@ INDI
+1 NAME Василий Алексеевич /Неустроев/
+2 GIVN Василий Алексеевич
+2 SURN Неустроев
+2 ROMN Vasiliy Alekseevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Alekseevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7088@
+1 BIRT
+2 DATE 1897
+2 PLAC Вятская губерния
+2 SOUR @S7088@
+1 RESI
+2 DATE 1937
+2 PLAC ст. Озерки, Краюшкинский район
+2 SOUR @S7088@
+1 DEAT
+2 DATE 9 NOV 1937
+2 PLAC г. Барнаул
+2 SOUR @S7088@
+1 OCCU Столяр
+2 SOUR @S7088@
+0 @S7089@ SOUR
+1 TITL «Открытый список». Миней Леонтьевич Быков
+1 PUBL УВД Томской области. Михайловский район Алтайского края по указателю. Спецпоселение в Томской области. Семья не названа.
+1 NOTE https://ru.openlist.wiki/Быков_Миней_Леонтьевич_%281883%29
+0 @I7231@ INDI
+1 NAME Миней Леонтьевич /Быков/
+2 GIVN Миней Леонтьевич
+2 SURN Быков
+2 ROMN Miney Leontevich /Bykov/
+3 TYPE Cyrillic transliteration
+3 GIVN Miney Leontevich
+3 SURN Bykov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7089@
+1 BIRT
+2 DATE 1883
+2 SOUR @S7089@
+0 @S7090@ SOUR
+1 TITL «Открытый список». Евдокия Минеевна Быкова
+1 PUBL УВД Томской области. Михайловский район Алтайского края по указателю. Спецпоселение в Томской области. Семья не названа.
+1 NOTE https://ru.openlist.wiki/Быкова_Евдокия_Минеевна_%281927%29
+0 @I7232@ INDI
+1 NAME Евдокия Минеевна /Быкова/
+2 GIVN Евдокия Минеевна
+2 SURN Быкова
+2 ROMN Evdokiya Mineevna /Bykova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Mineevna
+3 SURN Bykova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7090@
+1 ASSO @I7231@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7089@
+2 SOUR @S7090@
+0 @S7091@ SOUR
+1 TITL «Открытый список». Марк Минеевич Быков
+1 PUBL УВД Томской области. Михайловский район Алтайского края по указателю. Спецпоселение в Томской области. Семья не названа.
+1 NOTE https://ru.openlist.wiki/Быков_Марк_Минеевич_%281929%29
+0 @I7233@ INDI
+1 NAME Марк Минеевич /Быков/
+2 GIVN Марк Минеевич
+2 SURN Быков
+2 ROMN Mark Mineevich /Bykov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mark Mineevich
+3 SURN Bykov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7091@
+1 ASSO @I7231@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7089@
+2 SOUR @S7091@
+0 @S7092@ SOUR
+1 TITL ГАНО. Р-1020, оп. 1, д. 1095, л. 55, п. 86. Некрасова Александра Минеевна
+1 PUBL Скан и указатель. Деревня Поротникова Сузунского района. Медаль материнства II степени. Указ от 22.12.1960.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/357429/
+1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/ГАНО. Р-1020, оп.1, д.1095, л.55./?tbd=357429
+0 @I7234@ INDI
+1 NAME Александра Минеевна /Некрасова/
+2 GIVN Александра Минеевна
+2 SURN Некрасова
+2 ROMN Aleksandra Mineevna /Nekrasova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Mineevna
+3 SURN Nekrasova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7092@
+1 ASSO @I7137@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7092@
+2 SOUR @S6988@
+0 @S7093@ SOUR
+1 TITL ГААК. Ф. Р-2000, оп. 7, д. 3906. Терентьева Евдокия Минеевна
+1 PUBL Заголовок в описи, 1942–1943. Нет возраста и семейного положения. Исход дела неизвестен.
+1 NOTE https://altarchives.ru/case/539282259
+0 @I7235@ INDI
+1 NAME Евдокия Минеевна /Терентьева/
+2 GIVN Евдокия Минеевна
+2 SURN Терентьева
+2 ROMN Evdokiya Mineevna /Terenteva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Mineevna
+3 SURN Terenteva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7093@
+0 @S7094@ SOUR
+1 TITL «Новая жизнь», Сузун, 13 августа 2004 г., № 33 (8794), с. 9. «Зубная фея»
+1 PUBL Скан НГОНБ. Ольга Владимировна Ермошкина, её мать Галина Ивановна Неустроева и старшая сестра Елена Владимировна Гладышева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2004/033/
+0 @F6061@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I7216@
+1 WIFE @I7217@
+1 MARR Y
+2 SOUR @S7077@
+1 SOUR @S7077@
+2 PAGE Милодора названа женой. Для проверки нужна запись о браке или состав двора.
+0 @F6062@ FAM
+1 _STATUS HYPOTHESIS
+1 HUSB @I7216@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7218@
+2 SOUR @S7077@
+3 PAGE Агафья названа дочерью. Проверить метрику 1893 года, мать не указана.
+1 SOUR @S7077@
 0 TRLR
