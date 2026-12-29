@@ -1,6 +1,6 @@
 # Уточнение сведений об Алексее Васильевиче Горшкове
 
-**Статус** · 29.12.2026. Не отправлен. [Интернет-приёмная](https://epp.genproc.gov.ru/ru/proc_40/internet-reception/personal-receptionrequest/) повторно запрашивает разрешение ЕСИА. Для [прямой подачи через Госуслуги](https://www.gosuslugi.ru/611906/1/form) требуется подтверждённая учётная запись. Подтверждения отправки нет.
+**Статус** · 29.12.2026. Не отправлен. [Интернет-приёмная](https://epp.genproc.gov.ru/ru/proc_40/internet-reception/personal-receptionrequest/) повторно запрашивает разрешение ЕСИА. Для [прямой подачи через Госуслуги](https://www.gosuslugi.ru/611906/1/form) требуется подтверждённая учётная запись. После повторной попытки подтверждения отправки нет. [Порядок подачи](https://epp.genproc.gov.ru/ru/proc_40/activity/rabota-s-obrashenijami/porjadok-priema/e5637870/) допускает бумажное обращение. [Почтовый адрес](https://epp.genproc.gov.ru/ru/proc_40/contacts/) — 248000, г. Калуга, ул. Кутузова, д. 2а.
 
 **Адресат** · [Прокуратура Калужской области](https://epp.genproc.gov.ru/ru/proc_40/internet-reception/).
 

@@ -25794,6 +25794,9 @@
 3 PAGE Т. 2, с. 385, Молчанов Дмитрий Андреевич
 2 NOTE По справочнику назначено пять лет ссылки в Казахстан. Даты поездки и возвращения неизвестны.
 1 FAMS @F5747@
+1 FAMS @F5755@
+1 SOUR @S5797@
+2 PAGE С. 47, семья священника Дмитрия Андреевича Молчанова, 1869 г. р.
 1 SOUR @S5792@
 2 PAGE № 1518, жена Мария Дмитриевна и двое детей без имён
 1 NOTE В 1938 году у Дмитрия указаны двое детей. Имена и материнство по этой записи не установлены.
@@ -26646,4 +26649,105 @@
 2 PAGE Выписка, 1911, жен. № 2, кадр 722
 1 SOUR @S5016@
 2 PAGE Выписка, 1913, жен. № 3, кадр 700
+0 @S5797@ SOUR
+1 TITL Наталия Любомудрова. Усадьба Истомино
+1 PUBL Калужское наследие, № 1 (17), 2022, с. 44–47
+1 NOTE https://belinkaluga.ru/wp-content/uploads/2026/02/kaluzhskoe_nasledie_2022_1.pdf#page=49
+1 NOTE С. 47. Семья священника Дмитрия Андреевича Молчанова 1869 года рождения. Историческая статья.
+0 @S5798@ SOUR
+1 TITL Полная история храма и усадьбы Истомино
+1 PUBL Храм в честь Успения Пресвятой Богородицы, село Истомино, 15 марта 2015 года
+1 NOTE https://hram-istomino.cerkov.ru/2015/03/15/polnaya-istoriya-xrama-i-usadby-istomino/
+1 NOTE В абзаце о духовенстве рядом с полным именем Дмитрия Андреевича ошибочно написано «Михаила».
+1 NOTE Отчества детей, год рождения отца, приход и решение от 26 сентября 1938 года позволяют сопоставить семью.
+0 @I5946@ INDI
+1 NAME Дмитрий Дмитриевич /Молчанов/
+2 GIVN Дмитрий Дмитриевич
+2 SURN Молчанов
+2 ROMN Dmitriy Dmitrievich /Molchanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Dmitrievich
+3 SURN Molchanov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5797@
+1 FAMC @F5755@
+1 FAMS @F5756@
+1 FAMS @F5757@
+0 @I5947@ INDI
+1 NAME Вера Дмитриевна
+2 GIVN Вера Дмитриевна
+2 ROMN Vera Dmitrievna
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Dmitrievna
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5797@
+1 FAMC @F5755@
+0 @I5948@ INDI
+1 NAME Александра Михайловна /Успенская/
+2 GIVN Александра Михайловна
+2 SURN Успенская
+2 ROMN Aleksandra Mikhaylovna /Uspenskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Mikhaylovna
+3 SURN Uspenskaya
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5798@
+1 FAMS @F5756@
+0 @I5949@ INDI
+1 NAME Елена Дмитриевна
+2 GIVN Елена Дмитриевна
+2 ROMN Elena Dmitrievna
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Dmitrievna
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5797@
+1 FAMC @F5757@
+0 @F5755@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5918@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5946@
+2 SOUR @S5797@
+3 PAGE С. 47, сын Дмитрий Дмитриевич
+2 SOUR @S5798@
+3 PAGE Абзац о служении в Истомине и детях священника
+1 CHIL @I5947@
+2 SOUR @S5797@
+3 PAGE С. 47, дочь Вера Дмитриевна
+2 SOUR @S5798@
+3 PAGE Абзац о служении в Истомине и детях священника
+1 SOUR @S5797@
+2 PAGE С. 47. Мать детей не названа.
+1 SOUR @S5798@
+2 PAGE Дети священника, абзац перед описанием имущества 1922 года
+0 @F5756@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5946@
+1 WIFE @I5948@
+1 MARR Y
+2 SOUR @S5798@
+3 PAGE Брак Дмитрия Дмитриевича с Александрой Михайловной Успенской
+1 SOUR @S5798@
+2 PAGE Абзац о детях священника
+0 @F5757@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5946@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5949@
+2 SOUR @S5797@
+3 PAGE С. 47, дочь Д. Д. Молчанова Елена Дмитриевна
+1 SOUR @S5797@
+2 PAGE С. 47. Мать Елены не названа.
 0 TRLR
