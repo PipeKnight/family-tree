@@ -190,6 +190,8 @@ def chapter(year, files, records, cases, search_names):
     lines += [
         f"Ссылка у записи открывает карточку дела в ГАКО. Нужный кадр указан в подписи ссылки. {archive_links} · [Журнал сверки]({JOURNAL}#журнал-работы).",
     ]
+    if year == 1907:
+        lines += ["", "**В другой общине.** [Матрона Осиповна Медведева из деревни Замыцка](../borovsk-old-believers.ru.md) умерла 6 января 1907 года. Запись первой Покровской старообрядческой общины Боровска не входит в итог Феодоровской церкви."]
     if year == 1909:
         lines += ["", "**К записи о Серафиме, муж. № 16.** В таблице у отца прочитано «Андрей Герасимов», в выписке 6 декабря — «Андрей Евдокимов». [Оба чтения и проверка по документам моряка](../maternal-open-records.ru.md#серафим-андреевич-волков)."]
     for section, heading in SECTIONS:
@@ -319,6 +321,8 @@ def build():
             f"[{len(records[section])}](../lukyanovo-surnames/{files[section].name})" if section in records else None
             for section, _ in SECTIONS
         ]
+        if year == 1907:
+            detail += ". [Замыцка в книге Покровской общины](../borovsk-old-believers.ru.md)"
         index.append((label, *counts, detail))
     contents += list(markdown_table(("Год", "Рождения", "Венчания", "Смерти", "Доступность"), index))
     write(BOOK / "README.ru.md", contents)

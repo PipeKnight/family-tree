@@ -35655,6 +35655,7 @@
 1 SOUR @S5875@
 1 SOUR @S5882@
 1 SOUR @S5883@
+1 SOUR @S5886@
 0 @I6283@ INDI
 1 NAME Иван Львов /Шеншин/
 2 GIVN Иван Львов
@@ -35735,4 +35736,116 @@
 1 PUBL Рукописная опись, кадр 24, во второй графе 231. В атласе 1782 года, Боровский уезд, с. 42, при № 231 также названы оба Замыцких. Состав дворов не указан.
 1 NOTE https://archive.admoblkaluga.ru/gako/object/6368520
 1 NOTE https://rusneb.ru/catalog/000199_000009_008862390/
+0 @S5886@ SOUR
+1 TITL ГАКО, Ф-437, оп. 6, д. 371. Сельцо Подсосенье. Атлас Калужского наместничества 1782 года, ч. 1
+1 PUBL Рукописная опись Боровского суда, кадр 55. Андрей Степанович Бакеев, Иван Пахомович Митрофанов и Борис Васильевич Уразов. В атласе Малоярославецкий уезд, с. 73, 92, 99, № 386. Среди владельцев также другой Иван Митрофанов, Васильев. Переезд семьи из Кудинова не установлен.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/6368520
+1 NOTE https://rusneb.ru/catalog/000199_000009_008862390/
+0 @S5887@ SOUR
+1 TITL ГАКО, Ф-15, оп. 1, д. 206. Николай Петрович Бахтеяров и его сестра Ольга Петровна
+1 PUBL Малоярославецкий уездный суд, опись, кадр 52. Заголовок протокола от 11 марта 1846 года. Имение в Воробьеве и Петровском после смерти Ольги. Родители не названы.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/6335573
+1 NOTE https://inv.velikie.org/archive/gako-kaluga/f-15/1/#case3012224
+0 @S5888@ SOUR
+1 TITL ГАКО, Ф-15, оп. 1, д. 228. Анна Петровна Бахтеярова, тётка Ивана Васильевича Бахтеярова
+1 PUBL Малоярославецкий уездный суд, опись, кадр 57. Заголовок дела 1847–1848 годов о Петровском после смерти Анны. Не указано, через кого установлено родство.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/6335573
+1 NOTE https://inv.velikie.org/archive/gako-kaluga/f-15/1/#case3012283
+0 @S5889@ SOUR
+1 TITL ГАКО, Ф-15, оп. 1, д. 147. Фёдор Митрофанов и его вдова Агрофена Ивановна Митрофанова
+1 PUBL Малоярославецкий уездный суд, опись, кадр 40. В прошении вдовы о движимом имуществе в Подсосенье прямо назван умерший муж. В описи возможно чтение «Аграфены», в указателе «Агрофены». Родство с владельцами 1782 года не установлено.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/6335573
+1 NOTE https://inv.velikie.org/archive/gako-kaluga/f-15/1/#case2993506
+0 @I6286@ INDI
+1 NAME Николай Петрович /Бахтеяров/
+2 GIVN Николай Петрович
+2 SURN Бахтеяров
+2 ROMN Nikolai Petrovich /Bakhteyarov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolai Petrovich
+3 SURN Bakhteyarov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5887@
+1 FAMC @F5857@
+0 @I6287@ INDI
+1 NAME Ольга Петровна /Бахтеярова/
+2 GIVN Ольга Петровна
+2 SURN Бахтеярова
+2 ROMN Olga Petrovna /Bakhteyarova/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Petrovna
+3 SURN Bakhteyarova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5887@
+1 FAMC @F5857@
+0 @I6288@ INDI
+1 NAME Анна Петровна /Бахтеярова/
+2 GIVN Анна Петровна
+2 SURN Бахтеярова
+2 ROMN Anna Petrovna /Bakhteyarova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Petrovna
+3 SURN Bakhteyarova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5888@
+0 @I6289@ INDI
+1 NAME Иван Васильевич /Бахтеяров/
+2 GIVN Иван Васильевич
+2 SURN Бахтеяров
+2 ROMN Ivan Vasilevich /Bakhteyarov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilevich
+3 SURN Bakhteyarov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5888@
+0 @I6290@ INDI
+1 NAME Фёдор /Митрофанов/
+2 GIVN Фёдор
+2 SURN Митрофанов
+2 ROMN Fedor /Mitrofanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor
+3 SURN Mitrofanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5889@
+1 FAMS @F5858@
+0 @I6291@ INDI
+1 NAME Агрофена Ивановна /Митрофанова/
+2 GIVN Агрофена Ивановна
+2 SURN Митрофанова
+2 ROMN Agrofena Ivanovna /Mitrofanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Agrofena Ivanovna
+3 SURN Mitrofanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5889@
+1 FAMS @F5858@
+0 @F5857@ FAM
+1 CHIL @I6286@
+1 CHIL @I6287@
+1 _STATUS CONFIRMED
+1 SOUR @S5887@
+0 @F5858@ FAM
+1 HUSB @I6290@
+1 WIFE @I6291@
+1 _STATUS CONFIRMED
+1 SOUR @S5889@
 0 TRLR

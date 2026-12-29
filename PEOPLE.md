@@ -35,6 +35,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Агриппина Ивановна Смирнова | Agrippina Ivanovna Smirnova | Смирнова Агриппина Ивановна |
 | Агриппина Сидорова | Agrippina Sidorova |  |
 | Агриппина Тимофеевна Ломанова | Agrippina Timofeyevna | Ломанова Агриппина Тимофеевна |
+| Агрофена Ивановна Митрофанова | Agrofena Ivanovna Mitrofanova | Митрофанова Агрофена Ивановна |
 | Аделаида Александровна Горемыкина | Adelaida Aleksandrovna Goremykina | Горемыкина Аделаида Александровна |
 | Аделаида Поликарповна Замыцкая | Adelaida Polikarpovna Zamytskaya | Замыцкая Аделаида Поликарповна |
 | Адриан | Adrian |  |
@@ -194,6 +195,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Осиповна Масленикова | Anna Osipovna Maslenikova | Масленикова Анна Осиповна |
 | Анна Павловна Масленникова | Anna Pavlovna Maslennikova | Масленникова Анна Павловна |
 | Анна Петрова | Anna Petrova |  |
+| Анна Петровна Бахтеярова | Anna Petrovna Bakhteyarova | Бахтеярова Анна Петровна |
 | Анна Покровская |  |  |
 | Анна Симеоновна | Anna Simeonovna |  |
 | Анна Степановна Барышникова | Anna Stepanovna | Барышникова Анна Степановна |
@@ -567,6 +569,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Васильев | Ivan Vasilev |  |
 | Иван Васильев | Ivan Vasilyev |  |
 | Иван Васильев Ломанов | Ivan Vasilyev Lomanov | Ломанов Иван Васильев |
+| Иван Васильевич Бахтеяров | Ivan Vasilevich Bakhteyarov | Бахтеяров Иван Васильевич |
 | Иван Григорьев | Ivan Grigorev |  |
 | Иван Григорьев | Ivan Grigoryev |  |
 | Иван Давыдов Фокин | Ivan Davydov Fokin | Фокин Иван Давыдов |
@@ -943,6 +946,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Павлов Шибанов | Nikolay Pavlov Shibanov | Шибанов Николай Павлов |
 | Николай Петров | Nikolay Petrov |  |
 | Николай Петров Иванов | Nikolay Petrov Ivanov | Иванов Николай Петров |
+| Николай Петрович Бахтеяров | Nikolai Petrovich Bakhteyarov | Бахтеяров Николай Петрович |
 | Николай Петрович Иванов | Nikolay Petrovich Ivanov | Иванов Николай Петрович |
 | Николай Сергеев | Nikolay Sergeev |  |
 | Николай Сергиевич Кулагин | Nikolay Sergievich | Кулагин Николай Сергиевич |
@@ -957,6 +961,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ольга Николаевна | Olga Nikolayevna |  |
 | Ольга Никонова | Olga Nikonova |  |
 | Ольга Павловна | Olga Pavlovna |  |
+| Ольга Петровна Бахтеярова | Olga Petrovna Bakhteyarova | Бахтеярова Ольга Петровна |
 | Ольга Стефанова | Olga Stefanova |  |
 | Осип Ефимов Маслеников | Osip Efimov Maslenikov | Маслеников Осип Ефимов |
 | Осип Ефимович Маслеников | Osip Efimovich Maslenikov | Маслеников Осип Ефимович |
@@ -1240,6 +1245,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фёдор Иванович Лупашин | Fyodor Ivanovich Lupashin | Лупашин Фёдор Иванович |
 | Фёдор Иванович Меринов | Fyodor Ivanovich Merinov | Меринов Фёдор Иванович |
 | Фёдор Константинович Ломанов | Fyodor Konstantinovich Lomanov | Ломанов Фёдор Константинович |
+| Фёдор Митрофанов | Fedor Mitrofanov |  |
 | Фёдор Немыкин | Fyodor Nemykin |  |
 | Фёдор Никитич | Fyodor Nikitich |  |
 | Фёдор Никифорович | Fyodor Nikiforovich |  |
