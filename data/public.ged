@@ -29906,6 +29906,7 @@
 1 _STATUS CONFIRMED
 1 SOUR @S5835@
 1 SOUR @S5836@
+1 SOUR @S5848@
 0 @I6054@ INDI
 1 NAME Иван Иванов /Шишкин/
 2 GIVN Иван Иванов
@@ -30429,4 +30430,63 @@
 2 PAGE Роспись Добромысловых, диакон Евстигней Ермилов, сын Яков
 1 SOUR @S5847@
 2 PAGE № 24, л. 412–412 об., кадры 416–417, декабрь, муж. № 6, 27-го, 79 лет. Подписи причта
+0 @S5848@ SOUR
+1 TITL Описания и алфавиты к Калужскому атласу. Ч. 1. Санкт-Петербург, 1782. Лукьяново. Фёдор Протасьев Лашеков также записан как Лошаков
+1 PUBL Боровский уезд, ч. I плана, с. 46, 49–51, 93–95, 99. № 250, 251, 268, 275, 277, 279 и алфавит владельцев. РГБ, НЭБ. Лашеков и Лошаков сведены в алфавите на с. 95.
+1 NOTE https://rusneb.ru/catalog/000199_000009_008862390/
+0 @S5849@ SOUR
+1 TITL ГАКО, Ф-133, оп. 1, д. 771. Челобитная Егора Яковлева, служителя вотчины Льва Кондратьевича Шишкина в Лукьянищеве
+1 PUBL Заголовок дела Боровской воеводской канцелярии, 23–26 февраля 1769 г. Сами листы не просмотрены.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/1844940634
+0 @I6070@ INDI
+1 NAME Лев Кондратьевич /Шишкин/
+2 GIVN Лев Кондратьевич
+2 SURN Шишкин
+2 ROMN Lev Kondratevich /Shishkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Lev Kondratevich
+3 SURN Shishkin
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5848@
+1 SOUR @S5849@
+0 @I6071@ INDI
+1 NAME Фёдор Алексеевич /Замыцкий/
+2 GIVN Фёдор Алексеевич
+2 SURN Замыцкий
+2 ROMN Fedor Alekseevich /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Alekseevich
+3 SURN Zamytskiy
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5848@
+0 @I6072@ INDI
+1 NAME Фёдор Протасьевич /Лашеков/
+2 GIVN Фёдор Протасьевич
+2 SURN Лашеков
+2 ROMN Fedor Protasevich /Lashekov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Protasevich
+3 SURN Lashekov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5848@
+0 @I6073@ INDI
+1 NAME Егор Яковлев
+2 GIVN Егор Яковлев
+2 ROMN Egor Yakovlev
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Yakovlev
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5849@
 0 TRLR

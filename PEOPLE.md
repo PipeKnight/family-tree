@@ -431,6 +431,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Егор Никифоров | Egor Nikiforov |  |
 | Егор Осипович Лупашин | Egor Osipovich Lupashin | Лупашин Егор Осипович |
 | Егор Павлов Сапожников | Egor Pavlov Sapozhnikov | Сапожников Егор Павлов |
+| Егор Яковлев | Egor Yakovlev |  |
 | Екатерина Алексеевна Волкова | Ekaterina Alekseevna Volkova | Волкова Екатерина Алексеевна |
 | Екатерина Алексеевна Елчанинова | Ekaterina Alekseevna Elchaninova | Елчанинова Екатерина Алексеевна |
 | Екатерина Андреева | Ekaterina Andreeva |  |
@@ -635,6 +636,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ларион Иванов Меринов | Larion Ivanov Merinov | Меринов Ларион Иванов |
 | Ларион Родионов | Larion Rodionov |  |
 | Лев Давыдов Фокин | Lev Davydov Fokin | Фокин Лев Давыдов |
+| Лев Кондратьевич Шишкин | Lev Kondratevich Shishkin | Шишкин Лев Кондратьевич |
 | Лев Тимофеев | Lev Timofeev |  |
 | Леонид Петрович Ломанов | Leonid Petrovich Lomanov | Ломанов Леонид Петрович |
 | Леонтий Ефимов Маслеников | Leonty Efimov Maslenikov | Маслеников Леонтий Ефимов |
@@ -1047,6 +1049,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фрол Романов | Frol Romanov |  |
 | Фёдор Александров | Fyodor Aleksandrov |  |
 | Фёдор Александрович Келдушев |  | Келдушев Фёдор Александрович |
+| Фёдор Алексеевич Замыцкий | Fedor Alekseevich Zamytskiy | Замыцкий Фёдор Алексеевич |
 | Фёдор Васильев | Fyodor Vasilev |  |
 | Фёдор Вострокопытов | Fyodor Vostrokopytov |  |
 | Фёдор Герасимов | Fyodor Gerasimov |  |
@@ -1059,6 +1062,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фёдор Константинович Ломанов | Fyodor Konstantinovich Lomanov | Ломанов Фёдор Константинович |
 | Фёдор Немыкин | Fyodor Nemykin |  |
 | Фёдор Петрович Лупашин | Fyodor Petrovich Lupashin | Лупашин Фёдор Петрович |
+| Фёдор Протасьевич Лашеков | Fedor Protasevich Lashekov | Лашеков Фёдор Протасьевич |
 | Фёдор Родионов | Fyodor Rodionov |  |
 | Фёдор Сергеев | Fyodor Sergeev |  |
 | Фёдор Сергеевич Лупашин | Fyodor Sergeevich Lupashin | Лупашин Фёдор Сергеевич |
