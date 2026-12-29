@@ -517,6 +517,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Екатерина Андреева | Ekaterina Andreeva |  |
 | Екатерина Карпова | Ekaterina Karpova |  |
 | Екатерина Максимовна Масленникова | Ekaterina Maksimovna | Масленникова Екатерина Максимовна |
+| Екатерина Мартинова | Ekaterina Martinova |  |
 | Екатерина Михайлова Шпанова | Ekaterina Mihaylova Shpanova | Шпанова Екатерина Михайлова |
 | Екатерина Никифорова | Ekaterina Nikiforova |  |
 | Екатерина Николаева | Ekaterina Nikolaeva |  |
@@ -569,6 +570,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ефим Фёдоров Меринов | Efim Fyodorov Merinov | Меринов Ефим Фёдоров |
 | Ефим Фёдорович Меринов | Efim Fyodorovich Merinov | Меринов Ефим Фёдорович |
 | Ефимия | Efimiya |  |
+| Ефимия Петрова | Efimiya Petrova |  |
 | Ефимия Яковлевна | Efimiya Yakovlevna |  |
 | Ефрем Афанасьев | Efrem Afanasev |  |
 | Ефрем Нефедов | Efrem Nefedov |  |
@@ -708,6 +710,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ирина Симеоновна | Irina Simeonovna |  |
 | Ирина Степанова | Irina Stepanova |  |
 | Ирина Степановна Горшкова | Irina Stepanovna | Горшкова Ирина Степановна |
+| Ирина Тихонова | Irina Tikhonova |  |
 | Ирина Фотеевна | Irina Foteevna |  |
 | Исидор Андреев Губанов | Isidor Andreev Gubanov | Губанов Исидор Андреев |
 | Калиса | Kalisa |  |
@@ -716,8 +719,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Карп | Karp |  |
 | Карп Алимпиевич | Karp Alimpievich |  |
 | Карп Семёнов | Karp Semyonov |  |
+| Катерина | Katerina |  |
 | Катерина Афанасьева | Katerina Afanasyeva |  |
 | Катерина Иванова | Katerina Ivanova |  |
+| Катерина Мартынова | Katerina Martynova |  |
 | Катерина Тимофеева Шишкина | Katerina Timofeeva Shishkina | Шишкина Катерина Тимофеева |
 | Катерина Фролова | Katerina Frolova |  |
 | Кирилл Феодоров | Kirill Feodorov |  |
@@ -840,7 +845,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Степановна Иванова |  | Иванова Мария Степановна |
 | Мария Фёдоровна Меринова | Mariya Fyodorovna Merinova | Меринова Мария Фёдоровна |
 | Маркей Иванов | Markey Ivanov |  |
+| Мартин Степанов | Martin Stepanov |  |
 | Мартин Стефанов | Martin Stefanov |  |
+| Мартын Степанов | Martyn Stepanov |  |
 | Марфа | Marfa |  |
 | Марфа Аврамова | Marfa Avramova |  |
 | Марфа Алимпиева | Marfa Alimpieva |  |
@@ -856,6 +863,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марья | Marya |  |
 | Марья Александровна Ельчанинова | Marya Aleksandrovna Yelchaninova | Ельчанинова Марья Александровна |
 | Марья Григорьева | Marya Grigoreva |  |
+| Марья Иванова | Marya Ivanova |  |
 | Марья Иванова Меринова | Marya Ivanova Merinova | Меринова Марья Иванова |
 | Марья Исаева | Marya Isaeva |  |
 | Марья Карпова | Marya Karpova |  |
@@ -927,6 +935,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Надежда | Nadezhda |  |
 | Надежда Валентиновна Масленникова | Nadezhda Valentinovna Maslennikova | Масленникова Надежда Валентиновна |
 | Надежда Иванова | Nadezhda Ivanova |  |
+| Надежда Никифорова | Nadezhda Nikiforova |  |
 | Надежда Покровская |  |  |
 | Назар | Nazar |  |
 | Назар Еремеевич | Nazar Eremeevich |  |
@@ -965,6 +974,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Никита Семенов | Nikita Semenov |  |
 | Никифор | Nikifor |  |
 | Никифор Дмитриев | Nikifor Dmitriev |  |
+| Никифор Иванов | Nikifor Ivanov |  |
 | Никифор Семенов | Nikifor Semenov |  |
 | Никифор Степанов | Nikifor Stepanov |  |
 | Николай | Nikolay |  |
