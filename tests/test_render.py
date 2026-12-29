@@ -170,13 +170,22 @@ class RendererTests(unittest.TestCase):
             self.assertFalse(people[pid].get("militaryEvents"))
         self.assertIn("Алексей Филиппович Немыкин", people["p1355"]["name"])
         self.assertIn("Борис Иванович Немыкин", people["p1357"]["name"])
-        for pid, source in [("p1355", "1135958"), ("p1357", "50903772"), ("p1229", "72030750")]:
-            events = people[pid]["militaryEvents"]
-            self.assertEqual(len(events), 2 if pid == "p1229" else 1)
-            for event in events:
-                self.assertEqual(event["source"], f"https://obd-memorial.ru/html/info.htm?id={source}")
+        for pid, date, card, missing, source in [
+            ("p1355", "23 JUN 1940", "nemykin_AL_FIL-4351", "8 AUG 1941", "1135958"),
+            ("p1357", "2 JUL 1941", "nemykin_BOR_IV-4352", "26 OCT 1941", "50903772"),
+            ("p2373", "1941", "nemykin_IV_EG-4354", "SEP 1941", None),
+        ]:
+            draft, loss = people[pid]["militaryEvents"]
+            url = f"https://suzun-spr.ru/residents/{card}/"
+            self.assertEqual((draft["date"], draft["source"]), (date, url))
+            self.assertEqual(loss["date"], missing)
+            self.assertEqual(loss["source"], f"https://obd-memorial.ru/html/info.htm?id={source}" if source else url)
+            self.assertEqual(people[pid]["birth"]["place"], "Мышланка")
+        for pid in ("p1355", "p1357", "p2373", "p1229"):
             self.assertFalse(people[pid].get("deathRecorded"))
             self.assertEqual(people[pid]["death"]["date"], "")
+        for event in people["p1229"]["militaryEvents"]:
+            self.assertEqual(event["source"], "https://obd-memorial.ru/html/info.htm?id=72030750")
         draft, service = people["p1229"]["militaryEvents"]
         self.assertEqual(draft["date"], "4 SEP 1939")
         self.assertEqual((service["place"], service["date"]), ("Владивосток", ""))
@@ -185,7 +194,7 @@ class RendererTests(unittest.TestCase):
         capture = people["p1899"]["militaryEvents"][1]
         self.assertEqual((capture["place"], capture["date"]), ("Житомир", "15 NOV 1943"))
         self.assertIn("300571623", capture["source"])
-        boris = people["p1357"]["militaryEvents"][0]
+        boris = people["p1357"]["militaryEvents"][1]
         self.assertEqual(boris["date"], "26 OCT 1941")
         self.assertIn("12 января 1942", boris["detail"])
         self.assertIn("Жихарево", boris["place"])
