@@ -115,6 +115,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Павлович Неустроев | Aleksandr Pavlovich Neustroev | Неустроев Александр Павлович |
 | Александр Петрович Глинских | Aleksandr Petrovich Glinskikh | Глинских Александр Петрович |
 | Александр Сергиевич Шибанов | Aleksandr Sergievich | Шибанов Александр Сергиевич |
+| Александр Слоботчиков | Aleksandr Slobotchikov |  |
 | Александр Степанович Барышников | Aleksandr Stepanovich | Барышников Александр Степанович |
 | Александр Тимофеевич Пирожков | Aleksandr Timofeevich Pirozhkov | Пирожков Александр Тимофеевич |
 | Александр Трофимович Арсенов | Aleksandr Trofimovich Arsenov | Арсенов Александр Трофимович |
@@ -418,6 +419,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентина Петровна Покровкая |  | Покровкая Валентина Петровна |
 | Валентина Петровна Черепанова |  | Черепанова Валентина Петровна |
 | Валентина Покровская |  |  |
+| Валентина Сергеевна Мяхотина | Valentina Sergeevna Myakhotina | Мяхотина Валентина Сергеевна |
 | Валентина Степановна Ревягина | Valentina Stepanovna Revyagina | Ревягина Валентина Степановна |
 | Валентина Тихоновна Немыкина | Valentina Tikhonovna Nemykina | Немыкина Валентина Тихоновна |
 | Валентина Федоровна Арсенова | Valentina Fedorovna Arsenova | Арсенова Валентина Федоровна |
@@ -1736,6 +1738,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагея Ивановна Неустроева | Pelageya Ivanovna Neustroeva | Неустроева Пелагея Ивановна |
 | Пелагея Ивановна Суркова | Pelageya Ivanovna | Суркова Пелагея Ивановна |
 | Пелагея Михайловна Арапова | Pelageya Mikhaylovna Arapova | Арапова Пелагея Михайловна |
+| Пелагея Михайловна Пирожкова | Pelageya Mikhaylovna Pirozhkova | Пирожкова Пелагея Михайловна |
 | Пелагея Николаева | Pelageya Nikolaeva |  |
 | Пелагея Никоновна Неустроева | Pelageya Nikonovna Neustroeva | Неустроева Пелагея Никоновна |
 | Пелагея Романовна | Pelageya Romanovna |  |
@@ -2086,7 +2089,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федор Максимович Немыкин | Fedor Maksimovich Nemykin | Немыкин Федор Максимович |
 | Федор Маркелович Быков | Fedor Markelovich Bykov | Быков Федор Маркелович |
 | Федор Мартисович Арсенов | Fedor Martisovich Arsenov | Арсенов Федор Мартисович |
+| Федор Меркурьевич Пирожков | Fedor Merkuryevich Pirozhkov | Пирожков Федор Меркурьевич |
 | Федор Минеевич Пирожков | Fedor Mineevich Pirozhkov | Пирожков Федор Минеевич |
+| Федор Минеевич Чернопазов | Fedor Mineevich Chernopazov | Чернопазов Федор Минеевич |
 | Федор Митрофанович Немыкин | Fedor Mitrofanovich Nemykin | Немыкин Федор Митрофанович |
 | Федор Михайлович Немыкин | Fedor Mikhaylovich Nemykin | Немыкин Федор Михайлович |
 | Федор Неустроев | Fedor Neustroev |  |
@@ -2126,6 +2131,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Феодосия Никифорова | Feodosiya Nikiforova |  |
 | Феоктиста Дмитриевна Глинских | Feoktista Dmitrievna Glinskikh | Глинских Феоктиста Дмитриевна |
 | Феопент Минеевич Чернопазов | Feopent Mineevich Chernopazov | Чернопазов Феопент Минеевич |
+| Феопентий Минеевич Чернопазов | Feopentiy Mineevich Chernopazov | Чернопазов Феопентий Минеевич |
+| Феофан Минеевич Чернопазов | Feofan Mineevich Chernopazov | Чернопазов Феофан Минеевич |
 | Ферапонт Ефимов | Ferapont Efimov |  |
 | Филип Фёдоров Меринов | Filip Fyodorov Merinov | Меринов Филип Фёдоров |
 | Филипп | Filipp |  |

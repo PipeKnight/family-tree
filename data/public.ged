@@ -69180,6 +69180,9 @@
 1 SOUR @S7350@
 1 SOUR @S7351@
 1 SOUR @S7353@
+1 SOUR @S7363@
+1 SOUR @S7364@
+1 SOUR @S7366@
 0 @I7528@ INDI
 1 NAME Ваня /Неустроев/
 2 GIVN Ваня
@@ -69200,11 +69203,41 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Feopent Mineevich
 3 SURN Chernopazov
+1 NAME Феопентий Минеевич /Чернопазов/
+2 TYPE aka
+2 GIVN Феопентий Минеевич
+2 SURN Чернопазов
+2 ROMN Feopentiy Mineevich /Chernopazov/
+3 TYPE Cyrillic transliteration
+3 GIVN Feopentiy Mineevich
+3 SURN Chernopazov
+2 SOUR @S7357@
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7346@
 1 FAMS @F6156@
+1 SOUR @S7359@
+1 SOUR @S7358@
+1 BIRT
+2 DATE 20 JAN 1916
+2 SOUR @S7358@
+2 SOUR @S7357@
+3 PAGE Только год рождения.
+1 DEAT
+2 DATE 1973
+2 SOUR @S7357@
+1 BURI
+2 PLAC село Парбиг, Бакчарский район, Томская область
+1 SOUR @S7357@
+2 PAGE Место погребения.
+1 SOUR @S7365@
+2 PAGE Административная принадлежность.
+1 ASSO @I7536@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7360@
+2 SOUR @S7357@
+2 SOUR @S7358@
 0 @I7530@ INDI
 1 NAME Имя неизвестно
 1 _STATUS CONFIRMED
@@ -69230,6 +69263,12 @@
 2 TYPE Реабилитация
 2 DATE 15 OCT 1997
 2 SOUR @S7347@
+1 SOUR @S7356@
+1 ASSO @I7535@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7362@
+2 SOUR @S7356@
 0 @F6155@ FAM
 1 HUSB @I7525@
 1 WIFE @I7526@
@@ -69246,4 +69285,219 @@
 3 PAGE С. 4. В первой колонке прямо назван сын Ф. М. Чернопазова.
 1 _STATUS CONFIRMED
 1 SOUR @S7346@
+0 @S7355@ SOUR
+1 TITL Валентина Сергеевна Мяхотина и брат Александр Слоботчиков
+1 PUBL Мемориал, № 1599756 по Книге памяти Новосибирской области, т. 3. Сохранённая копия электронной карточки.
+1 NOTE https://web.archive.org/web/20211125033338id_/https://base.memo.ru/person/show/1599756
+1 NOTE В 1931 г. Валентину выслали из Битков в плотбище Победа Парбигского района. В составе семьи прямо назван брат.
+1 NOTE Фамилия Валентины при рождении и судьба брата в записи не указаны.
+0 @S7356@ SOUR
+1 TITL Миней Федорович Чернопазов, 1895, Камень
+1 PUBL Книга памяти Алтайского края, т. 6. Электронная публикация «Бессмертного барака».
+1 NOTE https://bessmertnybarak.com/books/person/2454341/
+1 NOTE Тот же источник, что в «Открытом списке». Сведений о детях нет.
+0 @S7357@ SOUR
+1 TITL Феопентий Минеевич Чернопазов, Парбиг
+1 PUBL Томский сборник о ветеранах, т. 5. Текст статьи в поисковой выдаче PDF, переход к с. 78.
+1 NOTE https://veteran.tomsk.gov.ru/uploads/ckfinder/369/userfiles/files/Отвага%20в%20бою,%20доблесть%20в%20труде%20Т5.pdf#page=78
+1 NOTE 1916–1973. Призыв в 1939 г., 265-й стрелковый полк, младший сержант. Работал и похоронен в Парбиге.
+1 NOTE Регион рождения назван в более поздних границах. Место смерти не указано.
+0 @S7358@ SOUR
+1 TITL Феопент (Феофан) Минеевич Чернопазов
+1 PUBL «Дорога памяти», запись 3227168 в указателе POISK.RE.
+1 NOTE https://poisk.re/way/3227168
+1 NOTE Оба имени приведены вместе. 20.01.1916, младший сержант, призыв 1939 г. Дата завершения службы не принята за дату смерти.
+0 @S7359@ SOUR
+1 TITL Средне-Моховская участковая избирательная комиссия № 75
+1 PUBL Голос колхозника, 26 декабря 1946, № 65–66, с. 2. Скан газеты, библиотека ТГУ.
+1 NOTE https://www.lib.tsu.ru/mminfo/2019/000519439/1946/1946_065-066.pdf#page=2
+1 NOTE Феопент Минеевич Чернопазов от рабочих и служащих Парбигского сельпо.
+0 @S7360@ SOUR
+1 TITL Феофан Минеевич Чернопазов, приказ № 32/н от 21 мая 1945 г., п. 31
+1 PUBL ЦАМО, ф. 33, оп. 686196, д. 388. «Подвиг народа», № 22616560, кадры 5 и 108 из 113.
+1 NOTE https://podvignaroda.ru/?#id=22616560&tab=navDetailManAward
+1 NOTE Наградной лист, 1918 г. р., с 1939 г. в армии, младший сержант, наводчик 265-го стрелкового полка.
+1 NOTE Представление к ордену Красной Звезды и награда по приказу различаются.
+0 @S7361@ SOUR
+1 TITL Орден Славы III степени, Феофан Минеевич Чернопазов
+1 PUBL Указатель POISK.RE по материалам ЦАМО. Та же наградная запись 22616560.
+1 NOTE https://poisk.re/awards/22616560
+0 @S7362@ SOUR
+1 TITL Федор Минеевич Чернопазов, 1917, и его отец
+1 PUBL ЦАМО, ф. 58, оп. 18002, д. 681. 77-я гв. сд, строка 14, ОБД «Мемориал», № 55535395.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55535395
+1 NOTE Скан донесения. Графа 10 прямо называет отца. Написание района требует сверки.
+0 @S7363@ SOUR
+1 TITL Новобурковский округ № 64. Илья Иванович Неустроев
+1 PUBL Ленинское знамя, 4 февраля 1965, № 15, с. 5. Скан газеты, библиотека ТГУ.
+1 NOTE https://www.lib.tsu.ru/mminfo/2017/000404367/1965/1965_015.pdf#page=5
+1 NOTE Заместитель председателя избирательной комиссии от колхоза имени Ленина.
+0 @S7364@ SOUR
+1 TITL Итоги работы трактористов за 1968 год. И. И. Неустроев
+1 PUBL Ленинское знамя, 11 февраля 1969, № 19, с. 1. Скан газеты, библиотека ТГУ.
+1 NOTE https://www.lib.tsu.ru/mminfo/2017/000404367/1969/1969_019.pdf#page=1
+1 NOTE Совпадают инициалы, профессия и колхоз. Состав семьи не указан.
+0 @S7365@ SOUR
+1 TITL История Бакчарского района
+1 PUBL Томская область. Справка об изменениях территории района.
+1 NOTE https://krh.tomsk.gov.ru/Bakcharskiy-rayon-history
+1 NOTE Парбигский район включён в Бакчарский в 1963 г.
+0 @S7366@ SOUR
+1 TITL За самоотверженный труд — почетные звания. Итоги 1964 года
+1 PUBL Ленинское знамя, 28 января 1965, № 12, с. 1–2. Скан газеты, библиотека ТГУ.
+1 NOTE https://www.lib.tsu.ru/mminfo/2017/000404367/1965/1965_012.pdf#page=1
+1 NOTE Пелагея Михайловна Пирожкова, доярка «Победы», и Илья Иванович Неустроев, тракторист колхоза им. Ленина.
+0 @S7367@ SOUR
+1 TITL А. Мухин. Семьи маяков
+1 PUBL Ленинское знамя, 28 января 1965, № 12, с. 3. Скан газеты, библиотека ТГУ.
+1 NOTE https://www.lib.tsu.ru/mminfo/2017/000404367/1965/1965_012.pdf#page=3
+1 NOTE Колхоз «Победа». Мужья и жёны названы в очерке о двух семьях. Пелагея Михайловна и Федор Меркурьевич Пирожковы.
+0 @I7537@ INDI
+1 NAME Пелагея Михайловна /Пирожкова/
+2 GIVN Пелагея Михайловна
+2 SURN Пирожкова
+2 ROMN Pelageya Mikhaylovna /Pirozhkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Mikhaylovna
+3 SURN Pirozhkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7367@
+1 SOUR @S7366@
+1 FAMS @F6159@
+0 @I7538@ INDI
+1 NAME Федор Меркурьевич /Пирожков/
+2 GIVN Федор Меркурьевич
+2 SURN Пирожков
+2 ROMN Fedor Merkuryevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Merkuryevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7367@
+1 FAMS @F6159@
+0 @I7532@ INDI
+1 NAME Валентина Сергеевна /Мяхотина/
+2 GIVN Валентина Сергеевна
+2 SURN Мяхотина
+2 ROMN Valentina Sergeevna /Myakhotina/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Sergeevna
+3 SURN Myakhotina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7355@
+1 BIRT
+2 DATE 1911
+2 SOUR @S7355@
+1 EVEN
+2 TYPE Высылка из села Битки в плотбище Победа
+2 DATE 1931
+2 SOUR @S7355@
+1 FAMC @F6157@
+0 @I7533@ INDI
+1 NAME Александр /Слоботчиков/
+2 GIVN Александр
+2 SURN Слоботчиков
+2 ROMN Aleksandr /Slobotchikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Slobotchikov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7355@
+1 BIRT
+2 DATE 1901
+2 SOUR @S7355@
+1 FAMC @F6157@
+0 @I7534@ INDI
+1 NAME Федор Минеевич /Чернопазов/
+2 GIVN Федор Минеевич
+2 SURN Чернопазов
+2 ROMN Fedor Mineevich /Chernopazov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Mineevich
+3 SURN Chernopazov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7362@
+1 BIRT
+2 DATE 1917
+2 SOUR @S7362@
+1 DEAT
+2 DATE 1 AUG 1944
+2 SOUR @S7362@
+1 FAMC @F6158@
+0 @I7535@ INDI
+1 NAME Миней Федорович /Чернопазов/
+2 GIVN Миней Федорович
+2 SURN Чернопазов
+2 ROMN Miney Fedorovich /Chernopazov/
+3 TYPE Cyrillic transliteration
+3 GIVN Miney Fedorovich
+3 SURN Chernopazov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7362@
+1 FAMS @F6158@
+1 ASSO @I7531@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7362@
+2 SOUR @S7356@
+0 @I7536@ INDI
+1 NAME Феофан Минеевич /Чернопазов/
+2 GIVN Феофан Минеевич
+2 SURN Чернопазов
+2 ROMN Feofan Mineevich /Chernopazov/
+3 TYPE Cyrillic transliteration
+3 GIVN Feofan Mineevich
+3 SURN Chernopazov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7360@
+1 SOUR @S7361@
+1 BIRT
+2 DATE 1918
+2 SOUR @S7360@
+1 EVEN
+2 TYPE Награждение орденом Славы III степени
+2 DATE 21 MAY 1945
+2 SOUR @S7360@
+2 SOUR @S7361@
+1 ASSO @I7529@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7360@
+2 SOUR @S7357@
+2 SOUR @S7358@
+0 @F6157@ FAM
+1 CHIL @I7532@
+2 SOUR @S7355@
+3 PAGE Состав семьи. Александр назван братом Валентины. Родители не указаны.
+1 CHIL @I7533@
+2 SOUR @S7355@
+3 PAGE Состав семьи. Александр назван братом Валентины. Родители не указаны.
+1 _STATUS CONFIRMED
+1 SOUR @S7355@
+0 @F6158@ FAM
+1 HUSB @I7535@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7534@
+2 SOUR @S7362@
+3 PAGE Строка 14, графа 10. Указан отец Федора Минеевича.
+1 _STATUS CONFIRMED
+1 SOUR @S7362@
+0 @F6159@ FAM
+1 HUSB @I7538@
+1 WIFE @I7537@
+1 MARR Y
+2 SOUR @S7367@
+3 PAGE С. 3, «Семьи маяков». Супруги Пирожковы. Дата и место брака не приведены.
+1 _STATUS CONFIRMED
+1 SOUR @S7367@
 0 TRLR
