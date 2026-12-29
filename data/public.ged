@@ -29926,6 +29926,7 @@
 1 SOUR @S5836@
 1 SOUR @S5848@
 1 SOUR @S5850@
+1 SOUR @S5874@
 0 @I6054@ INDI
 1 NAME Иван Иванов /Шишкин/
 2 GIVN Иван Иванов
@@ -30471,6 +30472,8 @@
 1 _STATUS CONFIRMED
 1 SOUR @S5848@
 1 SOUR @S5849@
+1 SOUR @S5874@
+1 SOUR @S5875@
 0 @I6071@ INDI
 1 NAME Фёдор Алексеевич /Замыцкий/
 2 GIVN Фёдор Алексеевич
@@ -30484,6 +30487,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 _STATUS CONFIRMED
 1 SOUR @S5848@
+1 SOUR @S5874@
 0 @I6072@ INDI
 1 NAME Фёдор Протасьевич /Лашеков/
 2 GIVN Фёдор Протасьевич
@@ -30497,6 +30501,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 _STATUS CONFIRMED
 1 SOUR @S5848@
+1 SOUR @S5874@
 0 @I6073@ INDI
 1 NAME Егор Яковлев
 2 GIVN Егор Яковлев
@@ -35559,4 +35564,123 @@
 2 NOTE Оба первым браком.
 1 SOUR @S5010@
 2 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+0 @S5874@ SOUR
+1 TITL ГАКО, Ф-382, оп. 1. Боровская уездная межевая контора. Село в деле 206, 22 мая 1768 года
+1 PUBL Рукописная опись, кадр 34. Оба Замыцких, Фёдор Протасьевич и Лев Кондратьевич Шишкин. Чтение «Луканове». Сопоставление с Лукьяновом по дате, владельцам и даче 268 в плане и атласе. Сами дела не просмотрены.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/6364874
+1 NOTE https://rgada.info/poisk/index2.php?str=1354-opis_150-1&page=29&view=osd
+0 @S5875@ SOUR
+1 TITL ГАКО, Ф-382, оп. 1, д. 202 и 203. Сельцо Кудиново, 23 августа 1768 года
+1 PUBL Рукописная опись, кадры 33 и 34. В № 202 прямо названа жена майора Петра Семёновича Бахтеярова Авдотья Тимофеевна. В № 203 среди совладельцев указан капрал Лев Кондратьевич Шишкин. В обоих заголовках есть майор Иван Митрофанов. Подлинники дел не просмотрены.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/6364874
+0 @S5876@ SOUR
+1 TITL Описания и алфавиты к Калужскому атласу, ч. 1, 1782. Кудиново, Боровский уезд
+1 PUBL Боровский уезд, с. 50, № 270, 272 и 273. Алфавит на с. 91 и 99. Катерина Тимофеева Шишкина и Авдотья Тимофеева Бахтеярова. Родство и девичьи фамилии не указаны.
+1 NOTE https://rusneb.ru/catalog/000199_000009_008862390/
+0 @S5877@ SOUR
+1 TITL Санктпетербургские ведомости, 30 января 1778 года, с. 90–91, пункт 3. Семья из Кудинова
+1 PUBL Реестр предъявленных купчих, Боровский уезд. Купчая 6 июня 1777 года. Бахтеярова и Шеншин, покупатель Митрофанов. Названы крестьянин, жена и их дети без имён и числа детей. Электронная копия Библиотеки Академии наук, страницы 10–11. Купчая не просмотрена.
+1 NOTE https://vedomosti1728.ru/card.cgi?r=60&d=1778-01-30
+0 @I6279@ INDI
+1 NAME Пётр Семёнович /Бахтеяров/
+2 GIVN Пётр Семёнович
+2 SURN Бахтеяров
+2 ROMN Petr Semenovich /Bakhteyarov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Semenovich
+3 SURN Bakhteyarov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5875@
+1 FAMS @F5855@
+0 @I6280@ INDI
+1 NAME Авдотья Тимофеева /Бахтеярова/
+2 GIVN Авдотья Тимофеева
+2 SURN Бахтеярова
+2 ROMN Avdotya Timofeeva /Bakhteyarova/
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Timofeeva
+3 SURN Bakhteyarova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5875@
+1 SOUR @S5876@
+1 SOUR @S5877@
+1 FAMS @F5855@
+0 @I6281@ INDI
+1 NAME Катерина Тимофеева /Шишкина/
+2 GIVN Катерина Тимофеева
+2 SURN Шишкина
+2 ROMN Katerina Timofeeva /Shishkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Katerina Timofeeva
+3 SURN Shishkina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5876@
+0 @I6282@ INDI
+1 NAME Иван Пахомов /Митрофанов/
+2 GIVN Иван Пахомов
+2 SURN Митрофанов
+2 ROMN Ivan Pakhomov /Mitrofanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Pakhomov
+3 SURN Mitrofanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5877@
+1 SOUR @S5875@
+0 @I6283@ INDI
+1 NAME Иван Львов /Шеншин/
+2 GIVN Иван Львов
+2 SURN Шеншин
+2 ROMN Ivan Lvov /Shenshin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Lvov
+3 SURN Shenshin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5877@
+1 ASSO @I5987@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5877@
+2 SOUR @S5816@
+2 SOUR @S5875@
+0 @I6284@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5877@
+1 FAMS @F5856@
+0 @I6285@ INDI
+1 NAME Имя неизвестно
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5877@
+1 FAMS @F5856@
+0 @F5855@ FAM
+1 HUSB @I6279@
+1 WIFE @I6280@
+1 _STATUS CONFIRMED
+1 SOUR @S5875@
+0 @F5856@ FAM
+1 HUSB @I6284@
+1 WIFE @I6285@
+1 _STATUS CONFIRMED
+1 SOUR @S5877@
 0 TRLR

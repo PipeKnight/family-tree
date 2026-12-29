@@ -14,6 +14,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Авдотья Иванова | Avdotya Ivanova |  |
 | Авдотья Кондратьева Шишкина | Avdotya Kondrateva Shishkina | Шишкина Авдотья Кондратьева |
 | Авдотья Петрова | Avdotya Petrova |  |
+| Авдотья Тимофеева Бахтеярова | Avdotya Timofeeva Bakhteyarova | Бахтеярова Авдотья Тимофеева |
 | Авдотья Федорова Замыцкая | Avdotya Fedorova Zamytskaya | Замыцкая Авдотья Федорова |
 | Авдотья Федорова Лошакова | Avdotya Fedorova Loshakova | Лошакова Авдотья Федорова |
 | Агап Иванов Сапожников | Agap Ivanov Sapozhnikov | Сапожников Агап Иванов |
@@ -590,6 +591,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Константинов Ломонов | Ivan Konstantinov Lomonov | Ломонов Иван Константинов |
 | Иван Ламанов | Ivan Lamanov |  |
 | Иван Леонов | Ivan Leonov |  |
+| Иван Львов Шеншин | Ivan Lvov Shenshin | Шеншин Иван Львов |
 | Иван Львович Шишкин | Ivan Lvovich Shishkin | Шишкин Иван Львович |
 | Иван Максимов Масленников | Ivan Maksimov Maslennikov | Масленников Иван Максимов |
 | Иван Михайлов | Ivan Mikhaylov |  |
@@ -600,6 +602,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Олимпиев | Ivan Olimpiev |  |
 | Иван Павлов Сапожников | Ivan Pavlov Sapozhnikov | Сапожников Иван Павлов |
 | Иван Павлович Масленников | Ivan Pavlovich Maslennikov | Масленников Иван Павлович |
+| Иван Пахомов Митрофанов | Ivan Pakhomov Mitrofanov | Митрофанов Иван Пахомов |
 | Иван Петров | Ivan Petrov |  |
 | Иван Петров Сурков | Ivan Petrov Surkov | Сурков Иван Петров |
 | Иван Покровский |  |  |
@@ -685,6 +688,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Карп Семёнов | Karp Semyonov |  |
 | Катерина Афанасьева | Katerina Afanasyeva |  |
 | Катерина Иванова | Katerina Ivanova |  |
+| Катерина Тимофеева Шишкина | Katerina Timofeeva Shishkina | Шишкина Катерина Тимофеева |
 | Катерина Фролова | Katerina Frolova |  |
 | Кирилл Феодоров | Kirill Feodorov |  |
 | Клавдия Григорьевна Горшкова | Klavdiya Grigoryevna Gorshkova | Горшкова Клавдия Григорьевна |
@@ -1043,6 +1047,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пётр Николаев Иванов | Pyotr Nikolaev Ivanov | Иванов Пётр Николаев |
 | Пётр Николаевич | Pyotr Nikolaevich |  |
 | Пётр Павлович Масленников | Pyotr Pavlovich Maslennikov | Масленников Пётр Павлович |
+| Пётр Семёнович Бахтеяров | Petr Semenovich Bakhteyarov | Бахтеяров Пётр Семёнович |
 | Пётр Симеонович | Pyotr Simeonovich |  |
 | Пётр Степанович Горшков | Pyotr Stepanovich | Горшков Пётр Степанович |
 | Пётр Филиппов Сурков | Pyotr Filippov Surkov | Сурков Пётр Филиппов |
