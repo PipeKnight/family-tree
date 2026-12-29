@@ -28898,6 +28898,7 @@
 1 TITL История Троицкого храма в Кондрове. Семья причта села Троицкого на Вздыни
 1 PUBL Приходская историческая публикация, примечание 1. Именные сведения о детях Бориса, архивный шифр не приведён.
 1 NOTE https://hram-troitsa.cerkov.ru/main-page/
+1 NOTE В том же примечании перечислены семьи братьев Бориса и старшего Семена Борисова. Имя отца Елены дано в двух чтениях, Зотип и Зотин. Дата переписи в конце примечания спорна.
 0 @S5831@ SOUR
 1 TITL ЦГА Москвы, ф. 203, оп. 747, д. 576. Вышегород Верейской округи, церковь Ризоположения, 1788
 1 PUBL Электронная копия исповедной росписи № 5, л. 55, кадр 59 справа, двор причта № 3.
@@ -29378,6 +29379,7 @@
 3 PAGE Примечание 1, священник Борис Стефанов и список его детей
 1 NOTE В публикации назван вдовцом. Имя матери детей не приведено. Годы по приходской истории.
 1 FAMS @F5779@
+1 FAMC @F5865@
 0 @I6035@ INDI
 1 NAME Семен Борисов
 2 GIVN Семен Борисов
@@ -29397,6 +29399,12 @@
 3 PAGE Примечание 1, дети Бориса. Семен Борисов, 1760
 1 NOTE Старший из двух Семенов, пономарь в Троицком на Вздыни.
 1 FAMC @F5779@
+1 FAMS @F5872@
+1 FAMS @F5873@
+1 FAMS @F5874@
+1 OCCU Пономарь Троицкого на Вздыни в 1779–1810 годах
+2 SOUR @S5830@
+3 PAGE Примечание 1. Дети Бориса, старший Семен, родившийся в 1760 году
 0 @I6036@ INDI
 1 NAME Егор Борисов
 2 GIVN Егор Борисов
@@ -36444,4 +36452,822 @@
 1 TITL Приказы по Военному ведомству за 1873 год, Санкт-Петербург, № 237 от 5 августа, пункт 3
 1 PUBL Печатный приказ, цифровая копия ГПИБ, кадры 1027–1028. Распоряжение от 28 июля, объявлено 5 августа. Вторая батарея 1-й резервной артиллерийской бригады стала третьей батареей 17-й артиллерийской бригады. Именного списка нет.
 1 NOTE https://elib.shpl.ru/ru/nodes/40370-1873-locale-nil-locale-nil-1-355-1873
+0 @I6312@ INDI
+1 NAME Аврам Стефанов /Протопопов/
+2 GIVN Аврам Стефанов
+2 SURN Протопопов
+2 ROMN Avram Stefanov /Protopopov/
+3 TYPE Cyrillic transliteration
+3 GIVN Avram Stefanov
+3 SURN Protopopov
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Аврам Стефанов
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Аврам Стефанов
+1 BIRT
+2 DATE 1745
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Аврам Стефанов
+1 DEAT
+2 DATE 1831
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Аврам Стефанов
+1 OCCU Дьячок Троицкого на Вздыни, служил с 1776 года или ранее, до 1812 года
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Аврам Стефанов
+1 NOTE В истории прихода назван Протопоповым. Дьячок Степан Семенов как отец трёх братьев упомянут лишь в предположении автора.
+1 ASSO @I6339@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5830@
+3 PAGE Примечание 1. Предположение автора о дьячке Степане Семенове
+2 NOTE В пользу возможного родства говорят отчество и служба в одном приходе. В выписке прямо названа только дочь Аграфена. Нужна запись, в которой перечислены дети Степана.
+1 FAMC @F5865@
+1 FAMS @F5866@
+0 @I6313@ INDI
+1 NAME Евдокия Тимофеева
+2 GIVN Евдокия Тимофеева
+2 ROMN Evdokiya Timofeeva
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Timofeeva
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Евдокия Тимофеева
+1 NAME Авдотья Тимофеева
+2 GIVN Авдотья Тимофеева
+2 ROMN Avdotya Timofeeva
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Timofeeva
+2 TYPE aka
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Евдокия Тимофеева
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Евдокия Тимофеева
+1 BIRT
+2 DATE 1749
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Евдокия Тимофеева
+1 DEAT
+2 DATE 1821
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Евдокия Тимофеева
+1 FAMS @F5866@
+1 FAMC @F5869@
+0 @I6314@ INDI
+1 NAME Гликерия Аврамова
+2 GIVN Гликерия Аврамова
+2 ROMN Glikeriya Avramova
+3 TYPE Cyrillic transliteration
+3 GIVN Glikeriya Avramova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Гликерия Аврамова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Гликерия Аврамова
+1 BIRT
+2 DATE 1771
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Гликерия Аврамова
+1 DEAT
+2 DATE 1785
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Гликерия Аврамова
+1 FAMC @F5866@
+0 @I6315@ INDI
+1 NAME Иван Аврамов
+2 GIVN Иван Аврамов
+2 ROMN Ivan Avramov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Avramov
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Иван Аврамов
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Иван Аврамов
+1 BIRT
+2 DATE 1772
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Иван Аврамов
+1 NOTE В публикации отмечена учёба в Перервинской семинарии.
+1 FAMC @F5866@
+1 FAMS @F5867@
+0 @I6316@ INDI
+1 NAME Петр Аврамов
+2 GIVN Петр Аврамов
+2 ROMN Petr Avramov
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Avramov
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Петр Аврамов
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Петр Аврамов
+1 BIRT
+2 DATE 1774
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Петр Аврамов
+1 NOTE В публикации отмечена учёба в Перервинской семинарии.
+1 FAMC @F5866@
+0 @I6317@ INDI
+1 NAME Матрена Аврамова
+2 GIVN Матрена Аврамова
+2 ROMN Matrena Avramova
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena Avramova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Матрена Аврамова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Матрена Аврамова
+1 BIRT
+2 DATE 1777
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Матрена Аврамова
+1 FAMC @F5866@
+1 FAMS @F5868@
+0 @I6318@ INDI
+1 NAME Анна Аврамова
+2 GIVN Анна Аврамова
+2 ROMN Anna Avramova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Avramova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Анна Аврамова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Анна Аврамова
+1 BIRT
+2 DATE 1780
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Анна Аврамова
+1 FAMC @F5866@
+0 @I6319@ INDI
+1 NAME Григорий Аврамов
+2 GIVN Григорий Аврамов
+2 ROMN Grigoriy Avramov
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Avramov
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Григорий Аврамов
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Григорий Аврамов
+1 BIRT
+2 DATE 1781
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Григорий Аврамов
+1 NOTE Указаны Перервинская и Калужская семинарии.
+1 FAMC @F5866@
+0 @I6320@ INDI
+1 NAME Марфа Аврамова
+2 GIVN Марфа Аврамова
+2 ROMN Marfa Avramova
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Avramova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Марфа Аврамова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Марфа Аврамова
+1 BIRT
+2 DATE 1786
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Марфа Аврамова
+1 FAMC @F5866@
+0 @I6321@ INDI
+1 NAME Алексей Аврамов
+2 GIVN Алексей Аврамов
+2 ROMN Aleksey Avramov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Avramov
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Алексей Аврамов
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Алексей Аврамов
+1 BIRT
+2 DATE 1787
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Алексей Аврамов
+1 FAMC @F5866@
+0 @I6322@ INDI
+1 NAME Семён Аврамов
+2 GIVN Семён Аврамов
+2 ROMN Semyon Avramov
+3 TYPE Cyrillic transliteration
+3 GIVN Semyon Avramov
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Семён Аврамов
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Семён Аврамов
+1 BIRT
+2 DATE 1789
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Семён Аврамов
+1 NOTE Указаны Перервинская и Калужская семинарии.
+1 FAMC @F5866@
+0 @I6323@ INDI
+1 NAME Евдокия Аврамова
+2 GIVN Евдокия Аврамова
+2 ROMN Evdokiya Avramova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Avramova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Евдокия Аврамова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Евдокия Аврамова
+1 BIRT
+2 DATE 1792
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Евдокия Аврамова
+1 NOTE По приходской истории выдана замуж в 1816 году. Имя мужа не приведено.
+1 FAMC @F5866@
+0 @I6324@ INDI
+1 NAME Аграфена Семенова
+2 GIVN Аграфена Семенова
+2 ROMN Agrafena Semenova
+3 TYPE Cyrillic transliteration
+3 GIVN Agrafena Semenova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Аграфена Семенова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Аврама Стефанова, Аграфена Семенова
+1 BIRT
+2 DATE 1775
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Аврама Стефанова, Аграфена Семенова
+1 NOTE В публикации названа дочерью диакона Николаевской церкви Богданова.
+1 FAMS @F5867@
+0 @I6325@ INDI
+1 NAME Павел Данилов
+2 GIVN Павел Данилов
+2 ROMN Pavel Danilov
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Danilov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+1 FAMS @F5868@
+0 @I6326@ INDI
+1 NAME Тимофей Сафронов
+2 GIVN Тимофей Сафронов
+2 ROMN Timofey Safronov
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Safronov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+1 FAMS @F5869@
+0 @I6327@ INDI
+1 NAME Мартин Стефанов
+2 GIVN Мартин Стефанов
+2 ROMN Martin Stefanov
+3 TYPE Cyrillic transliteration
+3 GIVN Martin Stefanov
+2 SOUR @S5830@
+3 PAGE Примечание 1. Мартин Стефанов и его жена, Мартин Стефанов
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Мартин Стефанов и его жена, Мартин Стефанов
+1 BIRT
+2 DATE 1750
+2 SOUR @S5830@
+3 PAGE Примечание 1. Мартин Стефанов и его жена, Мартин Стефанов
+1 OCCU Священник Троицкого на Вздыни в 1792–1810 годах
+2 SOUR @S5830@
+3 PAGE Примечание 1. Мартин Стефанов и его жена, Мартин Стефанов
+1 NOTE Прежде служил диаконом церкви Антипы в Москве. Службу в церкви Саввы сам автор ставит под вопрос.
+1 FAMC @F5865@
+1 FAMS @F5870@
+0 @I6328@ INDI
+1 NAME Анна Матвеева
+2 GIVN Анна Матвеева
+2 ROMN Anna Matveeva
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Matveeva
+2 SOUR @S5830@
+3 PAGE Примечание 1. Мартин Стефанов и его жена, Анна Матвеева
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Мартин Стефанов и его жена, Анна Матвеева
+1 BIRT
+2 DATE 1750
+2 SOUR @S5830@
+3 PAGE Примечание 1. Мартин Стефанов и его жена, Анна Матвеева
+1 FAMS @F5870@
+1 FAMC @F5871@
+0 @I6329@ INDI
+1 NAME Матвей Иванов
+2 GIVN Матвей Иванов
+2 ROMN Matvey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey Ivanov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+1 FAMS @F5871@
+0 @I6330@ INDI
+1 NAME Елена Зотова
+2 GIVN Елена Зотова
+2 ROMN Elena Zotova
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Zotova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Елена Зотова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Семена Борисова, 1760, Елена Зотова
+1 BIRT
+2 DATE 1760
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Елена Зотова
+1 DEAT
+2 DATE 1785
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Елена Зотова
+1 NOTE Первая жена старшего Семена Борисова. Зотова — форма отчества в публикации.
+1 FAMS @F5872@
+1 FAMC @F5875@
+0 @I6331@ INDI
+1 NAME Марья Семенова
+2 GIVN Марья Семенова
+2 ROMN Marya Semenova
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Semenova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Марья Семенова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Семена Борисова, 1760, Марья Семенова
+1 BIRT
+2 DATE 1760
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Марья Семенова
+1 NOTE Вторая жена старшего Семена Борисова. Указание на Драни требует проверки.
+1 FAMS @F5873@
+1 FAMC @F5876@
+0 @I6332@ INDI
+1 NAME Никифор Семенов
+2 GIVN Никифор Семенов
+2 ROMN Nikifor Semenov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Semenov
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Никифор Семенов
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Семена Борисова, 1760, Никифор Семенов
+1 BIRT
+2 DATE 1781
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Никифор Семенов
+1 NOTE Приходская история упоминает учёбу в Московской академии в 1795 году. Отцовство по отношению к Надежде не принято из-за неясной хронологии.
+1 FAMC @F5874@
+0 @I6333@ INDI
+1 NAME Ирина Семенова
+2 GIVN Ирина Семенова
+2 ROMN Irina Semenova
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Semenova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Ирина Семенова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Семена Борисова, 1760, Ирина Семенова
+1 DEAT
+2 DATE 1782
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Ирина Семенова
+1 NOTE По приходской истории умерла младенцем. Год рождения не указан.
+1 FAMC @F5874@
+0 @I6334@ INDI
+1 NAME Вера Семенова
+2 GIVN Вера Семенова
+2 ROMN Vera Semenova
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Semenova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Вера Семенова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Семена Борисова, 1760, Вера Семенова
+1 BIRT
+2 DATE 1783
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Вера Семенова
+1 FAMC @F5874@
+0 @I6335@ INDI
+1 NAME Анисья Семенова
+2 GIVN Анисья Семенова
+2 ROMN Anisya Semenova
+3 TYPE Cyrillic transliteration
+3 GIVN Anisya Semenova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Анисья Семенова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Семена Борисова, 1760, Анисья Семенова
+1 BIRT
+2 DATE 1788
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Анисья Семенова
+1 FAMC @F5873@
+0 @I6336@ INDI
+1 NAME Александр Семенов
+2 GIVN Александр Семенов
+2 ROMN Aleksandr Semenov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Semenov
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Александр Семенов
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Семья Семена Борисова, 1760, Александр Семенов
+1 BIRT
+2 DATE 1791
+2 SOUR @S5830@
+3 PAGE Примечание 1. Семья Семена Борисова, 1760, Александр Семенов
+1 FAMC @F5873@
+0 @I6337@ INDI
+1 NAME Зотип Иванов
+2 GIVN Зотип Иванов
+2 ROMN Zotip Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Zotip Ivanov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+1 FAMS @F5875@
+0 @I6338@ INDI
+1 NAME Семен Иванов
+2 GIVN Семен Иванов
+2 ROMN Semen Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Ivanov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+1 FAMS @F5876@
+0 @I6339@ INDI
+1 NAME Степан Семенов
+2 GIVN Степан Семенов
+2 ROMN Stepan Semenov
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Semenov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+1 ASSO @I6312@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5830@
+1 FAMS @F5877@
+1 FAMS @F5878@
+0 @I6340@ INDI
+1 NAME Федосья Семенова
+2 GIVN Федосья Семенова
+2 ROMN Fedosya Semenova
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosya Semenova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Выписка о Степане Семенове, Федосье и Аграфене, Федосья Семенова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Выписка о Степане Семенове, Федосье и Аграфене, Федосья Семенова
+1 BIRT
+2 DATE 1711
+2 SOUR @S5830@
+3 PAGE Примечание 1. Выписка о Степане Семенове, Федосье и Аграфене, Федосья Семенова
+1 DEAT
+2 DATE 1784
+2 SOUR @S5830@
+3 PAGE Примечание 1. Выписка о Степане Семенове, Федосье и Аграфене, Федосья Семенова
+1 NOTE Названа церковнической дочерью из села Шишкина Малоярославецкого уезда. Материнство по отношению к Аграфене не установлено.
+1 FAMS @F5877@
+0 @I6341@ INDI
+1 NAME Аграфена Степанова
+2 GIVN Аграфена Степанова
+2 ROMN Agrafena Stepanova
+3 TYPE Cyrillic transliteration
+3 GIVN Agrafena Stepanova
+2 SOUR @S5830@
+3 PAGE Примечание 1. Выписка о Степане Семенове, Федосье и Аграфене, Аграфена Степанова
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Выписка о Степане Семенове, Федосье и Аграфене, Аграфена Степанова
+1 BIRT
+2 DATE 1727
+2 SOUR @S5830@
+3 PAGE Примечание 1. Выписка о Степане Семенове, Федосье и Аграфене, Аграфена Степанова
+1 NOTE Вдова по опубликованной выписке. Ее автор приводит спорную дату переписи.
+1 FAMC @F5878@
+1 FAMS @F5879@
+1 FAMS @F5880@
+0 @I6342@ INDI
+1 NAME Никита Семенов
+2 GIVN Никита Семенов
+2 ROMN Nikita Semenov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikita Semenov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+1 FAMS @F5879@
+0 @I6343@ INDI
+1 NAME Пелагея
+2 GIVN Пелагея
+2 ROMN Pelageya
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya
+2 SOUR @S5830@
+3 PAGE Примечание 1. Выписка о Степане Семенове, Федосье и Аграфене, Пелагея
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Выписка о Степане Семенове, Федосье и Аграфене, Пелагея
+1 BIRT
+2 DATE 1756
+2 SOUR @S5830@
+3 PAGE Примечание 1. Выписка о Степане Семенове, Федосье и Аграфене, Пелагея
+1 NOTE Отец не назван однозначно. В публикации о дочери Аграфены даны два варианта чтения.
+1 FAMC @F5880@
+1 FAMS @F5881@
+0 @I6344@ INDI
+1 NAME Герасим Никитин
+2 GIVN Герасим Никитин
+2 ROMN Gerasim Nikitin
+3 TYPE Cyrillic transliteration
+3 GIVN Gerasim Nikitin
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+1 FAMS @F5881@
+0 @F5865@ FAM
+1 _STATUS CONFIRMED
+1 SOUR @S5830@
+2 PAGE Примечание 1. Аврам, его братья Борис и Мартин, перевод Мартина на место умершего брата в 1792 году
+1 CHIL @I6034@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам, его братья Борис и Мартин, перевод Мартина на место умершего брата в 1792 году
+1 CHIL @I6312@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам, его братья Борис и Мартин, перевод Мартина на место умершего брата в 1792 году
+1 CHIL @I6327@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам, его братья Борис и Мартин, перевод Мартина на место умершего брата в 1792 году
+0 @F5866@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6312@
+1 WIFE @I6313@
+1 MARR Y
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 SOUR @S5830@
+2 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 CHIL @I6314@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 CHIL @I6315@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 CHIL @I6316@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 CHIL @I6317@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 CHIL @I6318@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 CHIL @I6319@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 CHIL @I6320@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 CHIL @I6321@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 CHIL @I6322@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+1 CHIL @I6323@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аврам и Евдокия, перечень их десяти детей от Гликерии до Евдокии
+0 @F5867@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6315@
+1 WIFE @I6324@
+1 MARR Y
+2 SOUR @S5830@
+3 PAGE Примечание 1. Иван Аврамов и жена Аграфена
+1 SOUR @S5830@
+2 PAGE Примечание 1. Иван Аврамов и жена Аграфена
+0 @F5868@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6325@
+1 WIFE @I6317@
+1 MARR Y
+2 SOUR @S5830@
+3 PAGE Примечание 1. Матрена Аврамова выдана за Павла Данилова
+1 SOUR @S5830@
+2 PAGE Примечание 1. Матрена Аврамова выдана за Павла Данилова
+0 @F5869@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6326@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5830@
+2 PAGE Примечание 1. Тимофей Сафронов прямо указан отцом жены Аврама
+1 CHIL @I6313@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Тимофей Сафронов прямо указан отцом жены Аврама
+0 @F5870@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6327@
+1 WIFE @I6328@
+1 MARR Y
+2 SOUR @S5830@
+3 PAGE Примечание 1. Мартин Стефанов, жена Анна
+1 SOUR @S5830@
+2 PAGE Примечание 1. Мартин Стефанов, жена Анна
+0 @F5871@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6329@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5830@
+2 PAGE Примечание 1. Анна Матвеева названа дочерью священника Матвея Иванова
+1 CHIL @I6328@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Анна Матвеева названа дочерью священника Матвея Иванова
+0 @F5872@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6035@
+1 WIFE @I6330@
+1 MARR Y
+2 SOUR @S5830@
+3 PAGE Примечание 1. Первая жена старшего Семена Борисова, Елена Зотова
+1 SOUR @S5830@
+2 PAGE Примечание 1. Первая жена старшего Семена Борисова, Елена Зотова
+0 @F5873@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6035@
+1 WIFE @I6331@
+1 MARR Y
+2 SOUR @S5830@
+3 PAGE Примечание 1. Вторая жена старшего Семена Борисова, Марья, и перечисленные под этой парой Анисья и Александр
+1 SOUR @S5830@
+2 PAGE Примечание 1. Вторая жена старшего Семена Борисова, Марья, и перечисленные под этой парой Анисья и Александр
+1 CHIL @I6335@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Вторая жена старшего Семена Борисова, Марья, и перечисленные под этой парой Анисья и Александр
+1 CHIL @I6336@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Вторая жена старшего Семена Борисова, Марья, и перечисленные под этой парой Анисья и Александр
+0 @F5874@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6035@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5830@
+2 PAGE Примечание 1. Никифор, Ирина и Вера названы детьми Семена Борисова. Мать в перечне прямо не названа
+1 CHIL @I6332@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Никифор, Ирина и Вера названы детьми Семена Борисова. Мать в перечне прямо не названа
+1 CHIL @I6333@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Никифор, Ирина и Вера названы детьми Семена Борисова. Мать в перечне прямо не названа
+1 CHIL @I6334@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Никифор, Ирина и Вера названы детьми Семена Борисова. Мать в перечне прямо не названа
+0 @F5875@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6337@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5830@
+2 PAGE Примечание 1. Отец Елены из Богданова, чтения Зотип и Зотин
+1 CHIL @I6330@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Отец Елены из Богданова, чтения Зотип и Зотин
+0 @F5876@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6338@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5830@
+2 PAGE Примечание 1. Марья названа дочерью Семена Иванова
+1 CHIL @I6331@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Марья названа дочерью Семена Иванова
+0 @F5877@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6339@
+1 WIFE @I6340@
+1 MARR Y
+2 SOUR @S5830@
+3 PAGE Примечание 1. Федосья названа женой дьячка Степана Семенова
+1 SOUR @S5830@
+2 PAGE Примечание 1. Федосья названа женой дьячка Степана Семенова
+0 @F5878@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6339@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5830@
+2 PAGE Примечание 1. Аграфена названа дочерью дьячка Степана Семенова. Мать не названа
+1 CHIL @I6341@
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аграфена названа дочерью дьячка Степана Семенова. Мать не названа
+0 @F5879@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6342@
+1 WIFE @I6341@
+1 MARR Y
+2 SOUR @S5830@
+3 PAGE Примечание 1. Аграфена выдана за Никиту Семенова
+1 SOUR @S5830@
+2 PAGE Примечание 1. Аграфена выдана за Никиту Семенова
+0 @F5880@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6341@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5830@
+2 PAGE Примечание 1. У Аграфены дочь Пелагея. Чтение «у них» в публикации под вопросом
+1 CHIL @I6343@
+2 SOUR @S5830@
+3 PAGE Примечание 1. У Аграфены дочь Пелагея. Чтение «у них» в публикации под вопросом
+0 @F5881@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6344@
+1 WIFE @I6343@
+1 MARR Y
+2 SOUR @S5830@
+3 PAGE Примечание 1. Пелагея выдана за Герасима Никитина
+1 SOUR @S5830@
+2 PAGE Примечание 1. Пелагея выдана за Герасима Никитина
 0 TRLR
