@@ -59,6 +59,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александра Ивановна Суркова | Aleksandra Ivanovna Surkova | Суркова Александра Ивановна |
 | Александра Ильина | Aleksandra Ilyina |  |
 | Александра Кузьмина Щербакова | Aleksandra Kuzmina Shcherbakova | Щербакова Александра Кузьмина |
+| Александра Михайловна Успенская | Aleksandra Mikhaylovna Uspenskaya | Успенская Александра Михайловна |
 | Александра Никитина Масленикова | Aleksandra Nikitina Maslenikova | Масленикова Александра Никитина |
 | Александра Никитична Масленикова | Aleksandra Nikitichna Maslenikova | Масленикова Александра Никитична |
 | Александра Никонова | Aleksandra Nikonova |  |
@@ -239,6 +240,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Вениамин Александрович Сидоров |  | Сидоров Вениамин Александрович |
 | Вера Валентиновна Масленникова | Vera Valentinovna Maslennikova | Масленникова Вера Валентиновна |
 | Вера Васильева | Vera Vasilyeva |  |
+| Вера Дмитриевна | Vera Dmitrievna |  |
 | Вера Ильина | Vera Ilyina |  |
 | Вера Козьминична Волкова | Vera Kozminichna Volkova | Волкова Вера Козьминична |
 | Вера Савиных |  |  |
@@ -315,6 +317,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Димитрий Тимофеев Романов | Dimitriy Timofeyev Romanov | Романов Димитрий Тимофеев |
 | Димитрий Феодоров Брицын | Dimitriy Feodorov Britsyn | Брицын Димитрий Феодоров |
 | Дмитрий Андреевич Молчанов | Dmitriy Andreevich Molchanov | Молчанов Дмитрий Андреевич |
+| Дмитрий Дмитриевич Молчанов | Dmitriy Dmitrievich Molchanov | Молчанов Дмитрий Дмитриевич |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
 | Дмитрий Петрович Мац | Dmitriy Petrovich Mats | Мац Дмитрий Петрович |
@@ -379,6 +382,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елеазар Симеонович | Eleazar Simeonovich |  |
 | Елена Артемьева | Elena Artemyeva |  |
 | Елена Васильева | Elena Vasilyeva |  |
+| Елена Дмитриевна | Elena Dmitrievna |  |
 | Елена Никифоровна Волкова | Elena Nikiforovna Volkova | Волкова Елена Никифоровна |
 | Елена Никифоровна Киркина | Elena Nikiforovna Kirkina | Киркина Елена Никифоровна |
 | Елена Степанова | Elena Stepanova |  |
