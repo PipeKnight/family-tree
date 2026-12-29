@@ -29669,6 +29669,10 @@
 2 SOUR @S5832@
 3 PAGE С. 164–165, выбор 3 ноября 1736 г. на 1737 г., Лукьянищево. Отмечены также 1718 и 1721 гг.
 1 NOTE В приходской истории из поповых детей. Имен сыновей в списке подписавшихся нет.
+1 SOUR @S5851@
+2 PAGE Лужецкий стан, л. 335 об. (верхняя нумерация), № 304, кадр 338 слева
+1 NOTE В № 304 указан сын. Его имя читается предположительно. Возраст отца 45 лет, как в выписке за 1723 год.
+1 FAMS @F5787@
 0 @I6048@ INDI
 1 NAME Федор Григорьев
 2 GIVN Федор Григорьев
@@ -29692,6 +29696,9 @@
 2 PLAC село Лукьянищево, Боровский уезд
 2 SOUR @S5834@
 3 PAGE Причт в 1723 году, Федор Григорьев, возраст 16
+1 SOUR @S5851@
+2 PAGE Лужецкий стан, л. 335 об. (верхняя нумерация), № 304, кадр 338 слева
+1 NOTE В № 304 дьячок из Боболей. Имя, отчество и возраст сопоставлены с выпиской о причте 1723 года.
 0 @I6049@ INDI
 1 NAME Григорий Дмитриев
 2 GIVN Григорий Дмитриев
@@ -29715,6 +29722,9 @@
 2 PLAC село Лукьянищево, Боровский уезд
 2 SOUR @S5834@
 3 PAGE Причт в 1723 году, Григорий Дмитриев, возраст 18
+1 SOUR @S5851@
+2 PAGE Лужецкий стан, л. 335 об. (верхняя нумерация), № 304, кадр 338 слева
+1 NOTE В № 304 пономарь Григорий Дмитриев, 18 лет.
 0 @I6050@ INDI
 1 NAME Иван Федоров
 2 GIVN Иван Федоров
@@ -30508,4 +30518,408 @@
 1 _PUBLIC_MODE NAMEONLY
 1 _STATUS CONFIRMED
 1 SOUR @S5850@
+0 @S5851@ SOUR
+1 TITL РГАДА, ф. 350, оп. 2, д. 411. Окладная книга Боровского уезда, 1726 г. № 304
+1 PUBL Лужецкий стан, л. 335 об. (верхняя нумерация), № 304, кадр 338 слева. Лукьянищево. Причт церкви Параскевы Пятницы. У попа Козмы Максимова прямо указан сын. Чтение имени сына как Яков предварительное.
+1 NOTE https://disk.yandex.ru/d/BorDKBZp6O8rJA
+1 NOTE Открытая копия рукописи. Раздел РГАДА, папка 1726 г. [350-2-411]. Нумерация внизу на один лист больше. В книге собраны сведения разных лет.
+0 @S5852@ SOUR
+1 TITL РГАДА, ф. 350, оп. 2, д. 411. Окладная книга Боровского уезда, 1726 г. № 305
+1 PUBL Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа. Лукьянищево. Вотчина Кондратьевых детей Шишкиных. В основном списке 16 душ, далее отдельно четверо новорождённых.
+1 NOTE https://disk.yandex.ru/d/BorDKBZp6O8rJA
+1 NOTE Открытая копия рукописи. Раздел РГАДА, папка 1726 г. [350-2-411]. Нумерация внизу на один лист больше. В книге собраны сведения разных лет.
+1 NOTE Сверка владельцев в той же книге. РЕЕСТРЫ, 00001182.jpg, справа, л. 20 внутреннего счёта.
+0 @S5853@ SOUR
+1 TITL РГАДА, ф. 350, оп. 2, д. 411. Окладная книга Боровского уезда, 1726 г. № 306
+1 PUBL Лужецкий стан, л. 336–336 об. (верхняя нумерация), № 306, кадр 338–339. Лукьянищево. Михайла Дорофеев и сын, отдельно перечисленный среди новорождённых.
+1 NOTE https://disk.yandex.ru/d/BorDKBZp6O8rJA
+1 NOTE Открытая копия рукописи. Раздел РГАДА, папка 1726 г. [350-2-411]. Нумерация внизу на один лист больше. В книге собраны сведения разных лет.
+1 NOTE Сверка владельцев в той же книге. РЕЕСТРЫ, 00001182.jpg, справа, л. 20 внутреннего счёта.
+0 @S5854@ SOUR
+1 TITL РГАДА, ф. 350, оп. 2, д. 411. Окладная книга Боровского уезда, 1726 г. № 307
+1 PUBL Лужецкий стан, л. 336 об.–337 (верхняя нумерация), № 307, кадр 339. Лукьянищево. Вотчина Протасья Дмитриева сына Лашакова. Роман и сын Иван. Имя владельца сверено с перечневой ведомостью.
+1 NOTE https://disk.yandex.ru/d/BorDKBZp6O8rJA
+1 NOTE Открытая копия рукописи. Раздел РГАДА, папка 1726 г. [350-2-411]. Нумерация внизу на один лист больше. В книге собраны сведения разных лет.
+1 NOTE Сверка владельцев в той же книге. РЕЕСТРЫ, 00001182.jpg, справа, л. 20 внутреннего счёта.
+0 @S5855@ SOUR
+1 TITL РГАДА, ф. 350, оп. 2, д. 411. Окладная книга Боровского уезда, 1726 г. № 303
+1 PUBL Лужецкий стан, л. 334 об.–335 об. (верхняя нумерация), № 303, кадр 337–338. Владение Алексея Петрова сына Замыцкого. Начало в Шихине. Отдельная рубрика Лукьянищева внутри записи.
+1 NOTE https://disk.yandex.ru/d/BorDKBZp6O8rJA
+1 NOTE Открытая копия рукописи. Раздел РГАДА, папка 1726 г. [350-2-411]. Нумерация внизу на один лист больше. В книге собраны сведения разных лет.
+1 NOTE Сверка владельцев в той же книге. РЕЕСТРЫ, 00001182.jpg, справа, л. 20 внутреннего счёта.
+0 @I6075@ INDI
+1 NAME Яков Козьмич
+2 GIVN Яков Козьмич
+2 ROMN Yakov Kozmich
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Kozmich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5851@
+1 ASSO @I6025@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5851@
+2 SOUR @S5787@
+1 FAMC @F5787@
+0 @I6076@ INDI
+1 NAME Антон
+2 GIVN Антон
+2 ROMN Anton
+3 TYPE Cyrillic transliteration
+3 GIVN Anton
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMS @F5788@
+0 @I6077@ INDI
+1 NAME Лев Антонович
+2 GIVN Лев Антонович
+2 ROMN Lev Antonovich
+3 TYPE Cyrillic transliteration
+3 GIVN Lev Antonovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMC @F5788@
+0 @I6078@ INDI
+1 NAME Терентей Антонович
+2 GIVN Терентей Антонович
+2 ROMN Terentey Antonovich
+3 TYPE Cyrillic transliteration
+3 GIVN Terentey Antonovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMC @F5788@
+0 @I6079@ INDI
+1 NAME Созонт Васильев
+2 GIVN Созонт Васильев
+2 ROMN Sozont Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Sozont Vasilyev
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMS @F5789@
+0 @I6080@ INDI
+1 NAME Семён Созонтович
+2 GIVN Семён Созонтович
+2 ROMN Semyon Sozontovich
+3 TYPE Cyrillic transliteration
+3 GIVN Semyon Sozontovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMC @F5789@
+1 FAMS @F5790@
+0 @I6081@ INDI
+1 NAME Гаврила Созонтович
+2 GIVN Гаврила Созонтович
+2 ROMN Gavrila Sozontovich
+3 TYPE Cyrillic transliteration
+3 GIVN Gavrila Sozontovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMC @F5789@
+0 @I6082@ INDI
+1 NAME Терентей Созонтович
+2 GIVN Терентей Созонтович
+2 ROMN Terentey Sozontovich
+3 TYPE Cyrillic transliteration
+3 GIVN Terentey Sozontovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMC @F5789@
+0 @I6083@ INDI
+1 NAME Данила Семёнович
+2 GIVN Данила Семёнович
+2 ROMN Danila Semyonovich
+3 TYPE Cyrillic transliteration
+3 GIVN Danila Semyonovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMC @F5790@
+0 @I6084@ INDI
+1 NAME Семён Зотов
+2 GIVN Семён Зотов
+2 ROMN Semyon Zotov
+3 TYPE Cyrillic transliteration
+3 GIVN Semyon Zotov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 ASSO @I6080@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5852@
+1 FAMS @F5791@
+0 @I6085@ INDI
+1 NAME Конон Семёнович
+2 GIVN Конон Семёнович
+2 ROMN Konon Semyonovich
+3 TYPE Cyrillic transliteration
+3 GIVN Konon Semyonovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMC @F5791@
+0 @I6086@ INDI
+1 NAME Михайла Дорофеев
+2 GIVN Михайла Дорофеев
+2 ROMN Mikhayla Dorofeev
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhayla Dorofeev
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5853@
+1 FAMS @F5792@
+0 @I6087@ INDI
+1 NAME Савелий Михайлович
+2 GIVN Савелий Михайлович
+2 ROMN Saveliy Mikhaylovich
+3 TYPE Cyrillic transliteration
+3 GIVN Saveliy Mikhaylovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5853@
+1 FAMC @F5792@
+0 @I6088@ INDI
+1 NAME Роман Сергеев
+2 GIVN Роман Сергеев
+2 ROMN Roman Sergeev
+3 TYPE Cyrillic transliteration
+3 GIVN Roman Sergeev
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5854@
+1 FAMS @F5793@
+0 @I6089@ INDI
+1 NAME Иван Романович
+2 GIVN Иван Романович
+2 ROMN Ivan Romanovich
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Romanovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5854@
+1 FAMC @F5793@
+0 @I6090@ INDI
+1 NAME Протасий Дмитриев /Лашаков/
+2 GIVN Протасий Дмитриев
+2 SURN Лашаков
+2 ROMN Protasiy Dmitriev /Lashakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Protasiy Dmitriev
+3 SURN Lashakov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5854@
+1 ASSO @I6072@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5854@
+2 SOUR @S5848@
+0 @I6091@ INDI
+1 NAME Алексей Петров /Замыцкий/
+2 GIVN Алексей Петров
+2 SURN Замыцкий
+2 ROMN Aleksey Petrov /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Petrov
+3 SURN Zamytskiy
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5855@
+0 @I6092@ INDI
+1 NAME Потап Никитин
+2 GIVN Потап Никитин
+2 ROMN Potap Nikitin
+3 TYPE Cyrillic transliteration
+3 GIVN Potap Nikitin
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMS @F5794@
+1 FAMC @F5796@
+0 @I6093@ INDI
+1 NAME Федот Потапович
+2 GIVN Федот Потапович
+2 ROMN Fedot Potapovich
+3 TYPE Cyrillic transliteration
+3 GIVN Fedot Potapovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5852@
+1 FAMC @F5794@
+0 @I6094@ INDI
+1 NAME Тит
+2 GIVN Тит
+2 ROMN Tit
+3 TYPE Cyrillic transliteration
+3 GIVN Tit
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMS @F5795@
+1 FAMC @F5796@
+0 @I6095@ INDI
+1 NAME Данило Титович
+2 GIVN Данило Титович
+2 ROMN Danilo Titovich
+3 TYPE Cyrillic transliteration
+3 GIVN Danilo Titovich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5852@
+1 FAMC @F5795@
+0 @F5787@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6047@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6075@
+2 SOUR @S5851@
+3 PAGE Лужецкий стан, л. 335 об. (верхняя нумерация), № 304, кадр 338 слева
+1 SOUR @S5851@
+2 PAGE Лужецкий стан, л. 335 об. (верхняя нумерация), № 304, кадр 338 слева
+0 @F5788@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6076@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6077@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+1 CHIL @I6078@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+1 SOUR @S5852@
+2 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+0 @F5789@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6079@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6080@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+1 CHIL @I6081@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+1 CHIL @I6082@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+1 SOUR @S5852@
+2 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+0 @F5790@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6080@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6083@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+1 SOUR @S5852@
+2 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+0 @F5791@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6084@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6085@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа. В приписке о новорождённых
+1 SOUR @S5852@
+2 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+0 @F5792@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6086@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6087@
+2 SOUR @S5853@
+3 PAGE Лужецкий стан, л. 336–336 об. (верхняя нумерация), № 306, кадр 338–339. В приписке о новорождённых
+1 SOUR @S5853@
+2 PAGE Лужецкий стан, л. 336–336 об. (верхняя нумерация), № 306, кадр 338–339
+0 @F5793@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6088@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6089@
+2 SOUR @S5854@
+3 PAGE Лужецкий стан, л. 336 об.–337 (верхняя нумерация), № 307, кадр 339
+1 SOUR @S5854@
+2 PAGE Лужецкий стан, л. 336 об.–337 (верхняя нумерация), № 307, кадр 339
+0 @F5794@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6092@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6093@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа. В приписке о новорождённых
+1 SOUR @S5852@
+2 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+0 @F5795@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6094@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6095@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа. В приписке о новорождённых
+1 SOUR @S5852@
+2 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+0 @F5796@ FAM
+1 _STATUS CONFIRMED
+1 NOTE Тит назван братом Потапа. Родители обоих не установлены.
+1 CHIL @I6092@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа. В приписке о новорождённых
+1 CHIL @I6094@
+2 SOUR @S5852@
+3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа. В приписке о новорождённых
+1 SOUR @S5852@
+2 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
 0 TRLR
