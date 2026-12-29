@@ -39,7 +39,7 @@ class BurialModelTests(unittest.TestCase):
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
             "p2867", "p2872", "p2883", "p2891",
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2392", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
         })
         self.assertEqual(people["p2872"]["death"]["date"], "8 SEP 1942")
         self.assertEqual(people["p2872"]["burial"], {
@@ -111,10 +111,13 @@ class BurialModelTests(unittest.TestCase):
         self.assertEqual(people["p1987"]["birth"]["date"], "1915")
         self.assertEqual(people["p1987"]["death"], {"date": "", "place": ""})
         self.assertEqual(people["p1987"]["burial"], {"date": "", "place": ""})
-        # The Book of Memory specifies only the country of burial. Keep the 2000 veteran separate.
+        # Suzun #4388 explicitly corrects the wartime report. No new burial is given.
         self.assertEqual(people["p2392"]["name"], "Николай Михайлович Неустроев")
-        self.assertEqual(people["p2392"]["burial"], {"date": "", "place": "Венгрия"})
-        self.assertEqual(people["p2392"]["death"], {"date": "14 DEC 1944", "place": ""})
+        self.assertEqual(people["p2392"]["burial"], {"date": "", "place": ""})
+        self.assertEqual(people["p2392"]["birth"], {"date": "3 DEC 1924", "place": "Маюрово"})
+        self.assertEqual(people["p2392"]["death"], {
+            "date": "18 OCT 2004", "place": "село Шарчино, Сузунский район, Новосибирская область, Россия",
+        })
         self.assertEqual(people["p2464"]["name"], people["p2392"]["name"])
         self.assertEqual(people["p2464"]["birth"], {"date": "1924", "place": "Маюрово"})
         self.assertEqual(people["p2464"]["burial"], {"date": "", "place": ""})

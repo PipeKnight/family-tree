@@ -24,6 +24,7 @@ HISTORICAL_DEATH = 1975
 # Reviewed dates transcribed from headstones and regional memorial records for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
 VETTED_HISTORICAL_DATES = {
+    "@I7082@": ("3 DEC 1924", "18 OCT 2004"),  # Suzun Memorial 4388 corrects the wartime report
     # Sharchino school notice (1996) and family account (2008). Ivan’s birth year differs by source.
     "@I7128@": ("BET 1921 AND 1922", "24 JAN 1996"),
     "@I7129@": ("", "24 JAN 1996"),

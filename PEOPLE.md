@@ -1668,6 +1668,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Неустроев | Nikolay Neustroev |  |
 | Николай Никандрович Неустроев | Nikolay Nikandrovich Neustroev | Неустроев Николай Никандрович |
 | Николай Павлов Шибанов | Nikolay Pavlov Shibanov | Шибанов Николай Павлов |
+| Николай Павлович Ревягин | Nikolay Pavlovich Revyagin | Ревягин Николай Павлович |
 | Николай Павлович Ревякин | Nikolay Pavlovich Revyakin | Ревякин Николай Павлович |
 | Николай Петров | Nikolay Petrov |  |
 | Николай Петров Иванов | Nikolay Petrov Ivanov | Иванов Николай Петров |
