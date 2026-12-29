@@ -374,6 +374,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентина Петровна Черепанова |  | Черепанова Валентина Петровна |
 | Валентина Покровская |  |  |
 | Валентина Степановна Ревягина | Valentina Stepanovna Revyagina | Ревягина Валентина Степановна |
+| Валентина Федоровна Арсенова | Valentina Fedorovna Arsenova | Арсенова Валентина Федоровна |
 | Валентина Федоровна Неустроева | Valentina Fedorovna Neustroeva | Неустроева Валентина Федоровна |
 | Валентина Филасовна Немыкина | Valentina Filasovna Nemykina | Немыкина Валентина Филасовна |
 | Валентина Филасьевна Немыкина | Valentina Filasevna Nemykina | Немыкина Валентина Филасьевна |

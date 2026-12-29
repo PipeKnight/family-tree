@@ -27902,6 +27902,7 @@
 2 DATE 1925
 1 SOUR @S5572@
 1 SOUR @S6149@
+1 SOUR @S6948@
 0 @I5974@ INDI
 1 NAME Леонид Никандрович /Неустроев/
 2 GIVN Леонид Никандрович
@@ -33276,7 +33277,6 @@
 3 SURN Revyagin
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5832@
 1 SOUR @S5833@
 1 SOUR @S5847@
@@ -33289,12 +33289,18 @@
 1 ASSO @I6484@
 2 RELA Possible kinship
 2 _HYPOTHESIS KINSHIP
+2 SOUR @S6945@
 2 SOUR @S5832@
 2 SOUR @S6232@
 1 SOUR @S6239@
 1 SOUR @S6240@
 1 SOUR @S6241@
 1 SOUR @S6243@
+1 BIRT
+2 DATE MAR 1909
+2 SOUR @S6945@
+3 PAGE С. 3, первые две колонки очерка. Месяц и год по двум юбилеям в одном очерке. День и точное место не указаны.
+1 SOUR @S6945@
 0 @I6260@ INDI
 1 NAME Виктор Васильевич /Ревягин/
 2 GIVN Виктор Васильевич
@@ -34130,6 +34136,8 @@
 1 SOUR @S6935@
 1 SOUR @S6937@
 1 SOUR @S6938@
+1 SOUR @S6946@
+1 SOUR @S6953@
 0 @I6313@ INDI
 1 NAME Александр Филиппович /Немыкин/
 2 GIVN Александр Филиппович
@@ -36015,6 +36023,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6136@
 1 FAMC @F5838@
+1 SOUR @S6946@
 0 @I6419@ INDI
 1 NAME Александр Федорович
 2 GIVN Александр Федорович
@@ -37102,6 +37111,7 @@
 1 ASSO @I6259@
 2 RELA Possible kinship
 2 _HYPOTHESIS KINSHIP
+2 SOUR @S6945@
 2 SOUR @S5832@
 2 SOUR @S6232@
 1 ASSO @I6485@
@@ -45083,9 +45093,14 @@
 1 CHIL @I6263@
 2 SOUR @S5832@
 3 PAGE С. 2. Света обращается к отцу в заключении очерка
+1 CHIL @I7114@
+2 SOUR @S6945@
+3 PAGE С. 3. Всего пятеро детей. Четверо уже названы в очерке 1959 г. Порядок рождения неизвестен.
+2 SOUR @S5832@
 1 _STATUS CONFIRMED
 1 SOUR @S5832@
 1 SOUR @S5833@
+1 SOUR @S6945@
 0 @S5810@ SOUR
 1 TITL «Колхозная правда», Сузун, 1961, № 4, с. 1. Скан НГОНБ
 1 PUBL 8 января. А. Банников. Александр Неустроев, скотник колхоза имени Свердлова, записался на курсы трактористов.
@@ -58536,6 +58551,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6935@
+1 SOUR @S6947@
 0 @I7110@ INDI
 1 NAME Игорь /Гладышев/
 2 GIVN Игорь
@@ -58617,4 +58633,102 @@
 2 SOUR @S6939@
 3 PAGE С. 2. В заключении очерка у Елены и Игоря назван ребёнок без имени. Совпадение с упоминанием 2008 г. не проверено.
 1 SOUR @S6939@
+0 @S6945@ SOUR
+1 TITL «Новая жизнь», Сузун, 5 мая 1994, № 53 (8225), с. 3. В. Майстер, «Ступени жизни». Скан НГОНБ
+1 PUBL Василий Минеевич Ревягин. В марте 1994 г. исполнилось 85 лет, в марте 1954 г. было 45. Пятеро детей.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/053/3/
+1 NOTE Родился и вырос в окрестностях Шайдурова. В 1939 г. перешёл в МТС в Битках. Фотография 1950-х годов.
+0 @S6946@ SOUR
+1 TITL «Новая жизнь», Сузун, 3 ноября 1993, № 132 (8148), с. 3. «Когда жатва позади». Скан НГОНБ
+1 PUBL Николай Михайлович Неустроев из Дома культуры на жатве. В третьем отделении — Евгений Александрович Арсенов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/132/3/
+0 @S6947@ SOUR
+1 TITL «Новая жизнь», Сузун, 27 октября 1993, № 129 (8145), с. 2. «Итоги трудового лета». Скан НГОНБ
+1 PUBL Евгения Немыкина и Наталья Бельц вместе в школьной команде «Патиссон». Та же пара в фотокружке в 1992 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/129/2/
+0 @S6948@ SOUR
+1 TITL «Новая жизнь», Сузун, 8 мая 1993, № 56 (8073), с. 2. «Ветеранов в Холодном уважают». Скан НГОНБ
+1 PUBL Михаил Никандрович Неустроев назван среди ветеранов Холодного. Родители и год рождения здесь не указаны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/056/2/
+0 @S6949@ SOUR
+1 TITL «Новая жизнь», Сузун, 1 мая 1993, № 53 (8070), с. 2. «Люблю людей искренних…». Скан НГОНБ
+1 PUBL Зинаида Александровна Карабасова называет учительницу Валентину Федоровну Неустроеву и Бобровскую школу.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/053/2/
+0 @S6950@ SOUR
+1 TITL «Новая жизнь», Сузун, 29 октября 1994, № 127–129, с. 12. «Поздравляем!». Скан НГОНБ
+1 PUBL Коллектив автотранспортного предприятия поздравляет с юбилеем Надежду Ивановну Неустроеву.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/127,128,129/12/
+0 @S6951@ SOUR
+1 TITL «Новая жизнь», Сузун, 29 апреля 1995, № 17 (3845), с. 8. «Авангард наших ферм». Скан НГОНБ
+1 PUBL Агрофирма «Битки». В разделе «Скотники» напечатано «Немыкина Л.». Имя и отчество не раскрыты.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1995/017/8/
+1 NOTE В другом разделе под заголовком АОЗТ «Шарчинское» стоят две строки, Неустроев В. и Неустроев А. В.
+0 @S6952@ SOUR
+1 TITL «Новая жизнь», Сузун, 4 ноября 1995, № 44 (3872), с. 10. Участковые комиссии. Скан НГОНБ
+1 PUBL Избирательный участок № 855. Валентина Федоровна Арсенова, ветврач второго отделения АОЗТ «Шарчинское».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1995/044/10/
+1 NOTE Выдвинута собранием избирателей с. Плоское. Связь с Арсеновыми из Артамонова не установлена.
+0 @S6953@ SOUR
+1 TITL «Новая жизнь», Сузун, 6 ноября 1993, № 134 (8150), с. 2. «Юбилейная страда». Скан НГОНБ
+1 PUBL Николай Неустроев на жатве с Михаилом Сергеевичем Соловьём и Сергеем Начаровым. Для сверки с № 132.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/134/2/
+0 @I7114@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F5822@
+0 @I7115@ INDI
+1 NAME Л /Немыкина/
+2 GIVN Л
+2 SURN Немыкина
+2 ROMN L /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN L
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6951@
+0 @I7116@ INDI
+1 NAME Валентина Федоровна /Неустроева/
+2 GIVN Валентина Федоровна
+2 SURN Неустроева
+2 ROMN Valentina Fedorovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Fedorovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6949@
+1 ASSO @I6318@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6949@
+2 SOUR @S5934@
+0 @I7117@ INDI
+1 NAME Надежда Ивановна /Неустроева/
+2 GIVN Надежда Ивановна
+2 SURN Неустроева
+2 ROMN Nadezhda Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Ivanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6950@
+0 @I7118@ INDI
+1 NAME Валентина Федоровна /Арсенова/
+2 GIVN Валентина Федоровна
+2 SURN Арсенова
+2 ROMN Valentina Fedorovna /Arsenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Fedorovna
+3 SURN Arsenova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6952@
 0 TRLR
