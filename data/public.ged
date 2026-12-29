@@ -36022,6 +36022,7 @@
 2 SOUR @S6487@
 2 SOUR @S6526@
 1 SOUR @S6526@
+1 SOUR @S7300@
 0 @I6408@ INDI
 1 NAME Елена Алексеевна /Немыкина/
 2 GIVN Елена Алексеевна
@@ -61943,6 +61944,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7093@
+1 SOUR @S7309@
 0 @S7094@ SOUR
 1 TITL «Новая жизнь», Сузун, 13 августа 2004 г., № 33 (8794), с. 9. «Зубная фея»
 1 PUBL Скан НГОНБ. Ольга Владимировна Ермошкина, её мать Галина Ивановна Неустроева и старшая сестра Елена Владимировна Гладышева.
@@ -67138,4 +67140,1083 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7292@
+0 @S7293@ SOUR
+1 TITL Тележиха. Выписки из книг нескольких приходов и записей до 1933 года, SobOleg, ВГД
+1 PUBL Публикация 23.06.2023. Даты в передаче автора, без пересчёта календаря. Для отдельных актов шифры не даны.
+1 NOTE https://forum.vgd.ru/post/6736/138546/p4610449.htm
+1 NOTE Транскрипции. Приход и место каждого события требуют проверки по подлиннику.
+0 @S7294@ SOUR
+1 TITL ГААК, ф. 211, оп. 1, д. 35. Тележиха. Посемейные списки на 1 января 1905 года
+1 PUBL Выписка SobOleg. Л. 3 об., № 2, Неустроевы. Л. 30, № 15, Рычковы. Л. 52, подписка. Скан не просмотрен.
+1 NOTE https://forum.vgd.ru/post/6736/138546/p4507060.htm
+1 NOTE https://altarchives.ru/case/799759575
+1 NOTE https://forum.vgd.ru/post/6736/138546/p4662765.htm
+1 NOTE Повторная публикация того же списка уточняет написание Пимон Харитонович. Один источник.
+0 @S7295@ SOUR
+1 TITL Тележиха. Публикация SobOleg об аресте Дияна Пимоновича Неустроева в 1931 году
+1 PUBL Выписки из анкеты 23 апреля, допроса 27 апреля и постановления 8 мая. Оригиналы не просмотрены.
+1 NOTE https://forum.vgd.ru/post/6736/138546/p4507101.htm
+1 NOTE Указанный публикатором шифр Р-649/2/400 требует проверки. Начальная дата по каталогу позже допроса.
+0 @S7296@ SOUR
+1 TITL ГААК, Р-649/2/400. Личное дело Дияна Пимоновича Неустроева
+1 PUBL Опись. 13.12.1931–18.01.1934. Наличие приложений за апрель 1931 г. не подтверждено.
+1 NOTE https://altarchives.ru/case/532823419
+0 @S7297@ SOUR
+1 TITL ГААК, Р-649/2/401. Личное дело Елизара Пимоновича Неустроева
+1 PUBL Заголовок в описи. 03.10.1930–09.03.1935. Родство в заголовке не указано.
+1 NOTE https://altarchives.ru/case/532823539
+0 @S7298@ SOUR
+1 TITL Книга памяти Алтайского края. Т. 7. Неустроев Диан Пименович
+1 PUBL «Бессмертный барак». Электронный указатель. Номер страницы относится к списку на сайте.
+1 NOTE https://bessmertnybarak.com/books/person/2504515/
+1 NOTE https://bessmertnybarak.com/books/altaysky_kray_tom_7/page-146/
+0 @S7299@ SOUR
+1 TITL Книга памяти Алтайского края. Т. 5. Немыкин Андрей Кириллович
+1 PUBL «Бессмертный барак». Электронный указатель. Номер страницы относится к списку на сайте.
+1 NOTE https://bessmertnybarak.com/books/person/2449529/
+1 NOTE https://bessmertnybarak.com/books/altaysky_kray_tom_5/page-122/
+0 @S7300@ SOUR
+1 TITL Книга памяти Алтайского края. Т. 7. Немыкин Никифор Александрович
+1 PUBL «Бессмертный барак». Электронный указатель. Номер страницы относится к списку на сайте.
+1 NOTE https://bessmertnybarak.com/books/person/2504503/
+1 NOTE https://bessmertnybarak.com/books/altaysky_kray_tom_7/page-145/
+0 @S7301@ SOUR
+1 TITL ГААК. Перепись 1917 года. Неустроев Диан Пимонович, Тележиха
+1 PUBL Именной указатель. Состав двора и родственные отношения не видны.
+1 NOTE https://altarchives.ru/census1917/684527535
+0 @S7302@ SOUR
+1 TITL ГААК. Перепись 1917 года. Неустроев Диан Помонович, Тележиха
+1 PUBL Именной указатель. Состав двора и родственные отношения не видны.
+1 NOTE https://altarchives.ru/census1917/684527775
+0 @S7303@ SOUR
+1 TITL ГААК. Перепись 1917 года. Неустроев Елизар Пимонович, Тележиха
+1 PUBL Именной указатель. Состав двора и родственные отношения не видны.
+1 NOTE https://altarchives.ru/census1917/684527715
+0 @S7304@ SOUR
+1 TITL ГААК. Перепись 1917 года. Неустроев Николай Антонович, Тележиха
+1 PUBL Именной указатель. Состав двора и родственные отношения не видны.
+1 NOTE https://altarchives.ru/census1917/684527415
+0 @S7305@ SOUR
+1 TITL ГААК. Перепись 1917 года. Неустроев Федор Андрианович, Черновое
+1 PUBL Именной указатель. Состав двора и родственные отношения не видны.
+1 NOTE https://altarchives.ru/census1917/689670935
+0 @S7306@ SOUR
+1 TITL Антоньевка. Евфимий, сын Пимона Ивановича и Марфы Ивановны, 12 января 1891 года
+1 PUBL Выписка SobOleg на ВГД. Раздел о рождении за 1891 год. Проверить отчество отца по книге.
+1 NOTE https://forum.vgd.ru/post/6736/138546/p4518374.htm
+0 @S7307@ SOUR
+1 TITL Тележиха. Подпись «Петр Елизарович», 16 апреля 2023 г.
+1 PUBL ВГД, SobOleg. В подписи 28.06.1916, в выписке о рождении 24.06.1916. День требует сверки.
+1 NOTE https://forum.vgd.ru/post/6736/138546/p4521395.htm
+0 @S7308@ SOUR
+1 TITL Тележиха. Евгения Пимоновна Неустроева в браке с Лазарем Колупаевым
+1 PUBL Подпись SobOleg на ВГД, 26 июля 2023 года. Тот же публикатор, что у выписки о браке.
+1 NOTE https://forum.vgd.ru/post/6736/138546/p4655803.htm
+0 @S7309@ SOUR
+1 TITL ГААК. Поиск по описи Р-2000/7 по словам «Терентьевой Евдокии»
+1 PUBL Один заголовок, д. 3906. Отметка об отсутствии скана. Возраст и родители не названы.
+1 NOTE https://altarchives.ru/case/539282259
+0 @S7310@ SOUR
+1 TITL Тележиха. Неустроев Никифор Елизарович
+1 PUBL Подпись SobOleg на ВГД. Имя согласуется с выпиской о рождении Никифора. Состав семьи не приведён.
+1 NOTE https://forum.vgd.ru/post/6736/138546/p4521427.htm
+0 @I7449@ INDI
+1 NAME Диан Пимонович /Неустроев/
+2 GIVN Диан Пимонович
+2 SURN Неустроев
+2 ROMN Dian Pimonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dian Pimonovich
+3 SURN Neustroev
+1 NAME Диян Пимонович /Неустроев/
+2 TYPE aka
+2 GIVN Диян Пимонович
+2 SURN Неустроев
+2 ROMN Diyan Pimonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Diyan Pimonovich
+3 SURN Neustroev
+2 SOUR @S7296@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 SOUR @S7294@
+1 SOUR @S7295@
+1 SOUR @S7296@
+1 SOUR @S7298@
+1 BIRT
+2 DATE 3 APR 1895
+2 PLAC Тележиха
+2 SOUR @S7293@
+2 SOUR @S7295@
+2 NOTE В анкете 1895, в Книге памяти 1896. Дата по выписке о рождении, место по протоколу допроса.
+2 SOUR @S7298@
+1 EVEN
+2 TYPE Освобождение из-под стражи
+2 DATE 8 MAY 1931
+2 SOUR @S7295@
+1 NOTE В протоколе и Книге памяти — Диан Пименович. В анкете арест 20 апреля, в Книге памяти 27 апреля 1931 г.
+1 ASSO @I7474@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7295@
+2 SOUR @S7301@
+1 ASSO @I7475@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7295@
+2 SOUR @S7302@
+1 FAMC @F6130@
+1 FAMS @F6134@
+1 FAMS @F6135@
+1 FAMS @F6136@
+0 @I7450@ INDI
+1 NAME Пимон Харитонович /Неустроев/
+2 GIVN Пимон Харитонович
+2 SURN Неустроев
+2 ROMN Pimon Kharitonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Pimon Kharitonovich
+3 SURN Neustroev
+1 NAME Пимен Харитонов /Неустроев/
+2 TYPE aka
+2 GIVN Пимен Харитонов
+2 SURN Неустроев
+2 ROMN Pimen Kharitonov /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Pimen Kharitonov
+3 SURN Neustroev
+2 SOUR @S7294@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7294@
+1 SOUR @S7293@
+1 BIRT
+2 DATE ABT 1860
+2 SOUR @S7294@
+1 NOTE Возраст 45 лет по списку к 1 января 1905 г. Пимон Иванович из записи 1891 г. учтён отдельно.
+1 ASSO @I7471@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7293@
+2 SOUR @S7306@
+1 FAMS @F6130@
+1 FAMS @F6131@
+0 @I7451@ INDI
+1 NAME Марфа Ивановна
+2 GIVN Марфа Ивановна
+2 ROMN Marfa Ivanovna
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Ivanovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7293@
+1 ASSO @I7472@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7293@
+2 SOUR @S7306@
+1 FAMS @F6130@
+0 @I7452@ INDI
+1 NAME Елизар Пимонович /Неустроев/
+2 GIVN Елизар Пимонович
+2 SURN Неустроев
+2 ROMN Elizar Pimonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Elizar Pimonovich
+3 SURN Neustroev
+1 NAME Елизар Пименович /Иванов/
+2 TYPE aka
+2 GIVN Елизар Пименович
+2 SURN Иванов
+2 ROMN Elizar Pimenovich /Ivanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Elizar Pimenovich
+3 SURN Ivanov
+2 SOUR @S7293@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7294@
+1 SOUR @S7293@
+1 SOUR @S7303@
+1 SOUR @S7297@
+1 BIRT
+2 DATE ABT 1885
+2 SOUR @S7294@
+1 NOTE Венчание 30 мая 1903 г. В выписке у жениха также указана фамилия Неустроев по отцу.
+1 ASSO @I7476@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7293@
+2 SOUR @S7294@
+1 FAMC @F6131@
+1 FAMS @F6137@
+0 @I7453@ INDI
+1 NAME Андрей Пимонович /Неустроев/
+2 GIVN Андрей Пимонович
+2 SURN Неустроев
+2 ROMN Andrey Pimonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Pimonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 SOUR @S7294@
+1 BIRT
+2 DATE 28 FEB 1901
+2 SOUR @S7293@
+1 NOTE В 1905 г. в списке указан возраст 2 года, по дате рождения получается 3 полных года. Проверить оригиналы.
+1 FAMC @F6130@
+0 @I7454@ INDI
+1 NAME Ульяна Пимоновна /Неустроева/
+2 GIVN Ульяна Пимоновна
+2 SURN Неустроева
+2 ROMN Ulyana Pimonovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana Pimonovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 21 DEC 1892
+2 SOUR @S7293@
+1 FAMC @F6130@
+0 @I7455@ INDI
+1 NAME Илларион Пимонович /Неустроев/
+2 GIVN Илларион Пимонович
+2 SURN Неустроев
+2 ROMN Illarion Pimonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Illarion Pimonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 DEAT
+2 DATE 11 MAY 1897
+2 SOUR @S7293@
+1 FAMC @F6130@
+0 @I7456@ INDI
+1 NAME Федосья Пимоновна /Неустроева/
+2 GIVN Федосья Пимоновна
+2 SURN Неустроева
+2 ROMN Fedosya Pimonovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosya Pimonovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 28 MAY 1898
+2 SOUR @S7293@
+1 FAMC @F6130@
+0 @I7457@ INDI
+1 NAME Евгения Пимоновна /Неустроева/
+2 GIVN Евгения Пимоновна
+2 SURN Неустроева
+2 ROMN Evgeniya Pimonovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniya Pimonovna
+3 SURN Neustroeva
+1 NAME Евгения Пименовна /Неустроева/
+2 TYPE aka
+2 GIVN Евгения Пименовна
+2 SURN Неустроева
+2 ROMN Evgeniya Pimenovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniya Pimenovna
+3 SURN Neustroeva
+2 SOUR @S7293@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 SOUR @S7308@
+1 BIRT
+2 DATE ABT 1881
+2 SOUR @S7293@
+1 NOTE В выписке о венчании возраст 18 лет прочитан с вопросом.
+1 FAMC @F6131@
+1 FAMS @F6132@
+1 FAMS @F6133@
+0 @I7458@ INDI
+1 NAME Лаврентий
+2 GIVN Лаврентий
+2 ROMN Lavrentiy
+3 TYPE Cyrillic transliteration
+3 GIVN Lavrentiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 2 AUG 1898
+2 SOUR @S7293@
+1 FAMC @F6132@
+0 @I7459@ INDI
+1 NAME Лазарь Иванович /Колупаев/
+2 GIVN Лазарь Иванович
+2 SURN Колупаев
+2 ROMN Lazar Ivanovich /Kolupaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Lazar Ivanovich
+3 SURN Kolupaev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 SOUR @S7308@
+1 BIRT
+2 DATE ABT 1881
+2 SOUR @S7293@
+1 FAMS @F6133@
+0 @I7460@ INDI
+1 NAME Кристина Федоровна
+2 GIVN Кристина Федоровна
+2 ROMN Kristina Fedorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Kristina Fedorovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7293@
+1 FAMS @F6134@
+0 @I7461@ INDI
+1 NAME Феодора Диановна /Неустроева/
+2 GIVN Феодора Диановна
+2 SURN Неустроева
+2 ROMN Feodora Dianovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodora Dianovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 27 MAY 1915
+2 SOUR @S7293@
+1 DEAT
+2 DATE 5 JUN 1915
+2 SOUR @S7293@
+1 FAMC @F6134@
+0 @I7462@ INDI
+1 NAME Гуманья Диановна /Неустроева/
+2 GIVN Гуманья Диановна
+2 SURN Неустроева
+2 ROMN Gumanya Dianovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Gumanya Dianovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 17 AUG 1917
+2 SOUR @S7293@
+1 DEAT
+2 DATE 27 SEP 1917
+2 SOUR @S7293@
+1 NOTE Чтение имени по опубликованной выписке, проверить написание по оригиналу.
+1 FAMC @F6134@
+0 @I7463@ INDI
+1 NAME Анна /Неустроева/
+2 GIVN Анна
+2 SURN Неустроева
+2 ROMN Anna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7295@
+1 BIRT
+2 DATE ABT 1896
+2 SOUR @S7295@
+1 NOTE В анкете мужа 23 апреля 1931 г. указано 35 лет. Девичья фамилия неизвестна.
+1 FAMS @F6135@
+0 @I7464@ INDI
+1 NAME Леонтий Дианович /Неустроев/
+2 GIVN Леонтий Дианович
+2 SURN Неустроев
+2 ROMN Leontiy Dianovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Leontiy Dianovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7295@
+1 FAMC @F6136@
+0 @I7465@ INDI
+1 NAME Ольга Диановна /Неустроева/
+2 GIVN Ольга Диановна
+2 SURN Неустроева
+2 ROMN Olga Dianovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Dianovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7295@
+1 BIRT
+2 DATE ABT 1918
+2 SOUR @S7295@
+1 NOTE В анкете отца 13 лет.
+1 FAMC @F6136@
+0 @I7466@ INDI
+1 NAME Татьяна Николаевна /Медведева/
+2 GIVN Татьяна Николаевна
+2 SURN Медведева
+2 ROMN Tatyana Nikolaevna /Medvedeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Nikolaevna
+3 SURN Medvedeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE ABT 1886
+2 SOUR @S7293@
+1 NOTE При венчании в мае 1903 года указано 17 лет.
+1 FAMS @F6137@
+0 @I7467@ INDI
+1 NAME Никифор Елизарович /Неустроев/
+2 GIVN Никифор Елизарович
+2 SURN Неустроев
+2 ROMN Nikifor Elizarovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Elizarovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 SOUR @S7310@
+1 BIRT
+2 DATE 6 MAR 1907
+2 SOUR @S7293@
+1 FAMC @F6137@
+0 @I7468@ INDI
+1 NAME Елена Елизаровна /Неустроева/
+2 GIVN Елена Елизаровна
+2 SURN Неустроева
+2 ROMN Elena Elizarovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Elizarovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 19 MAY 1914
+2 SOUR @S7293@
+1 FAMC @F6137@
+0 @I7469@ INDI
+1 NAME Петр Елизарович /Неустроев/
+2 GIVN Петр Елизарович
+2 SURN Неустроев
+2 ROMN Petr Elizarovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Elizarovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 SOUR @S7307@
+1 BIRT
+2 DATE 24 JUN 1916
+2 SOUR @S7293@
+1 NOTE В подписи к публикации указано 28 июня 1916 года. По выписке о рождении 24 июня. Сверить по книге.
+1 FAMC @F6137@
+0 @I7470@ INDI
+1 NAME Елизар Елизарович /Неустроев/
+2 GIVN Елизар Елизарович
+2 SURN Неустроев
+2 ROMN Elizar Elizarovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Elizar Elizarovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7293@
+1 FAMC @F6137@
+0 @I7471@ INDI
+1 NAME Пимон Иванович /Неустроев/
+2 GIVN Пимон Иванович
+2 SURN Неустроев
+2 ROMN Pimon Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Pimon Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7306@
+1 ASSO @I7450@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7293@
+2 SOUR @S7306@
+1 FAMS @F6138@
+0 @I7472@ INDI
+1 NAME Марфа Ивановна
+2 GIVN Марфа Ивановна
+2 ROMN Marfa Ivanovna
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Ivanovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7306@
+1 ASSO @I7451@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7293@
+2 SOUR @S7306@
+1 FAMS @F6138@
+0 @I7473@ INDI
+1 NAME Евфимий Пимонович /Неустроев/
+2 GIVN Евфимий Пимонович
+2 SURN Неустроев
+2 ROMN Evfimiy Pimonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Evfimiy Pimonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7306@
+1 BIRT
+2 DATE 12 JAN 1891
+2 SOUR @S7306@
+1 FAMC @F6138@
+0 @I7474@ INDI
+1 NAME Диан Пимонович /Неустроев/
+2 GIVN Диан Пимонович
+2 SURN Неустроев
+2 ROMN Dian Pimonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dian Pimonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7301@
+1 ASSO @I7449@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7295@
+2 SOUR @S7301@
+1 ASSO @I7475@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7301@
+2 SOUR @S7302@
+0 @I7475@ INDI
+1 NAME Диан Помонович /Неустроев/
+2 GIVN Диан Помонович
+2 SURN Неустроев
+2 ROMN Dian Pomonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dian Pomonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7302@
+1 ASSO @I7449@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7295@
+2 SOUR @S7302@
+1 ASSO @I7474@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7301@
+2 SOUR @S7302@
+0 @I7476@ INDI
+1 NAME Анна Пимоновна /Неустроева/
+2 GIVN Анна Пимоновна
+2 SURN Неустроева
+2 ROMN Anna Pimonovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Pimonovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7294@
+1 SOUR @S7293@
+1 BIRT
+2 DATE ABT 1882
+2 SOUR @S7294@
+1 ASSO @I7452@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7293@
+2 SOUR @S7294@
+1 FAMS @F6139@
+0 @I7477@ INDI
+1 NAME Петр Ефремович /Рычков/
+2 GIVN Петр Ефремович
+2 SURN Рычков
+2 ROMN Petr Efremovich /Rychkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Efremovich
+3 SURN Rychkov
+1 NAME Петр Ефремов /Рычков/
+2 TYPE aka
+2 GIVN Петр Ефремов
+2 SURN Рычков
+2 ROMN Petr Efremov /Rychkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Efremov
+3 SURN Rychkov
+2 SOUR @S7294@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7294@
+1 SOUR @S7293@
+1 BIRT
+2 DATE ABT 1880
+2 SOUR @S7294@
+1 NOTE В списке 1905 г. 25 лет. У тёзки, умершего в 1933 г., возраст 59 лет. Тождество не установлено.
+1 FAMS @F6139@
+0 @I7478@ INDI
+1 NAME Савватей Петрович /Рычков/
+2 GIVN Савватей Петрович
+2 SURN Рычков
+2 ROMN Savvatey Petrovich /Rychkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Savvatey Petrovich
+3 SURN Rychkov
+1 NAME Саватий Петрович /Рычков/
+2 TYPE aka
+2 GIVN Саватий Петрович
+2 SURN Рычков
+2 ROMN Savatiy Petrovich /Rychkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Savatiy Petrovich
+3 SURN Rychkov
+2 SOUR @S7294@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 SOUR @S7294@
+1 BIRT
+2 DATE 27 SEP 1902
+2 SOUR @S7293@
+1 NOTE Саватий в списке к 1905 г. указан в возрасте одного года. По дате рождения Савватею два года.
+1 FAMC @F6139@
+0 @I7479@ INDI
+1 NAME Анастасия Петровна /Рычкова/
+2 GIVN Анастасия Петровна
+2 SURN Рычкова
+2 ROMN Anastasiya Petrovna /Rychkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Petrovna
+3 SURN Rychkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 7 NOV 1903
+2 SOUR @S7293@
+1 FAMC @F6139@
+0 @I7480@ INDI
+1 NAME Иван Петрович /Рычков/
+2 GIVN Иван Петрович
+2 SURN Рычков
+2 ROMN Ivan Petrovich /Rychkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Petrovich
+3 SURN Rychkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 4 NOV 1906
+2 SOUR @S7293@
+1 FAMC @F6139@
+0 @I7481@ INDI
+1 NAME Матрона Петровна /Рычкова/
+2 GIVN Матрона Петровна
+2 SURN Рычкова
+2 ROMN Matrona Petrovna /Rychkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Matrona Petrovna
+3 SURN Rychkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 14 OCT 1913
+2 SOUR @S7293@
+1 FAMC @F6139@
+0 @I7482@ INDI
+1 NAME Климентий Петрович /Рычков/
+2 GIVN Климентий Петрович
+2 SURN Рычков
+2 ROMN Klimentiy Petrovich /Rychkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Klimentiy Petrovich
+3 SURN Rychkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 DEAT
+2 DATE 23 JAN 1915
+2 SOUR @S7293@
+1 FAMC @F6139@
+0 @I7483@ INDI
+1 NAME Татьяна Петровна /Рычкова/
+2 GIVN Татьяна Петровна
+2 SURN Рычкова
+2 ROMN Tatyana Petrovna /Rychkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Petrovna
+3 SURN Rychkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 11 JAN 1916
+2 SOUR @S7293@
+1 FAMC @F6139@
+0 @I7484@ INDI
+1 NAME Наталья Петровна /Рычкова/
+2 GIVN Наталья Петровна
+2 SURN Рычкова
+2 ROMN Natalya Petrovna /Rychkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Petrovna
+3 SURN Rychkova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7293@
+1 FAMC @F6139@
+0 @I7485@ INDI
+1 NAME Николай Антонович /Неустроев/
+2 GIVN Николай Антонович
+2 SURN Неустроев
+2 ROMN Nikolay Antonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Antonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7293@
+1 SOUR @S7304@
+1 FAMS @F6140@
+0 @I7486@ INDI
+1 NAME Анна Гавриловна
+2 GIVN Анна Гавриловна
+2 ROMN Anna Gavrilovna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Gavrilovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7293@
+1 FAMS @F6140@
+0 @I7487@ INDI
+1 NAME Ирина Николаевна /Неустроева/
+2 GIVN Ирина Николаевна
+2 SURN Неустроева
+2 ROMN Irina Nikolaevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Nikolaevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 1 MAY 1917
+2 SOUR @S7293@
+1 DEAT
+2 DATE 16 SEP 1917
+2 SOUR @S7293@
+1 FAMC @F6140@
+0 @I7488@ INDI
+1 NAME Григорий /Сидоров/
+2 GIVN Григорий
+2 SURN Сидоров
+2 ROMN Grigoriy /Sidorov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy
+3 SURN Sidorov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE ABT 1898
+2 SOUR @S7293@
+1 FAMS @F6141@
+0 @I7489@ INDI
+1 NAME Александра Николаевна /Неустроева/
+2 GIVN Александра Николаевна
+2 SURN Неустроева
+2 ROMN Aleksandra Nikolaevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Nikolaevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE ABT 1899
+2 SOUR @S7293@
+1 FAMS @F6141@
+0 @I7490@ INDI
+1 NAME Сергей /Неустроев/
+2 GIVN Сергей
+2 SURN Неустроев
+2 ROMN Sergey /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE ABT 1901
+2 SOUR @S7293@
+1 FAMS @F6142@
+0 @I7491@ INDI
+1 NAME Евдокия
+2 GIVN Евдокия
+2 ROMN Evdokiya
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE ABT 1900
+2 SOUR @S7293@
+1 FAMS @F6142@
+0 @I7492@ INDI
+1 NAME Николай Сергеевич /Неустроев/
+2 GIVN Николай Сергеевич
+2 SURN Неустроев
+2 ROMN Nikolay Sergeevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Sergeevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7293@
+1 BIRT
+2 DATE 25 AUG 1923
+2 SOUR @S7293@
+1 DEAT
+2 DATE 8 SEP 1923
+2 SOUR @S7293@
+1 FAMC @F6142@
+0 @I7493@ INDI
+1 NAME Тимофей Николаевич /Неустроев/
+2 GIVN Тимофей Николаевич
+2 SURN Неустроев
+2 ROMN Timofey Nikolaevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Nikolaevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7293@
+1 FAMS @F6143@
+0 @I7494@ INDI
+1 NAME Ксения Петровна
+2 GIVN Ксения Петровна
+2 ROMN Kseniya Petrovna
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Petrovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7293@
+1 FAMS @F6143@
+0 @I7495@ INDI
+1 NAME Наталья Тимофеевна /Неустроева/
+2 GIVN Наталья Тимофеевна
+2 SURN Неустроева
+2 ROMN Natalya Timofeevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Timofeevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7293@
+1 FAMC @F6143@
+0 @I7496@ INDI
+1 NAME Андрей Кириллович /Немыкин/
+2 GIVN Андрей Кириллович
+2 SURN Немыкин
+2 ROMN Andrey Kirillovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Kirillovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7299@
+1 BIRT
+2 DATE 1911
+2 PLAC Томская губерния
+2 SOUR @S7299@
+1 EVEN
+2 TYPE Арест
+2 DATE 28 SEP 1944
+2 SOUR @S7299@
+1 EVEN
+2 TYPE Прекращение дела
+2 DATE 31 AUG 1954
+2 SOUR @S7299@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 29 MAY 1997
+2 SOUR @S7299@
+1 NOTE Председатель колхоза «Красная заря», село Родино Родинского района. Родство с семьёй из Мышланки не установлено.
+0 @I7497@ INDI
+1 NAME Федор Андрианович /Неустроев/
+2 GIVN Федор Андрианович
+2 SURN Неустроев
+2 ROMN Fedor Andrianovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Andrianovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7305@
+0 @F6130@ FAM
+1 HUSB @I7450@
+1 WIFE @I7451@
+1 CHIL @I7454@
+1 CHIL @I7449@
+1 CHIL @I7455@
+1 CHIL @I7456@
+1 CHIL @I7453@
+1 _STATUS CONFIRMED
+1 SOUR @S7293@
+2 PAGE Ульяна 1892, Диан 1895, смерть Иллариона 1897, Федосья 1898, Андрей 1901.
+1 SOUR @S7294@
+2 PAGE Л. 3 об., № 2. Только отец Диана и Андрея.
+0 @F6131@ FAM
+1 HUSB @I7450@
+1 CHIL @I7452@
+1 CHIL @I7457@
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S7294@
+2 PAGE Л. 3 об., № 2. Елизар назван сыном. Мать не указана.
+1 SOUR @S7293@
+2 PAGE 2 августа 1898 г. Евгения названа дочерью Пимона Харитоновича при рождении Лаврентия.
+0 @F6132@ FAM
+1 WIFE @I7457@
+1 CHIL @I7458@
+1 _STATUS CONFIRMED
+1 SOUR @S7293@
+2 PAGE 2 августа 1898 г. Сын Евгении. Имя отца не указано.
+0 @F6133@ FAM
+1 HUSB @I7459@
+1 WIFE @I7457@
+1 _STATUS CONFIRMED
+1 MARR
+2 DATE 20 JAN 1899
+2 SOUR @S7293@
+1 SOUR @S7293@
+2 PAGE Венчание Лазаря и Евгении. Отцовство Лазаря по отношению к Лаврентию не установлено.
+0 @F6134@ FAM
+1 HUSB @I7449@
+1 WIFE @I7460@
+1 CHIL @I7461@
+1 CHIL @I7462@
+1 _STATUS CONFIRMED
+1 SOUR @S7293@
+2 PAGE Рождения 27 мая 1915 и 17 августа 1917 г. У обеих дочерей указана Кристина Федоровна.
+0 @F6135@ FAM
+1 HUSB @I7449@
+1 WIFE @I7463@
+1 _STATUS CONFIRMED
+1 SOUR @S7295@
+2 PAGE Анкета от 23 апреля 1931 г. Анна названа женой. Мать детей не обозначена.
+0 @F6136@ FAM
+1 HUSB @I7449@
+1 CHIL @I7464@
+1 CHIL @I7465@
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S7295@
+2 PAGE Анкета 23 апреля 1931 г. Сын 12 лет, дочь 13 лет. Сверено с возрастами в допросе 27 апреля.
+0 @F6137@ FAM
+1 HUSB @I7452@
+1 WIFE @I7466@
+1 CHIL @I7467@
+1 CHIL @I7468@
+1 CHIL @I7469@
+1 CHIL @I7470@
+1 _STATUS CONFIRMED
+1 MARR
+2 DATE 30 MAY 1903
+2 SOUR @S7293@
+1 SOUR @S7293@
+2 PAGE Венчание 1903 г. Рождения 6.03.1907, 19.05.1914, 24.06.1916, 26.03.1926.
+0 @F6138@ FAM
+1 HUSB @I7471@
+1 WIFE @I7472@
+1 CHIL @I7473@
+1 _STATUS CONFIRMED
+1 SOUR @S7306@
+2 PAGE Запись о рождении 12 января 1891 г. Другое отчество отца сохранено отдельно.
+0 @F6139@ FAM
+1 HUSB @I7477@
+1 WIFE @I7476@
+1 CHIL @I7478@
+1 CHIL @I7479@
+1 CHIL @I7480@
+1 CHIL @I7481@
+1 CHIL @I7482@
+1 CHIL @I7483@
+1 CHIL @I7484@
+1 _STATUS CONFIRMED
+1 MARR
+2 DATE 11 NOV 1901
+2 SOUR @S7293@
+1 SOUR @S7293@
+2 PAGE Венчание 1901 г. Рождения 1902, 1903, 1906, 1913, 1916, 1925 гг. Смерть Климентия 23 января 1915 г.
+1 SOUR @S7294@
+2 PAGE Л. 30, № 15. Пётр, Анна и Саватий. Список не охватывает всех детей.
+0 @F6140@ FAM
+1 HUSB @I7485@
+1 WIFE @I7486@
+1 CHIL @I7487@
+1 _STATUS CONFIRMED
+1 SOUR @S7293@
+2 PAGE Рождение Ирины, 1 мая 1917 г.
+0 @F6141@ FAM
+1 HUSB @I7488@
+1 WIFE @I7489@
+1 _STATUS CONFIRMED
+1 MARR
+2 DATE 8 JUL 1916
+2 SOUR @S7293@
+1 SOUR @S7293@
+2 PAGE Венчание Григория и Александры.
+0 @F6142@ FAM
+1 HUSB @I7490@
+1 WIFE @I7491@
+1 CHIL @I7492@
+1 _STATUS CONFIRMED
+1 SOUR @S7293@
+2 PAGE Рождение Николая 25 августа 1923 г. Смерть 8 сентября того же года.
+0 @F6143@ FAM
+1 HUSB @I7493@
+1 WIFE @I7494@
+1 CHIL @I7495@
+1 _STATUS CONFIRMED
+1 SOUR @S7293@
+2 PAGE Рождение Натальи 16 августа 1925 г.
 0 TRLR
