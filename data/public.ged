@@ -28837,6 +28837,19 @@
 1 TITL ЦГА Москвы, ф. 203, оп. 747, д. 576. Вышегород Верейской округи, церковь Ризоположения, 1788
 1 PUBL Электронная копия исповедной росписи № 5, л. 55, кадр 59 справа, двор причта № 3.
 1 NOTE https://cgamos.ru/ispovedalnye_vedomosti/203-747-576/
+0 @S5832@ SOUR
+1 TITL Г. И. Холмогоров. Боровская десятина. Калужская старина, т. IV, 1904. С. 51, 164–165
+1 PUBL Печатная передача документов и сопоставление подписей за разные годы. Скан издания, кадры PDF 173, 286–287.
+1 NOTE https://archive.org/details/libgen_00297773/page/n286/mode/1up
+1 NOTE https://archive.org/details/libgen_00297773/page/n172/mode/1up
+0 @S5833@ SOUR
+1 TITL Калужские епархиальные ведомости. 1898, № 17, неофициальная часть, § 74, с. 613–614
+1 PUBL Скан РНБ, кадры 27–28. Тот же текст § 74, что в сборнике 1904 года.
+1 NOTE https://vivaldi.nlr.ru/ap000045416/view
+0 @S5834@ SOUR
+1 TITL Феодоровский храм села Лукьянова. Новый (он же старый) придел Параскевы Пятницы
+1 PUBL Приходская публикация, 10.11.2025. Уступка земли 1698 года и причт 1723 года по изложению прихода.
+1 NOTE https://lukianovo-hram.cerkov.ru/2025/11/10/novyj-on-zhe-staryj-pridel-paraskevy-pyatnicy/
 0 @I6021@ INDI
 1 NAME Алексей
 2 GIVN Алексей
@@ -29575,6 +29588,151 @@
 3 PAGE № 5, л. 55, кадр 59 справа, двор № 3, «дети их», жен. № 10, Ефимия, 6
 1 NOTE Отчество для поиска образовано по имени отца. Фамилия не указана.
 1 FAMC @F5772@
+0 @I6046@ INDI
+1 NAME Иев Сидоров
+2 GIVN Иев Сидоров
+2 ROMN Iev Sidorov
+3 TYPE Cyrillic transliteration
+3 GIVN Iev Sidorov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5832@
+1 SOUR @S5833@
+1 _PUBLIC_MODE NAMEONLY
+0 @I6051@ INDI
+1 NAME Феодор /Замыцкий/
+2 GIVN Феодор
+2 SURN Замыцкий
+2 ROMN Feodor /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor
+3 SURN Zamytskiy
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5834@
+1 FAMC @F5781@
+1 _PUBLIC_MODE NAMEONLY
+0 @I6052@ INDI
+1 NAME Петр /Замыцкий/
+2 GIVN Петр
+2 SURN Замыцкий
+2 ROMN Petr /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Zamytskiy
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5834@
+1 SOUR @S5832@
+1 FAMC @F5781@
+1 _PUBLIC_MODE NAMEONLY
+0 @I6047@ INDI
+1 NAME Козма Максимов
+2 GIVN Козма Максимов
+2 ROMN Kozma Maksimov
+3 TYPE Cyrillic transliteration
+3 GIVN Kozma Maksimov
+2 SOUR @S5832@
+3 PAGE С. 164–165, выбор 3 ноября 1736 г. на 1737 г., Лукьянищево. Отмечены также 1718 и 1721 гг.
+1 NAME Козьма Максимов
+2 TYPE aka
+2 GIVN Козьма Максимов
+2 ROMN Kozma Maksimov
+3 TYPE Cyrillic transliteration
+3 GIVN Kozma Maksimov
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Козьма Максимов, возраст 45
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5832@
+2 PAGE С. 164–165, выбор 3 ноября 1736 г. на 1737 г., Лукьянищево. Отмечены также 1718 и 1721 гг.
+1 BIRT
+2 DATE ABT 1678
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Козьма Максимов, возраст 45
+2 NOTE Год расчётный по возрасту в приходской публикации.
+1 OCCU Священник
+2 DATE 1723
+2 PLAC село Лукьянищево, Боровский уезд
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Козьма Максимов, возраст 45
+1 OCCU Священник церкви Параскевы в Лукьянищеве, упомянут за 1718, 1721 и 1736 годы
+2 SOUR @S5832@
+3 PAGE С. 164–165, выбор 3 ноября 1736 г. на 1737 г., Лукьянищево. Отмечены также 1718 и 1721 гг.
+1 NOTE В приходской истории из поповых детей. Имен сыновей в списке подписавшихся нет.
+0 @I6048@ INDI
+1 NAME Федор Григорьев
+2 GIVN Федор Григорьев
+2 ROMN Fedor Grigoryev
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Grigoryev
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Федор Григорьев, возраст 16
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5834@
+2 PAGE Причт в 1723 году, Федор Григорьев, возраст 16
+1 BIRT
+2 DATE ABT 1707
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Федор Григорьев, возраст 16
+2 NOTE Год расчётный по возрасту в приходской публикации.
+1 OCCU Дьячок, из села Боболей
+2 DATE 1723
+2 PLAC село Лукьянищево, Боровский уезд
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Федор Григорьев, возраст 16
+0 @I6049@ INDI
+1 NAME Григорий Дмитриев
+2 GIVN Григорий Дмитриев
+2 ROMN Grigoriy Dmitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Dmitriev
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Григорий Дмитриев, возраст 18
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5834@
+2 PAGE Причт в 1723 году, Григорий Дмитриев, возраст 18
+1 BIRT
+2 DATE ABT 1705
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Григорий Дмитриев, возраст 18
+2 NOTE Год расчётный по возрасту в приходской публикации.
+1 OCCU Пономарь, из села Никольского
+2 DATE 1723
+2 PLAC село Лукьянищево, Боровский уезд
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Григорий Дмитриев, возраст 18
+0 @I6050@ INDI
+1 NAME Иван Федоров
+2 GIVN Иван Федоров
+2 ROMN Ivan Fedorov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fedorov
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Иван Федоров, возраст 20
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5834@
+2 PAGE Причт в 1723 году, Иван Федоров, возраст 20
+1 BIRT
+2 DATE ABT 1703
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Иван Федоров, возраст 20
+2 NOTE Год расчётный по возрасту в приходской публикации.
+1 OCCU Церковный причетник, назван излишним
+2 DATE 1723
+2 PLAC село Лукьянищево, Боровский уезд
+2 SOUR @S5834@
+3 PAGE Причт в 1723 году, Иван Федоров, возраст 20
 0 @F5771@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6021@
@@ -29707,4 +29865,15 @@
 2 PAGE Вышегород, церковь № 17, л. 114 об., кадр 121, март, № 62
 1 SOUR @S5831@
 2 PAGE № 5, л. 55, кадр 59 справа, двор № 3, дьячок Яков, жена Ирина Алексеева, «дети их», муж. № 8–12, жен. № 8–10
+0 @F5781@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6051@
+2 SOUR @S5834@
+3 PAGE Под 7 февраля 1698 г. Феодор и Петр Замыцкие прямо названы братьями, уступка земли в Лукьянищеве
+1 CHIL @I6052@
+2 SOUR @S5834@
+3 PAGE Под 7 февраля 1698 г. Феодор и Петр Замыцкие прямо названы братьями, уступка земли в Лукьянищеве
+1 NOTE Братья по приходской истории. Родители не названы.
+1 SOUR @S5834@
+2 PAGE Под 7 февраля 1698 г. Феодор и Петр Замыцкие прямо названы братьями, уступка земли в Лукьянищеве
 0 TRLR

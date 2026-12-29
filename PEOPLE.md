@@ -309,6 +309,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гликерия Васильевна Горшкова | Glikeriya Vasilyevna | Горшкова Гликерия Васильевна |
 | Григорий | Grigoriy |  |
 | Григорий Авдокимов | Grigoriy Avdokimov |  |
+| Григорий Дмитриев | Grigoriy Dmitriev |  |
 | Григорий Ефимов Маслеников | Grigory Efimov Maslenikov | Маслеников Григорий Ефимов |
 | Григорий Иванов | Grigoriy Ivanov |  |
 | Григорий Иларионов | Grigoriy Ilarionov |  |
@@ -523,6 +524,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Сергеев | Ivan Sergeev |  |
 | Иван Сергеевич Лупошин | Ivan Sergeevich Luposhin | Лупошин Иван Сергеевич |
 | Иван Степанов | Ivan Stepanov |  |
+| Иван Федоров | Ivan Fedorov |  |
 | Иван Феодорович Лупашин | Ivan Feodorovich Lupashin | Лупашин Иван Феодорович |
 | Иван Фёдоров | Ivan Fyodorov |  |
 | Иван Фёдоров Вострокопытов | Ivan Fyodorov | Вострокопытов Иван Фёдоров |
@@ -534,6 +536,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Яковлевич | Ivan Yakovlevich |  |
 | Игнатий Ефремов | Ignatiy Efremov |  |
 | Игорь Гриднев |  |  |
+| Иев Сидоров | Iev Sidorov |  |
 | Иларион Карпов | Ilarion Karpov |  |
 | Иларион Степанов | Ilarion Stepanov |  |
 | Иларион Феодоров | Ilarion Feodorov |  |
@@ -587,8 +590,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Кирилл Феодоров | Kirill Feodorov |  |
 | Клавдия Григорьевна Горшкова | Klavdiya Grigoryevna Gorshkova | Горшкова Клавдия Григорьевна |
 | Клавдия Николаевна Глинских | Klavdiya Nikolaevna Glinskikh | Глинских Клавдия Николаевна |
+| Козма Максимов | Kozma Maksimov |  |
 | Козьма Евдокимов Волков |  | Волков Козьма Евдокимов |
 | Козьма Евдокимович Волков | Kozma Evdokimovich Volkov | Волков Козьма Евдокимович |
+| Козьма Максимов | Kozma Maksimov |  |
 | Кондратий Ефремов | Kondratiy Efremov |  |
 | Константин Афанасьевич Горшков | Konstantin Afanasyevich | Горшков Константин Афанасьевич |
 | Константин Григорьевич Маслеников | Konstantin Grigoryevich Maslenikov | Маслеников Константин Григорьевич |
@@ -852,6 +857,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Андреева | Pelagiya Andreeva |  |
 | Пелагия Иванова | Pelagiya Ivanova |  |
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
+| Петр Замыцкий | Petr Zamytskiy |  |
 | Платон Ильин | Platon Ilyin |  |
 | Понкрат Спиридонов | Ponkrat Spiridonov |  |
 | Прасковья Александрова | Praskovya Aleksandrova |  |
@@ -994,6 +1000,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Устинья | Ustinya |  |
 | Устинья Ивановна | Ustinya Ivanovna |  |
 | Федор | Fedor |  |
+| Федор Григорьев | Fedor Grigoryev |  |
 | Федор Сергеевич Лупашин | Fedor Sergeevich Lupashin | Лупашин Федор Сергеевич |
 | Федор Яковлевич | Fedor Yakovlevich |  |
 | Федосья Иванова | Fedosya Ivanova |  |
@@ -1002,6 +1009,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фекла Степановна Горшкова | Fekla Stepanovna | Горшкова Фекла Степановна |
 | Феодор | Feodor |  |
 | Феодор Григорьев Барышников | Feodor Grigoryev Baryshnikov | Барышников Феодор Григорьев |
+| Феодор Замыцкий | Feodor Zamytskiy |  |
 | Феодор Иванов | Feodor Ivanov |  |
 | Феодор Парамонов | Feodor Paramonov |  |
 | Феодосия | Feodosiya |  |
