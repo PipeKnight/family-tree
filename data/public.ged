@@ -57962,4 +57962,43 @@
 1 PUBL Скан Научной библиотеки ТГУ. В перечне работников Нарымского шпалозавода между Е. Поповым и Д. Гончаровым указан «Неустроев М.».
 1 NOTE Полное имя, отчество и происхождение не названы. Родство и статус спецпереселенца не установлены.
 1 NOTE https://www.lib.tsu.ru/mminfo/2017/000025100/1940/1940_190.pdf#page=1
+0 @I7088@ INDI
+1 NAME А /Илясова/
+2 GIVN А
+2 SURN Илясова
+2 ROMN A /Ilyasova/
+3 TYPE Cyrillic transliteration
+3 GIVN A
+3 SURN Ilyasova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6907@
+1 FAMS @F6028@
+0 @I7089@ INDI
+1 NAME Александр /Неустроев/
+2 GIVN Александр
+2 SURN Неустроев
+2 ROMN Aleksandr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6907@
+1 FAMC @F6028@
+0 @F6028@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7088@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7089@
+2 SOUR @S6907@
+3 PAGE С. 4, «Комсомольцы помогают». Автор прямо называет Александра своим единственным сыном.
+1 SOUR @S6907@
+0 @S6907@ SOUR
+1 TITL «Ленинское знамя», Парабельский район, 1 февраля 1962 г., № 14 (1997), с. 4. А. Илясова, «Комсомольцы помогают»
+1 PUBL Скан Научной библиотеки ТГУ. Подпись из пос. Талиновка. Александр Неустроев служил в Советской Армии, до этого работал на лесозаводе.
+1 NOTE Второй родитель, отчество сына и причина различия фамилий неизвестны. Связь с М. Неустроевым не установлена.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000468190/1962/1962_014.pdf#page=4
 0 TRLR
