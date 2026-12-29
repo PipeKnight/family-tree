@@ -140,6 +140,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Андрей Сидоров Сапожников | Andrey Sidorov Sapozhnikov | Сапожников Андрей Сидоров |
 | Андрей Яковлевич | Andrey Yakovlevich |  |
 | Андриан Симеонович | Andrian Simeonovich |  |
+| Анисим Федоров | Anisim Fedorov |  |
 | Анисим Феодоров | Anisim Feodorov |  |
 | Анисия Алексеева | Anisiya Alekseeva |  |
 | Анисия Варсонофиева | Anisiya Varsonofieva |  |
@@ -325,6 +326,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Глафира Семеновна Лупашина | Glafira Semenovna Lupashina | Лупашина Глафира Семеновна |
 | Глафира Семеновна Хохлова | Glafira Semenovna Khokhlova | Хохлова Глафира Семеновна |
 | Гликерия Васильевна Горшкова | Glikeriya Vasilyevna | Горшкова Гликерия Васильевна |
+| Гликерия Евстафиева | Glikeriya Evstafieva |  |
 | Григорий | Grigoriy |  |
 | Григорий Авдокимов | Grigoriy Avdokimov |  |
 | Григорий Алексеевич Замыцкий | Grigoriy Alekseevich Zamytskiy | Замыцкий Григорий Алексеевич |
@@ -906,6 +908,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
 | Петр Замыцкий | Petr Zamytskiy |  |
 | Петр Матвеев Вырубов | Petr Matveev Vyrubov | Вырубов Петр Матвеев |
+| Петр Тимофеев | Petr Timofeev |  |
 | Платон Ильин | Platon Ilyin |  |
 | Понкрат Спиридонов | Ponkrat Spiridonov |  |
 | Потап Никитин | Potap Nikitin |  |
@@ -1052,6 +1055,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Тимофей Максимов | Timofey Maksimov |  |
 | Тимофей Родионов | Timofey Rodionov |  |
 | Тимофей Степанович Горшков | Timofey Stepanovich | Горшков Тимофей Степанович |
+| Тимофей Федоров | Timofey Fedorov |  |
 | Тимофей Феодоров | Timofey Feodorov |  |
 | Тит | Tit |  |
 | Тихон | Tikhon |  |
