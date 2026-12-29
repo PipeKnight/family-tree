@@ -97,10 +97,19 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(gavriil["death"]["date"], "")
         self.assertEqual(people["p40"]["militaryEvents"][0]["date"], "29 AUG 1941")
         sergey = people["p8"]["militaryEvents"]
-        self.assertEqual([e["date"] for e in sergey[:3]], ["8 JUL 1941", "12 JAN 1942", "16 MAR 1942"])
+        self.assertEqual([e["date"] for e in sergey], [
+            "8 JUL 1941", "12 JAN 1942", "16 MAR 1942", "19 MAR 1942",
+            "1 NOV 1942", "2 NOV 1942", "4 NOV 1942", "",
+        ])
         self.assertIn("322", sergey[0]["title"])
         self.assertTrue(sergey[0]["source"].endswith("ломанов-сергей-ефимович_c0470"))
         self.assertEqual(sergey[1]["source"], sergey[0]["source"])
+        for event, destination, record in ((sergey[3], "Сталиногорскую ГРЭС", "19861096"),
+                                           (sergey[6], "20-ю отдельную стрелковую бригаду", "19671936")):
+            self.assertIn(destination, event["title"])
+            self.assertIn("Направление", event["title"])
+            self.assertTrue(event["source"].endswith("vpp" + record + "/"))
+        self.assertIn("пропал", sergey[-1]["detail"].lower())
         self.assertEqual(people["p8"]["death"]["date"], "")
         egor = people[bookmarks["people"]["@H06@"]]
         self.assertEqual([e["date"] for e in egor["militaryEvents"]], ["4 DEC 1943", "FEB 1944"])
