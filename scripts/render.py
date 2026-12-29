@@ -178,6 +178,8 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Tomsk archive, R-309/3/82, household ch34 (S7398). Year only.
+    "@I7587@": {"DATE": "1928"},
     # Suzun household registers and biography (S7385–S7391), years only.
     "@I7561@": {"DATE": "1929"},
     "@I7564@": {"DATE": "1932"},

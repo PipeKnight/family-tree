@@ -60706,6 +60706,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7044@
+1 SOUR @S7397@
 0 @I7185@ INDI
 1 NAME Ксения Поликарповна /Палецкая/
 2 GIVN Ксения Поликарповна
@@ -70698,4 +70699,328 @@
 1 _STATUS CONFIRMED
 1 SOUR @S7391@
 2 PAGE Строки 3–4. Сын и дочь главы по таблице. Проверить материнство Марии по актам рождения.
+0 @S7397@ SOUR
+1 TITL Екатерина Ивановна Палецкая, 1923
+1 PUBL Список репрессированных. Томская область. Бессмертный барак. Именная запись, место не указано.
+1 NOTE https://bessmertnybarak.com/books/person/1381889/
+1 NOTE Повтор имени и года в списке. Идентификация Артамонова по S7044, родство не указано.
+0 @S7398@ SOUR
+1 TITL ГАТО. Глуховы, Тетеринский сельсовет, Чаинский район
+1 PUBL Р-309, оп. 3, д. 82, 52 л., 04.11.1932–04.02.1936. Указатель, код ч34, позиции 647–654.
+1 NOTE https://archtomsk.tomica.ru/object/1398128
+1 NOTE У восьми записей дата начала 04.12.1932. Глава Григорий, жена Варвара, пятеро детей и зять Миней.
+1 NOTE Жена зятя по имени не названа. Графа родства детей относится к главе семьи.
+0 @S7403@ SOUR
+1 TITL ГАТО. Григорий Зиновьевич Глухов
+1 PUBL Карточка указателя. Р-193/1/9, к 737 и Р-309/3/82, ч34. В обоих случаях назван главой семьи.
+1 NOTE https://archtomsk.tomica.ru/object/904796
+1 NOTE Код к 737. Максимовский сельсовет, посёлок Макаровский. Код ч34. Тетеринский сельсовет.
+0 @S7404@ SOUR
+1 TITL ГАТО. Миней и Акулина Матвеевы
+1 PUBL Р-309, оп. 3, д. 9, 20 л., 22.07.1930–12.06.1934. Указатель, код ч349, позиции 678 и 679.
+1 NOTE https://archtomsk.tomica.ru/object/1397982
+1 NOTE Глава Миней Зотович и жена Акулина, оба 1873. У Якова Зотеевича другой код, ч353.
+1 NOTE https://archtomsk.tomica.ru/object/920348
+1 NOTE https://archtomsk.tomica.ru/object/920380
+0 @S7405@ SOUR
+1 TITL ГАТО. Александра Антоновна Немыкина
+1 PUBL Р-462, оп. 1, д. 200. Личные дела пенсионеров. Имя в заголовке дела, начатого в 1921 г.
+1 NOTE https://archtomsk.tomica.ru/object/1430598
+1 NOTE Год в описи не устанавливает рождение. Связь с Мышланкой не установлена.
+0 @S7399@ SOUR
+1 TITL ГАТО. Миней Леонтьевич Глухов
+1 PUBL Карточка указателя. Р-193/1/9, к 737 и Р-309/3/82, ч34. В обоих случаях назван зятем.
+1 NOTE https://archtomsk.tomica.ru/object/904804
+1 NOTE В первом списке Максимовский сельсовет Кривошеинского района. Во втором Тетеринский сельсовет Чаинского района.
+0 @S7400@ SOUR
+1 TITL ГАТО. Варвара Ефимовна Глухова
+1 PUBL Карточка указателя. Р-193/1/9, к 737 и Р-309/3/82, ч34. В обоих случаях названа женой главы.
+1 NOTE https://archtomsk.tomica.ru/object/904814
+1 NOTE В записи ч34 указан 1887 год рождения.
+0 @S7401@ SOUR
+1 TITL ГАТО. Семеновы из Пичугина, Кожевниковский район
+1 PUBL Р-791, оп. 1, д. 476, 14 л., 19.07.1931–26.12.1936. Указатель к делу, код д375.
+1 NOTE https://archtomsk.tomica.ru/object/1518266
+1 NOTE Василий Никифорович — глава, Никифор Минеевич — отец, Марфа — мать, Степанида Кузьминична — жена главы.
+0 @S7402@ SOUR
+1 TITL ГАТО. Ксения Минеевна Чернопазова
+1 PUBL Именной указатель, связь с Р-597, оп. 1, д. 363. Имя без возраста и места. Роль в деле не установлена.
+1 NOTE https://archtomsk.tomica.ru/object/413206
+1 NOTE https://archtomsk.tomica.ru/object/1495956
+1 NOTE Совпадение фамилии и отчества с людьми из Парбига не устанавливает общего отца.
+0 @I7585@ INDI
+1 NAME Григорий Зиновьевич /Глухов/
+2 GIVN Григорий Зиновьевич
+2 SURN Глухов
+2 ROMN Grigoriy Zinovevich /Glukhov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Zinovevich
+3 SURN Glukhov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7398@
+1 SOUR @S7403@
+1 BIRT
+2 DATE 1887
+2 SOUR @S7398@
+1 FAMS @F6177@
+1 FAMS @F6178@
+0 @I7586@ INDI
+1 NAME Варвара Ефимовна /Глухова/
+2 GIVN Варвара Ефимовна
+2 SURN Глухова
+2 ROMN Varvara Efimovna /Glukhova/
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Efimovna
+3 SURN Glukhova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7398@
+1 SOUR @S7400@
+1 BIRT
+2 DATE 1887
+2 SOUR @S7398@
+1 FAMS @F6177@
+0 @I7587@ INDI
+1 NAME Егор Григорьевич /Глухов/
+2 GIVN Егор Григорьевич
+2 SURN Глухов
+2 ROMN Egor Grigorevich /Glukhov/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Grigorevich
+3 SURN Glukhov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7398@
+1 _PUBLIC_MODE GRANDPARENT
+1 BIRT
+2 DATE 1928
+1 FAMC @F6178@
+0 @I7588@ INDI
+1 NAME Акулина Григорьевна /Глухова/
+2 GIVN Акулина Григорьевна
+2 SURN Глухова
+2 ROMN Akulina Grigorevna /Glukhova/
+3 TYPE Cyrillic transliteration
+3 GIVN Akulina Grigorevna
+3 SURN Glukhova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7398@
+1 FAMC @F6178@
+0 @I7589@ INDI
+1 NAME Анна Григорьевна /Глухова/
+2 GIVN Анна Григорьевна
+2 SURN Глухова
+2 ROMN Anna Grigorevna /Glukhova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Grigorevna
+3 SURN Glukhova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7398@
+1 FAMC @F6178@
+0 @I7590@ INDI
+1 NAME Екатерина Григорьевна /Глухова/
+2 GIVN Екатерина Григорьевна
+2 SURN Глухова
+2 ROMN Ekaterina Grigorevna /Glukhova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Grigorevna
+3 SURN Glukhova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7398@
+1 BIRT
+2 DATE 1914
+2 SOUR @S7398@
+1 FAMC @F6178@
+0 @I7591@ INDI
+1 NAME Марина Григорьевна /Глухова/
+2 GIVN Марина Григорьевна
+2 SURN Глухова
+2 ROMN Marina Grigorevna /Glukhova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marina Grigorevna
+3 SURN Glukhova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7398@
+1 FAMC @F6178@
+0 @I7592@ INDI
+1 NAME Миней Леонтьевич /Глухов/
+2 GIVN Миней Леонтьевич
+2 SURN Глухов
+2 ROMN Miney Leontevich /Glukhov/
+3 TYPE Cyrillic transliteration
+3 GIVN Miney Leontevich
+3 SURN Glukhov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7398@
+1 SOUR @S7399@
+0 @I7593@ INDI
+1 NAME Василий Никифорович /Семенов/
+2 GIVN Василий Никифорович
+2 SURN Семенов
+2 ROMN Vasiliy Nikiforovich /Semenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Nikiforovich
+3 SURN Semenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7401@
+1 FAMC @F6179@
+1 FAMS @F6180@
+0 @I7594@ INDI
+1 NAME Никифор Минеевич /Семенов/
+2 GIVN Никифор Минеевич
+2 SURN Семенов
+2 ROMN Nikifor Mineevich /Semenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Mineevich
+3 SURN Semenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7401@
+1 FAMS @F6179@
+0 @I7595@ INDI
+1 NAME Марфа /Семенова/
+2 GIVN Марфа
+2 SURN Семенова
+2 ROMN Marfa /Semenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa
+3 SURN Semenova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7401@
+1 FAMS @F6179@
+0 @I7596@ INDI
+1 NAME Степанида Кузьминична /Семенова/
+2 GIVN Степанида Кузьминична
+2 SURN Семенова
+2 ROMN Stepanida Kuzminichna /Semenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepanida Kuzminichna
+3 SURN Semenova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7401@
+1 FAMS @F6180@
+0 @I7597@ INDI
+1 NAME Ксения Минеевна /Чернопазова/
+2 GIVN Ксения Минеевна
+2 SURN Чернопазова
+2 ROMN Kseniya Mineevna /Chernopazova/
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Mineevna
+3 SURN Chernopazova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7402@
+0 @I7598@ INDI
+1 NAME Миней Зотович /Матвеев/
+2 GIVN Миней Зотович
+2 SURN Матвеев
+2 ROMN Miney Zotovich /Matveev/
+3 TYPE Cyrillic transliteration
+3 GIVN Miney Zotovich
+3 SURN Matveev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7404@
+1 BIRT
+2 DATE 1873
+2 SOUR @S7404@
+1 NOTE В ч349 он глава семьи. Не объединён с Минеем Зотеевичем из ч146. Сверить состав семьи в деле Р-309/3/197.
+1 FAMS @F6181@
+0 @I7599@ INDI
+1 NAME Акулина /Матвеева/
+2 GIVN Акулина
+2 SURN Матвеева
+2 ROMN Akulina /Matveeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Akulina
+3 SURN Matveeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7404@
+1 BIRT
+2 DATE 1873
+2 SOUR @S7404@
+1 FAMS @F6181@
+0 @I7600@ INDI
+1 NAME Александра Антоновна /Немыкина/
+2 GIVN Александра Антоновна
+2 SURN Немыкина
+2 ROMN Aleksandra Antonovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Antonovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7405@
+0 @F6177@ FAM
+1 HUSB @I7585@
+1 WIFE @I7586@
+1 MARR Y
+2 SOUR @S7398@
+2 SOUR @S7403@
+2 SOUR @S7400@
+1 _STATUS CONFIRMED
+1 SOUR @S7398@
+1 SOUR @S7403@
+1 SOUR @S7400@
+2 PAGE Варвара названа женой Григория по составу ч34.
+0 @F6178@ FAM
+1 HUSB @I7585@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7587@
+2 SOUR @S7398@
+1 CHIL @I7588@
+2 SOUR @S7398@
+1 CHIL @I7589@
+2 SOUR @S7398@
+1 CHIL @I7590@
+2 SOUR @S7398@
+1 CHIL @I7591@
+2 SOUR @S7398@
+1 _STATUS CONFIRMED
+1 SOUR @S7398@
+2 PAGE ч34, позиции 648, 650, 651, 653, 654. Мать детей не обозначена.
+0 @F6179@ FAM
+1 HUSB @I7594@
+1 WIFE @I7595@
+1 CHIL @I7593@
+2 SOUR @S7401@
+1 _STATUS CONFIRMED
+1 SOUR @S7401@
+2 PAGE д375. Прямо названы отец и мать Василия. Брак родителей отдельно не указан.
+0 @F6180@ FAM
+1 HUSB @I7593@
+1 WIFE @I7596@
+1 MARR Y
+2 SOUR @S7401@
+1 _STATUS CONFIRMED
+1 SOUR @S7401@
+2 PAGE д375. Степанида названа женой главы.
+0 @F6181@ FAM
+1 HUSB @I7598@
+1 WIFE @I7599@
+1 MARR Y
+2 SOUR @S7404@
+1 _STATUS CONFIRMED
+1 SOUR @S7404@
+2 PAGE Код ч349. Миней указан главой, Акулина женой.
 0 TRLR
