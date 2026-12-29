@@ -5791,6 +5791,7 @@
 2 SOUR @S5010@
 3 PAGE Л. 278 об.–279, кадр 282, муж. № 4
 2 NOTE В книге 26 марта ст. ст.
+2 NOTE Восприемница Мавра Никифорова из Лукьянова. Имя первого восприемника читается предположительно как Елисей Федоров.
 1 NAME Евфимий Максимов /Ломонов/
 2 TYPE aka
 2 GIVN Евфимий Максимов
@@ -15492,6 +15493,14 @@
 2 SOUR @S5011@
 3 PAGE Л. 284 об.–285, кадр 309, 1891, брак № 4
 2 NOTE Возможные единоутробные братья, если Тимофей Васильев из двора вдовы Анны в 1862 г. и унтер-офицер, отец Константина, одно лицо. Максим — восприемник и позднее поручитель Константина.
+1 ASSO @I6306@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+3 PAGE 1875, муж. № 24, кадр 189 и 1878, жен. № 9, кадр 261
+2 SOUR @S5892@
+3 PAGE 1877, жен. № 26, кадр 241
+2 NOTE В том же селе у дочери Тимофея Васильева? и у сына Максима Димитриева совпадает имя восприемницы. Матерью Мелании названа Евдокия Георгиева. В 1875 и 1878 годах у Тимофея записана Параскева Семенова. Сверить отца и сведения о службе на кадре 241.
 0 @I5751@ INDI
 1 NAME Параскева Семенова /Ломанова/
 2 GIVN Параскева Семенова
@@ -36065,4 +36074,323 @@
 1 CHIL @I6296@
 2 SOUR @S5273@
 3 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 89
+0 @S5890@ SOUR
+1 TITL ГАКО Ф-33, оп. 6, д. 1357. Лукьяново, 1875, рождение, муж. № 12, кадр 184
+1 PUBL Выписка из метрической книги. Феодор, родители Ермила Иосифов и Мавра Никифорова. Восприемники — Гавриил Данилов, Ксения Артемонова.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/7772481
+0 @I6300@ INDI
+1 NAME Ермила Иосифов
+2 GIVN Ермила Иосифов
+2 ROMN Ermila Iosifov
+3 TYPE Cyrillic transliteration
+3 GIVN Ermila Iosifov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5890@
+1 FAMS @F5861@
+1 ASSO @I6303@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5890@
+2 SOUR @S5891@
+0 @I6301@ INDI
+1 NAME Мавра Никифорова
+2 GIVN Мавра Никифорова
+2 ROMN Mavra Nikiforova
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Nikiforova
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5890@
+1 FAMS @F5861@
+1 ASSO @I6304@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5890@
+2 SOUR @S5891@
+0 @I6302@ INDI
+1 NAME Феодор
+2 GIVN Феодор
+2 ROMN Feodor
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5890@
+1 FAMC @F5861@
+1 NAME Феодор Ермилов
+2 TYPE aka
+2 GIVN Феодор Ермилов
+2 ROMN Feodor Ermilov
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Ermilov
+2 _NAME_EVIDENCE HYPOTHESIS
+2 SOUR @S5010@
+3 PAGE 1875, муж. № 12 и смерть муж. № 15, кадры 184 и 203
+2 NOTE Поисковая форма от Ермила. В выписке о рождении указано только имя ребёнка.
+1 BIRT
+2 DATE 23 MAY 1875
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1875, рождение, муж. № 12, кадр 184
+2 NOTE По старому стилю 11.05.1875.
+1 CHR
+2 DATE 24 MAY 1875
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1875, рождение, муж. № 12, кадр 184
+2 NOTE По старому стилю 12.05.1875.
+2 NOTE Восприемники — Гавриил Данилов, Ксения Артемонова.
+1 DEAT
+2 DATE 6 AUG 1875
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1875, смерть, муж. № 15, кадр 203
+2 NOTE По старому стилю 25.07.1875.
+1 BURI
+2 DATE 8 AUG 1875
+1 NOTE При смерти совпадают имя, отец, село и возраст. Между датами рождения и смерти 75 дней. В той же записи погребение 27 июля ст. ст.
+0 @F5861@ FAM
+1 HUSB @I6300@
+1 WIFE @I6301@
+1 _STATUS CONFIRMED
+1 SOUR @S5890@
+2 PAGE 1875, рождение, муж. № 12, кадр 184
+1 CHIL @I6302@
+2 SOUR @S5890@
+3 PAGE 1875, рождение, муж. № 12, кадр 184
+0 @S5891@ SOUR
+1 TITL ГАКО Ф-33, оп. 6, д. 1357. Лукьяново, 1876, рождение, муж. № 29, кадр 218
+1 PUBL Выписка из метрической книги. Стефан, родители Ермий Иосифов и Мавра Никифорова. Восприемники — Андрей Гавриилов, Елена Артемьева. В записи о смерти сына сходного возраста отец назван Ермилой Иосифовым.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/7772481
+0 @I6303@ INDI
+1 NAME Ермий Иосифов
+2 GIVN Ермий Иосифов
+2 ROMN Ermiy Iosifov
+3 TYPE Cyrillic transliteration
+3 GIVN Ermiy Iosifov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5891@
+1 FAMS @F5862@
+1 ASSO @I6300@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5891@
+2 SOUR @S5890@
+0 @I6304@ INDI
+1 NAME Мавра Никифорова
+2 GIVN Мавра Никифорова
+2 ROMN Mavra Nikiforova
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Nikiforova
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5891@
+1 FAMS @F5862@
+1 ASSO @I6301@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5891@
+2 SOUR @S5890@
+0 @I6305@ INDI
+1 NAME Стефан
+2 GIVN Стефан
+2 ROMN Stefan
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5891@
+1 FAMC @F5862@
+1 NAME Стефан Ермилов
+2 TYPE aka
+2 GIVN Стефан Ермилов
+2 ROMN Stefan Ermilov
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan Ermilov
+2 _NAME_EVIDENCE HYPOTHESIS
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 29, кадр 218 и 1877, смерть муж. № 10, кадр 253
+2 NOTE Только если к этому ребёнку относится смерть сына Ермила Иосифова. В рождении отец прочитан как Ермий Иосифов.
+1 BIRT
+2 DATE 31 DEC 1876
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1876, рождение, муж. № 29, кадр 218
+2 NOTE По старому стилю 19.12.1876.
+1 CHR
+2 DATE 1 JAN 1877
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1876, рождение, муж. № 29, кадр 218
+2 NOTE По старому стилю 20.12.1876.
+2 NOTE Восприемники — Андрей Гавриилов, Елена Артемьева.
+1 NOTE В смерти муж. № 10 за 1877 год, кадр 253, отец назван Ермилой Иосифовым. Возраст близок, чтение имени отца в двух записях различается. Дату смерти следует проверить.
+1 SOUR @S5010@
+2 PAGE 1877, смерть, муж. № 10, кадр 253
+0 @F5862@ FAM
+1 HUSB @I6303@
+1 WIFE @I6304@
+1 _STATUS CONFIRMED
+1 SOUR @S5891@
+2 PAGE 1876, рождение, муж. № 29, кадр 218
+1 CHIL @I6305@
+2 SOUR @S5891@
+3 PAGE 1876, рождение, муж. № 29, кадр 218
+0 @S5892@ SOUR
+1 TITL ГАКО Ф-33, оп. 6, д. 1357. Лукьяново, 1877, рождение, жен. № 26, кадр 241
+1 PUBL Выписка из метрической книги. Мелания, родители Тимофей Васильев? и Евдокия Георгиева. Восприемники — Пётр Афанасьев, Мавра Никифорова. Отчество отца требует сверки. Фамилии Ломанов в записи нет.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/7772481
+0 @I6306@ INDI
+1 NAME Тимофей Васильев
+2 GIVN Тимофей Васильев
+2 ROMN Timofey Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Vasilyev
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS HYPOTHESIS
+1 SOUR @S5892@
+1 FAMS @F5863@
+1 ASSO @I5750@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5892@
+2 SOUR @S5010@
+0 @I6307@ INDI
+1 NAME Евдокия Георгиева
+2 GIVN Евдокия Георгиева
+2 ROMN Evdokiya Georgieva
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Georgieva
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5892@
+1 FAMS @F5863@
+0 @I6308@ INDI
+1 NAME Мелания Тимофеева
+2 GIVN Мелания Тимофеева
+2 ROMN Melaniya Timofeeva
+3 TYPE Cyrillic transliteration
+3 GIVN Melaniya Timofeeva
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5892@
+1 FAMC @F5863@
+1 NAME Мелания
+2 TYPE aka
+2 GIVN Мелания
+2 ROMN Melaniya
+3 TYPE Cyrillic transliteration
+3 GIVN Melaniya
+2 SOUR @S5892@
+3 PAGE 1877, рождение, жен. № 26, кадр 241
+1 BIRT
+2 DATE 10 OCT 1877
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1877, рождение, жен. № 26, кадр 241
+2 NOTE По старому стилю 28.09.1877.
+1 CHR
+2 DATE 12 OCT 1877
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1877, рождение, жен. № 26, кадр 241
+2 NOTE По старому стилю 30.09.1877.
+2 NOTE Восприемники — Пётр Афанасьев, Мавра Никифорова.
+1 NOTE В выписке отец «Тимофей Васильев?», мать Евдокия Георгиева. Имя восприемницы совпадает с именем крёстной Ефима Максимова в 1879 году. Нет подтверждения, что отец Мелании был мужем Параскевы Семеновой.
+0 @F5863@ FAM
+1 HUSB @I6306@
+1 WIFE @I6307@
+1 _STATUS CONFIRMED
+1 SOUR @S5892@
+2 PAGE 1877, рождение, жен. № 26, кадр 241
+1 CHIL @I6308@
+2 SOUR @S5892@
+3 PAGE 1877, рождение, жен. № 26, кадр 241
+0 @S5893@ SOUR
+1 TITL ГАКО Ф-33, оп. 6, д. 1357. Лукьяново, 1879, рождение, жен. № 25, кадр 291
+1 PUBL Выписка из метрической книги. Анна, родители Егор Осипов? и Мавра Никифорова. Восприемники — Кирилл Осипов, Анна Ермилова. Чтение отчества отца предварительное.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/7772481
+0 @I6309@ INDI
+1 NAME Егор Осипов
+2 GIVN Егор Осипов
+2 ROMN Egor Osipov
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Osipov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS HYPOTHESIS
+1 SOUR @S5893@
+1 FAMS @F5864@
+0 @I6310@ INDI
+1 NAME Мавра Никифорова
+2 GIVN Мавра Никифорова
+2 ROMN Mavra Nikiforova
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Nikiforova
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5893@
+1 FAMS @F5864@
+0 @I6311@ INDI
+1 NAME Анна Егорова
+2 GIVN Анна Егорова
+2 ROMN Anna Egorova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Egorova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5893@
+1 FAMC @F5864@
+1 NAME Анна
+2 TYPE aka
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+2 SOUR @S5893@
+3 PAGE 1879, рождение, жен. № 25, кадр 291
+1 BIRT
+2 DATE 16 DEC 1879
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1879, рождение, жен. № 25, кадр 291
+2 NOTE По старому стилю 04.12.1879.
+1 CHR
+2 DATE 17 DEC 1879
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1879, рождение, жен. № 25, кадр 291
+2 NOTE По старому стилю 05.12.1879.
+2 NOTE Восприемники — Кирилл Осипов, Анна Ермилова.
+1 NOTE В тот же день в Лукьянове родилась другая Анна, жен. № 24. В № 25 отец прочитан как «Егор Осипов?».
+0 @F5864@ FAM
+1 HUSB @I6309@
+1 WIFE @I6310@
+1 _STATUS CONFIRMED
+1 SOUR @S5893@
+2 PAGE 1879, рождение, жен. № 25, кадр 291
+1 CHIL @I6311@
+2 SOUR @S5893@
+3 PAGE 1879, рождение, жен. № 25, кадр 291
 0 TRLR

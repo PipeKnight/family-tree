@@ -439,6 +439,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евдоким Васильев Волков | Evdokim Vasilyev | Волков Евдоким Васильев |
 | Евдокия Александрова | Evdokiya Aleksandrova |  |
 | Евдокия Алексеева | Evdokiya Alekseeva |  |
+| Евдокия Георгиева | Evdokiya Georgieva |  |
 | Евдокия Давыдова | Evdokiya Davydova |  |
 | Евдокия Ефимова Меринова | Evdokiya Efimova Merinova | Меринова Евдокия Ефимова |
 | Евдокия Ефремова | Yevdokiya Yefremova |  |
@@ -491,6 +492,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Егор Игнатов | Egor Ignatov |  |
 | Егор Матвеев Маслеников | Egor Matveev Maslenikov | Маслеников Егор Матвеев |
 | Егор Никифоров | Egor Nikiforov |  |
+| Егор Осипов | Egor Osipov |  |
 | Егор Осипович Лупашин | Egor Osipovich Lupashin | Лупашин Егор Осипович |
 | Егор Павлов Сапожников | Egor Pavlov Sapozhnikov | Сапожников Егор Павлов |
 | Егор Филимонов | Egor Filimonov |  |
@@ -529,9 +531,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елисей Степанов | Elisey Stepanov |  |
 | Енакентий Геблер |  |  |
 | Еремей Яковлев | Eremey Yakovlev |  |
+| Ермий Иосифов | Ermiy Iosifov |  |
 | Ермил | Ermil |  |
 | Ермил Петров | Ermil Petrov |  |
 | Ермил Родионов | Ermil Rodionov |  |
+| Ермила Иосифов | Ermila Iosifov |  |
 | Ермола Михайлович | Ermola Mikhaylovich |  |
 | Ермолай | Ermolay |  |
 | Ефим | Efim |  |
@@ -763,6 +767,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мавра | Mavra |  |
 | Мавра Алексеева | Mavra Alekseeva |  |
 | Мавра Афанасьева | Mavra Afanasyeva |  |
+| Мавра Никифорова | Mavra Nikiforova |  |
 | Макар Артемьев | Makar Artemev |  |
 | Макар Иванович Лупашин | Makar Ivanovich Lupashin | Лупашин Макар Иванович |
 | Макар Родионов | Makar Rodionov |  |
@@ -868,6 +873,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Матрёна Фёдоровна | Matryona Fyodorovna |  |
 | Матрёна Яковлева | Matryona Yakovleva |  |
 | Матрёна Яковлевна | Matryona Yakovlevna |  |
+| Мелания | Melaniya |  |
+| Мелания Тимофеева | Melaniya Timofeeva |  |
 | Меланья Егорова Масленикова | Melanya Egorova Maslenikova | Масленикова Меланья Егорова |
 | Минодора Фёдорова Меринова | Minodora Fyodorova Merinova | Меринова Минодора Фёдорова |
 | Минодора Фёдорова Сапожникова | Minodora Fyodorova Sapozhnikova | Сапожникова Минодора Фёдорова |
@@ -1154,6 +1161,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Степанида Иванова Масленикова | Stepanida Ivanova Maslenikova | Масленикова Степанида Иванова |
 | Стефан | Stefan |  |
 | Стефан Андрианов | Stefan Andrianov |  |
+| Стефан Ермилов | Stefan Ermilov |  |
 | Стефан Иванов | Stefan Ivanov |  |
 | Стефан Максимов | Stefan Maksimov |  |
 | Стефан Степанович Барышников | Stefan Stepanovich | Барышников Стефан Степанович |
@@ -1218,6 +1226,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фекла Степановна Горшкова | Fekla Stepanovna | Горшкова Фекла Степановна |
 | Феодор | Feodor |  |
 | Феодор Григорьев Барышников | Feodor Grigoryev Baryshnikov | Барышников Феодор Григорьев |
+| Феодор Ермилов | Feodor Ermilov |  |
 | Феодор Замыцкий | Feodor Zamytskiy |  |
 | Феодор Иванов | Feodor Ivanov |  |
 | Феодор Парамонов | Feodor Paramonov |  |
