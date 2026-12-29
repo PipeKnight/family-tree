@@ -33275,6 +33275,14 @@
 1 SOUR @S6245@
 1 SOUR @S6246@
 1 SOUR @S6247@
+1 SOUR @S7312@
+1 SOUR @S7313@
+1 ASSO @I7505@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7313@
+2 SOUR @S7316@
+2 SOUR @S6245@
 0 @I6254@ INDI
 1 NAME Татьяна Васильевна /Ревягина/
 2 GIVN Татьяна Васильевна
@@ -33314,11 +33322,12 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5840@
 2 SOUR @S6282@
-1 ASSO @I6518@
+1 ASSO @I7059@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5840@
-2 SOUR @S6279@
+2 SOUR @S6890@
+2 SOUR @S7313@
 0 @I6256@ INDI
 1 NAME Юрий Степанович /Ревягин/
 2 GIVN Юрий Степанович
@@ -37805,11 +37814,15 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6279@
-1 ASSO @I6255@
+1 SOUR @S7311@
+1 FAMC @F6144@
+1 FAMS @F6145@
+1 FAMS @F6146@
+1 ASSO @I7498@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
-2 SOUR @S6279@
-2 SOUR @S5840@
+2 SOUR @S7311@
+2 SOUR @S7314@
 0 @I6519@ INDI
 1 NAME Серафим Гаврилович /Мурунов/
 2 GIVN Серафим Гаврилович
@@ -47737,11 +47750,9 @@
 1 NOTE https://www.pobediteli.ru/russia/sibir/novosibirskaya/n/nez-neu/index.html
 0 @S6279@ SOUR
 1 TITL «Победители». Новосибирская область. Список ветеранов, ran-red
-1 PUBL Ревягин Анатолий Степанович, 18.05.1925. Сын Степана из Битков подходит по имени и году.
-2 CONT В списке нет села и имён родителей.
+1 PUBL Ревягин Анатолий Степанович, 18.05.1925. Указатель без села и имён родителей.
 1 NOTE https://www.pobediteli.ru/russia/sibir/novosibirskaya/r/ran-red/index.html
-1 NOTE Для сверки даты рождения. В оглавлении сборника А. Лыкова «Ветераны Краснообска дорогами войны» (2001), указан полный тёзка (с. 125).
-1 NOTE В оглавлении нет даты рождения. Текст очерка не проверен. Совпадение с ветераном из списка не установлено.
+1 NOTE Точная дата совпала с очерком в сборнике о Краснообске, с. 123. Отец погиб, а Степан Минеевич из Битков вернулся.
 1 NOTE https://poisk.ngonb.ru/flip/nso/krasnoobsk/books/01/%D0%92%D0%B5%D1%82%D0%B5%D1%80%D0%B0%D0%BD%D1%8B_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%BE%D0%B1%D1%81%D0%BA%D0%B0_2001/toc/
 0 @S6280@ SOUR
 1 TITL «Победители». Новосибирская область. Список ветеранов, muz-mush
@@ -68219,4 +68230,168 @@
 1 _STATUS CONFIRMED
 1 SOUR @S7293@
 2 PAGE Рождение Натальи 16 августа 1925 г.
+0 @S7311@ SOUR
+1 TITL А. М. Лыков. Ветераны Краснообска дорогами войны. Новосибирск, 2001. С. 123, кадр 125
+1 PUBL Скан НГОНБ. Анатолий Степанович Ревягин, 18 мая 1925 г., с. Масляха. На фронте с января 1943 г., вернулся в декабре.
+1 NOTE https://poisk.ngonb.ru/flip/nso/krasnoobsk/books/01/Ветераны_Краснообска_2001/125/
+1 NOTE Очерк указывает Сузунский район. В наградных указателях тёзки из Масляхи указан Крутихинский район.
+1 NOTE Отец погиб на фронте. Упомянуты жена и три дочери. Имен нет. Родство жены с дочерьми не уточнено.
+1 NOTE Совпадают ФИО и полная дата в списке «Победители» по Новосибирской области. Отдельно от сына Степана из Битков.
+0 @S7312@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 690155, д. 2098. Приказ 451 сп № 028/н от 24 мая 1944 г., с. 5, п. 23
+1 PUBL Скан. Степан Минеевич Ревягин, 1903 г., линейный надсмотрщик роты связи. Медаль «За отвагу».
+1 NOTE https://podvignaroda.ru/?#id=30887684&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=30887656&tab=navDetailDocument
+1 NOTE Начало службы 26 июня 1941 г. В наградном листе к августовскому приказу указано 22 июня.
+0 @S7313@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 690155, д. 3512. Приказ 121 ск № 045/н от 9 августа 1944 г., л. 119, п. 4. Наградной лист, л. 124
+1 PUBL Сканы. Степан Минеевич Ревягин, 1903 г., Баевский РВК. Старший телефонист 451 сп 64 сд. В армии с 22 июня 1941 г.
+1 NOTE https://podvignaroda.ru/?#id=34218033&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=34218028&tab=navDetailDocument
+1 NOTE В п. 11 ссылка на медаль по приказу № 028/н. Представлен к Красной Звезде, награждён орденом Отечественной войны I степени.
+0 @S7314@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 686044, д. 2901. Приказ 110 гв. сд № 01/н от 8 октября 1943 г., с. 4, п. 41. Наградной лист, кадр 89
+1 PUBL Сканы. Анатолий Степанович Ревягин, 1925 г., Сталинский РВК. Помощник наводчика станкового пулемёта. Орден Красной Звезды.
+1 NOTE https://podvignaroda.ru/?#id=21968394&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=21968348&tab=navDetailDocument
+1 NOTE 310 гв. сп 110 гв. сд. В армии с января 1943 г. Бой 1 октября у Куцеваловки. Место рождения на доступной части листа не видно.
+0 @S7315@ SOUR
+1 TITL ОБД Мемориал № 55372723. ЦАМО, ф. 58, оп. 18001, д. 1000, донесение № 47072 от 10 ноября 1943 г., кадр 10
+1 PUBL Электронный указатель. Анатолий Степанович Ревягин, 1925 г., Валдай. Гв. рядовой 110 гв. сд. Убит 7 октября 1943 г.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55372723
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55372500&p=10
+1 NOTE Первичное захоронение в 600 м к западу от с. Куцеволовка. Полк не указан. Снимок донесения не открылся.
+0 @S7316@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 686044, д. 3053. Приказ 205 азсп № 03/н от 18 февраля 1944 г., п. 5, кадры 1–2 из 7
+1 PUBL Скан. Степан Минеевич Ревягин, 1903 г., Баевский РВК. Гвардии сержант, командир отделения миномётного батальона.
+1 NOTE https://podvignaroda.ru/?#id=22125773&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=22125767&tab=navDetailDocument
+1 NOTE Медаль «За отвагу». Участие в боях с января 1942 г. Призыв на обороте читается как 27.08.42, так же в указателе.
+1 NOTE https://poisk.re/awards/22125773
+1 NOTE Проверить перевод в 451 сп. Указания на Шайдурово и Битки в открытой части приказа нет.
+0 @I7498@ INDI
+1 NAME Анатолий Степанович /Ревягин/
+2 GIVN Анатолий Степанович
+2 SURN Ревягин
+2 ROMN Anatoliy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Stepanovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7314@
+1 ASSO @I6518@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7314@
+2 SOUR @S7311@
+1 ASSO @I7499@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7314@
+2 SOUR @S7315@
+0 @I7499@ INDI
+1 NAME Анатолий Степанович /Ревягин/
+2 GIVN Анатолий Степанович
+2 SURN Ревягин
+2 ROMN Anatoliy Stepanovich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Stepanovich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7315@
+1 BIRT
+2 DATE 1925
+2 PLAC г. Валдай
+2 SOUR @S7315@
+1 DEAT
+2 DATE 7 OCT 1943
+2 SOUR @S7315@
+1 BURI
+2 PLAC западнее села Куцеволовка, Онуфриевский район, Кировоградская область, Украинская ССР, СССР
+1 SOUR @S7315@
+2 PAGE Первичное захоронение по карточке № 55372723
+1 ASSO @I7498@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7315@
+2 SOUR @S7314@
+0 @I7500@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6144@
+0 @I7501@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6145@
+0 @I7502@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6146@
+0 @I7503@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6146@
+0 @I7504@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6146@
+0 @F6144@ FAM
+1 HUSB @I7500@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6518@
+2 SOUR @S7311@
+3 PAGE С. 123, об отце на фронте
+1 _STATUS CONFIRMED
+1 SOUR @S7311@
+0 @F6145@ FAM
+1 HUSB @I6518@
+1 WIFE @I7501@
+1 _STATUS CONFIRMED
+1 SOUR @S7311@
+2 PAGE С. 123, упоминание жены
+0 @F6146@ FAM
+1 HUSB @I6518@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7502@
+2 SOUR @S7311@
+3 PAGE С. 123, три дочери без имён
+1 CHIL @I7503@
+2 SOUR @S7311@
+3 PAGE С. 123, три дочери без имён
+1 CHIL @I7504@
+2 SOUR @S7311@
+3 PAGE С. 123, три дочери без имён
+1 _STATUS CONFIRMED
+1 SOUR @S7311@
+0 @I7505@ INDI
+1 NAME Степан Минеевич /Ревягин/
+2 GIVN Степан Минеевич
+2 SURN Ревягин
+2 ROMN Stepan Mineevich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Mineevich
+3 SURN Revyagin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7316@
+1 ASSO @I6253@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7316@
+2 SOUR @S7313@
+2 SOUR @S6245@
 0 TRLR
