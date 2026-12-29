@@ -363,6 +363,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Дмитриевич Молчанов | Dmitriy Dmitrievich Molchanov | Молчанов Дмитрий Дмитриевич |
 | Дмитрий Евгеньевич | Dmitriy Evgenyevich |  |
 | Дмитрий Иванович Горемыкин | Dmitriy Ivanovich Goremykin | Горемыкин Дмитрий Иванович |
+| Дмитрий Иванович Шишкин | Dmitriy Ivanovich Shishkin | Шишкин Дмитрий Иванович |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
 | Дмитрий Петров Замыцкий | Dmitriy Petrov Zamytskiy | Замыцкий Дмитрий Петров |
@@ -839,6 +840,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Павел Васильевич Барышников | Pavel Vasilyevich | Барышников Павел Васильевич |
 | Павел Ефимов | Pavel Efimov |  |
 | Павел Ефимович Ломанов | Pavel Efimovich | Ломанов Павел Ефимович |
+| Павел Иванович Шишкин | Pavel Ivanovich Shishkin | Шишкин Павел Иванович |
 | Павел Ильин | Pavel Ilyin |  |
 | Павел Николаев | Pavel Nikolaev |  |
 | Павел Осипович Масленников | Pavel Osipovich Maslennikov | Масленников Павел Осипович |

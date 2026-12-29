@@ -27802,6 +27802,7 @@
 1 SOUR @S5817@
 1 SOUR @S5818@
 1 SOUR @S5819@
+1 SOUR @S5844@
 1 ASSO @I5971@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
@@ -30336,4 +30337,42 @@
 3 PAGE С. 96, родители и три сына
 1 SOUR @S5837@
 2 PAGE С. 96, родители и три сына
+0 @S5844@ SOUR
+1 TITL Иван Львович Шишкин. Депутат дворянства по Боровскому уезду, 12.12.1788–28.12.1794 ст. ст.
+1 PUBL Н. Булычов. Калужская губерния. Калуга, 1908. Перечень, с. II, XII. Кадры 306, 316 и 436. Подпоручик артиллерии.
+1 NOTE https://rusneb.ru/catalog/000202_000006_117253%7C40A3C0F6-F2AC-4F6A-BAF2-636135C901A9/
+0 @S5845@ SOUR
+1 TITL Павел Иванович Шишкин. Заседатель Боровского уездного суда, 18.12.1803–24.12.1806 ст. ст.
+1 PUBL Н. Булычов. Калужская губерния. Калуга, 1908. Перечень, с. XCIII, XCV. Кадры 397, 399 и 436. Подпоручик.
+1 NOTE https://rusneb.ru/catalog/000202_000006_117253%7C40A3C0F6-F2AC-4F6A-BAF2-636135C901A9/
+0 @I6067@ INDI
+1 NAME Павел Иванович /Шишкин/
+2 GIVN Павел Иванович
+2 SURN Шишкин
+2 ROMN Pavel Ivanovich /Shishkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Ivanovich
+3 SURN Shishkin
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5845@
+0 @S5846@ SOUR
+1 TITL Дмитрий Иванович Шишкин. Заседатель Боровского уездного суда, 16.12.1823–17.07.1824 ст. ст.
+1 PUBL Н. Булычов. Калужская губерния. Калуга, 1908. Перечень, с. XCIII, XCV–XCVI. Кадры 397, 399–400 и 436. Подпоручик.
+1 NOTE https://rusneb.ru/catalog/000202_000006_117253%7C40A3C0F6-F2AC-4F6A-BAF2-636135C901A9/
+0 @I6068@ INDI
+1 NAME Дмитрий Иванович /Шишкин/
+2 GIVN Дмитрий Иванович
+2 SURN Шишкин
+2 ROMN Dmitriy Ivanovich /Shishkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Ivanovich
+3 SURN Shishkin
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5846@
 0 TRLR
