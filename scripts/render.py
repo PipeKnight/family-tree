@@ -24,6 +24,9 @@ HISTORICAL_DEATH = 1975
 # Reviewed dates transcribed from headstones and regional memorial records for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
 VETTED_HISTORICAL_DATES = {
+    # Sharchino school notice (1996) and family account (2008). Ivan’s birth year differs by source.
+    "@I7128@": ("BET 1921 AND 1922", "24 JAN 1996"),
+    "@I7129@": ("", "24 JAN 1996"),
     "@I7295@": ("1926", "1980"),  # Suzun veterans burial list, 26 Nov 2014, p. 17
     "@I6916@": ("1923", "19 SEP 1979"),  # Suzun Memorial 7250, birth variants in GEDCOM
     "@I6629@": ("1927", "21 NOV 2014"),  # Iskitim Book of Memory, record 659
