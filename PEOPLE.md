@@ -127,6 +127,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Андрей Ларионов | Andrey Larionov |  |
 | Андрей Покровский |  |  |
 | Андрей Сидоров Сапожников | Andrey Sidorov Sapozhnikov | Сапожников Андрей Сидоров |
+| Андрей Яковлевич | Andrey Yakovlevich |  |
 | Андриан Симеонович | Andrian Simeonovich |  |
 | Анисим Феодоров | Anisim Feodorov |  |
 | Анисия Алексеева | Anisiya Alekseeva |  |
@@ -461,6 +462,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ефим Филиппов | Efim Filippov |  |
 | Ефим Фёдоров Меринов | Efim Fyodorov Merinov | Меринов Ефим Фёдоров |
 | Ефим Фёдорович Меринов | Efim Fyodorovich Merinov | Меринов Ефим Фёдорович |
+| Ефимия | Efimiya |  |
+| Ефимия Яковлевна | Efimiya Yakovlevna |  |
 | Ефрем Афанасьев | Efrem Afanasev |  |
 | Ефрем Нефедов | Efrem Nefedov |  |
 | Ефрем Павлов | Efrem Pavlov |  |
@@ -528,6 +531,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Фёдорович Меринов | Ivan Fyodorovich Merinov | Меринов Иван Фёдорович |
 | Иван Шишкин | Ivan Shishkin |  |
 | Иван Яковлев Кулагин | Ivan Yakovlev Kulagin | Кулагин Иван Яковлев |
+| Иван Яковлевич | Ivan Yakovlevich |  |
 | Игнатий Ефремов | Ignatiy Efremov |  |
 | Игорь Гриднев |  |  |
 | Иларион Карпов | Ilarion Karpov |  |
@@ -716,6 +720,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Матрёна Ивановна | Matryona Ivanovna |  |
 | Матрёна Фёдоровна | Matryona Fyodorovna |  |
 | Матрёна Яковлева | Matryona Yakovleva |  |
+| Матрёна Яковлевна | Matryona Yakovlevna |  |
 | Меланья Егорова Масленикова | Melanya Egorova Maslenikova | Масленикова Меланья Егорова |
 | Минодора Фёдорова Меринова | Minodora Fyodorova Merinova | Меринова Минодора Фёдорова |
 | Минодора Фёдорова Сапожникова | Minodora Fyodorova Sapozhnikova | Сапожникова Минодора Фёдорова |
@@ -988,7 +993,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Устина Карповна | Ustina Karpovna |  |
 | Устинья | Ustinya |  |
 | Устинья Ивановна | Ustinya Ivanovna |  |
+| Федор | Fedor |  |
 | Федор Сергеевич Лупашин | Fedor Sergeevich Lupashin | Лупашин Федор Сергеевич |
+| Федор Яковлевич | Fedor Yakovlevich |  |
 | Федосья Иванова | Fedosya Ivanova |  |
 | Федот Стефанов Маслеников | Fedot Stefanov Maslenikov | Маслеников Федот Стефанов |
 | Фекла Иеротеева | Fekla Ieroteeva |  |
