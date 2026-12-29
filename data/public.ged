@@ -29861,4 +29861,61 @@
 1 _STATUS CONFIRMED
 1 SOUR @S880062@
 2 PAGE Образ 00000114, № 78, графа о родственниках. Дарья Семеновна указана женой.
+0 @S880065@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 818883, д. 564. Донесение управления 281-й стрелковой дивизии № 13330.
+1 PUBL ОБД «Мемориал», кадр 53, образ 00000425, № 46. Василий Степанович Тощеев и его жена Тощеева.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=50523074
+1 NOTE https://obd-memorial.ru/html/info.htm?id=50458840&p=53
+0 @S880066@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 818883, д. 564. Донесение управления 281-й стрелковой дивизии № 13330.
+1 PUBL ОБД «Мемориал», кадр 56, образ 00000428. Василий Степанович Тощаев. Сведения о семье требуют сверки.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=50523102
+1 NOTE https://obd-memorial.ru/html/info.htm?id=50458840&p=56
+0 @I6314@ INDI
+1 NAME Василий Степанович /Тощеев/
+2 GIVN Василий Степанович
+2 SURN Тощеев
+2 ROMN Vasily Stepanovich /Toshcheev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasily Stepanovich
+3 SURN Toshcheev
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880065@
+1 FAMS @F5986@
+1 ASSO @I6316@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S880065@
+2 SOUR @S880066@
+0 @I6315@ INDI
+1 NAME /Тощеева/
+2 SURN Тощеева
+2 ROMN /Toshcheeva/
+3 TYPE Cyrillic transliteration
+3 SURN Toshcheeva
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880065@
+1 FAMS @F5986@
+0 @I6316@ INDI
+1 NAME Василий Степанович /Тощаев/
+2 GIVN Василий Степанович
+2 SURN Тощаев
+2 ROMN Vasily Stepanovich /Toshchaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasily Stepanovich
+3 SURN Toshchaev
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880066@
+0 @F5986@ FAM
+1 HUSB @I6314@
+1 WIFE @I6315@
+1 _STATUS CONFIRMED
+1 SOUR @S880065@
+2 PAGE Кадр 53, № 46. В графе о родных помета «ж.» перед фамилией Тощеева. Имя сокращено.
 0 TRLR

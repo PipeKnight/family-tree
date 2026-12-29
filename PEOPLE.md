@@ -245,6 +245,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Сергеев | Vasiliy Sergeev |  |
 | Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
 | Василий Степанович Барышников | Vasiliy Stepanovich Baryshnikov | Барышников Василий Степанович |
+| Василий Степанович Тощаев | Vasily Stepanovich Toshchaev | Тощаев Василий Степанович |
+| Василий Степанович Тощеев | Vasily Stepanovich Toshcheev | Тощеев Василий Степанович |
 | Василий Феодоров Барышников | Vasiliy Feodorov Baryshnikov | Барышников Василий Феодоров |
 | Василий Филипов Куршев | Vasily Filipov Kurshev | Куршев Василий Филипов |
 | Василий Филиппович Жиляев | Vasily Filippovich Zhilyaev | Жиляев Василий Филиппович |
@@ -979,6 +981,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Тимофей Феодоров | Timofey Feodorov |  |
 | Тихон | Tikhon |  |
 | Тихон Иванов | Tikhon Ivanov |  |
+| Тощеева | Toshcheeva |  |
 | Трофим Парамонов | Trofim Paramonov |  |
 | Улита Фролова | Ulita Frolova |  |
 | Ульяна Васильева Щекалева | Ulyana Vasilyeva Shchekaleva | Щекалева Ульяна Васильева |
