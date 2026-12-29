@@ -370,6 +370,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Афинасия Петрова | Afinasiya Petrova |  |
 | Афросинья | Afrosinya |  |
 | Афросинья Федорова | Afrosinya Fedorova |  |
+| Беатриса Николаевна Неустроева | Beatrisa Nikolaevna Neustroeva | Неустроева Беатриса Николаевна |
 | Борис Григорьевич Горшков | Boris Grigoryevich | Горшков Борис Григорьевич |
 | Борис Иванович Немыкин | Boris Ivanovich Nemykin | Немыкин Борис Иванович |
 | Борис Неустроев | Boris Neustroev |  |
