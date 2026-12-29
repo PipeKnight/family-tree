@@ -30922,4 +30922,506 @@
 3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа. В приписке о новорождённых
 1 SOUR @S5852@
 2 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
+0 @S5856@ SOUR
+1 TITL РГАДА, ф. 1209, оп. 1. Ряжск, реестр 919, общий № 14053, частный № 7, вторая половина
+1 PUBL Л. 199–200, № 2, 21 октября 1753 года. Наследство Софьи Замыцкой. Лукьянищево и Россоши. Прочитан реестр, не само дело.
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_919i/0203.jpg
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_919i/0204.jpg
+0 @S5857@ SOUR
+1 TITL РГАДА, ф. 1209, оп. 1. Рязань, реестр 913, общий № 13810, частный № 164
+1 PUBL Л. 85, № 56, 20 февраля 1758 года. Допрос Авдотьи Фёдоровой о передаче имения Фёдору Протасьеву Лошакову. Реестр.
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_913i/0088.jpg
+0 @S5858@ SOUR
+1 TITL РГАДА, ф. 1209, оп. 1. Рязань, реестр 908, общий № 13711, частный № 67
+1 PUBL Л. 321 об.–322, № 15, 28 сентября 1760 года. Просьба Фёдора о передаче имения сестре. Названы мать, второй муж матери и её пасынок. Реестр.
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_908i/0326.jpg
+0 @S5859@ SOUR
+1 TITL РГАДА, ф. 1209, оп. 1. Рязань, реестр 911, общий № 13748, частный № 104
+1 PUBL Л. 109–109 об., № 46, 13 марта 1740 года. Супруги Лошаковы и мать Анны. Реестр. Дата доношения не равна дате брака.
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_911i/0112.jpg
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_911i/0113.jpg
+0 @S5860@ SOUR
+1 TITL ГАРО, ф. 627, оп. 14, д. 28. Исповедная роспись Никольской церкви села Жолчина
+1 PUBL 1756 г., л. 15, № 16. Фёдор Лошеков, Анна и три дочери. Расшифровка на ВГД от 16.08.2024. Годы рождения оценены по возрасту.
+1 NOTE https://forum.vgd.ru/post/1394/158588/p5030349.htm#pp5030349
+0 @S5861@ SOUR
+1 TITL РГАДА, ф. 350, оп. 1, д. 320. Перепись Жолчина, Рязанский уезд
+1 PUBL Л. 321, ноябрь 1710 года. У стряпчего Протасья Дмитреева сына Лошакова. Публикация на ВГД, часть дела требует проверки.
+1 NOTE https://forum.vgd.ru/post/1394/158588/p5026388.htm#pp5026388
+0 @S5862@ SOUR
+1 TITL И. Ж. Рындин. Лошаковы. История, культура и традиции Рязанского края
+1 PUBL Третья ветвь, поколения 1 и 2. Жолчино в 1710 и 1748 годах. Связь отца и сына по родословной росписи.
+1 NOTE https://62info.ru/history/node/11809
+0 @S5863@ SOUR
+1 TITL М. Б. Оленев. Указатель по селениям Раненбургского уезда, ГАРО, ф. 129
+1 PUBL Разсоши (Дурные), 1795, оп. 7, д. 77, № 271, л. 811 и д. 80, № 414, л. 80. Две Аграфены Федоровы, фамилия Бологовская под вопросом.
+1 NOTE https://62info.ru/history/node/2533
+0 @I6096@ INDI
+1 NAME Авдотья Федорова /Замыцкая/
+2 GIVN Авдотья Федорова
+2 SURN Замыцкая
+2 ROMN Avdotya Fedorova /Zamytskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Fedorova
+3 SURN Zamytskaya
+2 TYPE maiden
+1 NAME Авдотья Федорова /Лошакова/
+2 GIVN Авдотья Федорова
+2 SURN Лошакова
+2 ROMN Avdotya Fedorova /Loshakova/
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Fedorova
+3 SURN Loshakova
+2 TYPE married
+2 SOUR @S5858@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5856@
+1 SOUR @S5857@
+1 SOUR @S5858@
+1 FAMC @F5797@
+1 FAMS @F5798@
+1 FAMS @F5801@
+0 @I6097@ INDI
+1 NAME Софья Федорова /Замыцкая/
+2 GIVN Софья Федорова
+2 SURN Замыцкая
+2 ROMN Sofya Fedorova /Zamytskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Sofya Fedorova
+3 SURN Zamytskaya
+2 TYPE maiden
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5856@
+1 FAMC @F5797@
+1 FAMS @F5799@
+0 @I6098@ INDI
+1 NAME Иван Иванов /Ржевский/
+2 GIVN Иван Иванов
+2 SURN Ржевский
+2 ROMN Ivan Ivanov /Rzhevskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanov
+3 SURN Rzhevskiy
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5856@
+1 SOUR @S5857@
+1 SOUR @S5858@
+1 FAMS @F5798@
+1 FAMS @F5800@
+0 @I6099@ INDI
+1 NAME Алексей Михайлов /Стромилов/
+2 GIVN Алексей Михайлов
+2 SURN Стромилов
+2 ROMN Aleksey Mikhaylov /Stromilov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Mikhaylov
+3 SURN Stromilov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5856@
+1 FAMS @F5799@
+0 @I6100@ INDI
+1 NAME Дмитрий Иванов /Ржевский/
+2 GIVN Дмитрий Иванов
+2 SURN Ржевский
+2 ROMN Dmitriy Ivanov /Rzhevskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Ivanov
+3 SURN Rzhevskiy
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5858@
+1 FAMC @F5800@
+0 @I6101@ INDI
+1 NAME Фёдор Протасьев /Лошаков/
+2 GIVN Фёдор Протасьев
+2 SURN Лошаков
+2 ROMN Fedor Protasev /Loshakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Protasev
+3 SURN Loshakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5857@
+1 SOUR @S5858@
+1 FAMC @F5801@
+1 FAMC @F5802@
+0 @I6102@ INDI
+1 NAME Марья Протасьева /Лошакова/
+2 GIVN Марья Протасьева
+2 SURN Лошакова
+2 ROMN Marya Protaseva /Loshakova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Protaseva
+3 SURN Loshakova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5858@
+1 FAMC @F5802@
+1 FAMS @F5803@
+0 @I6103@ INDI
+1 NAME Иван Захаров /Лихарев/
+2 GIVN Иван Захаров
+2 SURN Лихарев
+2 ROMN Ivan Zakharov /Likharev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Zakharov
+3 SURN Likharev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5858@
+1 FAMS @F5803@
+0 @I6104@ INDI
+1 NAME Кондратий Анфиногенов /Шишкин/
+2 GIVN Кондратий Анфиногенов
+2 SURN Шишкин
+2 ROMN Kondratiy Anfinogenov /Shishkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Kondratiy Anfinogenov
+3 SURN Shishkin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5856@
+1 ASSO @I6070@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5856@
+2 SOUR @S5848@
+2 SOUR @S5852@
+1 ASSO @I6105@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5856@
+2 SOUR @S5852@
+0 @I6105@ INDI
+1 NAME Авдотья Кондратьева /Шишкина/
+2 GIVN Авдотья Кондратьева
+2 SURN Шишкина
+2 ROMN Avdotya Kondrateva /Shishkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Kondrateva
+3 SURN Shishkina
+2 TYPE maiden
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5856@
+0 @I6106@ INDI
+1 NAME Фёдор Протасьев /Лошеков/
+2 GIVN Фёдор Протасьев
+2 SURN Лошеков
+2 ROMN Fedor Protasev /Loshekov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Protasev
+3 SURN Loshekov
+1 NAME Фёдор Протасьев /Лошаков/
+2 GIVN Фёдор Протасьев
+2 SURN Лошаков
+2 ROMN Fedor Protasev /Loshakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Protasev
+3 SURN Loshakov
+2 TYPE aka
+2 SOUR @S5859@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1705
+2 SOUR @S5860@
+3 PAGE Л. 15, № 16. Расчёт по возрасту в 1756 году (51).
+1 SOUR @S5860@
+1 SOUR @S5859@
+1 SOUR @S5862@
+1 ASSO @I6072@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5860@
+2 SOUR @S5848@
+2 SOUR @S5856@
+1 ASSO @I6101@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5860@
+2 SOUR @S5858@
+2 SOUR @S5856@
+1 FAMS @F5804@
+1 FAMC @F5806@
+0 @I6107@ INDI
+1 NAME Анна Федорова
+2 GIVN Анна Федорова
+2 ROMN Anna Fedorova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Fedorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1700
+2 SOUR @S5860@
+3 PAGE Л. 15, № 16. Расчёт по возрасту в 1756 году (56).
+1 SOUR @S5860@
+1 SOUR @S5859@
+1 FAMS @F5804@
+1 FAMC @F5805@
+0 @I6108@ INDI
+1 NAME Праскева Фёдоровна
+2 GIVN Праскева Фёдоровна
+2 ROMN Praskeva Fedorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Praskeva Fedorovna
+1 NAME Праскева
+2 GIVN Праскева
+2 ROMN Praskeva
+3 TYPE Cyrillic transliteration
+3 GIVN Praskeva
+2 TYPE aka
+2 SOUR @S5860@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1740
+2 SOUR @S5860@
+3 PAGE Л. 15, № 16. Расчёт по возрасту в 1756 году (16).
+1 SOUR @S5860@
+1 FAMC @F5804@
+0 @I6109@ INDI
+1 NAME Агрипена Фёдоровна
+2 GIVN Агрипена Фёдоровна
+2 ROMN Agripena Fedorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Agripena Fedorovna
+1 NAME Агрипена
+2 GIVN Агрипена
+2 ROMN Agripena
+3 TYPE Cyrillic transliteration
+3 GIVN Agripena
+2 TYPE aka
+2 SOUR @S5860@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1742
+2 SOUR @S5860@
+3 PAGE Л. 15, № 16. Расчёт по возрасту в 1756 году (14).
+1 SOUR @S5860@
+1 ASSO @I6011@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5860@
+2 SOUR @S5821@
+2 SOUR @S5863@
+1 FAMC @F5804@
+0 @I6110@ INDI
+1 NAME Агрипена Фёдоровна
+2 GIVN Агрипена Фёдоровна
+2 ROMN Agripena Fedorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Agripena Fedorovna
+1 NAME Агрипена
+2 GIVN Агрипена
+2 ROMN Agripena
+3 TYPE Cyrillic transliteration
+3 GIVN Agripena
+2 TYPE aka
+2 SOUR @S5860@
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE ABT 1743
+2 SOUR @S5860@
+3 PAGE Л. 15, № 16. Расчёт по возрасту в 1756 году (13).
+1 SOUR @S5860@
+1 ASSO @I6012@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5860@
+2 SOUR @S5821@
+2 SOUR @S5863@
+1 FAMC @F5804@
+0 @I6111@ INDI
+1 NAME Дарья
+2 GIVN Дарья
+2 ROMN Darya
+3 TYPE Cyrillic transliteration
+3 GIVN Darya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5859@
+1 FAMS @F5805@
+0 @I6112@ INDI
+1 NAME Протасий Дмитриевич /Лошаков/
+2 GIVN Протасий Дмитриевич
+2 SURN Лошаков
+2 ROMN Protasiy Dmitrievich /Loshakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Protasiy Dmitrievich
+3 SURN Loshakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5861@
+1 SOUR @S5862@
+1 ASSO @I6090@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5861@
+2 SOUR @S5854@
+2 SOUR @S5862@
+1 FAMS @F5806@
+0 @I6113@ INDI
+1 NAME Дмитрий Алексеев /Замыцкий/
+2 GIVN Дмитрий Алексеев
+2 SURN Замыцкий
+2 ROMN Dmitriy Alekseev /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Alekseev
+3 SURN Zamytskiy
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5856@
+0 @I6114@ INDI
+1 NAME Федор /Замыцкой/
+2 GIVN Федор
+2 SURN Замыцкой
+2 ROMN Fedor /Zamytskoy/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor
+3 SURN Zamytskoy
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5856@
+0 @F5797@ FAM
+1 _STATUS CONFIRMED
+1 NOTE Софья прямо названа сестрой Авдотьи.
+1 CHIL @I6096@
+2 SOUR @S5856@
+3 PAGE Л. 199–200, № 2, 21 октября 1753 года
+1 CHIL @I6097@
+2 SOUR @S5856@
+3 PAGE Л. 199–200, № 2, 21 октября 1753 года
+1 SOUR @S5856@
+2 PAGE Л. 199–200, № 2, 21 октября 1753 года
+0 @F5798@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6098@
+1 WIFE @I6096@
+1 NOTE Второй брак Авдотьи по просьбе её сына от 1760 года.
+1 SOUR @S5856@
+2 PAGE Л. 199–200, № 2, 21 октября 1753 года
+1 SOUR @S5858@
+2 PAGE Л. 321 об.–322, № 15, 28 сентября 1760 года
+0 @F5799@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6099@
+1 WIFE @I6097@
+1 SOUR @S5856@
+2 PAGE Л. 199–200, № 2, 21 октября 1753 года
+0 @F5800@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6098@
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Дмитрий назван пасынком Авдотьи в разделе имения её второго мужа Ивана Иванова Ржевского.
+1 CHIL @I6100@
+2 SOUR @S5858@
+3 PAGE Л. 321 об.–322, № 15, 28 сентября 1760 года
+1 SOUR @S5858@
+2 PAGE Л. 321 об.–322, № 15, 28 сентября 1760 года
+0 @F5801@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6096@
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Авдотья прямо названа матерью Фёдора.
+1 CHIL @I6101@
+2 SOUR @S5858@
+3 PAGE Л. 321 об.–322, № 15, 28 сентября 1760 года
+1 SOUR @S5858@
+2 PAGE Л. 321 об.–322, № 15, 28 сентября 1760 года
+0 @F5802@ FAM
+1 _STATUS CONFIRMED
+1 NOTE В просьбе Фёдора Марья названа его сестрой.
+1 CHIL @I6101@
+2 SOUR @S5858@
+3 PAGE Л. 321 об.–322, № 15, 28 сентября 1760 года
+1 CHIL @I6102@
+2 SOUR @S5858@
+3 PAGE Л. 321 об.–322, № 15, 28 сентября 1760 года
+1 SOUR @S5858@
+2 PAGE Л. 321 об.–322, № 15, 28 сентября 1760 года
+0 @F5803@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6103@
+1 WIFE @I6102@
+1 SOUR @S5858@
+2 PAGE Л. 321 об.–322, № 15, 28 сентября 1760 года
+0 @F5804@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6106@
+1 WIFE @I6107@
+1 NOTE В № 16 после имени супруги перечислены дети обоих. Две Агрипены записаны отдельными строками.
+1 CHIL @I6108@
+2 SOUR @S5860@
+3 PAGE 1756 г., л. 15, № 16
+1 CHIL @I6109@
+2 SOUR @S5860@
+3 PAGE 1756 г., л. 15, № 16
+1 CHIL @I6110@
+2 SOUR @S5860@
+3 PAGE 1756 г., л. 15, № 16
+1 SOUR @S5860@
+2 PAGE 1756 г., л. 15, № 16
+1 SOUR @S5859@
+2 PAGE Л. 109–109 об., № 46, 13 марта 1740 года
+0 @F5805@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6111@
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Мать названа при выдаче документа дочери.
+1 CHIL @I6107@
+2 SOUR @S5859@
+3 PAGE Л. 109–109 об., № 46, 13 марта 1740 года
+1 SOUR @S5859@
+2 PAGE Л. 109–109 об., № 46, 13 марта 1740 года
+0 @F5806@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6112@
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Отец и сын указаны у И. Ж. Рындина, ветвь 3. Для прямого подтверждения нужен документ о наследовании в Жолчине.
+1 CHIL @I6106@
+2 SOUR @S5862@
+3 PAGE Третья ветвь, поколения 1 и 2
+1 SOUR @S5862@
+2 PAGE Третья ветвь, поколения 1 и 2
 0 TRLR
