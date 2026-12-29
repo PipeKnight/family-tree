@@ -24,6 +24,7 @@ HISTORICAL_DEATH = 1975
 # Reviewed dates transcribed from headstones and regional memorial records for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
 VETTED_HISTORICAL_DATES = {
+    "@I7295@": ("1926", "1980"),  # Suzun veterans burial list, 26 Nov 2014, p. 17
     "@I6916@": ("1923", "19 SEP 1979"),  # Suzun Memorial 7250, birth variants in GEDCOM
     "@I6629@": ("1927", "21 NOV 2014"),  # Iskitim Book of Memory, record 659
     "@I6536@": ("1927", "BET 1944 AND 1945"),  # Suzun Memorial, record 4734
@@ -342,6 +343,7 @@ REVIEWED_ALIASES = {
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
+    "@I6491@": "@S7176@",  # Bitki school notice for the Litavrina and Neustroeva sisters, 2018
     "@I6433@": "@S7027@",  # Novaya Zhizn, 6 November 2009, p. 11
     "@I5956@": "@S6995@",  # Daughter’s letter, 12 June 1999
     "@I7120@": "@S6959@",  # Family notice, 8 April 1995

@@ -37,8 +37,19 @@ class BurialModelTests(unittest.TestCase):
             "p1402": "Федор Павлович Немыкин",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
+            "p2605",
             "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2392", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
         })
+        # The veterans' list places the burial in Suzun, with years of life only.
+        veteran = people["p2605"]
+        self.assertEqual(veteran["name"], "Валентин Александрович Неустроев")
+        self.assertEqual(veteran["birth"]["date"], "1926")
+        self.assertEqual(veteran["death"], {"date": "1980", "place": ""})
+        self.assertEqual(veteran["burial"], {"date": "", "place": "Сузун"})
+        for other in ("p1268", "p1500", "p1668"):
+            self.assertEqual(people[other]["name"], veteran["name"])
+            self.assertFalse(people[other]["burial"]["place"])
+            self.assertFalse(people[other]["death"]["date"])
         # OBD 300477360 only gives Bergen-Belsen as the first burial site.
         self.assertEqual(people["p2507"]["name"], "Григорий Севастьянович Неустроев")
         self.assertEqual(people["p2507"]["birth"], {"date": "5 MAY 1898", "place": "Андроново"})

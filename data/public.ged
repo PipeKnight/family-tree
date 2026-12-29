@@ -27352,6 +27352,7 @@
 1 SOUR @S6995@
 1 FAMC @F6071@
 1 SOUR @S7145@
+1 SOUR @S7174@
 0 @I5956@ INDI
 1 NAME Клавдия Александровна /Носырева/
 2 GIVN Клавдия Александровна
@@ -27389,6 +27390,7 @@
 1 DEAT Y
 2 SOUR @S6995@
 1 SOUR @S7145@
+1 SOUR @S7174@
 0 @I5957@ INDI
 1 NAME Владимир Александрович /Неустроев/
 2 GIVN Владимир Александрович
@@ -30199,6 +30201,7 @@
 1 NOTE Даты призыва и выбытия в биографии расходятся с полковым указателем. См. описания обоих источников.
 1 SOUR @S6510@
 1 SOUR @S6878@
+1 SOUR @S7170@
 0 @I6082@ INDI
 1 NAME Мария Федоровна /Неустроева/
 2 GIVN Мария Федоровна
@@ -30931,6 +30934,7 @@
 1 SOUR @S6378@
 1 SOUR @S6922@
 1 SOUR @S7117@
+1 SOUR @S7178@
 0 @I6117@ INDI
 1 NAME Александр /Немыкин/
 2 GIVN Александр
@@ -31669,6 +31673,8 @@
 1 FAMS @F5897@
 1 SOUR @S6966@
 1 SOUR @S7094@
+1 FAMC @F6081@
+1 SOUR @S7179@
 0 @I6159@ INDI
 1 NAME Тамара /Неустроева/
 2 GIVN Тамара
@@ -35514,6 +35520,7 @@
 1 SOUR @S7114@
 1 FAMS @F6073@
 1 SOUR @S7146@
+1 SOUR @S7171@
 0 @I6382@ INDI
 1 NAME Имя неизвестно
 1 _STATUS CONFIRMED
@@ -36317,6 +36324,7 @@
 1 SOUR @S6351@
 1 SOUR @S7123@
 1 SOUR @S7128@
+1 SOUR @S7176@
 0 @I6426@ INDI
 1 NAME Иван Григорьевич /Неустроев/
 2 GIVN Иван Григорьевич
@@ -37410,6 +37418,9 @@
 1 FAMC @F5851@
 1 SOUR @S6351@
 1 SOUR @S7123@
+1 DEAT Y
+2 SOUR @S7176@
+1 SOUR @S7176@
 0 @I6492@ INDI
 1 NAME Сергей /Неустроев/
 2 GIVN Сергей
@@ -41118,6 +41129,7 @@
 1 SOUR @S6920@
 1 SOUR @S6939@
 1 SOUR @S6966@
+1 SOUR @S7179@
 0 @I6686@ INDI
 1 NAME Елена Владимировна /Гладышева/
 2 GIVN Елена Владимировна
@@ -41150,6 +41162,7 @@
 1 SOUR @S6966@
 1 SOUR @S6985@
 1 SOUR @S7094@
+1 SOUR @S7179@
 0 @I6687@ INDI
 1 NAME Ольга Владимировна /Ермошкина/
 2 GIVN Ольга Владимировна
@@ -41169,6 +41182,7 @@
 1 SOUR @S6939@
 1 SOUR @S6966@
 1 SOUR @S7094@
+1 SOUR @S7179@
 0 @I6688@ INDI
 1 NAME Денис
 2 GIVN Денис
@@ -42472,6 +42486,8 @@
 1 HUSB @I6685@
 1 WIFE @I6158@
 1 CHIL @I6686@
+2 SOUR @S7179@
+3 PAGE С. 18. Брак Галины с Владимиром и имена двух дочерей.
 2 SOUR @S7094@
 3 PAGE С. 9. Старшая сестра Ольги. Упоминание отца отсутствует.
 2 SOUR @S6966@
@@ -42485,6 +42501,8 @@
 2 SOUR @S6561@
 3 PAGE С. 2. Старшая дочь Елена. Ольга называет общих родителей и сестру.
 1 CHIL @I6687@
+2 SOUR @S7179@
+3 PAGE С. 18. Брак Галины с Владимиром и имена двух дочерей.
 2 SOUR @S7094@
 3 PAGE С. 9. Прямо названа мать Ольги.
 2 SOUR @S6966@
@@ -42498,6 +42516,8 @@
 1 SOUR @S6561@
 1 SOUR @S6939@
 1 MARR Y
+2 SOUR @S7179@
+3 PAGE С. 18. Брак Галины с Владимиром и имена двух дочерей.
 2 SOUR @S6966@
 1 SOUR @S6966@
 1 SOUR @S7094@
@@ -47499,6 +47519,8 @@
 1 SOUR @S6248@
 1 SOUR @S6353@
 1 SOUR @S7123@
+1 SOUR @S7176@
+2 PAGE Прямо названы сёстрами. Об именах родителей сведений нет.
 0 @F5852@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6492@
@@ -53004,6 +53026,8 @@
 1 PUBL Краеведческая статья. Абзац о выходцах из Шарчина и Урюпина после упоминания списка жителей Шигаева за 1835 г.
 1 NOTE https://suzungazeta.ru/uvazhenie-k-minuvshemu/
 1 NOTE Автор называет супругов. Дата свадьбы и шифр записи о браке в статье не указаны.
+1 NOTE Печатная версия того же очерка. «Новая жизнь», 28.03.2024, № 13 (9818), с. 17.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2024/013/17/
 0 @I6885@ INDI
 1 NAME Фома Федосеевич /Неустроев/
 2 GIVN Фома Федосеевич
@@ -61796,6 +61820,8 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S7092@
 2 SOUR @S6988@
+1 SOUR @S7172@
+1 FAMS @F6079@
 0 @S7093@ SOUR
 1 TITL ГААК. Ф. Р-2000, оп. 7, д. 3906. Терентьева Евдокия Минеевна
 1 PUBL Заголовок в описи, 1942–1943. Нет возраста и семейного положения. Исход дела неизвестен.
@@ -62488,6 +62514,9 @@
 2 SOUR @S7120@
 2 SOUR @S7005@
 2 SOUR @S6017@
+1 SOUR @S7162@
+1 SOUR @S7163@
+1 SOUR @S7175@
 0 @S7121@ SOUR
 1 TITL «Новая жизнь», Сузун, 04.06.2009, № 23 (9045), с. 7. Поздравление с золотой свадьбой
 1 PUBL Скан НГОНБ. Виталий Васильевич и Юлия Ивановна Ревягины. Поздравили дочери, зятья, внуки и родные.
@@ -62721,6 +62750,12 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7141@
+1 ASSO @I6425@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7141@
+2 SOUR @S7176@
+2 SOUR @S6248@
 0 @F6070@ FAM
 1 _STATUS HYPOTHESIS
 1 HUSB @I6519@
@@ -62906,4 +62941,619 @@
 1 _STATUS CONFIRMED
 1 SOUR @S7146@
 1 NOTE В источнике указано совместное воспитание двоих сыновей. Биологическое происхождение не уточнено.
+0 @S7148@ SOUR
+1 TITL Книга памяти жертв политических репрессий в Новосибирской области, вып. 3. Семья Дмитрия Григорьевича Некрасова
+1 PUBL Электронная запись «Мемориала» № 1599793. Поротниково. Жена Пелагея Феофановна и семеро детей.
+1 NOTE https://web.archive.org/web/20211201014748id_/https://base.memo.ru/person/show/1599793
+1 NOTE Высылка в пос. Симоновский в 1930 году. В состав семьи включены и родившиеся позже. Федот без года рождения.
+1 NOTE Дети перечислены у Дмитрия. Прямого указания на мать каждого нет. Фамилии в семейном перечне не повторяются.
+0 @S7149@ SOUR
+1 TITL ГАНО, указатель № 386913 и «Открытый список». Дмитрий Григорьевич Некрасов, 1882
+1 PUBL ГАНО ссылается на выпуск 3. Указанная дата 13.04.1905 противоречит сообщению о высылке в 1930 году.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/386913/
+1 NOTE https://ru.openlist.wiki/Некрасов_Дмитрий_Григорьевич_%281882%29
+1 NOTE Вторая карточка ссылается также на УВД Томской области и называет дело 60346. Дело не просмотрено.
+0 @S7150@ SOUR
+1 TITL «Открытый список». Некрасова Пелагея Феофановна, 1892 г. р.
+1 PUBL Указатель по сведениям УВД Томской области. Указано спецпоселение в Томской области, 1930 год.
+1 NOTE https://ru.openlist.wiki/Некрасова_Пелагея_Феофановна_%281892%29
+1 NOTE В карточке нет перечня родственников. Сверено по именам, годам и общим обстоятельствам семьи.
+0 @S7151@ SOUR
+1 TITL «Открытый список». Некрасова Ульяна Дмитриевна, 1922 г. р.
+1 PUBL Указатель по сведениям УВД Томской области. Указано спецпоселение в Томской области, 1930 год.
+1 NOTE https://ru.openlist.wiki/Некрасова_Ульяна_Дмитриевна_%281922%29
+1 NOTE В карточке нет перечня родственников. Сверено по именам, годам и общим обстоятельствам семьи.
+0 @S7152@ SOUR
+1 TITL «Открытый список». Некрасова Фиония Дмитриевна, 1924 г. р.
+1 PUBL Указатель по сведениям УВД Томской области. Указано спецпоселение в Томской области, 1930 год.
+1 NOTE https://ru.openlist.wiki/Некрасова_Фиония_Дмитриевна_%281924%29
+1 NOTE В карточке нет перечня родственников. Сверено по именам, годам и общим обстоятельствам семьи.
+0 @S7153@ SOUR
+1 TITL «Открытый список». Некрасов Николай Дмитриевич, 1927 г. р.
+1 PUBL Указатель по сведениям УВД Томской области. Указано спецпоселение в Томской области, 1930 год.
+1 NOTE https://ru.openlist.wiki/Некрасов_Николай_Дмитриевич_%281927%29
+1 NOTE В карточке нет перечня родственников. Сверено по именам, годам и общим обстоятельствам семьи.
+0 @S7154@ SOUR
+1 TITL «Открытый список». Некрасова Александра Дмитриевна, 1929 г. р.
+1 PUBL Указатель по сведениям УВД Томской области. Указано спецпоселение в Томской области, 1930 год.
+1 NOTE https://ru.openlist.wiki/Некрасова_Александра_Дмитриевна_%281929%29
+1 NOTE В карточке нет перечня родственников. Сверено по именам, годам и общим обстоятельствам семьи.
+0 @S7155@ SOUR
+1 TITL «Открытый список». Некрасов Виталий Дмитриевич, 1935 г. р.
+1 PUBL Указатель по сведениям УВД Томской области. Рождение на спецпоселении. 1930 год предшествует рождению.
+1 NOTE https://ru.openlist.wiki/Некрасов_Виталий_Дмитриевич_%281935%29
+1 NOTE В карточке нет перечня родственников. Сверено по именам, годам и общим обстоятельствам семьи.
+0 @S7156@ SOUR
+1 TITL «Открытый список». Некрасов Леонтий Дмитриевич, 1938 г. р.
+1 PUBL Указатель по сведениям УВД Томской области. Рождение на спецпоселении. 1930 год предшествует рождению.
+1 NOTE https://ru.openlist.wiki/Некрасов_Леонтий_Дмитриевич_%281938%29
+1 NOTE В карточке нет перечня родственников. Отождествление с членом семьи Дмитрия требует проверки.
+0 @S7157@ SOUR
+1 TITL «Открытый список». Некрасов Федот Дмитриевич, 1926 г. р.
+1 PUBL Указатель по сведениям УВД Томской области. Указано спецпоселение в Томской области, 1930 год.
+1 NOTE https://ru.openlist.wiki/Некрасов_Федот_Дмитриевич_%281926%29
+1 NOTE В карточке нет перечня родственников. Отождествление с членом семьи Дмитрия требует проверки.
+0 @S7158@ SOUR
+1 TITL Книга памяти жертв политических репрессий в Новосибирской области, вып. 5. Новосибирск, 2018, с. 204–205
+1 PUBL Скан. Уроженцы Поротникова Николай Сафонович и Метрена Ивановна Некрасовы. Родство не указано.
+1 NOTE https://web.archive.org/web/20260419203913id_/https://nkvd.tomsk.ru/content/editor/Knigi%20Pamati/Nowosib._obl/5-Kniga-pamyati-Novosibirskoj-obl-T-5.pdf#page=204
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/382939/
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/382940/
+1 NOTE https://ru.openlist.wiki/Некрасов_Николай_Сафонович_%281899%29
+1 NOTE https://ru.openlist.wiki/Некрасова_Метрена_Ивановна_%281886%29
+1 NOTE Дата расстрела Николая указана в книге. В указателе ГАНО в этом поле прочерк. Обоих реабилитировали 02.02.1957.
+0 @S7159@ SOUR
+1 TITL «Новая жизнь», Сузун, 26.11.2014, № 48 (9331), с. 17. «Отзовитесь, родные!»
+1 PUBL Скан НГОНБ. Список захоронений, первая колонка, после Ивана Ивановича Лабзина. Валентин Александрович Неустроев, 1926–1980.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2014/048/17/
+1 NOTE Ветераны сверяли имена с базой Сузунского военкомата. Место смерти и дата погребения не названы.
+0 @S7160@ SOUR
+1 TITL ЦАМО. Картотека награждений, шкаф 61, ящик 20. Валентин Александрович Неустроев
+1 PUBL Указатель POISK.RE № 1506712545. 1926 г. р., Сузун. Начало службы в 1943 году.
+1 NOTE https://poisk.re/awards/cards/1506712545
+1 NOTE Совпадают ФИО, год рождения, Сузун и участие в войне. В записи нет родственников.
+0 @S7161@ SOUR
+1 TITL ЦАМО. Ф. 33, оп. 686196, д. 5197. Валентин Александрович Неустроев
+1 PUBL Указатель POISK.RE № 26950660. 1926 г. р., Сузунский РВК, ноябрь 1943 года, 141 сп 85 сд. Медаль «За отвагу».
+1 NOTE https://poisk.re/awards/26950660
+1 NOTE Не переносить награду на тёзок без сверки. Год рождения и место призыва согласуются с учётной карточкой.
+0 @S7162@ SOUR
+1 TITL «Новая жизнь», Сузун, 01.10.2014, № 40 (9323), с. 9
+1 PUBL Скан НГОНБ. Подпись к фотографии. Владимир Иванович Неустроев, ООО «АКХ Александровка».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2014/040/9/
+0 @S7163@ SOUR
+1 TITL «Новая жизнь», Сузун, 03.10.2019, № 40 (9584), с. 5
+1 PUBL Скан НГОНБ. Подпись к фотографии. Владимир Иванович Неустроев, ООО «АКХ Александровка».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2019/040/5/
+0 @S7164@ SOUR
+1 TITL «Новая жизнь», Сузун, 18.10.1997, № 42, с. 12
+1 PUBL Скан НГОНБ. Совместное поздравление Владимира Ивановича и Валентины Григорьевны Неустроевых. Подписались Неустроевы и Лобановы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1997/042/12/
+1 NOTE Отношение между адресатами не определено.
+0 @S7165@ SOUR
+1 TITL «Новая жизнь», Сузун, 15.10.2014, № 42 (9325), с. 5
+1 PUBL Скан НГОНБ. Валентину Григорьевну Неустроеву поздравляют дочь, сын, сноха, зять и внуки.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2014/042/5/
+0 @S7166@ SOUR
+1 TITL «Новая жизнь», Сузун, 12.10.2016, № 41 (9429), с. 6
+1 PUBL Скан НГОНБ. Два поздравления. Владимиру Ивановичу Неустроеву от жены, детей, мамы и семьи Лобановых.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2016/041/6/
+1 NOTE Валентине Григорьевне Неустроевой от детей, внуков, снохи и зятя. Порядок объявлений родство адресатов не устанавливает.
+0 @S7167@ SOUR
+1 TITL «Новая жизнь», Сузун, 25.10.2018, № 43, с. 14
+1 PUBL Скан НГОНБ. Совет ветеранов с. Холодное назвал Валентину Григорьевну Неустроеву в списке именинников октября.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2018/043/14/
+1 NOTE Не установлено, она ли работала в Шарчинском совхозе.
+0 @I7284@ INDI
+1 NAME Дмитрий Григорьевич /Некрасов/
+2 GIVN Дмитрий Григорьевич
+2 SURN Некрасов
+2 ROMN Dmitriy Grigorevich /Nekrasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Grigorevich
+3 SURN Nekrasov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7148@
+1 SOUR @S7149@
+1 BIRT
+2 DATE 1882
+2 SOUR @S7148@
+2 SOUR @S7149@
+1 FAMS @F6074@
+1 FAMS @F6075@
+1 EVEN
+2 TYPE Высылка из Поротникова в посёлок Симоновский Зырянского района
+2 DATE 1930
+2 SOUR @S7148@
+2 SOUR @S7149@
+0 @I7285@ INDI
+1 NAME Пелагея Феофановна /Некрасова/
+2 GIVN Пелагея Феофановна
+2 SURN Некрасова
+2 ROMN Pelageya Feofanovna /Nekrasova/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Feofanovna
+3 SURN Nekrasova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7148@
+1 SOUR @S7150@
+1 BIRT
+2 DATE 1892
+2 SOUR @S7148@
+2 SOUR @S7150@
+1 FAMS @F6074@
+0 @I7286@ INDI
+1 NAME Ульяна Дмитриевна /Некрасова/
+2 GIVN Ульяна Дмитриевна
+2 SURN Некрасова
+2 ROMN Ulyana Dmitrievna /Nekrasova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana Dmitrievna
+3 SURN Nekrasova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7148@
+1 SOUR @S7151@
+1 FAMC @F6075@
+0 @I7287@ INDI
+1 NAME Фиония Дмитриевна /Некрасова/
+2 GIVN Фиония Дмитриевна
+2 SURN Некрасова
+2 ROMN Fioniya Dmitrievna /Nekrasova/
+3 TYPE Cyrillic transliteration
+3 GIVN Fioniya Dmitrievna
+3 SURN Nekrasova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7148@
+1 SOUR @S7152@
+1 FAMC @F6075@
+0 @I7288@ INDI
+1 NAME Николай Дмитриевич /Некрасов/
+2 GIVN Николай Дмитриевич
+2 SURN Некрасов
+2 ROMN Nikolay Dmitrievich /Nekrasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Dmitrievich
+3 SURN Nekrasov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7148@
+1 SOUR @S7153@
+1 FAMC @F6075@
+0 @I7289@ INDI
+1 NAME Александра Дмитриевна /Некрасова/
+2 GIVN Александра Дмитриевна
+2 SURN Некрасова
+2 ROMN Aleksandra Dmitrievna /Nekrasova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Dmitrievna
+3 SURN Nekrasova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7148@
+1 SOUR @S7154@
+1 FAMC @F6075@
+0 @I7290@ INDI
+1 NAME Виталий Дмитриевич /Некрасов/
+2 GIVN Виталий Дмитриевич
+2 SURN Некрасов
+2 ROMN Vitaliy Dmitrievich /Nekrasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vitaliy Dmitrievich
+3 SURN Nekrasov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7148@
+1 SOUR @S7155@
+1 FAMC @F6075@
+0 @I7291@ INDI
+1 NAME Леонид Дмитриевич
+2 GIVN Леонид Дмитриевич
+2 ROMN Leonid Dmitrievich
+3 TYPE Cyrillic transliteration
+3 GIVN Leonid Dmitrievich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7148@
+1 FAMC @F6075@
+0 @I7292@ INDI
+1 NAME Федот Дмитриевич
+2 GIVN Федот Дмитриевич
+2 ROMN Fedot Dmitrievich
+3 TYPE Cyrillic transliteration
+3 GIVN Fedot Dmitrievich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7148@
+1 FAMC @F6075@
+0 @I7293@ INDI
+1 NAME Николай Сафонович /Некрасов/
+2 GIVN Николай Сафонович
+2 SURN Некрасов
+2 ROMN Nikolay Safonovich /Nekrasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Safonovich
+3 SURN Nekrasov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7158@
+1 BIRT
+2 DATE 1899
+2 SOUR @S7158@
+3 PAGE С. 204. Место рождения в книге — Поротниково.
+1 DEAT
+2 DATE 19 NOV 1937
+2 SOUR @S7158@
+3 PAGE С. 204. В карточке ГАНО № 382939 дата не указана.
+0 @I7294@ INDI
+1 NAME Метрена Ивановна /Некрасова/
+2 GIVN Метрена Ивановна
+2 SURN Некрасова
+2 ROMN Metrena Ivanovna /Nekrasova/
+3 TYPE Cyrillic transliteration
+3 GIVN Metrena Ivanovna
+3 SURN Nekrasova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7158@
+1 BIRT
+2 DATE 1886
+2 SOUR @S7158@
+3 PAGE С. 204. Место рождения в книге — Поротниково.
+0 @I7295@ INDI
+1 NAME Валентин Александрович /Неустроев/
+2 GIVN Валентин Александрович
+2 SURN Неустроев
+2 ROMN Valentin Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentin Aleksandrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7159@
+1 SOUR @S7160@
+1 SOUR @S7161@
+1 BIRT
+2 DATE 1926
+2 SOUR @S7159@
+2 SOUR @S7160@
+2 SOUR @S7161@
+1 DEAT
+2 DATE 1980
+2 SOUR @S7159@
+1 BURI
+2 PLAC Сузун
+1 ASSO @I5958@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7159@
+2 SOUR @S7160@
+2 SOUR @S5327@
+1 ASSO @I6358@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7159@
+2 SOUR @S6026@
+1 ASSO @I6190@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7159@
+2 SOUR @S6047@
+0 @I7296@ INDI
+1 NAME Леонтий Дмитриевич /Некрасов/
+2 GIVN Леонтий Дмитриевич
+2 SURN Некрасов
+2 ROMN Leontiy Dmitrievich /Nekrasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Leontiy Dmitrievich
+3 SURN Nekrasov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7156@
+1 ASSO @I7291@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7156@
+2 SOUR @S7148@
+0 @I7297@ INDI
+1 NAME Федот Дмитриевич /Некрасов/
+2 GIVN Федот Дмитриевич
+2 SURN Некрасов
+2 ROMN Fedot Dmitrievich /Nekrasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedot Dmitrievich
+3 SURN Nekrasov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7157@
+1 ASSO @I7292@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7157@
+2 SOUR @S7148@
+0 @I7298@ INDI
+1 NAME Валентина Григорьевна /Неустроева/
+2 GIVN Валентина Григорьевна
+2 SURN Неустроева
+2 ROMN Valentina Grigorevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Grigorevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7164@
+1 SOUR @S7165@
+1 SOUR @S7166@
+1 SOUR @S7167@
+1 SOUR @S7173@
+1 FAMS @F6076@
+0 @I7301@ INDI
+1 NAME Владимир Иванович /Неустроев/
+2 GIVN Владимир Иванович
+2 SURN Неустроев
+2 ROMN Vladimir Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7164@
+1 SOUR @S7166@
+1 FAMS @F6077@
+1 FAMC @F6078@
+0 @I7299@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6076@
+0 @I7300@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6076@
+0 @I7302@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6077@
+0 @I7303@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6078@
+0 @F6074@ FAM
+1 HUSB @I7284@
+1 WIFE @I7285@
+1 MARR Y
+2 SOUR @S7148@
+3 PAGE Пелагея Феофановна названа женой.
+1 _STATUS CONFIRMED
+1 SOUR @S7148@
+0 @F6075@ FAM
+1 HUSB @I7284@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7286@
+2 SOUR @S7148@
+3 PAGE В списке детей Дмитрия — Ульяна.
+1 CHIL @I7287@
+2 SOUR @S7148@
+3 PAGE В списке детей Дмитрия — Фиония.
+1 CHIL @I7288@
+2 SOUR @S7148@
+3 PAGE В списке детей Дмитрия — Николай.
+1 CHIL @I7289@
+2 SOUR @S7148@
+3 PAGE В списке детей Дмитрия — Александра.
+1 CHIL @I7290@
+2 SOUR @S7148@
+3 PAGE В списке детей Дмитрия — Виталий.
+1 CHIL @I7291@
+2 SOUR @S7148@
+3 PAGE В списке детей Дмитрия — Леонид.
+1 CHIL @I7292@
+2 SOUR @S7148@
+3 PAGE В списке детей Дмитрия — Федот.
+1 _STATUS CONFIRMED
+1 SOUR @S7148@
+1 NOTE Мать детей не названа. Отчества по отцу. Фамилии Леонида и Федота требуют проверки.
+0 @F6076@ FAM
+1 WIFE @I7298@
+1 CHIL @I7299@
+2 SOUR @S7165@
+3 PAGE Подписалась дочь. Имени нет.
+1 CHIL @I7300@
+2 SOUR @S7165@
+3 PAGE Подписался сын. Имени нет.
+1 _STATUS CONFIRMED
+1 SOUR @S7165@
+1 SOUR @S7166@
+0 @F6077@ FAM
+1 HUSB @I7301@
+1 WIFE @I7302@
+1 MARR Y
+2 SOUR @S7166@
+3 PAGE Среди подписавших указана жена.
+1 _STATUS CONFIRMED
+1 SOUR @S7166@
+1 NOTE В подписи упомянуты дети без имён и числа. Их мать отдельно не названа.
+0 @F6078@ FAM
+1 WIFE @I7303@
+1 CHIL @I7301@
+2 SOUR @S7166@
+3 PAGE В подписи к поздравлению Владимиру указана мама. Имя не приведено.
+1 _STATUS CONFIRMED
+1 SOUR @S7166@
+0 @S7168@ SOUR
+1 TITL «Новая жизнь», Сузун, 09.03.2016, № 10 (9398), с. 6
+1 PUBL Скан НГОНБ. Поздравление администрации Битковского сельсовета и Совета ветеранов. Татьяна Михайловна Неустроева, мартовский юбилей.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2016/010/6/
+0 @S7169@ SOUR
+1 TITL «Новая жизнь», Сузун, 04.03.2021, № 9 (9658), с. 13
+1 PUBL Скан НГОНБ. Мартовские юбиляры Битковского сельсовета. Татьяна Михайловна Неустроева. Нет места работы или состава семьи.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2021/009/13/
+0 @S7170@ SOUR
+1 TITL «Новая жизнь», Сузун, 04.03.2021, № 9 (9658), с. 8. «Оживают листочки родословного древа»
+1 PUBL Скан НГОНБ. На конкурсе представлена работа о поиске захоронения прадеда Иннокентия Дмитриевича Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2021/009/8/
+1 NOTE Место в статье не названо. Промежуточные поколения не указаны.
+0 @S7171@ SOUR
+1 TITL «Новая жизнь», Сузун, 28.06.2018, № 26 (9518), с. 6
+1 PUBL Скан НГОНБ. Галина Александровна Неустроева получила Почётную грамоту губернатора Новосибирской области.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2018/026/6/
+0 @I7304@ INDI
+1 NAME Татьяна Михайловна /Неустроева/
+2 GIVN Татьяна Михайловна
+2 SURN Неустроева
+2 ROMN Tatyana Mikhaylovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Mikhaylovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7168@
+1 SOUR @S7169@
+0 @S7172@ SOUR
+1 TITL «Новая жизнь», Сузун, 05.03.2020, № 10 (9606), с. 10. «Гормон радости для сильной половины»
+1 PUBL Скан НГОНБ. Галина Абрамова, Поротниковский клуб. В рассказе правнучки названы Александра Минеевна и Александр Николаевич Некрасовы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2020/010/10/
+1 NOTE Оба указаны как предки одной рассказчицы. Поколения между ними и правнучкой не названы. Брак прямо не указан.
+0 @S7173@ SOUR
+1 TITL «Новая жизнь», Сузун, 15.10.2020, № 42 (9638), с. 18
+1 PUBL Скан НГОНБ. Холодновский клуб называет Валентину Григорьевну Неустроеву среди односельчан.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2020/042/18/
+0 @S7174@ SOUR
+1 TITL «Новая жизнь», Сузун, 05.02.2014, № 6 (9289), с. 6. «В память о родителях»
+1 PUBL Скан НГОНБ. Дети вспоминают Петра Александровича и Клавдию Александровну Неустроевых. Название кладбища не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2014/006/6/
+0 @S7175@ SOUR
+1 TITL «Новая жизнь», Сузун, 06.06.2019, № 23 (9567), с. 5
+1 PUBL Скан НГОНБ. Подпись к фотографии. Владимир Неустроев, «АКХ Александровка». Отчество по выпускам 2009, 2014 и октября 2019 года.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2019/023/5/
+0 @I7305@ INDI
+1 NAME Александр Николаевич /Некрасов/
+2 GIVN Александр Николаевич
+2 SURN Некрасов
+2 ROMN Aleksandr Nikolaevich /Nekrasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Nikolaevich
+3 SURN Nekrasov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7172@
+1 SOUR @S7143@
+1 SOUR @S6988@
+1 FAMS @F6079@
+0 @F6079@ FAM
+1 HUSB @I7305@
+1 WIFE @I7234@
+1 _STATUS HYPOTHESIS
+1 SOUR @S7172@
+2 PAGE Названы вместе как прадедушка и прабабушка в рассказе из Поротникова. Могут относиться к разным линиям.
+1 SOUR @S7092@
+2 PAGE ФИО и деревня совпали с награждённой матерью. Год рождения в рассказе не указан.
+1 SOUR @S7143@
+2 PAGE В том же хозяйстве совпали оба имени. Нужна проверка по двору за 1958–1960 годы или записи о браке.
+1 SOUR @S6988@
+2 PAGE Та же пара имён в алфавитном списке. Само расположение строк не означает брак.
+0 @S7176@ SOUR
+1 TITL «Новая жизнь», Сузун, 01.02.2018, № 5 (9497), с. 16
+1 PUBL Скан НГОНБ. Битковская школа сообщает о смерти Валентины Ивановны Литавриной, сестры Надежды Ивановны Неустроевой.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2018/005/16/
+1 NOTE Совпадают обе сестры и школа в выпусках 1983 и 2018 гг. Дата смерти и должность Надежды не указаны.
+0 @S7177@ SOUR
+1 TITL «Новая жизнь», Сузун, 17.02.2016, № 7 (9395), с. 11
+1 PUBL Скан НГОНБ. Подпись к фото. Владимир Иванович Неустроев служил в Гюстрове в 1984–1986 гг. Снимок принесла жена Ольга Валентиновна.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2016/007/11/
+1 NOTE Фамилия жены не указана. В других выпусках есть полные тёзки Владимира.
+0 @S7178@ SOUR
+1 TITL «Новая жизнь», Сузун, 01.02.2018, № 5 (9497), с. 14
+1 PUBL Скан НГОНБ. Коллеги поздравляют Лидию Петровну Неустроеву, бывшую старшую медсестру Шарчинской участковой больницы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2018/005/14/
+0 @I7306@ INDI
+1 NAME Владимир Иванович /Неустроев/
+2 GIVN Владимир Иванович
+2 SURN Неустроев
+2 ROMN Vladimir Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7177@
+1 FAMS @F6080@
+0 @I7307@ INDI
+1 NAME Ольга Валентиновна
+2 GIVN Ольга Валентиновна
+2 ROMN Olga Valentinovna
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Valentinovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7177@
+1 FAMS @F6080@
+0 @F6080@ FAM
+1 HUSB @I7306@
+1 WIFE @I7307@
+1 MARR Y
+2 SOUR @S7177@
+3 PAGE Жена принесла в редакцию фотографию мужа.
+1 _STATUS CONFIRMED
+1 SOUR @S7177@
+0 @S7179@ SOUR
+1 TITL «Новая жизнь», Сузун, 22.04.2015, № 16 (9352), с. 18. «Доктор лечит добротой»
+1 PUBL Скан НГОНБ. Шарчино. Сёстры Галины Ивановны Неустроевой — Валентина Ивановна и Маргарита Ивановна. Их фамилии не приведены.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2015/016/18/
+1 NOTE Валентина — ветеринарный врач в Шарчине, Маргарита — терапевт в Чарышском районе Алтая.
+1 NOTE Галина вышла замуж за водителя Владимира. Дочери Елена и Ольга. Родители Галины переехали в Шарчино.
+0 @I7308@ INDI
+1 NAME Валентина Ивановна
+2 GIVN Валентина Ивановна
+2 ROMN Valentina Ivanovna
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Ivanovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7179@
+1 FAMC @F6081@
+0 @I7309@ INDI
+1 NAME Маргарита Ивановна
+2 GIVN Маргарита Ивановна
+2 ROMN Margarita Ivanovna
+3 TYPE Cyrillic transliteration
+3 GIVN Margarita Ivanovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7179@
+1 FAMC @F6081@
+0 @F6081@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6158@
+1 CHIL @I7308@
+1 CHIL @I7309@
+1 SOUR @S7179@
+2 PAGE Названы сёстрами Галины. Кто из родителей общий, не указано.
 0 TRLR
