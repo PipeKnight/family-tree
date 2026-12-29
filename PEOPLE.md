@@ -340,6 +340,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Давыд Ефимов Маслеников | Davyd Efimov Maslenikov | Маслеников Давыд Ефимов |
 | Давыд Никитин | Davyd Nikitin |  |
 | Данила Семёнович | Danila Semyonovich |  |
+| Данило Андреев Замытцкий | Danilo Andreev Zamytskiy | Замытцкий Данило Андреев |
+| Данило Андреев сын Замыцкой | Danilo Andreev syn Zamytskoy | Замыцкой Данило Андреев сын |
 | Данило Титович | Danilo Titovich |  |
 | Дарья | Darya |  |
 | Дарья Алексеевна Волкова | Darya Alekseyevna Volkova | Волкова Дарья Алексеевна |
@@ -747,6 +749,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марья Фролова | Marya Frolova |  |
 | Марья Фёдорова Меринова | Marya Fyodorova Merinova | Меринова Марья Фёдорова |
 | Матвей | Matvey |  |
+| Матвей Воробьев | Matvey Vorobyev |  |
 | Матвей Ермилов | Matvey Ermilov |  |
 | Матвей Леонтьев | Matvey Leontyev |  |
 | Матвей Нилов | Matvey Nilov |  |

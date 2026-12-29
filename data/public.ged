@@ -30986,6 +30986,7 @@
 1 FAMC @F5797@
 1 FAMS @F5798@
 1 FAMS @F5801@
+1 SOUR @S5867@
 0 @I6097@ INDI
 1 NAME Софья Федорова /Замыцкая/
 2 GIVN Софья Федорова
@@ -31002,6 +31003,7 @@
 1 SOUR @S5856@
 1 FAMC @F5797@
 1 FAMS @F5799@
+1 SOUR @S5867@
 0 @I6098@ INDI
 1 NAME Иван Иванов /Ржевский/
 2 GIVN Иван Иванов
@@ -31116,6 +31118,7 @@
 2 _HYPOTHESIS KINSHIP
 2 SOUR @S5856@
 2 SOUR @S5852@
+1 SOUR @S5867@
 0 @I6105@ INDI
 1 NAME Авдотья Кондратьева /Шишкина/
 2 GIVN Авдотья Кондратьева
@@ -31325,17 +31328,25 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5856@
+1 SOUR @S5867@
+1 FAMS @F5797@
 0 @F5797@ FAM
 1 _STATUS CONFIRMED
-1 NOTE Софья прямо названа сестрой Авдотьи.
+1 HUSB @I6114@
+1 NOTE В реестре № 74 Авдотья и Софья названы дочерьми Фёдора. В 1753 г. прямо названо сестринство. Мать неизвестна.
 1 CHIL @I6096@
+2 SOUR @S5867@
+3 PAGE Кн. 10345, реестр, № 74, л. 278 об. Обе дочери названы по именам.
 2 SOUR @S5856@
 3 PAGE Л. 199–200, № 2, 21 октября 1753 года
 1 CHIL @I6097@
+2 SOUR @S5867@
+3 PAGE Кн. 10345, реестр, № 74, л. 278 об. Обе дочери названы по именам.
 2 SOUR @S5856@
 3 PAGE Л. 199–200, № 2, 21 октября 1753 года
 1 SOUR @S5856@
 2 PAGE Л. 199–200, № 2, 21 октября 1753 года
+1 SOUR @S5867@
 0 @F5798@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6098@
@@ -31470,4 +31481,68 @@
 2 DATE 4 DEC 1892
 1 SOUR @S5262@
 2 PAGE Лукьяново, 1892 г., жен. № 50, кадр 182. Смерть 20 ноября, погребение 22 ноября по старому стилю.
+0 @S5865@ SOUR
+1 TITL Боровский уезд. Деревня Лукьянищева за Данилом Андреевым Замытцким. Реестр к писцовой книге 1629–1630 гг.
+1 PUBL РГАДА, ф. 1209, оп. 1, ч. 2, кн. 10326, л. 1–905. Реестр 53, кадр 128 и кадр 141 слева, № 62. Алфавит 126, кадр 22. Список книги В. Колычева не просмотрен.
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_53i/0141.jpg
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_53i/0128.jpg
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_126i/0022.jpg
+1 NOTE https://rgada.info/opisi/1209-opis_1-2.pdf#page=78
+0 @S5866@ SOUR
+1 TITL Дворцовые разряды. Данило Андреев сын Замыцкой, воевода в Боровске
+1 PUBL Том I, разряды 7122 (1613/14) года, с. 147. Электронная транскрипция издания. Перечень воевод по городам, после Белгорода.
+1 NOTE https://www.vostlit.info/Texts/Dokumenty/Russ/XVII/1600-1620/Dvorc_razryady_1/4.htm
+1 NOTE В списке нет названия деревни. Связь с записью № 62 возможна по имени, отчеству, фамилии, месту и времени.
+0 @S5867@ SOUR
+1 TITL Лукьянищево Боровского уезда. Кондратий Шишкин, поместье Фёдора Замыцкого, дочери Фёдора Авдотья и Софья, Матвей Воробьёв
+1 PUBL РГАДА, ф. 1209, оп. 1. Реестр 152 к отказной книге, общий № 10345, частный № 9. Л. 278 об. реестра, запись № 74 под 26 ноября 7208 г. Кадр 281 слева.
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_152i/0281.jpg
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_152i/0257.jpg
+1 NOTE https://rgada.info/dela/1209/1/1209-opis_240i/0036.jpg
+1 NOTE В заголовке «208 года» (ноябрь 1699 г. по старому стилю). Прочитан реестр. Датировку и условия передачи сверить с книгой.
+0 @I6117@ INDI
+1 NAME Данило Андреев /Замытцкий/
+2 GIVN Данило Андреев
+2 SURN Замытцкий
+2 ROMN Danilo Andreev /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Danilo Andreev
+3 SURN Zamytskiy
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5865@
+1 ASSO @I6118@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5865@
+2 SOUR @S5866@
+0 @I6118@ INDI
+1 NAME Данило Андреев сын /Замыцкой/
+2 GIVN Данило Андреев сын
+2 SURN Замыцкой
+2 ROMN Danilo Andreev syn /Zamytskoy/
+3 TYPE Cyrillic transliteration
+3 GIVN Danilo Andreev syn
+3 SURN Zamytskoy
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5866@
+0 @I6119@ INDI
+1 NAME Матвей /Воробьев/
+2 GIVN Матвей
+2 SURN Воробьев
+2 ROMN Matvey /Vorobyev/
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey
+3 SURN Vorobyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5867@
+1 SOUR @S5856@
 0 TRLR
