@@ -886,6 +886,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Прасковья Матвеева Масленикова | Praskovya Matveeva Maslenikova | Масленикова Прасковья Матвеева |
 | Прасковья Семёнова | Praskovya Semyonova |  |
 | Прасковья Степанова | Praskovya Stepanova |  |
+| Прасковья Хоненева | Praskovya Khoneneva |  |
 | Пётр | Pyotr |  |
 | Пётр Алексеевич Кулагин | Pyotr Alekseevich | Кулагин Пётр Алексеевич |
 | Пётр Васильев | Pyotr Vasilyev |  |
