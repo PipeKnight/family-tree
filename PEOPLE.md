@@ -430,6 +430,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валя | Valya |  |
 | Валя Арсенова | Valya Arsenova |  |
 | Валя Неустроева | Valya Neustroeva |  |
+| Ваня Неустроев | Vanya Neustroev |  |
 | Варвара | Varvara |  |
 | Варвара Анисимова | Varvara Anisimova |  |
 | Варвара Григорьева | Varvara Grigoreva |  |
@@ -1051,6 +1052,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Илларион Пимонович Неустроев | Illarion Pimonovich Neustroev | Неустроев Илларион Пимонович |
 | Илья Григорьевич Маслеников | Ilya Grigoryevich Maslenikov | Маслеников Илья Григорьевич |
 | Илья Ермилов | Ilya Ermilov |  |
+| Илья Иванович | Ilya Ivanovich |  |
 | Илья Иванович Неустроев | Ilya Ivanovich Neustroev | Неустроев Илья Иванович |
 | Илья Михайлович Капустин | Ilya Mikhailovich Kapustin | Капустин Илья Михайлович |
 | Илья Петров | Ilya Petrov |  |
@@ -1430,6 +1432,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Милодора Терентьевна | Milodora Terentevna |  |
 | Миней Леонтьевич Быков | Miney Leontevich Bykov | Быков Миней Леонтьевич |
 | Миней Родионович Налимов | Miney Rodionovich Nalimov | Налимов Миней Родионович |
+| Миней Федорович Чернопазов | Miney Fedorovich Chernopazov | Чернопазов Миней Федорович |
 | Миней Филиппович Ревягин | Miney Filippovich Revyagin | Ревягин Миней Филиппович |
 | Минодора Михайлова Неустроева | Minodora Mikhaylova Neustroeva | Неустроева Минодора Михайлова |
 | Минодора Фёдорова Меринова | Minodora Fyodorova Merinova | Меринова Минодора Фёдорова |
@@ -1734,6 +1737,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагея Ивановна Суркова | Pelageya Ivanovna | Суркова Пелагея Ивановна |
 | Пелагея Михайловна Арапова | Pelageya Mikhaylovna Arapova | Арапова Пелагея Михайловна |
 | Пелагея Николаева | Pelageya Nikolaeva |  |
+| Пелагея Никоновна Неустроева | Pelageya Nikonovna Neustroeva | Неустроева Пелагея Никоновна |
 | Пелагея Романовна | Pelageya Romanovna |  |
 | Пелагея Сергиевна Кулагина | Pelageya Sergievna | Кулагина Пелагея Сергиевна |
 | Пелагея Феофановна Некрасова | Pelageya Feofanovna Nekrasova | Некрасова Пелагея Феофановна |
@@ -2121,6 +2125,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Феодосия Евфимиева | Feodosiya Evfimieva |  |
 | Феодосия Никифорова | Feodosiya Nikiforova |  |
 | Феоктиста Дмитриевна Глинских | Feoktista Dmitrievna Glinskikh | Глинских Феоктиста Дмитриевна |
+| Феопент Минеевич Чернопазов | Feopent Mineevich Chernopazov | Чернопазов Феопент Минеевич |
 | Ферапонт Ефимов | Ferapont Efimov |  |
 | Филип Фёдоров Меринов | Filip Fyodorov Merinov | Меринов Филип Фёдоров |
 | Филипп | Filipp |  |
