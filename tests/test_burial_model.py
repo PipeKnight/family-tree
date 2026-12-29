@@ -37,8 +37,20 @@ class BurialModelTests(unittest.TestCase):
             "p1402": "Федор Павлович Немыкин",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2392", "p2195", "p2199", "p2206", "p2214", "p2218",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2392", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500",
         })
+        # OBD 261134435 records the memorial at Lavry. The year of birth differs
+        # from the 1936 register of special settlers, where no death is recorded.
+        self.assertEqual(people["p2500"]["name"], "Владимир Егорович Неустроев")
+        self.assertEqual(people["p2500"]["birth"]["date"], "1916")
+        self.assertEqual(people["p2500"]["death"], {"date": "4 AUG 1944", "place": "Эстонская ССР"})
+        self.assertEqual(people["p2500"]["burial"], {
+            "date": "", "place": "п. Лавры, Печорский район, Псковская область, Россия",
+        })
+        self.assertEqual(people["p1987"]["name"], people["p2500"]["name"])
+        self.assertEqual(people["p1987"]["birth"]["date"], "1915")
+        self.assertEqual(people["p1987"]["death"], {"date": "", "place": ""})
+        self.assertEqual(people["p1987"]["burial"], {"date": "", "place": ""})
         # The Book of Memory specifies only the country of burial. Keep the 2000 veteran separate.
         self.assertEqual(people["p2392"]["name"], "Николай Михайлович Неустроев")
         self.assertEqual(people["p2392"]["burial"], {"date": "", "place": "Венгрия"})
