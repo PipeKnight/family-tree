@@ -27853,6 +27853,10 @@
 1 TITL ГАЛО, Ф-129, оп. 2, с. 91, д. 614 (старый № 2-679). Наследство Лошаковых в Разсошах
 1 PUBL Раненбургский уездный суд, опись дел. 7 февраля 1789 — 14 января 1791, 22 листа. Просмотрен заголовок.
 1 NOTE https://xn--48-6kcid5a3brh6b.xn--p1ai/Pages/NSA/el.opisi/PDF/F129Op2.pdf#page=91
+0 @S5822@ SOUR
+1 TITL Юбилейный сборник в память Отечественной войны 1812 года. Калуга, 1912. Вып. 1, с. 111–112
+1 PUBL Публикация рапорта от 16 января 1813 года, № 80. ГПИБ, кадры 409–410.
+1 NOTE https://elib.shpl.ru/ru/nodes/101701#mode/inspect/page/410
 0 @I5990@ INDI
 1 NAME Александр Афанасьевич /Молчанов/
 2 GIVN Александр Афанасьевич
@@ -28448,6 +28452,214 @@
 1 FAMC @F5769@
 1 SOUR @S5821@
 1 _PUBLIC_MODE NAMEONLY
+0 @I6013@ INDI
+1 NAME Иван Алексеев
+2 GIVN Иван Алексеев
+2 ROMN Ivan Alekseev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Alekseev
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 2
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 2
+1 BIRT
+2 DATE ABT 1746
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 2
+1 NOTE Возраст по выписке 1786 года — 40. Год рождения расчётный.
+1 OCCU Дьячок села Лукьянова в 1786 году
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 2
+1 FAMS @F5770@
+0 @I6014@ INDI
+1 NAME Капитолия
+2 GIVN Капитолия
+2 ROMN Kapitoliya
+3 TYPE Cyrillic transliteration
+3 GIVN Kapitoliya
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 3
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 3
+1 BIRT
+2 DATE ABT 1751
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 3
+1 NOTE Возраст по выписке 1786 года — 35. Год рождения расчётный.
+1 NOTE Чтение второго имени в выписке — «Иванова?». Нужна проверка по оригиналу.
+1 FAMS @F5770@
+0 @I6015@ INDI
+1 NAME Наталья
+2 GIVN Наталья
+2 ROMN Natalya
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 4
+1 NAME Наталья Ивановна
+2 TYPE aka
+2 GIVN Наталья Ивановна
+2 ROMN Natalya Ivanovna
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Ivanovna
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 4
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 4
+1 BIRT
+2 DATE ABT 1773
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 4
+1 NOTE Возраст по выписке 1786 года — 13. Год рождения расчётный.
+1 NOTE Отчество для поиска образовано по имени отца.
+1 FAMC @F5770@
+0 @I6016@ INDI
+1 NAME Устинья
+2 GIVN Устинья
+2 ROMN Ustinya
+3 TYPE Cyrillic transliteration
+3 GIVN Ustinya
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 5
+1 NAME Устинья Ивановна
+2 TYPE aka
+2 GIVN Устинья Ивановна
+2 ROMN Ustinya Ivanovna
+3 TYPE Cyrillic transliteration
+3 GIVN Ustinya Ivanovna
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 5
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 5
+1 BIRT
+2 DATE ABT 1775
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 5
+1 NOTE Возраст по выписке 1786 года — 11. Год рождения расчётный.
+1 NOTE Отчество для поиска образовано по имени отца.
+1 FAMC @F5770@
+0 @I6017@ INDI
+1 NAME Матрёна
+2 GIVN Матрёна
+2 ROMN Matryona
+3 TYPE Cyrillic transliteration
+3 GIVN Matryona
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 6
+1 NAME Матрёна Ивановна
+2 TYPE aka
+2 GIVN Матрёна Ивановна
+2 ROMN Matryona Ivanovna
+3 TYPE Cyrillic transliteration
+3 GIVN Matryona Ivanovna
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 6
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 6
+1 BIRT
+2 DATE ABT 1777
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 6
+1 NOTE Возраст по выписке 1786 года — 9. Год рождения расчётный.
+1 NOTE Отчество для поиска образовано по имени отца.
+1 FAMC @F5770@
+0 @I6018@ INDI
+1 NAME Александр
+2 GIVN Александр
+2 ROMN Aleksandr
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 3
+1 NAME Александр Иванович
+2 TYPE aka
+2 GIVN Александр Иванович
+2 ROMN Aleksandr Ivanovich
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ivanovich
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 3
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 3
+1 BIRT
+2 DATE ABT 1782
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 3
+1 NOTE Возраст по выписке 1786 года — 4. Год рождения расчётный.
+1 NOTE Отчество для поиска образовано по имени отца.
+1 ASSO @I5975@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 3
+2 SOUR @S5805@
+3 PAGE ГАКО, Ф-79/2/107, 18 июля 1821 года
+2 NOTE Имя, отчество по отцу и тот же приход. Между записями 35 лет. Проверить возраст и предыдущую службу по клировым ведомостям.
+1 FAMC @F5770@
+0 @I6019@ INDI
+1 NAME Гаврила
+2 GIVN Гаврила
+2 ROMN Gavrila
+3 TYPE Cyrillic transliteration
+3 GIVN Gavrila
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 4
+1 NAME Гаврила Иванович
+2 TYPE aka
+2 GIVN Гаврила Иванович
+2 ROMN Gavrila Ivanovich
+3 TYPE Cyrillic transliteration
+3 GIVN Gavrila Ivanovich
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 4
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 4
+1 BIRT
+2 DATE ABT 1784
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 4
+1 NOTE Возраст по выписке 1786 года — 2. Год рождения расчётный.
+1 NOTE Отчество для поиска образовано по имени отца.
+1 FAMC @F5770@
+0 @I6020@ INDI
+1 NAME Фёдор Иванов
+2 GIVN Фёдор Иванов
+2 ROMN Fyodor Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Ivanov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5822@
+1 SOUR @S5787@
+1 ASSO @I5978@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5822@
+2 SOUR @S5787@
+2 SOUR @S5808@
+1 _PUBLIC_MODE NAMEONLY
 0 @F5766@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I5990@
@@ -28539,4 +28751,28 @@
 1 NOTE Наследницы одного отца в Разсошах. Имя отца и сведения о матери в заголовке не указаны.
 1 SOUR @S5821@
 2 PAGE Опись 2, с. 91, д. 614. Общее прошение двух Аграфен Лошаковых о наследстве отца
+0 @F5770@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6013@
+1 WIFE @I6014@
+1 MARR Y
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2
+1 CHIL @I6015@
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 4
+1 CHIL @I6016@
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 5
+1 CHIL @I6017@
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, жен. № 6
+1 CHIL @I6018@
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 3
+1 CHIL @I6019@
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2, муж. № 4
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 2
 0 TRLR
