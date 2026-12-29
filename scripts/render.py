@@ -323,6 +323,7 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    "@I6362@": ("Августа Дмитриевна /Палецкая/", "@S6964@"),
     "@I6686@": ("Елена Владимировна /Неустроева/", "@S6920@"),
     "@I6924@": ("Таисия Никитична /Малькова/", "@S6762@"),
     # Second settlement list, 1890, GAAK 3/1/825, fol. 182, entry 28.
@@ -332,6 +333,7 @@ REVIEWED_ALIASES = {
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
+    "@I7120@": "@S6959@",  # Family notice, 8 April 1995
     "@I6360@": "@S6932@",  # Director of Raitop, 1991
     "@I6203@": "@S6940@",  # Bitki, 1992
     "@I6922@": "@S6761@",  # Sharchino household extract, death noted without date

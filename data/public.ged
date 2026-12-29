@@ -26644,6 +26644,10 @@
 3 PAGE Д. 42, л. 79, строка 5
 1 DEAT
 2 DATE 26 JAN 1995
+2 SOUR @S6956@
+3 PAGE С. 12. Похороны уже состоялись. Число смерти только по районной карточке.
+2 SOUR @S6957@
+3 PAGE С. 12. Подтверждение смерти от коллектива управления без указания дня.
 2 SOUR @S5324@
 3 PAGE Именная карточка, дата выбытия
 1 NOTE Даты по карточке № 2590. В карточке назван отец Тихон Савостьянович. Строка в книге зачёркнута.
@@ -26696,6 +26700,7 @@
 2 SOUR @S5815@
 2 SOUR @S5856@
 1 SOUR @S6165@
+1 FAMS @F6036@
 0 @I5939@ INDI
 1 NAME Ефрем Тихонович /Неустроев/
 2 GIVN Ефрем Тихонович
@@ -30780,6 +30785,8 @@
 1 DEAT Y
 2 SOUR @S6329@
 1 SOUR @S6766@
+1 SOUR @S6961@
+1 SOUR @S6962@
 0 @I6114@ INDI
 1 NAME Евгений Иванович /Немыкин/
 2 GIVN Евгений Иванович
@@ -31588,6 +31595,9 @@
 1 SOUR @S6920@
 1 SOUR @S6921@
 1 SOUR @S6939@
+1 FAMC @F6038@
+1 FAMS @F5897@
+1 SOUR @S6966@
 0 @I6159@ INDI
 1 NAME Тамара /Неустроева/
 2 GIVN Тамара
@@ -33301,6 +33311,12 @@
 2 SOUR @S6945@
 3 PAGE С. 3, первые две колонки очерка. Месяц и год по двум юбилеям в одном очерке. День и точное место не указаны.
 1 SOUR @S6945@
+1 SOUR @S6971@
+1 SOUR @S6972@
+1 SOUR @S6977@
+1 DEAT Y
+2 SOUR @S6971@
+2 SOUR @S6972@
 0 @I6260@ INDI
 1 NAME Виктор Васильевич /Ревягин/
 2 GIVN Виктор Васильевич
@@ -33317,6 +33333,14 @@
 1 SOUR @S5834@
 1 SOUR @S5837@
 1 FAMC @F5822@
+1 ASSO @I7114@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5832@
+2 SOUR @S5833@
+2 SOUR @S6974@
+2 SOUR @S6972@
+2 SOUR @S6973@
 0 @I6261@ INDI
 1 NAME Анатолий Васильевич /Ревягин/
 2 GIVN Анатолий Васильевич
@@ -33349,6 +33373,14 @@
 1 SOUR @S5832@
 1 SOUR @S5838@
 1 FAMC @F5822@
+1 ASSO @I7130@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5832@
+2 SOUR @S5838@
+2 SOUR @S6971@
+2 SOUR @S6975@
+2 SOUR @S6976@
 0 @I6263@ INDI
 1 NAME Света Васильевна /Ревягина/
 2 GIVN Света Васильевна
@@ -34785,6 +34817,7 @@
 1 SOUR @S6411@
 1 SOUR @S6468@
 1 SOUR @S6469@
+1 SOUR @S6979@
 0 @I6346@ INDI
 1 NAME Тамара Леонтьевна /Неустроева/
 2 GIVN Тамара Леонтьевна
@@ -34908,6 +34941,7 @@
 2 SOUR @S6019@
 2 SOUR @S6000@
 2 SOUR @S6007@
+1 SOUR @S6969@
 0 @I6352@ INDI
 1 NAME Тамара Васильевна /Неустроева/
 2 GIVN Тамара Васильевна
@@ -34996,6 +35030,7 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6137@
 2 SOUR @S6010@
+1 SOUR @S6960@
 0 @I6355@ INDI
 1 NAME Олег Александрович /Немыкин/
 2 GIVN Олег Александрович
@@ -35091,6 +35126,15 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Avgusta Dmitrievna
 3 SURN Neustroeva
+1 NAME Августа Дмитриевна /Палецкая/
+2 TYPE aka
+2 GIVN Августа Дмитриевна
+2 SURN Палецкая
+2 ROMN Avgusta Dmitrievna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Avgusta Dmitrievna
+3 SURN Paletskaya
+2 SOUR @S6964@
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
@@ -35099,6 +35143,7 @@
 1 FAMS @F5839@
 1 SOUR @S6180@
 1 SOUR @S6181@
+1 SOUR @S6964@
 0 @I6363@ INDI
 1 NAME Валентина Григорьевна /Неустроева/
 2 GIVN Валентина Григорьевна
@@ -38246,6 +38291,12 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6375@
+1 ASSO @I7115@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6375@
+2 SOUR @S6967@
+2 SOUR @S6954@
 0 @I6552@ INDI
 1 NAME Леня /Неустроев/
 2 GIVN Леня
@@ -39219,6 +39270,7 @@
 1 BIRT
 2 DATE 1929
 1 SOUR @S6923@
+1 SOUR @S6955@
 0 @I6606@ INDI
 1 NAME Сергей Андреевич /Левин/
 2 GIVN Сергей Андреевич
@@ -39283,6 +39335,7 @@
 2 SOUR @S6435@
 1 SOUR @S6630@
 1 SOUR @S6923@
+1 SOUR @S6955@
 0 @I6608@ INDI
 1 NAME Татьяна Константиновна /Левина/
 2 GIVN Татьяна Константиновна
@@ -40843,6 +40896,9 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6559@
 2 SOUR @S6055@
+1 SOUR @S6954@
+1 SOUR @S6969@
+1 SOUR @S6970@
 0 @I6682@ INDI
 1 NAME Тамара Павловна /Неустроева/
 2 GIVN Тамара Павловна
@@ -40909,6 +40965,7 @@
 1 FAMS @F5897@
 1 SOUR @S6920@
 1 SOUR @S6939@
+1 SOUR @S6966@
 0 @I6686@ INDI
 1 NAME Елена Владимировна /Гладышева/
 2 GIVN Елена Владимировна
@@ -40938,6 +40995,7 @@
 1 SOUR @S6920@
 1 FAMS @F6035@
 1 SOUR @S6939@
+1 SOUR @S6966@
 0 @I6687@ INDI
 1 NAME Ольга Владимировна /Ермошкина/
 2 GIVN Ольга Владимировна
@@ -40955,6 +41013,7 @@
 1 FAMC @F5897@
 1 FAMS @F5898@
 1 SOUR @S6939@
+1 SOUR @S6966@
 0 @I6688@ INDI
 1 NAME Денис
 2 GIVN Денис
@@ -42245,6 +42304,8 @@
 1 HUSB @I6685@
 1 WIFE @I6158@
 1 CHIL @I6686@
+2 SOUR @S6966@
+3 PAGE С. 1, две дочери супругов. Елена работает в Битках, Оля учится.
 2 SOUR @S6939@
 3 PAGE С. 2. У Елены названы оба родителя в Шарчине.
 2 SOUR @S6920@
@@ -42254,6 +42315,8 @@
 2 SOUR @S6561@
 3 PAGE С. 2. Старшая дочь Елена. Ольга называет общих родителей и сестру.
 1 CHIL @I6687@
+2 SOUR @S6966@
+3 PAGE С. 1, две дочери супругов. Елена работает в Битках, Оля учится.
 2 SOUR @S6939@
 3 PAGE С. 2. Оля названа ещё одной дочерью этих родителей.
 2 SOUR @S6895@
@@ -42262,6 +42325,9 @@
 3 PAGE С. 2. Ольга говорит о своих родителях, Галине Ивановне и Владимире Васильевиче.
 1 SOUR @S6561@
 1 SOUR @S6939@
+1 MARR Y
+2 SOUR @S6966@
+1 SOUR @S6966@
 0 @F5898@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6688@
@@ -45094,13 +45160,19 @@
 2 SOUR @S5832@
 3 PAGE С. 2. Света обращается к отцу в заключении очерка
 1 CHIL @I7114@
-2 SOUR @S6945@
-3 PAGE С. 3. Всего пятеро детей. Четверо уже названы в очерке 1959 г. Порядок рождения неизвестен.
-2 SOUR @S5832@
+2 SOUR @S6972@
+3 PAGE С. 4. Виталий назван сыном. Возможное совпадение с Виктором проверяется.
+1 CHIL @I7130@
+2 SOUR @S6971@
+3 PAGE С. 4. Битковская школа называет Милу дочерью. Возможное совпадение с Мирой проверяется.
 1 _STATUS CONFIRMED
 1 SOUR @S5832@
 1 SOUR @S5833@
 1 SOUR @S6945@
+1 SOUR @S6971@
+1 SOUR @S6972@
+1 NOTE По юбилейному очерку детей пятеро. В записях шесть имён. Мира и Мила, Виктор и Виталий могут повторяться.
+2 CONT Каждое свидетельство об отце учтено отдельно. Число карточек не устанавливает число разных детей.
 0 @S5810@ SOUR
 1 TITL «Колхозная правда», Сузун, 1961, № 4, с. 1. Скан НГОНБ
 1 PUBL 8 января. А. Банников. Александр Неустроев, скотник колхоза имени Свердлова, записался на курсы трактористов.
@@ -48126,11 +48198,11 @@
 1 NOTE https://suzun-spr.ru/residents/pirozhkov_IL_IV-4723/
 0 @S6430@ SOUR
 1 TITL «Новая жизнь», Сузун, 1988, № 49, с. 2. «Спасибо вам, внучата!»
-1 PUBL Распознанный текст НГОНБ. 23 апреля. Артамоново. Письмо матери и сестры Василия Андреевича Левина. Родство указано у каждой подписи.
+1 PUBL Скан НГОНБ. 23 апреля. Артамоново. Письмо матери и сестры Василия Андреевича Левина. Родство указано у каждой подписи.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/049/2/
 0 @S6431@ SOUR
 1 TITL «Новая жизнь», Сузун, 1988, № 50, с. 4. «Памяти матери Героя»
-1 PUBL Распознанный текст НГОНБ. 26 апреля. Сообщение о смерти Анисьи Михайловны Левиной без даты смерти.
+1 PUBL Скан НГОНБ. 26 апреля. Сообщение о смерти Анисьи Михайловны Левиной без даты смерти.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1988/050/4/
 0 @S6432@ SOUR
 1 TITL Сузунский мемориал, № 776. Василий Андреевич Левин
@@ -58552,6 +58624,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6935@
 1 SOUR @S6947@
+1 SOUR @S6968@
 0 @I7110@ INDI
 1 NAME Игорь /Гладышев/
 2 GIVN Игорь
@@ -58673,23 +58746,54 @@
 1 PUBL Николай Неустроев на жатве с Михаилом Сергеевичем Соловьём и Сергеем Начаровым. Для сверки с № 132.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/134/2/
 0 @I7114@ INDI
-1 NAME Имя неизвестно
+1 NAME Виталий Васильевич /Ревягин/
+2 GIVN Виталий Васильевич
+2 SURN Ревягин
+2 ROMN Vitaliy Vasilevich /Revyagin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vitaliy Vasilevich
+3 SURN Revyagin
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F5822@
+1 SOUR @S6972@
+1 SOUR @S6973@
+1 ASSO @I6260@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6972@
+2 SOUR @S6973@
+2 SOUR @S6974@
+2 SOUR @S5832@
+2 SOUR @S5833@
+1 ASSO @I6427@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6972@
+2 SOUR @S6973@
+2 SOUR @S6142@
+2 SOUR @S6144@
 0 @I7115@ INDI
-1 NAME Л /Немыкина/
-2 GIVN Л
+1 NAME Любовь Анатольевна /Немыкина/
+2 GIVN Любовь Анатольевна
 2 SURN Немыкина
-2 ROMN L /Nemykina/
+2 ROMN Lyubov Anatolyevna /Nemykina/
 3 TYPE Cyrillic transliteration
-3 GIVN L
+3 GIVN Lyubov Anatolyevna
 3 SURN Nemykina
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6951@
+1 SOUR @S6967@
+1 SOUR @S6954@
+1 ASSO @I6551@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6954@
+2 SOUR @S6967@
+2 SOUR @S6375@
 0 @I7116@ INDI
 1 NAME Валентина Федоровна /Неустроева/
 2 GIVN Валентина Федоровна
@@ -58731,4 +58835,333 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6952@
+0 @S6954@ SOUR
+1 TITL «Новая жизнь», Сузун, 25 февраля 1995, № 8, с. 1. «Ферма: январские результаты». Скан НГОНБ
+1 PUBL В. Майстер. Агрофирма «Битки». Любовь Анатольевна Немыкина выращивает телят до шести месяцев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1995/008/
+1 NOTE В первом отделении у Александра Васильевича Коромыслова названа доярка Галина Андреевна Неустроева.
+0 @S6955@ SOUR
+1 TITL «Новая жизнь», Сузун, 15 апреля 1995, № 15, с. 5. «На родине Героя». Скан НГОНБ
+1 PUBL Анна Андреевна Неустроева названа сестрой Василия Андреевича Левина. Указаны Артамоново и школа № 301.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1995/015/5/
+1 NOTE Ей 68 лет со слов газеты. Это расходится с 1929 г. в записях о семье. Упомянуто воспитание троих детей.
+0 @S6956@ SOUR
+1 TITL «Новая жизнь», Сузун, 4 февраля 1995, № 5, с. 12. Благодарность семьи. Скан НГОНБ
+1 PUBL Жена, дети и внуки Николая Тихоновича Неустроева благодарят за помощь с похоронами, в том числе управление сельского хозяйства.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1995/005/12/
+0 @S6957@ SOUR
+1 TITL «Новая жизнь», Сузун, 11 февраля 1995, № 6, с. 12. Соболезнование. Скан НГОНБ
+1 PUBL О смерти Николая Тихоновича Неустроева сообщает коллектив управления сельского хозяйства. Дата смерти не названа.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1995/006/12/
+0 @S6958@ SOUR
+1 TITL «Новая жизнь», Сузун, 4 марта 1995, № 9, с. 3. «Вкусен маюровский хлеб». Скан НГОНБ
+1 PUBL Маргарита Владимировна Неустроева в коллективе пекарни села Маюрово. Родственные связи не указаны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1995/009/3/
+0 @S6959@ SOUR
+1 TITL «Новая жизнь», Сузун, 8 апреля 1995, № 14, с. 12. Благодарность семьи Остапченко. Скан НГОНБ
+1 PUBL Пелагея Ивановна Неустроева названа матерью. Среди тех, кто помог с похоронами, семья И. В. Ольховского и Т. И. Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1995/014/12/
+1 NOTE Подпись коллективная. Кто именно из Остапченко приходится ей ребёнком, не сказано.
+0 @S6960@ SOUR
+1 TITL «Новая жизнь», Сузун, 19 августа 1995, № 33, с. 2. «Первый хлеб». Скан НГОНБ
+1 PUBL С. Михайлов. Александр Филиппович Немыкин, главный агроном акционерного общества «Маюровское».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1995/033/2/
+0 @S6961@ SOUR
+1 TITL «Новая жизнь», Сузун, 30 сентября 1995, № 39, с. 4. «Снова бежим по классам». Скан НГОНБ
+1 PUBL Катя Яковлева из Маюрова называет директора школы В. Ф. Немыкину на линейке 1 сентября.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1995/039/4/
+0 @S6962@ SOUR
+1 TITL «Новая жизнь», Сузун, 28 мая 1993, № 64, с. 2. «Повседневные заботы сельской администрации». Скан НГОНБ
+1 PUBL В. Рубцов, глава администрации Маюровского Совета. Директор школы В. Ф. Немыкина говорит о летней площадке.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/064/2/
+0 @S6963@ SOUR
+1 TITL «Новая жизнь», Сузун, 28 мая 1993, № 64, с. 4. «Май спортивный». Скан НГОНБ
+1 PUBL Сергей Немыкин из Мышланской школы. Прыжки в длину на соревнованиях 15 мая. Отчества и имён родителей нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/064/4/
+0 @S6964@ SOUR
+1 TITL «Новая жизнь», Сузун, 24 сентября 1994, № 112–114, с. 3. «Уходит время — память остаётся». Скан НГОНБ
+1 PUBL А. Маштаков, ученик Битковской школы с сентября 1948 г., называет учительницу ботаники Августу Дмитриевну Палецкую, ныне Неустроеву.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/112,113,114/3/
+1 NOTE Установлена прежняя фамилия. Фамилия при рождении отдельно не указана.
+0 @S6965@ SOUR
+1 TITL «Новая жизнь», Сузун, 6 октября 1993, № 120, с. 3. «А говорили: рожайте…». Скан НГОНБ
+1 PUBL Бедрино. Лариса Александровна Неустроева, её муж Николай Федорович, скотник. В семье трое детей. Старшая дочь Оля.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/120/3/
+1 NOTE У мужа и дочери фамилия в тексте не напечатана. Имена двух других детей не названы.
+0 @S6966@ SOUR
+1 TITL «Новая жизнь», Сузун, 8 февраля 1994, № 16, с. 1. «Расскажу о своих соседях». Скан НГОНБ
+1 PUBL Н. Соломатина. Шарчино. Родители Галины Ивановны Неустроевой названы в форме «Елены Андреевны и Ивана Васильевича Машинских».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/016/
+1 NOTE Муж Владимир Васильевич, дочери Елена и Оля. Форму фамилии родителей Галины в единственном числе нужно проверить.
+0 @S6967@ SOUR
+1 TITL «Новая жизнь», Сузун, 15 июня 1994, № 70, с. 1. «Лидирует первое». Скан НГОНБ
+1 PUBL В. Майстер. Второе отделение агрофирмы «Битки». Среди работниц названы Любовь Анатольевна Немыкина, Татьяна Григорьевна Герасимова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/070/
+0 @S6968@ SOUR
+1 TITL «Новая жизнь», Сузун, 2 июля 1994, № 78, с. 2. «Сорок второй выпуск». Скан НГОНБ
+1 PUBL Евгения Немыкина и Наташа Бельц окончили Битковскую среднюю школу. У Евгении планы поступать в педагогический институт.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/078/2/
+0 @S6969@ SOUR
+1 TITL «Новая жизнь», Сузун, 18 августа 1993, № 99, с. 3. «Надои и привесы» и подпись к фото. Скан НГОНБ
+1 PUBL Галина Андреевна Неустроева в первом отделении агрофирмы «Битки». Над статьёй снимок Тамары Леонидовны Неустроевой из Плоского.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/099/3/
+0 @S6970@ SOUR
+1 TITL «Новая жизнь», Сузун, 25 сентября 1993, № 116, с. 1. «Подведены итоги соревнования». Скан НГОНБ
+1 PUBL В. Крапивина. Доярка первого отделения агрофирмы «Битки» Галина Андреевна Неустроева. В том же звене Александр Васильевич Коромыслов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1993/116/
+0 @S6971@ SOUR
+1 TITL «Новая жизнь», Сузун, 21 июня 1994, № 73, с. 4. Два извещения о Василии Минеевиче Ревягине. Скан НГОНБ
+1 PUBL Битковская школа называет его отцом Милы Васильевны Коромысловой. Ниже о смерти ветерана сообщили в агрофирме «Битки».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/073/4/
+1 NOTE День смерти не назван. Сравнить с Мирой Васильевной Коромысловой в заметке о той же школе от 2 июня.
+0 @S6972@ SOUR
+1 TITL «Новая жизнь», Сузун, 23 июня 1994, № 74, с. 4. Соболезнование Мышланской администрации. Скан НГОНБ
+1 PUBL Глава администрации Виталий Васильевич Ревягин прямо назван сыном Василия Минеевича. День смерти отца не указан.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/074/4/
+0 @S6973@ SOUR
+1 TITL «Новая жизнь», Сузун, 19 мая 1994, № 59, с. 1. «О назначении глав местного самоуправления». Скан НГОНБ
+1 PUBL В списке назначенных по постановлению администрации Сузунского района указан Виталий Васильевич Ревягин по Мышланке.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/059/
+0 @S6974@ SOUR
+1 TITL «Новая жизнь», Сузун, 23 марта 1994, № 35, с. 3. «Отчитывались главные специалисты». Скан НГОНБ
+1 PUBL С. Михайлов. На собрании АОЗТ «Мышланское» глава местной администрации назван Виктором Васильевичем Ревягиным.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/035/3/
+1 NOTE В мае и июне по Мышланке напечатано «Виталий». Возможны разночтение имени или смена руководителя.
+0 @S6975@ SOUR
+1 TITL «Новая жизнь», Сузун, 2 июня 1994, № 65, с. 2. «Прощальные цветы последнего звонка». Скан НГОНБ
+1 PUBL Битковская школа. Первая учительница Мира Васильевна Коромыслова. От родителей выступала Татьяна Михайловна Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/065/2/
+0 @S6976@ SOUR
+1 TITL «Новая жизнь», Сузун, 10 сентября 1994, № 106–108, с. 4. «Торжественная линейка». Скан НГОНБ
+1 PUBL Битковская школа. В числе ветеранов педагогического труда Мирра Васильевна Коромыслова. Написано с двумя «р».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/106,107,108/4/
+0 @S6977@ SOUR
+1 TITL «Новая жизнь», Сузун, 2 апреля 1994, № 40, с. 2. «След на земле». Скан НГОНБ
+1 PUBL В. Майстер о семье Тешко и освоении целины в Битках. Василий Минеевич Ревягин в это время жил в Новосибирске.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/040/2/
+0 @S6978@ SOUR
+1 TITL «Новая жизнь», Сузун, 19 мая 1994, № 59, с. 4. «Соревновались допризывники». Скан НГОНБ
+1 PUBL Александр Немыкин из Мышланки. Победитель забега на 100 метров на районных соревнованиях школьников 7 мая.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/059/4/
+0 @S6979@ SOUR
+1 TITL «Новая жизнь», Сузун, 3 сентября 1994, № 103–105, с. 8. «В передовом коллективе». Скан НГОНБ
+1 PUBL Ферма Плоского. Скотники Василий Александрович и Александр Васильевич Неустроевы. У второго есть тёзки в семье.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/103,104,105/8/
+0 @I7119@ INDI
+1 NAME Маргарита Владимировна /Неустроева/
+2 GIVN Маргарита Владимировна
+2 SURN Неустроева
+2 ROMN Margarita Vladimirovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Margarita Vladimirovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6958@
+0 @I7120@ INDI
+1 NAME Пелагея Ивановна /Неустроева/
+2 GIVN Пелагея Ивановна
+2 SURN Неустроева
+2 ROMN Pelageya Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Ivanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6959@
+1 DEAT Y
+2 SOUR @S6959@
+1 ASSO @I6134@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6959@
+2 SOUR @S5545@
+0 @I7121@ INDI
+1 NAME Сергей /Немыкин/
+2 GIVN Сергей
+2 SURN Немыкин
+2 ROMN Sergey /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6963@
+0 @I7122@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6036@
+0 @I7123@ INDI
+1 NAME Лариса Александровна /Неустроева/
+2 GIVN Лариса Александровна
+2 SURN Неустроева
+2 ROMN Larisa Aleksandrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Larisa Aleksandrovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6965@
+1 FAMS @F6037@
+1 FAMS @F6039@
+0 @I7124@ INDI
+1 NAME Николай Федорович
+2 GIVN Николай Федорович
+2 ROMN Nikolay Fedorovich
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Fedorovich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6965@
+1 FAMS @F6037@
+1 ASSO @I6440@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6965@
+2 SOUR @S6169@
+0 @I7125@ INDI
+1 NAME Оля
+2 GIVN Оля
+2 ROMN Olya
+3 TYPE Cyrillic transliteration
+3 GIVN Olya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6965@
+1 FAMC @F6039@
+0 @I7126@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6039@
+0 @I7127@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6039@
+0 @I7128@ INDI
+1 NAME Иван Васильевич /Машинских/
+2 GIVN Иван Васильевич
+2 SURN Машинских
+2 ROMN Ivan Vasilevich /Mashinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilevich
+3 SURN Mashinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6966@
+1 FAMS @F6038@
+0 @I7129@ INDI
+1 NAME Елена Андреевна /Машинских/
+2 GIVN Елена Андреевна
+2 SURN Машинских
+2 ROMN Elena Andreevna /Mashinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Andreevna
+3 SURN Mashinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6966@
+1 FAMS @F6038@
+0 @I7130@ INDI
+1 NAME Мила Васильевна /Коромыслова/
+2 GIVN Мила Васильевна
+2 SURN Коромыслова
+2 ROMN Mila Vasilevna /Koromyslova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mila Vasilevna
+3 SURN Koromyslova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6971@
+1 FAMC @F5822@
+1 ASSO @I6262@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6971@
+2 SOUR @S6975@
+2 SOUR @S6976@
+2 SOUR @S5832@
+2 SOUR @S5838@
+0 @I7131@ INDI
+1 NAME Александр /Немыкин/
+2 GIVN Александр
+2 SURN Немыкин
+2 ROMN Aleksandr /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6978@
+0 @I7132@ INDI
+1 NAME Татьяна Михайловна /Неустроева/
+2 GIVN Татьяна Михайловна
+2 SURN Неустроева
+2 ROMN Tatyana Mikhaylovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Mikhaylovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6975@
+1 ASSO @I6322@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6975@
+2 SOUR @S6935@
+0 @F6036@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5938@
+1 WIFE @I7122@
+1 MARR Y
+2 SOUR @S6956@
+1 SOUR @S6956@
+1 NOTE Подпись жены, детей и внуков. Имена и число потомков не указаны.
+0 @F6037@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7124@
+1 WIFE @I7123@
+1 MARR Y
+2 SOUR @S6965@
+1 SOUR @S6965@
+0 @F6039@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7123@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7125@
+2 SOUR @S6965@
+3 PAGE С. 3. Оля названа старшей дочерью в описании семьи. Фамилии и отчества в заметке нет.
+1 CHIL @I7126@
+2 SOUR @S6965@
+3 PAGE С. 3. Один из двух других детей в семье из трёх детей. Порядок рождения не указан.
+1 CHIL @I7127@
+2 SOUR @S6965@
+3 PAGE С. 3. Второй из двух неназванных детей. Порядок рождения не указан.
+1 SOUR @S6965@
+1 NOTE Репортаж о семье Ларисы. Николай назван мужем, отцовство отдельно не указано. Проверить по книге Бедрина.
+0 @F6038@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7128@
+1 WIFE @I7129@
+1 CHIL @I6158@
+2 SOUR @S6966@
+3 PAGE С. 1, конец четвёртой и начало пятой колонок письма. Оба названы родителями Галины Ивановны.
+1 SOUR @S6966@
+1 NOTE Фамилия записана в газетной форме «Машинских». Нужно проверить поимённую запись каждого родителя.
 0 TRLR
