@@ -29918,4 +29918,34 @@
 1 _STATUS CONFIRMED
 1 SOUR @S880065@
 2 PAGE Кадр 53, № 46. В графе о родных помета «ж.» перед фамилией Тощеева. Имя сокращено.
+0 @S880067@ SOUR
+1 TITL ЦАМО. Картотека ПРБ 36 ЗСД, д. 9052. Сергей Петрович Лупашин
+1 PUBL ОБД «Мемориал», кадр 3129. Учётная карточка военнослужащего.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=101106953
+1 NOTE https://obd-memorial.ru/html/info.htm?id=101100696&p=3129
+0 @S880068@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 977525, д. 306. Список потерь
+1 PUBL ОБД «Мемориал», кадр 643, л. 99, № 392. Сергей Петрович Лупашин.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=63422381
+1 NOTE https://obd-memorial.ru/html/info.htm?id=63414591&p=643
+0 @I6317@ INDI
+1 NAME Сергей Петрович /Лупашин/
+2 GIVN Сергей Петрович
+2 SURN Лупашин
+2 ROMN Sergey Petrovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Petrovich
+3 SURN Lupashin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S880067@
+1 SOUR @S880068@
+1 ASSO @I6106@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S880067@
+2 SOUR @S880068@
+2 SOUR @S5807@
+2 SOUR @S5814@
 0 TRLR

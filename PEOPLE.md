@@ -915,6 +915,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Максимович Дакунин | Sergey Maksimovich Dakunin | Дакунин Сергей Максимович |
 | Сергей Никитин Брицын | Sergey Nikitin Britsyn | Брицын Сергей Никитин |
 | Сергей Петрович Лукашин | Sergey Petrovich Lukashin | Лукашин Сергей Петрович |
+| Сергей Петрович Лупашин | Sergey Petrovich Lupashin | Лупашин Сергей Петрович |
 | Сергей Покровский |  |  |
 | Сергий Андреевич Волков | Sergiy Andreevich Volkov | Волков Сергий Андреевич |
 | Сергий Васильев Шибанов | Sergiy Vasiliev Shibanov | Шибанов Сергий Васильев |
