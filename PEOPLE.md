@@ -99,6 +99,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексей Федорович Елчанинов | Aleksey Fedorovich Elchaninov | Елчанинов Алексей Федорович |
 | Алексей Феодоров | Aleksey Feodorov |  |
 | Алексей Феодорович | Aleksey Feodorovich |  |
+| Алексей Яковлев | Aleksey Yakovlev |  |
 | Ананий Андреев | Ananiy Andreev |  |
 | Анастасия | Anastasiya |  |
 | Анастасия Афанасьевна | Anastasiya Afanasyevna |  |
@@ -195,6 +196,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Афанасий Никитин | Afanasiy Nikitin |  |
 | Афанасий Степанов Горшков | Afanasiy Stepanov Gorshkov | Горшков Афанасий Степанов |
 | Афанасий Ульянов | Afanasiy Ulyanov |  |
+| Афанасий Яковлев | Afanasiy Yakovlev |  |
 | Афанасья Максимовна Клюкина | Afanasya Maksimovna Klyukina | Клюкина Афанасья Максимовна |
 | Афанасья Максимовна Масленникова |  | Масленникова Афанасья Максимовна |
 | Афимия Яковлева | Afimiya Yakovleva |  |
@@ -203,6 +205,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Борис Григорьевич Горшков | Boris Grigoryevich | Горшков Борис Григорьевич |
 | Борис Петрович Ломанов | Boris Petrovich Lomanov | Ломанов Борис Петрович |
 | Борис Степанович Барышников | Boris Stepanovich Baryshnikov | Барышников Борис Степанович |
+| Борис Стефанов | Boris Stefanov |  |
 | Борис Фёдорович Ломанов | Boris Fyodorovich | Ломанов Борис Фёдорович |
 | Валентин Васильевич Лупашин | Valentin Vasilevich Lupashin | Лупашин Валентин Васильевич |
 | Валентин Павлович Масленников | Valentin Pavlovich Maslennikov | Масленников Валентин Павлович |
@@ -405,7 +408,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евфросиния Нилова | Evfrosiniya Nilova |  |
 | Евфросиния Феодоровна | Evfrosiniya Feodorovna |  |
 | Егор | Egor |  |
+| Егор Алексеевич | Egor Alekseevich |  |
 | Егор Афанасьев | Yegor Afanasyev |  |
+| Егор Борисов | Egor Borisov |  |
 | Егор Давыдов | Yegor Davydov |  |
 | Егор Матвеев Маслеников | Egor Matveev Maslenikov | Маслеников Егор Матвеев |
 | Егор Никифоров | Egor Nikiforov |  |
@@ -495,6 +500,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Ламанов | Ivan Lamanov |  |
 | Иван Львович Шишкин | Ivan Lvovich Shishkin | Шишкин Иван Львович |
 | Иван Максимов Масленников | Ivan Maksimov Maslennikov | Масленников Иван Максимов |
+| Иван Михайлов | Ivan Mikhaylov |  |
 | Иван Нефедов | Ivan Nefedov |  |
 | Иван Николаев | Ivan Nikolayev |  |
 | Иван Никонов | Ivan Nikonov |  |
@@ -588,6 +594,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Константин Степанович Горшков | Konstantin Stepanovich | Горшков Константин Степанович |
 | Константин Тимофеев Ломанов | Konstantin Timofeev Lomanov | Ломанов Константин Тимофеев |
 | Ксения | Kseniya |  |
+| Ксения Борисова | Kseniya Borisova |  |
 | Ксения Васильевна Горшкова | Kseniya Vasilyevna | Горшкова Ксения Васильевна |
 | Ксения Димитриева | Kseniya Dimitrieva |  |
 | Ксения Иванова | Kseniya Ivanova |  |
@@ -686,9 +693,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марья Исаева | Marya Isaeva |  |
 | Марья Карпова | Marya Karpova |  |
 | Марья Максимова | Marya Maksimova |  |
+| Марья Прокопиева | Marya Prokopieva |  |
 | Марья Сергеева | Marya Sergeeva |  |
 | Марья Фролова | Marya Frolova |  |
 | Марья Фёдорова Меринова | Marya Fyodorova Merinova | Меринова Марья Фёдорова |
+| Матвей | Matvey |  |
 | Матвей Ермилов | Matvey Ermilov |  |
 | Матвей Леонтьев | Matvey Leontyev |  |
 | Матвей Нилов | Matvey Nilov |  |
@@ -700,6 +709,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Матрена Никитина | Matrena Nikitina |  |
 | Матрона Евфимиевна Шибанова | Matrona Evfimievna | Шибанова Матрона Евфимиевна |
 | Матрона Михайлова | Matrona Mikhailova |  |
+| Матрона Яковлева | Matrona Yakovleva |  |
 | Матрёна | Matryona |  |
 | Матрёна Андреевна Лупашина | Matryona Andreevna Lupashina | Лупашина Матрёна Андреевна |
 | Матрёна Горбанова | Matryona Gorbanova |  |
@@ -879,6 +889,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Самсон Леонтьевич Храбсков | Samson Leontyevich Khrabskov | Храбсков Самсон Леонтьевич |
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
 | Светлана Отставнова | Svetlana Otstavnova |  |
+| Семен Борисов | Semen Borisov |  |
 | Семён Александров | Semyon Aleksandrov |  |
 | Семён Ермилов | Semyon Ermilov |  |
 | Семён Ильин | Semyon Ilyin |  |
@@ -971,6 +982,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Тихон Иванов | Tikhon Ivanov |  |
 | Трофим Парамонов | Trofim Paramonov |  |
 | Улита Фролова | Ulita Frolova |  |
+| Ульяна Борисова | Ulyana Borisova |  |
 | Ульяна Васильева Щекалева | Ulyana Vasilyeva Shchekaleva | Щекалева Ульяна Васильева |
 | Ульяна Кирилова | Ulyana Kirilova |  |
 | Устина Карповна | Ustina Karpovna |  |
