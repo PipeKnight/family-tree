@@ -648,6 +648,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Димитрий Тимофеев Романов | Dimitriy Timofeyev Romanov | Романов Димитрий Тимофеев |
 | Димитрий Феодоров Брицын | Dimitriy Feodorov Britsyn | Брицын Димитрий Феодоров |
 | Дмитрий Андреевич Молчанов | Dmitriy Andreevich Molchanov | Молчанов Дмитрий Андреевич |
+| Дмитрий Андреевич Неустроев | Dmitriy Andreevich Neustroev | Неустроев Дмитрий Андреевич |
 | Дмитрий Арсенович Неустроев | Dmitriy Arsenovich Neustroev | Неустроев Дмитрий Арсенович |
 | Дмитрий Артемьевич Неустроев | Dmitriy Artemyevich Neustroev | Неустроев Дмитрий Артемьевич |
 | Дмитрий Васильевич Неустроев | Dmitriy Vasilyevich Neustroev | Неустроев Дмитрий Васильевич |
@@ -1790,6 +1791,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Степанида | Stepanida |  |
 | Степанида Ефимова Масленикова | Stepanida Efimova Maslenikova | Масленикова Степанида Ефимова |
 | Степанида Иванова Масленикова | Stepanida Ivanova Maslenikova | Масленикова Степанида Иванова |
+| Степанида Кирилловна Некрасова | Stepanida Kirillovna Nekrasova | Некрасова Степанида Кирилловна |
+| Степанида Кириловна Некрасова | Stepanida Kirilovna Nekrasova | Некрасова Степанида Кириловна |
 | Степанида Федоровна Пирожкова | Stepanida Fedorovna Pirozhkova | Пирожкова Степанида Федоровна |
 | Стефан | Stefan |  |
 | Стефан Иванов | Stefan Ivanov |  |
