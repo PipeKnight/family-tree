@@ -323,6 +323,7 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    "@I6686@": ("Елена Владимировна /Неустроева/", "@S6920@"),
     "@I6924@": ("Таисия Никитична /Малькова/", "@S6762@"),
     # Second settlement list, 1890, GAAK 3/1/825, fol. 182, entry 28.
     "@I6477@": ("Никита Филлипов /Немыкин/", "@S6217@"),
