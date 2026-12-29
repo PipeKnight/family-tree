@@ -37,13 +37,20 @@ class BurialModelTests(unittest.TestCase):
             "p1402": "Федор Павлович Немыкин",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2392", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2392", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
         })
         # OBD 300477360 only gives Bergen-Belsen as the first burial site.
         self.assertEqual(people["p2507"]["name"], "Григорий Севастьянович Неустроев")
         self.assertEqual(people["p2507"]["birth"], {"date": "5 MAY 1898", "place": "Андроново"})
         self.assertEqual(people["p2507"]["death"], {"date": "11 OCT 1943", "place": ""})
         self.assertEqual(people["p2507"]["burial"], {"date": "", "place": "Берген-Бельзен"})
+        # Finnish index p10120 and OBD 262055289 agree on the burial, not a death place.
+        self.assertEqual(people["p2508"]["name"], "Пётр Васильевич Немыкин")
+        self.assertEqual(people["p2508"]["death"], {"date": "29 DEC 1941", "place": ""})
+        self.assertEqual(people["p2508"]["burial"], {"date": "", "place": "Айоссаари, Кеми, Финляндия"})
+        self.assertEqual(people["p2509"]["name"], "Константин Григорьевич Неустроев")
+        self.assertEqual(people["p2509"]["death"], {"date": "30 JUN 1942", "place": "Rasalahti"})
+        self.assertEqual(people["p2509"]["burial"], {"date": "", "place": "Тиенхаара, Выборг"})
         # OBD 261134435 records the memorial at Lavry. The year of birth differs
         # from the 1936 register of special settlers, where no death is recorded.
         self.assertEqual(people["p2500"]["name"], "Владимир Егорович Неустроев")

@@ -26819,6 +26819,14 @@
 1 SOUR @S5359@
 2 PAGE С. 1, «Трактористы соревнуются». Возможное совпадение.
 1 NOTE В мае 1940 г. тракторист Караканской МТС Федор Неустроев работал в «Майской искре» вместе с Савелием Козловым. Совпадает колхоз семьи. Нужны отчество или ведомость бригады.
+1 OCCU Крестьянин, тракторист
+2 SOUR @S7065@
+3 PAGE Строка 338, p10318. Neustrojev Fjodor Ivanovitš. Поля ammatti1 и ammatti2, talonpoika, traktorinkuljettaja.
+1 NOTE Профессия подтверждена финским указателем. Газета 1940 г. не называет отчества тракториста из «Майской искры».
+2 SOUR @S5359@
+2 SOUR @S7065@
+1 SOUR @S7065@
+2 PAGE Строка 338. Кладбище организационного лагеря № 1, Настола. Место смерти отдельно не локализовано.
 1 FAMS @F5753@
 1 FAMS @F5754@
 1 FAMC @F5761@
@@ -26835,6 +26843,10 @@
 3 PAGE Д. 44, л. 188, строка 1
 2 SOUR @S5668@
 3 PAGE С. 175. В графе «Надо» стоит 1908 г. По карточке Ö-5486 август 1910 г., по похозяйственной книге 1910 г.
+2 SOUR @S7065@
+3 PAGE Строка 338. Artamonova kylä, 1910-08-00. День неизвестен.
+2 SOUR @S7066@
+3 PAGE С. 12. В объявлении о поиске родных названы 1910 г. и с. Горбуниха. В карточке пленного там жила жена.
 1 DEAT
 2 DATE 4 JAN 1942
 2 SOUR @S5341@
@@ -26843,6 +26855,8 @@
 3 PAGE Дата смерти
 2 SOUR @S5668@
 3 PAGE С. 175. Умер в плену 4 января 1942 г.
+2 SOUR @S7065@
+3 PAGE Строка 338. Умер в пути в организационный лагерь № 1 (kuolinpaikka1, «matkalla 1. Järjestelyleirille»).
 1 BURI
 2 PLAC Настола, Финляндия
 1 SOUR @S5668@
@@ -26864,9 +26878,11 @@
 2 _MILITARY Y
 2 TYPE Пленение
 2 DATE 3 OCT 1941
-2 _PUBLIC_DETAIL Рядовой 1068-го стрелкового полка. Пленён под Петрозаводском. В карточке Ö-5486 названы родители и жена в Горбунихе.
+2 _PUBLIC_DETAIL Тракторист. Рядовой 1068-го стрелкового полка. Пленён под Петрозаводском. В карточке Ö-5486 названы родители и жена в Горбунихе.
 2 SOUR @S5341@
 3 PAGE Кадр 433, графы 8–10
+2 SOUR @S7065@
+3 PAGE Строка 338. Ö-5486/4, Kuori 685. Petroskoi seutu, JvR 1068, P 3, K 7.
 1 NOTE В уточнениях Книги Памяти 2003 г. год рождения изменён с 1910 на 1908. Основание поправки не указано.
 1 SOUR @S6888@
 0 @I5946@ INDI
@@ -60856,4 +60872,401 @@
 3 CONT Сначала уточнить, какое Андроново указано у пленного. Сверить сведения о семье по анкете 1917 г.
 2 SOUR @S7063@
 2 SOUR @S7061@
+0 @S7065@ SOUR
+1 TITL Kansallisarkisto. Suomi, sotavangit ja ihmisluovutukset 1939–1955
+1 PUBL База Национального архива Финляндии. Версия 1, DOI 10.5281/zenodo.12793574, лист Luovutetut_jatkosota.
+1 NOTE https://zenodo.org/records/12793574
+1 NOTE Строки 135, 338 и 339 с учётом заголовка. Индекс. Данные могут восходить к тем же карточкам, что и в ОБД.
+0 @S7066@ SOUR
+1 TITL С. Сергуняев. Не должно быть безвестных героев
+1 PUBL «Новая жизнь» (Сузун), 22 июня 2002 г., № 25 (8682), с. 12. Скан НГОНБ.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2002/025/12/
+0 @S7067@ SOUR
+1 TITL ОБД «Мемориал», № 91661807. Пётр Васильевич Немыкин
+1 PUBL Национальный архив Финляндии, РГВА. Финские лагеря советских военнопленных. Умершие в плену 1941–1944. Д. 82.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=91661807
+1 NOTE Индекс. Образ документа не прочитан.
+0 @S7069@ SOUR
+1 TITL ОБД «Мемориал», № 91661978. Константин Григорьевич Неустроев
+1 PUBL Национальный архив Финляндии, РГВА. Финские лагеря советских военнопленных. Умершие в плену 1941–1944. Д. 82.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=91661978
+1 NOTE Индекс. Образ документа не прочитан.
+0 @S7068@ SOUR
+1 TITL ОБД «Мемориал», № 262055289. Пётр Васильевич Немыкин
+1 PUBL Именной указатель захоронения. Финляндия, Кеми, Айоссаари.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=262055289
+0 @S7070@ SOUR
+1 TITL ГААК. Перепись 1917 г. Неустроев Григорий Адрианович
+1 PUBL Именной указатель № 680312955. Павловское, Павловская волость, Барнаульский уезд. Состав двора не прочитан.
+1 NOTE https://altarchives.ru/census1917/680312955
+0 @I7198@ INDI
+1 NAME Пётр Васильевич /Немыкин/
+2 GIVN Пётр Васильевич
+2 SURN Немыкин
+2 ROMN Pjotr Vasiljevitš /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Pjotr Vasiljevitš
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7067@
+1 BIRT
+2 DATE 5 OCT 1906
+2 PLAC посёлок Соропятск
+2 SOUR @S7067@
+3 PAGE Название по указателю. Отождествление с Сыропятской не установлено.
+2 SOUR @S7065@
+3 PAGE Строка 135, p10120. Altai aluepiiri, Soropjatsk kauppala.
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пленение
+2 DATE 13 SEP 1941
+2 _PUBLIC_DETAIL Рядовой 3-го стрелкового полка. Пленён на Свири. Номер Ö-5149.
+2 SOUR @S7067@
+2 SOUR @S7065@
+3 PAGE Строка 135. Syväri, Ö-5149/4, Kuori 8725.
+1 OCCU Заведующий складом
+2 SOUR @S7065@
+3 PAGE Строка 135, ammatti1, varastonhoitaja
+1 DEAT
+2 DATE 29 DEC 1941
+2 SOUR @S7067@
+2 SOUR @S7065@
+3 PAGE Строка 135, kuolinpaiva1. Место смерти не указано.
+1 BURI
+2 PLAC Айоссаари, Кеми, Финляндия
+1 SOUR @S7068@
+2 PAGE Совпадают ФИО и обе даты. Место захоронения — Кеми, Айоссаари.
+1 SOUR @S7065@
+2 PAGE Строка 135, hautauspaikka1. Lapin lääni, Kemi, Ajossaari.
+1 NOTE В указателе пленных первичным местом погребения названа Настола. Дата погребения и факт переноса не установлены.
+2 SOUR @S7067@
+0 @I7199@ INDI
+1 NAME Константин Григорьевич /Неустроев/
+2 GIVN Константин Григорьевич
+2 SURN Неустроев
+2 ROMN Konstantin Grigorjevitš /Neustrojev/
+3 TYPE Cyrillic transliteration
+3 GIVN Konstantin Grigorjevitš
+3 SURN Neustrojev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7069@
+1 BIRT
+2 DATE 25 SEP 1906
+2 PLAC Павловск
+2 SOUR @S7069@
+3 PAGE В указателе «Алтайский край, р.п. Павловск». Исторический статус не уточнён.
+2 SOUR @S7065@
+3 PAGE Строка 339, p10319. Altai aluepiiri.
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пленение
+2 DATE 2 SEP 1941
+2 _PUBLIC_DETAIL Рядовой 708-го стрелкового полка 15-й стрелковой дивизии. Пленён в Выборге. Номер VI-2443.
+2 SOUR @S7069@
+2 SOUR @S7065@
+3 PAGE Строка 339. Viipuri, VI-2443/4, Kuori 11053.
+1 OCCU Изготовитель валяной обуви
+2 SOUR @S7065@
+3 PAGE Строка 339, ammatti1, huopatossuntekijä
+1 DEAT
+2 DATE 30 JUN 1942
+2 PLAC Rasalahti
+2 SOUR @S7065@
+3 PAGE Строка 339, kuolinpaikka1 и kuolinpaiva1
+2 SOUR @S7069@
+3 PAGE Дата смерти
+1 BURI
+2 PLAC Тиенхаара, Выборг
+1 SOUR @S7065@
+2 PAGE Строка 339, hautauspaikka1. Viipuri, Tienhaara, Tienhaaran hautausmaa.
+1 SOUR @S7069@
+2 PAGE Селезнево (Тиенхаара), могила № 1598.
+1 ASSO @I7200@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE В Павловском в 1917 г. записан Григорий. У Константина в ОБД отчество Григорьевич и место рождения Павловск.
+3 CONT В селе были другие Неустроевы. Возраст и состав семьи Григория неизвестны. Нужна запись о рождении за 1906 г.
+2 SOUR @S7069@
+2 SOUR @S7070@
+0 @I7200@ INDI
+1 NAME Григорий Адрианович /Неустроев/
+2 GIVN Григорий Адрианович
+2 SURN Неустроев
+2 ROMN Grigoriy Adrianovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Adrianovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7070@
+0 @S7071@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 3. Яков Васильевич Беседин
+1 PUBL «Бессмертный барак», публикация № 1875291. Мышланка, май 1931 г. Перечислены жена и семеро детей.
+1 NOTE https://bessmertnybarak.com/books/person/1875291/
+1 NOTE У жены и детей фамилии в перечне не повторены. Отчества детей образованы по имени Якова.
+0 @S7072@ SOUR
+1 TITL ГАНО. Яков Васильевич Беседин, 1884
+1 PUBL Карточка № 384210 по тому 3 Книги памяти. Совпадают ФИО, год рождения и месяц высылки.
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/384210/
+1 NOTE Указан Карасукский район. В тексте книги он относится к следующей записи, Екатерине Леонтьевне Бесединой.
+0 @S7073@ SOUR
+1 TITL ГААК. Яков Васильевич Беседин. Мышланское, 1917
+1 PUBL Именной указатель, Битковская волость. Год поселения 1897. Дело для проверки состава семьи — ф. 233, оп. 1, д. 232.
+1 NOTE https://altarchives.ru/census1917/672770235
+0 @S7074@ SOUR
+1 TITL С. Колточихина. Строила купчиха для себя, а получилось — для людей
+1 PUBL «Новая жизнь», Сузун, № 35, 30 августа 2003 г., с. 10. Скан НГОНБ. Воспоминания Марии Кирилловны Коноваловой.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2003/035/10/
+1 NOTE Свидетельство о семье в Битках. Год изъятия дома приблизительный. Решение о высылке не приведено.
+0 @I7201@ INDI
+1 NAME Яков Васильевич /Беседин/
+2 GIVN Яков Васильевич
+2 SURN Беседин
+2 ROMN Yakov Vasilevich /Besedin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Vasilevich
+3 SURN Besedin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7071@
+1 SOUR @S7072@
+1 BIRT
+2 DATE 1884
+2 SOUR @S7071@
+1 FAMS @F6056@
+1 FAMS @F6057@
+1 ASSO @I7210@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE ФИО и селение совпадают. В указателе 1917 г. указан год поселения, возраст неизвестен.
+3 CONT Сверить состав двора с именами жены Пелагеи, Евгения и Анны в Книге памяти.
+2 SOUR @S7071@
+2 SOUR @S7073@
+0 @I7202@ INDI
+1 NAME Пелагея Романовна
+2 GIVN Пелагея Романовна
+2 ROMN Pelageya Romanovna
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Romanovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7071@
+1 BIRT
+2 DATE 1884
+2 SOUR @S7071@
+1 FAMS @F6056@
+0 @I7203@ INDI
+1 NAME Евгений Яковлевич
+2 GIVN Евгений Яковлевич
+2 ROMN Evgeniy Yakovlevich
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniy Yakovlevich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7071@
+1 BIRT
+2 DATE 1912
+2 SOUR @S7071@
+1 FAMC @F6057@
+0 @I7204@ INDI
+1 NAME Анна Яковлевна
+2 GIVN Анна Яковлевна
+2 ROMN Anna Yakovlevna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Yakovlevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7071@
+1 BIRT
+2 DATE 1916
+2 SOUR @S7071@
+1 FAMC @F6057@
+0 @I7205@ INDI
+1 NAME Николай Яковлевич
+2 GIVN Николай Яковлевич
+2 ROMN Nikolay Yakovlevich
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Yakovlevich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7071@
+1 BIRT
+2 DATE 1920
+2 SOUR @S7071@
+1 FAMC @F6057@
+0 @I7206@ INDI
+1 NAME Анастасия Яковлевна
+2 GIVN Анастасия Яковлевна
+2 ROMN Anastasiya Yakovlevna
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Yakovlevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7071@
+1 BIRT
+2 DATE 1921
+2 SOUR @S7071@
+1 FAMC @F6057@
+0 @I7207@ INDI
+1 NAME Дарья Яковлевна
+2 GIVN Дарья Яковлевна
+2 ROMN Darya Yakovlevna
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Yakovlevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7071@
+1 FAMC @F6057@
+0 @I7208@ INDI
+1 NAME Василий Яковлевич
+2 GIVN Василий Яковлевич
+2 ROMN Vasiliy Yakovlevich
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Yakovlevich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7071@
+1 FAMC @F6057@
+0 @I7209@ INDI
+1 NAME Вера Яковлевна
+2 GIVN Вера Яковлевна
+2 ROMN Vera Yakovlevna
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Yakovlevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7071@
+1 FAMC @F6057@
+0 @I7210@ INDI
+1 NAME Яков Васильевич /Беседин/
+2 GIVN Яков Васильевич
+2 SURN Беседин
+2 ROMN Yakov Vasilevich /Besedin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Vasilevich
+3 SURN Besedin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7073@
+0 @I7211@ INDI
+1 NAME Вера /Кабанова/
+2 GIVN Вера
+2 SURN Кабанова
+2 ROMN Vera /Kabanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera
+3 SURN Kabanova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7074@
+1 FAMC @F6058@
+1 FAMS @F6059@
+1 FAMS @F6060@
+0 @I7212@ INDI
+1 NAME Неизвестно /Смирнова/
+2 SURN Смирнова
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7074@
+1 FAMC @F6058@
+0 @I7213@ INDI
+1 NAME Федор
+2 GIVN Федор
+2 ROMN Fedor
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7074@
+1 FAMS @F6059@
+0 @I7214@ INDI
+1 NAME Нюра
+2 GIVN Нюра
+2 ROMN Nyura
+3 TYPE Cyrillic transliteration
+3 GIVN Nyura
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7074@
+1 FAMC @F6060@
+0 @I7215@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6060@
+0 @F6056@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7201@
+1 WIFE @I7202@
+1 MARR Y
+2 SOUR @S7071@
+3 PAGE Пелагея Романовна названа женой Якова Васильевича.
+1 SOUR @S7071@
+0 @F6057@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7201@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7203@
+2 SOUR @S7071@
+3 PAGE Семья Якова Васильевича Беседина, дети, позиция 1.
+1 CHIL @I7204@
+2 SOUR @S7071@
+3 PAGE Семья Якова Васильевича Беседина, дети, позиция 2.
+1 CHIL @I7205@
+2 SOUR @S7071@
+3 PAGE Семья Якова Васильевича Беседина, дети, позиция 3.
+1 CHIL @I7206@
+2 SOUR @S7071@
+3 PAGE Семья Якова Васильевича Беседина, дети, позиция 4.
+1 CHIL @I7207@
+2 SOUR @S7071@
+3 PAGE Семья Якова Васильевича Беседина, дети, позиция 5.
+1 CHIL @I7208@
+2 SOUR @S7071@
+3 PAGE Семья Якова Васильевича Беседина, дети, позиция 6.
+1 CHIL @I7209@
+2 SOUR @S7071@
+3 PAGE Семья Якова Васильевича Беседина, дети, позиция 7.
+1 SOUR @S7071@
+2 PAGE В списке детей не указано, кто их мать.
+0 @F6058@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I7211@
+2 SOUR @S7074@
+1 CHIL @I7212@
+2 SOUR @S7074@
+1 SOUR @S7074@
+2 PAGE С. 10, последняя колонка статьи. Коновалова называет Кабанову и Смирнову родными сёстрами.
+0 @F6059@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7213@
+1 WIFE @I7211@
+1 MARR Y
+2 SOUR @S7074@
+3 PAGE По рассказу Марии Кирилловны, Вера вышла замуж за своего работника Федора.
+1 SOUR @S7074@
+0 @F6060@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7211@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7214@
+2 SOUR @S7074@
+3 PAGE С. 10. Коновалова нянчила детей Нюры, одной из дочерей Веры.
+1 CHIL @I7215@
+2 SOUR @S7074@
+3 PAGE Вторая взрослая дочь по имени не названа.
+1 SOUR @S7074@
+2 PAGE Отец дочерей не указан.
 0 TRLR
