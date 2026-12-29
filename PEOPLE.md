@@ -187,6 +187,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Степановна Барышникова | Anna Stepanovna | Барышникова Анна Степановна |
 | Анна Фаддеевна Лупашина | Anna Faddeevna Lupashina | Лупашина Анна Фаддеевна |
 | Анна Федорова | Anna Fedorova |  |
+| Анна Федорова Вырубова | Anna Fedorova Vyrubova | Вырубова Анна Федорова |
 | Анна Филиппова | Anna Filippova |  |
 | Антон |  |  |
 | Антон | Anton |  |
@@ -749,7 +750,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марья Фролова | Marya Frolova |  |
 | Марья Фёдорова Меринова | Marya Fyodorova Merinova | Меринова Марья Фёдорова |
 | Матвей | Matvey |  |
-| Матвей Воробьев | Matvey Vorobyev |  |
+| Матвей Вырубов | Matvey Vyrubov |  |
 | Матвей Ермилов | Matvey Ermilov |  |
 | Матвей Леонтьев | Matvey Leontyev |  |
 | Матвей Нилов | Matvey Nilov |  |
@@ -904,6 +905,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Иванова | Pelagiya Ivanova |  |
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
 | Петр Замыцкий | Petr Zamytskiy |  |
+| Петр Матвеев Вырубов | Petr Matveev Vyrubov | Вырубов Петр Матвеев |
 | Платон Ильин | Platon Ilyin |  |
 | Понкрат Спиридонов | Ponkrat Spiridonov |  |
 | Потап Никитин | Potap Nikitin |  |
