@@ -53545,6 +53545,12 @@
 2 PLAC Успенка
 2 SOUR @S6741@
 1 NOTE Район и область в наградной картотеке названы по позднему делению. Связь с Битками не установлена.
+1 EVEN
+2 _MILITARY Y
+2 TYPE Орден Отечественной войны II степени
+2 DATE 6 APR 1985
+2 _PUBLIC_DETAIL Дата наградного документа № 86. День вручения неизвестен.
+2 SOUR @S6741@
 0 @I6895@ INDI
 1 NAME Трофим Григорьевич /Немыкин/
 2 GIVN Трофим Григорьевич
@@ -53622,6 +53628,8 @@
 1 PUBL Указатель Поиск.Ре, № 1512830885. Успенка Ижморского района. Орден Отечественной войны II степени.
 1 NOTE https://poisk.re/awards/anniversaries/1512830885
 1 NOTE 06.04.1985 в указателе относится к представлению. География поздняя. Подлинник карточки не просмотрен.
+1 NOTE https://podvignaroda.ru/?#id=1512830885&tab=navDetailManUbil
+1 NOTE В «Подвиге народа» 06.04.1985 обозначено как дата наградного документа № 86.
 0 @S6742@ SOUR
 1 TITL Трофим Григорьевич Немыкин. ЦАМО, ф. 58, оп. 818883, д. 894
 1 PUBL ОБД № 1950298. Скан 327, № 2, 415 сд. Ижморский РВК. В графе 10 Успенский сельсовет, «Немыкин Григор…».
@@ -65323,6 +65331,8 @@
 2 _PUBLIC_DETAIL Приказ № 01. Младший сержант, командир орудия 3-й батареи 372-го отдельного истребительно-противотанкового дивизиона.
 2 SOUR @S7221@
 1 NOTE В наградном листе в РККА с 29.06.1941, в учётной карточке с 1938 г. Ижморский РВК.
+1 NOTE В списке ветеранов есть полный тёзка 15.06.1916 г. р. Село не указано. Сверить день рождения по метрике.
+2 SOUR @S7439@
 0 @I7341@ INDI
 1 NAME Татьяна Григорьевна /Немыкина/
 2 GIVN Татьяна Григорьевна
@@ -71721,4 +71731,157 @@
 1 NOTE https://docs.historyrussia.org/ru/nodes/390182-postanovlenie-vserossiyskogo-tsentralnogo-ispolnitelnogo-komiteta-o-perechislenii-bitkovskogo-rayona-iz-kamenskogo-okruga-sibirskogo-kraya-v-novo-sibirskiy-okrug-togo-zhe-kraya-26-sentyabrya-1927-g
 1 NOTE В Ново-Сибирский округ передан Битковский район без Бобровского и Мышланского сельсоветов.
 1 NOTE Оба исключённых сельсовета отнесены к Сузунскому району Каменского округа.
+0 @S7434@ SOUR
+1 TITL ЦАМО. Юбилейная картотека, шкаф 41, ящик 20. Николай Максимович Немыкин
+1 PUBL «Подвиг народа», запись 1512830769, д. Михайловка Горьковского района Омской области, 1925.
+1 NOTE https://podvignaroda.ru/?#id=1512830769&tab=navDetailManUbil
+1 NOTE https://poisk.re/awards/anniversaries/1512830769
+1 NOTE Два указателя одной награды. Дата документа НР-86 по «Подвигу народа». Родители не указаны.
+0 @S7435@ SOUR
+1 TITL Исторический архив Омской области, Р-580/4/1057, л. 689. Николай Максимович Немыкин
+1 PUBL Индексированный текст «ЗАГС-Рождение». Д. Михайловка, 1925. Номер акта и родители не проверены.
+1 NOTE https://lk.iaoo.ru/database/1?page=13425&sort=-code
+0 @S7436@ SOUR
+1 TITL Исторический архив Омской области, Р-580/4/582, л. 14. Николай Максимович Немыкин
+1 PUBL Индексированный текст «ЗАГС-Рождение». Д. Михайловка, 1925. Нужно сравнить с делом 1057, л. 689.
+1 NOTE https://lk.iaoo.ru/database/1?page=4993&sort=-code
+0 @S7437@ SOUR
+1 TITL «Победители», Омская область. Список на начало 2005 года, Ней–Неу
+1 PUBL Николай Максимович Немыкин, 05.05.1925. Без места рождения. Требуется сверка с актом.
+1 NOTE https://www.pobediteli.ru/russia/sibir/omskaya/n/nejj-neu/index.html
+0 @S7438@ SOUR
+1 TITL ЦАМО. Юбилейная картотека, шкаф 41, ящик 20. Федор Максимович Немыкин
+1 PUBL «Подвиг народа», запись 1512830881. С. Новопокровка Горьковского района Омской области, 1919.
+1 NOTE https://podvignaroda.ru/?#id=1512830881&tab=navDetailManUbil
+1 NOTE https://poisk.re/awards/anniversaries/1512830881
+1 NOTE Дата документа НР-86 по «Подвигу народа». Место рождения отличается от записи о потере № 52590448.
+0 @S7439@ SOUR
+1 TITL «Победители», Кемеровская область. Список на начало 2005 года, Нем–Неш
+1 PUBL Тихон Николаевич Немыкин, 15.06.1916. Без места рождения и сведений о семье.
+1 NOTE https://www.pobediteli.ru/russia/sibir/kemerovskaya/n/nem-nesh/index.html
+0 @S7440@ SOUR
+1 TITL ЦАМО. Именные списки 846-го стрелкового полка. Яков Максимович Немыкин
+1 PUBL Ф. 7497, оп. 109082с, д. 1 и 13, оп. 109083с, д. 15. Прочитаны электронные указатели.
+1 NOTE https://poisk.re/person/nominal/4503874
+1 NOTE https://poisk.re/person/nominal/4577424
+1 NOTE https://poisk.re/person/nominal/5607148
+1 NOTE В д. 13 Студенный, в д. 15 Студеный и сокращение «Максим.». Легостаевский РВК.
+0 @S7441@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 682526, д. 523. Приказ 846 сп № 011/н от 15.03.1943
+1 PUBL «Подвиг народа», кадры 1 и 6, п. 15. Яков Максимович Немыкин, 1901.
+1 NOTE https://podvignaroda.ru/?#id=16363219&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=16363240&tab=navDetailManAward
+0 @S7442@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 686044, д. 1988. Приказ 846 сп № 8/н от 27.01.1944
+1 PUBL «Подвиг народа», кадры 1 и 5, п. 5. Яков Максимович Немыкин, 1901. Год призыва 1941.
+1 NOTE https://podvignaroda.ru/?#id=19001045&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=19001063&tab=navDetailManAward
+0 @S7443@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 690306, д. 3211. Приказ 846 сп № 29/н от 13.05.1944
+1 PUBL «Подвиг народа», кадры 1 и 4, п. 12. Яков Максимович Немыкин, 1901. Год призыва 1942.
+1 NOTE https://podvignaroda.ru/?#id=43452826&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=43452842&tab=navDetailManAward
+0 @S7444@ SOUR
+1 TITL ГАТО, ф. 196, оп. 15, д. 11, л. 383–384. Посёлок Бобровский, участок Фирсовский
+1 PUBL Выписка на ВГД. Список проверен 24.09.1915. Л. 384, № 11, Лукьян Максимов Немыкин.
+1 NOTE https://forum.vgd.ru/post/8338/170737/p5352937.htm#pp5352937
+1 NOTE Водворение 07.08.1911, распоряжение о перечислении 27.09.1911 № 99158. Вторая мужская душа не названа.
+0 @I7614@ INDI
+1 NAME Николай Максимович /Немыкин/
+2 GIVN Николай Максимович
+2 SURN Немыкин
+2 ROMN Nikolay Maksimovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Maksimovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7434@
+1 SOUR @S7435@
+1 SOUR @S7436@
+1 SOUR @S7437@
+1 ASSO @I7325@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7434@
+2 SOUR @S7212@
+0 @I7615@ INDI
+1 NAME Федор Максимович /Немыкин/
+2 GIVN Федор Максимович
+2 SURN Немыкин
+2 ROMN Fedor Maksimovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Maksimovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7438@
+1 BIRT
+2 DATE 1919
+2 PLAC село Новопокровка
+2 SOUR @S7438@
+3 PAGE По юбилейной картотеке. Деление на район и область позднейшее.
+1 ASSO @I7325@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Совпали ФИО и год. В донесении указана Михайловка Ново-Покровского сельсовета. Нужна проверка по семье.
+2 SOUR @S7438@
+2 SOUR @S7212@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Орден Отечественной войны II степени
+2 DATE 6 APR 1985
+2 _PUBLIC_DETAIL Дата наградного документа № НР-86. День вручения неизвестен.
+2 SOUR @S7438@
+0 @I7616@ INDI
+1 NAME Яков Максимович /Немыкин/
+2 GIVN Яков Максимович
+2 SURN Немыкин
+2 ROMN Yakov Maksimovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Maksimovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7440@
+1 BIRT
+2 DATE 1901
+2 PLAC посёлок Студенный
+2 SOUR @S7440@
+3 PAGE Д. 13. В д. 15 указано «Студеный». Требуется проверить название на год рождения.
+1 NOTE В списках д. 1 и 15 указан август 1941 г. В двух приказах год призыва различается.
+2 SOUR @S7440@
+2 SOUR @S7442@
+2 SOUR @S7443@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За отвагу»
+2 DATE 15 MAR 1943
+2 _PUBLIC_DETAIL Старший сержант 846-го стрелкового полка. Приказ № 011/н, п. 15.
+2 SOUR @S7441@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За боевые заслуги»
+2 DATE 27 JAN 1944
+2 _PUBLIC_DETAIL Командир отделения транспортной роты 846-го стрелкового полка. Приказ № 8/н, п. 5.
+2 SOUR @S7442@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За боевые заслуги»
+2 DATE 13 MAY 1944
+2 _PUBLIC_DETAIL 846-й стрелковый полк. Приказ № 29/н, п. 12. Доставка боеприпасов на подступах к Севастополю.
+2 SOUR @S7443@
+0 @I7617@ INDI
+1 NAME Лукьян Максимов /Немыкин/
+2 GIVN Лукьян Максимов
+2 SURN Немыкин
+2 ROMN Lukyan Maksimov /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Lukyan Maksimov
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7444@
 0 TRLR
