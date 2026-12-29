@@ -27,6 +27,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Агриппина Иванова Смирнова | Agrippina Ivanova Smirnova | Смирнова Агриппина Иванова |
 | Агриппина Ивановна Смирнова | Agrippina Ivanovna Smirnova | Смирнова Агриппина Ивановна |
 | Агриппина Тимофеевна Ломанова | Agrippina Timofeyevna | Ломанова Агриппина Тимофеевна |
+| Аделаида Александровна Горемыкина | Adelaida Aleksandrovna Goremykina | Горемыкина Аделаида Александровна |
+| Аделаида Поликарповна Замыцкая | Adelaida Polikarpovna Zamytskaya | Замыцкая Аделаида Поликарповна |
 | Акилина Артемонова | Akilina Artemonova |  |
 | Акилина Васильева Сапожникова | Akilina Vasilyeva Sapozhnikova | Сапожникова Акилина Васильева |
 | Акилина Михайлова | Akilina Mikhailova |  |
@@ -38,11 +40,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Акулина Васильева | Akulina Vasilyeva |  |
 | Александр | Aleksandr |  |
 | Александр Александрович | Aleksandr Aleksandrovich |  |
+| Александр Александрович Горемыкин | Aleksandr Aleksandrovich Goremykin | Горемыкин Александр Александрович |
 | Александр Андреев | Aleksandr Andreev |  |
 | Александр Афанасьевич Молчанов | Aleksandr Afanasyevich Molchanov | Молчанов Александр Афанасьевич |
 | Александр Васильевич Барышников | Aleksandr Vasilyevich Baryshnikov | Барышников Александр Васильевич |
 | Александр Димитриев | Aleksandr Dimitriev |  |
 | Александр Дмитриев | Aleksandr Dmitriev |  |
+| Александр Дмитриевич Горемыкин | Aleksandr Dmitrievich Goremykin | Горемыкин Александр Дмитриевич |
 | Александр Дмитриевич Соловьев | Aleksandr Dmitrievich Solovyev | Соловьев Александр Дмитриевич |
 | Александр Ефимов | Aleksandr Efimov |  |
 | Александр Иванов | Aleksandr Ivanov |  |
@@ -225,6 +229,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Варвара Григорьева | Varvara Grigoreva |  |
 | Варвара Дмитриева | Varvara Dmitrieva |  |
 | Варвара Евлампиева | Varvara Evlampieva |  |
+| Варвара Николаевна Горемыкина | Varvara Nikolaevna Goremykina | Горемыкина Варвара Николаевна |
+| Варвара Николаевна Судовщикова | Varvara Nikolaevna Sudovshchikova | Судовщикова Варвара Николаевна |
 | Варвара Никонова | Varvara Nikonova |  |
 | Варвара Сергеева | Varvara Sergeeva |  |
 | Варвара Степанова | Varvara Stepanova |  |
@@ -282,6 +288,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
 | Владимир Николаев | Vladimir Nikolayev |  |
 | Владимир Обозный |  |  |
+| Всеволод Александрович Горемыкин | Vsevolod Aleksandrovich Goremykin | Горемыкин Всеволод Александрович |
 | Гавриил | Gavriil |  |
 | Гавриил Александрович Молчанов | Gavriil Aleksandrovich Molchanov | Молчанов Гавриил Александрович |
 | Гавриил Алексеевич Волков | Gavriil Alekseevich Volkov | Волков Гавриил Алексеевич |
@@ -355,8 +362,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Андреевич Молчанов | Dmitriy Andreevich Molchanov | Молчанов Дмитрий Андреевич |
 | Дмитрий Дмитриевич Молчанов | Dmitriy Dmitrievich Molchanov | Молчанов Дмитрий Дмитриевич |
 | Дмитрий Евгеньевич | Dmitriy Evgenyevich |  |
+| Дмитрий Иванович Горемыкин | Dmitriy Ivanovich Goremykin | Горемыкин Дмитрий Иванович |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
+| Дмитрий Петров Замыцкий | Dmitriy Petrov Zamytskiy | Замыцкий Дмитрий Петров |
+| Дмитрий Петрович Замыцкий | Dmitriy Petrovich Zamytskiy | Замыцкий Дмитрий Петрович |
 | Дмитрий Петрович Мац | Dmitriy Petrovich Mats | Мац Дмитрий Петрович |
 | Дмитрий Покровский |  |  |
 | Дмитрий Сергеев | Dmitriy Sergeev |  |
@@ -433,6 +443,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елена Артемьева | Elena Artemyeva |  |
 | Елена Васильева | Elena Vasilyeva |  |
 | Елена Дмитриевна | Elena Dmitrievna |  |
+| Елена Дмитриевна Горемыкина | Elena Dmitrievna Goremykina | Горемыкина Елена Дмитриевна |
+| Елена Дмитриевна Замыцкая | Elena Dmitrievna Zamytskaya | Замыцкая Елена Дмитриевна |
 | Елена Никифоровна Волкова | Elena Nikiforovna Volkova | Волкова Елена Никифоровна |
 | Елена Никифоровна Киркина | Elena Nikiforovna Kirkina | Киркина Елена Никифоровна |
 | Елена Степанова | Elena Stepanova |  |
@@ -488,6 +500,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Григорьев | Ivan Grigoryev |  |
 | Иван Давыдов Фокин | Ivan Davydov Fokin | Фокин Иван Давыдов |
 | Иван Дмитриев | Ivan Dmitriev |  |
+| Иван Дмитриевич Горемыкин | Ivan Dmitrievich Goremykin | Горемыкин Иван Дмитриевич |
 | Иван Евгеньевич | Ivan Evgenyevich |  |
 | Иван Ермилов | Ivan Ermilov |  |
 | Иван Ермилов Сурков | Ivan Ermilov Surkov | Сурков Иван Ермилов |
@@ -790,6 +803,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Васильевич Лупашин | Nikolai Vasilevich | Лупашин Николай Васильевич |
 | Николай Григорьев сын Замыцкой | Nikolay Grigoryev syn Zamytskoy | Замыцкой Николай Григорьев сын |
 | Николай Григорьевич Замыцкий | Nikolay Grigoryevich Zamytskiy | Замыцкий Николай Григорьевич |
+| Николай Дмитриевич Горемыкин | Nikolay Dmitrievich Goremykin | Горемыкин Николай Дмитриевич |
 | Николай Ефимов | Nikolay Efimov |  |
 | Николай Ефремов | Nikolay Efremov |  |
 | Николай Иванов | Nikolay Ivanov |  |
@@ -871,6 +885,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пётр Алексеевич Кулагин | Pyotr Alekseevich | Кулагин Пётр Алексеевич |
 | Пётр Васильев | Pyotr Vasilyev |  |
 | Пётр Григорьевич Замыцкий | Pyotr Grigoryevich Zamytskiy | Замыцкий Пётр Григорьевич |
+| Пётр Дмитриевич Замыцкий | Pyotr Dmitrievich Zamytskiy | Замыцкий Пётр Дмитриевич |
 | Пётр Дмитриевич Мац | Petr Dmitrievich Mats | Мац Пётр Дмитриевич |
 | Пётр Евдокимович Волков | Pyotr Evdokimovich | Волков Пётр Евдокимович |
 | Пётр Евфимиевич Шибанов | Pyotr Yefimiyevich | Шибанов Пётр Евфимиевич |

@@ -29925,4 +29925,415 @@
 2 SOUR @S5836@
 2 SOUR @S5816@
 2 SOUR @S5814@
+0 @S5837@ SOUR
+1 TITL С. Гольдфарб. Новый начальник края. Краевед Приангарья, № 2, 2017
+1 PUBL С. 96, 100–101, 103. Семья Замыцких и Горемыкиных. Опубликованы выписки о крещениях в Одессе. Оригиналы не проверены.
+1 NOTE https://s.siteapi.org/8479d4edddc31b3/docs/fee2c03b4645953e25e15df29709173ecdca6b5c.pdf#page=99
+0 @S5838@ SOUR
+1 TITL Список генеральских чинов российской императорской армии и флота
+1 PUBL Алфавитный список. Замыцкие Дмитрий Петрович и Пётр Дмитриевич. Справочник о чинах и датах, без родства и имений.
+1 NOTE https://rusgeneral-utf8.histrf.ru/generals/164/
+0 @S5839@ SOUR
+1 TITL Справочник метрических записей архивов СПб. Замыцкий
+1 PUBL ВГД, именной указатель. ЦГИА СПб, ф. 19, оп. 124, д. 1360, л. 404. Смерть адмирала. Подлинник не просмотрен.
+1 NOTE https://forum.vgd.ru/post/3866/145769/p4601001.htm#pp4601001
+1 NOTE https://spbarchives.ru/infres/-/archive/cgia/19/124/1360
+0 @S5840@ SOUR
+1 TITL Справочник метрических записей архивов СПб. Горемыкины
+1 PUBL ВГД, именной указатель. ЦГИА СПб, ф. 19, оп. 111, 124, 127 и 128. Подлинники не просмотрены.
+1 NOTE https://forum.vgd.ru/3866/145769/30.htm#pp4599215
+1 NOTE https://spbarchives.ru/infres/-/archive/cgia/19/128/751
+1 NOTE https://spbarchives.ru/infres/-/archive/cgia/19/127/2839
+1 NOTE https://spbarchives.ru/infres/-/archive/cgia/19/111/222
+1 NOTE https://spbarchives.ru/infres/-/archive/cgia/19/124/1011
+1 NOTE https://spbarchives.ru/infres/-/archive/cgia/19/128/399
+0 @S5841@ SOUR
+1 TITL РГАДА, ф. 1354, оп. 150, ч. 2. Планы Боровского уезда
+1 PUBL Рукописная опись, кадр 34 слева, Л, № 27, пятая часть Лукьянова. Контр-адмирал Дмитрий Петров Замыцкий.
+1 NOTE https://rgada.info/poisk/index2.php?str=1354-opis_150-2&page=34&view=osd
+0 @S5842@ SOUR
+1 TITL РГИА, ф. 577, оп. 13, д. 52. Выкуп у П. Д. Замыцкого
+1 PUBL Лукьяново и Грядки, 1882–1883, опись, л. 4, кадр 6. Инициалы без раскрытия. Состав дела не проверен.
+1 NOTE https://fgurgia.ru/object/3017927
+0 @S5843@ SOUR
+1 TITL Горемыкин, Александр Дмитриевич. Знание.Вики
+1 PUBL Биографическая справка. 16 января 1832 г. старого стиля расходится с 18 января у С. Гольдфарба.
+1 NOTE https://znanierussia.ru/articles/Горемыкин_Александр_Дмитриевич
+0 @I6055@ INDI
+1 NAME Дмитрий Петрович /Замыцкий/
+2 GIVN Дмитрий Петрович
+2 SURN Замыцкий
+2 ROMN Dmitriy Petrovich /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Petrovich
+3 SURN Zamytskiy
+1 NAME Дмитрий Петров /Замыцкий/
+2 GIVN Дмитрий Петров
+2 SURN Замыцкий
+2 ROMN Dmitriy Petrov /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Petrov
+3 SURN Zamytskiy
+2 SOUR @S5841@
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 100
+1 DEAT
+2 DATE 11 OCT 1879
+2 SOUR @S5839@
+3 PAGE 19/124/1360, л. 404, адмирал, 87 лет
+2 NOTE По старому стилю 29.09.1879.
+2 SOUR @S5838@
+3 PAGE Адмирал, † 29.09.1879
+1 BURI
+2 PLAC Митрофаньевское кладбище, Санкт-Петербург
+1 SOUR @S5837@
+2 PAGE С. 100, место погребения
+1 OCCU Контр-адмирал
+2 SOUR @S5838@
+3 PAGE С 01.01.1846
+2 SOUR @S5841@
+3 PAGE Ч. 2, кадр 34, Л, № 27
+1 NOTE Возраст 87 лет расходится с 1795 годом у Гольдфарба. В описи Лукьянова совпадают имя, чин и время утверждения меж.
+1 FAMS @F5782@
+1 FAMS @F5783@
+0 @I6056@ INDI
+1 NAME Аделаида Поликарповна /Замыцкая/
+2 GIVN Аделаида Поликарповна
+2 SURN Замыцкая
+2 ROMN Adelaida Polikarpovna /Zamytskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Adelaida Polikarpovna
+3 SURN Zamytskaya
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 100
+1 BIRT
+2 DATE 1810
+2 SOUR @S5837@
+3 PAGE С. 100
+1 DEAT
+2 DATE 1871
+2 SOUR @S5837@
+3 PAGE С. 100
+1 NOTE У Гольдфарба 28.07.1810 и 18.08.1871. Календарный стиль биографических дат не указан.
+1 FAMS @F5782@
+0 @I6057@ INDI
+1 NAME Елена Дмитриевна /Замыцкая/
+2 TYPE maiden
+2 GIVN Елена Дмитриевна
+2 SURN Замыцкая
+2 ROMN Elena Dmitrievna /Zamytskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Dmitrievna
+3 SURN Zamytskaya
+2 SOUR @S5837@
+1 NAME Елена Дмитриевна /Горемыкина/
+2 TYPE married
+2 GIVN Елена Дмитриевна
+2 SURN Горемыкина
+2 ROMN Elena Dmitrievna /Goremykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Dmitrievna
+3 SURN Goremykina
+2 SOUR @S5837@
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 100–101
+1 DEAT
+2 DATE 7 APR 1904
+2 SOUR @S5840@
+3 PAGE 19/128/751, л. 290, жена генерала от инфантерии, 68 лет
+2 NOTE По старому стилю 25.03.1904.
+1 FAMC @F5782@
+1 FAMS @F5784@
+0 @I6058@ INDI
+1 NAME Пётр Дмитриевич /Замыцкий/
+2 GIVN Пётр Дмитриевич
+2 SURN Замыцкий
+2 ROMN Pyotr Dmitrievich /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Dmitrievich
+3 SURN Zamytskiy
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 101
+1 BIRT
+2 DATE 1844
+2 SOUR @S5837@
+3 PAGE С. 101
+2 SOUR @S5838@
+3 PAGE Пётр Дмитриевич, 19.01.1844
+1 OCCU Генерал-майор
+2 DATE 1889
+2 SOUR @S5838@
+3 PAGE Пётр Дмитриевич
+1 NOTE 19.01.1844 по справочнику. Восприемник Аделаиды в 1872 г. П. Д. Замыцкий из выкупного дела может быть другим лицом.
+2 SOUR @S5842@
+3 PAGE Д. 52, только инициалы. Возможное совпадение
+1 FAMC @F5783@
+0 @I6059@ INDI
+1 NAME Александр Дмитриевич /Горемыкин/
+2 GIVN Александр Дмитриевич
+2 SURN Горемыкин
+2 ROMN Aleksandr Dmitrievich /Goremykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Dmitrievich
+3 SURN Goremykin
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 96, 100–101
+1 BIRT
+2 DATE 1832
+2 SOUR @S5837@
+3 PAGE С. 96, 100–101
+2 PLAC Санкт-Петербург
+2 SOUR @S5843@
+3 PAGE Раздел о рождении
+1 DEAT
+2 DATE 21 JUN 1904
+2 SOUR @S5840@
+3 PAGE 19/128/751, л. 292, член Государственного совета, 73 года
+2 NOTE По старому стилю 08.06.1904.
+1 NOTE Гольдфарб даёт 18 января, в Знание.Вики 16 января старого стиля. Год совпадает.
+1 FAMS @F5784@
+1 FAMC @F5785@
+0 @I6060@ INDI
+1 NAME Александр Александрович /Горемыкин/
+2 GIVN Александр Александрович
+2 SURN Горемыкин
+2 ROMN Aleksandr Aleksandrovich /Goremykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Aleksandrovich
+3 SURN Goremykin
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 101
+1 BIRT
+2 DATE 1859
+2 SOUR @S5837@
+3 PAGE С. 101
+1 DEAT
+2 DATE 16 MAY 1913
+2 SOUR @S5840@
+3 PAGE 19/127/2839, л. 230, действительный статский советник, 54 года
+2 NOTE По старому стилю 03.05.1913.
+1 NOTE В статье 12.02.1859. В выписке 1877 года назван сыном супругов и восприемником Всеволода.
+1 FAMC @F5784@
+0 @I6061@ INDI
+1 NAME Аделаида Александровна /Горемыкина/
+2 GIVN Аделаида Александровна
+2 SURN Горемыкина
+2 ROMN Adelaida Aleksandrovna /Goremykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Adelaida Aleksandrovna
+3 SURN Goremykina
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 101, 103
+1 BIRT
+2 DATE 23 APR 1872
+2 SOUR @S5837@
+3 PAGE 1872, № 50, с. 101, прим. 20–21
+2 NOTE По старому стилю 11.04.1872.
+1 CHR
+2 DATE 4 JUN 1872
+2 SOUR @S5837@
+3 PAGE 1872, № 50, с. 101, прим. 20–21
+2 NOTE По старому стилю 23.05.1872.
+2 PLAC Архангело-Михайловская церковь, Одесса
+1 FAMC @F5784@
+0 @I6062@ INDI
+1 NAME Всеволод Александрович /Горемыкин/
+2 GIVN Всеволод Александрович
+2 SURN Горемыкин
+2 ROMN Vsevolod Aleksandrovich /Goremykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vsevolod Aleksandrovich
+3 SURN Goremykin
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 101, 103
+1 BIRT
+2 DATE 6 AUG 1877
+2 SOUR @S5837@
+3 PAGE 1877, № 82, с. 101, прим. 21
+2 NOTE По старому стилю 25.07.1877.
+1 CHR
+2 DATE 9 SEP 1877
+2 SOUR @S5837@
+3 PAGE 1877, № 82, с. 101, прим. 21
+2 NOTE По старому стилю 28.08.1877.
+2 PLAC Архангело-Михайловская церковь, Одесса
+1 FAMC @F5784@
+0 @I6063@ INDI
+1 NAME Дмитрий Иванович /Горемыкин/
+2 GIVN Дмитрий Иванович
+2 SURN Горемыкин
+2 ROMN Dmitriy Ivanovich /Goremykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Ivanovich
+3 SURN Goremykin
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 96
+1 DEAT
+2 DATE 26 MAR 1868
+2 SOUR @S5840@
+3 PAGE 19/124/1011, л. 254, генерал-майор, 69 лет
+2 NOTE По старому стилю 14.03.1868.
+1 NOTE У Гольдфарба 19.01.1804. При смерти 14.03.1868 указатель даёт 69 лет вместо ожидаемых 64. Нужен оригинал.
+1 FAMS @F5785@
+0 @I6064@ INDI
+1 NAME Варвара Николаевна /Судовщикова/
+2 TYPE maiden
+2 GIVN Варвара Николаевна
+2 SURN Судовщикова
+2 ROMN Varvara Nikolaevna /Sudovshchikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Nikolaevna
+3 SURN Sudovshchikova
+2 SOUR @S5837@
+1 NAME Варвара Николаевна /Горемыкина/
+2 TYPE married
+2 GIVN Варвара Николаевна
+2 SURN Горемыкина
+2 ROMN Varvara Nikolaevna /Goremykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Nikolaevna
+3 SURN Goremykina
+2 SOUR @S5837@
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 96
+1 BIRT
+2 DATE 1812
+2 SOUR @S5837@
+3 PAGE С. 96
+1 DEAT
+2 DATE 1873
+2 SOUR @S5837@
+3 PAGE С. 96
+1 NOTE У автора 17.01.1812 и 20.04.1873. По указанной дате при венчании было бы 15 лет. Проверить возраст в подлиннике.
+1 FAMS @F5785@
+0 @I6065@ INDI
+1 NAME Иван Дмитриевич /Горемыкин/
+2 GIVN Иван Дмитриевич
+2 SURN Горемыкин
+2 ROMN Ivan Dmitrievich /Goremykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dmitrievich
+3 SURN Goremykin
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 96
+1 BIRT
+2 DATE 1828
+2 SOUR @S5837@
+3 PAGE С. 96
+1 DEAT
+2 DATE 1884
+2 SOUR @S5837@
+3 PAGE С. 96
+1 NOTE В статье 16.09.1828 и 18.01.1884.
+1 FAMC @F5785@
+0 @I6066@ INDI
+1 NAME Николай Дмитриевич /Горемыкин/
+2 GIVN Николай Дмитриевич
+2 SURN Горемыкин
+2 ROMN Nikolay Dmitrievich /Goremykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Dmitrievich
+3 SURN Goremykin
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5837@
+2 PAGE С. 96
+1 BIRT
+2 DATE 1830
+2 SOUR @S5837@
+3 PAGE С. 96
+1 NOTE В статье 13.05.1830 и 20.03.1898. В указателе одноимённый действительный статский советник умер 20.03.1897. До сверки год смерти оставлен открытым.
+2 SOUR @S5840@
+3 PAGE 19/128/399, л. 273, кандидат
+1 FAMC @F5785@
+0 @F5782@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6055@
+1 WIFE @I6056@
+1 CHIL @I6057@
+2 SOUR @S5837@
+3 PAGE С. 100, родители Елены
+1 SOUR @S5837@
+2 PAGE С. 100, родители Елены
+0 @F5783@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6055@
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Автор прямо называет Петра сыном адмирала. Мать Петра отдельно не указана.
+1 CHIL @I6058@
+2 SOUR @S5837@
+3 PAGE С. 101, сын адмирала и дядя Аделаиды
+1 SOUR @S5837@
+2 PAGE С. 101, сын адмирала и дядя Аделаиды
+0 @F5784@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6059@
+1 WIFE @I6057@
+1 MARR Y
+2 SOUR @S5837@
+3 PAGE С. 100–101, брак и дети, выписки 1872 и 1877 гг.
+1 CHIL @I6060@
+2 SOUR @S5837@
+3 PAGE С. 100–101, брак и дети, выписки 1872 и 1877 гг.
+1 CHIL @I6061@
+2 SOUR @S5837@
+3 PAGE 1872, № 50, с. 101, прим. 20–21
+1 CHIL @I6062@
+2 SOUR @S5837@
+3 PAGE 1877, № 82, с. 101, прим. 21
+1 SOUR @S5837@
+2 PAGE С. 100–101, брак и дети, выписки 1872 и 1877 гг.
+0 @F5785@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6063@
+1 WIFE @I6064@
+1 MARR
+2 DATE 21 NOV 1827
+2 SOUR @S5840@
+3 PAGE 19/111/222, л. 226, 09.11.1827 ст. ст.
+1 CHIL @I6059@
+2 SOUR @S5837@
+3 PAGE С. 96, родители и три сына
+1 CHIL @I6065@
+2 SOUR @S5837@
+3 PAGE С. 96, родители и три сына
+1 CHIL @I6066@
+2 SOUR @S5837@
+3 PAGE С. 96, родители и три сына
+1 SOUR @S5837@
+2 PAGE С. 96, родители и три сына
 0 TRLR
