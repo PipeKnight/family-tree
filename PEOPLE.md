@@ -309,6 +309,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гликерия Васильевна Горшкова | Glikeriya Vasilyevna | Горшкова Гликерия Васильевна |
 | Григорий | Grigoriy |  |
 | Григорий Авдокимов | Grigoriy Avdokimov |  |
+| Григорий Алексеевич Замыцкий | Grigoriy Alekseevich Zamytskiy | Замыцкий Григорий Алексеевич |
 | Григорий Дмитриев | Grigoriy Dmitriev |  |
 | Григорий Ефимов Маслеников | Grigory Efimov Maslenikov | Маслеников Григорий Ефимов |
 | Григорий Иванов | Grigoriy Ivanov |  |
@@ -496,6 +497,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Иванов Лагуткин | Ivan Ivanov Lagutkin | Лагуткин Иван Иванов |
 | Иван Иванов Маслеников | Ivan Ivanov Maslenikov | Маслеников Иван Иванов |
 | Иван Иванов Меринов | Ivan Ivanov Merinov | Меринов Иван Иванов |
+| Иван Иванов Шишкин | Ivan Ivanov Shishkin | Шишкин Иван Иванов |
 | Иван Иванович Лупашин | Ivan Ivanovich Lupashin | Лупашин Иван Иванович |
 | Иван Ильин | Ivan Ilyin |  |
 | Иван Ильин Маслеников | Ivan Ilin Maslenikov | Маслеников Иван Ильин |

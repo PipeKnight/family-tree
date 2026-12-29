@@ -29876,4 +29876,53 @@
 1 NOTE Братья по приходской истории. Родители не названы.
 1 SOUR @S5834@
 2 PAGE Под 7 февраля 1698 г. Феодор и Петр Замыцкие прямо названы братьями, уступка земли в Лукьянищеве
+0 @S5835@ SOUR
+1 TITL РГИА, ф. 796, оп. 60, д. 33. Канцелярия Синода. Прошение Григория Алексеевича Замыцкого
+1 PUBL Опись за 1779 г., кадр 7 слева, порядковый № 33, делопроизводственный № 71. Село Лукьяновка Боровского уезда. 30 января — 28 апреля, 18 листов.
+1 NOTE https://fgurgia.ru/object/2485587600
+1 NOTE https://fgurgia.ru/object/2844423
+1 NOTE Просмотрены опись и карточка, содержимое самого дела не проверено. Шишкин в заголовке не назван.
+0 @S5836@ SOUR
+1 TITL Д. Соколов. Церковь в селе Лукьянове Боровского уезда. Калужские епархиальные ведомости, 1894, № 19
+1 PUBL Неофициальная часть, 15 октября, раздел 5, с. 545–547, кадры 21–23. Изложение дела Синода, в печати № 34/71.
+1 NOTE https://vivaldi.nlr.ru/ap000037696/view
+1 NOTE На с. 546 под 1777 годом названы Григорий Алексеев Замыцкий и его сосед Иван Иванов Шишкин. Подлинное прошение и подписи не просмотрены.
+0 @I6053@ INDI
+1 NAME Григорий Алексеевич /Замыцкий/
+2 GIVN Григорий Алексеевич
+2 SURN Замыцкий
+2 ROMN Grigoriy Alekseevich /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Alekseevich
+3 SURN Zamytskiy
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5835@
+1 SOUR @S5836@
+0 @I6054@ INDI
+1 NAME Иван Иванов /Шишкин/
+2 GIVN Иван Иванов
+2 SURN Шишкин
+2 ROMN Ivan Ivanov /Shishkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanov
+3 SURN Shishkin
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5836@
+1 ASSO @I5971@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5836@
+2 SOUR @S5800@
+1 ASSO @I5987@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5836@
+2 SOUR @S5816@
+2 SOUR @S5814@
 0 TRLR
