@@ -471,6 +471,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Кондратьев | Ivan Kondratyev |  |
 | Иван Константинов Ломонов | Ivan Konstantinov Lomonov | Ломонов Иван Константинов |
 | Иван Ламанов | Ivan Lamanov |  |
+| Иван Львович Шишкин | Ivan Lvovich Shishkin | Шишкин Иван Львович |
 | Иван Максимов Масленников | Ivan Maksimov Maslennikov | Масленников Иван Максимов |
 | Иван Нефедов | Ivan Nefedov |  |
 | Иван Николаев | Ivan Nikolayev |  |
@@ -808,6 +809,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пётр | Pyotr |  |
 | Пётр Алексеевич Кулагин | Pyotr Alekseevich | Кулагин Пётр Алексеевич |
 | Пётр Васильев | Pyotr Vasilyev |  |
+| Пётр Григорьевич Замыцкий | Pyotr Grigoryevich Zamytskiy | Замыцкий Пётр Григорьевич |
 | Пётр Дмитриевич Мац | Petr Dmitrievich Mats | Мац Пётр Дмитриевич |
 | Пётр Евдокимович Волков | Pyotr Evdokimovich | Волков Пётр Евдокимович |
 | Пётр Евфимиевич Шибанов | Pyotr Yefimiyevich | Шибанов Пётр Евфимиевич |
