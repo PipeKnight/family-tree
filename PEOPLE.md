@@ -136,6 +136,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александра Кирилова | Aleksandra Kirilova |  |
 | Александра Константиновна Маслянникова | Aleksandra Konstantinovna Maslyannikova | Маслянникова Александра Константиновна |
 | Александра Кузьмина Щербакова | Aleksandra Kuzmina Shcherbakova | Щербакова Александра Кузьмина |
+| Александра Минеевна Некрасова | Aleksandra Mineevna Nekrasova | Некрасова Александра Минеевна |
 | Александра Михайловна Сумина | Aleksandra Mikhaylovna Sumina | Сумина Александра Михайловна |
 | Александра Никитина Масленикова | Aleksandra Nikitina Maslenikova | Масленикова Александра Никитина |
 | Александра Никитична Масленикова | Aleksandra Nikitichna Maslenikova | Масленикова Александра Никитична |
@@ -190,6 +191,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анастасия Ивановна Отставнова | Anastasiya Ivanovna Otstavnova | Отставнова Анастасия Ивановна |
 | Анастасия Ивановна Самсонова | Anastasiya Ivanovna Samsonova | Самсонова Анастасия Ивановна |
 | Анастасия Максимова | Anastasiya Maksimova |  |
+| Анастасия Минеевна Симоненко | Anastasiya Mineevna Simonenko | Симоненко Анастасия Минеевна |
 | Анастасия Михайлова | Anastasiya Mikhailova |  |
 | Анастасия Неустроева | Anastasiya Neustroeva |  |
 | Анастасия Саввина | Anastasiya Savvina |  |
@@ -379,6 +381,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентина Федоровна Неустроева | Valentina Fedorovna Neustroeva | Неустроева Валентина Федоровна |
 | Валентина Филасовна Немыкина | Valentina Filasovna Nemykina | Немыкина Валентина Филасовна |
 | Валентина Филасьевна Немыкина | Valentina Filasevna Nemykina | Немыкина Валентина Филасьевна |
+| Валентина Фисовна Немыкина | Valentina Fisovna Nemykina | Немыкина Валентина Фисовна |
 | Валерий Валентинович Масленников | Valerii Valentinovich Maslennikov | Масленников Валерий Валентинович |
 | Валя | Valya |  |
 | Валя Арсенова | Valya Arsenova |  |
@@ -889,6 +892,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Сергеевич Лупошин | Ivan Sergeevich Luposhin | Лупошин Иван Сергеевич |
 | Иван Степанов | Ivan Stepanov |  |
 | Иван Степанович Неустроев | Ivan Stepanovich Neustroev | Неустроев Иван Степанович |
+| Иван Степанович Палецкий | Ivan Stepanovich Paletskiy | Палецкий Иван Степанович |
 | Иван Ф Немыкин | Ivan F Nemykin | Немыкин Иван Ф |
 | Иван Федорович Матвеев | Ivan Fedorovich Matveev | Матвеев Иван Федорович |
 | Иван Феодорович Лупашин | Ivan Feodorovich Lupashin | Лупашин Иван Феодорович |
@@ -1094,11 +1098,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Люба | Lyuba |  |
 | Любовь Анатольевна Немыкина | Lyubov Anatolyevna Nemykina | Немыкина Любовь Анатольевна |
 | Любовь Васильевна Неустроева | Lyubov Vasilyevna Neustroeva | Неустроева Любовь Васильевна |
+| Любовь Петровна | Lyubov Petrovna |  |
 | Любовь Федоровна Немыкина | Lyubov Fedorovna Nemykina | Немыкина Любовь Федоровна |
 | Люда | Lyuda |  |
 | Людмила Валентиновна Масленникова | Lyudmila Valentinovna Maslennikova | Масленникова Людмила Валентиновна |
 | Людмила Михайловна Турченкова | Lyudmila Mikhaylovna Turchenkova | Турченкова Людмила Михайловна |
 | Людмила Неустроева | Lyudmila Neustroeva |  |
+| Людмила Петровна | Lyudmila Petrovna |  |
 | Людмила Петровна Неустроева | Lyudmila Petrovna Neustroeva | Неустроева Людмила Петровна |
 | Людмила Турченкова | Lyudmila Turchenkova |  |
 | Людмила Фёдоровна Масленникова | Lyudmila Fedorovna Maslennikova | Масленникова Людмила Фёдоровна |
@@ -1299,6 +1305,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Надежда Ивановна Неустроева | Nadezhda Ivanovna Neustroeva | Неустроева Надежда Ивановна |
 | Надежда Леонидовна | Nadezhda Leonidovna |  |
 | Надежда Немыкина | Nadezhda Nemykina |  |
+| Надежда Петровна | Nadezhda Petrovna |  |
 | Надежда Покровская |  |  |
 | Надя Неустроева | Nadya Neustroeva |  |
 | Настасья | Nastasya |  |
@@ -1327,6 +1334,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Наталья Ивановна Лупашина | Natalya Ivanovna Lupashina | Лупашина Наталья Ивановна |
 | Наталья Кнутарев |  |  |
 | Наталья Неустроева | Natalya Neustroeva |  |
+| Наталья Петровна | Natalya Petrovna |  |
 | Наташа Неустроева | Natasha Neustroeva |  |
 | Неизвестно Покровская |  |  |
 | Неизвестно Силачёв |  |  |
@@ -1459,6 +1467,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Павел Ефимов | Pavel Efimov |  |
 | Павел Ефимович Ломанов | Pavel Efimovich | Ломанов Павел Ефимович |
 | Павел Иванович Глинских | Pavel Ivanovich Glinskikh | Глинских Павел Иванович |
+| Павел Иванович Палецкий | Pavel Ivanovich Paletskiy | Палецкий Павел Иванович |
 | Павел Ильин | Pavel Ilyin |  |
 | Павел Михайлович Неустроев | Pavel Mikhailovich Neustroev | Неустроев Павел Михайлович |
 | Павел Николаев | Pavel Nikolaev |  |
@@ -1872,6 +1881,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Юрий Степанович Ревягин | Yuriy Stepanovich Revyagin | Ревягин Юрий Степанович |
 | Юрий Филиппович Отставнов | Yuri Filippovich Otstavnov | Отставнов Юрий Филиппович |
 | Яков | Yakov |  |
+| Яков Алексеевич Палецкий | Yakov Alekseevich Paletskiy | Палецкий Яков Алексеевич |
 | Яков Васильев | Yakov Vasilyev |  |
 | Яков Григорьев | Yakov Grigoryev |  |
 | Яков Григорьевич Пирожков | Yakov Grigoryevich Pirozhkov | Пирожков Яков Григорьевич |

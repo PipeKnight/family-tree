@@ -27332,6 +27332,7 @@
 1 SOUR @S6278@
 1 SOUR @S6283@
 1 SOUR @S6414@
+1 SOUR @S6981@
 0 @I5956@ INDI
 1 NAME Клавдия Александровна /Носырева/
 2 GIVN Клавдия Александровна
@@ -27363,6 +27364,7 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6414@
 2 SOUR @S5547@
+1 SOUR @S6981@
 0 @I5957@ INDI
 1 NAME Владимир Александрович /Неустроев/
 2 GIVN Владимир Александрович
@@ -27447,6 +27449,8 @@
 1 WIFE @I5956@
 1 MARR
 2 DATE 1947
+2 SOUR @S6981@
+3 PAGE Юбилей праздновали 7 ноября. Дата регистрации брака не установлена.
 2 SOUR @S5327@
 3 PAGE Брак родителей со слов дочери
 2 SOUR @S6414@
@@ -27455,23 +27459,35 @@
 1 SOUR @S5327@
 1 SOUR @S6283@
 2 PAGE В описании названа супруга Клавдия. Год свадьбы в описи не указан.
-1 CHIL @I6564@
-2 SOUR @S5327@
-3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
 1 CHIL @I6565@
 2 SOUR @S5327@
 3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
+2 SOUR @S6981@
+3 PAGE Первой родилась Надежда.
 1 CHIL @I6566@
 2 SOUR @S5327@
 3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
+2 SOUR @S6981@
+3 PAGE Следом родилась Любовь.
+1 CHIL @I6564@
+2 SOUR @S5327@
+3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
+2 SOUR @S6981@
+3 PAGE Третьей названа Татьяна.
 1 CHIL @I6567@
 2 SOUR @S5327@
 3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
+2 SOUR @S6981@
+3 PAGE Четвёртой названа Наталья.
 1 CHIL @I6568@
 2 SOUR @S5327@
 3 PAGE По рассказу Татьяны, у её родителей было пять дочерей.
+2 SOUR @S6981@
+3 PAGE Пятой названа Людмила.
 1 SOUR @S6414@
-1 NOTE Порядок рождения дочерей не установлен. В поздравлении нет имён детей и внуков.
+1 NOTE Порядок рождения по статье 1997 г. Отчества образованы от имени отца. Фамилии четырёх сестёр Татьяны не указаны.
+2 SOUR @S6981@
+1 SOUR @S6981@
 0 @F5758@ FAM
 1 HUSB @I5959@
 1 CHIL @I5956@
@@ -30787,6 +30803,16 @@
 1 SOUR @S6766@
 1 SOUR @S6961@
 1 SOUR @S6962@
+1 SOUR @S6987@
+1 NAME Валентина Фисовна /Немыкина/
+2 TYPE aka
+2 GIVN Валентина Фисовна
+2 SURN Немыкина
+2 ROMN Valentina Fisovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Fisovna
+3 SURN Nemykina
+2 SOUR @S6987@
 0 @I6114@ INDI
 1 NAME Евгений Иванович /Немыкин/
 2 GIVN Евгений Иванович
@@ -34345,6 +34371,7 @@
 1 FAMS @F6034@
 1 SOUR @S6935@
 1 SOUR @S6936@
+1 SOUR @S6985@
 0 @I6323@ INDI
 1 NAME О /Немыкина/
 2 GIVN О
@@ -34873,6 +34900,7 @@
 1 SOUR @S6265@
 1 SOUR @S6404@
 1 SOUR @S6405@
+1 SOUR @S6982@
 0 @I6347@ INDI
 1 NAME Клавдия Александровна
 2 GIVN Клавдия Александровна
@@ -35031,6 +35059,7 @@
 2 SOUR @S6137@
 2 SOUR @S6010@
 1 SOUR @S6960@
+1 SOUR @S6986@
 0 @I6355@ INDI
 1 NAME Олег Александрович /Немыкин/
 2 GIVN Олег Александрович
@@ -35990,6 +36019,14 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6128@
+1 SOUR @S6982@
+1 FAMC @F6040@
+1 ASSO @I6349@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6982@
+2 SOUR @S6000@
+2 SOUR @S6644@
 0 @I6414@ INDI
 1 NAME А А /Немыкина/
 2 GIVN А А
@@ -38362,6 +38399,8 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6381@
 2 SOUR @S6268@
+1 SOUR @S6982@
+1 FAMS @F6040@
 0 @I6557@ INDI
 1 NAME З А /Неустроева/
 2 GIVN З А
@@ -38463,30 +38502,55 @@
 1 SOUR @S5327@
 1 FAMC @F5757@
 1 FAMS @F5860@
+1 SOUR @S6981@
 0 @I6565@ INDI
-1 NAME Имя неизвестно
+1 NAME Надежда Петровна
+2 GIVN Надежда Петровна
+2 ROMN Nadezhda Petrovna
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Petrovna
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F5757@
+1 SOUR @S6981@
+1 SOUR @S5327@
 0 @I6566@ INDI
-1 NAME Имя неизвестно
+1 NAME Любовь Петровна
+2 GIVN Любовь Петровна
+2 ROMN Lyubov Petrovna
+3 TYPE Cyrillic transliteration
+3 GIVN Lyubov Petrovna
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F5757@
+1 SOUR @S6981@
+1 SOUR @S5327@
 0 @I6567@ INDI
-1 NAME Имя неизвестно
+1 NAME Наталья Петровна
+2 GIVN Наталья Петровна
+2 ROMN Natalya Petrovna
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Petrovna
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F5757@
+1 SOUR @S6981@
+1 SOUR @S5327@
 0 @I6568@ INDI
-1 NAME Имя неизвестно
+1 NAME Людмила Петровна
+2 GIVN Людмила Петровна
+2 ROMN Lyudmila Petrovna
+3 TYPE Cyrillic transliteration
+3 GIVN Lyudmila Petrovna
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
+1 _PUBLIC_MODE NAMEONLY
 1 FAMC @F5757@
+1 SOUR @S6981@
+1 SOUR @S5327@
 0 @I6569@ INDI
 1 NAME Имя неизвестно
 1 _STATUS CONFIRMED
@@ -40996,6 +41060,7 @@
 1 FAMS @F6035@
 1 SOUR @S6939@
 1 SOUR @S6966@
+1 SOUR @S6985@
 0 @I6687@ INDI
 1 NAME Ольга Владимировна /Ермошкина/
 2 GIVN Ольга Владимировна
@@ -58794,6 +58859,8 @@
 2 SOUR @S6954@
 2 SOUR @S6967@
 2 SOUR @S6375@
+1 SOUR @S6983@
+1 SOUR @S6984@
 0 @I7116@ INDI
 1 NAME Валентина Федоровна /Неустроева/
 2 GIVN Валентина Федоровна
@@ -59164,4 +59231,175 @@
 3 PAGE С. 1, конец четвёртой и начало пятой колонок письма. Оба названы родителями Галины Ивановны.
 1 SOUR @S6966@
 1 NOTE Фамилия записана в газетной форме «Машинских». Нужно проверить поимённую запись каждого родителя.
+0 @S6980@ SOUR
+1 TITL «Новая жизнь», Сузун, 16 ноября 1996, № 46, с. 5. Н. Цик. «Прошлое не должно повториться». Скан НГОНБ
+1 PUBL Иван Степанович Палецкий из Битков. Газетная выписка из протокола № 19 президиума Битковского РИК от 6 февраля 1930 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/046/5/
+1 NOTE Решение о конфискации. Дальнейшая судьба семьи в выписке не прослежена.
+0 @S6981@ SOUR
+1 TITL «Новая жизнь», Сузун, 8 ноября 1997, № 45, с. 9. Т. Гладышева. «Свадьба золотая гостей созывает». Скан НГОНБ
+1 PUBL Пётр и Клавдия Неустроевы. Свадьба в 1947 г. Дочери по старшинству — Надежда, Любовь, Татьяна, Наталья и Людмила.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1997/045/9/
+1 NOTE Петру Александровичу 77 лет, Клавдии Александровне 70. Назван день празднования юбилея.
+0 @S6982@ SOUR
+1 TITL «Новая жизнь», Сузун, 8 июня 1996, № 23, с. 3. В. Васильев. «Люди на ферме старательные». Скан НГОНБ
+1 PUBL Плоское. Тамара Леонтьевна Неустроева, Василий Алексеевич и Алексей Васильевич Неустроевы. Алексей работает с отцом.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/023/3/
+1 NOTE В отдельном списке на той же полосе Пелагея Даниловна Неустроева. Принадлежность к семье из статьи не установлена.
+0 @S6983@ SOUR
+1 TITL «Новая жизнь», Сузун, 13 января 1996, № 2, с. 8. Е. Колбик. «Сработали с плюсом». Скан НГОНБ
+1 PUBL Второе отделение агрофирмы «Битки». В итогах 1995 г. Любовь Немыкина среди телятниц, работавших с телятами до шести месяцев.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/002/8/
+0 @S6984@ SOUR
+1 TITL «Новая жизнь», Сузун, 13 апреля 1996, № 15, с. 8. Е. Колбик. «Положение улучшается». Скан НГОНБ
+1 PUBL Второе отделение агрофирмы «Битки». Телятницы Любовь Немыкина, Наталья Сумина, Татьяна Герасимова и Елена Скрепцова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/015/8/
+0 @S6985@ SOUR
+1 TITL «Новая жизнь», Сузун, 9 марта 1996, № 10, с. 9. «Их руки дают исцеление». Скан НГОНБ
+1 PUBL Битковская участковая больница. Среди врачей Елена Владимировна Гладышева. В коллективе названа Татьяна Михайловна Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/010/9/
+0 @S6986@ SOUR
+1 TITL «Новая жизнь», Сузун, 8 июня 1996, № 23, с. 1. «Посевную провели хорошо». Скан НГОНБ
+1 PUBL Подпись А. Немыкина, главного агронома АОЗТ «Маюровское». Имя и отчество по этой подписи не восстанавливались.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/023/
+0 @S6987@ SOUR
+1 TITL «Новая жизнь», Сузун, 26 октября 1996, № 43, с. 4. З. Науршина. «Плюс коронация». Скан НГОНБ
+1 PUBL Директор Маюровской школы с 36-летним стажем работы в школе. Напечатано «Валентина Фисовна Немыкина».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/043/4/
+1 NOTE В хронике школы и извещениях 2001 г. отчество Филасовна. Стаж в школе не равен стажу директора.
+0 @S6988@ SOUR
+1 TITL «Новая жизнь», Сузун, 23 марта 1996, № 12, с. 4. «Получите удостоверения». Скан НГОНБ
+1 PUBL Александра Минеевна Некрасова в районном перечне на вручение удостоверений к медали за труд в годы войны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/012/4/
+0 @S6989@ SOUR
+1 TITL «Новая жизнь», Сузун, 6 июля 1996, № 27, с. 12. «Продолжение списка лиц». Скан НГОНБ
+1 PUBL Анастасия Минеевна Симоненко среди проживающих в Сузуне ветеранов труда. Родство с Евдокией не установлено.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/027/12/
+0 @S6990@ SOUR
+1 TITL «Открытый список». Иван Степанович Палецкий, 1882
+1 PUBL По данным УВД Томской области. Артамоново Сузунского района, 1930 г., спецпоселение в Томской области.
+1 NOTE https://ru.openlist.wiki/Палецкий_Иван_Степанович_%281882%29
+1 NOTE Год рождения относится только к записи из Артамонова.
+0 @S6991@ SOUR
+1 TITL ГАНО. Областной список жертв политических репрессий. Палецкий Павел Иванович
+1 PUBL По выпуску 3 Книги памяти. Битки, 1898 г. р. В графе «Осуждение» стоит «14.04.1905».
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/387206/
+1 NOTE Спорную дату не переносим в хронологию. Сверить протокол районной пятёрки.
+0 @S6992@ SOUR
+1 TITL «Открытый список». Павел Иванович Палецкий, 1898
+1 PUBL Битки. Выслан по решению районной пятёрки в 1931 г. Источник тот же, том 3 областной Книги памяти.
+1 NOTE https://ru.openlist.wiki/Палецкий_Павел_Иванович_%281898%29
+0 @S6993@ SOUR
+1 TITL ГАНО. Областной список жертв политических репрессий. Палецкий Яков Алексеевич
+1 PUBL По выпуску 3 Книги памяти. Битки, 1889 г. р. В графе «Осуждение» стоит «1931?».
+1 NOTE https://archportal.nso.ru/tematicheskie-bazy-dannykh/387207/
+1 NOTE Спорную дату не переносим в хронологию. Сверить протокол районной пятёрки.
+0 @S6994@ SOUR
+1 TITL «Открытый список». Яков Алексеевич Палецкий, 1889
+1 PUBL Битки. Решение 21 мая 1932 г. с вариантом 1931 г. Источник тот же, том 3 областной Книги памяти.
+1 NOTE https://ru.openlist.wiki/Палецкий_Яков_Алексеевич_%281889%29
+0 @I7133@ INDI
+1 NAME Иван Степанович /Палецкий/
+2 GIVN Иван Степанович
+2 SURN Палецкий
+2 ROMN Ivan Stepanovich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Stepanovich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6980@
+1 ASSO @I7134@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6980@
+2 SOUR @S6990@
+0 @I7134@ INDI
+1 NAME Иван Степанович /Палецкий/
+2 GIVN Иван Степанович
+2 SURN Палецкий
+2 ROMN Ivan Stepanovich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Stepanovich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6990@
+0 @I7135@ INDI
+1 NAME Павел Иванович /Палецкий/
+2 GIVN Павел Иванович
+2 SURN Палецкий
+2 ROMN Pavel Ivanovich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Ivanovich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6991@
+1 SOUR @S6992@
+0 @I7136@ INDI
+1 NAME Яков Алексеевич /Палецкий/
+2 GIVN Яков Алексеевич
+2 SURN Палецкий
+2 ROMN Yakov Alekseevich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Alekseevich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6993@
+1 SOUR @S6994@
+0 @I7137@ INDI
+1 NAME Александра Минеевна /Некрасова/
+2 GIVN Александра Минеевна
+2 SURN Некрасова
+2 ROMN Aleksandra Mineevna /Nekrasova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Mineevna
+3 SURN Nekrasova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6988@
+0 @I7138@ INDI
+1 NAME Анастасия Минеевна /Симоненко/
+2 GIVN Анастасия Минеевна
+2 SURN Симоненко
+2 ROMN Anastasiya Mineevna /Simonenko/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Mineevna
+3 SURN Simonenko
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6989@
+0 @I7139@ INDI
+1 NAME Пелагея Даниловна /Неустроева/
+2 GIVN Пелагея Даниловна
+2 SURN Неустроева
+2 ROMN Pelageya Danilovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Danilovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6982@
+0 @F6040@ FAM
+1 HUSB @I6556@
+1 CHIL @I6413@
+2 SOUR @S6982@
+3 PAGE Плоское. Алексей работает с отцом. Имя отца в этой фразе не повторено.
+1 _STATUS HYPOTHESIS
+1 SOUR @S6982@
+1 SOUR @S6128@
+1 SOUR @S6381@
+1 NOTE Единственный Василий среди названных скотников бригады — Василий Алексеевич. Фамилия и отчество сына согласуются.
+2 CONT В очерке 1993 г. у Василия Александровича сын Александр. Проверить обе пары по похозяйственным книгам Плоского.
+2 SOUR @S6000@
+2 SOUR @S6644@
 0 TRLR
