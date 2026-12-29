@@ -973,6 +973,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ирина Дмитриева | Irina Dmitrieva |  |
 | Ирина Евфимиевна Шибанова | Irina Evfimievna | Шибанова Ирина Евфимиевна |
 | Ирина Иванова | Irina Ivanova |  |
+| Ирина Ивановна Неустроева | Irina Ivanovna Neustroeva | Неустроева Ирина Ивановна |
 | Ирина Ивановна Суркова | Irina Ivanovna | Суркова Ирина Ивановна |
 | Ирина Кирилловна Замараева |  | Замараева Ирина Кирилловна |
 | Ирина Константиновна Ломанова | Irina Konstantinovna Lomanova | Ломанова Ирина Константиновна |
@@ -1608,6 +1609,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
 | Саша Немыкин | Sasha Nemykin |  |
 | Света Васильевна Ревягина | Sveta Vasilevna Revyagina | Ревягина Света Васильевна |
+| Светлана Александровна Эмми | Svetlana Aleksandrovna Emmi | Эмми Светлана Александровна |
 | Светлана Неустроева | Svetlana Neustroeva |  |
 | Светлана Отставнова | Svetlana Otstavnova |  |
 | Севастиан Фёдоров Меринов | Sevastian Fyodorov Merinov | Меринов Севастиан Фёдоров |
@@ -1714,6 +1716,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Т И Неустроева | T I Neustroeva | Неустроева Т И |
 | Т М Неустроева | T M Neustroeva | Неустроева Т М |
 | Т Н Неустроева | T N Neustroeva | Неустроева Т Н |
+| Т Неустроева | T Neustroeva |  |
 | Т П Неустроева | T P Neustroeva | Неустроева Т П |
 | Т Ф Неустроева | T F Neustroeva | Неустроева Т Ф |
 | Таисия Никитична Малькова | Taisiya Nikitichna Malkova | Малькова Таисия Никитична |

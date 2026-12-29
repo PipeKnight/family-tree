@@ -323,6 +323,7 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    "@I6564@": ("Т /Неустроева/", "@S6995@"),
     "@I6113@": ("Валентина Фисовна /Немыкина/", "@S6987@"),
     "@I6362@": ("Августа Дмитриевна /Палецкая/", "@S6964@"),
     "@I6686@": ("Елена Владимировна /Неустроева/", "@S6920@"),
@@ -334,6 +335,7 @@ REVIEWED_ALIASES = {
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
+    "@I5956@": "@S6995@",  # Daughter’s letter, 12 June 1999
     "@I7120@": "@S6959@",  # Family notice, 8 April 1995
     "@I6360@": "@S6932@",  # Director of Raitop, 1991
     "@I6203@": "@S6940@",  # Bitki, 1992
