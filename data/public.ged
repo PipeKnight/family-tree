@@ -27335,4 +27335,430 @@
 3 PAGE В семье Сергия Евфимовича. Антонина, 1908
 1 SOUR @S5799@
 2 PAGE Выписка о священнике Сергии Евфимовиче Смирнове и его детях
+0 @S5800@ SOUR
+1 TITL ГАКО, Ф-79/4/1. Исповедные ведомости, Лукьяново, 1778
+1 PUBL Выписка по кадрам исповедной ведомости.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/96969661
+0 @S5801@ SOUR
+1 TITL ГАКО, Ф-79/4/5. Исповедные росписи, Лукьяново, 1786
+1 PUBL Выписка по кадрам исповедной ведомости.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/96969716
+0 @S5804@ SOUR
+1 TITL ГАКО, Ф-79/2/94. Уведомление Дарьи Федоровой о смерти мужа
+1 PUBL Электронный каталог ГАКО. Прочитан заголовок дела.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/313402895
+0 @S5805@ SOUR
+1 TITL ГАКО, Ф-79/2/107. Рапорт о выдаче новой метрической книги
+1 PUBL Электронный каталог ГАКО. Прочитан заголовок дела.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/313497167
+0 @S5806@ SOUR
+1 TITL ГАКО, Ф-79/2/167. Прошение об Анине в Лукьяновском приходе
+1 PUBL Электронный каталог ГАКО. Прочитан заголовок дела.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/314749976
+0 @S5807@ SOUR
+1 TITL ГАКО, Ф-79/2/217. Рапорт об описи церковного имущества в Лукьянове
+1 PUBL Электронный каталог ГАКО. Прочитан заголовок дела.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/318654263
+0 @S5808@ SOUR
+1 TITL ГАКО, Ф-79/2/426. Ввод во владение имением в Лукьянове
+1 PUBL Электронный каталог ГАКО. Прочитан заголовок дела.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/322978138
+0 @S5809@ SOUR
+1 TITL ГАКО, Ф-79/2/429. Раздел усадьбы в Мосалове
+1 PUBL Электронный каталог ГАКО. Прочитан заголовок дела.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/322982229
+0 @S5810@ SOUR
+1 TITL ГАКО, Ф-79/2/748. Переписка по делу священника Лукьянова
+1 PUBL Электронный каталог ГАКО. Прочитан заголовок дела.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/332343409
+0 @S5811@ SOUR
+1 TITL ГАКО, Ф-79/2/987. Дело священника Лукьянова Ивана Степанова
+1 PUBL Электронный каталог ГАКО. Прочитан заголовок дела.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/340397362
+0 @S5812@ SOUR
+1 TITL ГАКО, Ф-79/2/1065. Пономарь села Мосалова и его сын
+1 PUBL Электронный каталог ГАКО. Прочитан заголовок дела.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/342064959
+0 @S5813@ SOUR
+1 TITL ГАКО, Ф-79/2/1226. Прошение дьякона Мосалова о содержании сына
+1 PUBL Электронный каталог ГАКО. Прочитан заголовок дела.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/347630970
+0 @I5966@ INDI
+1 NAME Фёдор Яковлев
+2 GIVN Фёдор Яковлев
+2 ROMN Fyodor Yakovlev
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Yakovlev
+2 SOUR @S5800@
+3 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5800@
+2 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+1 BIRT
+2 DATE ABT 1740
+2 SOUR @S5800@
+3 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+1 OCCU Священник села Лукьянова
+2 SOUR @S5800@
+3 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+1 NOTE В 1778 году 38 лет. В 1786 году 46 лет, совпадают жена и дочь.
+2 SOUR @S5800@
+3 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 FAMS @F5762@
+0 @I5967@ INDI
+1 NAME Прасковья Степанова
+2 GIVN Прасковья Степанова
+2 ROMN Praskovya Stepanova
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Stepanova
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 BIRT
+2 DATE ABT 1740
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 NOTE В 1786 году 46 лет.
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 SOUR @S5800@
+2 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+1 FAMS @F5762@
+0 @I5968@ INDI
+1 NAME Василий Фёдорович
+2 GIVN Василий Фёдорович
+2 ROMN Vasiliy Fyodorovich
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Fyodorovich
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5800@
+1 FAMC @F5762@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5969@ INDI
+1 NAME Екатерина Фёдоровна
+2 GIVN Екатерина Фёдоровна
+2 ROMN Ekaterina Fyodorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Fyodorovna
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5800@
+1 FAMC @F5762@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5970@ INDI
+1 NAME Матрёна
+2 GIVN Матрёна
+2 ROMN Matryona
+3 TYPE Cyrillic transliteration
+3 GIVN Matryona
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 NAME Матрёна Фёдоровна
+2 TYPE aka
+2 GIVN Матрёна Фёдоровна
+2 ROMN Matryona Fyodorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Matryona Fyodorovna
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 BIRT
+2 DATE ABT 1769
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 NOTE В 1786 году 17 лет. Отчество для поиска образовано по имени отца.
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 FAMC @F5762@
+0 @I5971@ INDI
+1 NAME Иван /Шишкин/
+2 GIVN Иван
+2 SURN Шишкин
+2 ROMN Ivan /Shishkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+3 SURN Shishkin
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5800@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5972@ INDI
+1 NAME Николай Григорьев сын /Замыцкой/
+2 GIVN Николай Григорьев сын
+2 SURN Замыцкой
+2 ROMN Nikolay Grigoryev syn /Zamytskoy/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Grigoryev syn
+3 SURN Zamytskoy
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 3, муж. № 7
+1 NAME Николай Григорьевич /Замыцкий/
+2 TYPE aka
+2 GIVN Николай Григорьевич
+2 SURN Замыцкий
+2 ROMN Nikolay Grigoryevich /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Grigoryevich
+3 SURN Zamytskiy
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 3, муж. № 7
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 3, муж. № 7
+1 BIRT
+2 DATE ABT 1741
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 3, муж. № 7
+1 OCCU Прапорщик, владелец в Лукьянове
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 3, муж. № 7
+1 NOTE В 1786 году 45 лет.
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 3, муж. № 7
+0 @I5973@ INDI
+1 NAME Дарья Федорова
+2 GIVN Дарья Федорова
+2 ROMN Darya Fedorova
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Fedorova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5804@
+1 FAMS @F5763@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5974@ INDI
+1 NAME Тихон Афонасьев
+2 GIVN Тихон Афонасьев
+2 ROMN Tikhon Afonasyev
+3 TYPE Cyrillic transliteration
+3 GIVN Tikhon Afonasyev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5804@
+1 FAMS @F5763@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5975@ INDI
+1 NAME Александр Иванов
+2 GIVN Александр Иванов
+2 ROMN Aleksandr Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ivanov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5805@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5976@ INDI
+1 NAME Наталья Георгиевна /Охотникова/
+2 GIVN Наталья Георгиевна
+2 SURN Охотникова
+2 ROMN Natalya Georgievna /Okhotnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Georgievna
+3 SURN Okhotnikova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5806@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5977@ INDI
+1 NAME Иоанн Степанов
+2 GIVN Иоанн Степанов
+2 ROMN Ioann Stepanov
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Stepanov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5807@
+1 ASSO @I5981@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5807@
+2 SOUR @S5810@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5978@ INDI
+1 NAME Евдокия Федорова
+2 GIVN Евдокия Федорова
+2 ROMN Evdokiya Fedorova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Fedorova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5808@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5979@ INDI
+1 NAME Иван Иванов
+2 GIVN Иван Иванов
+2 ROMN Ivan Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5809@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5980@ INDI
+1 NAME Александр Дмитриев
+2 GIVN Александр Дмитриев
+2 ROMN Aleksandr Dmitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Dmitriev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5809@
+1 ASSO @I5985@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5809@
+2 SOUR @S5813@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5981@ INDI
+1 NAME Иоанн Стефанов
+2 GIVN Иоанн Стефанов
+2 ROMN Ioann Stefanov
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Stefanov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5810@
+1 ASSO @I5982@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5810@
+2 SOUR @S5811@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5982@ INDI
+1 NAME Иван Степанов
+2 GIVN Иван Степанов
+2 ROMN Ivan Stepanov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Stepanov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5811@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5983@ INDI
+1 NAME Афанасий Козьмин
+2 GIVN Афанасий Козьмин
+2 ROMN Afanasiy Kozmin
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Kozmin
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5812@
+1 FAMS @F5764@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5984@ INDI
+1 NAME Лука Афанасьевич
+2 GIVN Лука Афанасьевич
+2 ROMN Luka Afanasyevich
+3 TYPE Cyrillic transliteration
+3 GIVN Luka Afanasyevich
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5812@
+1 FAMC @F5764@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5985@ INDI
+1 NAME Александр Дмитриевич /Соловьев/
+2 GIVN Александр Дмитриевич
+2 SURN Соловьев
+2 ROMN Aleksandr Dmitrievich /Solovyev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Dmitrievich
+3 SURN Solovyev
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5813@
+1 FAMS @F5765@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5986@ INDI
+1 NAME Хрисандр Александрович
+2 GIVN Хрисандр Александрович
+2 ROMN Khrisandr Aleksandrovich
+3 TYPE Cyrillic transliteration
+3 GIVN Khrisandr Aleksandrovich
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5813@
+1 FAMC @F5765@
+1 _PUBLIC_MODE NAMEONLY
+0 @F5762@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5966@
+1 WIFE @I5967@
+1 MARR Y
+2 SOUR @S5800@
+3 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+1 CHIL @I5968@
+2 SOUR @S5800@
+3 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+1 CHIL @I5969@
+2 SOUR @S5800@
+3 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+1 CHIL @I5970@
+2 SOUR @S5800@
+3 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+2 SOUR @S5801@
+3 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+1 SOUR @S5800@
+2 PAGE Ф-79/4/1, л. 125, кадр 131, двор 1
+1 SOUR @S5801@
+2 PAGE Ф-79/4/5, л. 134, кадр 144, двор 1
+0 @F5763@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5974@
+1 WIFE @I5973@
+1 MARR Y
+2 SOUR @S5804@
+3 PAGE Ф-79/2/94, заголовок дела, 19.08.1821
+1 SOUR @S5804@
+2 PAGE Ф-79/2/94, заголовок дела, 19.08.1821
+0 @F5764@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5983@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5984@
+2 SOUR @S5812@
+3 PAGE Ф-79/2/1065, заголовок дела, 11.11.1840
+1 SOUR @S5812@
+2 PAGE Ф-79/2/1065, заголовок дела, 11.11.1840
+0 @F5765@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I5985@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I5986@
+2 SOUR @S5813@
+3 PAGE Ф-79/2/1226, заголовок дела, 20.05.1841
+1 SOUR @S5813@
+2 PAGE Ф-79/2/1226, заголовок дела, 20.05.1841
 0 TRLR
