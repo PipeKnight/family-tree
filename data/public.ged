@@ -37235,6 +37235,7 @@
 3 PAGE Год рождения
 2 SOUR @S6902@
 3 PAGE Док. П-298 и П-323, п. 2. Порядок проверки возраста. Фамилии в документах нет.
+1 SOUR @S7267@
 0 @I6483@ INDI
 1 NAME Анфея Ефимовна /Неустроева/
 2 GIVN Анфея Ефимовна
@@ -37262,6 +37263,7 @@
 1 SOUR @S6471@
 1 FAMC @F5849@
 1 SOUR @S6514@
+1 SOUR @S7266@
 0 @I6484@ INDI
 1 NAME Миней Филиппович /Ревягин/
 2 GIVN Миней Филиппович
@@ -66786,4 +66788,295 @@
 2 DATE ABT 1863
 2 SOUR @S7265@
 3 PAGE В публикации за 1910 г. указан возраст 47.
+0 @S7266@ SOUR
+1 TITL «Открытый список». Поиск по второй фамилии Анфеи Ефимовны
+1 PUBL Запрос «Мингалева Анфея Ефимовна» выводит карточку Неустроевой, 1923. Та же запись, не второй документ.
+1 NOTE https://ru.openlist.wiki/Специальная:Поиск?search=Мингалева%20Анфея%20Ефимовна
+0 @S7267@ SOUR
+1 TITL «Открытый список». Поиск по фамилии и отчеству Сергея
+1 PUBL Запрос «Неустроев * Ефимович» выводит Сергея Ефимовича, 1921. Повторный поиск по тому же указателю.
+1 NOTE https://ru.openlist.wiki/Специальная:Поиск?search=Неустроев%20*%20Ефимович
+0 @S7268@ SOUR
+1 TITL «Советский Север», 1961, № 12, кадр 3. Скан НБ ТГУ
+1 PUBL 26 января. Округ № 41. Людмила Дмитриевна Неустроева в избирательной комиссии от Колпашевторга.
+1 NOTE https://www.lib.tsu.ru/mminfo/2017/000025100/1961/1961_012.pdf#page=3
+0 @S7269@ SOUR
+1 TITL «Советский Север», 1963, № 10, кадр 3. Скан НБ ТГУ
+1 PUBL 17 января. Итоги за 1962 г. по Парабельскому управлению, строка 59. А. И. Неустроева, колхоз им. Ильича.
+1 NOTE https://www.lib.tsu.ru/mminfo/2017/000025100/1963/1963_010.pdf#page=3
+0 @S7270@ SOUR
+1 TITL «Заря Севера», 1961, № 19, кадр 3. Скан НБ ТГУ
+1 PUBL 11 февраля. Кандидаты, Полуденовский округ № 11. Нина Ивановна Неустроева, 1931, доярка второго отделения.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1961/1961_019.pdf#page=3
+0 @S7271@ SOUR
+1 TITL «Заря Севера», 1961, № 25, кадр 2. Скан НБ ТГУ
+1 PUBL 25 февраля. Биография Нины Ивановны Неустроевой. 1931 г. р., переезд с семьёй в 1957 г., колхоз им. Чапаева.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1961/1961_025.pdf#page=2
+1 NOTE В тексте указан регион «Кировская область». Населённого пункта нет. Итог за 1960 г. — 1859 литров.
+1 NOTE Вторая таблица по Ингузетскому ЛПХ на той же полосе содержит строку звеньевого Г. И. Неустроева.
+0 @S7272@ SOUR
+1 TITL «Заря Севера», 1961, № 33, кадр 1. Скан НБ ТГУ
+1 PUBL 16 марта. Нина Ивановна Неустроева в списке избранных депутатов районного Совета, Полуденовский округ № 11.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1961/1961_033.pdf#page=1
+0 @S7273@ SOUR
+1 TITL «Заря Севера», 1962, № 15–16, кадр 2. Скан НБ ТГУ
+1 PUBL 4 февраля. Выступление депутата Н. И. Неустроевой 29 января. Второе отделение, совхоз «Белоярский», Полуденовка.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1962/1962_015-016.pdf#page=2
+0 @S7274@ SOUR
+1 TITL «Заря Севера», 1962, № 32–33, кадр 4. Скан НБ ТГУ
+1 PUBL 13 марта. И. Карнаухов, «Слово сдержала, обязательство выполнила», с. 3. Нина Ивановна, Полуденовская ферма.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1962/1962_032-033.pdf#page=4
+1 NOTE Депутат районного Совета. На 1 марта — 362 кг, как у Н. И. во втором отделении в № 36.
+0 @S7275@ SOUR
+1 TITL «Заря Севера», 1962, № 64, кадр 4. Скан НБ ТГУ
+1 PUBL 24 мая. «Спрашивают — отвечаем». Н. И. Неустроева, второе отделение. Муж прямо назван В. А. Неустроевым.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1962/1962_064.pdf#page=4
+1 NOTE Вместе работали в Шурминском районе Кировской области. В 1957 г. переехали и вступили в колхоз им. Чапаева.
+1 NOTE В марте 1960 г. оба перешли в совхоз «Белоярский». Полное имя жены сверено по биографии от 25 февраля 1961 г.
+0 @S7276@ SOUR
+1 TITL «Советский Север», 1963, № 23, кадр 1. Скан НБ ТГУ
+1 PUBL 8 февраля. А. Чернов, «Выдвигают лучших». Нина Ивановна Неустроева, доярка второй бригады.
+1 NOTE https://www.lib.tsu.ru/mminfo/2017/000025100/1963/1963_023.pdf#page=1
+0 @S7277@ SOUR
+1 TITL «Советский Север», 1963, № 27, кадр 3. Скан НБ ТГУ
+1 PUBL 15 февраля. Полуденовский округ № 8. Нина Ивановна, 1931. Выдвинута первой бригадой второго отделения.
+1 NOTE https://www.lib.tsu.ru/mminfo/2017/000025100/1963/1963_027.pdf#page=3
+0 @S7278@ SOUR
+1 TITL «Советский Север», 1963, № 44, кадр 2. Скан НБ ТГУ
+1 PUBL 17 марта. Избранные депутаты Верхне-Кетского районного Совета. Нина Ивановна Неустроева, доярка, округ № 8.
+1 NOTE https://www.lib.tsu.ru/mminfo/2017/000025100/1963/1963_044.pdf#page=2
+0 @S7279@ SOUR
+1 TITL «Заря Севера», 1961, № 3, кадр 1. Скан НБ ТГУ
+1 PUBL 5 января. Совхоз «Белоярский». В. А., Г. Г., Н. И. и Ю. А. Неустроевы во втором отделении. У Н. И. за год 1859 л.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1961/1961_003.pdf#page=1
+0 @S7280@ SOUR
+1 TITL «Заря Севера», 1961, № 4, кадр 2. Скан НБ ТГУ
+1 PUBL 7 января. В. Седов о семье из Полуденовки. А. А. Неустроев и жена Ю. А., доярка второго отделения.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1961/1961_004.pdf#page=2
+1 NOTE Упомянуты трое детей в семье без имён. Отдельно упомянута доярка Н. И. Неустроева.
+0 @S7281@ SOUR
+1 TITL «Заря Севера», 1961, № 33, кадр 2. Скан НБ ТГУ
+1 PUBL 16 марта. Доярка Галина Галактионовна и птичница Лидия Алексанровна Неустроевы. Отчество по печати.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1961/1961_033.pdf#page=2
+1 NOTE В том же отделении в списке доярок Ю. А., Н. И. и В. А. Неустроевы.
+0 @S7282@ SOUR
+1 TITL «Заря Севера», 1962, № 20, кадр 2. Скан НБ ТГУ
+1 PUBL 13 февраля. Совхоз «Белоярский». Юлия Александровна Неустроева, в таблице Ю. А., II отделение.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1962/1962_020.pdf#page=2
+1 NOTE В этом отделении также Г. Г., Н. И. и В. А. Неустроевы. Четыре разные строки.
+0 @S7283@ SOUR
+1 TITL «Заря Севера», 1962, № 36, кадр 3. Скан НБ ТГУ
+1 PUBL 17 марта. Февральская таблица, доярки второго отделения. Н. И. Неустроева, с начала года 362 кг. В. А. в строке 15.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1962/1962_036.pdf#page=3
+0 @S7284@ SOUR
+1 TITL «Заря Севера», 1962, № 61, кадр 1. Скан НБ ТГУ
+1 PUBL 17 мая. Совхоз «Белоярский», апрель. В. А., Ю. А., Г. Г. и Н. И. Неустроевы в разных строках второго отделения.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1962/1962_061.pdf#page=1
+0 @S7285@ SOUR
+1 TITL «Заря Севера», 1962, № 73, кадр 1. Скан НБ ТГУ
+1 PUBL 14 июня. В. С. Неустроев, пастух второго отделения, называет жену дояркой. Имени жены нет.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1962/1962_073.pdf#page=1
+1 NOTE В соседней колонке приведены слова депутата Н. И. Неустроевой. Родство между выступающими не указано.
+0 @S7286@ SOUR
+1 TITL «Заря Севера», 1962, № 75, кадр 2. Скан НБ ТГУ
+1 PUBL 19 июня. Трелевочное звено Г. И. Неустроева, Ингузетский леспромхоз. Также таблица на с. 3, 1704 кубометра.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1962/1962_075.pdf#page=2
+0 @S7287@ SOUR
+1 TITL «Заря Севера», 1962, № 22, кадр 1. Скан НБ ТГУ
+1 PUBL 17 февраля. Второе отделение. А. А. Неустроев, возчик, и В. Неустроев, скотник. Доярка Н. Неустроева.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000463491/1962/1962_022.pdf#page=1
+1 NOTE Сопоставление возчика с мужем Ю. А. требует документа. В. Неустроев указан без отчества.
+0 @I7435@ INDI
+1 NAME Людмила Дмитриевна /Неустроева/
+2 GIVN Людмила Дмитриевна
+2 SURN Неустроева
+2 ROMN Lyudmila Dmitrievna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Lyudmila Dmitrievna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7268@
+0 @I7436@ INDI
+1 NAME А И /Неустроева/
+2 GIVN А И
+2 SURN Неустроева
+2 ROMN A I /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN A I
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7269@
+0 @I7437@ INDI
+1 NAME Нина Ивановна /Неустроева/
+2 GIVN Нина Ивановна
+2 SURN Неустроева
+2 ROMN Nina Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Ivanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7271@
+1 SOUR @S7270@
+1 SOUR @S7272@
+1 SOUR @S7273@
+1 SOUR @S7274@
+1 SOUR @S7275@
+1 SOUR @S7276@
+1 SOUR @S7277@
+1 SOUR @S7278@
+1 SOUR @S7279@
+1 SOUR @S7281@
+1 SOUR @S7282@
+1 SOUR @S7283@
+1 SOUR @S7284@
+1 SOUR @S7285@
+1 SOUR @S7287@
+1 FAMS @F6127@
+0 @I7438@ INDI
+1 NAME В А /Неустроев/
+2 GIVN В А
+2 SURN Неустроев
+2 ROMN V A /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN V A
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7275@
+1 FAMS @F6127@
+0 @I7439@ INDI
+1 NAME Юлия Александровна /Неустроева/
+2 GIVN Юлия Александровна
+2 SURN Неустроева
+2 ROMN Yuliya Aleksandrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Yuliya Aleksandrovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7282@
+1 SOUR @S7279@
+1 SOUR @S7280@
+1 SOUR @S7281@
+1 SOUR @S7284@
+1 FAMS @F6128@
+0 @I7440@ INDI
+1 NAME А А /Неустроев/
+2 GIVN А А
+2 SURN Неустроев
+2 ROMN A A /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN A A
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7280@
+1 FAMS @F6128@
+0 @I7441@ INDI
+1 NAME Галина Галактионовна /Неустроева/
+2 GIVN Галина Галактионовна
+2 SURN Неустроева
+2 ROMN Galina Galaktionovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Galina Galaktionovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7281@
+1 SOUR @S7279@
+1 SOUR @S7282@
+1 SOUR @S7284@
+0 @I7442@ INDI
+1 NAME Лидия Алексанровна /Неустроева/
+2 GIVN Лидия Алексанровна
+2 SURN Неустроева
+2 ROMN Lidiya Aleksanrovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Lidiya Aleksanrovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7281@
+0 @I7443@ INDI
+1 NAME В А /Неустроева/
+2 GIVN В А
+2 SURN Неустроева
+2 ROMN V A /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN V A
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7279@
+1 SOUR @S7281@
+1 SOUR @S7282@
+1 SOUR @S7283@
+1 SOUR @S7284@
+0 @I7444@ INDI
+1 NAME В С /Неустроев/
+2 GIVN В С
+2 SURN Неустроев
+2 ROMN V S /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN V S
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7285@
+1 FAMS @F6129@
+0 @I7445@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6129@
+0 @I7446@ INDI
+1 NAME Г И /Неустроев/
+2 GIVN Г И
+2 SURN Неустроев
+2 ROMN G I /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN G I
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7286@
+1 SOUR @S7271@
+0 @F6127@ FAM
+1 HUSB @I7438@
+1 WIFE @I7437@
+1 _STATUS CONFIRMED
+1 SOUR @S7275@
+2 PAGE Н. И. и её муж В. А. Совпадают год переезда, регион, колхоз и отделение с биографией Нины Ивановны.
+1 SOUR @S7271@
+2 PAGE Биография жены. Муж в ней не назван.
+0 @F6128@ FAM
+1 HUSB @I7440@
+1 WIFE @I7439@
+1 _STATUS CONFIRMED
+1 SOUR @S7280@
+2 PAGE А. А. и жена Ю. А. Имя доярки сверено по таблицам второго отделения.
+1 SOUR @S7279@
+1 SOUR @S7282@
+2 PAGE Только для раскрытия инициалов жены.
+0 @F6129@ FAM
+1 HUSB @I7444@
+1 WIFE @I7445@
+1 _STATUS CONFIRMED
+1 SOUR @S7285@
+2 PAGE Прямые слова В. С. о жене. Имя неизвестно.
 0 TRLR
