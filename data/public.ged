@@ -60663,4 +60663,197 @@
 2 SOUR @S7052@
 2 SOUR @S7050@
 2 SOUR @S7055@
+0 @S7057@ SOUR
+1 TITL «Мемориал», № 2318947. Евдокия Пахомовна Неустроева, 1864.
+1 PUBL УВД Томской области. Андроново. Решение 13 июля 1931 г. Спецпоселение. В семье Полиекта Ивановича без указания роли.
+1 NOTE https://web.archive.org/web/20211130124055id_/https://base.memo.ru/person/show/2318947
+0 @I7191@ INDI
+1 NAME Евдокия Пахомовна /Неустроева/
+2 GIVN Евдокия Пахомовна
+2 SURN Неустроева
+2 ROMN Evdokiya Pakhomovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Pakhomovna
+3 SURN Neustroeva
+2 SOUR @S7057@
+1 NAME Евдокия Парамоновна /Неустроева/
+2 GIVN Евдокия Парамоновна
+2 SURN Неустроева
+2 ROMN Evdokiya Paramonovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Paramonovna
+3 SURN Neustroeva
+2 SOUR @S7057@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7057@
+1 BIRT
+2 DATE 1864
+2 SOUR @S7057@
+1 NOTE В заголовке также Парамоновна. В списке семьи Пахомовна. С Евдокией Минеевной из Битков не отождествлена.
+1 ASSO @I6891@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE В списке из пяти человек Полиект Иванович указан главой. Степень родства не названа.
+3 CONT Сверить состав семьи по трём книгам Андронова 1928 г., ф. Р-17, оп. 1, д. 1–3.
+2 SOUR @S7057@
+2 SOUR @S6738@
+0 @S7058@ SOUR
+1 TITL «Мемориал», № 2318948. Марк Плиектович Неустроев, 1916.
+1 PUBL УВД Томской области. Андроново. Решение 13 июля 1931 г. Спецпоселение. В семье Полиекта Ивановича без указания роли.
+1 NOTE https://web.archive.org/web/20211130001525id_/https://base.memo.ru/person/show/2318948
+0 @I7192@ INDI
+1 NAME Марк Плиектович /Неустроев/
+2 GIVN Марк Плиектович
+2 SURN Неустроев
+2 ROMN Mark Pliektovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mark Pliektovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7058@
+1 BIRT
+2 DATE 1916
+2 SOUR @S7058@
+1 ASSO @I6891@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE В списке из пяти человек Полиект Иванович указан главой. Степень родства не названа.
+3 CONT Сверить состав семьи по трём книгам Андронова 1928 г., ф. Р-17, оп. 1, д. 1–3.
+2 SOUR @S7058@
+2 SOUR @S6738@
+0 @S7059@ SOUR
+1 TITL «Мемориал», № 2318949. Михаил Полиектович Неустроев, 1918.
+1 PUBL УВД Томской области. Андроново. Решение 13 июля 1931 г. Спецпоселение. В семье Полиекта Ивановича без указания роли.
+1 NOTE https://web.archive.org/web/20211130001519id_/https://base.memo.ru/person/show/2318949
+0 @I7193@ INDI
+1 NAME Михаил Полиектович /Неустроев/
+2 GIVN Михаил Полиектович
+2 SURN Неустроев
+2 ROMN Mikhail Poliektovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Poliektovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7059@
+1 BIRT
+2 DATE 1918
+2 SOUR @S7059@
+1 ASSO @I6891@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE В списке из пяти человек Полиект Иванович указан главой. Степень родства не названа.
+3 CONT Сверить состав семьи по трём книгам Андронова 1928 г., ф. Р-17, оп. 1, д. 1–3.
+2 SOUR @S7059@
+2 SOUR @S6738@
+0 @S7060@ SOUR
+1 TITL «Мемориал», № 2318950. Григорий Полиектович Неустроев, 1922.
+1 PUBL УВД Томской области. Андроново. Решение 13 июля 1931 г. Спецпоселение. В семье Полиекта Ивановича без указания роли.
+1 NOTE https://web.archive.org/web/20211130001508id_/https://base.memo.ru/person/show/2318950
+0 @I7194@ INDI
+1 NAME Григорий Полиектович /Неустроев/
+2 GIVN Григорий Полиектович
+2 SURN Неустроев
+2 ROMN Grigoriy Poliektovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Poliektovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7060@
+1 ASSO @I6891@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7060@
+2 SOUR @S6738@
+0 @S7061@ SOUR
+1 TITL ГААК. Перепись 1917 г. Указатель. Севастьян Степанович Неустроев.
+1 PUBL Андронова, Тюменцевская волость, Каменский уезд. Старожил. Вторая ссылка с теми же полями требует проверки.
+1 NOTE https://altarchives.ru/census1917/690022495
+1 NOTE https://altarchives.ru/census1917/690022555
+0 @S7062@ SOUR
+1 TITL Книга памяти Кемеровской области в указателе «Мемориала». Митрофан Севостьянович Неустроев.
+1 PUBL 1903 г., Андроново. В 1937 г. землекоп в Кемерове. Арест 31 октября, решение 5 ноября. Родители не названы.
+1 NOTE https://web.archive.org/web/20230127142507id_/https://lists.memo.ru/d24/f256.htm#n64
+0 @S7063@ SOUR
+1 TITL ОБД «Мемориал». Григорий Севастьянович Неустроев, № 300477360.
+1 PUBL ЦАМО, ф. 58, оп. 977520, д. 2941. Шталаг XI B, № 124276. Первичное захоронение в Берген-Бельзене.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300477360
+1 NOTE Указатель. Два изображения не прочитаны. Район рождения и родственники в выдаче не названы.
+1 NOTE https://poisk.re/loss/prisoners/300477360
+0 @S7064@ SOUR
+1 TITL Мемориал Берген-Бельзена. История лагеря военнопленных.
+1 PUBL С июня 1943 г. лазарет продолжал работать как отделение шталага XI B Фаллингбостель. История учреждения.
+1 NOTE https://www.bergen-belsen.de/geschichte/kriegsgefangenenlager
+0 @I7195@ INDI
+1 NAME Севастьян Степанович /Неустроев/
+2 GIVN Севастьян Степанович
+2 SURN Неустроев
+2 ROMN Sevastyan Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sevastyan Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7061@
+0 @I7196@ INDI
+1 NAME Митрофан Севостьянович /Неустроев/
+2 GIVN Митрофан Севостьянович
+2 SURN Неустроев
+2 ROMN Mitrofan Sevostyanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mitrofan Sevostyanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7062@
+1 BIRT
+2 DATE 1903
+2 PLAC Андроново
+2 SOUR @S7062@
+1 NOTE Район рождения не указан. Отчество Севостьянович дано по указателю.
+0 @I7197@ INDI
+1 NAME Григорий Севастьянович /Неустроев/
+2 GIVN Григорий Севастьянович
+2 SURN Неустроев
+2 ROMN Grigoriy Sevastyanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Sevastyanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7063@
+1 BIRT
+2 DATE 5 MAY 1898
+2 PLAC Андроново
+2 SOUR @S7063@
+1 DEAT
+2 DATE 11 OCT 1943
+2 SOUR @S7063@
+1 BURI
+2 PLAC Берген-Бельзен
+1 NOTE Место пленения 9 апреля 1942 г. — Старая Русса. Погиб в плену. Берген-Бельзен указан в графе первичного захоронения.
+2 CONT Место смерти и дата погребения не установлены.
+2 SOUR @S7063@
+1 NOTE В 1943 г. лагерный лазарет относился к шталагу XI B. Пребывание Григория в лазарете не подтверждено.
+2 SOUR @S7064@
+1 ASSO @I7196@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE У обоих указано Андроново, отчества близки. В переписи 1917 г. есть Севастьян Степанович.
+3 CONT Нужны район рождения и состав двора. Проверить родителей по метрикам за 1898 и 1903 гг. Братство не установлено.
+2 SOUR @S7062@
+2 SOUR @S7063@
+2 SOUR @S7061@
+1 ASSO @I7195@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE Отчество и название селения согласуются с именем главы двора. Возраст Севастьяна неизвестен.
+3 CONT Сначала уточнить, какое Андроново указано у пленного. Сверить сведения о семье по анкете 1917 г.
+2 SOUR @S7063@
+2 SOUR @S7061@
 0 TRLR

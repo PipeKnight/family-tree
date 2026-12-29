@@ -584,9 +584,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Неустроев | Grigoriy Neustroev |  |
 | Григорий Никанорович Масленников | Grigoriy Nikanorovich Maslennikov | Масленников Григорий Никанорович |
 | Григорий Петрович Лупашин | Grigory Petrovich Lupashin | Лупашин Григорий Петрович |
+| Григорий Полиектович Неустроев | Grigoriy Poliektovich Neustroev | Неустроев Григорий Полиектович |
 | Григорий Потапович Глинский | Grigoriy Potapovich Glinskiy | Глинский Григорий Потапович |
 | Григорий Потапович Глинских | Grigoriy Potapovich Glinskikh | Глинских Григорий Потапович |
 | Григорий Прокопьевич Пирожков | Grigoriy Prokopyevich Pirozhkov | Пирожков Григорий Прокопьевич |
+| Григорий Севастьянович Неустроев | Grigoriy Sevastyanovich Neustroev | Неустроев Григорий Севастьянович |
 | Григорий Степанов | Grigoriy Stepanov |  |
 | Григорий Степанов | Grigory Stepanov |  |
 | Григорий Степанов Горшков | Grigoriy Stepanov Gorshkov | Горшков Григорий Степанов |
@@ -686,6 +688,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евдокия Михайловна Меринова | Evdokiya Mikhaylovna Merinova | Меринова Евдокия Михайловна |
 | Евдокия Михайловна Пирожкова | Evdokiya Mikhaylovna Pirozhkova | Пирожкова Евдокия Михайловна |
 | Евдокия Михеева | Evdokiya Mikheyeva |  |
+| Евдокия Парамоновна Неустроева | Evdokiya Paramonovna Neustroeva | Неустроева Евдокия Парамоновна |
+| Евдокия Пахомовна Неустроева | Evdokiya Pakhomovna Neustroeva | Неустроева Евдокия Пахомовна |
 | Евдокия Петрова | Evdokiya Petrova |  |
 | Евдокия Тимофеева | Evdokiya Timofeeva |  |
 | Евдокия Тимофеевна | Evdokiya Timofeevna |  |
@@ -1221,6 +1225,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Фёдоровна Неустроева | Mariya Fyodorovna Neustroeva | Неустроева Мария Фёдоровна |
 | Мария Шабалина | Maria Shabalina |  |
 | Мария Яковлевна | Mariya Yakovlevna |  |
+| Марк Плиектович Неустроев | Mark Pliektovich Neustroev | Неустроев Марк Плиектович |
 | Марко Исакович Черных | Marko Isakovich Chernykh | Черных Марко Исакович |
 | Мартирий Ждановских | Martiriy Zhdanovskikh |  |
 | Марфа | Marfa |  |
@@ -1278,6 +1283,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мира Васильевна Ревягина | Mira Vasilevna Revyagina | Ревягина Мира Васильевна |
 | Мирон Ефимов Маслеников | Miron Efimov Maslenikov | Маслеников Мирон Ефимов |
 | Митрофан Иоаннов Глинских | Mitrofan Ioannov Glinskikh | Глинских Митрофан Иоаннов |
+| Митрофан Севостьянович Неустроев | Mitrofan Sevostyanovich Neustroev | Неустроев Митрофан Севостьянович |
 | Митрофан Феодоров | Mitrofan Feodorov |  |
 | Михаил | Mikhail |  |
 | Михаил Александрович Неустроев | Mikhail Aleksandrovich Neustroev | Неустроев Михаил Александрович |
@@ -1307,6 +1313,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Павлов | Mikhail Pavlov |  |
 | Михаил Павлович | Mikhail Pavlovich |  |
 | Михаил Петрович Неустроев | Mikhail Petrovich Neustroev | Неустроев Михаил Петрович |
+| Михаил Полиектович Неустроев | Mikhail Poliektovich Neustroev | Неустроев Михаил Полиектович |
 | Михаил Сергиевич Кулагин | Mikhail Sergievich | Кулагин Михаил Сергиевич |
 | Михаил Устинович | Mikhail Ustinovich |  |
 | Михаил Устинович Неустроев | Mikhail Ustinovich Neustroev | Неустроев Михаил Устинович |
@@ -1645,6 +1652,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Светлана Неустроева | Svetlana Neustroeva |  |
 | Светлана Отставнова | Svetlana Otstavnova |  |
 | Севастиан Фёдоров Меринов | Sevastian Fyodorov Merinov | Меринов Севастиан Фёдоров |
+| Севастьян Степанович Неустроев | Sevastyan Stepanovich Neustroev | Неустроев Севастьян Степанович |
 | Семен Иванович Немыкин | Semen Ivanovich Nemykin | Немыкин Семен Иванович |
 | Семен Минеевич Пирожков | Semen Mineevich Pirozhkov | Пирожков Семен Минеевич |
 | Семен Неуструев | Semen Neustruev |  |
