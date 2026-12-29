@@ -1,0 +1,51 @@
+Фамилия	Имя	Отчество	type[]	Счётчик	Строки	Различные тексты	Запрос
+НЕМЫШИН			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%AB%D0%A8%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+НЕМЫКОВ			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%AB%D0%9A%D0%9E%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+ПЕРОЖКОВ			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9F%D0%95%D0%A0%D0%9E%D0%96%D0%9A%D0%9E%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+ПИРАЖКОВ			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9F%D0%98%D0%A0%D0%90%D0%96%D0%9A%D0%9E%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+ЧЕРНОПАЗОВ			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%A7%D0%95%D0%A0%D0%9D%D0%9E%D0%9F%D0%90%D0%97%D0%9E%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+НАЛИМОВ			2,1	16	16	16	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%90%D0%9B%D0%98%D0%9C%D0%9E%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+РЕВЯГИН			2,1	5	5	5	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%A0%D0%95%D0%92%D0%AF%D0%93%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+РЕВЯКИН			2,1	45	48	45	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%A0%D0%95%D0%92%D0%AF%D0%9A%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+РЕВЬЯГИН			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%A0%D0%95%D0%92%D0%AC%D0%AF%D0%93%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+НЕУСТРОЕВ			2,1	61	63	60	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+НЕМЫКИН			2,1	9	9	9	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%AB%D0%9A%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+НЕМЫХИН			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%AB%D0%A5%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+НЕМИХИН			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%98%D0%A5%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+НЕМИШИН			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%98%D0%A8%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+НЕУСТРОЙЕВ			2,1	61	63	60	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%99%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+НЕУСТРОЙВ			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%99%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+НЕУСТРОЕФ			2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%A4&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+ПИРОЖКОВ			2,1	65	69	65	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9F%D0%98%D0%A0%D0%9E%D0%96%D0%9A%D0%9E%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+ПИРОЖНИКОВ			2,1	2	2	2	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9F%D0%98%D0%A0%D0%9E%D0%96%D0%9D%D0%98%D0%9A%D0%9E%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНЕЕВИЧ	2,1	71	75	68	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=2&type%5B%5D=1
+	МИНЕЙ		2,1	48	51	48	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%99&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНЕЕВНА	2,1	1	1	1	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%95%D0%92%D0%9D%D0%90&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНИЧ	2,1	1	1	1	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%98%D0%A7&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНИЧНА	2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%98%D0%A7%D0%9D%D0%90&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНАЕВИЧ	2,1	39	41	38	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%90%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=2&type%5B%5D=1
+	МИНАЙ		2,1	48	51	48	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%90%D0%99&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+	МИНА		2,1	48	51	48	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%90&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНЕВИЧ	2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНЕИЧ	2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%98%D0%A7&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНАИЧ	2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%90%D0%98%D0%A7&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНЕВНА	2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%92%D0%9D%D0%90&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНАЕВНА	2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%90%D0%95%D0%92%D0%9D%D0%90&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНЕЕВИЧ	1	40	42	37	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=1
+		МИНЕЕВИЧ	2	31	33	31	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=2
+		МИНОВИЧ	2,1	101	105	100	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%9E%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНОВНА	2,1	4	4	4	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%9E%D0%92%D0%9D%D0%90&brithday=&type%5B%5D=2&type%5B%5D=1
+	МИНЕЯ		2,1	56	59	56	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%AF&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+	МИХЕЙ		2,1	36	38	36	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%A5%D0%95%D0%99&fullname%5B%5D=&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНЕЙЕВИЧ	2,1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%99%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=2&type%5B%5D=1
+ПИРОЖКОВ	ФЕДОР	МИНЕЕВИЧ	2,1	1	1	1	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9F%D0%98%D0%A0%D0%9E%D0%96%D0%9A%D0%9E%D0%92&fullname%5B%5D=%D0%A4%D0%95%D0%94%D0%9E%D0%A0&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНЕЕВИЧ	2,1	71	75	68	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНЕЕВНА	2,1	1	1	1	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%95%D0%92%D0%9D%D0%90&brithday=&type%5B%5D=2&type%5B%5D=1
+		МИНАЕВИЧ	1	18	18	17	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%90%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=1
+		МИНАЕВИЧ	2	21	21	21	https://sibmemorial.ru/search/?fullname%5B%5D=&fullname%5B%5D=&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%90%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=2
+НЕУСТРОЕВ			1	1	1	1	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=1
+НЕУСТРОЕВ			2	60	63	60	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
+ПИРОЖКОВ	ФЕДОР	МИНЕЕВИЧ	1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9F%D0%98%D0%A0%D0%9E%D0%96%D0%9A%D0%9E%D0%92&fullname%5B%5D=%D0%A4%D0%95%D0%94%D0%9E%D0%A0&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=1
+ПИРОЖКОВ	ФЕДОР	МИНЕЕВИЧ	2	1	1	1	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9F%D0%98%D0%A0%D0%9E%D0%96%D0%9A%D0%9E%D0%92&fullname%5B%5D=%D0%A4%D0%95%D0%94%D0%9E%D0%A0&fullname%5B%5D=%D0%9C%D0%98%D0%9D%D0%95%D0%95%D0%92%D0%98%D0%A7&brithday=&type%5B%5D=2
+НЕМЫКИН			1	0	0	0	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%AB%D0%9A%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=1
+НЕМЫКИН			2	9	9	9	https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%9C%D0%AB%D0%9A%D0%98%D0%9D&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2

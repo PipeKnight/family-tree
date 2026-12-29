@@ -178,6 +178,16 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Suzun household registers and biography (S7385–S7391), years only.
+    "@I7561@": {"DATE": "1929"},
+    "@I7564@": {"DATE": "1932"},
+    "@I7565@": {"DATE": "1935"},
+    "@I7575@": {"DATE": "1929"},
+    "@I7576@": {"DATE": "1929"},
+    "@I7577@": {"DATE": "1936"},
+    "@I7579@": {"DATE": "1928"},
+    "@I7580@": {"DATE": "1948"},
+    "@I7583@": {"DATE": "1937"},
     # Mayurovo veteran, Novaya Zhizn, 19 February 2000 (S7019).
     "@I7154@": {"DATE": "1924", "PLAC": "Маюрово"},
     # Novosibirsk election commission, district 171, 1963 (S7016). Year only.

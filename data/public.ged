@@ -38265,21 +38265,28 @@
 3 SURN Pirozhkov
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S7380@
+2 PAGE ФИО и место погребения. Дата смерти в областной записи не указана.
 1 SOUR @S6336@
 2 PAGE Карточка 4734. ФИО и место захоронения
 1 BIRT
 2 DATE 1927
 2 PLAC Зорино
+2 SOUR @S7380@
 2 SOUR @S6336@
 1 EVEN
 2 TYPE Призыв
 2 DATE 25 NOV 1944
 2 SOUR @S6336@
 3 PAGE Сузунский РВК. Звание в карточке — рядовой.
+2 SOUR @S7380@
+3 PAGE Сузунский РВК. Звание «мл. ст.», в районном указателе «рядовой».
 1 DEAT
 2 DATE BET 1944 AND 1945
 2 SOUR @S6336@
 3 PAGE Причина выбытия «умер». Интервал в квадратных скобках, точной даты нет.
+2 SOUR @S7380@
+3 PAGE Умер. В областной записи даты смерти нет.
 1 BURI
 2 PLAC д. Дзинь-Чжоу, Маньчжурия
 0 @I6537@ INDI
@@ -44878,6 +44885,8 @@
 1 PUBL Печатное уточнение к т. 8, с. 328. Федор Иванович Неустроев. Слева 1910 г., справа 1908 г. Умер в плену 04.01.1942.
 1 NOTE https://archportal.nso.ru/upload/iblock/02f/02fd7d633f17e09e5c38a27a5c501768.pdf#page=181
 1 NOTE Погребение в братской могиле, в тексте указаны Хяме, Настола и Холлола. Кадр 181 PDF.
+1 NOTE Та же печатная страница в электронной библиотеке НГОНБ. Кадр 181, пятая строка.
+1 NOTE https://poisk.ngonb.ru/flip/zhizn_sibiri/47/2004-16645_Книга%20памяти,%201923-1940.%201946-1969-2003/181/
 0 @S5669@ SOUR
 1 TITL «Новая жизнь», Сузун, 1969, № 25, с. 1. Скан НГОНБ
 1 PUBL 25 февраля. В. Майстер, «Заслуженное доверие». Галина Михайловна Неустроева, её мать и отец Михаил Иванович.
@@ -69752,4 +69761,941 @@
 1 _STATUS CONFIRMED
 1 SOUR @S5326@
 2 PAGE 1875, ч. I, январь, муж. № 2, село Битковское
+0 @S7380@ SOUR
+1 TITL Новосибирская книга памяти. Пирожков Федор Минеевич
+1 PUBL Областной электронный указатель. Поиск по ФИО в двух сериях. Запись есть с фильтром 2.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=ПИРОЖКОВ&fullname%5B%5D=ФЕДОР&fullname%5B%5D=МИНЕЕВИЧ&brithday=&type%5B%5D=2&type%5B%5D=1
+1 NOTE Зорино, 1927. Призыв 25.11.1944. Звание напечатано «мл. ст.». Смерть без даты. Место погребения — д. Дзинь-Чжоу, Маньчжурия.
+0 @S7381@ SOUR
+1 TITL Списки погибших в лагерях смерти
+1 PUBL Новосибирская книга памяти. Сузунский район, пункты 1–5. Сводка, не лагерные оригиналы.
+1 NOTE https://sibmemorial.ru/articles/spiski-pogibshikh-v-lageryakh-smerti
+1 NOTE Включены имена жён. Написания фамилий и даты сверяются по каждому человеку.
+0 @S7382@ SOUR
+1 TITL Сузунский мемориал. Михей Кузьмич Пирожков, Зорино
+1 PUBL Карточка № 824. В довоенной биографии упомянуты жена и трое детей без имён. Мать детей не названа.
+1 NOTE https://suzun-spr.ru/residents/pirozhkov_mixei-824/
+0 @S7383@ SOUR
+1 TITL Сузунский мемориал. Михей Дмитриевич Коновалов, Верх-Сузунская
+1 PUBL Архив Сузунского района, 7/1/12, л. 5 об., список на 01.01.1910, № 89. Выписка в карточке 839.
+1 NOTE https://suzun-spr.ru/residents/konovalov_ivan_mixeevih-839/
+1 NOTE Михей, 43 года. Сыновьям Петру 12 лет, Ивану 8, Степану 5, Илье один год. Годы рождения расчётные.
+0 @S7384@ SOUR
+1 TITL Сузунский мемориал. Иван Михеевич Коновалов, Верх-Сузун
+1 PUBL Карточка № 839. Дата смерти 10.03.1942 расходится с двумя другими указателями. Село рождения дано в скобках.
+1 NOTE https://suzun-spr.ru/residents/konovalov_ivan_mixeevih-839/
+0 @S7385@ SOUR
+1 TITL Сузунский мемориал. Иван Егорович Несмиянов, двор 3
+1 PUBL Архив Сузунского района, ф. 53, оп. 3, д. 18а, л. 13 об.–14. Мышланка, 1940–1942. Скан и выписка.
+1 NOTE https://suzun-spr.ru/residents/nesmiyanov_nesemyanov-1175/
+1 NOTE Заголовок и строки 1–3. Год Дмитрия по выписке. Ещё одна строка в скане без уверенного чтения родства.
+0 @S7386@ SOUR
+1 TITL Сузунский мемориал. Филипп Филиппович Кляндин, двор 127
+1 PUBL Архив Сузунского района, ф. 56/43-л, оп. 3, д. 88, л. 7 об.–8. Ершовский сельсовет, 1940–1942. Выписка.
+1 NOTE https://suzun-spr.ru/residents/klyandin-838/
+0 @S7387@ SOUR
+1 TITL Сузунский мемориал. Палецкие, двор 256, Битки, 1934
+1 PUBL Архив Сузунского района. Ф. 24/40-Л, оп. 3, д. 6, л. 16 об. Выписка, строки 1–7.
+1 NOTE https://suzun-spr.ru/residents/paletskiy_fedor-2607/
+1 NOTE Шифры приведены в конце подборки. У Дмитрия 1884, у Веры 1895, у Федора 1922. В строке 7 Антон, 1929.
+0 @S7388@ SOUR
+1 TITL Сузунский мемориал. Палецкие, двор 69, Битки, 1940–1942
+1 PUBL Архив Сузунского района. Ф. 24/40-Л, оп. 3, д. 27, л. 42. Выписка, строки 1–6.
+1 NOTE https://suzun-spr.ru/residents/paletskiy_fedor-2607/
+1 NOTE У Дмитрия 1881, у Веры 1896, у Федора 1923. В строке 4 Анатолий, 1928. Смерть дочери Марии в строке 6.
+0 @S7389@ SOUR
+1 TITL Сузунский мемориал. Палецкие, двор 33, Битки, 1943–1945
+1 PUBL Архив Сузунского района, ф. 40, оп. 3, д. 44, л. 55 об.–56. Скан. В подборке также д. 34, л. 68 об.–69.
+1 NOTE https://suzun-spr.ru/residents/paletskiy_fedor-2607/
+1 NOTE В строке 4 у Анатолия год с исправлением, в выписке 1929. Повтор книги не считается вторым подтверждением.
+0 @S7390@ SOUR
+1 TITL Сузунский мемориал. Федор Дмитриевич Палецкий
+1 PUBL Карточка № 2607, биография и имя отца. Дата рождения, смерть, брак с Марией Шадриной, дочь Валентина.
+1 NOTE https://suzun-spr.ru/residents/paletskiy_fedor-2607/
+1 NOTE Призыв указан в сентябре и декабре 1941 г. Место погребения по биографии.
+0 @S7391@ SOUR
+1 TITL Сузунский мемориал. Палецкие, Караканский, двор 534
+1 PUBL Архив Сузунского района, ф. 40, оп. 3, д. 42, л. 88 по подписи файла. Скан и выписка за 1940–1942 гг.
+1 NOTE https://suzun-spr.ru/residents/paletskiy_alexandr-837/
+1 NOTE В заголовке Мария Кузьминична. Первая строка — Александр, вторая — Мария. Дети Евгений и Зинаида, строки 3 и 4.
+0 @S7392@ SOUR
+1 TITL ОБД «Мемориал». Иван Михеевич Коновалов
+1 PUBL ЦАМО, 58/977521/1491. Карточка указателя, № 30157, Цайтхайн II. Скан не загрузился.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300654006
+0 @S7393@ SOUR
+1 TITL ОБД «Мемориал». Филипп Филиппович Кляндин
+1 PUBL ЦАМО, 58/977521/1350. Скан карты пленного № 132823. Отец «Filip», жена Анна. Погребение 09.09.1942.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300614511
+0 @S7394@ SOUR
+1 TITL ОБД «Мемориал». Александр Дмитриевич Палецкий
+1 PUBL ЦАМО, 58/977531/72. Скан, строка 13479/304. В графе семьи Мария, Битки.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=67337200
+0 @S7395@ SOUR
+1 TITL ОБД «Мемориал». Александр Дмитриевич Палецкий
+1 PUBL ЦАМО, 58/977524/15. Скан, л. 33, строка 157, № 13479. В графе семьи Мария. В указателе место рождения «Витки».
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72817723
+0 @S7396@ SOUR
+1 TITL ОБД «Мемориал». Александр Дмитриевич Полоцкий
+1 PUBL ЦАМО, 58/977520/1286. Указатель, № 13472 вместо 13479, совпадают три даты. Скан не загрузился. Могила № 12, блок V.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300025035
+0 @I7547@ INDI
+1 NAME Михей Кузьмич /Пирожков/
+2 GIVN Михей Кузьмич
+2 SURN Пирожков
+2 ROMN Mikhey Kuzmich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhey Kuzmich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7382@
+1 BIRT
+2 DATE 1907
+2 SOUR @S7382@
+1 DEAT
+2 DATE 1966
+2 SOUR @S7382@
+1 NOTE Зорино, 1194-й стрелковый полк. Михей и Миней не отождествлены. Родство с Федором Минеевичем не установлено.
+1 FAMS @F6162@
+1 FAMS @F6163@
+0 @I7548@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6162@
+0 @I7549@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6163@
+0 @I7550@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6163@
+0 @I7551@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6163@
+0 @I7552@ INDI
+1 NAME Михей Дмитриевич /Коновалов/
+2 GIVN Михей Дмитриевич
+2 SURN Коновалов
+2 ROMN Mikhey Dmitrievich /Konovalov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhey Dmitrievich
+3 SURN Konovalov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7383@
+1 BIRT
+2 DATE ABT 1867
+2 SOUR @S7383@
+1 NOTE Год оценён по возрасту на 1 января 1910 г.
+1 FAMS @F6164@
+0 @I7553@ INDI
+1 NAME Петр Михеевич /Коновалов/
+2 GIVN Петр Михеевич
+2 SURN Коновалов
+2 ROMN Petr Mikheevich /Konovalov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Mikheevich
+3 SURN Konovalov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7383@
+1 BIRT
+2 DATE ABT 1898
+2 SOUR @S7383@
+1 NOTE Год оценён по возрасту на 1 января 1910 г. У сыновей фамилия по заголовку двора, отчество по отцу.
+1 FAMC @F6164@
+0 @I7554@ INDI
+1 NAME Иван Михеевич /Коновалов/
+2 GIVN Иван Михеевич
+2 SURN Коновалов
+2 ROMN Ivan Mikheevich /Konovalov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Mikheevich
+3 SURN Konovalov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7383@
+1 BIRT
+2 DATE ABT 1902
+2 SOUR @S7383@
+1 NOTE Год оценён по возрасту на 1 января 1910 г. У сыновей фамилия по заголовку двора, отчество по отцу.
+1 FAMC @F6164@
+1 ASSO @I7557@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7383@
+2 SOUR @S7384@
+2 SOUR @S7392@
+0 @I7555@ INDI
+1 NAME Степан Михеевич /Коновалов/
+2 GIVN Степан Михеевич
+2 SURN Коновалов
+2 ROMN Stepan Mikheevich /Konovalov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Mikheevich
+3 SURN Konovalov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7383@
+1 BIRT
+2 DATE ABT 1905
+2 SOUR @S7383@
+1 NOTE Год оценён по возрасту на 1 января 1910 г. У сыновей фамилия по заголовку двора, отчество по отцу.
+1 FAMC @F6164@
+0 @I7556@ INDI
+1 NAME Илья Михеевич /Коновалов/
+2 GIVN Илья Михеевич
+2 SURN Коновалов
+2 ROMN Ilya Mikheevich /Konovalov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Mikheevich
+3 SURN Konovalov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7383@
+1 BIRT
+2 DATE ABT 1909
+2 SOUR @S7383@
+1 NOTE Год оценён по возрасту на 1 января 1910 г. У сыновей фамилия по заголовку двора, отчество по отцу.
+1 FAMC @F6164@
+0 @I7557@ INDI
+1 NAME Иван Михеевич /Коновалов/
+2 GIVN Иван Михеевич
+2 SURN Коновалов
+2 ROMN Ivan Mikheevich /Konovalov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Mikheevich
+3 SURN Konovalov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7392@
+1 SOUR @S7384@
+1 SOUR @S7381@
+1 BIRT
+2 DATE 1900
+2 SOUR @S7392@
+1 DEAT
+2 DATE 16 MAR 1942
+2 SOUR @S7392@
+1 BURI
+2 PLAC Цайтхайн II, Германия
+1 NOTE Дата по указателю ОБД. У Сузунского мемориала 10 марта, у областной публикации 10 сентября 1942 г. Нужен оригинал.
+1 NOTE Верх-Сузун. По списку на 1910 г. возраст тёзки расходится примерно на два года.
+1 EVEN
+2 TYPE Пленение под Вязьмой по ОБД
+2 DATE 10 OCT 1941
+2 SOUR @S7392@
+1 FAMS @F6165@
+1 ASSO @I7554@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7383@
+2 SOUR @S7384@
+2 SOUR @S7392@
+0 @I7558@ INDI
+1 NAME Екатерина /Коновалова/
+2 GIVN Екатерина
+2 SURN Коновалова
+2 ROMN Ekaterina /Konovalova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina
+3 SURN Konovalova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7381@
+1 FAMS @F6165@
+0 @I7559@ INDI
+1 NAME Иван Егорович /Несмиянов/
+2 GIVN Иван Егорович
+2 SURN Несмиянов
+2 ROMN Ivan Egorovich /Nesmiyanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Egorovich
+3 SURN Nesmiyanov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7385@
+1 SOUR @S7381@
+1 SEX M
+1 BIRT
+2 DATE 1906
+2 SOUR @S7385@
+1 DEAT
+2 DATE 6 SEP 1942
+2 SOUR @S7381@
+1 NAME Иван Егорович /Несьмиянов/
+2 GIVN Иван Егорович
+2 SURN Несьмиянов
+2 ROMN Ivan Egorovich /Nesmiyanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Egorovich
+3 SURN Nesmiyanov
+2 TYPE aka
+2 SOUR @S7385@
+1 NAME Иван Егорович /Несемьянов/
+2 GIVN Иван Егорович
+2 SURN Несемьянов
+2 ROMN Ivan Egorovich /Nesemyanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Egorovich
+3 SURN Nesemyanov
+2 TYPE aka
+2 SOUR @S7385@
+1 NOTE Фамилия и отчество по книге. В областном списке также Федорович. Не смешивать с Иваном Егоровичем Немыкиным.
+1 EVEN
+2 TYPE Призыв Сузунским РВК
+2 DATE 2 JUL 1941
+2 SOUR @S7385@
+1 EVEN
+2 TYPE Пленение
+2 DATE 2 OCT 1941
+2 SOUR @S7381@
+1 FAMS @F6166@
+1 FAMS @F6167@
+0 @I7560@ INDI
+1 NAME Евдокия Прокопьевна /Несмиянова/
+2 GIVN Евдокия Прокопьевна
+2 SURN Несмиянова
+2 ROMN Evdokiya Prokopevna /Nesmiyanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Prokopevna
+3 SURN Nesmiyanova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7385@
+1 SOUR @S7381@
+1 SEX F
+1 BIRT
+2 DATE 1905
+2 SOUR @S7385@
+1 NAME Евдокия /Несьмиянова/
+2 GIVN Евдокия
+2 SURN Несьмиянова
+2 ROMN Evdokiya /Nesmiyanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya
+3 SURN Nesmiyanova
+2 TYPE aka
+2 SOUR @S7381@
+1 FAMS @F6166@
+0 @I7561@ INDI
+1 NAME Дмитрий Иванович /Несмиянов/
+2 GIVN Дмитрий Иванович
+2 SURN Несмиянов
+2 ROMN Dmitriy Ivanovich /Nesmiyanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Ivanovich
+3 SURN Nesmiyanov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7385@
+1 SEX M
+1 _PUBLIC_MODE GRANDPARENT
+1 BIRT
+2 DATE 1929
+1 FAMC @F6167@
+0 @I7562@ INDI
+1 NAME Филипп Филиппович /Кляндин/
+2 GIVN Филипп Филиппович
+2 SURN Кляндин
+2 ROMN Filipp Filippovich /Klyandin/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Filippovich
+3 SURN Klyandin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7393@
+1 SOUR @S7386@
+1 SOUR @S7381@
+1 BIRT
+2 DATE 20 SEP 1911
+2 SOUR @S7393@
+1 DEAT
+2 DATE 8 SEP 1942
+2 SOUR @S7393@
+1 BURI
+2 DATE 9 SEP 1942
+2 PLAC Цайтхайн II, Германия
+1 EVEN
+2 TYPE Пленение под Черниговом
+2 DATE 8 AUG 1941
+2 SOUR @S7393@
+1 NOTE В районной карточке Лушники, в указателе ОБД Ершово. В карте пленного у матери фамилия читается предварительно как Sedowa.
+1 FAMS @F6168@
+1 FAMS @F6169@
+1 FAMC @F6170@
+0 @I7563@ INDI
+1 NAME Анна Никифоровна /Кляндина/
+2 GIVN Анна Никифоровна
+2 SURN Кляндина
+2 ROMN Anna Nikiforovna /Klyandina/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Nikiforovna
+3 SURN Klyandina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7386@
+1 SOUR @S7393@
+1 SOUR @S7381@
+1 BIRT
+2 DATE OCT 1913
+2 SOUR @S7386@
+1 FAMS @F6168@
+0 @I7564@ INDI
+1 NAME Михаил Филиппович /Кляндин/
+2 GIVN Михаил Филиппович
+2 SURN Кляндин
+2 ROMN Mikhail Filippovich /Klyandin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Filippovich
+3 SURN Klyandin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7386@
+1 _PUBLIC_MODE GRANDPARENT
+1 BIRT
+2 DATE 1932
+1 FAMC @F6169@
+0 @I7565@ INDI
+1 NAME Анатолий Филиппович /Кляндин/
+2 GIVN Анатолий Филиппович
+2 SURN Кляндин
+2 ROMN Anatoliy Filippovich /Klyandin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Filippovich
+3 SURN Klyandin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7386@
+1 _PUBLIC_MODE GRANDPARENT
+1 BIRT
+2 DATE 1935
+1 FAMC @F6169@
+0 @I7566@ INDI
+1 NAME Филипп
+2 GIVN Филипп
+2 ROMN Filipp
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7393@
+1 FAMS @F6170@
+0 @I7567@ INDI
+1 NAME Григорий Яковлевич /Данилов/
+2 GIVN Григорий Яковлевич
+2 SURN Данилов
+2 ROMN Grigoriy Yakovlevich /Danilov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Yakovlevich
+3 SURN Danilov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7381@
+1 BIRT
+2 DATE 1905
+2 SOUR @S7381@
+1 DEAT
+2 DATE 23 OCT 1942
+2 SOUR @S7381@
+1 NOTE Тараданово, Сузунский район. Пункт 1.
+1 FAMS @F6171@
+0 @I7568@ INDI
+1 NAME Ольга /Данилова/
+2 GIVN Ольга
+2 SURN Данилова
+2 ROMN Olga /Danilova/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga
+3 SURN Danilova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7381@
+1 FAMS @F6171@
+0 @I7569@ INDI
+1 NAME Дмитрий Данилович /Палецкий/
+2 GIVN Дмитрий Данилович
+2 SURN Палецкий
+2 ROMN Dmitriy Danilovich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Danilovich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7389@
+1 SOUR @S7388@
+1 SOUR @S7387@
+1 SOUR @S7390@
+1 BIRT
+2 DATE 1881
+2 SOUR @S7389@
+1 NOTE В 1934 году записан 1884 год рождения.
+1 FAMS @F6172@
+1 FAMS @F6173@
+0 @I7570@ INDI
+1 NAME Вера Федоровна /Палецкая/
+2 GIVN Вера Федоровна
+2 SURN Палецкая
+2 ROMN Vera Fedorovna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Fedorovna
+3 SURN Paletskaya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7388@
+1 SOUR @S7389@
+1 SOUR @S7387@
+1 BIRT
+2 DATE 1896
+2 SOUR @S7388@
+1 NOTE В 1934 году записан 1895 год рождения.
+1 FAMS @F6172@
+0 @I7571@ INDI
+1 NAME Андрей Дмитриевич /Палецкий/
+2 GIVN Андрей Дмитриевич
+2 SURN Палецкий
+2 ROMN Andrey Dmitrievich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Dmitrievich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7387@
+1 BIRT
+2 DATE 1913
+2 SOUR @S7387@
+1 NOTE Строка 3, тракторист.
+1 FAMC @F6173@
+0 @I7572@ INDI
+1 NAME Александр Дмитриевич /Палецкий/
+2 GIVN Александр Дмитриевич
+2 SURN Палецкий
+2 ROMN Aleksandr Dmitrievich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Dmitrievich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7387@
+1 BIRT
+2 DATE 1916
+2 SOUR @S7387@
+1 NOTE Строка 4, «Ал-др Дмит.», тракторист. У тёзки из Караканского совпадают год, профессия и сельсовет. Проверить брак.
+1 FAMC @F6173@
+1 ASSO @I7581@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7387@
+2 SOUR @S7391@
+2 SOUR @S7395@
+0 @I7573@ INDI
+1 NAME Федор Дмитриевич /Палецкий/
+2 GIVN Федор Дмитриевич
+2 SURN Палецкий
+2 ROMN Fedor Dmitrievich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Dmitrievich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7390@
+1 SOUR @S7389@
+1 SOUR @S7388@
+1 SOUR @S7387@
+1 BIRT
+2 DATE 22 JAN 1923
+2 SOUR @S7390@
+1 DEAT
+2 DATE 13 MAR 1970
+2 SOUR @S7390@
+1 BURI
+2 PLAC село Битки
+1 NOTE В 1934 году указан 1922 год рождения.
+1 FAMC @F6173@
+1 FAMS @F6174@
+0 @I7574@ INDI
+1 NAME Михаил Дмитриевич
+2 GIVN Михаил Дмитриевич
+2 ROMN Mikhail Dmitrievich
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Dmitrievich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7387@
+1 BIRT
+2 DATE 1919
+2 SOUR @S7387@
+1 NOTE Строка 6. В выписке нет фамилии.
+1 FAMC @F6173@
+0 @I7575@ INDI
+1 NAME Антон Дмитриевич /Палецкий/
+2 GIVN Антон Дмитриевич
+2 SURN Палецкий
+2 ROMN Anton Dmitrievich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Anton Dmitrievich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7387@
+1 _PUBLIC_MODE GRANDPARENT
+1 BIRT
+2 DATE 1929
+1 FAMC @F6173@
+0 @I7576@ INDI
+1 NAME Анатолий Дмитриевич /Палецкий/
+2 GIVN Анатолий Дмитриевич
+2 SURN Палецкий
+2 ROMN Anatoliy Dmitrievich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Anatoliy Dmitrievich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7389@
+1 SOUR @S7388@
+1 _PUBLIC_MODE GRANDPARENT
+1 BIRT
+2 DATE 1929
+1 FAMC @F6173@
+0 @I7577@ INDI
+1 NAME Николай Дмитриевич /Палецкий/
+2 GIVN Николай Дмитриевич
+2 SURN Палецкий
+2 ROMN Nikolay Dmitrievich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Dmitrievich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7389@
+1 SOUR @S7388@
+1 _PUBLIC_MODE GRANDPARENT
+1 BIRT
+2 DATE 1936
+1 FAMC @F6173@
+0 @I7578@ INDI
+1 NAME Мария Дмитриевна /Палецкая/
+2 GIVN Мария Дмитриевна
+2 SURN Палецкая
+2 ROMN Mariya Dmitrievna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Dmitrievna
+3 SURN Paletskaya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7388@
+1 BIRT
+2 DATE 1939
+2 SOUR @S7388@
+1 DEAT
+2 DATE 10 JUL 1941
+2 SOUR @S7388@
+1 FAMC @F6173@
+0 @I7579@ INDI
+1 NAME Мария Максимовна /Шадрина/
+2 GIVN Мария Максимовна
+2 SURN Шадрина
+2 ROMN Mariya Maksimovna /Shadrina/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Maksimovna
+3 SURN Shadrina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7390@
+1 _PUBLIC_MODE GRANDPARENT
+1 BIRT
+2 DATE 1928
+1 FAMS @F6174@
+0 @I7580@ INDI
+1 NAME Валентина Федоровна
+2 GIVN Валентина Федоровна
+2 ROMN Valentina Fedorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Fedorovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7390@
+1 _PUBLIC_MODE GRANDPARENT
+1 BIRT
+2 DATE 1948
+1 FAMC @F6174@
+0 @I7581@ INDI
+1 NAME Александр Дмитриевич /Палецкий/
+2 GIVN Александр Дмитриевич
+2 SURN Палецкий
+2 ROMN Aleksandr Dmitrievich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Dmitrievich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7395@
+1 SOUR @S7391@
+1 SOUR @S7394@
+1 SOUR @S7396@
+1 SOUR @S7381@
+1 SEX M
+1 BIRT
+2 DATE 16 JAN 1916
+2 SOUR @S7395@
+1 DEAT
+2 DATE 12 NOV 1941
+2 SOUR @S7395@
+1 BURI
+2 PLAC Цайтхайн, Германия
+1 NAME Александр Дмитриевич /Полоцкий/
+2 GIVN Александр Дмитриевич
+2 SURN Полоцкий
+2 ROMN Aleksandr Dmitrievich /Polotskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Dmitrievich
+3 SURN Polotskiy
+2 TYPE aka
+2 SOUR @S7396@
+1 EVEN
+2 TYPE Пленение под Минском
+2 DATE 2 JUL 1941
+2 SOUR @S7395@
+1 NOTE Лагерный номер 13479. Под фамилией Полоцкий указан 13472. Связь со двором Дмитрия Даниловича требует проверки.
+1 FAMS @F6175@
+1 FAMS @F6176@
+1 ASSO @I7572@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7387@
+2 SOUR @S7391@
+2 SOUR @S7395@
+0 @I7582@ INDI
+1 NAME Мария Кузьминична /Палецкая/
+2 GIVN Мария Кузьминична
+2 SURN Палецкая
+2 ROMN Mariya Kuzminichna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Kuzminichna
+3 SURN Paletskaya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7391@
+1 SOUR @S7395@
+1 SOUR @S7394@
+1 SEX F
+1 BIRT
+2 DATE 1918
+2 SOUR @S7391@
+1 FAMS @F6175@
+0 @I7583@ INDI
+1 NAME Евгений Александрович /Палецкий/
+2 GIVN Евгений Александрович
+2 SURN Палецкий
+2 ROMN Evgeniy Aleksandrovich /Paletskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniy Aleksandrovich
+3 SURN Paletskiy
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7391@
+1 SEX M
+1 _PUBLIC_MODE GRANDPARENT
+1 BIRT
+2 DATE 1937
+1 FAMC @F6176@
+0 @I7584@ INDI
+1 NAME Зинаида Александровна /Палецкая/
+2 GIVN Зинаида Александровна
+2 SURN Палецкая
+2 ROMN Zinaida Aleksandrovna /Paletskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida Aleksandrovna
+3 SURN Paletskaya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7391@
+1 SEX F
+1 BIRT
+2 DATE 1939
+2 SOUR @S7391@
+1 DEAT
+2 DATE 18 SEP 1940
+2 SOUR @S7391@
+1 FAMC @F6176@
+0 @F6162@ FAM
+1 HUSB @I7547@
+1 WIFE @I7548@
+1 MARR Y
+2 SOUR @S7382@
+1 _STATUS CONFIRMED
+1 SOUR @S7382@
+2 PAGE В довоенной биографии указан брак.
+0 @F6163@ FAM
+1 HUSB @I7547@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7549@
+2 SOUR @S7382@
+1 CHIL @I7550@
+2 SOUR @S7382@
+1 CHIL @I7551@
+2 SOUR @S7382@
+1 _STATUS CONFIRMED
+1 SOUR @S7382@
+2 PAGE Трое детей без имён. Мать не указана.
+0 @F6164@ FAM
+1 HUSB @I7552@
+1 CHIL @I7553@
+2 SOUR @S7383@
+1 CHIL @I7554@
+2 SOUR @S7383@
+1 CHIL @I7555@
+2 SOUR @S7383@
+1 CHIL @I7556@
+2 SOUR @S7383@
+1 _STATUS CONFIRMED
+1 SOUR @S7383@
+2 PAGE Двор 89, поимённо перечислены сыновья.
+0 @F6165@ FAM
+1 HUSB @I7557@
+1 WIFE @I7558@
+1 MARR Y
+2 SOUR @S7381@
+1 _STATUS CONFIRMED
+1 SOUR @S7381@
+2 PAGE Сузунский район, пункт 3, названа жена.
+0 @F6166@ FAM
+1 HUSB @I7559@
+1 WIFE @I7560@
+1 MARR Y
+2 SOUR @S7385@
+2 SOUR @S7381@
+1 _STATUS CONFIRMED
+1 SOUR @S7385@
+1 SOUR @S7381@
+2 PAGE Сузунский район, пункт 4. В хозяйстве № 3 жена указана во второй строке.
+0 @F6167@ FAM
+1 HUSB @I7559@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7561@
+2 SOUR @S7385@
+1 _STATUS CONFIRMED
+1 SOUR @S7385@
+2 PAGE Дмитрий в строке 3 назван сыном главы. Мать не названа.
+0 @F6168@ FAM
+1 HUSB @I7562@
+1 WIFE @I7563@
+1 MARR Y
+2 SOUR @S7386@
+2 SOUR @S7393@
+2 SOUR @S7381@
+1 _STATUS CONFIRMED
+1 SOUR @S7386@
+1 SOUR @S7393@
+1 SOUR @S7381@
+2 PAGE Сузунский район, пункт 2. Жена Анна указана также в карте пленного.
+0 @F6169@ FAM
+1 HUSB @I7562@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7564@
+2 SOUR @S7386@
+1 CHIL @I7565@
+2 SOUR @S7386@
+1 _STATUS CONFIRMED
+1 SOUR @S7386@
+2 PAGE Хозяйство 127. Сыновья главы в строках 3 и 4.
+0 @F6170@ FAM
+1 HUSB @I7566@
+1 CHIL @I7562@
+2 SOUR @S7393@
+1 _STATUS CONFIRMED
+1 SOUR @S7393@
+2 PAGE Лицевая сторона карты, Vorname des Vaters, Filip. Фамилия отца не указана.
+0 @F6171@ FAM
+1 HUSB @I7567@
+1 WIFE @I7568@
+1 MARR Y
+2 SOUR @S7381@
+1 _STATUS CONFIRMED
+1 SOUR @S7381@
+2 PAGE Сузунский район, пункт 1. Названа жена Ольга.
+0 @F6172@ FAM
+1 HUSB @I7569@
+1 WIFE @I7570@
+1 MARR Y
+2 SOUR @S7387@
+2 SOUR @S7388@
+2 SOUR @S7389@
+1 _STATUS CONFIRMED
+1 SOUR @S7387@
+1 SOUR @S7388@
+1 SOUR @S7389@
+0 @F6173@ FAM
+1 HUSB @I7569@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7571@
+2 SOUR @S7387@
+1 CHIL @I7572@
+2 SOUR @S7387@
+1 CHIL @I7573@
+2 SOUR @S7387@
+2 SOUR @S7388@
+2 SOUR @S7389@
+2 SOUR @S7390@
+1 CHIL @I7574@
+2 SOUR @S7387@
+1 CHIL @I7575@
+2 SOUR @S7387@
+1 CHIL @I7576@
+2 SOUR @S7388@
+2 SOUR @S7389@
+1 CHIL @I7577@
+2 SOUR @S7388@
+2 SOUR @S7389@
+1 CHIL @I7578@
+2 SOUR @S7388@
+1 _STATUS CONFIRMED
+1 SOUR @S7387@
+1 SOUR @S7388@
+1 SOUR @S7389@
+2 PAGE Дети указаны по отношению к главе. Антон и Анатолий могут быть одним сыном.
+0 @F6174@ FAM
+1 HUSB @I7573@
+1 WIFE @I7579@
+1 MARR Y
+2 SOUR @S7390@
+1 CHIL @I7580@
+2 SOUR @S7390@
+1 _STATUS CONFIRMED
+1 SOUR @S7390@
+2 PAGE Дочь Валентина родилась у этой пары в 1948 году.
+0 @F6175@ FAM
+1 HUSB @I7581@
+1 WIFE @I7582@
+1 MARR Y
+2 SOUR @S7395@
+2 SOUR @S7391@
+1 _STATUS CONFIRMED
+1 SOUR @S7395@
+1 SOUR @S7391@
+2 PAGE Строки 1 и 2. В заголовке двора указана Мария, в первой строке глава Александр.
+0 @F6176@ FAM
+1 HUSB @I7581@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7583@
+2 SOUR @S7391@
+1 CHIL @I7584@
+2 SOUR @S7391@
+1 _STATUS CONFIRMED
+1 SOUR @S7391@
+2 PAGE Строки 3–4. Сын и дочь главы по таблице. Проверить материнство Марии по актам рождения.
 0 TRLR

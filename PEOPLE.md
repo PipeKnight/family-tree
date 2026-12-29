@@ -86,6 +86,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Дмитриев | Aleksandr Dmitriev |  |
 | Александр Дмитриевич Глинских | Aleksandr Dmitrievich Glinskikh | Глинских Александр Дмитриевич |
 | Александр Дмитриевич Неустроев | Aleksandr Dmitrievich Neustroev | Неустроев Александр Дмитриевич |
+| Александр Дмитриевич Палецкий | Aleksandr Dmitrievich Paletskiy | Палецкий Александр Дмитриевич |
+| Александр Дмитриевич Полоцкий | Aleksandr Dmitrievich Polotskiy | Полоцкий Александр Дмитриевич |
 | Александр Ефимов | Aleksandr Efimov |  |
 | Александр Иванович Булышкин | Aleksandr Ivanovich Bulyshkin | Булышкин Александр Иванович |
 | Александр Иванович Неустроев | Aleksandr Ivanovich Neustroev | Неустроев Александр Иванович |
@@ -226,6 +228,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анастасия Яковлева | Anastasia Yakovleva |  |
 | Анастасия Яковлевна | Anastasiya Yakovlevna |  |
 | Анатолий Васильевич Ревягин | Anatoliy Vasilevich Revyagin | Ревягин Анатолий Васильевич |
+| Анатолий Дмитриевич Палецкий | Anatoliy Dmitrievich Paletskiy | Палецкий Анатолий Дмитриевич |
 | Анатолий Иванович Булышкин | Anatoliy Ivanovich Bulyshkin | Булышкин Анатолий Иванович |
 | Анатолий Иванович Пирожков | Anatoliy Ivanovich Pirozhkov | Пирожков Анатолий Иванович |
 | Анатолий Михайлович Врясов | Anatoliy Mikhaylovich Vryasov | Врясов Анатолий Михайлович |
@@ -234,6 +237,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анатолий Ревягин | Anatoliy Revyagin |  |
 | Анатолий Степанович Ревягин | Anatoliy Stepanovich Revyagin | Ревягин Анатолий Степанович |
 | Анатолий Тихонович Немыкин | Anatoliy Tikhonovich Nemykin | Немыкин Анатолий Тихонович |
+| Анатолий Филиппович Кляндин | Anatoliy Filippovich Klyandin | Кляндин Анатолий Филиппович |
 | Андр Тихонович Неустроев | Andr Tikhonovich Neustroev | Неустроев Андр Тихонович |
 | Андрей | Andrey |  |
 | Андрей Алексеевич Неустроев | Andrey Alekseevich Neustroev | Неустроев Андрей Алексеевич |
@@ -244,6 +248,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Андрей Васильевич Глинских | Andrey Vasilyevich Glinskikh | Глинских Андрей Васильевич |
 | Андрей Дмитриевич Левин | Andrey Dmitrievich Levin | Левин Андрей Дмитриевич |
 | Андрей Дмитриевич Неустроев | Andrey Dmitrievich Neustroev | Неустроев Андрей Дмитриевич |
+| Андрей Дмитриевич Палецкий | Andrey Dmitrievich Paletskiy | Палецкий Андрей Дмитриевич |
 | Андрей Евдокимов Волков | Andrey Evdokimov Volkov | Волков Андрей Евдокимов |
 | Андрей Евсевиев Глинских | Andrey Evseviev Glinskikh | Глинских Андрей Евсевиев |
 | Андрей Ефремов Меринов | Andrey Efremov Merinov | Меринов Андрей Ефремов |
@@ -318,6 +323,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Неустроева | Anna Neustroeva |  |
 | Анна Нефедова | Anna Nefedova |  |
 | Анна Никитина | Anna Nikitina |  |
+| Анна Никифоровна Кляндина | Anna Nikiforovna Klyandina | Кляндина Анна Никифоровна |
 | Анна Николаева Масленикова | Anna Nikolaeva Maslenikova | Масленикова Анна Николаева |
 | Анна Николаевна Масленикова | Anna Nikolaevna Maslenikova | Масленикова Анна Николаевна |
 | Анна Осиповна Масленикова | Anna Osipovna Maslenikova | Масленикова Анна Осиповна |
@@ -337,6 +343,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Яковлевна | Anna Yakovlevna |  |
 | Антипа Исакович Черных | Antipa Isakovich Chernykh | Черных Антипа Исакович |
 | Антон |  |  |
+| Антон Дмитриевич Палецкий | Anton Dmitrievich Paletskiy | Палецкий Антон Дмитриевич |
 | Антон Евдокимов Егоров | Anton Evdokimov Egorov | Егоров Антон Евдокимов |
 | Антон Егорович Немикин | Anton Egorovich Nemikin | Немикин Антон Егорович |
 | Антон Егорович Неустроев | Anton Egorovich Neustroev | Неустроев Антон Егорович |
@@ -423,6 +430,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентина Сергеевна Мяхотина | Valentina Sergeevna Myakhotina | Мяхотина Валентина Сергеевна |
 | Валентина Степановна Ревягина | Valentina Stepanovna Revyagina | Ревягина Валентина Степановна |
 | Валентина Тихоновна Немыкина | Valentina Tikhonovna Nemykina | Немыкина Валентина Тихоновна |
+| Валентина Федоровна | Valentina Fedorovna |  |
 | Валентина Федоровна Арсенова | Valentina Fedorovna Arsenova | Арсенова Валентина Федоровна |
 | Валентина Федоровна Неустроева | Valentina Fedorovna Neustroeva | Неустроева Валентина Федоровна |
 | Валентина Федоровна Усова | Valentina Fedorovna Usova | Усова Валентина Федоровна |
@@ -532,6 +540,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Вера Неустроева | Vera Neustroeva |  |
 | Вера Савиных |  |  |
 | Вера Степановна Барышникова | Vera Stepanovna Baryshnikova | Барышникова Вера Степановна |
+| Вера Федоровна Палецкая | Vera Fedorovna Paletskaya | Палецкая Вера Федоровна |
 | Вера Яковлевна | Vera Yakovlevna |  |
 | Виктор Александрович Мальков | Viktor Aleksandrovich Malkov | Мальков Виктор Александрович |
 | Виктор В Неустроев | Viktor V Neustroev | Неустроев Виктор В |
@@ -654,6 +663,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Степанов Горшков | Grigoriy Stepanov Gorshkov | Горшков Григорий Степанов |
 | Григорий Трофимович Немыкин | Grigoriy Trofimovich Nemykin | Немыкин Григорий Трофимович |
 | Григорий Федотов | Grigorii Fedotov |  |
+| Григорий Яковлевич Данилов | Grigoriy Yakovlevich Danilov | Данилов Григорий Яковлевич |
 | Гуманья Диановна Неустроева | Gumanya Dianovna Neustroeva | Неустроева Гуманья Диановна |
 | Давыд Ефимов Маслеников | Davyd Efimov Maslenikov | Маслеников Давыд Ефимов |
 | Давыд Никитин | Davyd Nikitin |  |
@@ -703,8 +713,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Артемьевич Неустроев | Dmitriy Artemyevich Neustroev | Неустроев Дмитрий Артемьевич |
 | Дмитрий Васильевич Неустроев | Dmitriy Vasilyevich Neustroev | Неустроев Дмитрий Васильевич |
 | Дмитрий Григорьевич Некрасов | Dmitriy Grigorevich Nekrasov | Некрасов Дмитрий Григорьевич |
+| Дмитрий Данилович Палецкий | Dmitriy Danilovich Paletskiy | Палецкий Дмитрий Данилович |
 | Дмитрий Егорович Левин | Dmitriy Egorovich Levin | Левин Дмитрий Егорович |
 | Дмитрий Ефимович Немыкин | Dmitriy Efimovich Nemykin | Немыкин Дмитрий Ефимович |
+| Дмитрий Иванович Несмиянов | Dmitriy Ivanovich Nesmiyanov | Несмиянов Дмитрий Иванович |
 | Дмитрий Иванович Неустроев | Dmitriy Ivanovich Neustroev | Неустроев Дмитрий Иванович |
 | Дмитрий Илясов | Dmitriy Ilyasov |  |
 | Дмитрий Ларионов | Dmitriy Larionov |  |
@@ -726,6 +738,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дорофей Феодоров | Dorofey Feodorov |  |
 | Е Илясова | E Ilyasova |  |
 | Евгений Александрович Арсенов | Evgeniy Aleksandrovich Arsenov | Арсенов Евгений Александрович |
+| Евгений Александрович Палецкий | Evgeniy Aleksandrovich Paletskiy | Палецкий Евгений Александрович |
 | Евгений Васильевич Горшков | Evgeniy Vasilyevich | Горшков Евгений Васильевич |
 | Евгений Григорьев | Evgeniy Grigoryev |  |
 | Евгений Иванович Немыкин | Evgeniy Ivanovich Nemykin | Немыкин Евгений Иванович |
@@ -766,11 +779,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евдокия Михайловна Меринова | Evdokiya Mikhaylovna Merinova | Меринова Евдокия Михайловна |
 | Евдокия Михайловна Пирожкова | Evdokiya Mikhaylovna Pirozhkova | Пирожкова Евдокия Михайловна |
 | Евдокия Михеева | Evdokiya Mikheyeva |  |
+| Евдокия Несьмиянова | Evdokiya Nesmiyanova |  |
 | Евдокия Парамоновна Неустроева | Evdokiya Paramonovna Neustroeva | Неустроева Евдокия Парамоновна |
 | Евдокия Пахомовна Неустроева | Evdokiya Pakhomovna Neustroeva | Неустроева Евдокия Пахомовна |
 | Евдокия Петрова | Evdokiya Petrova |  |
 | Евдокия Петровна | Evdokiya Petrovna |  |
 | Евдокия Потаповна Ненахова | Evdokiya Potapovna Nenakhova | Ненахова Евдокия Потаповна |
+| Евдокия Прокопьевна Несмиянова | Evdokiya Prokopevna Nesmiyanova | Несмиянова Евдокия Прокопьевна |
 | Евдокия Тимофеева | Evdokiya Timofeeva |  |
 | Евдокия Тимофеевна | Evdokiya Timofeevna |  |
 | Евдокия Тимофеевна Ломанова | Evdokiya Timofeyevna | Ломанова Евдокия Тимофеевна |
@@ -831,6 +846,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Екатерина Ивановна Неустроева | Ekaterina Ivanovna Neustroeva | Неустроева Екатерина Ивановна |
 | Екатерина Ивановна Палецкая | Ekaterina Ivanovna Paletskaya | Палецкая Екатерина Ивановна |
 | Екатерина Карпова | Ekaterina Karpova |  |
+| Екатерина Коновалова | Ekaterina Konovalova |  |
 | Екатерина Максимова | Ekaterina Maksimova |  |
 | Екатерина Максимовна Масленникова | Ekaterina Maksimovna | Масленникова Екатерина Максимовна |
 | Екатерина Михайлова Шпанова | Ekaterina Mihaylova Shpanova | Шпанова Екатерина Михайлова |
@@ -909,6 +925,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Захар Ильич | Zakhar Ilyich |  |
 | Зина | Zina |  |
 | Зинаида | Zinaida |  |
+| Зинаида Александровна Палецкая | Zinaida Aleksandrovna Paletskaya | Палецкая Зинаида Александровна |
 | Зинаида Андреевна Волкова | Zinaida Andreyevna Volkova | Волкова Зинаида Андреевна |
 | Зинаида Григорьевна Горшкова | Zinaida Grigoryevna Gorshkova | Горшкова Зинаида Григорьевна |
 | Зинаида Иванова | Zinaida Ivanova |  |
@@ -950,6 +967,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Дорофеевич | Ivan Dorofeevich |  |
 | Иван Егоров | Ivan Egorov |  |
 | Иван Егорович Немыкин | Ivan Egorovich Nemykin | Немыкин Иван Егорович |
+| Иван Егорович Несемьянов | Ivan Egorovich Nesemyanov | Несемьянов Иван Егорович |
+| Иван Егорович Несмиянов | Ivan Egorovich Nesmiyanov | Несмиянов Иван Егорович |
+| Иван Егорович Несьмиянов | Ivan Egorovich Nesmiyanov | Несьмиянов Иван Егорович |
 | Иван Егорович Неустроев | Ivan Egorovich Neustroev | Неустроев Иван Егорович |
 | Иван Еремеевич Клюкин | Ivan Eremeevich Klyukin | Клюкин Иван Еремеевич |
 | Иван Еримеев Неустроев | Ivan Erimeev Neustroev | Неустроев Иван Еримеев |
@@ -980,6 +1000,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Матвеевич Налимов | Ivan Matveevich Nalimov | Налимов Иван Матвеевич |
 | Иван Минеевич Пирожков | Ivan Mineevich Pirozhkov | Пирожков Иван Минеевич |
 | Иван Михайлович Сумин | Ivan Mikhaylovich Sumin | Сумин Иван Михайлович |
+| Иван Михеевич Коновалов | Ivan Mikheevich Konovalov | Коновалов Иван Михеевич |
 | Иван Михеевич Неустроев | Ivan Mikheevich Neustroev | Неустроев Иван Михеевич |
 | Иван Немыкин | Ivan Nemykin |  |
 | Иван Неустроев | Ivan Neustroev |  |
@@ -1059,6 +1080,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Илья Иванович | Ilya Ivanovich |  |
 | Илья Иванович Неустроев | Ilya Ivanovich Neustroev | Неустроев Илья Иванович |
 | Илья Михайлович Капустин | Ilya Mikhailovich Kapustin | Капустин Илья Михайлович |
+| Илья Михеевич Коновалов | Ilya Mikheevich Konovalov | Коновалов Илья Михеевич |
 | Илья Петров | Ilya Petrov |  |
 | Илья Петрович Пирожков | Ilya Petrovich Pirozhkov | Пирожков Илья Петрович |
 | Илья Савельев Маслеников | Ilya Savelev Maslenikov | Маслеников Илья Савельев |
@@ -1341,6 +1363,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Давыдовна Мурунова | Mariya Davydovna Murunova | Мурунова Мария Давыдовна |
 | Мария Димитриева | Mariya Dimitrieva |  |
 | Мария Дмитриевна Неустроева | Mariya Dmitrievna Neustroeva | Неустроева Мария Дмитриевна |
+| Мария Дмитриевна Палецкая | Mariya Dmitrievna Paletskaya | Палецкая Мария Дмитриевна |
 | Мария Евгениева | Mariya Evgenieva |  |
 | Мария Евдокимова Петропавлова | Mariya Evdokimova Petropavlova | Петропавлова Мария Евдокимова |
 | Мария Евдокимовна Волкова | Mariya Evdokimovna | Волкова Мария Евдокимовна |
@@ -1356,8 +1379,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Исидорова | Mariya Isidorova |  |
 | Мария Климентьевна Арсенова | Mariya Klimentyevna Arsenova | Арсенова Мария Климентьевна |
 | Мария Козьминична Волкова | Mariya Kozminichna Volkova | Волкова Мария Козьминична |
+| Мария Кузьминична Палецкая | Mariya Kuzminichna Paletskaya | Палецкая Мария Кузьминична |
 | Мария Лаврентьевна Горбанова | Mariya Lavrentyevna Gorbanova | Горбанова Мария Лаврентьевна |
 | Мария Максимова | Mariya Maksimova |  |
+| Мария Максимовна Шадрина | Mariya Maksimovna Shadrina | Шадрина Мария Максимовна |
 | Мария Никитична | Mariya Nikitichna |  |
 | Мария Никифоровна Неустроева | Mariya Nikiforovna Neustroeva | Неустроева Мария Никифоровна |
 | Мария Николаевна | Mariya Nikolaevna |  |
@@ -1454,6 +1479,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Александрович Неустроев | Mikhail Aleksandrovich Neustroev | Неустроев Михаил Александрович |
 | Михаил Васильевич | Mikhail Vasilevich |  |
 | Михаил Васильевич Фальков | Mikhail Vasilyevich Falkov | Фальков Михаил Васильевич |
+| Михаил Дмитриевич | Mikhail Dmitrievich |  |
 | Михаил Дмитриевич Неустроев | Mikhail Dmitrievich Neustroev | Неустроев Михаил Дмитриевич |
 | Михаил Егоров Храбсков | Mikhail Yegorov Khrabskov | Храбсков Михаил Егоров |
 | Михаил Егорович Арапов | Mikhail Egorovich Arapov | Арапов Михаил Егорович |
@@ -1486,6 +1512,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Устинович | Mikhail Ustinovich |  |
 | Михаил Устинович Неустроев | Mikhail Ustinovich Neustroev | Неустроев Михаил Устинович |
 | Михаил Федорович Матвеев | Mikhail Fedorovich Matveev | Матвеев Михаил Федорович |
+| Михаил Филиппович Кляндин | Mikhail Filippovich Klyandin | Кляндин Михаил Филиппович |
 | Михаил Филиппович Немыкин | Mikhail Filippovich Nemykin | Немыкин Михаил Филиппович |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаил Фёдорович Неустроев | Mikhail Fyodorovich Neustroev | Неустроев Михаил Фёдорович |
@@ -1493,6 +1520,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаило Сидоров Сапожников | Mikhailo Sidorov Sapozhnikov | Сапожников Михаило Сидоров |
 | Михайло Меринов | Mikhaylo Merinov |  |
 | Михей | Mikhey |  |
+| Михей Дмитриевич Коновалов | Mikhey Dmitrievich Konovalov | Коновалов Михей Дмитриевич |
+| Михей Кузьмич Пирожков | Mikhey Kuzmich Pirozhkov | Пирожков Михей Кузьмич |
 | Михей Лукич | Mikhey Lukich |  |
 | Михей Родионович Налимов | Mikhey Rodionovich Nalimov | Налимов Михей Родионович |
 | Миша | Misha |  |
@@ -1595,6 +1624,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Васильевич Неустроев | Nikolay Vasilevich Neustroev | Неустроев Николай Васильевич |
 | Николай Васильевич Неустроев | Nikolay Vasilyevich Neustroev | Неустроев Николай Васильевич |
 | Николай Дмитриевич Некрасов | Nikolay Dmitrievich Nekrasov | Некрасов Николай Дмитриевич |
+| Николай Дмитриевич Палецкий | Nikolay Dmitrievich Paletskiy | Палецкий Николай Дмитриевич |
 | Николай Евгеньевич Налимов | Nikolay Evgenyevich Nalimov | Налимов Николай Евгеньевич |
 | Николай Ефимов | Nikolay Efimov |  |
 | Николай Ефремов | Nikolay Efremov |  |
@@ -1666,6 +1696,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ольга Валентиновна Неустроева | Olga Valentinovna Neustroeva | Неустроева Ольга Валентиновна |
 | Ольга Васильевна Неустроева | Olga Vasilevna Neustroeva | Неустроева Ольга Васильевна |
 | Ольга Владимировна Ермошкина | Olga Vladimirovna Ermoshkina | Ермошкина Ольга Владимировна |
+| Ольга Данилова | Olga Danilova |  |
 | Ольга Диановна Неустроева | Olga Dianovna Neustroeva | Неустроева Ольга Диановна |
 | Ольга Ефимовна Ломанова | Olga Efimovna | Ломанова Ольга Ефимовна |
 | Ольга Иванова | Olga Ivanova |  |
@@ -1782,6 +1813,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Петр Иванович Неустроев | Petr Ivanovich Neustroev | Неустроев Петр Иванович |
 | Петр Маркович | Petr Markovich |  |
 | Петр Меринов | Petr Merinov |  |
+| Петр Михеевич Коновалов | Petr Mikheevich Konovalov | Коновалов Петр Михеевич |
 | Петр Немыкин | Petr Nemykin |  |
 | Петр Неустроев | Petr Neustroev |  |
 | Петр Неуструев | Petr Neustruev |  |
@@ -1960,6 +1992,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Степан Минеевич Ревягин | Stepan Mineevich Revyagin | Ревягин Степан Минеевич |
 | Степан Минеевич Ревякин | Stepan Mineevich Revyakin | Ревякин Степан Минеевич |
 | Степан Михайлов Шпанов | Stepan Mihaylov Shpanov | Шпанов Степан Михайлов |
+| Степан Михеевич Коновалов | Stepan Mikheevich Konovalov | Коновалов Степан Михеевич |
 | Степан Немыкин | Stepan Nemykin |  |
 | Степан Прокопьевич Пирожков | Stepan Prokopyevich Pirozhkov | Пирожков Степан Прокопьевич |
 | Степан Семёнов | Stepan Semyonov |  |
@@ -2088,6 +2121,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федор Андрианович Неустроев | Fedor Andrianovich Neustroev | Неустроев Федор Андрианович |
 | Федор Васильевич Немыкин | Fedor Vasilevich Nemykin | Немыкин Федор Васильевич |
 | Федор Дмитриевич Неустроев | Fedor Dmitrievich Neustroev | Неустроев Федор Дмитриевич |
+| Федор Дмитриевич Палецкий | Fedor Dmitrievich Paletskiy | Палецкий Федор Дмитриевич |
 | Федор Иванович Агафонкин | Fedor Ivanovich Agafonkin | Агафонкин Федор Иванович |
 | Федор Иванович Матвеев | Fedor Ivanovich Matveev | Матвеев Федор Иванович |
 | Федор Иванович Немыкин | Fedor Ivanovich Nemykin | Немыкин Федор Иванович |
@@ -2153,6 +2187,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Филипп Никитович Немышин | Filipp Nikitovich Nemyshin | Немышин Филипп Никитович |
 | Филипп Никонов | Filipp Nikonov |  |
 | Филипп Савельевич Пирожков | Filipp Savelevich Pirozhkov | Пирожков Филипп Савельевич |
+| Филипп Филиппович Кляндин | Filipp Filippovich Klyandin | Кляндин Филипп Филиппович |
 | Филицата Авдиевна | Filitsata Avdievna |  |
 | Фиония Дмитриевна Некрасова | Fioniya Dmitrievna Nekrasova | Некрасова Фиония Дмитриевна |
 | Фома Тимофеевич Арсенов | Foma Timofeyevich Arsenov | Арсенов Фома Тимофеевич |
