@@ -228,6 +228,7 @@ def build():
     }
     early_years = {int(row["year"]): (row["cases"], row["folios"]) for row in read_tsv(BOOK / "early-coverage.tsv")}
     early_catalog = {row["case"]: row["url"] for row in read_tsv(BOOK / "early-catalog.tsv")}
+    parish_index = {int(row["year"]): row for row in read_tsv(BOOK / "early-parish-index.tsv")}
     contents = [
         "# Метрические книги Феодоровской церкви села Лукьянова",
         "",
@@ -277,6 +278,14 @@ def build():
             codes, folios = early_years[year]
             links = " · ".join(f"[{code}]({early_catalog[code]})" for code in codes.split(" · "))
             detail = f"{links}. Образы по этим шифрам в кабинете не найдены"
+            if year in parish_index:
+                entry = parish_index[year]
+                code = entry["case"]
+                if code not in codes.split(" · "):
+                    detail += f". Дополнительно по описи [{code}]({early_catalog[code]})"
+                number = code.rsplit("/", 1)[1]
+                detail += (f". В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара)"
+                           f" за этот год «{entry['wording']}». Проверить д. {number}")
             if year in (1818, 1821, 1856):
                 detail += ". В заголовке дела о Боровске уезд отдельно не назван"
             if year == 1842:

@@ -42,7 +42,7 @@
 | 1793 | — | — | — | Год отсутствует в тематическом указателе |
 | 1794 | — | — | — | Год отсутствует в тематическом указателе |
 | 1795 | — | — | — | Год отсутствует в тематическом указателе |
-| 1796 | — | — | — | [Ф-79/1/18](https://archive.admoblkaluga.ru/gako/object/96967471). Образы по этим шифрам в кабинете не найдены |
+| 1796 | — | — | — | [Ф-79/1/18](https://archive.admoblkaluga.ru/gako/object/96967471). Образы по этим шифрам в кабинете не найдены. В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьяново». Проверить д. 18 |
 | 1797 | — | — | — | [Ф-79/1/19](https://archive.admoblkaluga.ru/gako/object/96967504). Образы по этим шифрам в кабинете не найдены |
 | 1798 | — | — | — | [Ф-79/1/20](https://archive.admoblkaluga.ru/gako/object/96967556). Образы по этим шифрам в кабинете не найдены |
 | 1799 | — | — | — | [Ф-79/1/22](https://archive.admoblkaluga.ru/gako/object/96967586). Образы по этим шифрам в кабинете не найдены |
@@ -65,7 +65,7 @@
 | 1816 | — | — | — | [Ф-79/2/43](https://archive.admoblkaluga.ru/gako/object/96969407). Образы по этим шифрам в кабинете не найдены |
 | 1817 | — | — | — | [Ф-79/1/42](https://archive.admoblkaluga.ru/gako/object/96968004). Образы по этим шифрам в кабинете не найдены |
 | 1818 | — | — | — | [Ф-79/1/43](https://archive.admoblkaluga.ru/gako/object/96968019). Образы по этим шифрам в кабинете не найдены. В заголовке дела о Боровске уезд отдельно не назван |
-| 1819 | — | — | — | [Ф-79/1/44](https://archive.admoblkaluga.ru/gako/object/96968033). Образы по этим шифрам в кабинете не найдены |
+| 1819 | — | — | — | [Ф-79/1/44](https://archive.admoblkaluga.ru/gako/object/96968033). Образы по этим шифрам в кабинете не найдены. В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьяновская». Проверить д. 44 |
 | 1820 | — | — | — | [Ф-79/1/45](https://archive.admoblkaluga.ru/gako/object/96968048). Образы по этим шифрам в кабинете не найдены |
 | 1821 | — | — | — | [Ф-79/1/46](https://archive.admoblkaluga.ru/gako/object/96968062). Образы по этим шифрам в кабинете не найдены. В заголовке дела о Боровске уезд отдельно не назван |
 | 1822 | — | — | — | [Ф-79/1/47](https://archive.admoblkaluga.ru/gako/object/96968083). Образы по этим шифрам в кабинете не найдены |
@@ -74,14 +74,14 @@
 | 1825 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116) · [Ф-79/1/54](https://archive.admoblkaluga.ru/gako/object/96968224). Образы по этим шифрам в кабинете не найдены |
 | 1826 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116) · [Ф-79/1/56](https://archive.admoblkaluga.ru/gako/object/96968253). Образы по этим шифрам в кабинете не найдены |
 | 1827 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116). Образы по этим шифрам в кабинете не найдены |
-| 1828 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116). Образы по этим шифрам в кабинете не найдены |
-| 1829 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116) · [Ф-79/1/59](https://archive.admoblkaluga.ru/gako/object/96968283). Образы по этим шифрам в кабинете не найдены |
+| 1828 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116). Образы по этим шифрам в кабинете не найдены. Дополнительно по описи [Ф-79/1/57](https://archive.admoblkaluga.ru/gako/object/96968268). В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьянове». Проверить д. 57 |
+| 1829 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116) · [Ф-79/1/59](https://archive.admoblkaluga.ru/gako/object/96968283). Образы по этим шифрам в кабинете не найдены. В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьянова». Проверить д. 59 |
 | 1830 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116) · [Ф-79/1/60](https://archive.admoblkaluga.ru/gako/object/96968312). Образы по этим шифрам в кабинете не найдены |
 | 1831 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116) · [Ф-79/1/62](https://archive.admoblkaluga.ru/gako/object/96968341). Образы по этим шифрам в кабинете не найдены |
-| 1832 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116) · [Ф-79/1/64](https://archive.admoblkaluga.ru/gako/object/96968365). Образы по этим шифрам в кабинете не найдены |
-| 1833 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116) · [Ф-79/1/66](https://archive.admoblkaluga.ru/gako/object/96968398). Образы по этим шифрам в кабинете не найдены |
+| 1832 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116) · [Ф-79/1/64](https://archive.admoblkaluga.ru/gako/object/96968365). Образы по этим шифрам в кабинете не найдены. В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьянова». Проверить д. 64 |
+| 1833 | — | — | — | [Ф-79/1/49](https://archive.admoblkaluga.ru/gako/object/96968116) · [Ф-79/1/66](https://archive.admoblkaluga.ru/gako/object/96968398). Образы по этим шифрам в кабинете не найдены. В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьянова». Проверить д. 66 |
 | 1834 | — | — | — | [Ф-79/1/67](https://archive.admoblkaluga.ru/gako/object/96968412). Образы по этим шифрам в кабинете не найдены |
-| 1835 | — | — | — | [Ф-79/1/68](https://archive.admoblkaluga.ru/gako/object/96968435). Образы по этим шифрам в кабинете не найдены |
+| 1835 | — | — | — | [Ф-79/1/68](https://archive.admoblkaluga.ru/gako/object/96968435). Образы по этим шифрам в кабинете не найдены. В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьянова». Проверить д. 68 |
 | 1836 | — | — | — | [Ф-79/1/69](https://archive.admoblkaluga.ru/gako/object/96968450). Образы по этим шифрам в кабинете не найдены |
 | 1837 | — | — | — | [Ф-79/1/71](https://archive.admoblkaluga.ru/gako/object/96968479). Образы по этим шифрам в кабинете не найдены |
 | 1838 | — | — | — | [Ф-79/1/74](https://archive.admoblkaluga.ru/gako/object/96968523). Образы по этим шифрам в кабинете не найдены |
@@ -89,14 +89,14 @@
 | 1840 | — | — | — | [Ф-79/1/83](https://archive.admoblkaluga.ru/gako/object/96968692). Образы по этим шифрам в кабинете не найдены |
 | 1841 | — | — | — | [Ф-79/1/88](https://archive.admoblkaluga.ru/gako/object/96968765). Образы по этим шифрам в кабинете не найдены |
 | 1842 | — | — | — | [Ф-79/1/88](https://archive.admoblkaluga.ru/gako/object/96968765) · [Ф-79/1/93](https://archive.admoblkaluga.ru/gako/object/114270855). Образы по этим шифрам в кабинете не найдены. В заголовке д. 88 указан 1841 год. Лукьяново названо в д. 93. Листы по указателю — Ф-79/1/93, л. 633–651б |
-| 1843 | — | — | — | [Ф-79/1/97](https://archive.admoblkaluga.ru/gako/object/96968921). Образы по этим шифрам в кабинете не найдены |
-| 1844 | — | — | — | [Ф-79/1/100](https://archive.admoblkaluga.ru/gako/object/96966582) · [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598). Образы по этим шифрам в кабинете не найдены |
+| 1843 | — | — | — | [Ф-79/1/97](https://archive.admoblkaluga.ru/gako/object/96968921). Образы по этим шифрам в кабинете не найдены. В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьяновская». Проверить д. 97 |
+| 1844 | — | — | — | [Ф-79/1/100](https://archive.admoblkaluga.ru/gako/object/96966582) · [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598). Образы по этим шифрам в кабинете не найдены. В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьяново». Проверить д. 100 |
 | 1845 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598). Образы по этим шифрам в кабинете не найдены |
 | 1846 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598) · [Ф-79/1/107](https://archive.admoblkaluga.ru/gako/object/96966707). Образы по этим шифрам в кабинете не найдены |
 | 1847 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598) · [Ф-79/1/110](https://archive.admoblkaluga.ru/gako/object/96966768). Образы по этим шифрам в кабинете не найдены |
 | 1848 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598) · [Ф-79/1/114](https://archive.admoblkaluga.ru/gako/object/96966838). Образы по этим шифрам в кабинете не найдены |
-| 1849 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598) · [Ф-79/1/116](https://archive.admoblkaluga.ru/gako/object/96966873). Образы по этим шифрам в кабинете не найдены |
-| 1850 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598) · [Ф-79/1/120](https://archive.admoblkaluga.ru/gako/object/96966940). Образы по этим шифрам в кабинете не найдены |
+| 1849 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598) · [Ф-79/1/116](https://archive.admoblkaluga.ru/gako/object/96966873). Образы по этим шифрам в кабинете не найдены. В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьяново». Проверить д. 116 |
+| 1850 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598) · [Ф-79/1/120](https://archive.admoblkaluga.ru/gako/object/96966940). Образы по этим шифрам в кабинете не найдены. В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара) за этот год «лукьянова». Проверить д. 120 |
 | 1851 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598) · [Ф-79/1/122](https://archive.admoblkaluga.ru/gako/object/96966969). Образы по этим шифрам в кабинете не найдены |
 | 1852 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598) · [Ф-79/1/125](https://archive.admoblkaluga.ru/gako/object/96967013). Образы по этим шифрам в кабинете не найдены. В музее хранится [выписка для бракосочетания](https://exponat-online.ru/exhibit/16698907/) с датой 02.09.1852 под печатью. [ММКП 3457/6](../../requests/maloyaroslavets-lukyanovo-1852.md). Год события и имена неизвестны |
 | 1853 | — | — | — | [Ф-79/1/101](https://archive.admoblkaluga.ru/gako/object/96966598) · [Ф-79/1/128](https://archive.admoblkaluga.ru/gako/object/96967083). Образы по этим шифрам в кабинете не найдены |
