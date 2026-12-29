@@ -324,6 +324,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дарья Иванова | Darya Ivanova |  |
 | Дарья Иванова Меринова | Darya Ivanova Merinova | Меринова Дарья Иванова |
 | Дарья Константиновна Ломанова | Darya Konstantinovna Lomanova | Ломанова Дарья Константиновна |
+| Дарья Семеновна | Darya Semenovna |  |
 | Дарья Семёнова | Darya Semyonova |  |
 | Дарья Сергеева | Darya Sergeeva |  |
 | Дарья Сидорова | Darya Sidorova |  |
@@ -889,6 +890,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
 | Светлана Отставнова | Svetlana Otstavnova |  |
 | Семен Иванов | Semen Ivanov |  |
+| Семен Степанович Тощаев | Semen Stepanovich Toshchaev | Тощаев Семен Степанович |
 | Семён Александров | Semyon Aleksandrov |  |
 | Семён Ермилов | Semyon Ermilov |  |
 | Семён Ильин | Semyon Ilyin |  |

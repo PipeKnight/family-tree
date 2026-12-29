@@ -29809,4 +29809,56 @@
 1 SOUR @S880036@
 1 SOUR @S880038@
 1 SOUR @S880040@
+0 @S880061@ SOUR
+1 TITL РГВИА. Картотека потерь Первой мировой войны. Семен Степанович Тощаев из Чернозерской волости.
+1 PUBL Именной указатель, ящик 3534-Т, карточка на прибывшего, кадр 20620012. Изображение не прочитано.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital20586190/
+0 @S880062@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 818883, д. 1326. Донесение штаба 362-й стрелковой дивизии № 5593.
+1 PUBL ОБД «Мемориал», кадр 10, образ 00000114, строка 78. Семен Степанович Тощаев и его жена Дарья Семеновна.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52191073
+0 @I6311@ INDI
+1 NAME Семен Степанович /Тощаев/
+2 GIVN Семен Степанович
+2 SURN Тощаев
+2 ROMN Semen Stepanovich /Toshchaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Stepanovich
+3 SURN Toshchaev
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _IDENTITY WWI_LOSS_INDEX
+1 _STATUS CONFIRMED
+1 SOUR @S880061@
+0 @I6312@ INDI
+1 NAME Семен Степанович /Тощаев/
+2 GIVN Семен Степанович
+2 SURN Тощаев
+2 ROMN Semen Stepanovich /Toshchaev/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Stepanovich
+3 SURN Toshchaev
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _IDENTITY REPORT_362_DIVISION
+1 _STATUS CONFIRMED
+1 SOUR @S880062@
+1 FAMS @F5985@
+0 @I6313@ INDI
+1 NAME Дарья Семеновна
+2 GIVN Дарья Семеновна
+2 ROMN Darya Semenovna
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Semenovna
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880062@
+1 FAMS @F5985@
+0 @F5985@ FAM
+1 HUSB @I6312@
+1 WIFE @I6313@
+1 _STATUS CONFIRMED
+1 SOUR @S880062@
+2 PAGE Образ 00000114, № 78, графа о родственниках. Дарья Семеновна указана женой.
 0 TRLR
