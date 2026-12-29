@@ -839,6 +839,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Егорович Немыкин | Ivan Egorovich Nemykin | Немыкин Иван Егорович |
 | Иван Егорович Неустроев | Ivan Egorovich Neustroev | Неустроев Иван Егорович |
 | Иван Еремеевич Клюкин | Ivan Eremeevich Klyukin | Клюкин Иван Еремеевич |
+| Иван Еримеев Неустроев | Ivan Erimeev Neustroev | Неустроев Иван Еримеев |
 | Иван Ермилов | Ivan Ermilov |  |
 | Иван Ермилов Сурков | Ivan Ermilov Surkov | Сурков Иван Ермилов |
 | Иван Ефимов Меринов | Ivan Efimov Merinov | Меринов Иван Ефимов |
@@ -1278,6 +1279,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Константинович Бессонов | Mikhail Konstantinovich Bessonov | Бессонов Михаил Константинович |
 | Михаил Михайлов Шпанов | Mihail Mihaylov Shpanov | Шпанов Михаил Михайлов |
 | Михаил Неустроев | Mikhail Neustroev |  |
+| Михаил Неуструев | Mikhail Neustruev |  |
 | Михаил Никандрович Неустроев | Mikhail Nikandrovich Neustroev | Неустроев Михаил Никандрович |
 | Михаил Николаев Неустроев | Mikhail Nikolaev Neustroev | Неустроев Михаил Николаев |
 | Михаил Осипович Лупашин | Mikhail Osipovich Lupashin | Лупашин Михаил Осипович |
@@ -1541,6 +1543,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Петр Меринов | Petr Merinov |  |
 | Петр Немыкин | Petr Nemykin |  |
 | Петр Неустроев | Petr Neustroev |  |
+| Петр Неуструев | Petr Neustruev |  |
 | Петр Николаевич Немыкин | Petr Nikolaevich Nemykin | Немыкин Петр Николаевич |
 | Петр Павлович Неустроев | Petr Pavlovich Neustroev | Неустроев Петр Павлович |
 | Петр Прокофьевич Немыкин | Petr Prokofevich Nemykin | Немыкин Петр Прокофьевич |
@@ -1621,6 +1624,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Севастиан Фёдоров Меринов | Sevastian Fyodorov Merinov | Меринов Севастиан Фёдоров |
 | Семен Иванович Немыкин | Semen Ivanovich Nemykin | Немыкин Семен Иванович |
 | Семен Минеевич Пирожков | Semen Mineevich Pirozhkov | Пирожков Семен Минеевич |
+| Семен Неуструев | Semen Neustruev |  |
 | Семен Никитич Неустроев | Semen Nikitich Neustroev | Неустроев Семен Никитич |
 | Семен Никитович Неустроев | Semen Nikitovich Neustroev | Неустроев Семен Никитович |
 | Семен Никол. Неустроев | Semen Nikol. Neustroev | Неустроев Семен Никол. |
