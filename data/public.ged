@@ -30842,6 +30842,7 @@
 3 SURN Nemykina
 2 SOUR @S6987@
 1 SOUR @S6998@
+1 SOUR @S7131@
 0 @I6114@ INDI
 1 NAME Евгений Иванович /Немыкин/
 2 GIVN Евгений Иванович
@@ -30916,6 +30917,7 @@
 1 SOUR @S6260@
 1 SOUR @S6378@
 1 SOUR @S6922@
+1 SOUR @S7117@
 0 @I6117@ INDI
 1 NAME Александр /Немыкин/
 2 GIVN Александр
@@ -32258,6 +32260,13 @@
 1 FAMS @F5827@
 1 SOUR @S6104@
 1 SOUR @S6935@
+1 SOUR @S7125@
+1 ASSO @I5928@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7125@
+2 SOUR @S5322@
+2 SOUR @S5925@
 0 @I6193@ INDI
 1 NAME Николай Иванович /Неустроев/
 2 GIVN Николай Иванович
@@ -34229,6 +34238,7 @@
 1 SOUR @S6938@
 1 SOUR @S6946@
 1 SOUR @S6953@
+1 SOUR @S7125@
 0 @I6313@ INDI
 1 NAME Александр Филиппович /Немыкин/
 2 GIVN Александр Филиппович
@@ -34464,7 +34474,7 @@
 2 SOUR @S5969@
 2 SOUR @S5970@
 2 SOUR @S6042@
-1 ASSO @I6427@
+1 ASSO @I7114@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6042@
@@ -34985,6 +34995,7 @@
 1 SOUR @S6644@
 1 FAMC @F5830@
 1 SOUR @S7024@
+1 SOUR @S7116@
 0 @I6351@ INDI
 1 NAME Тамара Леонидовна /Неустроева/
 2 GIVN Тамара Леонидовна
@@ -35100,6 +35111,7 @@
 1 SOUR @S7009@
 1 SOUR @S7022@
 1 SOUR @S7023@
+1 SOUR @S7131@
 0 @I6355@ INDI
 1 NAME Олег Александрович /Немыкин/
 2 GIVN Олег Александрович
@@ -35486,6 +35498,7 @@
 1 SOUR @S7020@
 1 SOUR @S7035@
 1 SOUR @S7036@
+1 SOUR @S7114@
 0 @I6382@ INDI
 1 NAME Имя неизвестно
 1 _STATUS CONFIRMED
@@ -36287,6 +36300,8 @@
 2 SOUR @S6248@
 2 SOUR @S6050@
 1 SOUR @S6351@
+1 SOUR @S7123@
+1 SOUR @S7128@
 0 @I6426@ INDI
 1 NAME Иван Григорьевич /Неустроев/
 2 GIVN Иван Григорьевич
@@ -36309,25 +36324,6 @@
 1 SOUR @S6360@
 1 SOUR @S6361@
 1 SOUR @S6362@
-0 @I6427@ INDI
-1 NAME Виталий Васильевич /Ревягин/
-2 GIVN Виталий Васильевич
-2 SURN Ревягин
-2 ROMN Vitaliy Vasilevich /Revyagin/
-3 TYPE Cyrillic transliteration
-3 GIVN Vitaliy Vasilevich
-3 SURN Revyagin
-1 _STATUS CONFIRMED
-1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
-1 SOUR @S6142@
-1 SOUR @S6144@
-1 ASSO @I6325@
-2 RELA Possible identity match
-2 _HYPOTHESIS IDENTITY
-2 SOUR @S6042@
-2 SOUR @S6142@
-2 SOUR @S6144@
 0 @I6428@ INDI
 1 NAME Тамара /Неустроева/
 2 GIVN Тамара
@@ -37378,6 +37374,9 @@
 1 SOUR @S6376@
 1 SOUR @S6767@
 1 SOUR @S6768@
+1 SOUR @S7123@
+1 SOUR @S7124@
+1 SOUR @S7128@
 0 @I6491@ INDI
 1 NAME Валентина Ивановна /Литаврина/
 2 GIVN Валентина Ивановна
@@ -37395,6 +37394,7 @@
 1 SOUR @S6273@
 1 FAMC @F5851@
 1 SOUR @S6351@
+1 SOUR @S7123@
 0 @I6492@ INDI
 1 NAME Сергей /Неустроев/
 2 GIVN Сергей
@@ -37782,6 +37782,7 @@
 1 BIRT
 2 DATE 4 JAN 1923
 2 PLAC Бедрино
+2 SOUR @S7133@
 2 SOUR @S6303@
 2 SOUR @S6280@
 3 PAGE Дата без места
@@ -37804,6 +37805,9 @@
 2 _HYPOTHESIS KINSHIP
 2 SOUR @S6303@
 2 SOUR @S6248@
+1 FAMS @F6069@
+1 SOUR @S7133@
+1 SOUR @S7134@
 0 @I6520@ INDI
 1 NAME Дмитрий Логинович /Неустроев/
 2 GIVN Дмитрий Логинович
@@ -45794,7 +45798,12 @@
 2 PAGE Братья из Битковского отделения связи. Имена родителей в газете не приведены.
 0 @F5827@ FAM
 1 HUSB @I6192@
+1 CHIL @I7269@
+2 SOUR @S7125@
+3 PAGE Нина Михайловна Бубенова названа дочерью. Имя матери и фамилия Нины при рождении неизвестны.
 1 CHIL @I6312@
+2 SOUR @S7125@
+3 PAGE Сын Николай Михайлович. Оба полных имени и Битки совпадают с очерком 1992 года.
 2 SOUR @S6935@
 3 PAGE С. 4. Отец Николая Михайловича назван по имени и отчеству. Оба работали в отделении связи.
 2 SOUR @S5925@
@@ -45802,6 +45811,7 @@
 1 _STATUS CONFIRMED
 1 SOUR @S5925@
 1 SOUR @S6935@
+1 SOUR @S7125@
 0 @S5910@ SOUR
 1 TITL ГАНО. Р-1020, оп. 1, д. 852, л. 217. Скан указа
 1 PUBL 26.XII.57. Штамп поступления в Новосибирский облисполком 10.I.1958.
@@ -46273,12 +46283,16 @@
 1 SOUR @S6932@
 1 SOUR @S6933@
 0 @F5835@ FAM
+1 HUSB @I7265@
 1 WIFE @I6382@
 1 CHIL @I6381@
+2 SOUR @S7114@
+3 PAGE Соболезнование дочери по поводу смерти отца. В 2003 году названа мать. Брак не установлен.
 2 SOUR @S6058@
 1 _STATUS CONFIRMED
 1 SOUR @S6058@
 1 NOTE В соболезновании названа дочь. Имени матери в нём нет.
+1 SOUR @S7114@
 0 @S6000@ SOUR
 1 TITL «Новая жизнь», Сузун, 1993, № 34, кадр 3. Скан НГОНБ
 1 PUBL 24 марта, с. 3. В. Майстер, «На ферму — всей семьей». Василий Александрович Неустроев из Плоского, его отец
@@ -47449,9 +47463,13 @@
 1 HUSB @I6489@
 1 WIFE @I6490@
 1 CHIL @I6491@
+2 SOUR @S7123@
+3 PAGE Дочь Марии Давыдовны. В сообщении отец не назван.
 2 SOUR @S6248@
 2 SOUR @S6351@
 1 CHIL @I6425@
+2 SOUR @S7123@
+3 PAGE Дочь Марии Давыдовны. В сообщении отец не назван.
 2 SOUR @S6248@
 2 SOUR @S6351@
 1 MARR Y
@@ -47460,6 +47478,7 @@
 1 NOTE Алена, Юля и Денис названы внуками. Не установлено, кто из них ребёнок какой дочери.
 1 SOUR @S6248@
 1 SOUR @S6353@
+1 SOUR @S7123@
 0 @F5852@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6492@
@@ -58969,13 +58988,20 @@
 2 SOUR @S6974@
 2 SOUR @S5832@
 2 SOUR @S5833@
-1 ASSO @I6427@
+1 ASSO @I6325@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
-2 SOUR @S6972@
-2 SOUR @S6973@
+2 SOUR @S6042@
 2 SOUR @S6142@
 2 SOUR @S6144@
+1 FAMS @F6044@
+1 SOUR @S6142@
+1 SOUR @S6144@
+1 SOUR @S7011@
+1 SOUR @S7012@
+1 SOUR @S7121@
+1 SOUR @S7126@
+1 SOUR @S7127@
 0 @I7115@ INDI
 1 NAME Любовь Анатольевна /Немыкина/
 2 GIVN Любовь Анатольевна
@@ -59720,36 +59746,9 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S7013@
 2 SOUR @S6273@
-0 @I7146@ INDI
-1 NAME Имя неизвестно
-1 _STATUS CONFIRMED
-1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
-1 FAMS @F6044@
-0 @I7147@ INDI
-1 NAME Виталий Васильевич /Ревягин/
-2 GIVN Виталий Васильевич
-2 SURN Ревягин
-2 ROMN Vitaliy Vasilevich /Revyagin/
-3 TYPE Cyrillic transliteration
-3 GIVN Vitaliy Vasilevich
-3 SURN Revyagin
-1 _STATUS CONFIRMED
-1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
-1 SOUR @S7011@
-1 ASSO @I7114@
-2 RELA Possible identity match
-2 _HYPOTHESIS IDENTITY
-2 SOUR @S7011@
-2 SOUR @S6972@
-2 SOUR @S6973@
-1 ASSO @I6427@
-2 RELA Possible identity match
-2 _HYPOTHESIS IDENTITY
-2 SOUR @S7011@
-2 SOUR @S6142@
-2 SOUR @S7012@
+1 SOUR @S7121@
+1 SOUR @S7122@
+1 SOUR @S7126@
 0 @F6041@ FAM
 1 CHIL @I7123@
 2 SOUR @S6997@
@@ -59773,12 +59772,19 @@
 1 _STATUS CONFIRMED
 1 SOUR @S6999@
 0 @F6044@ FAM
-1 HUSB @I7146@
+1 HUSB @I7114@
 1 WIFE @I7145@
 1 MARR Y
+2 SOUR @S7121@
+3 PAGE Золотая свадьба. Год расчётный, день регистрации неизвестен.
+2 SOUR @S7126@
+3 PAGE Виталий Васильевич прямо назван мужем Юлии Ивановны.
 2 SOUR @S7013@
 1 _STATUS CONFIRMED
 1 SOUR @S7013@
+1 SOUR @S7121@
+1 SOUR @S7122@
+1 SOUR @S7126@
 0 @S7014@ SOUR
 1 TITL СВРТ. Именной список № 943, с. 15088. Указатель, запись 854347
 1 PUBL «Полецкий, Павел Ив.», Битковская волость Барнаульского уезда Томской губернии. Женат. Ранен 7 марта 1915 г.
@@ -61806,4 +61812,843 @@
 2 SOUR @S7077@
 3 PAGE Агафья названа дочерью. Проверить метрику 1893 года, мать не указана.
 1 SOUR @S7077@
+0 @S7095@ SOUR
+1 TITL РГВИА. Авдей Васильевич Немыкин. ящ. 2469-Н, форма Б
+1 PUBL Скан и указатель. Орёл, 18.01.1917, 19 лет. П. 8 «д. Успенки», Почитанская волость Мариинского уезда. 18-й стрелковый полк.
+1 NOTE https://gwar.mil.ru/heroes/document/3786/?page_id=22607989
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital22249408/
+0 @S7096@ SOUR
+1 TITL РГВИА. Яков Петрович Немыкин. ящ. 2405-Н
+1 PUBL Скан и указатель. 08.06.1916, 28 лет, женат. 14-й понтонный батальон. Почитанская волость Мариинского уезда, без деревни.
+1 NOTE https://gwar.mil.ru/heroes/document/3909/?page_id=22808642
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital22386070/
+0 @S7097@ SOUR
+1 TITL РГВИА. Артемий Егорович Немыкин. ящ. 4319-М, форма Б
+1 PUBL Скан и указатель. Апрель 1915, 23 года, женат. Кузнецкий уезд. П. 9 «Маловодинск…». «Томская волость» только в указателе.
+1 NOTE https://gwar.mil.ru/heroes/document/3031/?page_id=21434902
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital21300785/
+0 @S7099@ SOUR
+1 TITL РГВИА. Павел Иванович Немыкин. ящ. 2405-Н, № 1092
+1 PUBL Скан и указатель. 1916. 129-й пехотный Бессарабский полк. Михайловская волость Барнаульского уезда. В указателе Николаевка.
+1 NOTE https://gwar.mil.ru/heroes/document/3909/?page_id=22808509
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital22385185/
+0 @S7101@ SOUR
+1 TITL РГВИА. Иван Степанович Немыкин. ф. 16196, оп. 1, д. 736, № 573
+1 PUBL Скан и указатель. 14-й стрелковый полк. Дер. Парфеновки, Боровская волость Барнаульского уезда. Убит 07.09.1916.
+1 NOTE https://gwar.mil.ru/heroes/document/10000568/?page_id=10196010
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14248796/
+0 @S7103@ SOUR
+1 TITL РГВИА. Василий Никифорович Немыкин. ф. 16196, оп. 1, д. 801, № 719
+1 PUBL Скан и указатель. Донесение № 6314 от 20.07.1917. Пропал 09.07 под Крево. 43-й Сибирский стрелковый полк, 6-я рота.
+1 NOTE https://gwar.mil.ru/heroes/document/10000587/?page_id=10201261
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14121620/
+0 @S7104@ SOUR
+1 TITL РГВИА. Василий Никифорович Немыкин. ящ. 2469-Н, № 2015
+1 PUBL Скан и указатель. Пермь, 22.07.1917, 23 года, женат. Совпадают рота, полк, волость и дата 09.07. Селение в указателях разнится.
+1 NOTE https://gwar.mil.ru/heroes/document/3786/?page_id=22607993
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital22249412/
+0 @S7105@ SOUR
+1 TITL РГВИА. Федор Никифорович Немыкин. ф. 16196, оп. 1, д. 759, № 991
+1 PUBL Скан и указатель. 27.06.1915. 12-й Сибирский стрелковый полк, женат. Купинская волость Каинского уезда.
+1 NOTE https://gwar.mil.ru/heroes/document/10000206/?page_id=10076623
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie11493930/
+0 @S7106@ SOUR
+1 TITL РГВИА. Михаил Никифорович Немыкин. ф. 16196, оп. 1, д. 791
+1 PUBL Скан и указатель. 38-й Сибирский стрелковый полк. Пропал 19.07.1915. Купинская волость. Фамилия по указателю, чтение неясно.
+1 NOTE https://gwar.mil.ru/heroes/document/10000726/?page_id=10240250
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14615476/
+0 @S7107@ SOUR
+1 TITL РГВИА. Емельян Никифорович Немыкин. ящ. 2469-Н
+1 PUBL Скан и указатель. 26.05.1917, 25 лет, женат. Корочанский уезд Курской губернии. Призначная.
+1 NOTE https://gwar.mil.ru/heroes/document/3786/?page_id=22608000
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital22249419/
+0 @S7109@ SOUR
+1 TITL РГВИА. Емельян Ник. Немыкин. ящ. 4319-М, список 5774, № 2
+1 PUBL Скан и указатель. Призначное, Подолешанская волость. Конвойная команда. Сокращение отчества не раскрыто.
+1 NOTE https://gwar.mil.ru/heroes/document/3031/?page_id=21434854
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital21300749/
+0 @S7110@ SOUR
+1 TITL РГВИА. Василий Филиппович Пирожков. ф. 16196, оп. 1, д. 793, № 66
+1 PUBL Скан и указатель. 05.03.1915. Подпрапорщик 39-го Сибирского стрелкового полка. Д. Зорина, Малышевская волость.
+1 NOTE https://gwar.mil.ru/heroes/document/10000776/?page_id=10253732
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14891658/
+0 @S7112@ SOUR
+1 TITL РГВИА. Иван Матвеевич Налимов. ящ. 2389-М
+1 PUBL Скан и указатель. 31.03.1917. Сузунская волость. В графе селения «то же». 283-я рабочая команда.
+1 NOTE https://gwar.mil.ru/heroes/document/3847/?page_id=22722870
+1 NOTE https://gwar.mil.ru/heroes/chelovek_gospital22352345/
+0 @S7115@ SOUR
+1 TITL РГВИА. Тимофей Ник. Немыкин. ф. 16196, оп. 1, д. 165, № 120
+1 PUBL Скан и указатель. Почитанская волость. 62-й пехотный Суздальский полк. Пропал 20.10.1915 у д. Башуки. Отчество сокращено.
+1 NOTE https://gwar.mil.ru/heroes/document/10000271/?page_id=10103178
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie11969959/
+0 @S7098@ SOUR
+1 TITL ГААК. Перепись 1917 года. Маловодный
+1 PUBL Именной указатель. У всех поселение в 1910. Ф. 233, оп. 1 Б, д. 746. Анкеты не прочитаны.
+1 NOTE https://altarchives.ru/census1917/690589595
+1 NOTE https://altarchives.ru/census1917/690589535
+1 NOTE https://altarchives.ru/census1917/690589355
+1 NOTE https://altarchives.ru/census1917/690589415
+1 NOTE https://altarchives.ru/case/533887899
+0 @S7100@ SOUR
+1 TITL ГААК. Перепись 1917 года. Николаевское
+1 PUBL Именной указатель. Поселение в 1897. Ф. 233, оп. 1, д. 626. Анкеты не прочитаны.
+1 NOTE https://altarchives.ru/census1917/675463895
+1 NOTE https://altarchives.ru/case/533605779
+0 @S7102@ SOUR
+1 TITL ГААК. Перепись 1917 года. Парфеновское
+1 PUBL Именной указатель. Поселение в 1908. Ф. 233, оп. 1, д. 250–252. Анкеты не прочитаны.
+1 NOTE https://altarchives.ru/census1917/672836775
+1 NOTE https://altarchives.ru/case/533690019
+1 NOTE https://altarchives.ru/case/533690079
+1 NOTE https://altarchives.ru/case/533690139
+0 @S7111@ SOUR
+1 TITL ГААК. Перепись 1917 года. Зорина
+1 PUBL Именной указатель. Оба старожилы. Два Филиппа Пирожковых. Анкеты не прочитаны.
+1 NOTE https://altarchives.ru/census1917/675370415
+1 NOTE https://altarchives.ru/census1917/675371135
+0 @S7108@ SOUR
+1 TITL ГАБО. Мобилизованные по Прохоровскому району. № 3391
+1 PUBL Именной указатель. Емельян Никифорович Немыкин, 1893, Призначенский. Год расходится с возрастом в 1917.
+1 NOTE http://front.belgorod-archive.ru/index.php/spiski-belgorodtsev-mobilizovannykh-v-ryady-krasnoj-armii-po-prokhorovskomu-bolshetroitskomu-shebekinskomu-rajonam
+0 @S7113@ SOUR
+1 TITL «Новая жизнь», Сузун, 10.07.2008, № 28 (8998), с. 11
+1 PUBL Скан НГОНБ. Благодарность родных Веры Ивановны Немыкиной. Упомянута Мышланка. Нет года рождения.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2008/028/11/
+0 @S7114@ SOUR
+1 TITL «Новая жизнь», Сузун, 12.02.2009, № 7 (9029), с. 11
+1 PUBL Скан НГОНБ. Соболезнование Сузунской ЦРБ Галине Александровне Неустроевой в связи со смертью отца.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2009/007/11/
+0 @I7236@ INDI
+1 NAME Авдей Васильевич /Немыкин/
+2 GIVN Авдей Васильевич
+2 SURN Немыкин
+2 ROMN Avdey Vasilevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Avdey Vasilevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7095@
+1 BIRT
+2 DATE ABT 1897
+2 SOUR @S7095@
+3 PAGE На 18.01.1917 указан возраст 19. Год рождения расчётный.
+1 OCCU Хлебопашец
+2 SOUR @S7095@
+1 NOTE Родина по карточке — д. Успенки, Почитанская волость, Мариинский уезд, Томская губерния.
+1 ASSO @I6894@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE Совпадают Успенка, фамилия и отчество. Сверить обоих родителей в метриках 1897–1898 и 1914 годов.
+2 SOUR @S7095@
+2 SOUR @S6741@
+0 @I7237@ INDI
+1 NAME Яков Петрович /Немыкин/
+2 GIVN Яков Петрович
+2 SURN Немыкин
+2 ROMN Yakov Petrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Petrovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7096@
+1 BIRT
+2 DATE ABT 1888
+2 SOUR @S7096@
+3 PAGE На 08.06.1916 указан возраст 28. Год рождения расчётный.
+1 FAMS @F6063@
+0 @I7238@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6063@
+0 @F6063@ FAM
+1 HUSB @I7237@
+1 WIFE @I7238@
+1 _STATUS CONFIRMED
+1 MARR Y
+2 SOUR @S7096@
+3 PAGE Подчёркнуто «женат». Имя жены не указано.
+1 SOUR @S7096@
+0 @I7239@ INDI
+1 NAME Артемий Егорович /Немыкин/
+2 GIVN Артемий Егорович
+2 SURN Немыкин
+2 ROMN Artemiy Egorovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Artemiy Egorovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7097@
+1 BIRT
+2 DATE ABT 1892
+2 SOUR @S7097@
+3 PAGE На апрель 1915 указан возраст 23. Год рождения расчётный.
+1 ASSO @I7240@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Совпадают ФИО и уезд. Чтение селения близкое. Нужна анкета 1917 года с возрастом и отметкой о службе.
+2 SOUR @S7097@
+2 SOUR @S7098@
+1 FAMS @F6064@
+0 @I7241@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6064@
+0 @F6064@ FAM
+1 HUSB @I7239@
+1 WIFE @I7241@
+1 _STATUS CONFIRMED
+1 MARR Y
+2 SOUR @S7097@
+3 PAGE Подчёркнуто «женат». Имя жены не указано.
+1 SOUR @S7097@
+0 @I7240@ INDI
+1 NAME Артемий Егорович /Немыкин/
+2 GIVN Артемий Егорович
+2 SURN Немыкин
+2 ROMN Artemiy Egorovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Artemiy Egorovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7098@
+0 @I7242@ INDI
+1 NAME Егор Петрович /Немыкин/
+2 GIVN Егор Петрович
+2 SURN Немыкин
+2 ROMN Egor Petrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Petrovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7098@
+1 ASSO @I7240@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7098@
+1 ASSO @I7243@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7098@
+1 ASSO @I7244@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7098@
+0 @I7243@ INDI
+1 NAME Антон Егорович /Немикин/
+2 GIVN Антон Егорович
+2 SURN Немикин
+2 ROMN Anton Egorovich /Nemikin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anton Egorovich
+3 SURN Nemikin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7098@
+0 @I7244@ INDI
+1 NAME Филипп Егорович /Немикин/
+2 GIVN Филипп Егорович
+2 SURN Немикин
+2 ROMN Filipp Egorovich /Nemikin/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Egorovich
+3 SURN Nemikin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7098@
+0 @I7245@ INDI
+1 NAME Павел Иванович /Немыкин/
+2 GIVN Павел Иванович
+2 SURN Немыкин
+2 ROMN Pavel Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7099@
+1 ASSO @I7246@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7099@
+2 SOUR @S7100@
+0 @I7246@ INDI
+1 NAME Павел Иванович /Немыкин/
+2 GIVN Павел Иванович
+2 SURN Немыкин
+2 ROMN Pavel Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7100@
+0 @I7247@ INDI
+1 NAME Иван Степанович /Немыкин/
+2 GIVN Иван Степанович
+2 SURN Немыкин
+2 ROMN Ivan Stepanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Stepanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7101@
+1 NAME Иванъ Степановъ /Немыкинъ/
+2 GIVN Иванъ Степановъ
+2 SURN Немыкинъ
+2 ROMN Ivan Stepanov /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Stepanov
+3 SURN Nemykin
+2 SOUR @S7101@
+1 DEAT
+2 DATE 7 SEP 1916
+2 SOUR @S7101@
+1 ASSO @I7248@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Парфеновка и близкое отчество. Гибель до переписи против совпадения. Нужна отметка о составе двора.
+2 SOUR @S7101@
+2 SOUR @S7102@
+1 FAMS @F6065@
+0 @I7249@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6065@
+0 @F6065@ FAM
+1 HUSB @I7247@
+1 WIFE @I7249@
+1 _STATUS CONFIRMED
+1 MARR Y
+2 SOUR @S7101@
+3 PAGE Графа семейного положения «ж.». Имя жены не указано.
+1 SOUR @S7101@
+0 @I7248@ INDI
+1 NAME Иван Стефанович /Немыкин/
+2 GIVN Иван Стефанович
+2 SURN Немыкин
+2 ROMN Ivan Stefanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Stefanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7102@
+0 @I7250@ INDI
+1 NAME Василий Никифорович /Немыкин/
+2 GIVN Василий Никифорович
+2 SURN Немыкин
+2 ROMN Vasiliy Nikiforovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Nikiforovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7103@
+1 SOUR @S7104@
+1 BIRT
+2 DATE ABT 1894
+2 SOUR @S7104@
+3 PAGE На 22.07.1917 указан возраст 23. Год рождения расчётный.
+1 EVEN
+2 TYPE Пропал без вести
+2 DATE 9 JUL 1917
+2 SOUR @S7103@
+1 EVEN
+2 TYPE Поступление в лазарет
+2 DATE 22 JUL 1917
+2 PLAC Пермь
+2 SOUR @S7104@
+1 ASSO @I7251@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE Купинская волость и одинаковое отчество. Сверить родителей и селения по метрическим книгам.
+2 SOUR @S7104@
+2 SOUR @S7105@
+1 ASSO @I7252@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE Купинская волость и одинаковое отчество. Сверить родителей и селения по метрическим книгам.
+2 SOUR @S7104@
+2 SOUR @S7106@
+1 FAMS @F6066@
+0 @I7253@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6066@
+0 @F6066@ FAM
+1 HUSB @I7250@
+1 WIFE @I7253@
+1 _STATUS CONFIRMED
+1 MARR Y
+2 SOUR @S7104@
+3 PAGE Подчёркнуто «женат». Имя жены не указано.
+1 SOUR @S7104@
+0 @I7251@ INDI
+1 NAME Федор Никифорович /Немыкин/
+2 GIVN Федор Никифорович
+2 SURN Немыкин
+2 ROMN Fedor Nikiforovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Nikiforovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7105@
+1 FAMS @F6067@
+0 @I7254@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6067@
+0 @F6067@ FAM
+1 HUSB @I7251@
+1 WIFE @I7254@
+1 _STATUS CONFIRMED
+1 MARR Y
+2 SOUR @S7105@
+3 PAGE В списке указан женатым. Имя жены не указано.
+1 SOUR @S7105@
+0 @I7252@ INDI
+1 NAME Михаил Никифорович /Немыкин/
+2 GIVN Михаил Никифорович
+2 SURN Немыкин
+2 ROMN Mikhail Nikiforovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Nikiforovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7106@
+0 @I7255@ INDI
+1 NAME Емельян Никифорович /Немыкин/
+2 GIVN Емельян Никифорович
+2 SURN Немыкин
+2 ROMN Emelyan Nikiforovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Emelyan Nikiforovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7107@
+1 BIRT
+2 DATE ABT 1892
+2 SOUR @S7107@
+3 PAGE На 26.05.1917 указан возраст 25. Год рождения расчётный.
+1 ASSO @I7257@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE ФИО и Призначная. По возрасту ожидался 1891–1892 год, в списке 1893. Сверить метрики.
+2 SOUR @S7107@
+2 SOUR @S7108@
+1 ASSO @I7258@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Совпадает селение, но отчество сокращено. Нужен послужной список.
+2 SOUR @S7107@
+2 SOUR @S7109@
+1 FAMS @F6068@
+0 @I7256@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6068@
+0 @F6068@ FAM
+1 HUSB @I7255@
+1 WIFE @I7256@
+1 _STATUS CONFIRMED
+1 MARR Y
+2 SOUR @S7107@
+3 PAGE Подчёркнуто «женат». Имя жены не указано.
+1 SOUR @S7107@
+0 @I7257@ INDI
+1 NAME Емельян Никифорович /Немыкин/
+2 GIVN Емельян Никифорович
+2 SURN Немыкин
+2 ROMN Emelyan Nikiforovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Emelyan Nikiforovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7108@
+1 BIRT
+2 DATE 1893
+2 SOUR @S7108@
+0 @I7258@ INDI
+1 NAME Емельян /Немыкин/
+2 GIVN Емельян
+2 SURN Немыкин
+2 ROMN Emelyan /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Emelyan
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7109@
+0 @I7259@ INDI
+1 NAME Василий Филиппович /Пирожков/
+2 GIVN Василий Филиппович
+2 SURN Пирожков
+2 ROMN Vasiliy Filippovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Filippovich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7110@
+1 ASSO @I7260@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7110@
+2 SOUR @S7111@
+1 ASSO @I7261@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7110@
+2 SOUR @S7111@
+0 @I7260@ INDI
+1 NAME Филипп Иванович /Пирожков/
+2 GIVN Филипп Иванович
+2 SURN Пирожков
+2 ROMN Filipp Ivanovich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Ivanovich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7111@
+0 @I7261@ INDI
+1 NAME Филипп Савельевич /Пирожков/
+2 GIVN Филипп Савельевич
+2 SURN Пирожков
+2 ROMN Filipp Savelevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Savelevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7111@
+0 @I7262@ INDI
+1 NAME Иван Матвеевич /Налимов/
+2 GIVN Иван Матвеевич
+2 SURN Налимов
+2 ROMN Ivan Matveevich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Matveevich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7112@
+0 @I7263@ INDI
+1 NAME Тимофей /Немыкин/
+2 GIVN Тимофей
+2 SURN Немыкин
+2 ROMN Timofey /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7115@
+0 @I7264@ INDI
+1 NAME Вера Ивановна /Немыкина/
+2 GIVN Вера Ивановна
+2 SURN Немыкина
+2 ROMN Vera Ivanovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Ivanovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7113@
+1 ASSO @I6182@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7113@
+2 SOUR @S5627@
+0 @I7265@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F5835@
+0 @S7116@ SOUR
+1 TITL «Новая жизнь», Сузун, 28.02.2008, № 9 (8979), с. 4. А. Северов, «В числе лидеров»
+1 PUBL Скан НГОНБ. Ольга Васильевна Неустроева из ЗАО «Шарчинское». Указано отделение в Плоском.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2008/009/4/
+0 @S7117@ SOUR
+1 TITL «Новая жизнь», Сузун, 19.03.2009, № 12 (9034), с. 13. «Спасли мне жизнь»
+1 PUBL Скан НГОНБ. Лидия Петровна Неустроева, старшая сестра Шарчинской участковой больницы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2009/012/13/
+0 @S7118@ SOUR
+1 TITL «Новая жизнь», Сузун, 24.07.2008, № 30 (9000), с. 5. «План будет перевыполнен»
+1 PUBL Скан НГОНБ. ЗАО «Шарчинское». Владимир Антонович Неустроев и Николай Евгеньевич Налимов на сенокосе.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2008/030/5/
+0 @S7119@ SOUR
+1 TITL «Новая жизнь», Сузун, 28.05.2009, № 22 (9044), с. 1. «Работа спорится»
+1 PUBL Скан НГОНБ. Владимир Иванович Неустроев. Трактор К-700, второе отделение ООО АКХ «Александровка».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2009/022/1/
+0 @S7120@ SOUR
+1 TITL «Новая жизнь», Сузун, 24.12.2009, № 52 (9074), с. 5. «Подход к делу с позиций рынка»
+1 PUBL Скан НГОНБ. Среди подразделений общества упомянуто Холодное. Состав второго отделения не назван.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2009/052/5/
+0 @I7266@ INDI
+1 NAME Владимир Антонович /Неустроев/
+2 GIVN Владимир Антонович
+2 SURN Неустроев
+2 ROMN Vladimir Antonovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Antonovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7118@
+0 @I7267@ INDI
+1 NAME Николай Евгеньевич /Налимов/
+2 GIVN Николай Евгеньевич
+2 SURN Налимов
+2 ROMN Nikolay Evgenyevich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Evgenyevich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7118@
+0 @I7268@ INDI
+1 NAME Владимир Иванович /Неустроев/
+2 GIVN Владимир Иванович
+2 SURN Неустроев
+2 ROMN Vladimir Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7119@
+1 ASSO @I6378@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7119@
+2 SOUR @S7120@
+2 SOUR @S7005@
+2 SOUR @S6017@
+0 @S7121@ SOUR
+1 TITL «Новая жизнь», Сузун, 04.06.2009, № 23 (9045), с. 7. Поздравление с золотой свадьбой
+1 PUBL Скан НГОНБ. Виталий Васильевич и Юлия Ивановна Ревягины. Поздравили дочери, зятья, внуки и родные.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2009/023/7/
+0 @S7122@ SOUR
+1 TITL «Новая жизнь», Сузун, 16.07.2009, № 29 (9051), с. 11. Юбилей Юлии Ивановны Ревягиной
+1 PUBL Скан НГОНБ. Поздравление с 70-летием подписали дочери, зятья и внуки. Место жительства не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2009/029/11/
+0 @S7123@ SOUR
+1 TITL «Новая жизнь», Сузун, 09.08.2012, № 32 (9211), с. 8. Соболезнование из Битков
+1 PUBL Скан НГОНБ. Мать Валентины Ивановны Литавриной и Надежды Ивановны Неустроевой — Мария Давыдовна Мурунова.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/032/8/
+0 @S7124@ SOUR
+1 TITL «Новая жизнь», Сузун, 30.08.2012, № 35 (9214), с. 8. Благодарность родных
+1 PUBL Скан НГОНБ. На похоронах Марии Давидовны Муруновой. Написание с «и». Семьи Литавриных, Неустроевых, Симачевых и Шварц.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/035/8/
+0 @S7125@ SOUR
+1 TITL «Новая жизнь», Сузун, 30.08.2012, № 35 (9214), с. 8. Соболезнование Битковского КДЦ
+1 PUBL Скан НГОНБ. Михаил Иванович Неустроев прямо назван отцом Николая Михайловича Неустроева и Нины Михайловны Бубеновой.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/035/8/
+0 @S7126@ SOUR
+1 TITL «Новая жизнь», Сузун, 27.09.2012, № 39 (9218), с. 8. Соболезнование ЗАО «Мышланское»
+1 PUBL Скан НГОНБ. Наблюдательный совет и коллектив назвали Виталия Васильевича Ревягина мужем Юлии Ивановны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/039/8/
+0 @S7127@ SOUR
+1 TITL «Новая жизнь», Сузун, 27.09.2012, № 39 (9218), с. 14. Некролог Виталия Васильевича Ревягина
+1 PUBL Скан НГОНБ. Администрация Мышланского сельсовета и совет ветеранов. 14.11.1935, пос. Искра — 18.09.2012.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/039/14/
+1 NOTE С 1968 года главный агроном и экономист колхоза им. Ленина. Затем глава администрации, член совета «Мышланского».
+0 @S7128@ SOUR
+1 TITL «Новая жизнь», Сузун, 07.06.2012, № 23 (9202), с. 15. Поздравление с 80-летием
+1 PUBL Скан НГОНБ. Мария Давидовна Мурунова, дочь Надежда, внуки Денис и Александр. Родители внуков не указаны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/023/15/
+0 @S7129@ SOUR
+1 TITL «Новая жизнь», Сузун, 30.09.2010, № 39 (9114), с. 2. А. Федотова, «Как живется ветеранам?»
+1 PUBL Скан НГОНБ. Нина Михайловна Бубенова, солистка вокальной группы «Ветераночка» в Битках.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2010/039/2/
+0 @I7269@ INDI
+1 NAME Нина Михайловна /Бубенова/
+2 GIVN Нина Михайловна
+2 SURN Бубенова
+2 ROMN Nina Mikhaylovna /Bubenova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Mikhaylovna
+3 SURN Bubenova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7125@
+1 SOUR @S7129@
+1 FAMC @F5827@
+0 @S7130@ SOUR
+1 TITL «Новая жизнь», Сузун, 20.12.2012, № 51 (9230), с. 17. Официальное объявление, АОЗТ «Агрофирма Битки»
+1 PUBL Скан НГОНБ. Третья колонка, № 314 — Евдокия Минеевна Неустроева. Нет возраста, супруга и детей.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/051/17/
+1 NOTE Проверить по спискам работников и составу двора. Дата публикации не доказывает, что человек был жив.
+0 @S7131@ SOUR
+1 TITL «Новая жизнь», Сузун, 27.12.2012, № 52 (9231), с. 16. Официальное объявление, Маюрово
+1 PUBL Скан НГОНБ. № 121 Александр Филиппович Немыкин, № 122 Валентина Филасовна Немыкина. Список алфавитный.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/052/16/
+1 NOTE Совпадают полные имена и Маюрово. Родство и даты жизни по соседству строк не устанавливаются.
+0 @I7270@ INDI
+1 NAME Евдокия Минеевна /Неустроева/
+2 GIVN Евдокия Минеевна
+2 SURN Неустроева
+2 ROMN Evdokiya Mineevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Mineevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7130@
+1 ASSO @I6101@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7130@
+2 SOUR @S5470@
+2 SOUR @S5954@
+0 @S7132@ SOUR
+1 TITL «Новая жизнь», Сузун, 26.04.2012, № 17 (9196), с. 11. Официальное объявление, АОЗТ «Мышланское»
+1 PUBL Скан НГОНБ. № 124 Мария Ивановна Немыкина. Нет возраста и членов семьи. Сверить с работницей ДК.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/017/11/
+0 @S7133@ SOUR
+1 TITL «Новая жизнь», Сузун, 06.05.2010, № 18 (9093), с. 11. «От Курска до Германии»
+1 PUBL Скан НГОНБ. С. Бельская от имени детей и внуков. Серафим Гаврилович Мурунов, 04.01.1923, Бедрино.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2010/018/11/
+1 NOTE В 1951 году женился на Татьяне Ивановне. Вырастили четверых детей.
+0 @S7134@ SOUR
+1 TITL «Новая жизнь», Сузун, 25.11.2010, № 47 (9122), с. 10. Благодарность из Болтова
+1 PUBL Скан НГОНБ. С. Г. Мурунов и его жена Татьяна Ивановна упоминают сына Ивана и семью Бельских.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2010/047/10/
+0 @S7135@ SOUR
+1 TITL «Новая жизнь», Сузун, 10.09.2009, № 37 (9059), с. 11. Поздравление Ивана Серафимовича Мурунова
+1 PUBL Скан НГОНБ. Подписались родители, братья и семья Бельских. Связь с супругами следует из совместного сообщения 2010 года.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2009/037/11/
+0 @S7136@ SOUR
+1 TITL «Новая жизнь», Сузун, 10.01.2013, № 2 (9233), с. 5. Поздравление Татьяны Ивановны Муруновой
+1 PUBL Скан НГОНБ. С 80-летием мать и бабушку поздравили Бельские. Фамилия до брака не установлена.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2013/002/5/
+0 @S7137@ SOUR
+1 TITL «Новая жизнь», Сузун, 27.11.2008, № 48 (9018), с. 11. Поздравление Сергея Серафимовича Мурунова
+1 PUBL Скан НГОНБ. С 50-летием поздравили родители, братья, сестра и племянники. Имена родителей не названы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2008/048/11/
+0 @I7271@ INDI
+1 NAME Мария Ивановна /Немыкина/
+2 GIVN Мария Ивановна
+2 SURN Немыкина
+2 ROMN Mariya Ivanovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Ivanovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7132@
+1 ASSO @I6181@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7132@
+2 SOUR @S5626@
+0 @I7272@ INDI
+1 NAME Татьяна Ивановна /Мурунова/
+2 GIVN Татьяна Ивановна
+2 SURN Мурунова
+2 ROMN Tatyana Ivanovna /Murunova/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Ivanovna
+3 SURN Murunova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7133@
+1 SOUR @S7134@
+1 SOUR @S7136@
+1 FAMS @F6069@
+0 @I7273@ INDI
+1 NAME Иван Серафимович /Мурунов/
+2 GIVN Иван Серафимович
+2 SURN Мурунов
+2 ROMN Ivan Serafimovich /Murunov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Serafimovich
+3 SURN Murunov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7134@
+1 SOUR @S7135@
+1 FAMC @F6069@
+0 @I7274@ INDI
+1 NAME Сергей Серафимович /Мурунов/
+2 GIVN Сергей Серафимович
+2 SURN Мурунов
+2 ROMN Sergey Serafimovich /Murunov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Serafimovich
+3 SURN Murunov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7137@
+1 ASSO @I7273@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7137@
+2 SOUR @S7135@
+2 SOUR @S7133@
+0 @F6069@ FAM
+1 HUSB @I6519@
+1 WIFE @I7272@
+1 CHIL @I7273@
+2 SOUR @S7134@
+3 PAGE Оба супруга называют сына Ивана и семью Бельских.
+2 SOUR @S7135@
+3 PAGE Полное имя сына. Поздравляют родители, братья и Бельские.
+1 MARR
+2 DATE 1951
+2 SOUR @S7133@
+2 SOUR @S7134@
+1 _STATUS CONFIRMED
+1 SOUR @S7133@
+1 SOUR @S7134@
 0 TRLR
