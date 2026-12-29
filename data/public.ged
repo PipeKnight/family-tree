@@ -30537,24 +30537,28 @@
 1 NOTE https://disk.yandex.ru/d/BorDKBZp6O8rJA
 1 NOTE Открытая копия рукописи. Раздел РГАДА, папка 1726 г. [350-2-411]. Нумерация внизу на один лист больше. В книге собраны сведения разных лет.
 1 NOTE Сверка владельцев в той же книге. РЕЕСТРЫ, 00001182.jpg, справа, л. 20 внутреннего счёта.
+1 NOTE Григорий, 50 лет, с сыном 11 лет. Далее три племянника, Ермил, Сидор и Савва. У Потапа в приписке двое детей, чтение имени Федот предварительное, второе имя не установлено.
 0 @S5853@ SOUR
 1 TITL РГАДА, ф. 350, оп. 2, д. 411. Окладная книга Боровского уезда, 1726 г. № 306
 1 PUBL Лужецкий стан, л. 336–336 об. (верхняя нумерация), № 306, кадр 338–339. Лукьянищево. Михайла Дорофеев и сын, отдельно перечисленный среди новорождённых.
 1 NOTE https://disk.yandex.ru/d/BorDKBZp6O8rJA
 1 NOTE Открытая копия рукописи. Раздел РГАДА, папка 1726 г. [350-2-411]. Нумерация внизу на один лист больше. В книге собраны сведения разных лет.
 1 NOTE Сверка владельцев в той же книге. РЕЕСТРЫ, 00001182.jpg, справа, л. 20 внутреннего счёта.
+1 NOTE На л. 336 у Михайлы сын Ермола. На обороте при переводе из вотчины полковника Матвея Дмитриевича названы Фёдор Денисов и его брат. Чтение имени брата Аникий предварительное.
 0 @S5854@ SOUR
 1 TITL РГАДА, ф. 350, оп. 2, д. 411. Окладная книга Боровского уезда, 1726 г. № 307
 1 PUBL Лужецкий стан, л. 336 об.–337 (верхняя нумерация), № 307, кадр 339. Лукьянищево. Вотчина Протасья Дмитриева сына Лашакова. Роман и сын Иван. Имя владельца сверено с перечневой ведомостью.
 1 NOTE https://disk.yandex.ru/d/BorDKBZp6O8rJA
 1 NOTE Открытая копия рукописи. Раздел РГАДА, папка 1726 г. [350-2-411]. Нумерация внизу на один лист больше. В книге собраны сведения разных лет.
 1 NOTE Сверка владельцев в той же книге. РЕЕСТРЫ, 00001182.jpg, справа, л. 20 внутреннего счёта.
+1 NOTE На л. 336 об. у Леона Федотова сын Иван. На л. 337 в приписке у Ивана Леонова сын Пётр, далее Григорий, имя отца не разобрано.
 0 @S5855@ SOUR
 1 TITL РГАДА, ф. 350, оп. 2, д. 411. Окладная книга Боровского уезда, 1726 г. № 303
 1 PUBL Лужецкий стан, л. 334 об.–335 об. (верхняя нумерация), № 303, кадр 337–338. Владение Алексея Петрова сына Замыцкого. Начало в Шихине. Отдельная рубрика Лукьянищева внутри записи.
 1 NOTE https://disk.yandex.ru/d/BorDKBZp6O8rJA
 1 NOTE Открытая копия рукописи. Раздел РГАДА, папка 1726 г. [350-2-411]. Нумерация внизу на один лист больше. В книге собраны сведения разных лет.
 1 NOTE Сверка владельцев в той же книге. РЕЕСТРЫ, 00001182.jpg, справа, л. 20 внутреннего счёта.
+1 NOTE На л. 335, кадр 337 справа, у Никиты Михайлова три сына. Имя первого не разобрано, далее Антон и Фёдор.
 0 @I6075@ INDI
 1 NAME Яков Козьмич
 2 GIVN Яков Козьмич
@@ -30890,6 +30894,9 @@
 1 CHIL @I6087@
 2 SOUR @S5853@
 3 PAGE Лужецкий стан, л. 336–336 об. (верхняя нумерация), № 306, кадр 338–339. В приписке о новорождённых
+1 CHIL @I6131@
+2 SOUR @S5853@
+3 PAGE Л. 336, № 306, кадр 338 справа
 1 SOUR @S5853@
 2 PAGE Лужецкий стан, л. 336–336 об. (верхняя нумерация), № 306, кадр 338–339
 0 @F5793@ FAM
@@ -30908,6 +30915,9 @@
 1 CHIL @I6093@
 2 SOUR @S5852@
 3 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа. В приписке о новорождённых
+1 CHIL @I6149@
+2 SOUR @S5852@
+3 PAGE Л. 336, № 305, кадр 338 справа в приписке
 1 SOUR @S5852@
 2 PAGE Лужецкий стан, л. 336 (верхняя нумерация), № 305, кадр 338 справа
 0 @F5795@ FAM
@@ -31043,6 +31053,7 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5856@
 1 FAMS @F5799@
+1 SOUR @S5869@
 0 @I6100@ INDI
 1 NAME Дмитрий Иванов /Ржевский/
 2 GIVN Дмитрий Иванов
@@ -31774,4 +31785,339 @@
 1 SOUR @S5010@
 2 PAGE 1879, рождение муж. № 9, 1 июля, крещение 2 июля ст. ст., кадр 285.
 1 NOTE В выписке мать Наталья Стефанова? Отчество требует проверки. Свадьба этой пары не установлена.
+0 @S5869@ SOUR
+1 TITL РГАДА, ф. 350, оп. 2, д. 411. Окладная книга Боровского уезда, 1726 г. № 309
+1 PUBL Лужецкий стан, л. 337–337 об. по верхней нумерации, кадры 339 справа и 340 слева. Вотчина Алексея Михайлова сына Стромилова в селе Лукьянищеве. Александр, 36, и его сын Семён, 9.
+1 NOTE https://disk.yandex.ru/d/BorDKBZp6O8rJA
+1 NOTE РГАДА, папка 1726 г. [350-2-411]. Сводная ведомость, РЕЕСТРЫ/00001182.jpg, справа, л. 20. Шесть душ по окладу. Ещё двое детей в приписке.
+0 @S5870@ SOUR
+1 TITL К. В. Татарников. Книги записи патентов Военной коллегии. Матвей Дмитриевич Вырубов
+1 PUBL Регест № 6 от 24 ноября 1724, с. 19. РГВИА, ф. 2, оп. 12, св. 118, д. 14, л. 9 об. и 29. Полковник Новгородского пехотного полка с 3 февраля 1724 года. Оригинал не просмотрен.
+1 NOTE https://oldbasman.ru/f/knigi_patentov_reklama_fragment_knigi.pdf#page=19
+1 NOTE Родство с семьёй Замыцких в патенте не указано. Для проверки личности см. перевод людей в Лукьянищево, РГАДА, ф. 350, оп. 2, д. 411, № 306, л. 336 об. Фамилия в рукописи читается неуверенно.
+0 @F5810@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6129@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6130@
+2 SOUR @S5869@
+3 PAGE Л. 337, № 309, кадр 339 справа
+1 SOUR @S5869@
+2 PAGE Л. 337, № 309, кадр 339 справа
+0 @F5811@ FAM
+1 _STATUS CONFIRMED
+1 NOTE Фёдор Денисов и его родной брат. Имя второго предварительное. Родители в этой строке не названы.
+1 CHIL @I6132@
+2 SOUR @S5853@
+3 PAGE Л. 336–336 об., № 306, кадры 338–339
+1 CHIL @I6133@
+2 SOUR @S5853@
+3 PAGE Л. 336–336 об., № 306, кадры 338–339
+1 SOUR @S5853@
+2 PAGE Л. 336–336 об., № 306, кадры 338–339
+0 @F5812@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6134@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6135@
+2 SOUR @S5852@
+3 PAGE Л. 336, № 305, кадр 338 справа
+1 SOUR @S5852@
+2 PAGE Л. 336, № 305, кадр 338 справа
+0 @F5813@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6140@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6143@
+2 SOUR @S5855@
+3 PAGE Л. 335, № 303, кадр 337 справа
+1 CHIL @I6141@
+2 SOUR @S5855@
+3 PAGE Л. 335, № 303, кадр 337 справа
+1 CHIL @I6142@
+2 SOUR @S5855@
+3 PAGE Л. 335, № 303, кадр 337 справа
+1 SOUR @S5855@
+2 PAGE Л. 335, № 303, кадр 337 справа
+0 @F5814@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6144@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6145@
+2 SOUR @S5854@
+3 PAGE Л. 336 об.–337, № 307, кадр 339
+1 SOUR @S5854@
+2 PAGE Л. 336 об.–337, № 307, кадр 339
+0 @F5815@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6145@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6146@
+2 SOUR @S5854@
+3 PAGE Л. 336 об.–337, № 307, кадр 339 в приписке
+1 SOUR @S5854@
+2 PAGE Л. 336 об.–337, № 307, кадр 339
+0 @F5816@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6147@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6148@
+2 SOUR @S5854@
+3 PAGE Л. 336 об.–337, № 307, кадр 339 в приписке
+1 SOUR @S5854@
+2 PAGE Л. 336 об.–337, № 307, кадр 339
+0 @I6128@ INDI
+1 NAME Матвей Дмитриевич /Вырубов/
+2 GIVN Матвей Дмитриевич
+2 SURN Вырубов
+2 ROMN Matvey Dmitrievich /Vyrubov/
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey Dmitrievich
+3 SURN Vyrubov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5870@
+1 ASSO @I6119@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5870@
+2 SOUR @S5853@
+2 SOUR @S5867@
+2 SOUR @S5856@
+0 @I6129@ INDI
+1 NAME Александр
+2 GIVN Александр
+2 ROMN Aleksandr
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5869@
+1 FAMS @F5810@
+0 @I6130@ INDI
+1 NAME Семён Александрович
+2 GIVN Семён Александрович
+2 ROMN Semyon Aleksandrovich
+3 TYPE Cyrillic transliteration
+3 GIVN Semyon Aleksandrovich
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5869@
+1 FAMC @F5810@
+0 @I6131@ INDI
+1 NAME Ермола Михайлович
+2 GIVN Ермола Михайлович
+2 ROMN Ermola Mikhaylovich
+3 TYPE Cyrillic transliteration
+3 GIVN Ermola Mikhaylovich
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5853@
+1 FAMC @F5792@
+0 @I6132@ INDI
+1 NAME Фёдор Денисов
+2 GIVN Фёдор Денисов
+2 ROMN Fyodor Denisov
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Denisov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5853@
+1 FAMC @F5811@
+0 @I6133@ INDI
+1 NAME Аникий
+2 GIVN Аникий
+2 ROMN Anikiy
+3 TYPE Cyrillic transliteration
+3 GIVN Anikiy
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5853@
+1 FAMC @F5811@
+0 @I6134@ INDI
+1 NAME Григорий
+2 GIVN Григорий
+2 ROMN Grigoriy
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5852@
+1 FAMS @F5812@
+0 @I6135@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5852@
+1 FAMC @F5812@
+0 @I6136@ INDI
+1 NAME Ермил
+2 GIVN Ермил
+2 ROMN Ermil
+3 TYPE Cyrillic transliteration
+3 GIVN Ermil
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5852@
+0 @I6137@ INDI
+1 NAME Сидор
+2 GIVN Сидор
+2 ROMN Sidor
+3 TYPE Cyrillic transliteration
+3 GIVN Sidor
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5852@
+0 @I6138@ INDI
+1 NAME Савва
+2 GIVN Савва
+2 ROMN Savva
+3 TYPE Cyrillic transliteration
+3 GIVN Savva
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5852@
+0 @I6139@ INDI
+1 NAME Михайла Васильев
+2 GIVN Михайла Васильев
+2 ROMN Mikhayla Vasilev
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhayla Vasilev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5852@
+0 @I6140@ INDI
+1 NAME Никита Михайлов
+2 GIVN Никита Михайлов
+2 ROMN Nikita Mikhaylov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikita Mikhaylov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5855@
+1 FAMS @F5813@
+0 @I6141@ INDI
+1 NAME Антон Никитич
+2 GIVN Антон Никитич
+2 ROMN Anton Nikitich
+3 TYPE Cyrillic transliteration
+3 GIVN Anton Nikitich
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5855@
+1 FAMC @F5813@
+0 @I6142@ INDI
+1 NAME Фёдор Никитич
+2 GIVN Фёдор Никитич
+2 ROMN Fyodor Nikitich
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Nikitich
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5855@
+1 FAMC @F5813@
+0 @I6143@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5855@
+1 FAMC @F5813@
+0 @I6144@ INDI
+1 NAME Леон Федотов
+2 GIVN Леон Федотов
+2 ROMN Leon Fedotov
+3 TYPE Cyrillic transliteration
+3 GIVN Leon Fedotov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5854@
+1 FAMS @F5814@
+0 @I6145@ INDI
+1 NAME Иван Леонов
+2 GIVN Иван Леонов
+2 ROMN Ivan Leonov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Leonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5854@
+1 FAMC @F5814@
+1 FAMS @F5815@
+0 @I6146@ INDI
+1 NAME Пётр Иванович
+2 GIVN Пётр Иванович
+2 ROMN Pyotr Ivanovich
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Ivanovich
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5854@
+1 FAMC @F5815@
+0 @I6147@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5854@
+1 FAMS @F5816@
+0 @I6148@ INDI
+1 NAME Григорий
+2 GIVN Григорий
+2 ROMN Grigoriy
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5854@
+1 FAMC @F5816@
+0 @I6149@ INDI
+1 NAME Имя неизвестно
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5852@
+1 FAMC @F5794@
 0 TRLR
