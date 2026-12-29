@@ -1638,6 +1638,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Серафима Антоновна Егорова | Serafima Antonovna | Егорова Серафима Антоновна |
 | Серафима Леонтиева Глинских | Serafima Leontieva Glinskikh | Глинских Серафима Леонтиева |
 | Серафима Степановна Барышникова | Serafima Stepanovna | Барышникова Серафима Степановна |
+| Сергей Александрович Неустроев | Sergey Aleksandrovich Neustroev | Неустроев Сергей Александрович |
 | Сергей Анатольевич Неустроев | Sergey Anatolevich Neustroev | Неустроев Сергей Анатольевич |
 | Сергей Андреевич Иванов | Sergei Andreevich Ivanov | Иванов Сергей Андреевич |
 | Сергей Андреевич Левин | Sergey Andreevich Levin | Левин Сергей Андреевич |
@@ -1662,6 +1663,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Павлович Неустроев | Sergey Pavlovich Neustroev | Неустроев Сергей Павлович |
 | Сергей Петрович Пирожков | Sergey Petrovich Pirozhkov | Пирожков Сергей Петрович |
 | Сергей Покровский |  |  |
+| Сергей Сергеевич Неустроев | Sergey Sergeevich Neustroev | Неустроев Сергей Сергеевич |
 | Сергей Тихонович Неустроев | Sergey Tikhonovich Neustroev | Неустроев Сергей Тихонович |
 | Сергий Андреевич Волков | Sergiy Andreevich Volkov | Волков Сергий Андреевич |
 | Сергий Васильев Шибанов | Sergiy Vasiliev Shibanov | Шибанов Сергий Васильев |

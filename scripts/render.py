@@ -339,6 +339,7 @@ REVIEWED_ALIASES = {
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
+    "@I6433@": "@S7027@",  # Novaya Zhizn, 6 November 2009, p. 11
     "@I5956@": "@S6995@",  # Daughter’s letter, 12 June 1999
     "@I7120@": "@S6959@",  # Family notice, 8 April 1995
     "@I6360@": "@S6932@",  # Director of Raitop, 1991

@@ -32335,6 +32335,8 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5655@
+1 SOUR @S7033@
+1 SOUR @S7034@
 0 @I6199@ INDI
 1 NAME Анна /Неустроева/
 2 GIVN Анна
@@ -35465,6 +35467,8 @@
 1 SOUR @S6634@
 1 SOUR @S6643@
 1 SOUR @S7020@
+1 SOUR @S7035@
+1 SOUR @S7036@
 0 @I6382@ INDI
 1 NAME Имя неизвестно
 1 _STATUS CONFIRMED
@@ -36413,6 +36417,9 @@
 1 SOUR @S6333@
 1 SOUR @S6334@
 1 SOUR @S6417@
+1 SOUR @S7026@
+1 DEAT Y
+2 SOUR @S7027@
 0 @I6434@ INDI
 1 NAME Иван Иванович /Казанцев/
 2 GIVN Иван Иванович
@@ -59919,4 +59926,86 @@
 1 _STATUS CONFIRMED
 1 SOUR @S7019@
 1 NOTE Дети, которых воспитал Николай. Биологическое родство не установлено. Мать не названа.
+0 @S7026@ SOUR
+1 TITL «Новая жизнь», Сузун, 2009, № 44, с. 12. 29 октября. Поздравление с 70-летием
+1 PUBL Скан НГОНБ. Надежда Ивановна Неустроева, бывшая руководительница Сузунской типографии.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2009/044/12/
+0 @S7027@ SOUR
+1 TITL «Новая жизнь», Сузун, 2009, № 45, с. 11. 6 ноября. Извещение редакции и коллег
+1 PUBL Скан НГОНБ. Коллеги сообщают о смерти Надежды Ивановны Неустроевой. День смерти не указан.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2009/045/11/
+0 @S7028@ SOUR
+1 TITL «Новая жизнь», Сузун, 2004, № 45, с. 15. 5 ноября. Состав комиссии участка № 877
+1 PUBL Скан НГОНБ. Надежда Викторовна Немыкина, помощник воспитателя Мышланского детского сада.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2004/045/15/
+0 @S7029@ SOUR
+1 TITL «Новая жизнь», Сузун, 2005, № 45, с. 3. 11 ноября. «Сформированы избирательные комиссии»
+1 PUBL Скан НГОНБ. Строка 19. Мышланка, участок № 877. Председатель Надежда Викторовна Немыкина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2005/045/3/
+0 @S7030@ SOUR
+1 TITL «Новая жизнь», Сузун, 2002, № 45, с. 11. 9 ноября. «Нет ничего красивей дерева»
+1 PUBL Скан НГОНБ. Лесник Сергей Александрович Неустроев. Его работы выставляли в Битках. Родители не названы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2002/045/11/
+0 @S7031@ SOUR
+1 TITL «Новая жизнь», Сузун, 2003, № 43, с. 5. 25 октября. «Любой груз доставим в срок»
+1 PUBL Скан НГОНБ. Водитель Сергей Сергеевич Неустроев, «Сузунагротранс».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2003/043/5/
+0 @S7032@ SOUR
+1 TITL «Новая жизнь», Сузун, 2004, № 44, с. 3. 29 октября. «Есть груз? Доставим в срок и без потерь»
+1 PUBL Скан НГОНБ. Лесовоз Сергея Сергеевича Неустроева. Та же организация, что в 2003 году.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2004/044/3/
+0 @S7033@ SOUR
+1 TITL «Новая жизнь», Сузун, 1968, № 58, с. 1. 15 мая. В. Попов, «Молодежь соревнуется»
+1 PUBL Скан НГОНБ. Николай Неустроев и Анатолий Ломайкин, трактористы шестого отделения Битковского совхоза.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1968/058_15.05/
+0 @S7034@ SOUR
+1 TITL «Новая жизнь», Сузун, 2013, № 43, с. 18. 23 октября. «Кто будет первым?»
+1 PUBL Скан НГОНБ. Перепечатка отрывка В. Попова о Николае Неустроеве из № 58 за 15 мая 1968 г. Заголовок изменён.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2013/043/18/
+0 @S7035@ SOUR
+1 TITL «Новая жизнь», Сузун, 2012, № 44, с. 3. 1 ноября. Медицинские сёстры
+1 PUBL Скан НГОНБ. В числе медсестёр названа Галина Александровна Неустроева. Имя перенесено на другую строку.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/044/3/
+0 @S7036@ SOUR
+1 TITL «Новая жизнь», Сузун, 2012, № 45, с. 10. 8 ноября. «Аудиологический скрининг»
+1 PUBL Скан НГОНБ. Галина Александровна Неустроева, старшая медсестра роддома Сузунской ЦРБ.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/045/10/
+0 @I7161@ INDI
+1 NAME Надежда Викторовна /Немыкина/
+2 GIVN Надежда Викторовна
+2 SURN Немыкина
+2 ROMN Nadezhda Viktorovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Viktorovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7028@
+1 SOUR @S7029@
+0 @I7162@ INDI
+1 NAME Сергей Александрович /Неустроев/
+2 GIVN Сергей Александрович
+2 SURN Неустроев
+2 ROMN Sergey Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Aleksandrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7030@
+0 @I7163@ INDI
+1 NAME Сергей Сергеевич /Неустроев/
+2 GIVN Сергей Сергеевич
+2 SURN Неустроев
+2 ROMN Sergey Sergeevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Sergeevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7031@
+1 SOUR @S7032@
 0 TRLR
