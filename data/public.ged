@@ -27761,4 +27761,87 @@
 3 PAGE Ф-79/2/1226, заголовок дела, 20.05.1841
 1 SOUR @S5813@
 2 PAGE Ф-79/2/1226, заголовок дела, 20.05.1841
+0 @S5814@ SOUR
+1 TITL Санктпетербургские ведомости. № 20, 11.03.1782, с. 21. Лукьянищево, Пётр Замыцкий
+1 PUBL Печатный реестр купчих. Электронная копия Библиотеки Академии наук.
+1 NOTE https://vedomosti1728.ru/card.cgi?r=60&d=1782-03-11
+0 @S5815@ SOUR
+1 TITL Санктпетербургские ведомости. № 20, 11.03.1782, с. 23. Подлипки, Пётр Замыцкий
+1 PUBL Печатный реестр купчих. Электронная копия Библиотеки Академии наук.
+1 NOTE https://vedomosti1728.ru/card.cgi?r=60&d=1782-03-11
+0 @S5816@ SOUR
+1 TITL Санктпетербургские ведомости. № 20, 11.03.1782, с. 24. Подлипки, Николай Замыцкий
+1 PUBL Печатный реестр купчих. Электронная копия Библиотеки Академии наук.
+1 NOTE https://vedomosti1728.ru/card.cgi?r=60&d=1782-03-11
+0 @S5817@ SOUR
+1 TITL Санктпетербургские ведомости. № 56, 15.07.1782, с. 28. Лукьянищева, Пётр Замытский
+1 PUBL Печатный реестр купчих. Электронная копия Библиотеки Академии наук.
+1 NOTE https://vedomosti1728.ru/card.cgi?r=60&d=1782-07-15
+0 @S5818@ SOUR
+1 TITL Санктпетербургские ведомости. № 56, 15.07.1782, с. 36. Шихина, две купчие Петра Замытского
+1 PUBL Печатный реестр купчих. Электронная копия Библиотеки Академии наук.
+1 NOTE https://vedomosti1728.ru/card.cgi?r=60&d=1782-07-15
+0 @S5819@ SOUR
+1 TITL Санктпетербургские ведомости. № 84, 21.10.1782, с. 28. Некрасово и другие земли, Пётр Замыцкий
+1 PUBL Печатный реестр купчих. Электронная копия Библиотеки Академии наук.
+1 NOTE https://vedomosti1728.ru/card.cgi?r=60&d=1782-10-21
+0 @I5987@ INDI
+1 NAME Иван Львович /Шишкин/
+2 GIVN Иван Львович
+2 SURN Шишкин
+2 ROMN Ivan Lvovich /Shishkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Lvovich
+3 SURN Shishkin
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5816@
+1 SOUR @S5814@
+1 SOUR @S5815@
+1 SOUR @S5817@
+1 SOUR @S5818@
+1 SOUR @S5819@
+1 ASSO @I5971@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5814@
+2 SOUR @S5816@
+2 SOUR @S5800@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5988@ INDI
+1 NAME Пётр Григорьевич /Замыцкий/
+2 GIVN Пётр Григорьевич
+2 SURN Замыцкий
+2 ROMN Pyotr Grigoryevich /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Grigoryevich
+3 SURN Zamytskiy
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5815@
+1 SOUR @S5814@
+1 SOUR @S5817@
+1 SOUR @S5818@
+1 SOUR @S5819@
+1 _PUBLIC_MODE NAMEONLY
+0 @I5989@ INDI
+1 NAME Николай Григорьевич /Замыцкий/
+2 GIVN Николай Григорьевич
+2 SURN Замыцкий
+2 ROMN Nikolay Grigoryevich /Zamytskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Grigoryevich
+3 SURN Zamytskiy
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5816@
+1 ASSO @I5972@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5816@
+2 SOUR @S5801@
+1 _PUBLIC_MODE NAMEONLY
 0 TRLR
