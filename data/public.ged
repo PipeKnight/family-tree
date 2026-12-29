@@ -35848,4 +35848,221 @@
 1 WIFE @I6291@
 1 _STATUS CONFIRMED
 1 SOUR @S5889@
+0 @I6292@ INDI
+1 NAME Анисья Анисимова
+2 GIVN Анисья Анисимова
+2 ROMN Anisya Anisimova
+3 TYPE Cyrillic transliteration
+3 GIVN Anisya Anisimova
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, жен. № 81
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5859@
+1 BIRT
+2 DATE ABT 1817
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, жен. № 81
+2 NOTE Год оценён по возрасту в ведомости (45).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, жен. № 81
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 22, жен. № 81
+1 NOTE В ведомости записана как солдатка.
+0 @I6293@ INDI
+1 NAME Димитрий Сурокинов?
+2 GIVN Димитрий Сурокинов?
+2 ROMN Dimitriy Surokinov?
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy Surokinov?
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, муж. № 83
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5859@
+1 BIRT
+2 DATE ABT 1846
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, муж. № 83
+2 NOTE Год оценён по возрасту в ведомости (16).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, муж. № 83
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 22, муж. № 83
+1 NOTE Второе слово «Сурокинов?» прочитано неуверенно. Его значение не установлено.
+0 @I6294@ INDI
+1 NAME Стефан Андрианов
+2 GIVN Стефан Андрианов
+2 ROMN Stefan Andrianov
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan Andrianov
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, муж. № 84
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5859@
+1 BIRT
+2 DATE ABT 1849
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, муж. № 84
+2 NOTE Год оценён по возрасту в ведомости (13).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, муж. № 84
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 22, муж. № 84
+0 @I6295@ INDI
+1 NAME Евдокия Давыдова
+2 GIVN Евдокия Давыдова
+2 ROMN Evdokiya Davydova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Davydova
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 87
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5860@
+1 BIRT
+2 DATE ABT 1814
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 87
+2 NOTE Год оценён по возрасту в ведомости (48).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 87
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 87
+1 NOTE В ведомости записана как солдатка.
+0 @I6296@ INDI
+1 NAME Матрона Матвеева
+2 GIVN Матрона Матвеева
+2 ROMN Matrona Matveeva
+3 TYPE Cyrillic transliteration
+3 GIVN Matrona Matveeva
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 89
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5860@
+1 BIRT
+2 DATE ABT 1847
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 89
+2 NOTE Год оценён по возрасту в ведомости (15).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 89
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 89
+1 NOTE В выписке после женского № 87 сразу следует № 89.
+0 @I6297@ INDI
+1 NAME Пелагия Иванова
+2 GIVN Пелагия Иванова
+2 ROMN Pelagiya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Ivanova
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, жен. № 96
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 BIRT
+2 DATE ABT 1830
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, жен. № 96
+2 NOTE Год оценён по возрасту в ведомости (32).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, жен. № 96
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 25, жен. № 96
+1 NOTE В ведомости записана как солдатка.
+0 @I6298@ INDI
+1 NAME Анна Артемьева?
+2 GIVN Анна Артемьева?
+2 ROMN Anna Artemyeva?
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Artemyeva?
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 26, жен. № 99
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 BIRT
+2 DATE ABT 1814
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 26, жен. № 99
+2 NOTE Год оценён по возрасту в ведомости (48).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 26, жен. № 99
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 26, жен. № 99
+1 NOTE В ведомости записана как солдатка. Чтение «Артемьева?» предварительное.
+0 @I6299@ INDI
+1 NAME Герасим Васильев
+2 GIVN Герасим Васильев
+2 ROMN Gerasim Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Gerasim Vasilyev
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 26, муж. № 96
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 BIRT
+2 DATE ABT 1777
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 26, муж. № 96
+2 NOTE Год оценён по возрасту в ведомости (85).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 26, муж. № 96
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 26, муж. № 96
+1 NOTE В ведомости записан вдовцом.
+0 @F5859@ FAM
+1 WIFE @I6292@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 22, жен. № 81
+1 CHIL @I6293@
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, муж. № 83
+1 CHIL @I6294@
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 22, муж. № 84
+0 @F5860@ FAM
+1 WIFE @I6295@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 87
+1 CHIL @I6296@
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 23, жен. № 89
 0 TRLR
