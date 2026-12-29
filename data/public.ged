@@ -29296,4 +29296,128 @@
 1 PUBL ОБД «Мемориал», указатель № 1994682973 и разметка рапорта № 1994682185. Скан строки не прочитан.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=1994682185&p=25
 1 NOTE Совпадают ФИО, год, полк и ряд сослуживцев из команды № 103. В указателе дана общая дата за IV квартал 1941 г.
+0 @S880023@ SOUR
+1 TITL РГИА, ф. 1405, оп. 329, л. 116, запись № 227 за 1916 год. Журнал Министерства юстиции
+1 PUBL Скан описи, кадр 120 из 244, нижняя запись. Прошение о сыновьях от 12 февраля. Отдельно приведены полные имена четверых.
+1 NOTE https://fgurgia.ru/object/2727582259
+1 NOTE https://fgurgia.ru/imageViewer/img?url=mZaTmpGekprCzcjIyMbHyszRj5uZ2ZyKjY2akYuvnpiaws7ZmoeLwtGPm5nZkJ2VmpyLws3HzMnIx8bZnouLjcLOysfH2YyajZaek8LO
+0 @S880024@ SOUR
+1 TITL РГИА, ф. 1405, оп. 316, л. 40, запись № 2296 от 5 декабря 1915 года
+1 PUBL Скан описи, кадр 41 из 93, нижняя запись. Перенос в № 227 за 1916 год.
+1 NOTE https://fgurgia.ru/object/2836763
+1 NOTE https://fgurgia.ru/imageViewer/img?url=mZaTmpGekprCzcjIyMbIy8fRj5uZ2ZyKjY2akYuvnpiaws7ZmoeLwtGPm5nZkJ2VmpyLws3HzMnIyczZnouLjcLOysfH2YyajZaek8LO
+0 @S880025@ SOUR
+1 TITL Ведомость справок о судимости, 1916 г., кн. 1, № 4995. Андрей Осипов Лупашин
+1 PUBL Печатная справка, НЭБ, кадр 98. Приписка к Базарной Кеньше. Решение от 14 октября 1915 года.
+1 NOTE https://viewer.rusneb.ru/ru/000199_000009_005494817?page=98
+0 @S880026@ SOUR
+1 TITL Ведомость справок о судимости, 1916 г., кн. 1, № 5433. Михаил Кузьмин Мельников
+1 PUBL Печатная справка, НЭБ, кадр 107. Приписка к Базарной Кеньше. Решение от 14 октября 1915 года.
+1 NOTE https://viewer.rusneb.ru/ru/000199_000009_005494817?page=107
+0 @S880028@ SOUR
+1 TITL Ведомость справок о судимости, 1916 г., кн. 1, № 8826. Андрей Онисифоров Шабалкин
+1 PUBL Печатная справка, НЭБ, кадр 172. Приписка к Базарной Кеньше. Решение от 14 октября 1915 года.
+1 NOTE https://viewer.rusneb.ru/ru/000199_000009_005494817?page=172
+0 @S880030@ SOUR
+1 TITL Ведомость справок о судимости, 1916 г., кн. 1, № 5760. Василий Никифоров Мусатов
+1 PUBL Печатная справка, НЭБ, кадр 113. Приписка к Базарной Кеньше. Решение от 14 октября 1915 года.
+1 NOTE https://viewer.rusneb.ru/ru/000199_000009_005494817?page=113
+0 @I6277@ INDI
+1 NAME Андрей Осипович /Лупашин/
+2 GIVN Андрей Осипович
+2 SURN Лупашин
+2 ROMN Andrey Osipovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Osipovich
+3 SURN Lupashin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880023@
+1 SOUR @S880024@
+1 SOUR @S880025@
+0 @I6278@ INDI
+1 NAME Михаил Кузьмич /Мельников/
+2 GIVN Михаил Кузьмич
+2 SURN Мельников
+2 ROMN Mikhail Kuzmich /Melnikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Kuzmich
+3 SURN Melnikov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880023@
+1 SOUR @S880024@
+1 SOUR @S880026@
+0 @I6279@ INDI
+1 NAME Онисифор Андреев /Шабалкин/
+2 GIVN Онисифор Андреев
+2 SURN Шабалкин
+2 ROMN Onisifor Andreev /Shabalkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Onisifor Andreev
+3 SURN Shabalkin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880023@
+1 FAMS @F5963@
+0 @I6280@ INDI
+1 NAME Андрей Онисифорович /Шабалкин/
+2 GIVN Андрей Онисифорович
+2 SURN Шабалкин
+2 ROMN Andrey Onisiforovich /Shabalkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Onisiforovich
+3 SURN Shabalkin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880023@
+1 SOUR @S880024@
+1 SOUR @S880028@
+1 FAMC @F5963@
+0 @I6281@ INDI
+1 NAME Никифор Тимофеев /Мусатов/
+2 GIVN Никифор Тимофеев
+2 SURN Мусатов
+2 ROMN Nikifor Timofeev /Musatov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Timofeev
+3 SURN Musatov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880023@
+1 FAMS @F5964@
+0 @I6282@ INDI
+1 NAME Василий Никифорович /Мусатов/
+2 GIVN Василий Никифорович
+2 SURN Мусатов
+2 ROMN Vasiliy Nikiforovich /Musatov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Nikiforovich
+3 SURN Musatov
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880023@
+1 SOUR @S880024@
+1 SOUR @S880030@
+1 FAMC @F5964@
+0 @F5963@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6279@
+1 CHIL @I6280@
+2 SOUR @S880023@
+3 PAGE Л. 116, № 227, кадр 120. Шабалкины. В прошении названы сыновья, пары различаются по фамилиям и отчествам.
+1 SOUR @S880023@
+0 @F5964@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6281@
+1 CHIL @I6282@
+2 SOUR @S880023@
+3 PAGE Л. 116, № 227, кадр 120. Мусатовы. В прошении названы сыновья, пары различаются по фамилиям и отчествам.
+1 SOUR @S880023@
 0 TRLR

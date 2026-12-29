@@ -115,6 +115,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Андрей Иванович Сурков | Andrey Ivanovich | Сурков Андрей Иванович |
 | Андрей Ильин Васильев | Andrey Ilyin Vasilyev | Васильев Андрей Ильин |
 | Андрей Ларионов | Andrey Larionov |  |
+| Андрей Онисифорович Шабалкин | Andrey Onisiforovich Shabalkin | Шабалкин Андрей Онисифорович |
+| Андрей Осипович Лупашин | Andrey Osipovich Lupashin | Лупашин Андрей Осипович |
 | Андрей Покровский |  |  |
 | Андрей Сидоров Сапожников | Andrey Sidorov Sapozhnikov | Сапожников Андрей Сидоров |
 | Андриан Симеонович | Andrian Simeonovich |  |
@@ -233,6 +235,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Кирьянов | Vasiliy Kiryanov |  |
 | Василий Ларионов | Vasiliy Larionov |  |
 | Василий Митрофанов | Vasiliy Mitrofanov |  |
+| Василий Никифорович Мусатов | Vasiliy Nikiforovich Musatov | Мусатов Василий Никифорович |
 | Василий Сафронович Лупашин | Vasilii Safronovich Lupashin | Лупашин Василий Сафронович |
 | Василий Сергеев | Vasiliy Sergeev |  |
 | Василий Сидоров Щекалев | Vasiliy Sidorov Shchekalev | Щекалев Василий Сидоров |
@@ -701,6 +704,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Иванович Корюков | Mikhail Ivanovich Koryukov | Корюков Михаил Иванович |
 | Михаил Иванович Лупашин | Mikhail Ivanovich Lupashin | Лупашин Михаил Иванович |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
+| Михаил Кузьмич Мельников | Mikhail Kuzmich Melnikov | Мельников Михаил Кузьмич |
 | Михаил Михайлов Шпанов | Mihail Mihaylov Shpanov | Шпанов Михаил Михайлов |
 | Михаил Осипович Лупашин | Mikhail Osipovich Lupashin | Лупашин Михаил Осипович |
 | Михаил Павлович Болдырев | Mikhail Pavlovich Boldyrev | Болдырев Михаил Павлович |
@@ -742,6 +746,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Никита Родионов | Nikita Rodionov |  |
 | Никифор Дмитриев | Nikifor Dmitriev |  |
 | Никифор Степанов | Nikifor Stepanov |  |
+| Никифор Тимофеев Мусатов | Nikifor Timofeev Musatov | Мусатов Никифор Тимофеев |
 | Николай | Nikolay |  |
 | Николай Алексеевич | Nikolay Alekseyevich |  |
 | Николай Афанасьев | Nikolay Afanasyev |  |
@@ -773,6 +778,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ольга Павловна | Olga Pavlovna |  |
 | Ольга Стефанова | Olga Stefanova |  |
 | Ольга Яковлевна Лукашина | Olga Yakovlevna Lukashina | Лукашина Ольга Яковлевна |
+| Онисифор Андреев Шабалкин | Onisifor Andreev Shabalkin | Шабалкин Онисифор Андреев |
 | Осип Ефимов Маслеников | Osip Efimov Maslenikov | Маслеников Осип Ефимов |
 | Осип Ефимович Маслеников | Osip Efimovich Maslenikov | Маслеников Осип Ефимович |
 | Осип Кондратьев | Osip Kondratyev |  |
