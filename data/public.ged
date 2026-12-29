@@ -29576,4 +29576,219 @@
 2 PAGE № 012.006. В росписи супругой также названа Екатерина.
 1 NOTE В дереве «Родовод» № 1608142 супругой названа Варвара. Связь с Екатериной дана по справочнику. Для проверки нужна запись о венчании.
 2 SOUR @S880035@
+0 @S880036@ SOUR
+1 TITL В. А. Комиссаров. Пензенские фамилии. Никулины
+1 PUBL Именной указатель по военным документам и книгам памяти. Графа о родственниках.
+1 NOTE https://dmitrovsk1943.mybb.ru/viewtopic.php?id=7769
+0 @S880038@ SOUR
+1 TITL Никулин Николай Григорьевич. Выписка к записи ОБД 56466376
+1 PUBL Поисковый фрагмент персональной темы указателя. ЦАМО 58/18003/315, № 29240, кадр 45. Скан не проверен.
+1 NOTE https://dmitrovsk1943.mybb.ru/viewtopic.php?id=7591
+1 NOTE https://obd-memorial.ru/html/info.htm?id=56466376
+0 @S880040@ SOUR
+1 TITL Никулин Алексей Николаевич. Выписка к записи ОБД 3919156
+1 PUBL Поисковый фрагмент персональной темы указателя. ЦАМО 58/18002/480, № 37578, кадр 1. Скан не проверен.
+1 NOTE https://dmitrovsk1943.mybb.ru/viewtopic.php?id=7332
+1 NOTE https://obd-memorial.ru/html/info.htm?id=3919156
+0 @S880041@ SOUR
+1 TITL Никулин Афанасий Дмитриевич. Выписка к записи ОБД 52777066
+1 PUBL Поисковый фрагмент персональной темы указателя. ЦАМО 58/18001/176, № 11141, кадр 136. Скан не проверен.
+1 NOTE https://dmitrovsk1943.mybb.ru/viewtopic.php?id=7357
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52777066
+0 @S880043@ SOUR
+1 TITL Никулин Владимир Алексеевич. Выписка к записи ОБД 64004939
+1 PUBL Поисковый фрагмент персональной темы указателя. ЦАМО 58/977520/704, № 59534, кадр 2. Скан не проверен.
+1 NOTE https://dmitrovsk1943.mybb.ru/viewtopic.php?id=7437
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64004939
+0 @S880045@ SOUR
+1 TITL Никулин Федор Алексеевич. Выписка к записи ОБД 2290191
+1 PUBL Поисковый фрагмент персональной темы указателя. ЦАМО 58/18001/650, № 14891, кадр 13. Скан не проверен.
+1 NOTE https://dmitrovsk1943.mybb.ru/viewtopic.php?id=7746
+1 NOTE https://obd-memorial.ru/html/info.htm?id=2290191
+1 NOTE В графе о жене у составителя указано «Кудряшова Прасковья И.».
+0 @I6289@ INDI
+1 NAME Николай Григорьевич /Никулин/
+2 GIVN Николай Григорьевич
+2 SURN Никулин
+2 ROMN Nikolay Grigoryevich /Nikulin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Grigoryevich
+3 SURN Nikulin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+1 SOUR @S880038@
+1 FAMS @F5968@
+1 FAMS @F5970@
+0 @I6290@ INDI
+1 NAME Елена Максимовна /Никулина/
+2 GIVN Елена Максимовна
+2 SURN Никулина
+2 ROMN Elena Maksimovna /Nikulina/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Maksimovna
+3 SURN Nikulina
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+1 SOUR @S880038@
+1 SOUR @S880036@
+1 SOUR @S880040@
+1 FAMS @F5968@
+1 FAMS @F5969@
+0 @I6291@ INDI
+1 NAME Алексей Николаевич /Никулин/
+2 GIVN Алексей Николаевич
+2 SURN Никулин
+2 ROMN Aleksey Nikolaevich /Nikulin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Nikolaevich
+3 SURN Nikulin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+1 SOUR @S880040@
+1 FAMC @F5969@
+1 FAMC @F5970@
+0 @I6292@ INDI
+1 NAME Афанасий Дмитриевич /Никулин/
+2 GIVN Афанасий Дмитриевич
+2 SURN Никулин
+2 ROMN Afanasiy Dmitrievich /Nikulin/
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Dmitrievich
+3 SURN Nikulin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+1 SOUR @S880041@
+1 FAMS @F5971@
+0 @I6293@ INDI
+1 NAME Асистина Семеновна /Никулина/
+2 GIVN Асистина Семеновна
+2 SURN Никулина
+2 ROMN Asistina Semenovna /Nikulina/
+3 TYPE Cyrillic transliteration
+3 GIVN Asistina Semenovna
+3 SURN Nikulina
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+1 SOUR @S880041@
+1 FAMS @F5971@
+0 @I6294@ INDI
+1 NAME Владимир Алексеевич /Никулин/
+2 GIVN Владимир Алексеевич
+2 SURN Никулин
+2 ROMN Vladimir Alekseevich /Nikulin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Alekseevich
+3 SURN Nikulin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+1 SOUR @S880043@
+1 FAMS @F5972@
+0 @I6295@ INDI
+1 NAME Надежда Ефимовна /Никулина/
+2 GIVN Надежда Ефимовна
+2 SURN Никулина
+2 ROMN Nadezhda Efimovna /Nikulina/
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Efimovna
+3 SURN Nikulina
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+1 SOUR @S880043@
+1 FAMS @F5972@
+0 @I6296@ INDI
+1 NAME Федор Алексеевич /Никулин/
+2 GIVN Федор Алексеевич
+2 SURN Никулин
+2 ROMN Fedor Alekseevich /Nikulin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Alekseevich
+3 SURN Nikulin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+1 SOUR @S880045@
+1 FAMS @F5973@
+0 @I6297@ INDI
+1 NAME Прасковья /Кудряшова/
+2 GIVN Прасковья
+2 SURN Кудряшова
+2 ROMN Praskovya /Kudryashova/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya
+3 SURN Kudryashova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+1 SOUR @S880045@
+1 FAMS @F5973@
+0 @F5968@ FAM
+1 HUSB @I6289@
+1 WIFE @I6290@
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+2 PAGE Никулин Николай Григорьевич, графа о родственниках
+1 SOUR @S880038@
+0 @F5971@ FAM
+1 HUSB @I6292@
+1 WIFE @I6293@
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+2 PAGE Никулин Афанасий Дмитриевич, графа о родственниках
+1 SOUR @S880041@
+0 @F5972@ FAM
+1 HUSB @I6294@
+1 WIFE @I6295@
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+2 PAGE Никулин Владимир Алексеевич, графа о родственниках
+1 SOUR @S880043@
+0 @F5973@ FAM
+1 HUSB @I6296@
+1 WIFE @I6297@
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+2 PAGE Никулин Федор Алексеевич, графа о родственниках
+1 SOUR @S880045@
+0 @F5969@ FAM
+1 WIFE @I6290@
+1 CHIL @I6291@
+2 SOUR @S880036@
+3 PAGE Никулин Алексей Николаевич, графа о родственниках
+2 SOUR @S880040@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S880036@
+2 PAGE Никулин Алексей Николаевич, графа о родственниках
+1 SOUR @S880040@
+0 @F5970@ FAM
+1 HUSB @I6289@
+1 CHIL @I6291@
+2 NOTE У жены Николая и матери Алексея совпадают ФИО и село. Отчество сына подходит. Отец прямо не назван.
+2 NOTE Возможны две тёзки или более поздний брак. Проверить акт рождения Алексея в ГАПО, Р-2854/4/37.
+2 SOUR @S880036@
+3 PAGE Никулин Николай Григорьевич, графа о родственниках
+2 SOUR @S880038@
+2 SOUR @S880036@
+3 PAGE Никулин Алексей Николаевич, графа о родственниках
+2 SOUR @S880040@
+1 _STATUS HYPOTHESIS
+1 SOUR @S880036@
+1 SOUR @S880038@
+1 SOUR @S880040@
 0 TRLR

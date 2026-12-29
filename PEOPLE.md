@@ -89,6 +89,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексей Иванов Кулагин | Aleksey Ivanov Kulagin | Кулагин Алексей Иванов |
 | Алексей Иванович Мельников | Aleksei Ivanovich Melnikov | Мельников Алексей Иванович |
 | Алексей Николаев | Aleksey Nikolaev |  |
+| Алексей Николаевич Никулин | Aleksey Nikolaevich Nikulin | Никулин Алексей Николаевич |
 | Алексей Степанов | Aleksey Stepanov |  |
 | Алексей Феодоров | Aleksey Feodorov |  |
 | Алексей Феодорович | Aleksey Feodorovich |  |
@@ -175,8 +176,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Арина Хохлова | Arina Khokhlova |  |
 | Аркадий Кнутарев |  |  |
 | Армаис Арутюнович Шахназаров |  | Шахназаров Армаис Арутюнович |
+| Асистина Семеновна Никулина | Asistina Semenovna Nikulina | Никулина Асистина Семеновна |
 | Афанасий | Afanasiy |  |
 | Афанасий Алексеев | Afanasiy Alekseyev |  |
+| Афанасий Дмитриевич Никулин | Afanasiy Dmitrievich Nikulin | Никулин Афанасий Дмитриевич |
 | Афанасий Иванов | Afanasiy Ivanov |  |
 | Афанасий Никитин | Afanasiy Nikitin |  |
 | Афанасий Степанов Горшков | Afanasiy Stepanov Gorshkov | Горшков Афанасий Степанов |
@@ -263,6 +266,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Вера Степановна Барышникова | Vera Stepanovna Baryshnikova | Барышникова Вера Степановна |
 | Виктор Васильевич Лупашин | Viktor Vasilevich | Лупашин Виктор Васильевич |
 | Виталий Покровский |  |  |
+| Владимир Алексеевич Никулин | Vladimir Alekseevich Nikulin | Никулин Владимир Алексеевич |
 | Владимир Валентинович Масленников | Vladimir Valentinovich Maslennikov | Масленников Владимир Валентинович |
 | Владимир Гриднев |  |  |
 | Владимир Дмитриев | Vladimir Dmitriev |  |
@@ -403,6 +407,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елена | Elena |  |
 | Елена Артемьева | Elena Artemyeva |  |
 | Елена Васильева | Elena Vasilyeva |  |
+| Елена Максимовна Никулина | Elena Maksimovna Nikulina | Никулина Елена Максимовна |
 | Елена Никифоровна Волкова | Elena Nikiforovna Volkova | Волкова Елена Никифоровна |
 | Елена Никифоровна Киркина | Elena Nikiforovna Kirkina | Киркина Елена Никифоровна |
 | Елена Степанова | Elena Stepanova |  |
@@ -722,6 +727,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаило Сидоров Сапожников | Mikhailo Sidorov Sapozhnikov | Сапожников Михаило Сидоров |
 | Надежда | Nadezhda |  |
 | Надежда Валентиновна Масленникова | Nadezhda Valentinovna Maslennikova | Масленникова Надежда Валентиновна |
+| Надежда Ефимовна Никулина | Nadezhda Efimovna Nikulina | Никулина Надежда Ефимовна |
 | Надежда Иванова | Nadezhda Ivanova |  |
 | Надежда Покровская |  |  |
 | Настасья | Nastasya |  |
@@ -759,6 +765,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Алексеевич | Nikolay Alekseyevich |  |
 | Николай Афанасьев | Nikolay Afanasyev |  |
 | Николай Васильевич Лупашин | Nikolai Vasilevich | Лупашин Николай Васильевич |
+| Николай Григорьевич Никулин | Nikolay Grigoryevich Nikulin | Никулин Николай Григорьевич |
 | Николай Ефимов | Nikolay Efimov |  |
 | Николай Ефимович Якорнов | Nikolai Efimovich Yakornov | Якорнов Николай Ефимович |
 | Николай Ефремов | Nikolay Efremov |  |
@@ -843,6 +850,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Прасковья Андреева | Praskovya Andreyeva |  |
 | Прасковья Григорьева | Praskovya Grigoryeva |  |
 | Прасковья Евтихиева | Praskovya Evtikhieva |  |
+| Прасковья Кудряшова | Praskovya Kudryashova |  |
 | Прасковья Кузьминична Жукляева | Praskovya Kuzminichna Zhuklyaeva | Жукляева Прасковья Кузьминична |
 | Прасковья Матвеева Масленикова | Praskovya Matveeva Maslenikova | Масленикова Прасковья Матвеева |
 | Прасковья Семёнова | Praskovya Semyonova |  |
@@ -975,6 +983,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ульяна Кирилова | Ulyana Kirilova |  |
 | Устина Карповна | Ustina Karpovna |  |
 | Федор | Fedor |  |
+| Федор Алексеевич Никулин | Fedor Alekseevich Nikulin | Никулин Федор Алексеевич |
 | Федор Андреев | Fedor Andreev |  |
 | Федор Васильев | Fedor Vasilyev |  |
 | Федор Иванов | Fedor Ivanov |  |
