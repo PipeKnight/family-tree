@@ -29305,6 +29305,8 @@
 2 TYPE Реабилитация
 2 DATE 9 DEC 1988
 2 SOUR @S6480@
+1 FAMS @F6033@
+1 SOUR @S6931@
 0 @I6049@ INDI
 1 NAME Егор Андреевич /Неустроев/
 2 GIVN Егор Андреевич
@@ -31584,6 +31586,7 @@
 1 SOUR @S6895@
 1 SOUR @S6920@
 1 SOUR @S6921@
+1 SOUR @S6939@
 0 @I6159@ INDI
 1 NAME Тамара /Неустроева/
 2 GIVN Тамара
@@ -32187,6 +32190,7 @@
 1 FAMC @F5826@
 1 FAMS @F5827@
 1 SOUR @S6104@
+1 SOUR @S6935@
 0 @I6193@ INDI
 1 NAME Николай Иванович /Неустроев/
 2 GIVN Николай Иванович
@@ -32408,6 +32412,9 @@
 1 SOUR @S6244@
 1 SOUR @S6467@
 1 SOUR @S6919@
+1 DEAT Y
+2 SOUR @S6940@
+1 SOUR @S6940@
 0 @I6206@ INDI
 1 NAME Михаил Иванович /Сумин/
 2 GIVN Михаил Иванович
@@ -34119,6 +34126,10 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5925@
 1 FAMC @F5827@
+1 FAMS @F6034@
+1 SOUR @S6935@
+1 SOUR @S6937@
+1 SOUR @S6938@
 0 @I6313@ INDI
 1 NAME Александр Филиппович /Немыкин/
 2 GIVN Александр Филиппович
@@ -34291,6 +34302,9 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5936@
 1 SOUR @S5995@
+1 FAMS @F6034@
+1 SOUR @S6935@
+1 SOUR @S6936@
 0 @I6323@ INDI
 1 NAME О /Немыкина/
 2 GIVN О
@@ -35039,12 +35053,12 @@
 1 SOUR @S6028@
 1 FAMS @F5833@
 0 @I6360@ INDI
-1 NAME А Г /Неустроев/
-2 GIVN А Г
+1 NAME Александр Григорьевич /Неустроев/
+2 GIVN Александр Григорьевич
 2 SURN Неустроев
-2 ROMN A G /Neustroev/
+2 ROMN Aleksandr Grigorevich /Neustroev/
 3 TYPE Cyrillic transliteration
-3 GIVN A G
+3 GIVN Aleksandr Grigorevich
 3 SURN Neustroev
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
@@ -35056,13 +35070,11 @@
 2 SOUR @S5966@
 2 SOUR @S6027@
 1 FAMS @F5834@
-0 @I6361@ INDI
-1 NAME Имя неизвестно
-1 _STATUS CONFIRMED
-1 _PUBLIC Y
-1 _PUBLIC_MODE MASKED
-1 FAMC @F5833@
-1 FAMS @F5834@
+1 DEAT Y
+2 SOUR @S6932@
+1 SOUR @S6932@
+1 SOUR @S6933@
+1 SOUR @S6934@
 0 @I6362@ INDI
 1 NAME Августа Дмитриевна /Неустроева/
 2 GIVN Августа Дмитриевна
@@ -35247,6 +35259,10 @@
 1 SOUR @S6357@
 1 SOUR @S6403@
 1 SOUR @S6418@
+1 FAMC @F5833@
+1 FAMS @F5834@
+1 SOUR @S6932@
+1 SOUR @S6933@
 0 @I6375@ INDI
 1 NAME Тамара Павловна /Неустроева/
 2 GIVN Тамара Павловна
@@ -36387,6 +36403,12 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6166@
+1 ASSO @I6312@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6166@
+2 SOUR @S6935@
+2 SOUR @S6937@
 0 @I6443@ INDI
 1 NAME Галина /Неустроева/
 2 GIVN Галина
@@ -37385,6 +37407,7 @@
 2 SOUR @S6259@
 1 SOUR @S6356@
 1 SOUR @S6929@
+1 SOUR @S6943@
 0 @I6504@ INDI
 1 NAME Валентина /Неустроева/
 2 GIVN Валентина
@@ -40875,6 +40898,7 @@
 1 SOUR @S6561@
 1 FAMS @F5897@
 1 SOUR @S6920@
+1 SOUR @S6939@
 0 @I6686@ INDI
 1 NAME Елена Владимировна /Гладышева/
 2 GIVN Елена Владимировна
@@ -40902,6 +40926,8 @@
 1 FAMC @F5897@
 1 FAMS @F5899@
 1 SOUR @S6920@
+1 FAMS @F6035@
+1 SOUR @S6939@
 0 @I6687@ INDI
 1 NAME Ольга Владимировна /Ермошкина/
 2 GIVN Ольга Владимировна
@@ -40918,6 +40944,7 @@
 1 SOUR @S6562@
 1 FAMC @F5897@
 1 FAMS @F5898@
+1 SOUR @S6939@
 0 @I6688@ INDI
 1 NAME Денис
 2 GIVN Денис
@@ -42208,6 +42235,8 @@
 1 HUSB @I6685@
 1 WIFE @I6158@
 1 CHIL @I6686@
+2 SOUR @S6939@
+3 PAGE С. 2. У Елены названы оба родителя в Шарчине.
 2 SOUR @S6920@
 3 PAGE С. 3. Елена Владимировна Неустроева, её мать Галина Ивановна и отец Владимир Васильевич.
 2 SOUR @S6895@
@@ -42215,11 +42244,14 @@
 2 SOUR @S6561@
 3 PAGE С. 2. Старшая дочь Елена. Ольга называет общих родителей и сестру.
 1 CHIL @I6687@
+2 SOUR @S6939@
+3 PAGE С. 2. Оля названа ещё одной дочерью этих родителей.
 2 SOUR @S6895@
 3 PAGE «Две сестры». Ольга Ермошкина названа дочерью Галины Ивановны Неустроевой. Только по матери.
 2 SOUR @S6561@
 3 PAGE С. 2. Ольга говорит о своих родителях, Галине Ивановне и Владимире Васильевиче.
 1 SOUR @S6561@
+1 SOUR @S6939@
 0 @F5898@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6688@
@@ -45503,10 +45535,13 @@
 0 @F5827@ FAM
 1 HUSB @I6192@
 1 CHIL @I6312@
+2 SOUR @S6935@
+3 PAGE С. 4. Отец Николая Михайловича назван по имени и отчеству. Оба работали в отделении связи.
 2 SOUR @S5925@
 3 PAGE Николка, далее Николай, прямо назван сыном Михаила Ивановича. Отчество образовано по имени отца.
 1 _STATUS CONFIRMED
 1 SOUR @S5925@
+1 SOUR @S6935@
 0 @S5910@ SOUR
 1 TITL ГАНО. Р-1020, оп. 1, д. 852, л. 217. Скан указа
 1 PUBL 26.XII.57. Штамп поступления в Новосибирский облисполком 10.I.1958.
@@ -45953,17 +45988,26 @@
 1 NOTE Муж назван в соболезновании. Сведения о его работе и родителях отсутствуют.
 0 @F5833@ FAM
 1 HUSB @I6359@
-1 CHIL @I6361@
+1 CHIL @I6374@
+2 SOUR @S6932@
+2 SOUR @S6933@
 2 SOUR @S6027@
 1 _STATUS CONFIRMED
 1 SOUR @S6027@
-1 NOTE В письме читателей И. В. Ольховский назван тестем А. Г. Неустроева. Имя дочери неизвестно.
+1 NOTE В письме читателей И. В. Ольховский назван тестем А. Г. Неустроева. Дочь установлена по извещениям 1991 года и благодарности двух семей.
+1 SOUR @S6932@
+1 SOUR @S6933@
 0 @F5834@ FAM
 1 HUSB @I6360@
-1 WIFE @I6361@
+1 WIFE @I6374@
 1 _STATUS CONFIRMED
 1 SOUR @S6027@
 1 NOTE А. Г. Неустроев назван зятем директора, а директор его тестем. По сообщению читателей.
+1 MARR Y
+2 SOUR @S6932@
+3 PAGE С. 4. Александр Григорьевич назван мужем Татьяны Ивановны.
+1 SOUR @S6932@
+1 SOUR @S6933@
 0 @F5835@ FAM
 1 WIFE @I6382@
 1 CHIL @I6381@
@@ -57466,6 +57510,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6872@
+1 SOUR @S6944@
 0 @I7076@ INDI
 1 NAME Иван Иванович /Неустроев/
 2 GIVN Иван Иванович
@@ -57617,6 +57662,7 @@
 2 SOUR @S6884@
 1 NOTE Указание места рождения в областной книге — «Сузуне». Призван Сузунским РВК.
 2 SOUR @S6884@
+1 SOUR @S6944@
 0 @I7084@ INDI
 1 NAME Петр Павлович /Неустроев/
 2 GIVN Петр Павлович
@@ -58375,4 +58421,200 @@
 1 TITL «Новая жизнь», Сузун, 7 ноября 1989, № 134 (7528), с. 3. «В поисках добрых дел». Скан НГОНБ
 1 PUBL В письме жителей Мышланки Саша Немыкин назван среди восьмиклассников. Полная форма имени и родители не указаны.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1989/134/3/
+0 @S6931@ SOUR
+1 TITL «Новая жизнь», Сузун, 10 июля 1991, № 82 (7788), с. 2. «И архивы говорят». Л. П. Фатеева. Скан НГОНБ
+1 PUBL Александр Фёдорович Арсенов из Ленинграда, отец Фёдор Фёдорович, мать умерла в ссылке. Артамоново.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/082/2/
+1 NOTE Напечатано «в 1938 году» о высылке семьи. Реабилитация отца в 1988 г. Шифр описи имущества не приведён.
+0 @S6932@ SOUR
+1 TITL «Новая жизнь», Сузун, 24 июля 1991, № 88 (7794), с. 4. Два извещения. Скан НГОНБ
+1 PUBL «Райтоп» сообщил о гибели директора Александра Григорьевича Неустроева. Рядом соболезнование его жене.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/088/4/
+1 NOTE Татьяна Ивановна Неустроева заведовала парикмахерскими. День смерти не назван.
+0 @S6933@ SOUR
+1 TITL «Новая жизнь», Сузун, 3 августа 1991, № 93 (7799), с. 4. Благодарность семей. Скан НГОНБ
+1 PUBL Неустроевы и Ольховские упоминают мужа и зятя Александра Григорьевича Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/093/4/
+1 NOTE За помощь с похоронами благодарят коллективы райтопсбыта и объединения бытового обслуживания.
+0 @S6934@ SOUR
+1 TITL «Новая жизнь», Сузун, 6 февраля 1991, № 16 (7722), с. 1. «Есть на складе топливо?». Скан НГОНБ
+1 PUBL Директор райтопсбыта А. Г. Неустроев. Собеседница обращается к нему по имени и отчеству, Александр Григорьевич.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/016/
+0 @S6935@ SOUR
+1 TITL «Новая жизнь», Сузун, 18 марта 1992, № 34 (7895), с. 4. В. Майстер, «Расскажу о своём соседе». Скан НГОНБ
+1 PUBL Битки. Николай Михайлович Неустроев, отец Михаил Иванович, дочери Лариса и Юля, их мать Татьяна Михайловна.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1992/034/4/
+1 NOTE Отец работал в отделении связи. Мать девочек — медсестра Битковской больницы. Евгения Немыкина в фотокружке.
+0 @S6936@ SOUR
+1 TITL «Новая жизнь», Сузун, 20 июня 1991, № 74 (7780), с. 2. Битковская участковая больница. Скан НГОНБ
+1 PUBL Татьяна Михайловна Неустроева, медсестра. Должность и больница совпадают с описанием матери девочек в 1992 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/074/2/
+0 @S6937@ SOUR
+1 TITL «Новая жизнь», Сузун, 31 октября 1992, № 131 (7992), с. 1. В. Майстер, «Лидеры остались прежние». Скан НГОНБ
+1 PUBL Николай Михайлович Неустроев из Битковского Дома культуры вновь работал на жатве. Подпись к фото с С. А. Начаровым.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1992/131/
+0 @S6938@ SOUR
+1 TITL «Новая жизнь», Сузун, 8 августа 1991, № 95 (7801), с. 1. Уборочная. Скан НГОНБ
+1 PUBL Николай Михайлович Неустроев и Михаил Сергеевич Соловей. Для сверки сезона и второго отделения.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/095/
+0 @S6939@ SOUR
+1 TITL «Новая жизнь», Сузун, 30 апреля 1992, № 53 (7914), с. 2. В. Майстер, «По материнскому наказу». Скан НГОНБ
+1 PUBL Шарчино. Владимир Васильевич Неустроев, Галина Ивановна, дочери Елена и Оля.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1992/053/2/
+1 NOTE У Елены Владимировны и Игоря Гладышева родился ребёнок. Имя, пол и дата рождения не указаны.
+0 @S6940@ SOUR
+1 TITL «Новая жизнь», Сузун, 30 декабря 1992, № 156 (8017), с. 4. Извещение агрофирмы «Битки». Скан НГОНБ
+1 PUBL Извещение о смерти ветерана труда Галины Михайловны Неустроевой. Дата смерти не названа.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1992/156/4/
+0 @S6941@ SOUR
+1 TITL «Большевистская правда», Сузун, 26 октября 1950, № 85–86, с. 4. Искровский округ № 37. Скан НГОНБ
+1 PUBL Варвара Евстигнеевна Немыкина в комиссии от колхоза «Искра».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/bolsh_pravda/1950/085-086/4/
+0 @S6942@ SOUR
+1 TITL «Новая жизнь», Сузун, 11 декабря 1991, № 148 (7853), с. 4. «Поздравляем!». Скан НГОНБ
+1 PUBL Варвару Евстигнеевну Немыкину поздравляют с 80-летием дети, внуки и правнуки. Село не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/148/4/
+0 @S6943@ SOUR
+1 TITL «Новая жизнь», Сузун, 6 января 1992, № 3 (7864), с. 3. Инспектор отдела кадров. Скан НГОНБ
+1 PUBL Надежда Викторовна Немыкина. На первой полосе того же выпуска в этой должности указана Н. В. Немыкина.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1992/003/3/
+0 @S6944@ SOUR
+1 TITL «Новая жизнь», Сузун, 10 июня 1992, № 69 (7930), с. 4. «К вам просьба, земляки!». Скан НГОНБ
+1 PUBL Рабочая группа Книги памяти просит уточнить сведения о Дмитрии Ивановиче и Петре Захаровиче Неустроевых.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1992/069/4/
+1 NOTE В третьей колонке приведены полные имена без дат и сёл. Обращение не устанавливает обстоятельств выбытия.
+0 @I7105@ INDI
+1 NAME Александр Фёдорович /Арсенов/
+2 GIVN Александр Фёдорович
+2 SURN Арсенов
+2 ROMN Aleksandr Fedorovich /Arsenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Fedorovich
+3 SURN Arsenov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6931@
+1 FAMC @F6033@
+0 @I7106@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6033@
+0 @I7107@ INDI
+1 NAME Лариса Николаевна
+2 GIVN Лариса Николаевна
+2 ROMN Larisa Nikolaevna
+3 TYPE Cyrillic transliteration
+3 GIVN Larisa Nikolaevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6935@
+1 FAMC @F6034@
+0 @I7108@ INDI
+1 NAME Юля Николаевна
+2 GIVN Юля Николаевна
+2 ROMN Yulya Nikolaevna
+3 TYPE Cyrillic transliteration
+3 GIVN Yulya Nikolaevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6935@
+1 FAMC @F6034@
+0 @I7109@ INDI
+1 NAME Евгения /Немыкина/
+2 GIVN Евгения
+2 SURN Немыкина
+2 ROMN Evgeniya /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniya
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6935@
+0 @I7110@ INDI
+1 NAME Игорь /Гладышев/
+2 GIVN Игорь
+2 SURN Гладышев
+2 ROMN Igor /Gladyshev/
+3 TYPE Cyrillic transliteration
+3 GIVN Igor
+3 SURN Gladyshev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6939@
+1 FAMS @F6035@
+0 @I7111@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6035@
+0 @I7112@ INDI
+1 NAME Варвара Евстигнеевна /Немыкина/
+2 GIVN Варвара Евстигнеевна
+2 SURN Немыкина
+2 ROMN Varvara Evstigneevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Evstigneevna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6941@
+0 @I7113@ INDI
+1 NAME Варвара Евстигнеевна /Немыкина/
+2 GIVN Варвара Евстигнеевна
+2 SURN Немыкина
+2 ROMN Varvara Evstigneevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Evstigneevna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6942@
+1 ASSO @I7112@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6941@
+2 SOUR @S6942@
+0 @F6033@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6044@
+1 WIFE @I7106@
+1 CHIL @I7105@
+2 SOUR @S6931@
+3 PAGE С. 2. Заявитель из Ленинграда, отец Фёдор Фёдорович и мать, умершая в ссылке. Имя матери не приведено.
+1 SOUR @S6931@
+1 SOUR @S6480@
+0 @F6034@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6312@
+1 WIFE @I6322@
+1 CHIL @I7107@
+2 SOUR @S6935@
+3 PAGE С. 4, конец очерка. Старшая дочь Лариса. Отчество по имени отца. Фамилия не напечатана.
+2 SOUR @S6936@
+3 PAGE Мать опознана по имени, отчеству, профессии и больнице.
+1 CHIL @I7108@
+2 SOUR @S6935@
+3 PAGE С. 4, конец очерка. Младшая дочь Юля. Отчество по имени отца. Фамилия не напечатана.
+2 SOUR @S6936@
+3 PAGE Мать опознана по имени, отчеству, профессии и больнице.
+1 SOUR @S6935@
+1 SOUR @S6936@
+0 @F6035@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7110@
+1 WIFE @I6686@
+1 CHIL @I7111@
+2 SOUR @S6939@
+3 PAGE С. 2. В заключении очерка у Елены и Игоря назван ребёнок без имени. Совпадение с упоминанием 2008 г. не проверено.
+1 SOUR @S6939@
 0 TRLR

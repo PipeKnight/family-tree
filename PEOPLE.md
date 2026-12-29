@@ -10,7 +10,6 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | --- | --- | --- |
 | А А Арсенов | A A Arsenov | Арсенов А А |
 | А А Немыкина | A A Nemykina | Немыкина А А |
-| А Г Неустроев | A G Neustroev | Неустроев А Г |
 | А Илясова | A Ilyasova |  |
 | А Неустроев | A Neustroev |  |
 | А П Неустроев | A P Neustroev | Неустроев А П |
@@ -116,6 +115,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Филатович Немыкин | Aleksandr Filatovich Nemykin | Немыкин Александр Филатович |
 | Александр Филиппович Немыкин | Aleksandr Filippovich Nemykin | Немыкин Александр Филиппович |
 | Александр Филиппович Отставнов | Aleksandr Filippovich Otstavnov | Отставнов Александр Филиппович |
+| Александр Фёдорович Арсенов | Aleksandr Fedorovich Arsenov | Арсенов Александр Фёдорович |
 | Александр Фёдорович Глинских | Aleksandr Fyodorovich Glinskikh | Глинских Александр Фёдорович |
 | Александра | Aleksandra |  |
 | Александра Аксениева | Aleksandra Aksenieva |  |
@@ -386,6 +386,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Варвара Григорьева | Varvara Grigoreva |  |
 | Варвара Дмитриева | Varvara Dmitrieva |  |
 | Варвара Евлампиева | Varvara Evlampieva |  |
+| Варвара Евстигнеевна Немыкина | Varvara Evstigneevna Nemykina | Немыкина Варвара Евстигнеевна |
 | Варвара Никонова | Varvara Nikonova |  |
 | Варвара Сергеева | Varvara Sergeeva |  |
 | Варвара Степанова | Varvara Stepanova |  |
@@ -646,6 +647,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евгений Павлович Арсенов | Evgeniy Pavlovich Arsenov | Арсенов Евгений Павлович |
 | Евгения Димитриева | Evgeniya Dimitrieva |  |
 | Евгения Ивановна Глинских | Evgeniya Ivanovna Glinskikh | Глинских Евгения Ивановна |
+| Евгения Немыкина | Evgeniya Nemykina |  |
 | Евгения Филиппова Полякова | Evgeniya Filippova Polyakova | Полякова Евгения Филиппова |
 | Евдокея Васильева Щекалева | Evdokeya Vasilyeva Shchekaleva | Щекалева Евдокея Васильева |
 | Евдокея Фёдорова | Evdokeya Fyodorova |  |
@@ -899,6 +901,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Яковлев Кулагин | Ivan Yakovlev Kulagin | Кулагин Иван Яковлев |
 | Игнатей Терентьев | Ignatey Terentev |  |
 | Игнатий Ефремов | Ignatiy Efremov |  |
+| Игорь Гладышев | Igor Gladyshev |  |
 | Игорь Гриднев |  |  |
 | Иеремия Клюкин | Ieremiya Klyukin |  |
 | Иерофей Михайлов Неустроев | Ierofey Mikhaylov Neustroev | Неустроев Иерофей Михайлов |
@@ -1045,6 +1048,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ларион Родионов | Larion Rodionov |  |
 | Лариса Геннадьевна Неустроева | Larisa Gennadevna Neustroeva | Неустроева Лариса Геннадьевна |
 | Лариса Неустроева | Larisa Neustroeva |  |
+| Лариса Николаевна | Larisa Nikolaevna |  |
 | Лев Васильев Глинских | Lev Vasilev Glinskikh | Глинских Лев Васильев |
 | Лев Давыдов Фокин | Lev Davydov Fokin | Фокин Лев Давыдов |
 | Лев Тимофеев | Lev Timofeev |  |
@@ -1849,6 +1853,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Юлия Ивановна Булышкина | Yuliya Ivanovna Bulyshkina | Булышкина Юлия Ивановна |
 | Юлия Ивановна Ревягина | Yuliya Ivanovna Revyagina | Ревягина Юлия Ивановна |
 | Юля | Yulya |  |
+| Юля Николаевна | Yulya Nikolaevna |  |
 | Юра Неустроев | Yura Neustroev |  |
 | Юрий Готлибович Вирт | Yuriy Gotlibovich Virt | Вирт Юрий Готлибович |
 | Юрий Леонидович Неустроев | Yuriy Leonidovich Neustroev | Неустроев Юрий Леонидович |

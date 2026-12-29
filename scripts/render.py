@@ -332,6 +332,8 @@ REVIEWED_ALIASES = {
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
+    "@I6360@": "@S6932@",  # Director of Raitop, 1991
+    "@I6203@": "@S6940@",  # Bitki, 1992
     "@I6922@": "@S6761@",  # Sharchino household extract, death noted without date
     # Fathers explicitly deceased by the wedding. No date of death given.
     "@I6869@": "@S6701@",
