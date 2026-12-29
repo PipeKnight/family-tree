@@ -38302,6 +38302,7 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6350@
 2 SOUR @S6124@
+1 SOUR @S7199@
 0 @I6544@ INDI
 1 NAME Александр /Неустроев/
 2 GIVN Александр
@@ -53045,7 +53046,9 @@
 1 SOUR @S6731@
 1 SOUR @S6732@
 1 SOUR @S6734@
+1 SOUR @S7201@
 1 BIRT
+2 SOUR @S7201@
 2 DATE 1908
 2 PLAC деревня Андронова, Томская губерния
 2 SOUR @S6731@
@@ -53072,6 +53075,12 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S6731@
 2 SOUR @S6733@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За отвагу»
+2 DATE 1 NOV 1943
+2 _PUBLIC_DETAIL Приказ 1270-го стрелкового полка № 056/н. Сержант 7-й стрелковой роты.
+2 SOUR @S7201@
 0 @I6886@ INDI
 1 NAME Анна Григорьевна /Неустроева/
 2 GIVN Анна Григорьевна
@@ -63850,4 +63859,402 @@
 1 _STATUS CONFIRMED
 1 SOUR @S7180@
 1 NOTE Автор называет Ивана и Елену прадедом и прабабушкой. Через кого идёт родство, не сказано.
+0 @S7199@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 744809, д. 395 и 6. Николай Иванович Немыкин, 1924
+1 PUBL Сканы. Д. 395, кадры 308–309. Старший сержант, 2-й батальон 72-й отдельной горнострелковой бригады.
+1 NOTE https://podvignaroda.ru/?#id=80653009&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=82546413&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1274507320&tab=navDetailManCard
+1 NOTE https://podvignaroda.ru/?#id=80651310&tab=navDetailDocument
+1 NOTE Графы 9–10. В РККА с 27.09.1942. Читается «Чаинским, Алтайского края». Район и край не согласуются.
+1 NOTE Д. 6, л. 56, № 562. Указ № 209/836 от 30.05.1951. Орден Красной Звезды. В карточке 1274507320 места рождения нет.
+1 NOTE День 20.07.1943 относится к событиям на Юго-Западном фронте. Связь с семьёй спецпоселенцев не установлена.
+0 @S7200@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 744808, д. 1083 и 31. Николай Иванович Немыкин, 1924
+1 PUBL Сканы. Д. 1083, кадры 33 и 34. Автоматчик 3-й гвардейской бригады, затем курсант 1-го Тюменского училища.
+1 NOTE https://podvignaroda.ru/?#id=80269439&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=81141184&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=80267075&tab=navDetailDocument
+1 NOTE В РККА с 27.11.1942. В графах 6–7 стоит 20.07.1943, в рассказе о бое 20.07.1944. Юго-Западный фронт.
+1 NOTE Д. 31, л. 78, № 856. Указ № 223/65 от 06.11.1947. Представлен к ордену Славы III степени, медаль «За отвагу».
+1 NOTE Сходство с записью 80653009 требует сверки личного дела курсанта и книг призыва. Месяц начала службы различается.
+0 @S7201@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 686044, д. 1570. Фома Федосеевич Неустроев
+1 PUBL Скан приказа 1270 сп 385 сд № 056/н от 01.11.1943, кадры 1 и 4. Сержант 7-й стрелковой роты, медаль «За отвагу».
+1 NOTE https://podvignaroda.ru/?#id=21077809&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=21077788&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1506714789&tab=navDetailManCard
+1 NOTE 1908 г., Парабельский РВК. В указателе 02.06.1941, в донесении 03.06.1942.
+1 NOTE В карточке 1506714789 указан 1941 год без числа и месяца. Сама выписка из приказа не устанавливает родство.
+0 @S7202@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 690306, д. 2060. Федор Павлович Немыкин
+1 PUBL Скан приказа 285-го миномётного полка № 09/н от 20.06.1945, кадры 1, 3–4, п. 14. Медаль «За отвагу».
+1 NOTE https://podvignaroda.ru/?#id=42891893&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=42891876&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1274507915&tab=navDetailManCard
+1 NOTE Заряжающий, 1908 г., в армии с 1942 г., Барнаульский РВК. В карточке 1274507915 тот же день, номер 8/н.
+1 NOTE Не тождествен расстрелянному в 1937 году Федору Павловичу из Новопокровки.
+0 @S7203@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 717037, д. 2211. Федор Васильевич Немыкин
+1 PUBL Скан приказа 1322-го полка № 02/н от 05.02.1945, кадры 1 и 13, п. 10. Медаль «За боевые заслуги».
+1 NOTE https://podvignaroda.ru/?#id=45335734&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=45335699&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1274507847&tab=navDetailManCard
+1 NOTE Телефонист взвода управления. В приказе 1925 г., Купинский РВК, 12.01.1943. В карточке 1274507847 Копкуль и 1926 г.
+1 NOTE Отдельно проверять тёзку из Успенки 1914 года рождения.
+0 @S7204@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 686196, д. 1507. Федор Максимович Немыкин
+1 PUBL Приказ 21-го гв. стрелкового корпуса № 075/н от 26.05.1945. Кадры 2–3, п. 11, и 47. Медаль «За боевые заслуги».
+1 NOTE https://podvignaroda.ru/?#id=23804346&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=23804321&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1274507880&tab=navDetailManCard
+1 NOTE Шофёр 122-го отдельного гвардейского батальона связи. Родился в 1919 г. Призыв 04.09.1939, Горьковский РВК.
+1 NOTE В карточке 1274507880 место рождения отсутствует. Тождество с пропавшим в 1942 году не доказано.
+0 @S7205@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 686196, д. 7562. Федор Иванович Немыкин
+1 PUBL Скан приказа 324 сп № 70/н от 14.12.1944, кадры 1–2, п. 7. Полковой почтальон, медаль «За отвагу».
+1 NOTE https://podvignaroda.ru/?#id=29963984&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=29963975&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1274507862&tab=navDetailManCard
+1 NOTE 1901 г., Майкопский ГВК, 13.10.1942 по указателю. Учётная карточка 1274507862 называет станицу Фастовецкую.
+0 @S7206@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 686196, д. 3673. Федор Иванович Немыкин
+1 PUBL Скан приказа 324 сп № 22/н от 27.05.1945, кадры 1, 4 и 6, раздел II, п. 7. Медаль «За боевые заслуги».
+1 NOTE https://podvignaroda.ru/?#id=25321660&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=25321635&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1274507862&tab=navDetailManCard
+1 NOTE Почтальон, 1901 г., Тихорецкий РВК, 02.02.1943. В строке прямо назван прежний приказ 324 сп № 70/н.
+1 NOTE Учётная карточка 1274507862 связывает обе награды. У приказа № 22/н в ней другая дата, 24.05.1945.
+0 @S7207@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 717037, д. 1491. Федор Митрофанович Немыкин
+1 PUBL Скан приказа 629 сп 134 сд № 071/н от 18.08.1944, кадры 1, 3, п. 11. Медаль «За отвагу».
+1 NOTE https://podvignaroda.ru/?#id=45211974&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=45211960&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1274507889&tab=navDetailManCard
+1 NOTE Связной, 1903 г., Прохоровский РВК. В действующей армии с 06.11.1943. Карточка 1274507889 указывает Прохоровку.
+1 NOTE В донесении о потерях той же дивизии с теми же ФИО, годом, военкоматом и датой стоят Подеруги.
+0 @S7208@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 690306, д. 2290. Григорий Сергеевич Немыкин
+1 PUBL Сканы. Приказ 72 сд № 34/н от 23.05.1945 по указателю, кадр 1, п. 3. Сапёр 3-го отдельного сапёрного батальона.
+1 NOTE https://podvignaroda.ru/?#id=43856232&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=43856201&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1274506621&tab=navDetailManCard
+1 NOTE Кадр 57. В наградном листе 1903 г., Скороднянский РВК, ходатайство об ордене Славы III степени.
+1 NOTE Итоговая награда по списку и карточке 1274506621 — медаль «За отвагу». Отличать от Григория Трофимовича.
+0 @S7209@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 686044, д. 4099. Федор Федосеевич Немыкин и его жена
+1 PUBL Скан приказа 1105 сп 328 сд № 020/н от 28.06.1944, кадры 1, 4–5, п. 20. Медаль «За боевые заслуги».
+1 NOTE https://podvignaroda.ru/?#id=19999736&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=19999706&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1274507927&tab=navDetailManCard
+1 NOTE В конце пункта явно названа жена Немыкина. Отчество Матвеевна. Имя читается предположительно как Федосья.
+1 NOTE Младший сержант, наводчик, 1903 г. В учётной карточке 1274507927 дата приказа 18.06.1944.
+0 @S7210@ SOUR
+1 TITL ЦАМО, ф. 33, оп. 690155, д. 1248. Федор Федосеевич Немыкин
+1 PUBL Скан приказа 1105 сп № 032/н от 29.07.1944, кадры 1–2, п. 11. Медаль «За отвагу». Боевой эпизод 18 июля.
+1 NOTE https://podvignaroda.ru/?#id=30225607&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=30225594&tab=navDetailDocument
+1 NOTE https://podvignaroda.ru/?#id=1274507931&tab=navDetailManCard
+1 NOTE Наводчик 82-мм миномёта, 1903 г. Дата призыва 10.09.1941. Чтения названия военкомата расходятся.
+1 NOTE Дата приказа по карточке 1274507931 — 29.09.1944. Оба приказа связывают полк, специальность, ФИО, год и дата призыва.
+0 @S7211@ SOUR
+1 TITL ОБД «Мемориал» № 54282856. ЦАМО, ф. 58, оп. 18002, д. 852
+1 PUBL Федор Митрофанович Немыкин. 1903, Подеруги, призван 06.11.1943 Прохоровским РВК, 134 сд.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54282856
+1 NOTE Именной указатель, скан донесения не открылся. Погиб 19.08.1944. Первичное захоронение в Бжесце.
+0 @S7212@ SOUR
+1 TITL ОБД «Мемориал» № 52590448. ЦАМО, ф. 58, оп. 818883, д. 1997
+1 PUBL Федор Максимович Немыкин. 1919, Михайловка, 98 сд. Горьковский район Омской области.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52590448
+1 NOTE Именной указатель, скан донесения не открылся. Пропал без вести 23.08.1942. Дата смерти неизвестна.
+0 @S7213@ SOUR
+1 TITL ОБД «Мемориал» № 56608604. ЦАМО, ф. 58, оп. 18003, д. 260
+1 PUBL Федор Федосеевич Немыкин. 1903, Курская область, Енакиевский РВК. 328 сд, гибель 03.02.1945.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=56608604
+1 NOTE Именной указатель, скан донесения не открылся. Первичное захоронение записано как Паульскоф.
+0 @S7214@ SOUR
+1 TITL ОБД «Мемориал» № 1152365431. ЦАМО, ф. 7773, оп. 77855с, д. 34
+1 PUBL Федор Федосеевич Немыкин. 1903, Курская область, Инакеевский РВК. 1105 сп 328 сд, 03.02.1945.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1152365431
+1 NOTE Именной указатель, скан донесения не открылся. Первичное захоронение указано в деревне Паульской.
+0 @I7318@ INDI
+1 NAME Николай Иванович /Немыкин/
+2 GIVN Николай Иванович
+2 SURN Немыкин
+2 ROMN Nikolay Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7200@
+1 ASSO @I6543@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7200@
+2 SOUR @S7199@
+0 @I7319@ INDI
+1 NAME Федор Павлович /Немыкин/
+2 GIVN Федор Павлович
+2 SURN Немыкин
+2 ROMN Fedor Pavlovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Pavlovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7202@
+1 BIRT
+2 DATE 1908
+2 SOUR @S7202@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За отвагу»
+2 DATE 20 JUN 1945
+2 _PUBLIC_DETAIL Заряжающий 2-го дивизиона 285-го миномётного полка. Приказ № 09/н, пункт 14.
+2 SOUR @S7202@
+0 @I7320@ INDI
+1 NAME Федор Васильевич /Немыкин/
+2 GIVN Федор Васильевич
+2 SURN Немыкин
+2 ROMN Fedor Vasilevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Vasilevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7203@
+0 @I7321@ INDI
+1 NAME Федор Максимович /Немыкин/
+2 GIVN Федор Максимович
+2 SURN Немыкин
+2 ROMN Fedor Maksimovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Maksimovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7204@
+1 BIRT
+2 DATE 1919
+2 SOUR @S7204@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За боевые заслуги»
+2 DATE 26 MAY 1945
+2 _PUBLIC_DETAIL Шофёр 122-го отдельного гвардейского батальона связи. Приказ № 075/н.
+2 SOUR @S7204@
+1 ASSO @I7325@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7204@
+2 SOUR @S7212@
+0 @I7322@ INDI
+1 NAME Федор Иванович /Немыкин/
+2 GIVN Федор Иванович
+2 SURN Немыкин
+2 ROMN Fedor Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7205@
+1 SOUR @S7206@
+1 BIRT
+2 DATE 1901
+2 PLAC станица Фастовецкая
+2 SOUR @S7205@
+2 SOUR @S7206@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За отвагу»
+2 DATE 14 DEC 1944
+2 _PUBLIC_DETAIL Полковой почтальон, 324-й стрелковый полк. Приказ № 70/н, пункт 7.
+2 SOUR @S7205@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За боевые заслуги»
+2 DATE 27 MAY 1945
+2 _PUBLIC_DETAIL Приказ № 22/н, раздел II, пункт 7. В учётной карточке другая дата приказа, 24 мая.
+2 SOUR @S7206@
+1 NOTE В документах указаны разные военкоматы. Прежняя награда прямо упомянута в следующем приказе.
+0 @I7323@ INDI
+1 NAME Федор Митрофанович /Немыкин/
+2 GIVN Федор Митрофанович
+2 SURN Немыкин
+2 ROMN Fedor Mitrofanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Mitrofanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7207@
+1 SOUR @S7211@
+1 BIRT
+2 DATE 1903
+2 PLAC село Подеруги
+2 SOUR @S7211@
+2 SOUR @S7207@
+2 NOTE В донесении Подеруги, в наградной карточке Прохоровка. Сверить метрическую запись.
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За отвагу»
+2 DATE 18 AUG 1944
+2 _PUBLIC_DETAIL Связной 2-го стрелкового батальона 629-го полка 134-й дивизии. Приказ № 071/н, пункт 11.
+2 SOUR @S7207@
+1 DEAT
+2 DATE 19 AUG 1944
+2 SOUR @S7211@
+1 BURI
+2 PLAC колония Бжесце
+1 NOTE Первичное захоронение на дивизионном кладбище по указателю № 54282856. Дата погребения не дана.
+0 @I7324@ INDI
+1 NAME Григорий Сергеевич /Немыкин/
+2 GIVN Григорий Сергеевич
+2 SURN Немыкин
+2 ROMN Grigoriy Sergeevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Sergeevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7208@
+1 BIRT
+2 DATE 1903
+2 SOUR @S7208@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За отвагу»
+2 DATE 23 MAY 1945
+2 _PUBLIC_DETAIL Сапёр 3-го отдельного сапёрного батальона. Представлялся к ордену Славы III степени.
+2 SOUR @S7208@
+0 @I7325@ INDI
+1 NAME Федор Максимович /Немыкин/
+2 GIVN Федор Максимович
+2 SURN Немыкин
+2 ROMN Fedor Maksimovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Maksimovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7212@
+1 BIRT
+2 DATE 1919
+2 PLAC село Михайловка
+2 SOUR @S7212@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пропал без вести
+2 DATE 23 AUG 1942
+2 _PUBLIC_DETAIL 98-я стрелковая дивизия. Нужна проверка последующего учёта и возможного возвращения в строй.
+2 SOUR @S7212@
+0 @I7326@ INDI
+1 NAME Федор Федосеевич /Немыкин/
+2 GIVN Федор Федосеевич
+2 SURN Немыкин
+2 ROMN Fedor Fedoseevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Fedoseevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7209@
+1 SOUR @S7210@
+1 SOUR @S7213@
+1 SOUR @S7214@
+1 BIRT
+2 DATE 1903
+2 SOUR @S7209@
+2 SOUR @S7210@
+2 SOUR @S7213@
+2 SOUR @S7214@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За боевые заслуги»
+2 DATE 28 JUN 1944
+2 _PUBLIC_DETAIL Приказ 1105-го стрелкового полка № 020/н, пункт 20. В учётной карточке указано 18 июня.
+2 SOUR @S7209@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За отвагу»
+2 DATE 29 JUL 1944
+2 _PUBLIC_DETAIL Приказ того же полка № 032/н, пункт 11. В учётной карточке указано 29 сентября.
+2 SOUR @S7210@
+1 DEAT
+2 DATE 3 FEB 1945
+2 SOUR @S7213@
+2 SOUR @S7214@
+1 BURI
+2 PLAC деревня Паульская
+1 NOTE Первичное захоронение по № 1152365431. В № 56608604 указано Паульскоф. Дата погребения неизвестна.
+1 FAMS @F6084@
+0 @I7327@ INDI
+1 NAME Федосья Матвеевна /Немыкина/
+2 GIVN Федосья Матвеевна
+2 SURN Немыкина
+2 ROMN Fedosya Matveevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosya Matveevna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7209@
+1 _NAME_EVIDENCE HYPOTHESIS
+1 FAMS @F6084@
+0 @F6084@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7326@
+1 WIFE @I7327@
+1 MARR Y
+2 SOUR @S7209@
+3 PAGE Кадр 5, последняя строка пункта 20. Прямо названа жена. Дата брака неизвестна.
+1 SOUR @S7209@
+1 NOTE Имя жены читается предположительно как Федосья. В документе отчество Матвеевна.
+0 @S7215@ SOUR
+1 TITL ЦАМО, юбилейная картотека награждений, шкаф 41, ящик 20, документ 77
+1 PUBL Филипп Андреевич Немыкин, 1906 г. р. Именной указатель Поиск.Ре, место рождения — село Святославка.
+1 NOTE https://poisk.re/awards/anniversaries/1512830897
+1 NOTE Ижморский район и Кемеровская область приведены по поздней картотеке. Оригинал не просмотрен.
+1 NOTE 06.04.1985 — дата представления к ордену Отечественной войны II степени. Родители не названы.
+0 @S7216@ SOUR
+1 TITL А. М. Адаменко. Коллекция метрических книг (фонд Д-60). Кемерово, 2008
+1 PUBL Указатель архива. С. 23, 31, 56. Святославское, Николаевская церковь. Д-60/4/95 за 1900–1906 годы.
+1 NOTE https://www.arhiv42.ru/pictures/20240229063243Metrika%201.pdf#page=56
+1 NOTE https://www.arhiv42.ru/pictures/20240229063243Metrika%201.pdf#page=23
+1 NOTE https://www.arhiv42.ru/pictures/20240229063243Metrika%201.pdf#page=31
+1 NOTE Проверить запись Филиппа. В указателе имен детей и родителей нет.
+0 @I7328@ INDI
+1 NAME Филипп Андреевич /Немыкин/
+2 GIVN Филипп Андреевич
+2 SURN Немыкин
+2 ROMN Filipp Andreevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Andreevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7215@
+1 BIRT
+2 DATE 1906
+2 PLAC село Святославка
+2 SOUR @S7215@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Представление к ордену Отечественной войны II степени
+2 DATE 6 APR 1985
+2 _PUBLIC_DETAIL Дата представления по юбилейной картотеке. Дата вручения не установлена.
+2 SOUR @S7215@
+1 ASSO @I6874@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7215@
+2 SOUR @S6704@
+1 NOTE Фамилия, отчество и Святославка допускают родство с Андреем Ивановичем 1876 г. р.
+1 NOTE Проживание Андрея в селе в 1906 г. не доказано. Проверить родителей по метрике Д-60/4/95.
+1 SOUR @S7216@
 0 TRLR
