@@ -36,6 +36,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Агриппина Тимофеевна Ломанова | Agrippina Timofeyevna | Ломанова Агриппина Тимофеевна |
 | Аделаида Александровна Горемыкина | Adelaida Aleksandrovna Goremykina | Горемыкина Аделаида Александровна |
 | Аделаида Поликарповна Замыцкая | Adelaida Polikarpovna Zamytskaya | Замыцкая Аделаида Поликарповна |
+| Адриан | Adrian |  |
+| Адриан Даниилович | Adrian Daniilovich |  |
 | Акилина Артемонова | Akilina Artemonova |  |
 | Акилина Васильева Сапожникова | Akilina Vasilyeva Sapozhnikova | Сапожникова Акилина Васильева |
 | Акилина Михайлова | Akilina Mikhailova |  |
@@ -143,6 +145,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Андрей Покровский |  |  |
 | Андрей Сидоров Сапожников | Andrey Sidorov Sapozhnikov | Сапожников Андрей Сидоров |
 | Андрей Яковлевич | Andrey Yakovlevich |  |
+| Андриан Данилов | Andrian Danilov |  |
 | Андриан Симеонович | Andrian Simeonovich |  |
 | Аникий | Anikiy |  |
 | Анисим Федоров | Anisim Fedorov |  |
@@ -361,6 +364,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Федотов | Grigorii Fedotov |  |
 | Давыд Ефимов Маслеников | Davyd Efimov Maslenikov | Маслеников Давыд Ефимов |
 | Давыд Никитин | Davyd Nikitin |  |
+| Даниил Евсеев | Daniil Evseev |  |
 | Данила Семёнович | Danila Semyonovich |  |
 | Данило Андреев Замытцкий | Danilo Andreev Zamytskiy | Замытцкий Данило Андреев |
 | Данило Андреев сын Замыцкой | Danilo Andreev syn Zamytskoy | Замыцкой Данило Андреев сын |
@@ -483,6 +487,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Егор Павлов Сапожников | Egor Pavlov Sapozhnikov | Сапожников Егор Павлов |
 | Егор Филимонов | Egor Filimonov |  |
 | Егор Яковлев | Egor Yakovlev |  |
+| Екатерина | Ekaterina |  |
 | Екатерина Алексеевна Волкова | Ekaterina Alekseevna Volkova | Волкова Екатерина Алексеевна |
 | Екатерина Алексеевна Елчанинова | Ekaterina Alekseevna Elchaninova | Елчанинова Екатерина Алексеевна |
 | Екатерина Андреева | Ekaterina Andreeva |  |
@@ -492,6 +497,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Екатерина Никифорова | Ekaterina Nikiforova |  |
 | Екатерина Николаева | Ekaterina Nikolaeva |  |
 | Екатерина Николаевна | Ekaterina Nikolaevna |  |
+| Екатерина Сергиевна | Ekaterina Sergievna |  |
 | Екатерина Фёдоровна | Ekaterina Fyodorovna |  |
 | Елеазар Симеонович | Eleazar Simeonovich |  |
 | Елена Артемьева | Elena Artemyeva |  |
@@ -701,6 +707,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ксения | Kseniya |  |
 | Ксения Борисова | Kseniya Borisova |  |
 | Ксения Васильевна Горшкова | Kseniya Vasilyevna | Горшкова Ксения Васильевна |
+| Ксения Данииловна | Kseniya Daniilovna |  |
 | Ксения Димитриева | Kseniya Dimitrieva |  |
 | Ксения Иванова | Kseniya Ivanova |  |
 | Ксения Ивановна Ломанова | Kseniya Ivanovna Lomanova | Ломанова Ксения Ивановна |
@@ -711,7 +718,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ксенья Ефимова Масленикова | Ksenya Efimova Maslenikova | Масленикова Ксенья Ефимова |
 | Кузьма | Kuzma |  |
 | Кузьма Матвеев | Kuzma Matveev |  |
+| Лаврентий | Lavrentiy |  |
 | Лаврентий Горбанов | Lavrentiy Gorbanov |  |
+| Лаврентий Даниилович | Lavrentiy Daniilovich |  |
+| Лаврентий Данилов | Lavrentiy Danilov |  |
 | Лаврентий Евфимиевич Шибанов | Lavrentiy Evfimievich | Шибанов Лаврентий Евфимиевич |
 | Ларион Иванов Меринов | Larion Ivanov Merinov | Меринов Ларион Иванов |
 | Ларион Родионов | Larion Rodionov |  |
@@ -731,6 +741,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Лука Аксенов Позняков | Luka Aksenov Poznyakov | Позняков Лука Аксенов |
 | Лука Афанасьевич | Luka Afanasyevich |  |
 | Лука Симеонович | Luka Simeonovich |  |
+| Лукерия Мануйлова | Lukeriya Manuylova |  |
 | Лукерья Васильева | Lukerya Vasilyeva |  |
 | Лукерья Егорова | Lukerya Yegorova |  |
 | Лукия Андреевна | Lukiya Andreevna |  |
@@ -982,6 +993,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагея Евфимиевна Шибанова | Pelageya Yefimiyevna | Шибанова Пелагея Евфимиевна |
 | Пелагея Егорова | Pelageya Egorova |  |
 | Пелагея Ивановна Суркова | Pelageya Ivanovna | Суркова Пелагея Ивановна |
+| Пелагея Карпова | Pelageya Karpova |  |
 | Пелагея Николаева | Pelageya Nikolaeva |  |
 | Пелагея Сергиевна Кулагина | Pelageya Sergievna | Кулагина Пелагея Сергиевна |
 | Пелагея Фёдорова Меринова | Pelageya Fyodorova Merinova | Меринова Пелагея Фёдорова |

@@ -35038,4 +35038,525 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5801@
 2 SOUR @S5873@
+0 @I6264@ INDI
+1 NAME Сергий Яковлев
+2 GIVN Сергий Яковлев
+2 ROMN Sergiy Yakovlev
+3 TYPE Cyrillic transliteration
+3 GIVN Sergiy Yakovlev
+2 SOUR @S5010@
+3 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5851@
+1 BIRT
+2 DATE ABT 1861
+2 SOUR @S5010@
+3 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+2 NOTE Год оценён по возрасту в записи (18).
+1 RESI
+2 DATE 27 JUL 1879
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+2 NOTE Место, указанное при первом венчании.
+1 SOUR @S5010@
+2 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+1 NOTE В дворе № 20 сыну около двух лет, жениху в 1879 году 18. Все четыре поручителя совпали с венчанием Василия Яковлева.
+1 ASSO @I5795@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+3 PAGE 1862, л. 985 об., кадр 994, двор № 20
+2 SOUR @S5010@
+3 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+2 SOUR @S5011@
+3 PAGE 1883, л. 40 об.–41, кадр 45, венчание № 5
+0 @I6265@ INDI
+1 NAME Анна Никитина
+2 GIVN Анна Никитина
+2 ROMN Anna Nikitina
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Nikitina
+2 SOUR @S5010@
+3 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5851@
+1 BIRT
+2 DATE ABT 1861
+2 SOUR @S5010@
+3 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+2 NOTE Год оценён по возрасту в записи (18).
+1 RESI
+2 DATE 27 JUL 1879
+2 PLAC деревня Сергеева
+2 SOUR @S5010@
+3 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+2 NOTE Место, указанное при первом венчании.
+1 SOUR @S5010@
+2 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+1 NOTE В венчании указана деревня Сергеева. Никитина — историческое отчество.
+0 @I6266@ INDI
+1 NAME Екатерина
+2 GIVN Екатерина
+2 ROMN Ekaterina
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina
+2 SOUR @S5010@
+3 PAGE 1881, кадр 337, рождение жен. № 25, 16/17 ноября ст. ст.
+1 NAME Екатерина Сергиевна
+2 GIVN Екатерина Сергиевна
+2 TYPE aka
+2 ROMN Ekaterina Sergievna
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Sergievna
+2 SOUR @S5010@
+3 PAGE 1881, кадр 337, рождение жен. № 25, 16/17 ноября ст. ст.
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5851@
+1 BIRT
+2 DATE 28 NOV 1881
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1881, кадр 337, рождение жен. № 25, 16/17 ноября ст. ст.
+1 CHR
+2 DATE 29 NOV 1881
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1881, кадр 337, рождение жен. № 25, 16/17 ноября ст. ст.
+1 SOUR @S5010@
+2 PAGE 1881, кадр 337, рождение жен. № 25, 16/17 ноября ст. ст.
+1 NOTE Фамилия родителей в выписке отсутствует. Отчество для поиска образовано от имени отца.
+0 @I6267@ INDI
+1 NAME Мария Максимова
+2 GIVN Мария Максимова
+2 ROMN Mariya Maksimova
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Maksimova
+2 SOUR @S5010@
+3 PAGE 1870, кадр 54, смерть жен. № 4, 22/24 февраля ст. ст.
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 BIRT
+2 DATE ABT 1823
+2 SOUR @S5010@
+3 PAGE 1870, кадр 54, смерть жен. № 4, 22/24 февраля ст. ст.
+2 NOTE Год оценён по возрасту в записи (47).
+1 DEAT
+2 DATE 6 MAR 1870
+2 SOUR @S5010@
+3 PAGE 1870, кадр 54, смерть жен. № 4, 22/24 февраля ст. ст.
+2 NOTE В графе о человеке указано село Лукьяново. Место смерти отдельно не названо.
+1 BURI
+2 DATE 8 MAR 1870
+1 SOUR @S5010@
+2 PAGE 1870, кадр 54, смерть жен. № 4, 22/24 февраля ст. ст.
+1 NOTE Село, имя и возраст совпадают с женой Якова из двора № 20. Муж не указан. В 1873 году есть одноимённая восприемница.
+1 ASSO @I5792@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+3 PAGE 1862, л. 985 об., кадр 994, двор № 20
+2 SOUR @S5010@
+3 PAGE 1870, кадр 54, смерть жен. № 4, 22/24 февраля ст. ст.
+2 SOUR @S5010@
+3 PAGE 1873, кадр 126, рождение муж. № 27
+0 @I6268@ INDI
+1 NAME Яков Васильев
+2 GIVN Яков Васильев
+2 ROMN Yakov Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Vasilyev
+2 SOUR @S5010@
+3 PAGE 1872, кадр 105, смерть муж. № 1, 1/3 марта ст. ст.
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 BIRT
+2 DATE ABT 1820
+2 SOUR @S5010@
+3 PAGE 1872, кадр 105, смерть муж. № 1, 1/3 марта ст. ст.
+2 NOTE Год оценён по возрасту в записи (52).
+1 DEAT
+2 DATE 13 MAR 1872
+2 SOUR @S5010@
+3 PAGE 1872, кадр 105, смерть муж. № 1, 1/3 марта ст. ст.
+2 NOTE В графе о человеке указано село Лукьяново. Место смерти отдельно не названо.
+1 BURI
+2 DATE 15 MAR 1872
+1 SOUR @S5010@
+2 PAGE 1872, кадр 105, смерть муж. № 1, 1/3 марта ст. ст.
+1 NOTE Совпадают село, имя и расчётный год рождения хозяина двора № 20. Жена и дети в записи о смерти не названы.
+1 ASSO @I5791@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+3 PAGE 1862, л. 985 об., кадр 994, двор № 20
+2 SOUR @S5010@
+3 PAGE 1872, кадр 105, смерть муж. № 1, 1/3 марта ст. ст.
+0 @F5851@ FAM
+1 HUSB @I6264@
+1 WIFE @I6265@
+1 _STATUS CONFIRMED
+1 CHIL @I6266@
+2 SOUR @S5010@
+3 PAGE 1881, кадр 337, рождение жен. № 25, 16/17 ноября ст. ст.
+1 MARR
+2 DATE 27 JUL 1879
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+2 NOTE Оба первым браком, по 18 лет. Поручители Иван Васильев, Максим Димитриев, Лазарь Давыдов и Феодор Григорьев.
+1 SOUR @S5010@
+2 PAGE 1879, л. 290 об.–291, кадр 294, венчание № 6, 15 июля ст. ст.
+1 SOUR @S5010@
+2 PAGE 1881, кадр 337, рождение жен. № 25, 16/17 ноября ст. ст.
+0 @I6269@ INDI
+1 NAME Даниил Евсеев
+2 GIVN Даниил Евсеев
+2 ROMN Daniil Evseev
+3 TYPE Cyrillic transliteration
+3 GIVN Daniil Evseev
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5852@
+1 BIRT
+2 DATE ABT 1817
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 NOTE Год оценён по возрасту в записи (45).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 NOTE В росписи муж. № 104. Одноимённый восприемник Василия в 1864 году и поручитель Стефана в 1869 году. Тождество требует проверки.
+1 SOUR @S5300@
+2 PAGE 1864, муж. № 5, кадр 622
+1 SOUR @S5010@
+2 PAGE 1869, венчание № 7, кадр 19
+0 @I6270@ INDI
+1 NAME Лукерия Мануйлова?
+2 GIVN Лукерия Мануйлова?
+2 ROMN Lukeriya Manuylova?
+3 TYPE Cyrillic transliteration
+3 GIVN Lukeriya Manuylova?
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5852@
+1 BIRT
+2 DATE ABT 1817
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 NOTE Год оценён по возрасту в записи (45).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 NOTE Жен. № 103. Чтение отчества предварительное.
+0 @I6271@ INDI
+1 NAME Ксения
+2 GIVN Ксения
+2 ROMN Kseniya
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 NAME Ксения Данииловна
+2 GIVN Ксения Данииловна
+2 ROMN Kseniya Daniilovna
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Daniilovna
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 TYPE aka
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5852@
+1 BIRT
+2 DATE ABT 1851
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 NOTE Год оценён по возрасту в записи (11).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 NOTE Жен. № 104.
+0 @I6272@ INDI
+1 NAME Адриан
+2 GIVN Адриан
+2 ROMN Adrian
+3 TYPE Cyrillic transliteration
+3 GIVN Adrian
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 NAME Адриан Даниилович
+2 GIVN Адриан Даниилович
+2 ROMN Adrian Daniilovich
+3 TYPE Cyrillic transliteration
+3 GIVN Adrian Daniilovich
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 TYPE aka
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5852@
+1 BIRT
+2 DATE ABT 1856
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 NOTE Год оценён по возрасту в записи (6).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 NOTE Муж. № 105. Цифра возраста исправлена в рукописи.
+0 @I6273@ INDI
+1 NAME Лаврентий
+2 GIVN Лаврентий
+2 ROMN Lavrentiy
+3 TYPE Cyrillic transliteration
+3 GIVN Lavrentiy
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 NAME Лаврентий Даниилович
+2 GIVN Лаврентий Даниилович
+2 ROMN Lavrentiy Daniilovich
+3 TYPE Cyrillic transliteration
+3 GIVN Lavrentiy Daniilovich
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 TYPE aka
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMC @F5852@
+1 BIRT
+2 DATE ABT 1857
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 NOTE Год оценён по возрасту в записи (5).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 NOTE Муж. № 106.
+0 @I6274@ INDI
+1 NAME Андриан Данилов
+2 GIVN Андриан Данилов
+2 ROMN Andrian Danilov
+3 TYPE Cyrillic transliteration
+3 GIVN Andrian Danilov
+2 SOUR @S5010@
+3 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5853@
+1 BIRT
+2 DATE ABT 1852
+2 SOUR @S5010@
+3 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+2 NOTE Год оценён по возрасту в записи (20).
+1 RESI
+2 DATE 1872
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+1 SOUR @S5010@
+2 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+1 NOTE Возможен Адриан из двора № 28. Разница оценок рождения четыре года. Возраст ребёнка в росписи исправлен.
+1 ASSO @I6272@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 SOUR @S5010@
+3 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+0 @I6275@ INDI
+1 NAME Наталия Миронова
+2 GIVN Наталия Миронова
+2 ROMN Nataliya Mironova
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Mironova
+2 SOUR @S5010@
+3 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5853@
+1 BIRT
+2 DATE ABT 1852
+2 SOUR @S5010@
+3 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+2 NOTE Год оценён по возрасту в записи (20).
+1 RESI
+2 DATE 1872
+2 PLAC деревня Аннина
+2 SOUR @S5010@
+3 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+1 SOUR @S5010@
+2 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+1 NOTE Невеста из деревни Анниной. В 1877 году у Андрея Ильина невеста с тем же именем из другой деревни.
+1 SOUR @S5010@
+2 PAGE 1877, венчание № 1, кадр 247
+0 @I6276@ INDI
+1 NAME Лаврентий Данилов
+2 GIVN Лаврентий Данилов
+2 ROMN Lavrentiy Danilov
+3 TYPE Cyrillic transliteration
+3 GIVN Lavrentiy Danilov
+2 SOUR @S5010@
+3 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5854@
+1 BIRT
+2 DATE ABT 1857
+2 SOUR @S5010@
+3 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+2 NOTE Год оценён по возрасту в записи (18).
+1 RESI
+2 DATE 1875
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+1 SOUR @S5010@
+2 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+1 NOTE Совпадают село, возраст и имя отца в дворе № 28. Родители жениха в выписке о венчании не названы.
+1 ASSO @I6273@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 SOUR @S5010@
+3 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+0 @I6277@ INDI
+1 NAME Пелагея Карпова
+2 GIVN Пелагея Карпова
+2 ROMN Pelageya Karpova
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Karpova
+2 SOUR @S5010@
+3 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 FAMS @F5854@
+1 BIRT
+2 DATE ABT 1858
+2 SOUR @S5010@
+3 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+2 NOTE Год оценён по возрасту в записи (17).
+1 RESI
+2 DATE 1875
+2 PLAC деревня Сергиева, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+1 SOUR @S5010@
+2 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+1 NOTE Венчание состоялось после январского рождения Анны, у которой мать записана как Варвара.
+1 SOUR @S5010@
+2 PAGE 1875, рождение жен. № 2, кадр 179
+0 @I6278@ INDI
+1 NAME Даниил Евсеев
+2 GIVN Даниил Евсеев
+2 ROMN Daniil Evseev
+3 TYPE Cyrillic transliteration
+3 GIVN Daniil Evseev
+2 SOUR @S5312@
+3 PAGE 1896, смерть муж. № 5, 6/8 февраля ст. ст., кадр 392
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 BIRT
+2 DATE ABT 1817
+2 SOUR @S5312@
+3 PAGE 1896, смерть муж. № 5, 6/8 февраля ст. ст., кадр 392
+2 NOTE Год оценён по возрасту в записи (79).
+1 DEAT
+2 DATE 18 FEB 1896
+2 SOUR @S5312@
+3 PAGE 1896, смерть муж. № 5, 6/8 февраля ст. ст., кадр 392
+1 BURI
+2 DATE 20 FEB 1896
+1 SOUR @S5312@
+2 PAGE 1896, смерть муж. № 5, 6/8 февраля ст. ст., кадр 392
+1 NOTE Лукьяново. Возраст совпадает с муж. № 104 в 1862 году. В выписке о смерти семья не указана.
+1 ASSO @I6269@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+2 SOUR @S5312@
+3 PAGE 1896, смерть муж. № 5, 6/8 февраля ст. ст., кадр 392
+0 @F5852@ FAM
+1 HUSB @I6269@
+1 WIFE @I6270@
+1 _STATUS CONFIRMED
+1 CHIL @I6271@
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 CHIL @I6272@
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 CHIL @I6273@
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 28
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 28
+0 @F5853@ FAM
+1 HUSB @I6274@
+1 WIFE @I6275@
+1 _STATUS CONFIRMED
+1 MARR
+2 DATE 12 MAY 1872
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+2 NOTE Оба первым браком.
+1 SOUR @S5010@
+2 PAGE 1872, венчание № 6, 30 апреля ст. ст., кадр 102
+0 @F5854@ FAM
+1 HUSB @I6276@
+1 WIFE @I6277@
+1 _STATUS CONFIRMED
+1 MARR
+2 DATE 9 NOV 1875
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+2 NOTE Оба первым браком.
+1 SOUR @S5010@
+2 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
 0 TRLR
