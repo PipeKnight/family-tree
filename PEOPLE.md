@@ -566,6 +566,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Петрович Лупашин | Grigory Petrovich Lupashin | Лупашин Григорий Петрович |
 | Григорий Потапович Глинский | Grigoriy Potapovich Glinskiy | Глинский Григорий Потапович |
 | Григорий Потапович Глинских | Grigoriy Potapovich Glinskikh | Глинских Григорий Потапович |
+| Григорий Прокопьевич Пирожков | Grigoriy Prokopyevich Pirozhkov | Пирожков Григорий Прокопьевич |
 | Григорий Степанов | Grigoriy Stepanov |  |
 | Григорий Степанов | Grigory Stepanov |  |
 | Григорий Степанов Горшков | Grigoriy Stepanov Gorshkov | Горшков Григорий Степанов |
@@ -1315,6 +1316,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Неонила Ефимова Масленикова | Neonila Efimova Maslenikova | Масленикова Неонила Ефимова |
 | Неонилла Исидорова | Neonilla Isidorova |  |
 | Нестор Евсевиевич Глинских | Nestor Evsevievich Glinskikh | Глинских Нестор Евсевиевич |
+| Неустроев | Neustroev |  |
 | Нефед Фролов | Nefed Frolov |  |
 | Никандр Григорьевич Неустроев | Nikandr Grigoryevich Neustroev | Неустроев Никандр Григорьевич |
 | Никанор Афанасьев Масленников | Nikanor Afanasev Maslennikov | Масленников Никанор Афанасьев |
@@ -1652,6 +1654,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Степан Минеевич Ревякин | Stepan Mineevich Revyakin | Ревякин Степан Минеевич |
 | Степан Михайлов Шпанов | Stepan Mihaylov Shpanov | Шпанов Степан Михайлов |
 | Степан Немыкин | Stepan Nemykin |  |
+| Степан Прокопьевич Пирожков | Stepan Prokopyevich Pirozhkov | Пирожков Степан Прокопьевич |
 | Степан Семёнов | Stepan Semyonov |  |
 | Степан Спиридонович Неустроев | Stepan Spiridonovich Neustroev | Неустроев Степан Спиридонович |
 | Степан Федорович Арсенов | Stepan Fedorovich Arsenov | Арсенов Степан Федорович |

@@ -58005,4 +58005,112 @@
 2 CONT Александр Неустроев и Владимир Гербер названы среди участников озеленения Талиновки 21 мая 1961 г.
 2 CONT В письме Илясовой упомянут В. Гербер. Отчества Александра нет в обеих заметках. Тождество требует проверки.
 1 NOTE https://www.lib.tsu.ru/mminfo/2020/000468190/1961/1961_064.pdf#page=2
+0 @I7090@ INDI
+1 NAME Имя неизвестно
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 _STATUS CONFIRMED
+1 FAMS @F6029@
+0 @I7091@ INDI
+1 NAME /Неустроев/
+2 SURN Неустроев
+2 ROMN /Neustroev/
+3 TYPE Cyrillic transliteration
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6908@
+1 FAMC @F6029@
+0 @F6029@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7090@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7091@
+2 SOUR @S6908@
+3 PAGE С. 2, «За наше счастье». Ученик Нарымской средней школы прямо упоминает свою мать. Её имя и фамилия не названы.
+1 SOUR @S6908@
+0 @S6908@ SOUR
+1 TITL «Ленинское знамя», Парабельский район, 27 февраля 1959 г., № 25 (1539), с. 2. «За наше счастье»
+1 PUBL Скан Научной библиотеки ТГУ. Подпись во второй колонке «Неустроев, ученик Нарымской средней школы».
+1 NOTE Перед фамилией в подписи нет инициала. Совпадение с Александром Неустроевым из Талиновки не установлено.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000468190/1959/1959_025.pdf#page=2
+0 @I7092@ INDI
+1 NAME Степан Прокопьевич /Пирожков/
+2 GIVN Степан Прокопьевич
+2 SURN Пирожков
+2 ROMN Stepan Prokopyevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Prokopyevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6909@
+1 SOUR @S6910@
+0 @S6909@ SOUR
+1 TITL «Ленинское знамя», Парабельский район, 25 июня 1959 г., № 76 (1590), с. 2. Д. Кучкин, Р. Корженко, «Дела и люди нашего участка»
+1 PUBL Скан Научной библиотеки ТГУ. На Чузиковском сплавучастке среди растасчиков назван Степан Пирожков. В статье упомянут рейд Прокоп.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000468190/1959/1959_076.pdf#page=2
+1 NOTE В № 58 (1572) от 14 мая 1959 г., с. 2, на том же участке упомянут Пирожков на растаске. Имя не указано, совпадение возможно.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000468190/1959/1959_058.pdf#page=2
+1 NOTE Происхождение и связь с Пирожковыми Кудрявчика неизвестны.
+0 @S6910@ SOUR
+1 TITL «Ленинское знамя», Парабельский район, 7 ноября 1959 г., № 134, с. 4, пункт 22
+1 PUBL Скан Научной библиотеки ТГУ. В перечне благодарностей названы имя и отчество рабочего Чузиковского сплавучастка.
+1 NOTE В строке «Пирожкову Степану Прокопьевичу». Совпадают имя, фамилия, участок и год июньской публикации.
+1 NOTE https://www.lib.tsu.ru/mminfo/2020/000468190/1959/1959_134.pdf#page=4
+0 @I7093@ INDI
+1 NAME Григорий Прокопьевич /Пирожков/
+2 GIVN Григорий Прокопьевич
+2 SURN Пирожков
+2 ROMN Grigoriy Prokopyevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Prokopyevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6911@
+0 @I7094@ INDI
+1 NAME Степан Прокопьевич /Пирожков/
+2 GIVN Степан Прокопьевич
+2 SURN Пирожков
+2 ROMN Stepan Prokopyevich /Pirozhkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Prokopyevich
+3 SURN Pirozhkov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6912@
+1 SOUR @S6913@
+1 ASSO @I7092@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S6910@
+2 SOUR @S6912@
+1 ASSO @I7093@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S6911@
+2 SOUR @S6912@
+0 @S6911@ SOUR
+1 TITL ОБД «Мемориал», № 6514125. Григорий Прокопьевич Пирожков. Указатель к донесению 144-й сд № 28906 от 9 марта 1945 г.
+1 PUBL ЦАМО, ф. 58, оп. 18003, д. 297. Кадр 32 по ссылке из карточки, изображение не загрузилось.
+1 NOTE Год рождения 1922. Пропал без вести 14 января 1945 г. Младший сержант.
+1 NOTE В указателе «Киончинский с/с, д. Кудрявчик», Парабельский район. Призыв 28 сентября 1944 г., Парбигский РВК.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=6514125
+1 NOTE https://obd-memorial.ru/html/info.htm?id=6513835&p=32
+0 @S6912@ SOUR
+1 TITL Степан Прокопьевич Пирожков. ЦАМО, картотека награждений, шкаф 68, ящик 2. Указатель POISK.RE, № 1101069162
+1 NOTE 1924 г. р. Старший сержант, с 1942 г. на службе.
+1 NOTE Место рождения в указателе «с. Кудрявчик», Парбигский район. Родство с Григорием возможно по отчеству, месту рождения и годам.
+1 NOTE https://poisk.re/awards/cards/1101069162
+0 @S6913@ SOUR
+1 TITL Степан Прокопьевич Пирожков. «Дорога памяти», указатель POISK.RE, № 2812089
+1 NOTE Дата 20 июля 1924 г., Кудрявчик, 395-я стрелковая дивизия. Дата окончания службы не доказывает дату смерти.
+1 NOTE https://poisk.re/way/2812089
+1 NOTE В юбилейной картотеке у полного тёзки 1924 г. указано Горбуново. Тождество не установлено.
+1 NOTE https://poisk.re/awards/anniversaries/1519971866
 0 TRLR
