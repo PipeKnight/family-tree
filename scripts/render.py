@@ -174,6 +174,8 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Mayurovo veteran, Novaya Zhizn, 19 February 2000 (S7019).
+    "@I7154@": {"DATE": "1924", "PLAC": "Маюрово"},
     # Novosibirsk election commission, district 171, 1963 (S7016). Year only.
     "@I7152@": {"DATE": "1928"},
     # Bezsonov family, Novosibirsk Book of Memory, vol. 3, entry 1875224. Years only.
@@ -581,7 +583,8 @@ def public_mode(node, key, source_refs=()):
                     or citation.children or citation.value not in source_refs
                     or citation.value != REVIEWED_DEATH_NOTICES.get(node.xref)):
                 raise ValueError(f"{key}: invalid death notice")
-        elif mode == "NAMEONLY" and item.tag == "FAMC" and item.children:
+        elif (item.tag == "FAMC" and item.children and (mode == "NAMEONLY" or
+                (mode == "MASKED" and names[0].value == "Имя неизвестно"))):
             # One fixed marker only. No private text or other nested fields.
             pedi = item.children[0]
             if (not XREF.fullmatch(item.value) or len(item.children) != 1 or

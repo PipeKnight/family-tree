@@ -37,8 +37,16 @@ class BurialModelTests(unittest.TestCase):
             "p1402": "Федор Павлович Немыкин",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
-            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218",
+            "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2392", "p2195", "p2199", "p2206", "p2214", "p2218",
         })
+        # The Book of Memory specifies only the country of burial. Keep the 2000 veteran separate.
+        self.assertEqual(people["p2392"]["name"], "Николай Михайлович Неустроев")
+        self.assertEqual(people["p2392"]["burial"], {"date": "", "place": "Венгрия"})
+        self.assertEqual(people["p2392"]["death"], {"date": "14 DEC 1944", "place": ""})
+        self.assertEqual(people["p2464"]["name"], people["p2392"]["name"])
+        self.assertEqual(people["p2464"]["birth"], {"date": "1924", "place": "Маюрово"})
+        self.assertEqual(people["p2464"]["burial"], {"date": "", "place": ""})
+        self.assertEqual(people["p2464"]["death"], {"date": "", "place": ""})
         # OBD 3568149 and 1151536956 disagree on the dates and burial localities.
         for key, born, died, village in (
             ("p2195", "1908", "28 NOV 1943", "Высокое"),

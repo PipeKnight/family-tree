@@ -647,6 +647,16 @@ class RendererTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.build(data.replace("2 PEDI other", bad))
 
+    def test_unnamed_household_child_has_only_fixed_membership(self):
+        data = self.example.replace("1 NAME Аглая /Вымышленная/\n1 BIRT\n2 DATE 2 OCT 1871",
+                                    "1 NAME Имя неизвестно\n1 _PUBLIC_MODE MASKED")
+        data = data.replace("1 FAMC @DF1@", "1 FAMC @DF1@\n2 PEDI other")
+        tree = self.build(data)
+        self.assertEqual(tree["families"]["f1"]["householdChildren"], ["p3"])
+        for bad in ["2 NOTE private", "2 PEDI other\n3 NOTE private", "2 PEDI birth", "2 PEDI other\n2 PEDI other"]:
+            with self.assertRaises(ValueError):
+                self.build(data.replace("2 PEDI other", bad))
+
     def test_nameonly_can_have_no_known_surname(self):
         old = "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         new = ("1 NAME Зоя\n2 GIVN Зоя\n2 ROMN Zoya\n"

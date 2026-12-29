@@ -502,6 +502,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Владимир Николаевич Безсонов | Vladimir Nikolaevich Bezsonov | Безсонов Владимир Николаевич |
 | Владимир Николаевич Немыкин | Vladimir Nikolaevich Nemykin | Немыкин Владимир Николаевич |
 | Владимир Обозный |  |  |
+| Владимир Петрович Неустроев | Vladimir Petrovich Neustroev | Неустроев Владимир Петрович |
 | Владимир Сидорович Колбин | Vladimir Sidorovich Kolbin | Колбин Владимир Сидорович |
 | Володя Неустроев | Volodya Neustroev |  |
 | Всеволод Алексеев Меринов | Vsevolod Alekseev Merinov | Меринов Всеволод Алексеев |
@@ -1208,6 +1209,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марфа Карпова Жданова | Marfa Karpova Zhdanova | Жданова Марфа Карпова |
 | Марфа Константиновна Ломанова | Marfa Konstantinovna Lomanova | Ломанова Марфа Константиновна |
 | Марфа Петрова | Marfa Petrova |  |
+| Марфа Петровна | Marfa Petrovna |  |
 | Марфа Фоминична Ипокова | Marfa Fominichna Ipokova | Ипокова Марфа Фоминична |
 | Марья | Marya |  |
 | Марья Григорьева | Marya Grigoreva |  |
@@ -1282,6 +1284,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Павлов | Mikhail Pavlov |  |
 | Михаил Петрович Неустроев | Mikhail Petrovich Neustroev | Неустроев Михаил Петрович |
 | Михаил Сергиевич Кулагин | Mikhail Sergievich | Кулагин Михаил Сергиевич |
+| Михаил Устинович | Mikhail Ustinovich |  |
 | Михаил Устинович Неустроев | Mikhail Ustinovich Neustroev | Неустроев Михаил Устинович |
 | Михаил Федорович Матвеев | Mikhail Fedorovich Matveev | Матвеев Михаил Федорович |
 | Михаил Филиппович Немыкин | Mikhail Filippovich Nemykin | Немыкин Михаил Филиппович |

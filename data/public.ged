@@ -34965,6 +34965,7 @@
 1 SOUR @S6000@
 1 SOUR @S6644@
 1 FAMC @F5830@
+1 SOUR @S7024@
 0 @I6351@ INDI
 1 NAME Тамара Леонидовна /Неустроева/
 2 GIVN Тамара Леонидовна
@@ -35078,6 +35079,8 @@
 1 SOUR @S7007@
 1 SOUR @S7008@
 1 SOUR @S7009@
+1 SOUR @S7022@
+1 SOUR @S7023@
 0 @I6355@ INDI
 1 NAME Олег Александрович /Немыкин/
 2 GIVN Олег Александрович
@@ -35341,6 +35344,7 @@
 2 SOUR @S6134@
 2 SOUR @S6052@
 2 SOUR @S6053@
+1 SOUR @S7025@
 0 @I6374@ INDI
 1 NAME Татьяна Ивановна /Неустроева/
 2 GIVN Татьяна Ивановна
@@ -35460,6 +35464,7 @@
 1 SOUR @S6633@
 1 SOUR @S6634@
 1 SOUR @S6643@
+1 SOUR @S7020@
 0 @I6382@ INDI
 1 NAME Имя неизвестно
 1 _STATUS CONFIRMED
@@ -49237,7 +49242,7 @@
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2013/036/5/
 0 @S6632@ SOUR
 1 TITL «Новая жизнь», Сузун, 2018, № 26, с. 6. Награждение медработников
-1 PUBL Распознанный текст НГОНБ. 28 июня. Галина Александровна Неустроева, старшая медсестра акушерско-гинекологического отделения.
+1 PUBL Скан НГОНБ. 28 июня. Подпись к снимку. Галина Александровна Неустроева, старшая медсестра акушерско-гинекологического отделения.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2018/026/6/
 0 @S6633@ SOUR
 1 TITL «Новая жизнь», Сузун, 2018, № 39, кадр 14. Поздравление Сузунской ЦРБ
@@ -57841,6 +57846,11 @@
 2 SOUR @S6883@
 1 NOTE Указание места рождения в областной книге — «с. Майюрове». Призван Сузунским РВК 18 августа 1942.
 2 SOUR @S6883@
+1 BURI
+2 PLAC Венгрия
+1 NOTE 30-я гвардейская механизированная бригада. У ветерана из очерка 2000 г. другая дата призыва. Он вернулся с войны.
+2 SOUR @S6883@
+2 SOUR @S7019@
 0 @I7083@ INDI
 1 NAME Петр Захарович /Неустроев/
 2 GIVN Петр Захарович
@@ -58095,7 +58105,8 @@
 0 @S6883@ SOUR
 1 TITL Новосибирская книга памяти. Неустроев Николай Михайлович, 1924
 1 PUBL Электронная запись. Место по изданию «с. Майюрове». Призван Сузунским РВК 18 августа 1942.
-1 NOTE Умер от ран 14 декабря 1944 г.
+1 NOTE Старший сержант, 30-я гв. мехбр. Умер от ран 14 декабря 1944 г. Похоронен в Венгрии. Населённый пункт не указан.
+1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=НЕУСТРОЕВ&fullname%5B%5D=НИКОЛАЙ&fullname%5B%5D=МИХАЙЛОВИЧ&brithday=&type%5B%5D=2&type%5B%5D=1
 1 NOTE В публикации «Майюрове». Требуется сверка названия с документом.
 1 NOTE https://sibmemorial.ru/search/?fullname%5B%5D=%D0%9D%D0%95%D0%A3%D0%A1%D0%A2%D0%A0%D0%9E%D0%95%D0%92&fullname%5B%5D=&fullname%5B%5D=&brithday=&type%5B%5D=2
 0 @S6884@ SOUR
@@ -59780,4 +59791,132 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7018@
+0 @S7019@ SOUR
+1 TITL «Новая жизнь», Сузун, 2000, № 8, с. 3. 19 февраля. А. Маштаков, «Был смел в бою, работал от души…»
+1 PUBL Скан НГОНБ. Николай Михайлович Неустроев родился в Маюрове в 1924 г. Его отец Михаил Устинович, мать Марфа Петровна.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2000/008/3/
+1 NOTE Родители в первой колонке. Призыв 13 августа 1942 г., демобилизация 4 февраля 1947 г. Женился и воспитал сына и дочь.
+0 @S7020@ SOUR
+1 TITL «Новая жизнь», Сузун, 2000, № 47, с. 9. 18 ноября. Кандидаты в депутаты Сузунского поселкового Совета, округ № 11
+1 PUBL Скан НГОНБ. Галина Александровна Неустроева, старшая медсестра акушерско-гинекологического отделения Сузунской ЦРБ.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2000/047/9/
+0 @S7021@ SOUR
+1 TITL «Новая жизнь», Сузун, 2000, № 5, с. 4. 29 января. Подпись к снимку В. Москвина
+1 PUBL Скан НГОНБ. Владимир Петрович Неустроев окончил школу в Маюрове, работал в хозяйстве инженером по трудоёмким работам.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2000/005/4/
+0 @S7022@ SOUR
+1 TITL «Новая жизнь», Сузун, 2000, № 13, с. 1. 25 марта. «Избран новый директор»
+1 PUBL Скан НГОНБ. 17 марта с отчётом выступил главный агроном АО «Маюровское» Александр Филиппович Немыкин.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2000/013/
+0 @S7023@ SOUR
+1 TITL «Новая жизнь», Сузун, 2000, № 28, с. 4. 8 июля. «Закладывают сенаж»
+1 PUBL Скан НГОНБ. Александр Филиппович Немыкин, главный агроном АО «Маюровское».
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2000/028/4/
+0 @S7024@ SOUR
+1 TITL «Новая жизнь», Сузун, 2000, № 16, с. 4. 15 апреля. «Вырваться из плена проблем»
+1 PUBL Скан НГОНБ. В беседе с главным зоотехником АО «Шарчинское» среди доярок Плоского названа Ольга Васильевна Неустроева.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2000/016/4/
+0 @S7025@ SOUR
+1 TITL «Новая жизнь», Сузун, 2000, № 33, с. 3. 12 августа. Беседа с руководителем Сузунской МПМК-1
+1 PUBL Скан НГОНБ. С. М. Неустроев среди каменщиков МПМК-1. Сопоставление по инициалам и предприятию, имя в статье не раскрыто.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2000/033/3/
+0 @I7154@ INDI
+1 NAME Николай Михайлович /Неустроев/
+2 GIVN Николай Михайлович
+2 SURN Неустроев
+2 ROMN Nikolay Mikhaylovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Mikhaylovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7019@
+1 FAMC @F6047@
+1 FAMS @F6048@
+1 FAMS @F6049@
+1 BIRT
+2 DATE 1924
+2 PLAC Маюрово
+0 @I7155@ INDI
+1 NAME Михаил Устинович
+2 GIVN Михаил Устинович
+2 ROMN Mikhail Ustinovich
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ustinovich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7019@
+1 FAMS @F6047@
+0 @I7156@ INDI
+1 NAME Марфа Петровна
+2 GIVN Марфа Петровна
+2 ROMN Marfa Petrovna
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Petrovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7019@
+1 FAMS @F6047@
+0 @I7157@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6048@
+0 @I7158@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6049@
+2 PEDI other
+0 @I7159@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMC @F6049@
+2 PEDI other
+0 @I7160@ INDI
+1 NAME Владимир Петрович /Неустроев/
+2 GIVN Владимир Петрович
+2 SURN Неустроев
+2 ROMN Vladimir Petrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Petrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7021@
+0 @F6047@ FAM
+1 HUSB @I7155@
+1 WIFE @I7156@
+1 CHIL @I7154@
+2 SOUR @S7019@
+3 PAGE С. 3, первая колонка очерка. Прямо названы отец и мать Николая. Их фамилии не приведены.
+1 _STATUS CONFIRMED
+1 SOUR @S7019@
+0 @F6048@ FAM
+1 HUSB @I7154@
+1 WIFE @I7157@
+1 MARR Y
+2 SOUR @S7019@
+3 PAGE С. 3. После демобилизации женился. Имя жены не указано.
+1 _STATUS CONFIRMED
+1 SOUR @S7019@
+0 @F6049@ FAM
+1 HUSB @I7154@
+1 CHIL @I7158@
+2 SOUR @S7019@
+3 PAGE С. 3. Воспитал сына. Имя и происхождение не указаны.
+1 CHIL @I7159@
+2 SOUR @S7019@
+3 PAGE С. 3. Воспитал дочь. Имя и происхождение не указаны.
+1 _STATUS CONFIRMED
+1 SOUR @S7019@
+1 NOTE Дети, которых воспитал Николай. Биологическое родство не установлено. Мать не названа.
 0 TRLR
