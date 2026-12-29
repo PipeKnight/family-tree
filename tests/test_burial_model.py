@@ -37,7 +37,7 @@ class BurialModelTests(unittest.TestCase):
             "p1402": "Федор Павлович Немыкин",
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
-            "p2605", "p2633", "p2636",
+            "p2605", "p2633", "p2636", "p2665",
             "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2392", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
         })
         for ref, place, day in (
@@ -48,6 +48,14 @@ class BurialModelTests(unittest.TestCase):
             self.assertEqual(people[ref]["burial"], {"date": "", "place": place})
         # The missing-person report for the soldier of the 98th division gives no death.
         self.assertEqual(people["p2635"]["death"], {"date": "", "place": ""})
+        # Separate the loss report from the postwar household and the June 1945 award.
+        self.assertEqual(people["p2665"]["death"], {"date": "11 FEB 1944", "place": ""})
+        self.assertEqual(people["p2665"]["burial"], {
+            "date": "", "place": "близ деревни Новики, Лиозненский район, Витебская область, Белорусская ССР",
+        })
+        for ref in ("p2649", "p2658", "p2666"):
+            self.assertEqual(people[ref]["death"], {"date": "", "place": ""})
+            self.assertEqual(people[ref]["burial"], {"date": "", "place": ""})
         # Both died on the same day. Neither a death place nor a burial is known.
         self.assertEqual(people["p2438"]["birth"]["date"], "BET 1921 AND 1922")
         self.assertFalse(people["p2439"]["birth"]["date"])
