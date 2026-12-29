@@ -1397,6 +1397,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Лаврентьевна Горбанова | Mariya Lavrentyevna Gorbanova | Горбанова Мария Лаврентьевна |
 | Мария Максимова | Mariya Maksimova |  |
 | Мария Максимовна Шадрина | Mariya Maksimovna Shadrina | Шадрина Мария Максимовна |
+| Мария Минеевна Путинцева | Mariya Mineevna Putintseva | Путинцева Мария Минеевна |
 | Мария Никитична | Mariya Nikitichna |  |
 | Мария Никифоровна Неустроева | Mariya Nikiforovna Neustroeva | Неустроева Мария Никифоровна |
 | Мария Николаевна | Mariya Nikolaevna |  |
