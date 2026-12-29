@@ -51,6 +51,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
 | Александр Максимович Маслеников | Aleksandr Maksimovich Maslenikov | Маслеников Александр Максимович |
 | Александр Максимович Масленников | Aleksandr Maksimovich Maslennikov | Масленников Александр Максимович |
+| Александр Матвеевич Шеншин | Aleksandr Matveevich Shenshin | Шеншин Александр Матвеевич |
 | Александр Михайлов Шпанов | Aleksandr Mihaylov Shpanov | Шпанов Александр Михайлов |
 | Александр Николаев | Aleksandr Nikolaev |  |
 | Александр Николаев | Aleksandr Nikolayev |  |
@@ -201,6 +202,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентина Покровская |  |  |
 | Валерий Валентинович Масленников | Valerii Valentinovich Maslennikov | Масленников Валерий Валентинович |
 | Варвара | Varvara |  |
+| Варвара Акинфова | Varvara Akinfova |  |
 | Варвара Анисимова | Varvara Anisimova |  |
 | Варвара Григорьева | Varvara Grigoreva |  |
 | Варвара Дмитриева | Varvara Dmitrieva |  |
@@ -340,6 +342,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
 | Дмитрий Покровский |  |  |
 | Дмитрий Сергеев | Dmitriy Sergeev |  |
+| Дмитрий Сергеевич Лужин | Dmitriy Sergeevich Luzhin | Лужин Дмитрий Сергеевич |
 | Дмитрий Степанов | Dmitriy Stepanov |  |
 | Домника Николаевна | Domnika Nikolaevna |  |
 | Дорофей Феодоров | Dorofey Feodorov |  |
@@ -390,6 +393,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Егор Павлов Сапожников | Egor Pavlov Sapozhnikov | Сапожников Егор Павлов |
 | Екатерина Алексеевна Волкова | Ekaterina Alekseevna Volkova | Волкова Екатерина Алексеевна |
 | Екатерина Андреева | Ekaterina Andreeva |  |
+| Екатерина Васильевна Акинфова | Ekaterina Vasilyevna Akinfova | Акинфова Екатерина Васильевна |
+| Екатерина Васильевна Шеншина | Ekaterina Vasilyevna Shenshina | Шеншина Екатерина Васильевна |
 | Екатерина Карпова | Ekaterina Karpova |  |
 | Екатерина Максимовна Масленникова | Ekaterina Maksimovna | Масленникова Екатерина Максимовна |
 | Екатерина Михайлова Шпанова | Ekaterina Mihaylova Shpanova | Шпанова Екатерина Михайлова |
@@ -402,6 +407,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елена Никифоровна Киркина | Elena Nikiforovna Kirkina | Киркина Елена Никифоровна |
 | Елена Степанова | Elena Stepanova |  |
 | Елена Феодоровна | Elena Feodorovna |  |
+| Елизавета Васильевна Акинфова | Elizaveta Vasilyevna Akinfova | Акинфова Елизавета Васильевна |
+| Елизавета Васильевна Лужина | Elizaveta Vasilyevna Luzhina | Лужина Елизавета Васильевна |
 | Елизавета Григорьевна Барышникова |  | Барышникова Елизавета Григорьевна |
 | Елизавета Григорьевна Горшкова | Elizaveta Grigoryevna Gorshkova | Горшкова Елизавета Григорьевна |
 | Елизавета Кайкова | Elizaveta Kaikova |  |
@@ -457,6 +464,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Давыдов Фокин | Ivan Davydov Fokin | Фокин Иван Давыдов |
 | Иван Дмитриев | Ivan Dmitriev |  |
 | Иван Дмитриевич Болотов | Ivan Dmitrievich Bolotov | Болотов Иван Дмитриевич |
+| Иван Дмитриевич Лужин | Ivan Dmitrievich Luzhin | Лужин Иван Дмитриевич |
 | Иван Елизарович Сухарев | Ivan Elizarovich Sukharev | Сухарев Иван Елизарович |
 | Иван Ермилов | Ivan Ermilov |  |
 | Иван Ермилов Сурков | Ivan Ermilov Surkov | Сурков Иван Ермилов |

@@ -29420,4 +29420,160 @@
 2 SOUR @S880023@
 3 PAGE Л. 116, № 227, кадр 120. Мусатовы. В прошении названы сыновья, пары различаются по фамилиям и отчествам.
 1 SOUR @S880023@
+0 @S880031@ SOUR
+1 TITL А. В. Тюстин, И. С. Шишкин. Славу Пензы умножившие. Т. 1. Пенза, 2012. С. 204
+1 PUBL Биографический справочник. Статья об Иване Дмитриевиче Лужине, вторая и третья колонки.
+1 NOTE https://dl.liblermont.ru/DL/shishkin/PenzaPersonaliya_I.pdf/download#page=203
+0 @S880032@ SOUR
+1 TITL А. И. Дворжанский. История Пензенской епархии. Кн. IV. Пенза, 2023. С. 166–167, 206
+1 PUBL Прошение Елизаветы Васильевны Лужиной, урождённой Акинфовой. Прим. 345. ГАПО, ф. 182, оп. 1, д. 656, л. 327–327 об. По публикации.
+1 NOTE https://dl.liblermont.ru/DL/June_25/Istoriya_Penzenskoj_eparhii_kn4.pdf/download#page=167
+0 @S880033@ SOUR
+1 TITL ГАПО. Указатель ревизских сказок, ф. 60, оп. 4. Базарная Кеньша и Чирково
+1 PUBL Именной указатель владельцев. В нём приведены инициалы. Семейные связи взяты из биографического справочника.
+1 NOTE Базарная Кеньша. Е. В. Лужина. Д. 147, л. 233. Д. 175, л. 120. Д. 228, л. 903. Д. 311, л. 852. И. Д. Лужин. Д. 408, л. 751.
+1 NOTE Чирково. Е. В. Шеншина. Д. 147, л. 271. Д. 178, л. 510. Д. 225, л. 204. Д. 317, л. 285. А. М. Шеншин. Д. 148, л. 163.
+1 NOTE https://arhivpnz.ru/upload/iblock/566/sqjxd33xlhx7o9mkzdlwt1zqi3zu8hhh/РЕВИЗСКИЕ%20СКАЗКИ.xlsx
+0 @S880034@ SOUR
+1 TITL Роспись Лужиных на форуме СВРТ. Позиции 012.006 и 017.012
+1 PUBL Генеалогическая публикация. Вариант написания Акинфиева. Даты расходятся с пензенским справочником.
+1 NOTE https://forum.svrt.ru/topic/11142-лужины/
+0 @S880035@ SOUR
+1 TITL Родовод. Дерево № 1608142. Варвара Васильева дочь Акинфиева
+1 PUBL Поисковая выдержка из пользовательского дерева. Альтернативная версия брака Шеншина требует проверки.
+1 NOTE https://ru.rodovid.org/wk/Служебная:Tree/1608142
+0 @I6283@ INDI
+1 NAME Елизавета Васильевна /Лужина/
+2 GIVN Елизавета Васильевна
+2 SURN Лужина
+2 ROMN Elizaveta Vasilyevna /Luzhina/
+3 TYPE Cyrillic transliteration
+3 GIVN Elizaveta Vasilyevna
+3 SURN Luzhina
+1 NAME Елизавета Васильевна /Акинфова/
+2 TYPE maiden
+2 GIVN Елизавета Васильевна
+2 SURN Акинфова
+2 ROMN Elizaveta Vasilyevna /Akinfova/
+3 TYPE Cyrillic transliteration
+3 GIVN Elizaveta Vasilyevna
+3 SURN Akinfova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880031@
+1 SOUR @S880032@
+1 SOUR @S880033@
+1 SOUR @S880034@
+1 FAMS @F5965@
+1 FAMC @F5966@
+0 @I6284@ INDI
+1 NAME Дмитрий Сергеевич /Лужин/
+2 GIVN Дмитрий Сергеевич
+2 SURN Лужин
+2 ROMN Dmitriy Sergeevich /Luzhin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Sergeevich
+3 SURN Luzhin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880031@
+1 SOUR @S880034@
+1 FAMS @F5965@
+0 @I6285@ INDI
+1 NAME Иван Дмитриевич /Лужин/
+2 GIVN Иван Дмитриевич
+2 SURN Лужин
+2 ROMN Ivan Dmitrievich /Luzhin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dmitrievich
+3 SURN Luzhin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880031@
+1 SOUR @S880033@
+1 SOUR @S880034@
+1 FAMC @F5965@
+0 @I6286@ INDI
+1 NAME Варвара /Акинфова/
+2 GIVN Варвара
+2 SURN Акинфова
+2 ROMN Varvara /Akinfova/
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara
+3 SURN Akinfova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880031@
+1 SOUR @S880034@
+1 FAMC @F5966@
+0 @I6287@ INDI
+1 NAME Екатерина Васильевна /Шеншина/
+2 GIVN Екатерина Васильевна
+2 SURN Шеншина
+2 ROMN Ekaterina Vasilyevna /Shenshina/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Vasilyevna
+3 SURN Shenshina
+1 NAME Екатерина Васильевна /Акинфова/
+2 TYPE maiden
+2 GIVN Екатерина Васильевна
+2 SURN Акинфова
+2 ROMN Ekaterina Vasilyevna /Akinfova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Vasilyevna
+3 SURN Akinfova
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880031@
+1 SOUR @S880033@
+1 SOUR @S880034@
+1 FAMC @F5966@
+1 FAMS @F5967@
+0 @I6288@ INDI
+1 NAME Александр Матвеевич /Шеншин/
+2 GIVN Александр Матвеевич
+2 SURN Шеншин
+2 ROMN Aleksandr Matveevich /Shenshin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Matveevich
+3 SURN Shenshin
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S880031@
+1 SOUR @S880033@
+1 FAMS @F5967@
+0 @F5965@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6284@
+1 WIFE @I6283@
+1 CHIL @I6285@
+2 SOUR @S880031@
+3 PAGE С. 204. Названы отец Ивана, Дмитрий Сергеевич Лужин, и его жена Елизавета Васильевна Акинфова.
+2 SOUR @S880034@
+3 PAGE № 017.012, сын в семье № 012.006.
+1 SOUR @S880031@
+2 PAGE С. 204. Дмитрий Сергеевич женат на Елизавете Васильевне Акинфовой.
+0 @F5966@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I6283@
+1 CHIL @I6286@
+1 CHIL @I6287@
+1 SOUR @S880031@
+2 PAGE С. 204. Варвара и Екатерина прямо названы сёстрами Елизаветы. Родители в эту группу не внесены.
+0 @F5967@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6288@
+1 WIFE @I6287@
+1 SOUR @S880031@
+2 PAGE С. 204. Екатерина Васильевна названа женой бригадира Александра Матвеевича Шеншина.
+1 SOUR @S880034@
+2 PAGE № 012.006. В росписи супругой также названа Екатерина.
+1 NOTE В дереве «Родовод» № 1608142 супругой названа Варвара. Связь с Екатериной дана по справочнику. Для проверки нужна запись о венчании.
+2 SOUR @S880035@
 0 TRLR
