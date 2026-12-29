@@ -407,6 +407,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евменида | Evmenida |  |
 | Евменида Иванова | Evmenida Ivanova |  |
 | Евсевий Гаврилович Кулагин | Evseviy Gavrilovich | Кулагин Евсевий Гаврилович |
+| Евсегней Ермилов | Evsegney Ermilov |  |
 | Евсей | Evsey |  |
 | Евсей Иванов | Evsey Ivanov |  |
 | Евсий Феодорович | Evsiy Feodorovich |  |
