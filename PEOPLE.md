@@ -478,6 +478,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Васильевич Барышников | Vasiliy Vasilyevich | Барышников Василий Васильевич |
 | Василий Васильевич Глинских | Vasiliy Vasilyevich Glinskikh | Глинских Василий Васильевич |
 | Василий Васильевич Неустроев | Vasiliy Vasilevich Neustroev | Неустроев Василий Васильевич |
+| Василий Герасимович Коробкин | Vasiliy Gerasimovich Korobkin | Коробкин Василий Герасимович |
 | Василий Григорьев | Vasiliy Grigoryev |  |
 | Василий Гриднев |  |  |
 | Василий Дмитриев | Vasiliy Dmitriyev |  |
@@ -486,6 +487,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Ефимов | Vasiliy Efimov |  |
 | Василий Ефимов Маслеников | Vasily Efimov Maslenikov | Маслеников Василий Ефимов |
 | Василий Ефимович Барышников | Vasiliy Efimovich Baryshnikov | Барышников Василий Ефимович |
+| Василий Ефимович Коробкин | Vasiliy Efimovich Korobkin | Коробкин Василий Ефимович |
 | Василий Иванов | Vasiliy Ivanov |  |
 | Василий Иванов Кузнецов | Vasiliy Ivanov Kuznetsov | Кузнецов Василий Иванов |
 | Василий Иванов Меринов | Vasilii Ivanov Merinov | Меринов Василий Иванов |
@@ -910,6 +912,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ермил Петров | Ermil Petrov |  |
 | Ермил Родионов | Ermil Rodionov |  |
 | Ефим Александров | Efim Aleksandrov |  |
+| Ефим Андреевич Коробкин | Efim Andreevich Korobkin | Коробкин Ефим Андреевич |
 | Ефим Афанасьев | Efim Afanasyev |  |
 | Ефим Ефимов Маслеников | Efim Efimov Maslenikov | Маслеников Ефим Ефимов |
 | Ефим Ефимович Маслеников | Efim Efimovich Maslenikov | Маслеников Ефим Ефимович |
