@@ -1007,6 +1007,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Иванович Лупашин | Mikhail Ivanovich Lupashin | Лупашин Михаил Иванович |
 | Михаил Иванович Масленников | Mikhail Ivanovich Maslennikov | Масленников Михаил Иванович |
 | Михаил Кузьмич Мельников | Mikhail Kuzmich Melnikov | Мельников Михаил Кузьмич |
+| Михаил Лупашин | Mikhail Lupashin |  |
 | Михаил Михайлов Шпанов | Mihail Mihaylov Shpanov | Шпанов Михаил Михайлов |
 | Михаил Никифорович | Mikhail Nikiforovich |  |
 | Михаил Николаевич | Mikhail Nikolayevich |  |

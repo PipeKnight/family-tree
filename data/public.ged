@@ -41976,4 +41976,27 @@
 2 SOUR @S880068@
 2 SOUR @S880084@
 2 SOUR @S880091@
+0 @S880108@ SOUR
+1 TITL РГВИА. Именной список потерь 5-го Финляндского стрелкового полка
+1 PUBL Ф. 16196, оп. 1, д. 830, л. 119 и разворот с пометой 124, № 112. Входящий № 1569.
+1 NOTE Михаил Лупашин, стрелок 3-й роты. Номер роты повторён после № 111. Отчество не указано.
+1 NOTE https://gwar.mil.ru/heroes/document/10000795/?page_id=10257886
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14846050/
+0 @I6518@ INDI
+1 NAME Михаил /Лупашин/
+2 GIVN Михаил
+2 SURN Лупашин
+2 ROMN Mikhail /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail
+3 SURN Lupashin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S880108@
+1 ASSO @I5501@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S880108@
+2 SOUR @S880085@
 0 TRLR
