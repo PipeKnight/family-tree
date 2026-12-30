@@ -346,6 +346,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
 | Владимир Николаев | Vladimir Nikolayev |  |
 | Владимир Обозный |  |  |
+| Влас Алексеев | Vlas Alekseev |  |
 | Всеволод Александрович Горемыкин | Vsevolod Aleksandrovich Goremykin | Горемыкин Всеволод Александрович |
 | Гавриил | Gavriil |  |
 | Гавриил Александрович Молчанов | Gavriil Aleksandrovich Molchanov | Молчанов Гавриил Александрович |
@@ -643,6 +644,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Львов Шеншин | Ivan Lvov Shenshin | Шеншин Иван Львов |
 | Иван Львович Шишкин | Ivan Lvovich Shishkin | Шишкин Иван Львович |
 | Иван Максимов Масленников | Ivan Maksimov Maslennikov | Масленников Иван Максимов |
+| Иван Марков | Ivan Markov |  |
 | Иван Михайлов | Ivan Mikhaylov |  |
 | Иван Нефедов | Ivan Nefedov |  |
 | Иван Никитич | Ivan Nikitich |  |
@@ -691,6 +693,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Илья Ермилов | Ilya Ermilov |  |
 | Илья Петров | Ilya Petrov |  |
 | Илья Савельев Маслеников | Ilya Savelev Maslenikov | Маслеников Илья Савельев |
+| Илья Степанов | Ilya Stepanov |  |
 | Илья Фёдоров | Ilya Fyodorov |  |
 | Имя неизвестно |  |  |
 | Имя неизвестно | Imya neizvestno |  |
@@ -873,6 +876,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Фёдоровна Меринова | Mariya Fyodorovna Merinova | Меринова Мария Фёдоровна |
 | Марк Степанов | Mark Stepanov |  |
 | Маркей Иванов | Markey Ivanov |  |
+| Марко | Marko |  |
 | Мартин Степанов | Martin Stepanov |  |
 | Мартин Стефанов | Martin Stefanov |  |
 | Мартын Степанов | Martyn Stepanov |  |
@@ -913,7 +917,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Матвей Савельев Маслеников | Matvei Savelev Maslenikov | Маслеников Матвей Савельев |
 | Матвей Савельевич Маслеников | Matvei Savelevich Maslenikov | Маслеников Матвей Савельевич |
 | Матвей Фёдоров | Matvey Fyodorov |  |
+| Матрена | Matrena |  |
 | Матрена Аврамова | Matrena Avramova |  |
+| Матрена Алексеева | Matrena Alekseeva |  |
 | Матрена Андреевна Лупашина | Matrena Andreevna Lupashina | Лупашина Матрена Андреевна |
 | Матрена Васильева Щекалева | Matrena Vasilyeva Shchekaleva | Щекалева Матрена Васильева |
 | Матрена Никитина | Matrena Nikitina |  |
@@ -962,6 +968,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаил Шпанов | Mihail Shpanov |  |
 | Михаило Сидоров Сапожников | Mikhailo Sidorov Sapozhnikov | Сапожников Михаило Сидоров |
+| Михайла Алексеев | Mikhayla Alekseev |  |
 | Михайла Васильев | Mikhayla Vasilev |  |
 | Михайла Дорофеев | Mikhayla Dorofeev |  |
 | Надежда | Nadezhda |  |
