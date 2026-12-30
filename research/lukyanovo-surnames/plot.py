@@ -66,7 +66,7 @@ def plot_births(rows, year, description, source):
     finish(figure, f"{year}-birth-surnames.png", source)
 
 
-def plot_confession(rows):
+def plot_confession(rows, year, description, source):
     groups = [row["группа"] for row in rows]
     totals = [int(row["мужчины"]) + int(row["женщины"]) for row in rows]
     households = [int(row["дворы"]) for row in rows]
@@ -74,22 +74,39 @@ def plot_confession(rows):
         ncols=2, figsize=(10, 5), gridspec_kw={"width_ratios": [1.35, 1]}
     )
     figure.subplots_adjust(left=0.34, right=0.94, top=0.78, bottom=0.24, wspace=0.38)
-    header(
-        figure,
-        "Лукьяново, 1862",
-        f"В исповедной ведомости {sum(totals)} человека в {sum(households)} дворах",
-    )
+    header(figure, f"Лукьяново, {year}", description)
     people.bar_label(people.barh(groups, totals, color=BLUE), padding=4, color=INK)
     homes.bar_label(homes.barh(groups, households, color=TEAL), padding=4, color=INK)
-    style(people, 145, "Люди")
-    style(homes, 19, "Дворы")
+    style(people, max(totals) * 1.18, "Люди")
+    style(homes, max(households) * 1.25, "Дворы")
     homes.tick_params(axis="y", labelleft=False)
     finish(
         figure,
-        "1862-confession-households.png",
-        "ГАКО, ф. Ф-273, оп. 1, д. 226, л. 983–987, кадры 991–995.\n"
-        "В пределах села. Группы подписаны по заголовкам ведомости.",
+        f"{year}-confession-households.png",
+        source,
     )
+
+
+def plot_household_sizes(rows, year, source):
+    numbers = [int(row["двор"]) for row in rows]
+    totals = [int(row["всего"]) for row in rows]
+    highlighted = 21 if year == 1862 else None
+    labels = ["№ 21 · двор Анны Лаврентьевой" if number == highlighted else str(number) for number in numbers]
+    figure, axis = plt.subplots(figsize=(8, max(6, 2 + 0.30 * len(numbers))))
+    figure.subplots_adjust(left=0.30 if highlighted else 0.13, right=0.93, top=0.83, bottom=0.15)
+    header(figure, f"Лукьяново, {year}. Жители по дворам",
+           f"Исповедная ведомость · {sum(totals)} человек, дворы № 1–{len(numbers)}")
+    colors = [TEAL if number == highlighted else BLUE for number in numbers]
+    bars = axis.barh(labels, totals, height=0.64, color=colors)
+    axis.bar_label(bars, padding=4, color=INK, fontsize=9)
+    style(axis, max(totals) * 1.15, "Число жителей в дворе")
+    if highlighted:
+        for boundary in (3, 6, 9, 17):
+            axis.axhline(boundary - 0.5, color=GRID, linewidth=1)
+        label = axis.get_yticklabels()[numbers.index(highlighted)]
+        label.set_weight("bold")
+        label.set_color(TEAL)
+    finish(figure, f"{year}-household-sizes.png", source)
 
 
 def plot_overview(rows):
@@ -197,7 +214,36 @@ def main():
         "Вкладка и выцветшие строки ограничивают полноту подсчёта.",
     )
     plot_overview(births)
-    plot_confession(read_tsv("confession-1862.tsv"))
+    plot_confession(
+        read_tsv("confession-1778.tsv"),
+        1778,
+        "230 человек в 27 дворах по исповедной ведомости",
+        "ГАКО, Ф-79, оп. 4, д. 1, л. 125–127, кадры 131–133.\n"
+        "Порядковые номера по селу. Причт и владельческие группы с домашними.",
+    )
+    plot_confession(
+        read_tsv("confession-1786.tsv"),
+        1786,
+        "122 человека в 13 дворах начального раздела исповедной ведомости",
+        "ГАКО, Ф-79, оп. 4, д. 5, л. 134–135 об., кадры 144–146.\n"
+        "Дворы № 1–13, до первого явно обозначенного соседнего селения.",
+    )
+    plot_confession(
+        read_tsv("confession-1862.tsv"),
+        1862,
+        "В исповедной ведомости 243 человека в 32 дворах",
+        "ГАКО, Ф-273, оп. 1, д. 226, л. 983–987, кадры 991–995.\n"
+        "В пределах села, до заголовка сельца Стрелева.",
+    )
+    household_sources = {
+        1778: "ГАКО, Ф-79, оп. 4, д. 1, л. 125–126 об., кадры 131–133.\n"
+              "Принадлежность следующих двух дворов к селу уточняется.",
+        1786: "ГАКО, Ф-79, оп. 4, д. 5, л. 134–135 об., кадры 144–146.",
+        1862: "ГАКО, Ф-273, оп. 1, д. 226, л. 983–987, кадры 991–995.\n"
+              "В дворе № 21 записаны Максим Димитриев и Тимофей Васильев.",
+    }
+    for year, source in household_sources.items():
+        plot_household_sizes(read_tsv(f"confession-{year}-by-household.tsv"), year, source)
 
 
 if __name__ == "__main__":

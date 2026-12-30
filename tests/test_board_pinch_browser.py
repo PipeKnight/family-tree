@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,6 +28,15 @@ class BoardPinchBrowserTests(unittest.TestCase):
             page = mobile.new_page()
             cdp = mobile.new_cdp_session(page)
 
+            def wait_for(predicate, arg=None, timeout=3000):
+                # Poll from the driver. Re-evaluating a string in the page
+                # with wait_for_function can violate the site's CSP.
+                deadline = time.monotonic() + timeout / 1000
+                while not page.evaluate(predicate, arg):
+                    if time.monotonic() >= deadline:
+                        self.fail(f"Timed out waiting for {predicate} with {arg}")
+                    page.wait_for_timeout(16)
+
             def touch(event, *points, wait=True):
                 event_type = "touch" + event
                 sequence = page.evaluate("touchProbe.sequence") if wait else None
@@ -36,7 +46,7 @@ class BoardPinchBrowserTests(unittest.TestCase):
                     # Chromium can acknowledge the CDP command before dispatching
                     # the DOM event. Observe input delivery, not the zoom result,
                     # so a broken gesture still fails the camera assertions.
-                    page.wait_for_function(
+                    wait_for(
                         """({type, sequence, points}) => {
                           const e = touchProbe.events[type];
                           return e && e.sequence > sequence &&
@@ -77,8 +87,8 @@ class BoardPinchBrowserTests(unittest.TestCase):
             chip = page.locator('#people [data-person="p0"] .chip')
             details = page.locator("#graph-details")
             self.assertTrue(details.is_hidden())
-            self.assertTrue(page.locator(".touch-hint").is_visible())
-            self.assertTrue(page.locator(".mouse-hint").is_hidden())
+            self.assertTrue(page.locator("#tree-panel .touch-hint").is_visible())
+            self.assertTrue(page.locator("#tree-panel .mouse-hint").is_hidden())
             x, y = center(chip)
             start = camera()
             touch("Start", (1, x, y))
@@ -136,5 +146,5 @@ class BoardPinchBrowserTests(unittest.TestCase):
             touch("Start", (6, sx, sy), wait=False)
             touch("Move", (6, sx, sy - 45), wait=False)
             touch("End", wait=False)
-            page.wait_for_function("() => window.scrollY > 0", timeout=2500)
+            wait_for("() => window.scrollY > 0", timeout=2500)
             browser.close()

@@ -21,9 +21,31 @@ HISTORICAL_ESTIMATED_BIRTH = 1918
 # Intentionally conservative: a recent death, even when genuine, is not
 # needed for this historical-only public prototype.
 HISTORICAL_DEATH = 1975
-# Reviewed dates transcribed from headstones for named historical profiles.
+# Reviewed dates transcribed from headstones and regional memorial records for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
-VETTED_HEADSTONE_DATES = {
+VETTED_HISTORICAL_DATES = {
+    # Novouralsk Book of Remembrance, 2nd edition, 2025, pp. 122–123, 195, 275, 325
+    "@I7822@": ("25 JUN 1924", "2002"),
+    "@I7823@": ("19 JAN 1921", "23 JUL 1996"),
+    "@I7824@": ("14 JUL 1923", "18 JAN 1994"),
+    "@I7825@": ("14 JAN 1921", "25 JUN 2007"),
+    "@I7826@": ("31 JAN 1919", "27 MAR 1999"),
+    "@I7827@": ("29 SEP 1926", "3 APR 1986"),
+    "@I7705@": ("3 NOV 1924", "17 DEC 1998"),  # GASO R-2921/1/1400, fol. 271 and Novouralsk, p. 123
+    "@I8201@": ("7 OCT 1918", "30 MAY 2004"),  # Suzun Memorial, record 6766
+    "@I7082@": ("3 DEC 1924", "18 OCT 2004"),  # Suzun Memorial 4388 corrects the wartime report
+    # Sharchino school notice (1996) and family account (2008). Ivan’s birth year differs by source.
+    "@I7128@": ("BET 1921 AND 1922", "24 JAN 1996"),
+    "@I7129@": ("", "24 JAN 1996"),
+    "@I7295@": ("1926", "1980"),  # Suzun veterans burial list, 26 Nov 2014, p. 17
+    "@I6916@": ("1923", "19 SEP 1979"),  # Suzun Memorial 7250, birth variants in GEDCOM
+    "@I8628@": ("1927", "21 NOV 2014"),  # Iskitim Book of Memory, record 659
+    "@I8535@": ("1927", "BET 1944 AND 1945"),  # Suzun Memorial, record 4734
+    "@I8518@": ("4 JAN 1923", "19 JUN 2011"),  # Suzun Memorial, record 2632
+    "@I7954@": ("26 AUG 1920", "22 APR 2005"),
+    "@I7966@": ("1921", "30 OCT 1995"),
+    "@I7927@": ("1 FEB 1925", "25 AUG 2012"),
+    "@I7937@": ("14 DEC 1922", "26 JAN 1995"),
     "@I29@": ("20 JUL 1915", "27 NOV 1987"),
     "@I30@": ("6 JUL 1913", "4 MAY 1982"),
     "@I31@": ("17 NOV 1898", "11 AUG 1980"),
@@ -98,6 +120,7 @@ def historical_date(value, cutoff):
 
 NAME_PART = r"[^\W\d_]+(?:[ '’\-][^\W\d_]+)*"
 PLAIN_NAME = re.compile(rf"(?P<given>{NAME_PART})(?: /(?P<surname>{NAME_PART})/)?")
+SURNAME_ONLY = re.compile(rf"/(?P<surname>{NAME_PART})/")
 LETTER = r"[^\W\d_]"
 MASK_PART = rf"{LETTER}\*\*\*{LETTER}"
 MASKED_NAME = re.compile(rf"(?:Имя неизвестно|{MASK_PART}(?: {MASK_PART})?(?: /{MASK_PART}/)?)")
@@ -139,14 +162,14 @@ REVIEWED_FAMILY_HISTORIES = {
     "@H11@": ("Мария Григорьевна Ломанова", LUKYANOVO_DAUGHTER_HISTORY),
     "@I167@": ("Елизавета Григорьевна Горшкова", LUKYANOVO_DAUGHTER_HISTORY),
     "@I166@": ("Наталья Евдокимовна Барышникова", (
-        "В первом браке с Григорием Горшковым у Натальи родились шесть дочерей, "
-        "в том числе Елизавета и Мария. Григорий умер 12 ноября 1913 года.",
+        "Наталья обвенчалась с Григорием Горшковым 22 января 1897 года. "
+        "В метриках у них названы шесть дочерей и два сына. Григорий умер 12 ноября 1913 года.",
         "25 апреля 1917 года Наталья обвенчалась со Степаном Барышниковым. Для обоих это был второй брак. "
         "Отсюда фамилия Барышникова на её надгробии; Степан был отчимом её дочерей, а не их отцом.",
     )),
     "@I411@": ("Григорий Степанов Горшков", (
-        "В метриках Григорий и Наталья Евдокимовна записаны родителями шести дочерей, "
-        "в том числе Елизаветы и Марии. Дата их венчания пока не найдена.",
+        "Григорий и Наталья Евдокимовна обвенчались 22 января 1897 года. "
+        "В метриках они записаны родителями шести дочерей и двух сыновей.",
         "Григорий умер 12 ноября 1913 года. Только после его смерти, 25 апреля 1917 года, "
         "Наталья вышла замуж за Степана Барышникова.",
     )),
@@ -165,10 +188,140 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Upper Tagil, S7634–S7638. Keep the two Polyakov records separate.
+    "@I7828@": {"DATE": "1924"},
+    "@I7831@": {"DATE": "1924"},
+    "@I7834@": {"DATE": "1924"},
+    "@I7838@": {"DATE": "1924"},
+    "@I7842@": {"DATE": "1924"},
+    # Upper Tagil register, S7582–S7587, S7590–S7592 and S7599–S7620. Year only.
+    "@I7755@": {"DATE": "1924"},
+    "@I7758@": {"DATE": "1924"},
+    "@I7761@": {"DATE": "1924"},
+    "@I7764@": {"DATE": "1924"},
+    "@I7767@": {"DATE": "1924"},
+    "@I7770@": {"DATE": "1924"},
+    "@I7773@": {"DATE": "1924"},
+    "@I7776@": {"DATE": "1924"},
+    "@I7779@": {"DATE": "1924"},
+    "@I7782@": {"DATE": "1924"},
+    "@I7785@": {"DATE": "1924"},
+    "@I7788@": {"DATE": "1924"},
+    "@I7791@": {"DATE": "1924"},
+    "@I7794@": {"DATE": "1924"},
+    "@I7797@": {"DATE": "1924"},
+    "@I7800@": {"DATE": "1924"},
+    "@I7803@": {"DATE": "1924"},
+    "@I7806@": {"DATE": "1924"},
+    "@I7809@": {"DATE": "1924"},
+    "@I7812@": {"DATE": "1924"},
+    "@I7815@": {"DATE": "1924"},
+    "@I7818@": {"DATE": "1924"},
+    "@I7729@": {"DATE": "1924"},
+    "@I7732@": {"DATE": "1924"},
+    "@I7735@": {"DATE": "1924"},
+    "@I7708@": {"DATE": "1924"},
+    "@I7711@": {"DATE": "1924"},
+    "@I7714@": {"DATE": "1924"},
+    "@I7717@": {"DATE": "1924"},
+    "@I7720@": {"DATE": "1924"},
+    "@I7723@": {"DATE": "1924"},
+    # Bitki household register, folio 202, row 10 (S7418). Year only.
+    "@I7612@": {"DATE": "1945"},
+    # Tomsk archive, R-309/3/82, household ch34 (S7398). Year only.
+    "@I7587@": {"DATE": "1928"},
+    # Suzun household registers and biography (S7385–S7391), years only.
+    "@I7561@": {"DATE": "1929"},
+    "@I7564@": {"DATE": "1932"},
+    "@I7565@": {"DATE": "1935"},
+    "@I7575@": {"DATE": "1929"},
+    "@I7576@": {"DATE": "1929"},
+    "@I7577@": {"DATE": "1936"},
+    "@I7579@": {"DATE": "1928"},
+    "@I7580@": {"DATE": "1948"},
+    "@I7583@": {"DATE": "1937"},
+    # Mayurovo veteran, Novaya Zhizn, 19 February 2000 (S7019).
+    "@I7154@": {"DATE": "1924", "PLAC": "Маюрово"},
+    # Novosibirsk election commission, district 171, 1963 (S7016). Year only.
+    "@I7152@": {"DATE": "1928"},
+    # Bezsonov family, Novosibirsk Book of Memory, vol. 3, entry 1875224. Years only.
+    "@I6719@": {"DATE": "1940"},
+    "@I6720@": {"DATE": "1941"},
+    "@I6721@": {"DATE": "1940"},
+    # Bulyshkin family, Novosibirsk Book of Memory, vol. 3, entry 1597269. Years only.
+    "@I6700@": {"DATE": "1938"},
+    "@I6701@": {"DATE": "1940"},
+    "@I6702@": {"DATE": "1941"},
+    "@I6704@": {"DATE": "1923"},
+    "@I6705@": {"DATE": "1926"},
+    "@I6706@": {"DATE": "1929"},
+    # Book of Memory, Novosibirsk, vol. 3, entries 1600273–1600275. Year only.
+    "@I6661@": {"DATE": "1929"},
+    "@I6665@": {"DATE": "1926"},
+    "@I6666@": {"DATE": "1932"},
+    "@I6667@": {"DATE": "1935"},
+    "@I6668@": {"DATE": "1937"},
+    "@I6673@": {"DATE": "1925"},
+    "@I6674@": {"DATE": "1927"},
+    "@I6675@": {"DATE": "1929"},
+    "@I6676@": {"DATE": "1941"},
+    # Artamonovo and Bitki, Levin and Vryasov households. Year only.
+    "@I8604@": {"DATE": "1929"},
+    "@I8605@": {"DATE": "1937"},
+    "@I8608@": {"DATE": "1928"},
+    "@I8609@": {"DATE": "1930"},
+    "@I8619@": {"DATE": "1927"},
+    "@I8620@": {"DATE": "1931"},
+    # Malyshevo registers, spreads ending at leaves 179 and 109. Year only.
+    "@I8589@": {"DATE": "1930"},
+    "@I8594@": {"DATE": "1925"},
+    "@I8595@": {"DATE": "1939"},
+    "@I8596@": {"DATE": "1942"},
+    # Bitki rural council registers: year only, individually reviewed.
+    "@I7928@": {"DATE": "1927"},
+    "@I7929@": {"DATE": "1929"},
+    "@I7930@": {"DATE": "1938"},
+    "@I7931@": {"DATE": "1941"},
+    "@I7939@": {"DATE": "1925"},
+    "@I7940@": {"DATE": "1928"},
+    "@I7943@": {"DATE": "1936"},
+    "@I7946@": {"DATE": "1932"},
+    "@I7947@": {"DATE": "1935"},
+    "@I7948@": {"DATE": "1941"},
+    # Shigaevo, household 49, row 4. Only the recorded year is approved.
+    "@I7967@": {"DATE": "1927"},
+    # Pervomaisky, register rows 4–8. Approval covers years only.
+    "@I7971@": {"DATE": "1923"},
+    "@I7972@": {"DATE": "1925"},
+    "@I7973@": {"DATE": "1928"},
+    "@I7974@": {"DATE": "1930"},
+    "@I7975@": {"DATE": "1934"},
+    # Novosibirsk Book of Memory, vol. 3. Publish only the listed birth year.
+    "@I8028@": {"DATE": "1924"},
+    "@I8031@": {"DATE": "1922"},
+    "@I8032@": {"DATE": "1923"},
+    "@I8033@": {"DATE": "1927"},
+    "@I8036@": {"DATE": "1925"},
+    "@I8037@": {"DATE": "1929"},
+    "@I8039@": {"DATE": "1933"},
+    # Ploskoe and Sharchino household registers, six children. Years only.
+    "@I8062@": {"DATE": "1930"},
+    "@I8063@": {"DATE": "1935"},
+    "@I8065@": {"DATE": "1922"},
+    "@I8066@": {"DATE": "1931"},
+    "@I8069@": {"DATE": "1930"},
+    "@I8070@": {"DATE": "1935"},
+    # Sharchino, 5th section, household 96, rows 6 and 7.
+    "@I8078@": {"DATE": "1937"},
+    "@I8079@": {"DATE": "1940"},
     "@H09@": {"DATE": "19 APR 1939", "PLAC": "город Ленинград республиканского подчинения, РСФСР, СССР"},
     "@I93@": {"DATE": "23 SEP 1953", "PLAC": "рабочий посёлок Никольская Пестравка, Николо-Пестравский район, Пензенская область, РСФСР, СССР"},
 }
 IDENTITY_HINTS = {
+    "SHABALIN_1933": "Брат Таисьи · 1933",
+    "SHABALIN_1934": "Муж Марии · 1934",
+    "WWI_LOSS_INDEX": "Картотека Первой мировой войны",
+    "REPORT_362_DIVISION": "Донесение 362-й стрелковой дивизии",
     "RECORD_1791": "Исповедная ведомость · 1791",
     "RECORD_1827": "Исповедная ведомость · 1827",
     "WIFE_EGOR_1902": "Жена Егора Осиповича",
@@ -240,12 +393,56 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 
 
-def public_name_parts(name, key, *, romanized=False, name_type='', surname_evidence=False, source_refs=()):
+# Bind each documented name variant to its historical record and source.
+REVIEWED_ALIASES = {
+    "@I8196@": ("Наташа /Неустроева/", "@S5694@"),
+    "@I7171@": ("Александра Павловна /Шатоба/", "@S7040@"),
+    "@I7178@": ("Клавдия Яковлевна /Лыкова/", "@S7041@"),
+    "@I7181@": ("Александра Яковлевна /Зеляева/", "@S7041@"),
+    "@I8563@": ("Т /Неустроева/", "@S6995@"),
+    "@I8112@": ("Валентина Фисовна /Немыкина/", "@S6987@"),
+    "@I8361@": ("Августа Дмитриевна /Палецкая/", "@S6964@"),
+    "@I6686@": ("Елена Владимировна /Неустроева/", "@S6920@"),
+    "@I6924@": ("Таисия Никитична /Малькова/", "@S6762@"),
+    # Second settlement list, 1890, GAAK 3/1/825, fol. 182, entry 28.
+    "@I8476@": ("Никита Филлипов /Немыкин/", "@S6217@"),
+    "@I8482@": ("Анфея Ефимовна /Мингалева/", "@S6474@"),
+    "@I8600@": ("Анисия Михайловна /Левина/", "@S6434@"),
+    "@I8352@": ("Ольга Александровна /Утешева/", "@S6329@"),
+}
+REVIEWED_DEATH_NOTICES = {
+    "@I7640@": "@S7467@",  # Chingizskoye, 1815. The bride’s father had already died.
+    "@I8490@": "@S7176@",  # Bitki school notice for the Litavrina and Neustroeva sisters, 2018
+    "@I8432@": "@S7027@",  # Novaya Zhizn, 6 November 2009, p. 11
+    "@I7955@": "@S6995@",  # Daughter’s letter, 12 June 1999
+    "@I7120@": "@S6959@",  # Family notice, 8 April 1995
+    "@I8359@": "@S6932@",  # Director of Raitop, 1991
+    "@I8202@": "@S6940@",  # Bitki, 1992
+    "@I6922@": "@S6761@",  # Sharchino household extract, death noted without date
+    # Fathers explicitly deceased by the wedding. No date of death given.
+    "@I7884@": "@S7658@",
+    "@I6869@": "@S6701@",
+    "@I6862@": "@S6698@",
+    "@I6865@": "@S6699@",
+    "@I6815@": "@S6684@",
+    "@I6821@": "@S6685@",
+    "@I6823@": "@S6686@",
+    # Sikov names both fallen soldiers, but dates only the presentation.
+    "@I6803@": "@S6680@",
+    "@I6805@": "@S6680@",
+    "@I8600@": "@S6431@",
+    "@I8112@": "@S6329@",
+    "@I8488@": "@S6352@",
+    "@I8562@": "@S6406@",
+}
+
+
+def public_name_parts(name, key, *, romanized=False, surname_only=False, name_type='', surname_evidence=False, source_refs=()):
     """Check that optional components do not carry extra identifying data."""
-    match = PLAIN_NAME.fullmatch(name.value)
+    match = (SURNAME_ONLY if surname_only else PLAIN_NAME).fullmatch(name.value)
     if not match:
         raise ValueError(f"{key}: invalid NAMEONLY name")
-    expected = {"GIVN": match["given"]}
+    expected = {} if surname_only else {"GIVN": match["given"]}
     if match["surname"]:
         expected["SURN"] = match["surname"]
     if romanized:
@@ -254,24 +451,26 @@ def public_name_parts(name, key, *, romanized=False, name_type='', surname_evide
         if not match["surname"]:
             raise ValueError(f"{key}: a typed name must specify a surname")
         expected["TYPE"] = name_type
-    if match["surname"] and not romanized and surname_evidence:
+    if match["surname"] and not romanized and surname_evidence and not surname_only:
         expected["_NAME_EVIDENCE"] = "HYPOTHESIS"
     seen = set()
     for part in name.children:
         if part.tag == "ROMN" and not romanized and part.tag not in seen:
-            public_name_parts(part, key, romanized=True)
-        elif (name_type == "married" and part.tag == "SOUR" and part.tag not in seen
+            public_name_parts(part, key, romanized=True, surname_only=surname_only)
+        elif (name_type in {"married", "aka"} and part.tag == "SOUR" and part.tag not in seen
               and not part.children and part.value in source_refs and XREF.fullmatch(part.value)):
             pass
         elif part.tag not in expected or part.tag in seen or part.children or part.value != expected[part.tag]:
             raise ValueError(f"{key}: invalid or unsupported NAMEONLY name component")
         seen.add(part.tag)
+    if surname_only and "SURN" not in seen:
+        raise ValueError(f"{key}: surname-only name requires a matching SURN")
     if romanized and seen != expected.keys():
         raise ValueError(f"{key}: ROMN requires a TYPE and mirrored name components")
     if name_type and "TYPE" not in seen:
         raise ValueError(f"{key}: additional name must be explicitly typed")
-    if name_type == "married" and "SOUR" not in seen:
-        raise ValueError(f"{key}: a published married name requires a source")
+    if name_type in {"married", "aka"} and "SOUR" not in seen:
+        raise ValueError(f"{key}: a documented alternate surname requires a source")
 
 
 ASSOCIATION_KINDS = {"IDENTITY": "Possible identity match", "KINSHIP": "Possible kinship"}
@@ -389,6 +588,8 @@ def public_mode(node, key, source_refs=()):
         allowed |= {"SEX", "SOUR", "_IDENTITY", "_NAME_EVIDENCE"}
     if mode == "NAMEONLY":
         allowed.add("ASSO")
+        if node.xref in REVIEWED_DEATH_NOTICES:
+            allowed.add("DEAT")
     approved_burial = APPROVED_BURIAL_PLACES.get(node.xref)
     if mode in {"NAMEONLY", "GRANDPARENT"} and approved_burial:
         allowed.add("BURI")
@@ -408,6 +609,9 @@ def public_mode(node, key, source_refs=()):
     if minimized and (len(married_names) > 1 or (married_names and node.get("SEX") != "F")):
         raise ValueError(f"{key}: unsupported married name in {mode} person")
     limit = (2 + bool(married_names and married_names[0] is not names[0])) if minimized else 1
+    surname_only = mode == "NAMEONLY" and len(names) == 1 and names[0].value.startswith("/")
+    if surname_only:
+        mask_or_name = SURNAME_ONLY
     if not 1 <= len(names) <= limit or not mask_or_name.fullmatch(names[0].value):
         raise ValueError(f"{key}: invalid {mode} name")
     dates = {}
@@ -418,7 +622,15 @@ def public_mode(node, key, source_refs=()):
             if mode == "MASKED" and item.children:
                 raise ValueError(f"{key}: unsupported name field in MASKED person")
             if mode in {"NAMEONLY", "GRANDPARENT"}:
+                if surname_only:
+                    public_name_parts(item, key, surname_only=True)
+                    continue
                 name_type = item.get("TYPE")
+                if mode == "NAMEONLY" and item is not names[0] and name_type == "aka":
+                    if (item.value, item.get("SOUR")) != REVIEWED_ALIASES.get(node.xref):
+                        raise ValueError(f"{key}: unreviewed alternate surname")
+                    public_name_parts(item, key, name_type="aka", source_refs=source_refs)
+                    continue
                 if item is not names[0] and name_type not in {"maiden", "married"}:
                     raise ValueError(f"{key}: unsupported alternate name in {mode} person")
                 public_name_parts(item, key, name_type=name_type if name_type in {"maiden", "married"} else "",
@@ -441,6 +653,19 @@ def public_mode(node, key, source_refs=()):
                     reading=APPROVED_HEADSTONE_READINGS.get((node.xref, item.tag)),
                     detail=APPROVED_DATE_DETAILS.get((node.xref, item.tag)),
                 )
+        elif mode == "NAMEONLY" and item.tag == "DEAT":
+            citation = item.first("SOUR")
+            if (item.value != "Y" or len(node.all("DEAT")) != 1 or len(item.children) != 1
+                    or citation.children or citation.value not in source_refs
+                    or citation.value != REVIEWED_DEATH_NOTICES.get(node.xref)):
+                raise ValueError(f"{key}: invalid death notice")
+        elif (item.tag == "FAMC" and item.children and (mode == "NAMEONLY" or
+                (mode == "MASKED" and names[0].value == "Имя неизвестно"))):
+            # One fixed marker only. No private text or other nested fields.
+            pedi = item.children[0]
+            if (not XREF.fullmatch(item.value) or len(item.children) != 1 or
+                    pedi.tag != "PEDI" or pedi.value != "other" or pedi.children):
+                raise ValueError(f"{key}: invalid household membership")
         elif item.children:
             raise ValueError(f"{key}: nested fields are not allowed in {mode} person")
         elif item.tag in {"FAMC", "FAMS", "SOUR"} and not XREF.fullmatch(item.value):
@@ -602,6 +827,61 @@ def attach_display_names(tree, people, families, aliases):
             person["displayName"] = label
 
 
+# Only a complete public catalogue or record URL can leave a source record.
+# Do not scan narrative notes for links, or copy citation text into the site.
+MILITARY_RECORD = re.compile(
+    r"https://(?:obd-memorial\.ru/html/info\.htm\?id=[0-9]+"
+    r"|pamyat-naroda\.ru/heroes/[a-z_0-9-]+/"
+    r"|vov\.mos\.ru/collections/moscow-defense/local-air-defense-soldiers/[а-яё]+(?:-[а-яё]+)*_[0-9a-f]{5}"
+    r"|podvignaroda\.ru/\?#id=[0-9]+&tab=navDetailMan(?:Award|Card|Ubil)"
+    r"|gwar\.mil\.ru/(?:heroes/[a-z_0-9]+/|cdn/imagesfww/KartotekaPoter/[0-9]+_[A-Z]/[0-9]+\.jpg)"
+    r"|archive\.admoblkaluga\.ru/gako/object/[0-9]+"
+    r"|ais\.arhivpnz\.ru/Pages/StorageFiles/StorageFilesList\.aspx\?ItemId=[0-9]+&ItemType=5"
+    r"|poisk\.re/(?:person/nominal|awards/(?:cards|anniversaries))/[0-9]+"
+    r"|elib\.tomsk\.ru/elib/data/[0-9]{4}/[0-9]{4}-[0-9]{4}-web/[0-9]+\.jpg"
+    r"|suzun-spr\.ru/residents/[A-Za-z_]+-[0-9]+/"
+    r"|metriki\.gaso-ural\.ru/show/images/[0-9]+/)"
+)
+
+
+def military_sort_key(event):
+    match = VETTED_DATE.search(event["date"])
+    if not match:
+        return (10000, 0, 0)
+    day, month, year = match.groups()
+    return (int(year), MONTHS.index(month) + 1 if month else 0, int(day or 0))
+
+
+def military_events(person, sources):
+    """Use explicitly reviewed records only. A missing report is never a death."""
+    events = []
+    for node in person.children:
+        if node.tag not in {"EVEN", "OCCU"} or node.get("_MILITARY") != "Y":
+            continue
+        if node.all("RESN"):
+            continue
+        title = node.get("TYPE") if node.tag == "EVEN" else node.value
+        citation = node.first("SOUR")
+        source = sources.get(citation.value)
+        if not title or not source or citation.all("RESN"):
+            raise ValueError("military entry needs a title and an unrestricted primary source")
+        for tag in ("_MILITARY", "_PUBLIC_DETAIL", "DATE", "PLAC", "TYPE", "_STATUS"):
+            if len(node.all(tag)) > 1 or node.first(tag).children:
+                raise ValueError(f"ambiguous or nested military field {tag}")
+        event = {"title": title, **event_data(node)}
+        if node.get("_PUBLIC_DETAIL"):
+            event["detail"] = node.get("_PUBLIC_DETAIL")
+        if node.get("_STATUS"):
+            event["status"] = field_status(node)
+        # A citation can select a particular folio in a multi-image source.
+        links = citation.all("_PUBLIC_URL") or source.all("NOTE")
+        link = next((n.value for n in links if not n.children and MILITARY_RECORD.fullmatch(n.value)), None)
+        if link:
+            event["source"] = link
+        events.append(event)
+    return sorted(events, key=military_sort_key)
+
+
 def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     if bookmarks is not None:
         if not isinstance(bookmarks, dict) or set(bookmarks) != {"people", "redirects"}:
@@ -647,7 +927,8 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     tree = {"people": {}, "families": {}}
     if redirects:
         tree["redirects"] = redirects
-    source_refs = {root.xref for root in roots if root.tag == "SOUR" and not root.all("RESN")}
+    sources = {root.xref: root for root in roots if root.tag == "SOUR" and root.xref and not root.all("RESN")}
+    source_refs = sources.keys()
     for ref, node in people.items():
         key = aliases[ref]
         born, died, buried = (event_data(node.first(tag)) for tag in ("BIRT", "DEAT", "BURI"))
@@ -671,7 +952,7 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
             # A supplied nonhistorical death date is not waived by an old birth.
             if died["date"]:
                 eligible = historical_date(died["date"], HISTORICAL_DEATH) or (
-                    VETTED_HEADSTONE_DATES.get(ref) == (born["date"], died["date"])
+                    VETTED_HISTORICAL_DATES.get(ref) == (born["date"], died["date"])
                 )
             else:
                 birth_date = born["date"]
@@ -717,6 +998,10 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                     surnames.append(surname)
             if surnames:
                 tree["people"][key]["surnames"] = surnames
+        if mode == "DATED" and not node.all("RESN"):
+            events = military_events(node, sources)
+            if events:
+                tree["people"][key]["militaryEvents"] = events
         history = REVIEWED_FAMILY_HISTORIES.get(ref)
         if history and mode != "MASKED" and not node.all("RESN") and names and names[0] == history[0]:
             tree["people"][key]["familyHistory"] = {
@@ -772,8 +1057,11 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     # adoption or foster care. These non-birth links do not count as additional
     # biological parents and must not be coalesced with another family route.
     distinct_memberships = set()
+    household_memberships = set()
     for person_ref, person_node in people.items():
         for link in person_node.all("FAMC"):
+            if link.get("PEDI").strip().upper() == "OTHER":
+                household_memberships.add((person_ref, link.value))
             if link.get("PEDI").strip().upper() in {"ADOPTED", "FOSTER", "SEALING", "OTHER"}:
                 distinct_memberships.add((person_ref, link.value))
         for event in person_node.all("ADOP"):
@@ -839,6 +1127,9 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                 inferred[(key, child)] = aliases[supported]
             if distinct:
                 tree["families"][key]["distinctParentage"] = True
+                # OTHER documents a child's place in the household only.
+                if (member.value, ref) in household_memberships:
+                    tree["families"][key].setdefault("householdChildren", []).append(child)
             else:
                 if include_ancestors:
                     for part in node.children:

@@ -1,0 +1,22 @@
+фамилия	имя	отчество	страница	строк	новых_строк_в_запросе	ссылка
+Лупаш			1	3	3	https://winterwar.karelia.ru/site/bd/search/?surname=Лупаш
+Лупош			1	0	0	https://winterwar.karelia.ru/site/bd/search/?surname=Лупош
+Лопаш			1	1	1	https://winterwar.karelia.ru/site/bd/search/?surname=Лопаш
+Лубашин			1	0	0	https://winterwar.karelia.ru/site/bd/search/?surname=Лубашин
+Лупасин			1	0	0	https://winterwar.karelia.ru/site/bd/search/?surname=Лупасин
+Лупащ			1	0	0	https://winterwar.karelia.ru/site/bd/search/?surname=Лупащ
+Лукашин			1	7	7	https://winterwar.karelia.ru/site/bd/search/?surname=Лукашин
+Иванов	Сергей	Андр	1	1	1	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Сергей&fathername=Андр
+Иванов	Серг	Андр	1	1	1	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Серг&fathername=Андр
+Иванов	Сергей		1	10	10	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Сергей
+Иванов	Сергей		2	10	10	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Сергей&page=2&per-page=10
+Иванов	Сергей		3	10	1	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Сергей&page=3&per-page=10
+Иванов	Сергей		4	9	9	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Сергей&page=4&per-page=10
+Иванов	Серге	Андр	1	1	1	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Серге&fathername=Андр
+Иванов	Серг	Андре	1	0	0	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Серг&fathername=Андре
+Иванов	С	Андреев	1	10	10	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=С&fathername=Андреев
+Иванов	С	Андреев	2	1	1	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=С&fathername=Андреев&page=2&per-page=10
+Иванов	Сергей	Андреевич	1	0	0	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Сергей&fathername=Андреевич
+Иванов	Сергей	Андре	1	0	0	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Сергей&fathername=Андре
+Иванов	Сер	Андрее	1	0	0	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=Сер&fathername=Андрее
+Иванов	С.	А.	1	0	0	https://winterwar.karelia.ru/site/bd/search/?surname=Иванов&name=С.&fathername=А.

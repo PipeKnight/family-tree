@@ -100,6 +100,15 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .family-history h4{font-size:.9rem;margin:0 0 .35rem}
 .family-history p{margin:.35rem 0}
 .family-history a{font-size:.8rem}
+.military{margin:.85rem 0 0;padding-top:.7rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.military summary{font-size:.95rem;font-weight:720;cursor:pointer}
+.military ol{list-style:none;padding:0;margin:.65rem 0 .25rem .25rem;font-size:.86rem;line-height:1.45}
+.military li{position:relative;padding:0 0 .85rem 1rem;border-left:2px solid #c0d8d5}
+.military li:last-child{padding-bottom:0;border-color:transparent}
+.military li:before{content:"";position:absolute;left:calc(-.25rem - 1px);top:.35rem;width:.5rem;height:.5rem;background:var(--accent);border-radius:50%}
+.military strong{display:block;color:var(--accent);font-size:.82rem}
+.military small,.military a{display:block;width:fit-content;font-size:.8rem;margin-top:.18rem}
+.military a{color:var(--accent);text-underline-offset:.18em}
 .kin-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.15rem;align-items:start}
 .kin-group{min-width:0}.kin-group h4{font-size:.85rem;line-height:1.4;margin:0 0 .35rem;font-weight:720}
 .kin-group ul{margin:0;padding:0;list-style:none;display:grid;gap:.22rem}
@@ -339,6 +348,27 @@ function eventRows(host,person) {
       (label === "Смерть" && person.deathRecorded ? "дата неизвестна" : "");
     if (details) host.append(create("p",label+": "+details));
   }
+  if (person.masked || !person.militaryEvents?.length) return;
+  const section=create("details",undefined,"military"), list=create("ol");
+  section.open=true;
+  section.append(create("summary","Военные события"),list);
+  for (const event of person.militaryEvents) {
+    const row=create("li");
+    row.append(create("strong",readableDate(event.date) || "Дата не установлена"));
+    if (event.status) row.append(badge(event.status));
+    row.append(create("div",[event.title,event.place].filter(Boolean).join(" · ")));
+    if (event.detail) row.append(create("small",event.detail,"muted"));
+    if (event.source) {
+      const link=create("a","Источник ↗");
+      link.href=event.source;
+      link.target="_blank";
+      link.rel="noopener noreferrer";
+      link.setAttribute("aria-label","Источник — "+event.title+" (в новой вкладке)");
+      row.append(link);
+    }
+    list.append(row);
+  }
+  host.append(section);
 }
 const ids = Object.keys(people).sort((a,b) => compare(name(a),name(b)));
 const groupByPerson = new Map(), groups = [];
@@ -443,7 +473,7 @@ function listResults() {
 }
 // A recorded family group is not, on its own, evidence of a legal marriage.
 function kinFor(id) {
-  const section = {parents:new Map(), partners:new Map(), siblings:new Map(), children:new Map()};
+  const section = {parents:new Map(), partners:new Map(), siblings:new Map(), children:new Map(), household:new Map()};
   const priority={hypothesis:0,unverified:1,confirmed:2};
   const sourceScope=f=>f.otherParentScope==="UNKNOWN"?"Второй родитель в этой записи не указан":
     f.otherParentScope==="DISTINCT_UNION"?(f.status==="confirmed"?"От другого союза":"Возможно, от другого союза"):"";
@@ -454,10 +484,26 @@ function kinFor(id) {
     if(!prev)entries.set(other,{id:other,statuses:new Set([status]),qualifiers:new Set(qualifier?[qualifier]:[])});
     else{prev.statuses.add(status);if(qualifier)prev.qualifiers.add(qualifier);}
   }
+  // The renderer permits a repeated biological edge only for the known
+  // parent of a child with an explicitly inferred co-parent. Keep the
+  // original solo record in both directions. Other children and qualified
+  // forms of parentage retain their own evidence.
+  function repeatedParent(f,child,parent){
+    return f.status==="hypothesis" && f.partners.length===2 && !f.distinctParentage &&
+      people[child].asChild.some(fid=>{
+        const solo=families[fid];
+        return solo.status==="confirmed" && solo.otherParentScope==="UNKNOWN" &&
+          !solo.distinctParentage && solo.partners.length===1 && solo.partners[0]===parent;
+      });
+  }
   for(const fid of people[id].asChild){
     const f=families[fid];
+    if(f.householdChildren?.includes(id)){
+      for(const other of [...f.partners,...f.children])add("household",other,f.status);
+      continue;
+    }
     for(const parent of f.partners){
-      add("parents",parent,f.status,sourceScope(f));
+      if(!repeatedParent(f,id,parent))add("parents",parent,f.status,sourceScope(f));
       for(const otherFid of people[parent].asParent){
         if(otherFid===fid)continue;
         const other=families[otherFid];
@@ -465,6 +511,7 @@ function kinFor(id) {
         // Do not infer a full or half sibling from the absence of another parent.
         const status=priority[other.status]<priority[f.status]?other.status:f.status;
         for(const sibling of other.children){
+          if(other.householdChildren?.includes(sibling))continue;
           if(!people[id].asChild.some(g=>families[g].children.includes(sibling)))
             add("siblings",sibling,status,
               f.otherParentScope==="UNKNOWN"||other.otherParentScope==="UNKNOWN"?
@@ -480,21 +527,39 @@ function kinFor(id) {
     const scope=shared?.sex==="M"?(confirmed?"Общий отец":"Возможный общий отец"):
       shared?.sex==="F"?(confirmed?"Общая мать":"Возможная общая мать"):
       (confirmed?"Общий родитель":"Возможный общий родитель");
-    for(const sibling of f.children)add("siblings",sibling,f.status,shared?scope+": "+labelName(shared):"");
+    for(const sibling of f.children){
+      if(f.householdChildren?.includes(sibling))add("household",sibling,f.status);
+      else add("siblings",sibling,f.status,shared?scope+": "+labelName(shared):"");
+    }
+  }
+  const spouses=new Set();
+  for(const fid of people[id].asParent){
+    const f=families[fid];
+    if(f.marriageRecorded && f.status==="confirmed"){
+      for(const partner of f.partners)if(partner!==id)spouses.add(partner);
+    }
   }
   for(const fid of people[id].asParent){
     const f=families[fid];
     for(const partner of f.partners){
+      // A hypothesis about a child does not qualify the same couple's
+      // documented marriage. Keep the child links and any actual marriage claim.
+      if(spouses.has(partner) && !f.marriageRecorded && f.status==="hypothesis" &&
+          !f.distinctParentage && f.partners.length===2 && f.children.length)continue;
       const label=f.marriageRecorded?(people[partner].sex==="M"?"Муж":people[partner].sex==="F"?"Жена":"Супруг или супруга"):"Партнёр по семейной записи";
       add("partners",partner,f.status,label);
     }
-    for(const child of f.children)add("children",child,f.status,sourceScope(f));
+    for(const child of f.children){
+      if(f.householdChildren?.includes(child))add("household",child,f.status);
+      else if(!repeatedParent(f,child,id))add("children",child,f.status,sourceScope(f));
+    }
   }
   return section;
 }
 function kinList(id){
   const host=create("div",undefined,"kin-list"), kin=kinFor(id);
-  for(const [key,title] of [["parents","Родители"],["partners","Супруги и партнёры"],["siblings","Братья и сёстры"],["children","Дети"]]){
+  for(const [key,title] of [["parents","Родители"],["partners","Супруги и партнёры"],["siblings","Братья и сёстры"],["children","Дети"],["household","В одной семье · происхождение не установлено"]]){
+    if(key==="household"&&!kin[key].size)continue;
     const section=create("section",undefined,"kin-group");section.dataset.kin=key;
     section.append(create("h4",title));host.append(section);
     if(!kin[key].size){section.append(create("p","Нет данных","kin-empty"));continue;}
@@ -1065,6 +1130,11 @@ function graph() {
   for(const e of diagram.edges){
     const status=displayStatus(e.status??families[e.fid].status);
     const g=svg("g",{"data-family":e.fid,...(e.siblingsOnly?{"data-siblings-only":"true"}:{})});
+    if(families[e.fid]?.householdChildren?.length){
+      const title=svg("title",{});
+      title.textContent="В семье указаны дети, чьё происхождение не установлено. См. карточки.";
+      g.append(title);
+    }
     if(e.sharedParent){
       const parent=people[e.sharedParent],certain=status==="confirmed";
       const role=parent.sex==="F"?(certain?"Общая мать":"Возможная общая мать"):
