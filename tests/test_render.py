@@ -107,6 +107,31 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(people["p1408"]["name"], "Параскева")
         self.assertEqual(people["p1408"]["birth"]["place"], "")
 
+    def test_upper_tagil_1924_births_and_namesakes(self):
+        raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        tree = renderer.build_data(renderer.parse(raw), public=True, bookmarks=bookmarks)
+        people = tree["people"]
+        veteran = people["p3015"]
+        self.assertEqual(veteran["birth"]["date"], "3 NOV 1924")
+        self.assertEqual(veteran["death"]["date"], "17 DEC 1998")
+        self.assertEqual(veteran["militaryEvents"][0]["source"],
+                         "https://poisk.re/awards/anniversaries/1513115078")
+        self.assertIn({"id": "p1233", "kind": "IDENTITY"}, people["p3013"]["researchLinks"])
+        family = next(f for f in tree["families"].values() if "p3015" in f["children"])
+        self.assertEqual(set(family["partners"]), {"p3013", "p3014"})
+        self.assertEqual(family["status"], "confirmed")
+        for i in range(3018, 3034, 3):
+            self.assertEqual(people[f"p{i}"]["birth"], {"date": "1924", "place": ""})
+        self.assertEqual(people["p3027"]["name"], people["p3033"]["name"])
+        self.assertEqual(people["p3033"]["nameEvidence"], "hypothesis")
+        self.assertFalse(any({"p3027", "p3033"} <= set(f["children"]) for f in tree["families"].values()))
+        for invalid in ("1923", "4 JAN 1924"):
+            head, rest = raw.split("0 @I7708@ INDI", 1)
+            changed = head + "0 @I7708@ INDI" + rest.replace("2 DATE 1924", "2 DATE " + invalid, 1)
+            with self.assertRaisesRegex(ValueError, "individually approved facts"):
+                renderer.build_data(renderer.parse(changed), public=True, bookmarks=bookmarks)
+
     def test_military_cards_preserve_disagreements_and_masking(self):
         raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))

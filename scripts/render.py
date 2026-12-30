@@ -24,6 +24,7 @@ HISTORICAL_DEATH = 1975
 # Reviewed dates transcribed from headstones and regional memorial records for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
 VETTED_HISTORICAL_DATES = {
+    "@I7705@": ("3 NOV 1924", "17 DEC 1998"),  # GASO R-2921/1/1400, fol. 271 and Novouralsk, p. 123
     "@I6202@": ("7 OCT 1918", "30 MAY 2004"),  # Suzun Memorial, record 6766
     "@I7082@": ("3 DEC 1924", "18 OCT 2004"),  # Suzun Memorial 4388 corrects the wartime report
     # Sharchino school notice (1996) and family account (2008). Ivan’s birth year differs by source.
@@ -180,6 +181,16 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Upper Tagil register, S7582–S7587 and S7590–S7592. Year only.
+    "@I7729@": {"DATE": "1924"},
+    "@I7732@": {"DATE": "1924"},
+    "@I7735@": {"DATE": "1924"},
+    "@I7708@": {"DATE": "1924"},
+    "@I7711@": {"DATE": "1924"},
+    "@I7714@": {"DATE": "1924"},
+    "@I7717@": {"DATE": "1924"},
+    "@I7720@": {"DATE": "1924"},
+    "@I7723@": {"DATE": "1924"},
     # Bitki household register, folio 202, row 10 (S7418). Year only.
     "@I7612@": {"DATE": "1945"},
     # Tomsk archive, R-309/3/82, household ch34 (S7398). Year only.
