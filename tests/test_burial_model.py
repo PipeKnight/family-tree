@@ -38,9 +38,16 @@ class BurialModelTests(unittest.TestCase):
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
-            "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965",
+            "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996",
             "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
         })
+        # ОБД № 4766295 gives the burial town only. The namesake from the exile list is separate.
+        self.assertEqual(people["p2996"]["name"], "Михаил Иванович Белкин")
+        self.assertEqual(people["p2996"]["death"], {"date": "19 APR 1945", "place": ""})
+        self.assertEqual(people["p2996"]["burial"], {"date": "", "place": "город Лебус, Германия"})
+        self.assertEqual(people["p2987"]["name"], "Михаил Иванович Белкин")
+        self.assertEqual(people["p2987"]["burial"], {"date": "", "place": ""})
+        self.assertEqual(people["p2987"]["death"], {"date": "", "place": ""})
         # ОБД № 5411378 identifies only the initial burial, not the place of death.
         self.assertEqual(people["p2947"]["name"], "Василий Герасимович Коробкин")
         self.assertEqual(people["p2947"]["death"], {"date": "14 JUN 1944", "place": ""})

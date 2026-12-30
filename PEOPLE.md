@@ -22,6 +22,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Абакум Прокопьевич Пирожков | Abakum Prokopyevich Pirozhkov | Пирожков Абакум Прокопьевич |
 | Абакум Трифонович Пирожков | Abakum Trifonovich Pirozhkov | Пирожков Абакум Трифонович |
 | Авакум Кирилов Глинских | Avakum Kirilov Glinskikh | Глинских Авакум Кирилов |
+| Августа Васильевна Белкина | Avgusta Vasilyevna Belkina | Белкина Августа Васильевна |
 | Августа Дмитриевна Неустроева | Avgusta Dmitrievna Neustroeva | Неустроева Августа Дмитриевна |
 | Августа Дмитриевна Палецкая | Avgusta Dmitrievna Paletskaya | Палецкая Августа Дмитриевна |
 | Августа Ларионовна Пирожкова | Avgusta Larionovna Pirozhkova | Пирожкова Августа Ларионовна |
