@@ -1,7 +1,6 @@
 """Detached group visibility is independent of the family graph."""
 import os
 from pathlib import Path
-import re
 import shutil
 import subprocess
 import sys
@@ -40,7 +39,7 @@ assert.deepEqual([...boardGroupsWithMatchingSurnames(groups,people,4)],[4]);
         subprocess.run(["node", "-"], input=js.replace("MATCH", match), text=True, check=True)
 
     @unittest.skipUnless(CHROMIUM, "Set CHROMIUM_PATH for a browser regression")
-    def test_toggle_counts_and_preserves_direct_links(self):
+    def test_three_scopes_counts_search_and_direct_links(self):
         from playwright.sync_api import sync_playwright
 
         with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
@@ -54,32 +53,89 @@ assert.deepEqual([...boardGroupsWithMatchingSurnames(groups,people,4)],[4]);
             page = browser.new_page(viewport={"width": 390, "height": 844})
             url = (dist / "tree/index.html").as_uri()
             page.goto(url)
-            toggle = page.get_by_role("checkbox", name="Показать все отдельные группы")
+            controls = {
+                "main": page.get_by_role("button", name="Основное древо", exact=True),
+                "surnames": page.get_by_role("button", name="+ однофамильцы", exact=True),
+                "all": page.get_by_role("button", name="+ все остальные", exact=True),
+            }
             counter = page.locator("#graph-count")
             nodes = page.locator("#people [data-person]")
-            self.assertFalse(toggle.is_checked())
-            shown = nodes.evaluate_all("(els)=>els.map(e=>e.dataset.person)")
+            def visible():
+                return set(nodes.evaluate_all("(els)=>els.map(e=>e.dataset.person)"))
+            def active(scope):
+                for key, control in controls.items():
+                    self.assertEqual(control.get_attribute("aria-pressed"),
+                                     str(key == scope).lower())
+            def count(shown, total):
+                self.assertEqual(counter.inner_text(), f"На схеме: {shown}" +
+                                 (f" из {total}" if shown < total else ""))
+            active("main")
+            main = visible()
+            expected = page.evaluate("""() => {
+                const model = JSON.parse(document.getElementById("tree-data").textContent);
+                const seen = new Set([model.home]), queue = [model.home];
+                for (const id of queue) {
+                    const p = model.people[id];
+                    for (const fid of [...p.asChild, ...p.asParent]) {
+                        const f = model.families[fid];
+                        for (const relative of [...f.partners, ...f.children]) {
+                            if (!seen.has(relative)) { seen.add(relative); queue.push(relative); }
+                        }
+                    }
+                }
+                return {main: [...seen], total: Object.keys(model.people).length};
+            }""")
+            self.assertEqual(main, set(expected["main"]))
+            count(len(main), expected["total"])
             options = page.locator("#branch option").count()
-            self.assertGreater(len(shown), 0)
-            self.assertEqual(int(re.search(r": (\d+)", counter.inner_text())[1]), len(shown))
             original_home = page.locator('#people [data-person="p0"]').get_attribute("style")
-            toggle.check()
-            full = nodes.evaluate_all("(els)=>els.map(e=>e.dataset.person)")
-            self.assertGreater(len(full), len(shown))
-            self.assertEqual(counter.inner_text(), f"На схеме: {len(full)}")
+            controls["surnames"].click()
+            active("surnames")
+            surnames = visible()
+            self.assertTrue(main < surnames)
+            count(len(surnames), expected["total"])
+            controls["all"].click()
+            active("all")
+            full = visible()
+            self.assertTrue(surnames < full)
+            self.assertEqual(len(full), expected["total"])
+            count(len(full), len(full))
             self.assertEqual(page.locator("#branch option").count(), options)
             self.assertEqual(page.locator('#people [data-person="p0"]').get_attribute("style"), original_home)
             self.assertEqual(page.evaluate("document.documentElement.scrollWidth"), 390)
-            hidden = next(p for p in full if p not in set(shown))
-            toggle.uncheck()
-            self.assertEqual(nodes.count(), len(shown))
-            self.assertEqual(counter.inner_text(), f"На схеме: {len(shown)} из {len(full)}")
-            page.goto(url + "#" + hidden)
-            page.wait_for_function("(id)=>document.querySelector('#people [aria-current=true]')?.dataset.person===id", arg=hidden)
-            self.assertTrue(toggle.is_checked())
+            same = sorted(surnames - main)[0]
+            other = sorted(full - surnames)[0]
+            controls["main"].click()
+            self.assertEqual(visible(), main)
+            active("main")
+            page.goto(url + "#" + same)
+            page.wait_for_function("(id)=>document.querySelector('#people [aria-current=true]')?.dataset.person===id", arg=same)
+            active("surnames")
+            self.assertEqual(visible(), surnames)
             self.assertTrue(page.locator("#graph-details").is_visible())
-            toggle.uncheck()
-            self.assertEqual(nodes.count(), len(shown))
+            controls["all"].click()
+            self.assertEqual(page.locator("#people [aria-current=true]").get_attribute("data-person"), same)
+            controls["surnames"].click()
+            self.assertEqual(page.locator("#people [aria-current=true]").get_attribute("data-person"), same)
+            controls["main"].click()
+            self.assertEqual(visible(), main)
             self.assertFalse(page.locator("#graph-details").is_visible())
+            self.assertTrue(page.url.endswith("#p0"))
+            page.goto(url + "#" + other)
+            page.wait_for_function("(id)=>document.querySelector('#people [aria-current=true]')?.dataset.person===id", arg=other)
+            active("all")
+            self.assertTrue(page.locator("#graph-details").is_visible())
+            controls["main"].click()
+            # Searching spans all groups, even with the narrowest board scope.
+            page.locator("#search-toggle").click()
+            group = page.evaluate("(id)=>String(groupByPerson.get(id))", other)
+            page.locator("#branch").select_option(group)
+            first = page.evaluate("(group)=>ids.find(id=>String(groupByPerson.get(id))===group)", group)
+            page.locator("#results button").first.click()
+            active("all")
+            self.assertEqual(page.locator("#people [aria-current=true]").get_attribute("data-person"), first)
+            self.assertTrue(page.locator("#graph-details").is_visible())
+            controls["main"].click()
+            self.assertEqual(visible(), main)
             self.assertTrue(page.url.endswith("#p0"))
             browser.close()
