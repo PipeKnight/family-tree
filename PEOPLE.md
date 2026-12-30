@@ -88,6 +88,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Степанович Барышников | Aleksandr Stepanovich | Барышников Александр Степанович |
 | Александр Филиппович Отставнов | Aleksandr Filippovich Otstavnov | Отставнов Александр Филиппович |
 | Александра | Aleksandra |  |
+| Александра Алексеевна | Aleksandra Alekseevna |  |
 | Александра Андреева | Aleksandra Andreeva |  |
 | Александра Антоновна Лупашина | Aleksandra Antonovna Lupashina | Лупашина Александра Антоновна |
 | Александра Васильевна Барышникова | Aleksandra Vasilyevna | Барышникова Александра Васильевна |
@@ -131,6 +132,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексей Николаев | Aleksey Nikolaev |  |
 | Алексей Петров Замыцкий | Aleksey Petrov Zamytskiy | Замыцкий Алексей Петров |
 | Алексей Степанов | Aleksey Stepanov |  |
+| Алексей Степанов Ханенев | Aleksey Stepanov Khanenev | Ханенев Алексей Степанов |
 | Алексей Федорович Елчанинов | Aleksey Fedorovich Elchaninov | Елчанинов Алексей Федорович |
 | Алексей Феодоров | Aleksey Feodorov |  |
 | Алексей Феодорович | Aleksey Feodorovich |  |
@@ -475,6 +477,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евгений Сергеевич | Evgeniy Sergeevich |  |
 | Евгения Родионова | Evgeniya Rodionova |  |
 | Евгения Филиппова Полякова | Evgeniya Filippova Polyakova | Полякова Евгения Филиппова |
+| Евграфия Алексеевна | Evgrafiya Alekseevna |  |
 | Евдокея Васильева Щекалева | Evdokeya Vasilyeva Shchekaleva | Щекалева Евдокея Васильева |
 | Евдокея Фёдорова | Evdokeya Fyodorova |  |
 | Евдоким | Evdokim |  |
@@ -574,6 +577,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елизавета Кайкова | Elizaveta Kaikova |  |
 | Елизавета Кнутарева |  |  |
 | Елизавета Покровская |  |  |
+| Елисавета Алексеевна | Elisaveta Alekseevna |  |
 | Елисавета Андреева | Elisaveta Andreeva |  |
 | Елисавета Евдокимовна Волкова | Elisaveta Evdokimovna | Волкова Елисавета Евдокимовна |
 | Елисей Степанов | Elisey Stepanov |  |
@@ -1159,6 +1163,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Протасий Дмитриев Лашаков | Protasiy Dmitriev Lashakov | Лашаков Протасий Дмитриев |
 | Протасий Дмитриевич Лошаков | Protasiy Dmitrievich Loshakov | Лошаков Протасий Дмитриевич |
 | Пётр | Pyotr |  |
+| Пётр Алексеевич | Pyotr Alekseevich |  |
 | Пётр Алексеевич Кулагин | Pyotr Alekseevich | Кулагин Пётр Алексеевич |
 | Пётр Васильев | Pyotr Vasilyev |  |
 | Пётр Григорьевич Замыцкий | Pyotr Grigoryevich Zamytskiy | Замыцкий Пётр Григорьевич |

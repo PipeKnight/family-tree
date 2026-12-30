@@ -40494,4 +40494,91 @@
 3 PAGE Л. 336 об., № 306, кадр 339 слева, крестьяне, перед итогом, возраст 6
 1 SOUR @S5853@
 2 PAGE Л. 336 об., № 306, кадр 339 слева, крестьяне, перед итогом, «у него братья родные»
+0 @S5946@ SOUR
+1 TITL ЦГА Москвы, ф. 203, оп. 747, д. 527. Село Старое Можайского уезда, Смоленская церковь. Исповедная роспись № 28, 1782 год
+1 PUBL Л. 420, 423. В доме № 14 капитан Алексей Степанов сын Ханенев, вдовец 47 лет, и четверо детей. Муж. № 89–90, жен. № 79–81. Имя матери не приведено.
+1 NOTE https://ya.ru/archive/catalog/1722420c-a658-44d8-b0c6-a765b0b17cb5/426
+1 NOTE Начало росписи на кадре 423. Отчества детей образованы по прямо названному отцу. Фамилия при детях не повторена. Чтение имени второй дочери предварительное.
+0 @I6447@ INDI
+1 NAME Алексей Степанов /Ханенев/
+2 GIVN Алексей Степанов
+2 SURN Ханенев
+2 ROMN Aleksey Stepanov /Khanenev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Stepanov
+3 SURN Khanenev
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5946@
+1 FAMS @F5925@
+0 @I6448@ INDI
+1 NAME Александра Алексеевна
+2 GIVN Александра Алексеевна
+2 ROMN Aleksandra Alekseevna
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Alekseevna
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5946@
+1 FAMC @F5925@
+0 @I6449@ INDI
+1 NAME Евграфия Алексеевна
+2 GIVN Евграфия Алексеевна
+2 ROMN Evgrafiya Alekseevna
+3 TYPE Cyrillic transliteration
+3 GIVN Evgrafiya Alekseevna
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5946@
+1 FAMC @F5925@
+0 @I6450@ INDI
+1 NAME Елисавета Алексеевна
+2 GIVN Елисавета Алексеевна
+2 ROMN Elisaveta Alekseevna
+3 TYPE Cyrillic transliteration
+3 GIVN Elisaveta Alekseevna
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5946@
+1 FAMC @F5925@
+0 @I6451@ INDI
+1 NAME Пётр Алексеевич
+2 GIVN Пётр Алексеевич
+2 ROMN Pyotr Alekseevich
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Alekseevich
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5946@
+1 FAMC @F5925@
+0 @F5925@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6447@
+1 _OTHER_PARENT UNKNOWN
+1 NOTE В росписи села Старого капитан назван вдовцом, далее «дети ево». Мать не названа. Имя второй дочери читается предположительно. Связь с Прасковьей Хоненевой из купчей Лукьянова не установлена.
+1 CHIL @I6448@
+2 SOUR @S5946@
+3 PAGE 1782, роспись № 28, л. 423, двор 14, кадр 426 справа, жен. № 79, возраст 15
+1 CHIL @I6449@
+2 SOUR @S5946@
+3 PAGE 1782, роспись № 28, л. 423, двор 14, кадр 426 справа, жен. № 80, возраст 14
+1 CHIL @I6450@
+2 SOUR @S5946@
+3 PAGE 1782, роспись № 28, л. 423, двор 14, кадр 426 справа, жен. № 81, возраст 12
+1 CHIL @I6451@
+2 SOUR @S5946@
+3 PAGE 1782, роспись № 28, л. 423, двор 14, кадр 426 справа, муж. № 90, возраст 9
+1 SOUR @S5946@
+2 PAGE 1782, роспись № 28, л. 423, двор 14, кадр 426 справа, муж. № 89–90, жен. № 79–81
 0 TRLR
