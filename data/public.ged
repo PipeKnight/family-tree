@@ -39831,4 +39831,584 @@
 1 TITL ЦГА Москвы, ф. 203, оп. 745, д. 674А, кадр 607. Л. 603, подписка старосты Стреева, 8 ноября 1781. Селиверст и Пелагея в вотчине Ивана Львовича Шишкина
 1 PUBL Сокольниково. Книга церкви Рождества Христова с приложениями. Цифровая копия рукописи в Яндекс Поиске по архивам.
 1 NOTE https://ya.ru/archive/catalog/023a184e-96df-4657-9ab7-2c375b688e97/607
+0 @I6422@ INDI
+1 NAME Пётр Миронов
+2 GIVN Пётр Миронов
+2 ROMN Pyotr Mironov
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Mironov
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8
+1 BIRT
+2 DATE ABT 1790
+2 NOTE По возрасту в записи за 1862 год (72).
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8
+1 NOTE Вдовец. Мать сыновей не названа.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8
+1 FAMS @F5918@
+0 @I6423@ INDI
+1 NAME Евсей Петров
+2 GIVN Евсей Петров
+2 ROMN Yevsey Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Yevsey Petrov
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 9
+1 NAME Евсей
+2 TYPE aka
+2 GIVN Евсей
+2 ROMN Yevsey
+3 TYPE Cyrillic transliteration
+3 GIVN Yevsey
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 9
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 9
+1 BIRT
+2 DATE ABT 1814
+2 NOTE По возрасту в записи за 1862 год (48).
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 9
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 9
+1 NOTE В ведомости только имя. Отчество образовано по указанному отцу.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 9
+1 FAMC @F5918@
+1 FAMS @F5919@
+0 @I6424@ INDI
+1 NAME Исидор Петров
+2 GIVN Исидор Петров
+2 ROMN Isidor Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Isidor Petrov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+1 FAMC @F5918@
+1 FAMS @F5920@
+0 @I6425@ INDI
+1 NAME Акилина Стефанова
+2 GIVN Акилина Стефанова
+2 ROMN Akilina Stefanova
+3 TYPE Cyrillic transliteration
+3 GIVN Akilina Stefanova
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 6
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 6
+1 BIRT
+2 DATE ABT 1816
+2 NOTE По возрасту в записи за 1862 год (46).
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 6
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 6
+1 FAMS @F5919@
+0 @I6426@ INDI
+1 NAME Пётр Евсеев
+2 GIVN Пётр Евсеев
+2 ROMN Pyotr Yevseyev
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Yevseyev
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 11
+1 NAME Пётр
+2 TYPE aka
+2 GIVN Пётр
+2 ROMN Pyotr
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 11
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 11
+1 BIRT
+2 DATE ABT 1850
+2 NOTE По возрасту в записи за 1862 год (12).
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 11
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 11
+1 NOTE В ведомости только имя. Отчество образовано по указанному отцу.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 11
+1 FAMC @F5919@
+0 @I6427@ INDI
+1 NAME Феодот Евсеев
+2 GIVN Феодот Евсеев
+2 ROMN Feodot Yevseyev
+3 TYPE Cyrillic transliteration
+3 GIVN Feodot Yevseyev
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 12
+1 NAME Феодот
+2 TYPE aka
+2 GIVN Феодот
+2 ROMN Feodot
+3 TYPE Cyrillic transliteration
+3 GIVN Feodot
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 12
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 12
+1 BIRT
+2 DATE ABT 1858
+2 NOTE По возрасту в записи за 1862 год (4).
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 12
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 12
+1 NOTE В ведомости только имя. Отчество образовано по указанному отцу.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 12
+1 FAMC @F5919@
+0 @I6428@ INDI
+1 NAME Васса
+2 GIVN Васса
+2 ROMN Vassa
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 7
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 7
+1 BIRT
+2 DATE ABT 1836
+2 NOTE По возрасту в записи за 1862 год (26).
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 7
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 7
+1 NOTE Второй компонент имени не разобран.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 7
+1 FAMS @F5920@
+0 @I6429@ INDI
+1 NAME Васса Исидорова
+2 GIVN Васса Исидорова
+2 ROMN Vassa Isidorova
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa Isidorova
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 8
+1 NAME Васса
+2 TYPE aka
+2 GIVN Васса
+2 ROMN Vassa
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 8
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 8
+1 BIRT
+2 DATE ABT 1858
+2 NOTE По возрасту в записи за 1862 год (4).
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 8
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 8
+1 NOTE В ведомости только имя. Отчество образовано по указанному отцу.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 8
+1 FAMC @F5920@
+0 @I6430@ INDI
+1 NAME Герасим Исидоров
+2 GIVN Герасим Исидоров
+2 ROMN Gerasim Isidorov
+3 TYPE Cyrillic transliteration
+3 GIVN Gerasim Isidorov
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 13
+1 NAME Герасим
+2 TYPE aka
+2 GIVN Герасим
+2 ROMN Gerasim
+3 TYPE Cyrillic transliteration
+3 GIVN Gerasim
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 13
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 13
+1 BIRT
+2 DATE ABT 1860
+2 NOTE По возрасту в записи за 1862 год (2).
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 13
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 13
+1 NOTE В ведомости только имя. Отчество образовано по указанному отцу.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 13
+1 FAMC @F5920@
+0 @I6431@ INDI
+1 NAME Петр Миронов
+2 GIVN Петр Миронов
+2 ROMN Petr Mironov
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Mironov
+2 SOUR @S5010@
+3 PAGE 1875, умершие, муж. № 2, кадр 199
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5010@
+2 PAGE 1875, умершие, муж. № 2, кадр 199
+1 BIRT
+2 DATE ABT 1795
+2 NOTE По возрасту в записи за 1875 год (80).
+2 SOUR @S5010@
+3 PAGE 1875, умершие, муж. № 2, кадр 199
+1 DEAT
+2 DATE 14 JAN 1875
+2 NOTE Смерть по старому стилю 2 января 1875 года.
+2 SOUR @S5010@
+3 PAGE 1875, умершие, муж. № 2, кадр 199
+1 BURI
+2 DATE 16 JAN 1875
+1 NOTE Погребение по старому стилю 4 января 1875 года.
+2 SOUR @S5010@
+3 PAGE 1875, умершие, муж. № 2, кадр 199
+1 ASSO @I6422@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+3 PAGE 1875, умершие, муж. № 2, кадр 199
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8
+1 NOTE В записи указано село Лукьяново. По возрасту получается около 1795 года, у вдовца из двора № 4 около 1790 года. Родственники в записи о смерти не названы.
+2 SOUR @S5010@
+3 PAGE 1875, умершие, муж. № 2, кадр 199
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8
+0 @I6432@ INDI
+1 NAME Евсей Петров
+2 GIVN Евсей Петров
+2 ROMN Yevsey Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Yevsey Petrov
+2 SOUR @S5262@
+3 PAGE 1892, умершие, муж. № 34, кадр 180
+2 SOUR @S5012@
+3 PAGE 1892, умершие, муж. № 34, приходской кадр 37
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S5262@
+2 PAGE 1892, умершие, муж. № 34, кадр 180
+1 SOUR @S5012@
+2 PAGE 1892, умершие, муж. № 34, приходской кадр 37
+1 BIRT
+2 DATE ABT 1814
+2 NOTE По возрасту в записи за 1892 год (78).
+2 SOUR @S5262@
+3 PAGE 1892, умершие, муж. № 34, кадр 180
+2 SOUR @S5012@
+3 PAGE 1892, умершие, муж. № 34, приходской кадр 37
+1 DEAT
+2 DATE 13 OCT 1892
+2 NOTE Смерть по старому стилю 1 октября 1892 года.
+2 SOUR @S5262@
+3 PAGE 1892, умершие, муж. № 34, кадр 180
+2 SOUR @S5012@
+3 PAGE 1892, умершие, муж. № 34, приходской кадр 37
+1 BURI
+2 DATE 15 OCT 1892
+1 NOTE Погребение по старому стилю 3 октября 1892 года.
+2 SOUR @S5262@
+3 PAGE 1892, умершие, муж. № 34, кадр 180
+2 SOUR @S5012@
+3 PAGE 1892, умершие, муж. № 34, приходской кадр 37
+1 ASSO @I6423@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5262@
+3 PAGE 1892, умершие, муж. № 34, кадр 180
+2 SOUR @S5012@
+3 PAGE 1892, умершие, муж. № 34, приходской кадр 37
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 9
+1 NOTE В записи указано село Лукьяново. По возрасту получается около 1814 года, как у сына Петра в дворе № 4. Родственники в записи о смерти не названы.
+2 SOUR @S5262@
+3 PAGE 1892, умершие, муж. № 34, кадр 180
+2 SOUR @S5012@
+3 PAGE 1892, умершие, муж. № 34, приходской кадр 37
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 9
+0 @I6433@ INDI
+1 NAME Фёдор Львович /Безбородов/
+2 GIVN Фёдор Львович
+2 SURN Безбородов
+2 ROMN Fyodor Lvovich /Bezborodov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Lvovich
+3 SURN Bezborodov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5944@
+1 SOUR @S5945@
+1 FAMS @F5921@
+0 @I6434@ INDI
+1 NAME Владимир Фёдорович /Безбородов/
+2 GIVN Владимир Фёдорович
+2 SURN Безбородов
+2 ROMN Vladimir Fyodorovich /Bezborodov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Fyodorovich
+3 SURN Bezborodov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5944@
+1 FAMC @F5921@
+0 @I6435@ INDI
+1 NAME Николай Фёдорович /Безбородов/
+2 GIVN Николай Фёдорович
+2 SURN Безбородов
+2 ROMN Nikolay Fyodorovich /Bezborodov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Fyodorovich
+3 SURN Bezborodov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5944@
+1 FAMC @F5921@
+1 FAMS @F5922@
+0 @I6436@ INDI
+1 NAME Пафнутий Фёдорович /Безбородов/
+2 GIVN Пафнутий Фёдорович
+2 SURN Безбородов
+2 ROMN Pafnutiy Fyodorovich /Bezborodov/
+3 TYPE Cyrillic transliteration
+3 GIVN Pafnutiy Fyodorovich
+3 SURN Bezborodov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5944@
+1 FAMC @F5921@
+0 @I6437@ INDI
+1 NAME Варвара Фёдоровна /Безбородова/
+2 GIVN Варвара Фёдоровна
+2 SURN Безбородова
+2 ROMN Varvara Fyodorovna /Bezborodova/
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Fyodorovna
+3 SURN Bezborodova
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5944@
+1 FAMC @F5921@
+0 @I6438@ INDI
+1 NAME Мария Фёдоровна /Безбородова/
+2 GIVN Мария Фёдоровна
+2 SURN Безбородова
+2 ROMN Mariya Fyodorovna /Bezborodova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Fyodorovna
+3 SURN Bezborodova
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5944@
+1 FAMC @F5921@
+0 @I6439@ INDI
+1 NAME Александра Фёдоровна /Безбородова/
+2 GIVN Александра Фёдоровна
+2 SURN Безбородова
+2 ROMN Aleksandra Fyodorovna /Bezborodova/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Fyodorovna
+3 SURN Bezborodova
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5944@
+1 FAMC @F5921@
+0 @I6440@ INDI
+1 NAME Фёдор Николаевич /Безбородов/
+2 GIVN Фёдор Николаевич
+2 SURN Безбородов
+2 ROMN Fyodor Nikolayevich /Bezborodov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fyodor Nikolayevich
+3 SURN Bezborodov
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5944@
+1 FAMC @F5922@
+1 FAMS @F5923@
+0 @I6441@ INDI
+1 NAME Мария Адамовна
+2 GIVN Мария Адамовна
+2 ROMN Mariya Adamovna
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Adamovna
+1 SEX F
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5944@
+1 FAMS @F5923@
+0 @F5918@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6422@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8–13, жен. № 6–8
+1 CHIL @I6423@
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 9
+1 CHIL @I6424@
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 10
+0 @F5919@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6423@
+1 WIFE @I6425@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8–13, жен. № 6–8
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8–13, жен. № 6–8
+1 CHIL @I6426@
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 11
+1 CHIL @I6427@
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 12
+0 @F5920@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6424@
+1 WIFE @I6428@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8–13, жен. № 6–8
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 8–13, жен. № 6–8
+1 CHIL @I6429@
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, жен. № 8
+1 CHIL @I6430@
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 4, муж. № 13
+0 @F5921@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6433@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5944@
+2 PAGE С. 19, кадр 23, Безбородовы, 20 октября 1841
+1 CHIL @I6434@
+2 SOUR @S5944@
+3 PAGE С. 19, кадр 23, Безбородовы, 20 октября 1841
+1 CHIL @I6435@
+2 SOUR @S5944@
+3 PAGE С. 19, кадр 23, Безбородовы, 20 октября 1841
+1 CHIL @I6436@
+2 SOUR @S5944@
+3 PAGE С. 19, кадр 23, Безбородовы, 20 октября 1841
+1 CHIL @I6437@
+2 SOUR @S5944@
+3 PAGE С. 19, кадр 23, Безбородовы, 20 октября 1841
+1 CHIL @I6438@
+2 SOUR @S5944@
+3 PAGE С. 19, кадр 23, Безбородовы, 20 октября 1841
+1 CHIL @I6439@
+2 SOUR @S5944@
+3 PAGE С. 19, кадр 23, Безбородовы, 20 октября 1841
+0 @F5922@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6435@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S5944@
+2 PAGE С. 19, кадр 23, Безбородовы, 19 августа 1904
+1 CHIL @I6440@
+2 SOUR @S5944@
+3 PAGE С. 19, кадр 23, Безбородовы, 19 августа 1904
+0 @F5923@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6440@
+1 WIFE @I6441@
+1 MARR Y
+2 SOUR @S5944@
+3 PAGE С. 19, кадр 23, Безбородовы, 19 августа 1904
+1 SOUR @S5944@
+2 PAGE С. 19, кадр 23, Безбородовы, 19 августа 1904
+0 @S5944@ SOUR
+1 TITL Н. Булычов. Калужская губерния. Список дворян, внесённых в дворянскую родословную книгу по 1 октября 1908 года. Безбородовы
+1 PUBL Калуга, 1908. С. 19, кадр 23. Печатный список, определения от 20 октября 1841 и 19 августа 1904 года.
+1 NOTE https://rusneb.ru/catalog/000202_000006_117253%7C40A3C0F6-F2AC-4F6A-BAF2-636135C901A9/
+0 @S5945@ SOUR
+1 TITL ГАКО, Ф-66/1/1461. Поручик Фёдор Львович Безбородов с детьми, Боровский уезд
+1 PUBL Карточка дела о внесении в дворянскую родословную книгу, 1841–1844. Имена детей заголовок не сообщает.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/1904425930
 0 TRLR
