@@ -117,7 +117,7 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(veteran["death"]["date"], "17 DEC 1998")
         self.assertEqual(veteran["militaryEvents"][0]["source"],
                          "https://poisk.re/awards/anniversaries/1513115078")
-        self.assertIn({"id": "p3232", "kind": "IDENTITY"}, people["p3013"]["researchLinks"])
+        self.assertIn({"id": "p1916", "kind": "IDENTITY"}, people["p3013"]["researchLinks"])
         family = next(f for f in tree["families"].values() if "p3015" in f["children"])
         self.assertEqual(set(family["partners"]), {"p3013", "p3014"})
         self.assertEqual(family["status"], "confirmed")
@@ -152,8 +152,8 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(people["p3154"]["birth"]["date"], "11 JAN 1889")
         siblings = next(f for f in tree["families"].values() if "p3154" in f["children"])
         self.assertIn("p2101", siblings["children"])
-        self.assertNotIn("p3232", siblings["children"])
-        self.assertIn({"id": "p3232", "kind": "IDENTITY"}, people["p3154"]["researchLinks"])
+        self.assertNotIn("p1916", siblings["children"])
+        self.assertIn({"id": "p1916", "kind": "IDENTITY"}, people["p3154"]["researchLinks"])
         by_id = bookmarks["people"]
         merinov = next(f for f in tree["families"].values() if by_id["@I7737@"] in f["children"])
         self.assertTrue(merinov["marriageRecorded"])
@@ -196,7 +196,7 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(grigoriy["militaryEvents"][2]["source"], "https://elib.tomsk.ru/elib/data/2026/2026-4141-web/10168.jpg")
         self.assertFalse(grigoriy.get("deathRecorded", False))
         self.assertEqual(people["p2041"]["militaryEvents"][0]["source"], "https://obd-memorial.ru/html/info.htm?id=51985756")
-        for left, right in (("p1849", "p2032"), ("p2033", "p2034")):
+        for left, right in (("p3848", "p2032"), ("p2033", "p2034")):
             for x, y in ((left, right), (right, left)):
                 self.assertIn({"id": y, "kind": "IDENTITY"}, people[x]["researchLinks"])
         self.assertIn({"id": "p3397", "kind": "IDENTITY"}, prisoner["researchLinks"])
@@ -256,7 +256,7 @@ class RendererTests(unittest.TestCase):
         self.assertEqual((service["place"], service["date"]), ("Владивосток", ""))
         self.assertIn("отделения связи", service["title"])
         self.assertIn("с дороги", service["detail"])
-        capture = people["p1899"]["militaryEvents"][1]
+        capture = people["p3898"]["militaryEvents"][1]
         self.assertEqual((capture["place"], capture["date"]), ("Житомир", "15 NOV 1943"))
         self.assertIn("300571623", capture["source"])
         boris = people["p3356"]["militaryEvents"][1]
@@ -772,6 +772,27 @@ class RendererTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.build(self.example.replace(old, new.replace("/Primerova/", "Zoya /Primerova/")))
 
+    def test_surname_only_nameonly_requires_matching_components(self):
+        old = "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        surname = ("1 NAME /Примерова/\n2 SURN Примерова\n2 ROMN /Primerova/\n"
+                   "3 TYPE Cyrillic transliteration\n3 SURN Primerova\n1 _PUBLIC_MODE NAMEONLY")
+        person = self.build(self.example.replace(old, surname))["people"]["p6"]
+        self.assertEqual(person["name"], "Примерова")
+        self.assertEqual(person["romanized"], ["Primerova"])
+        for bad in (
+            surname.replace("2 SURN Примерова\n", ""),
+            surname.replace("2 SURN Примерова", "2 SURN Другая"),
+            surname.replace("2 SURN", "2 GIVN Зоя\n2 SURN"),
+            surname.replace("3 SURN", "3 GIVN Zoya\n3 SURN"),
+            surname.replace("3 SURN Primerova", "3 SURN Other"),
+            surname.replace("2 ROMN /", "2 ROMN Zoya /"),
+            surname.replace("NAMEONLY", "MASKED"),
+            surname + "\n1 NOTE extra",
+            surname + "\n1 BIRT\n2 DATE 1875",
+        ):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, bad))
+
     def grandparent_fixture(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         new = ("0 @I44@ INDI\n1 NAME Зоя /Примерова/\n"
@@ -864,12 +885,12 @@ class RendererTests(unittest.TestCase):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         lists = "0 @S6216@ SOUR\n1 TITL Дело 823\n0 @S6217@ SOUR\n1 TITL Дело 825\n0 TRLR"
         fixture = self.example.replace("0 TRLR", lists).replace(
-            old, "0 @I6477@ INDI\n1 NAME Никита Филипов /Немыкин/\n1 _PUBLIC_MODE NAMEONLY\n"
+            old, "0 @I8476@ INDI\n1 NAME Никита Филипов /Немыкин/\n1 _PUBLIC_MODE NAMEONLY\n"
                  "1 NAME Никита Филлипов /Немыкин/\n2 TYPE aka\n2 SOUR @S6217@")
         card = self.build(fixture)["people"]["p6"]
         self.assertIn("Никита Филлипов Немыкин", card["aliases"])
         self.assertFalse(card["maidenNames"])
-        for bad in (fixture.replace("@I6477@", "@DEMO6@"),
+        for bad in (fixture.replace("@I8476@", "@DEMO6@"),
                     fixture.replace("2 SOUR @S6217@", "2 SOUR @S6216@"),
                     fixture.replace("Филлипов", "Филиппов")):
             with self.assertRaises(ValueError):
@@ -903,12 +924,12 @@ class RendererTests(unittest.TestCase):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         notice = "0 @S7176@ SOUR\n1 TITL Извещение школы\n0 TRLR"
         fixture = self.example.replace("0 TRLR", notice).replace(
-            old, "0 @I6491@ INDI\n1 NAME Валентина Ивановна /Литаврина/\n"
+            old, "0 @I8490@ INDI\n1 NAME Валентина Ивановна /Литаврина/\n"
                  "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S7176@")
         card = self.build(fixture)["people"]["p6"]
         self.assertTrue(card["deathRecorded"])
         self.assertFalse(card["death"]["date"])
-        for bad in (fixture.replace("@I6491@", "@I8424@"),
+        for bad in (fixture.replace("@I8490@", "@I8424@"),
                     fixture.replace("@S7176@", "@S6248@"),
                     fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 1 FEB 2018")):
             with self.assertRaises(ValueError):
@@ -919,12 +940,12 @@ class RendererTests(unittest.TestCase):
         notice = ("0 @S6352@ SOUR\n1 TITL Извещение\n"
                   "0 @S6329@ SOUR\n1 TITL Другое извещение\n0 TRLR")
         fixture = self.example.replace("0 TRLR", notice).replace(
-            old, "0 @I6489@ INDI\n1 NAME Иван Гаврилович /Мурунов/\n"
+            old, "0 @I8488@ INDI\n1 NAME Иван Гаврилович /Мурунов/\n"
                  "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6352@")
         card = self.build(fixture)["people"]["p6"]
         self.assertTrue(card["deathRecorded"])
         self.assertFalse(card["death"]["date"])
-        for bad in (fixture.replace("@I6489@", "@I8112@"),
+        for bad in (fixture.replace("@I8488@", "@I8112@"),
                     fixture.replace("2 SOUR @S6352@", "2 SOUR @S6329@"),
                     fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 8 SEP 1983")):
             with self.assertRaises(ValueError):
@@ -974,12 +995,12 @@ class RendererTests(unittest.TestCase):
         notice = ("0 @S6406@ SOUR\n1 TITL Извещение\n"
                   "0 @S6352@ SOUR\n1 TITL Другой источник\n0 TRLR")
         fixture = self.example.replace("0 TRLR", notice).replace(
-            old, "0 @I6563@ INDI\n1 NAME Надежда Леонидовна\n"
+            old, "0 @I8562@ INDI\n1 NAME Надежда Леонидовна\n"
                  "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6406@")
         card = self.build(fixture)["people"]["p6"]
         self.assertTrue(card["deathRecorded"])
         self.assertFalse(card["death"]["date"])
-        for bad in (fixture.replace("@I6563@", "@I6489@"),
+        for bad in (fixture.replace("@I8562@", "@I8488@"),
                     fixture.replace("2 SOUR @S6406@", "2 SOUR @S6352@"),
                     fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 23 JUL 1987")):
             with self.assertRaises(ValueError):
@@ -1028,25 +1049,25 @@ class RendererTests(unittest.TestCase):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(self.example.replace(old, changed))
 
-        serafim = pair.replace("I7927", "I6519").replace("1 FEB 1925", "4 JAN 1923").replace("25 AUG 2012", "19 JUN 2011")
+        serafim = pair.replace("I7927", "I8518").replace("1 FEB 1925", "4 JAN 1923").replace("25 AUG 2012", "19 JUN 2011")
         fixture = self.example.replace(old, serafim)
         self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "19 JUN 2011")
-        for changed in (serafim.replace("1923", "1924"), serafim.replace("2011", "2012"), serafim.replace("I6519", "I7927")):
+        for changed in (serafim.replace("1923", "1924"), serafim.replace("2011", "2012"), serafim.replace("I8518", "I7927")):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(self.example.replace(old, changed))
 
-        anatoliy = pair.replace("I7927", "I6629").replace("1 FEB 1925", "1927").replace("25 AUG 2012", "21 NOV 2014")
+        anatoliy = pair.replace("I7927", "I8628").replace("1 FEB 1925", "1927").replace("25 AUG 2012", "21 NOV 2014")
         fixture = self.example.replace(old, anatoliy)
         self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "21 NOV 2014")
         for changed in (anatoliy.replace("1927", "1928"), anatoliy.replace("21 NOV", "20 NOV"),
-                        anatoliy.replace("I6629", "I6630")):
+                        anatoliy.replace("I8628", "I6630")):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(self.example.replace(old, changed))
 
-        fedor = pair.replace("I7927", "I6536").replace("1 FEB 1925", "1927").replace("25 AUG 2012", "BET 1944 AND 1945")
+        fedor = pair.replace("I7927", "I8535").replace("1 FEB 1925", "1927").replace("25 AUG 2012", "BET 1944 AND 1945")
         fixture = self.example.replace(old, fedor)
         self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "BET 1944 AND 1945")
-        for changed in (fedor.replace("1927", "1928"), fedor.replace("1945", "1946"), fedor.replace("I6536", "I7927")):
+        for changed in (fedor.replace("1927", "1928"), fedor.replace("1945", "1946"), fedor.replace("I8535", "I7927")):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(self.example.replace(old, changed))
 

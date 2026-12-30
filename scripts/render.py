@@ -39,9 +39,9 @@ VETTED_HISTORICAL_DATES = {
     "@I7129@": ("", "24 JAN 1996"),
     "@I7295@": ("1926", "1980"),  # Suzun veterans burial list, 26 Nov 2014, p. 17
     "@I6916@": ("1923", "19 SEP 1979"),  # Suzun Memorial 7250, birth variants in GEDCOM
-    "@I6629@": ("1927", "21 NOV 2014"),  # Iskitim Book of Memory, record 659
-    "@I6536@": ("1927", "BET 1944 AND 1945"),  # Suzun Memorial, record 4734
-    "@I6519@": ("4 JAN 1923", "19 JUN 2011"),  # Suzun Memorial, record 2632
+    "@I8628@": ("1927", "21 NOV 2014"),  # Iskitim Book of Memory, record 659
+    "@I8535@": ("1927", "BET 1944 AND 1945"),  # Suzun Memorial, record 4734
+    "@I8518@": ("4 JAN 1923", "19 JUN 2011"),  # Suzun Memorial, record 2632
     "@I7954@": ("26 AUG 1920", "22 APR 2005"),
     "@I7966@": ("1921", "30 OCT 1995"),
     "@I7927@": ("1 FEB 1925", "25 AUG 2012"),
@@ -266,17 +266,17 @@ APPROVED_ADDITIONAL_BIRTHS = {
     "@I6675@": {"DATE": "1929"},
     "@I6676@": {"DATE": "1941"},
     # Artamonovo and Bitki, Levin and Vryasov households. Year only.
-    "@I6605@": {"DATE": "1929"},
-    "@I6606@": {"DATE": "1937"},
-    "@I6609@": {"DATE": "1928"},
-    "@I6610@": {"DATE": "1930"},
-    "@I6620@": {"DATE": "1927"},
-    "@I6621@": {"DATE": "1931"},
+    "@I8604@": {"DATE": "1929"},
+    "@I8605@": {"DATE": "1937"},
+    "@I8608@": {"DATE": "1928"},
+    "@I8609@": {"DATE": "1930"},
+    "@I8619@": {"DATE": "1927"},
+    "@I8620@": {"DATE": "1931"},
     # Malyshevo registers, spreads ending at leaves 179 and 109. Year only.
-    "@I6590@": {"DATE": "1930"},
-    "@I6595@": {"DATE": "1925"},
-    "@I6596@": {"DATE": "1939"},
-    "@I6597@": {"DATE": "1942"},
+    "@I8589@": {"DATE": "1930"},
+    "@I8594@": {"DATE": "1925"},
+    "@I8595@": {"DATE": "1939"},
+    "@I8596@": {"DATE": "1942"},
     # Bitki rural council registers: year only, individually reviewed.
     "@I7928@": {"DATE": "1927"},
     "@I7929@": {"DATE": "1929"},
@@ -320,6 +320,8 @@ APPROVED_ADDITIONAL_BIRTHS = {
 IDENTITY_HINTS = {
     "SHABALIN_1933": "Брат Таисьи · 1933",
     "SHABALIN_1934": "Муж Марии · 1934",
+    "WWI_LOSS_INDEX": "Картотека Первой мировой войны",
+    "REPORT_362_DIVISION": "Донесение 362-й стрелковой дивизии",
     "RECORD_1791": "Исповедная ведомость · 1791",
     "RECORD_1827": "Исповедная ведомость · 1827",
     "WIFE_EGOR_1902": "Жена Егора Осиповича",
@@ -397,20 +399,20 @@ REVIEWED_ALIASES = {
     "@I7171@": ("Александра Павловна /Шатоба/", "@S7040@"),
     "@I7178@": ("Клавдия Яковлевна /Лыкова/", "@S7041@"),
     "@I7181@": ("Александра Яковлевна /Зеляева/", "@S7041@"),
-    "@I6564@": ("Т /Неустроева/", "@S6995@"),
+    "@I8563@": ("Т /Неустроева/", "@S6995@"),
     "@I8112@": ("Валентина Фисовна /Немыкина/", "@S6987@"),
     "@I8361@": ("Августа Дмитриевна /Палецкая/", "@S6964@"),
     "@I6686@": ("Елена Владимировна /Неустроева/", "@S6920@"),
     "@I6924@": ("Таисия Никитична /Малькова/", "@S6762@"),
     # Second settlement list, 1890, GAAK 3/1/825, fol. 182, entry 28.
-    "@I6477@": ("Никита Филлипов /Немыкин/", "@S6217@"),
-    "@I6483@": ("Анфея Ефимовна /Мингалева/", "@S6474@"),
-    "@I6601@": ("Анисия Михайловна /Левина/", "@S6434@"),
+    "@I8476@": ("Никита Филлипов /Немыкин/", "@S6217@"),
+    "@I8482@": ("Анфея Ефимовна /Мингалева/", "@S6474@"),
+    "@I8600@": ("Анисия Михайловна /Левина/", "@S6434@"),
     "@I8352@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
     "@I7640@": "@S7467@",  # Chingizskoye, 1815. The bride’s father had already died.
-    "@I6491@": "@S7176@",  # Bitki school notice for the Litavrina and Neustroeva sisters, 2018
+    "@I8490@": "@S7176@",  # Bitki school notice for the Litavrina and Neustroeva sisters, 2018
     "@I8432@": "@S7027@",  # Novaya Zhizn, 6 November 2009, p. 11
     "@I7955@": "@S6995@",  # Daughter’s letter, 12 June 1999
     "@I7120@": "@S6959@",  # Family notice, 8 April 1995
@@ -428,10 +430,10 @@ REVIEWED_DEATH_NOTICES = {
     # Sikov names both fallen soldiers, but dates only the presentation.
     "@I6803@": "@S6680@",
     "@I6805@": "@S6680@",
-    "@I6601@": "@S6431@",
+    "@I8600@": "@S6431@",
     "@I8112@": "@S6329@",
-    "@I6489@": "@S6352@",
-    "@I6563@": "@S6406@",
+    "@I8488@": "@S6352@",
+    "@I8562@": "@S6406@",
 }
 
 
