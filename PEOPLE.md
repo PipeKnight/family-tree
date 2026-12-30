@@ -1065,6 +1065,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Стефанович Немыкин | Ivan Stefanovich Nemykin | Немыкин Иван Стефанович |
 | Иван Тимофеевич Немыкин | Ivan Timofeevich Nemykin | Немыкин Иван Тимофеевич |
 | Иван Ф Немыкин | Ivan F Nemykin | Немыкин Иван Ф |
+| Иван Федоров Коновалов | Ivan Fedorov Konovalov | Коновалов Иван Федоров |
 | Иван Федорович Матвеев | Ivan Fedorovich Matveev | Матвеев Иван Федорович |
 | Иван Феодорович Лупашин | Ivan Feodorovich Lupashin | Лупашин Иван Феодорович |
 | Иван Филатович Немыкин | Ivan Filatovich Nemykin | Немыкин Иван Филатович |
@@ -1575,6 +1576,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Надежда Петровна | Nadezhda Petrovna |  |
 | Надежда Покровская |  |  |
 | Надя Неустроева | Nadya Neustroeva |  |
+| Настасия Трофимовна | Nastasiya Trofimovna |  |
 | Настасья | Nastasya |  |
 | Настасья Артемьева | Nastasya Artemyeva |  |
 | Настасья Тимофеева | Nastasya Timofeeva |  |
@@ -2138,8 +2140,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Трофим Григорьевич Немыкин | Trofim Grigorevich Nemykin | Немыкин Трофим Григорьевич |
 | Трофим Иванович | Trofim Ivanovich |  |
 | Трофим Иоаннов Глинских | Trofim Ioannov Glinskikh | Глинских Трофим Иоаннов |
+| Трофим Неустроев | Trofim Neustroev |  |
 | Трофим Парамонов | Trofim Paramonov |  |
 | Улита Фролова | Ulita Frolova |  |
+| Ульяна | Ulyana |  |
 | Ульяна Васильева Щекалева | Ulyana Vasilyeva Shchekaleva | Щекалева Ульяна Васильева |
 | Ульяна Врясова | Ulyana Vryasova |  |
 | Ульяна Дмитриевна Некрасова | Ulyana Dmitrievna Nekrasova | Некрасова Ульяна Дмитриевна |
@@ -2289,6 +2293,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Яков Иванович Ревягин | Yakov Ivanovich Revyagin | Ревягин Яков Иванович |
 | Яков Игнатьев | Yakov Ignatev |  |
 | Яков Максимович Немыкин | Yakov Maksimovich Nemykin | Немыкин Яков Максимович |
+| Яков Неустроев | Yakov Neustroev |  |
 | Яков Никифорович Ждановских | Yakov Nikiforovich Zhdanovskikh | Ждановских Яков Никифорович |
 | Яков Николаев | Yakov Nikolaev |  |
 | Яков Петрович Немыкин | Yakov Petrovich Nemykin | Немыкин Яков Петрович |

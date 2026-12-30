@@ -72425,4 +72425,114 @@
 2 SOUR @S7465@
 1 BURI
 2 PLAC д. Каснакан
+0 @S7466@ SOUR
+1 TITL Ульяна и Яков Неустроев. ГААК, ф. 90, оп. 1, д. 1, л. 136 об.
+1 PUBL Именная выписка на ВГД от 05.11.2025, № 5493830. Петропавловская церковь. Оригинал записи не просмотрен.
+1 NOTE https://forum.vgd.ru/post/9877/174734/p5493830.htm#pp5493830
+1 NOTE При крещении Феклы, дочери Герасима Коновалова из д. Артамоновой, 28 октября 1806 г. Ульяна названа женой Якова Неустроева.
+1 NOTE Ульяна указана без собственной фамилии. Дата крещения Феклы не датирует брак. Место жительства супругов не уточнено.
+1 NOTE https://altarchives.ru/case/799658075
+0 @S7467@ SOUR
+1 TITL Венчание Ивана Федорова Коновалова и Настасии. ГААК, ф. 90, оп. 1, д. 2, л. 219.
+1 PUBL Именная выписка на ВГД от 22.11.2025, № 5511191. Петропавловская церковь. Оригинал записи не просмотрен.
+1 NOTE https://forum.vgd.ru/post/9877/174734/p5511191.htm#pp5511191
+1 NOTE 5 июля 1815 г. по выписке. Оба из д. Артамоновой Чингиской волости. У жениха указан первый брак.
+1 NOTE Настасия названа дочерью умершего мастерового Трофима Неустроева. Отчество по отцу. Фамилия не приведена.
+1 NOTE https://altarchives.ru/case/799658135
+0 @S7468@ SOUR
+1 TITL ГААК, ф. 90, оп. 1. Петропавловская церковь с. Чингизского
+1 PUBL Скан описи. Кадры 1–3. Охват фонда и перечень книг, без имён прихожан.
+1 NOTE https://altarchives.ru/stocks/441339099
+1 NOTE https://altarchives.ru/inventory/465301399
+1 NOTE Кадр 1. В 1804–1824 гг. в заголовке село отнесено к Кузнецкому уезду Томской губернии. В выписках «Чингиское».
+0 @I7638@ INDI
+1 NAME Яков /Неустроев/
+2 GIVN Яков
+2 SURN Неустроев
+2 ROMN Yakov /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7466@
+1 FAMS @F6187@
+0 @I7639@ INDI
+1 NAME Ульяна
+2 GIVN Ульяна
+2 ROMN Ulyana
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7466@
+1 FAMS @F6187@
+0 @I7640@ INDI
+1 NAME Трофим /Неустроев/
+2 GIVN Трофим
+2 SURN Неустроев
+2 ROMN Trofim /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Trofim
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7467@
+1 FAMS @F6188@
+1 DEAT Y
+2 SOUR @S7467@
+0 @I7641@ INDI
+1 NAME Настасия Трофимовна
+2 GIVN Настасия Трофимовна
+2 ROMN Nastasiya Trofimovna
+3 TYPE Cyrillic transliteration
+3 GIVN Nastasiya Trofimovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7467@
+1 FAMC @F6188@
+1 FAMS @F6189@
+0 @I7642@ INDI
+1 NAME Иван Федоров /Коновалов/
+2 GIVN Иван Федоров
+2 SURN Коновалов
+2 ROMN Ivan Fedorov /Konovalov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fedorov
+3 SURN Konovalov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7467@
+1 FAMS @F6189@
+0 @F6187@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7638@
+1 WIFE @I7639@
+1 SOUR @S7466@
+2 PAGE Л. 136 об. Ульяна прямо названа женой Якова.
+0 @F6188@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7640@
+1 CHIL @I7641@
+2 SOUR @S7467@
+3 PAGE Л. 219. Невеста названа дочерью Трофима Неустроева.
+1 SOUR @S7467@
+0 @F6189@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7642@
+1 WIFE @I7641@
+1 MARR
+2 DATE 5 JUL 1815
+2 PLAC Петропавловская церковь, с. Чингизское, Кузнецкий уезд, Томская губерния
+2 NOTE Дата по выписке без пересчёта календаря. Артамонова указана как деревня супругов.
+2 SOUR @S7467@
+3 PAGE Л. 219.
+2 SOUR @S7468@
+3 PAGE Кадр 1, название прихода и уезд.
+1 SOUR @S7467@
 0 TRLR

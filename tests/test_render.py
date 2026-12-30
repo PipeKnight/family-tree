@@ -865,10 +865,11 @@ class RendererTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.build(bad)
 
-    def test_tagil_weddings_identify_only_the_deceased_fathers(self):
+    def test_weddings_identify_only_the_deceased_fathers(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
-        sources = "".join(f"0 @S{i}@ SOUR\n1 TITL Венчание\n" for i in range(6684, 6688))
+        sources = "".join(f"0 @S{i}@ SOUR\n1 TITL Венчание\n" for i in (*range(6684, 6688), 7467))
         for ref, name, source in (
+            ("@I7640@", "Трофим /Неустроев/", "@S7467@"),
             ("@I6815@", "Сидор Харитонов /Киселев/", "@S6684@"),
             ("@I6821@", "Авдий /Глинских/", "@S6685@"),
             ("@I6823@", "Алексий Григорьев /Глинских/", "@S6686@"),

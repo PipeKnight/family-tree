@@ -362,6 +362,7 @@ REVIEWED_ALIASES = {
     "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
+    "@I7640@": "@S7467@",  # Chingizskoye, 1815. The bride’s father had already died.
     "@I6491@": "@S7176@",  # Bitki school notice for the Litavrina and Neustroeva sisters, 2018
     "@I6433@": "@S7027@",  # Novaya Zhizn, 6 November 2009, p. 11
     "@I5956@": "@S6995@",  # Daughter’s letter, 12 June 1999
