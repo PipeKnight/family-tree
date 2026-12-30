@@ -40411,4 +40411,87 @@
 1 TITL ГАКО, Ф-66/1/1461. Поручик Фёдор Львович Безбородов с детьми, Боровский уезд
 1 PUBL Карточка дела о внесении в дворянскую родословную книгу, 1841–1844. Имена детей заголовок не сообщает.
 1 NOTE https://archive.admoblkaluga.ru/gako/object/1904425930
+0 @I6442@ INDI
+1 NAME Михайло Дорофеев
+2 GIVN Михайло Дорофеев
+2 ROMN Mikhaylo Dorofeev
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhaylo Dorofeev
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5853@
+1 FAMC @F5924@
+0 @I6443@ INDI
+1 NAME Алексей
+2 GIVN Алексей
+2 ROMN Aleksey
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5853@
+1 FAMC @F5924@
+0 @I6444@ INDI
+1 NAME Дементей
+2 GIVN Дементей
+2 ROMN Dementey
+3 TYPE Cyrillic transliteration
+3 GIVN Dementey
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5853@
+1 FAMC @F5924@
+0 @I6445@ INDI
+1 NAME Савелей
+2 GIVN Савелей
+2 ROMN Saveley
+3 TYPE Cyrillic transliteration
+3 GIVN Saveley
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 SOUR @S5853@
+1 FAMC @F5924@
+0 @I6446@ INDI
+1 NAME Семён
+2 GIVN Семён
+2 ROMN Semyon
+3 TYPE Cyrillic transliteration
+3 GIVN Semyon
+1 SEX M
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _STATUS CONFIRMED
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S5853@
+1 FAMC @F5924@
+0 @F5924@ FAM
+1 _STATUS CONFIRMED
+1 NOTE Крестьянин Михайло Дорофеев и четверо братьев. Родители не названы. Чтение имён в возрасте 15, 9 и 6 лет предварительное. Дворовый Михайла Дорофеев с сыном Савелеем записан отдельно.
+1 CHIL @I6442@
+2 SOUR @S5853@
+3 PAGE Л. 336 об., № 306, кадр 339 слева, крестьяне, перед итогом, возраст 35
+1 CHIL @I6443@
+2 SOUR @S5853@
+3 PAGE Л. 336 об., № 306, кадр 339 слева, крестьяне, перед итогом, возраст 15
+1 CHIL @I6444@
+2 SOUR @S5853@
+3 PAGE Л. 336 об., № 306, кадр 339 слева, крестьяне, перед итогом, возраст 9
+1 CHIL @I6445@
+2 SOUR @S5853@
+3 PAGE Л. 336 об., № 306, кадр 339 слева, крестьяне, перед итогом, возраст 7
+1 CHIL @I6446@
+2 SOUR @S5853@
+3 PAGE Л. 336 об., № 306, кадр 339 слева, крестьяне, перед итогом, возраст 6
+1 SOUR @S5853@
+2 PAGE Л. 336 об., № 306, кадр 339 слева, крестьяне, перед итогом, «у него братья родные»
 0 TRLR

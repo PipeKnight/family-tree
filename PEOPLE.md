@@ -434,6 +434,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дарья Тимофеевна | Darya Timofeyevna |  |
 | Дарья Федорова | Darya Fedorova |  |
 | Дарья Феодорова | Darya Feodorova |  |
+| Дементей | Dementey |  |
 | Дементий Васильев | Dementiy Vasilyev |  |
 | Димитрий | Dimitriy |  |
 | Димитрий Алексеевич Волков | Dimitriy Alekseyevich Volkov | Волков Димитрий Алексеевич |
@@ -993,6 +994,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михайла Алексеев | Mikhayla Alekseev |  |
 | Михайла Васильев | Mikhayla Vasilev |  |
 | Михайла Дорофеев | Mikhayla Dorofeev |  |
+| Михайло Дорофеев | Mikhaylo Dorofeev |  |
 | Надежда | Nadezhda |  |
 | Надежда Валентиновна Масленникова | Nadezhda Valentinovna Maslennikova | Масленникова Надежда Валентиновна |
 | Надежда Иванова | Nadezhda Ivanova |  |
@@ -1191,6 +1193,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сава Иванов Маслеников | Sava Ivanov Maslenikov | Маслеников Сава Иванов |
 | Савва | Savva |  |
 | Савва Ермолаевич | Savva Ermolaevich |  |
+| Савелей | Saveley |  |
 | Савелий Маслеников | Savelii Maslenikov |  |
 | Савелий Михайлович | Saveliy Mikhaylovich |  |
 | Савелий Сидоров | Saveliy Sidorov |  |
@@ -1204,6 +1207,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Светлана Отставнова | Svetlana Otstavnova |  |
 | Семен Борисов | Semen Borisov |  |
 | Семен Иванов | Semen Ivanov |  |
+| Семён | Semyon |  |
 | Семён Аврамов | Semyon Avramov |  |
 | Семён Александров | Semyon Aleksandrov |  |
 | Семён Александрович | Semyon Aleksandrovich |  |
