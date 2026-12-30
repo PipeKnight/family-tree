@@ -845,6 +845,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Егор Григорьевич Матвеев | Egor Grigoryevich Matveev | Матвеев Егор Григорьевич |
 | Егор Давыдов | Yegor Davydov |  |
 | Егор Дмитриевич Левин | Egor Dmitrievich Levin | Левин Егор Дмитриевич |
+| Егор Ефимович Арапов | Egor Efimovich Arapov | Арапов Егор Ефимович |
 | Егор Иванов Шадрин | Egor Ivanov Shadrin | Шадрин Егор Иванов |
 | Егор Матвеев Маслеников | Egor Matveev Maslenikov | Маслеников Егор Матвеев |
 | Егор Никифоров | Egor Nikiforov |  |
