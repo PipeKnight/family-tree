@@ -38,8 +38,14 @@ class BurialModelTests(unittest.TestCase):
         }
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
-            "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996",
+            "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996", "p3009",
             "p936", "p1185", "p1248", "p1255", "p1264", "p1269", "p1273", "p1335", "p1391", "p1516", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
+        })
+        # ОБД № 3146461 names the initial burial village. № 61957406 supplies the hospital.
+        self.assertEqual(people["p3009"]["name"], "Михаил Георгиевич Бадьев")
+        self.assertEqual(people["p3009"]["death"], {"date": "4 AUG 1943", "place": ""})
+        self.assertEqual(people["p3009"]["burial"], {
+            "date": "", "place": "деревня Хосцы, Козельский район, Смоленская область",
         })
         # ОБД № 4766295 gives the burial town only. The namesake from the exile list is separate.
         self.assertEqual(people["p2996"]["name"], "Михаил Иванович Белкин")

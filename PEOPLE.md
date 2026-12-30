@@ -882,6 +882,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Екатерина Алексеевна Неустроева | Ekaterina Alekseevna Neustroeva | Неустроева Екатерина Алексеевна |
 | Екатерина Андреева | Ekaterina Andreeva |  |
 | Екатерина Андреевна | Ekaterina Andreevna |  |
+| Екатерина Бадьева | Ekaterina Badyeva |  |
 | Екатерина Васильевна Неустроева | Ekaterina Vasilevna Neustroeva | Неустроева Екатерина Васильевна |
 | Екатерина Григорьевна Глухова | Ekaterina Grigorevna Glukhova | Глухова Екатерина Григорьевна |
 | Екатерина Егоровна Левина | Ekaterina Egorovna Levina | Левина Екатерина Егоровна |
@@ -1543,10 +1544,12 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Александрович Неустроев | Mikhail Aleksandrovich Neustroev | Неустроев Михаил Александрович |
 | Михаил Васильевич | Mikhail Vasilevich |  |
 | Михаил Васильевич Фальков | Mikhail Vasilyevich Falkov | Фальков Михаил Васильевич |
+| Михаил Георгиевич Бадьев | Mikhail Georgievich Badyev | Бадьев Михаил Георгиевич |
 | Михаил Дмитриевич | Mikhail Dmitrievich |  |
 | Михаил Дмитриевич Неустроев | Mikhail Dmitrievich Neustroev | Неустроев Михаил Дмитриевич |
 | Михаил Егоров Храбсков | Mikhail Yegorov Khrabskov | Храбсков Михаил Егоров |
 | Михаил Егорович Арапов | Mikhail Egorovich Arapov | Арапов Михаил Егорович |
+| Михаил Егорович Бадьев | Mikhail Egorovich Badyev | Бадьев Михаил Егорович |
 | Михаил Егорович Левин | Mikhail Egorovich Levin | Левин Михаил Егорович |
 | Михаил Егорович Храбсков | Mikhail Yegorovich Khrabskov | Храбсков Михаил Егорович |
 | Михаил Ефимович Ломанов | Mikhail Efimovich | Ломанов Михаил Ефимович |
