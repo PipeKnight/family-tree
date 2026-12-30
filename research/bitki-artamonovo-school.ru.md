@@ -37,7 +37,7 @@
 | 1958–1960 | Ф. 40, оп. 3, [алфавит, д. 130](https://gisarchive.nso.ru/archives/suzun/documents/471588261), Артамоново [д. 126](https://gisarchive.nso.ru/archives/suzun/documents/471588216) – [129](https://gisarchive.nso.ru/archives/suzun/documents/471588251) | **Начать здесь.** [В наградном списке 1959 г.](bitki-gano-mothers.ru.md) у Евдокии прямо указано Артамоново. Выписать всех детей и номер лицевого счёта. |
 | 1961–1963 | Ф. 40, оп. 3, [алфавит, д. 157](https://gisarchive.nso.ru/archives/suzun/documents/471588573), [Артамоново, д. 150–153 и Битки, д. 131–141](bitki-artamonovo-1964.ru.md) | Сверить выбытие и прибытие отдельно. Учитывать временно отсутствующих, в том числе уехавших на учёбу. |
 
-[Уточнённый запрос о дворе](../requests/suzun-neustroeva-household-1963.md) и [запрос о месте хранения школьных документов](../requests/suzun-bitki-school.md) остаются черновиками.
+[Предварительный запрос о дворе](../requests/suzun-neustroeva-household-1963.md) отправлен 30.12.2026. [Запрос о месте хранения школьных документов](../requests/suzun-bitki-school.md) остаётся черновиком.
 
 ## Школа и интернат
 
