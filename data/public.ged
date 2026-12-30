@@ -31132,6 +31132,9 @@
 2 DATE 27 JUL 1944
 2 SOUR @S5480@
 3 PAGE Кадр 62, № 199
+1 NOTE В указателе Выборгского района у тёзки также Миткуланвара. Проверить расхождение дат и акт переноса в Пруды.
+2 SOUR @S7486@
+2 SOUR @S5480@
 0 @I6120@ INDI
 1 NAME Евдокия Минеевна /Неустроева/
 2 GIVN Евдокия Минеевна
@@ -61648,6 +61651,8 @@
 3 CONT В селе были другие Неустроевы. Возраст и состав семьи Григория неизвестны. Нужна запись о рождении за 1906 г.
 2 SOUR @S7069@
 2 SOUR @S7070@
+1 SOUR @S7485@
+2 PAGE Увековечен на плите, мемориал № 33 в Выборге.
 0 @I7200@ INDI
 1 NAME Григорий Адрианович /Неустроев/
 2 GIVN Григорий Адрианович
@@ -72449,6 +72454,8 @@
 2 SOUR @S7465@
 1 BURI
 2 PLAC д. Каснакан
+1 SOUR @S7481@
+2 PAGE В разделе семьи указана Агнея Васильевна без степени родства.
 0 @S7466@ SOUR
 1 TITL Ульяна и Яков Неустроев. ГААК, ф. 90, оп. 1, д. 1, л. 136 об.
 1 PUBL Именная выписка на ВГД от 05.11.2025, № 5493830. Петропавловская церковь. Оригинал записи не просмотрен.
@@ -72671,4 +72678,245 @@
 2 _HYPOTHESIS KINSHIP
 2 SOUR @S7476@
 2 SOUR @S7473@
+0 @S7477@ SOUR
+1 TITL Петр Михайлович Немыкин и его жена Татьяна Тимофеевна. ЦАМО, ф. 58, оп. 18002, д. 752
+1 PUBL Скан списка потерь 272-й стрелковой дивизии, 1063-й стрелковый полк, № 132. Карельская база, запись 112255.
+1 NOTE https://www.obd-pobeda.karelia.ru/img/12011/12011.jpeg
+1 NOTE https://www.obd-pobeda.karelia.ru/soldier/detailed/112255
+1 NOTE https://poisk.re/loss/55237492
+1 NOTE Графы 6–8. Родился в 1908 г., указан Ижморский район. Сковородинский РВК. Пропал без вести 8 июля 1944 г.
+1 NOTE В графе 10 жена названа по имени и отчеству. Фамилия не указана. В карточке 112255 её имени нет.
+0 @S7478@ SOUR
+1 TITL Петр Михайлович Немыкин. Книга Памяти. 1941–1945. Благовещенск, «Зея», 1993
+1 PUBL «Амурские сезоны». Два представления одной книги, Сковородинский район и алфавит по области.
+1 NOTE https://xn--80afg3aiou.xn--p1ai/sources/d_28_16/index%2403.php
+1 NOTE https://xn--80afg3aiou.xn--p1ai/sources/history/gpw_memorybook/gpw_memorybook-x%3D076.php
+1 NOTE В издании район отнесён к Кемеровской области, в донесении к Новосибирской. Оба обозначения позднее рождения.
+0 @S7479@ SOUR
+1 TITL Петр Михайлович Немыкин, 1908 г. р. ЦАМО, юбилейная картотека, шкаф 41, ящик 20
+1 PUBL «Подвиг народа», именная запись 1512830817. Наградной документ № 85 от 06.04.1985. Указатель, без скана.
+1 NOTE https://podvignaroda.ru/?#id=1512830817&tab=navDetailManUbil
+1 NOTE https://poisk.re/awards/anniversaries/1512830817
+1 NOTE Рождение в деревне Успенке Ижморского района по позднему делению. Имена родителей и жены не указаны.
+0 @S7480@ SOUR
+1 TITL Андрей Иванович Неустроев и Ф. Неустроева. ЦАМО, ф. 58, оп. 818883, д. 610, л. 133
+1 PUBL Скан именного списка, кадр 175, № 349. Карельская база, запись 22285. Косихинский РВК, 27-я стрелковая дивизия.
+1 NOTE https://www.obd-pobeda.karelia.ru/img/Z/001/058-0818883-0610/00000175.JPG
+1 NOTE https://www.obd-pobeda.karelia.ru/soldier/detailed/22285
+1 NOTE В последней графе названа жена Неустроева Ф. Имя не раскрыто. Год рождения Андрея не указан.
+1 NOTE В графе выбытия повтор от № 346. В указателе 7 сентября 1941 г. Место выбытия не перенесено в место погребения.
+0 @S7481@ SOUR
+1 TITL Василий Герасимович Коробкин. «Бессмертный полк», Парабельский район, 05.05.2020
+1 PUBL Пользовательская публикация. Раздел «Семья солдата». Степень родства Агнеи Васильевны Коробкиной не указана.
+1 NOTE https://www.moypolk.ru/soldier/korobkin-vasiliy-gerasimovich-1
+1 NOTE В публикации «Матлянга», в ОБД «Мышлянки». Совпадают ФИО, год рождения, РВК, звание и дата гибели.
+0 @S7482@ SOUR
+1 TITL Агния Васильевна Коробкина, 1900. Сведения УВД Томской области
+1 PUBL «Открытый список», сводная карточка. Проживание в Сузунском районе, спецпоселение в 1931 г. Родные не названы.
+1 NOTE https://ru.openlist.wiki/Коробкина_Агния_Васильевна_%281900%29
+1 NOTE https://bessmertnybarak.com/books/person/1341921/
+0 @S7483@ SOUR
+1 TITL Герасим Иванович Коробкин, 1901. УВД Томской области и Книга памяти Новосибирской области
+1 PUBL «Открытый список», сводная карточка. Мышлановское, высылка из Мышланки в Парабельский район в 1931 г.
+1 NOTE https://ru.openlist.wiki/Коробкин_Герасим_Иванович_%281901%29
+1 NOTE https://bessmertnybarak.com/books/person/1341900/
+1 NOTE Снят с учёта в 1948 г. Имена жены и детей в карточке не указаны.
+0 @S7484@ SOUR
+1 TITL Василий Герасимович Коробкин, 1922. Сведения УВД Томской области
+1 PUBL «Открытый список», сводная карточка. Сузунский район, спецпоселение в 1931 г. Вариант «Василий Герасим.».
+1 NOTE https://ru.openlist.wiki/Коробкин_Василий_Герасимович_%281922%29
+1 NOTE https://bessmertnybarak.com/books/person/1341891/
+1 NOTE https://bessmertnybarak.com/books/person/1341892/
+0 @S7485@ SOUR
+1 TITL Константин Григорьевич Неустроев, 1906. Список воинов Выборгского района, мемориал № 33
+1 PUBL Муниципальный указатель. Основание по карточке — список Союзной контрольной комиссии от 15.06.1945.
+1 NOTE https://vz.vbglenobl.ru/content/neustroev-konstantin-grigorevich1647829709
+1 NOTE https://vz.vbglenobl.ru/vz33
+1 NOTE В карточке Тиенхаара, 708 сп 15 сд, гибель в плену 30 июня 1942 г. Отмечено нанесение имени на плиту.
+1 NOTE Статус «Увековечен». Перенос останков в захоронение № 33 по этой записи не установлен.
+0 @S7486@ SOUR
+1 TITL Николай Кузьмич Немыкин. Муниципальный указатель Выборгского района, захоронение № 27
+1 PUBL В карточке названа Миткуланвара. Дата 29 июля 1944 г. отличается от 27 июля в донесении. Часть и год не указаны.
+1 NOTE https://vz.vbglenobl.ru/content/nemykin-nikolay-kuzmich942008217
+1 NOTE https://vz.vbglenobl.ru/vz27
+0 @I7645@ INDI
+1 NAME Петр Михайлович /Немыкин/
+2 GIVN Петр Михайлович
+2 SURN Немыкин
+2 ROMN Petr Mikhaylovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Mikhaylovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7477@
+1 FAMS @F6190@
+1 SOUR @S7478@
+1 BIRT
+2 DATE 1908
+2 SOUR @S7477@
+2 SOUR @S7478@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пропал без вести
+2 DATE 8 JUL 1944
+2 _PUBLIC_DETAIL Рядовой, стрелок 1063-го стрелкового полка 272-й стрелковой дивизии. Сковородинский РВК.
+2 SOUR @S7477@
+3 PAGE Строка 132.
+2 SOUR @S7478@
+0 @I7646@ INDI
+1 NAME Татьяна Тимофеевна
+2 GIVN Татьяна Тимофеевна
+2 ROMN Tatyana Timofeevna
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Timofeevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7477@
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F6190@
+0 @I7647@ INDI
+1 NAME Петр Михайлович /Немыкин/
+2 GIVN Петр Михайлович
+2 SURN Немыкин
+2 ROMN Petr Mikhaylovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Mikhaylovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7479@
+1 BIRT
+2 DATE 1908
+2 PLAC деревня Успенка
+2 SOUR @S7479@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Орден Отечественной войны II степени
+2 DATE 6 APR 1985
+2 _PUBLIC_DETAIL Дата наградного документа № 85.
+2 SOUR @S7479@
+1 NOTE С пропавшим без вести совпадают ФИО, 1908 год и Ижморский район. Село названо только в юбилейной записи.
+1 NOTE Для проверки нужны имена родных и сведения о службе после июля 1944 г.
+1 ASSO @I7645@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7477@
+2 SOUR @S7479@
+0 @I7648@ INDI
+1 NAME Андрей Иванович /Неустроев/
+2 GIVN Андрей Иванович
+2 SURN Неустроев
+2 ROMN Andrey Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7480@
+1 FAMS @F6191@
+1 DEAT
+2 DATE 7 SEP 1941
+2 SOUR @S7480@
+3 PAGE Л. 133, № 349, повтор даты из № 346.
+1 EVEN
+2 _MILITARY Y
+2 TYPE Военная служба
+2 _PUBLIC_DETAIL Стрелок 27-й стрелковой дивизии, Косихинский РВК.
+2 SOUR @S7480@
+0 @I7649@ INDI
+1 NAME Ф /Неустроева/
+2 GIVN Ф
+2 SURN Неустроева
+2 ROMN F /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN F
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7480@
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F6191@
+0 @I7650@ INDI
+1 NAME Агния Васильевна /Коробкина/
+2 GIVN Агния Васильевна
+2 SURN Коробкина
+2 ROMN Agniya Vasilyevna /Korobkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Agniya Vasilyevna
+3 SURN Korobkina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7482@
+1 BIRT
+2 DATE 1900
+2 SOUR @S7482@
+1 EVEN
+2 TYPE Высылка на спецпоселение
+2 DATE 1931
+2 SOUR @S7482@
+1 NOTE У ефрейтора в списке семьи Агнея Васильевна. Совпадение возможно по имени, отчеству, фамилии и району.
+1 NOTE В публикации нет возраста и степени родства. Нужен состав семьи при постановке на учёт.
+1 ASSO @I7637@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7481@
+2 SOUR @S7482@
+2 SOUR @S7465@
+0 @I7651@ INDI
+1 NAME Герасим Иванович /Коробкин/
+2 GIVN Герасим Иванович
+2 SURN Коробкин
+2 ROMN Gerasim Ivanovich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Gerasim Ivanovich
+3 SURN Korobkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7483@
+1 BIRT
+2 DATE 1901
+2 SOUR @S7483@
+1 EVEN
+2 TYPE Высылка на спецпоселение
+2 DATE 1931
+2 SOUR @S7483@
+1 EVEN
+2 TYPE Снят с учёта
+2 DATE 1948
+2 SOUR @S7483@
+0 @I7652@ INDI
+1 NAME Василий Герасимович /Коробкин/
+2 GIVN Василий Герасимович
+2 SURN Коробкин
+2 ROMN Vasiliy Gerasimovich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Gerasimovich
+3 SURN Korobkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7484@
+1 ASSO @I7637@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7484@
+2 SOUR @S7465@
+1 ASSO @I7651@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S7484@
+2 SOUR @S7483@
+0 @F6190@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7645@
+1 WIFE @I7646@
+1 SOUR @S7477@
+2 PAGE № 132, графа 10. Указана жена Татьяна Тимофеевна.
+0 @F6191@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7648@
+1 WIFE @I7649@
+1 SOUR @S7480@
+2 PAGE Л. 133, № 349, последняя графа. Жена Неустроева Ф.
 0 TRLR
