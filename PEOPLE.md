@@ -145,6 +145,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александра Дмитриева | Aleksandra Dmitrieva |  |
 | Александра Дмитриевна Некрасова | Aleksandra Dmitrievna Nekrasova | Некрасова Александра Дмитриевна |
 | Александра Дмитриевна Неустроева | Aleksandra Dmitrievna Neustroeva | Неустроева Александра Дмитриевна |
+| Александра Егоровна | Aleksandra Egorovna |  |
 | Александра Ермилова | Aleksandra Ermilova |  |
 | Александра Ивановна | Aleksandra Ivanovna |  |
 | Александра Ивановна Масленникова | Aleksandra Ivanovna Maslennikova | Масленникова Александра Ивановна |
@@ -312,6 +313,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Григорьевна Ритт |  | Ритт Анна Григорьевна |
 | Анна Евдокимовна Волкова | Anna Evdokimovna | Волкова Анна Евдокимовна |
 | Анна Егорова | Anna Egorova |  |
+| Анна Егоровна | Anna Egorovna |  |
 | Анна Ефимова | Anna Efimova |  |
 | Анна Ефимова Масленикова | Anna Efimova Maslenikova | Масленикова Анна Ефимова |
 | Анна Иванова | Anna Ivanova |  |
@@ -657,6 +659,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Васильевич Неустроев | Grigoriy Vasilyevich Neustroev | Неустроев Григорий Васильевич |
 | Григорий Вуколович Меринов | Grigoriy Vukolovich Merinov | Меринов Григорий Вуколович |
 | Григорий Глинских | Grigoriy Glinskikh |  |
+| Григорий Егорович | Grigoriy Egorovich |  |
 | Григорий Ефимов Маслеников | Grigory Efimov Maslenikov | Маслеников Григорий Ефимов |
 | Григорий Ефремович Неустроев | Grigoriy Efremovich Neustroev | Неустроев Григорий Ефремович |
 | Григорий Зиновьевич Глухов | Grigoriy Zinovevich Glukhov | Глухов Григорий Зиновьевич |
@@ -680,6 +683,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Степанов | Grigoriy Stepanov |  |
 | Григорий Степанов | Grigory Stepanov |  |
 | Григорий Степанов Горшков | Grigoriy Stepanov Gorshkov | Горшков Григорий Степанов |
+| Григорий Тимофеевич Бакланов | Grigoriy Timofeevich Baklanov | Бакланов Григорий Тимофеевич |
 | Григорий Трофимович Немыкин | Grigoriy Trofimovich Nemykin | Немыкин Григорий Трофимович |
 | Григорий Федотов | Grigorii Fedotov |  |
 | Григорий Яковлевич Данилов | Grigoriy Yakovlevich Danilov | Данилов Григорий Яковлевич |
@@ -858,6 +862,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Егор Павлов Сапожников | Egor Pavlov Sapozhnikov | Сапожников Егор Павлов |
 | Егор Петрович Немыкин | Egor Petrovich Nemykin | Немыкин Егор Петрович |
 | Егор Потапович Глинских | Egor Potapovich Glinskikh | Глинских Егор Потапович |
+| Егор Тимофеевич Бакланов | Egor Timofeevich Baklanov | Бакланов Егор Тимофеевич |
 | Екатерина Александровна Неустроева | Ekaterina Aleksandrovna Neustroeva | Неустроева Екатерина Александровна |
 | Екатерина Алексеевна Волкова | Ekaterina Alekseevna Volkova | Волкова Екатерина Алексеевна |
 | Екатерина Алексеевна Неустроева | Ekaterina Alekseevna Neustroeva | Неустроева Екатерина Алексеевна |
@@ -993,6 +998,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Дмитриевич Неуструев | Ivan Dmitrievich Neustruev | Неуструев Иван Дмитриевич |
 | Иван Дорофеевич | Ivan Dorofeevich |  |
 | Иван Егоров | Ivan Egorov |  |
+| Иван Егорович | Ivan Egorovich |  |
 | Иван Егорович Немыкин | Ivan Egorovich Nemykin | Немыкин Иван Егорович |
 | Иван Егорович Несемьянов | Ivan Egorovich Nesemyanov | Несемьянов Иван Егорович |
 | Иван Егорович Несмиянов | Ivan Egorovich Nesmiyanov | Несмиянов Иван Егорович |
@@ -1345,6 +1351,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мавра Нефедовна Безсонова | Mavra Nefedovna Bezsonova | Безсонова Мавра Нефедовна |
 | Мавра Нефедовна Бессонова | Mavra Nefedovna Bessonova | Бессонова Мавра Нефедовна |
 | Мавра Никифоровна Бессонова | Mavra Nikiforovna Bessonova | Бессонова Мавра Никифоровна |
+| Мадия Ивавовва | Madiya Ivavovva |  |
 | Макар Иванович Лупашин | Makar Ivanovich Lupashin | Лупашин Макар Иванович |
 | Макар Кузьмич Неустроев | Makar Kuzmich Neustroev | Неустроев Макар Кузьмич |
 | Макар Михайлович Семыкин | Makar Mikhaylovich Semykin | Семыкин Макар Михайлович |
