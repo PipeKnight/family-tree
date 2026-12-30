@@ -44756,6 +44756,9 @@
 1 NOTE https://asp.altaigen.ru/altaimap/selo/ploskoe-vl182/
 1 NOTE ГААК, ф. 29, оп. 1, д. 431–433. В описи названа только Чингинская волость. Селения и имена внутри не проверены.
 1 NOTE https://www.archiv.ab.ru/files/inventory/29-1.pdf#page=55
+1 NOTE В переписи 1917 г. результат «По р. Плосская» относится к Александровской волости Змеиногорского уезда.
+1 NOTE https://altarchives.ru/census1917/686153815
+1 NOTE К селению Матрёны эту запись относить нельзя.
 0 @S5604@ SOUR
 1 TITL Книга памяти Новосибирской области, вып. 6. Неустроев Степан Спиридонович
 1 PUBL Именной указатель ГАНО. Плоское, 1882 г. р. Арест 16.02.1938, решение 07.03.1938, расстрел 13.03.1938, реабилитация 09.01.1960.
@@ -47611,6 +47614,9 @@
 1 NOTE https://istmat.org/files/uploads/55343/spisok_naselennyh_mest_tomskoy_gubernii_1911.pdf#page=156
 1 NOTE ГААК, ф. 29, оп. 1, д. 1254, 1908–1910. Дело названо по деревне Мышлановой. Принадлежность к селу не установлена.
 1 NOTE https://altarchives.ru/case/538603359
+1 NOTE Сверка 13 страниц указателя по волости «Битков». Среди 614 записей Мышланское, Болтовское и Лушниково.
+1 NOTE По селению «Битк» выдача пуста. Состав семей в самих Битках по этой выборке установить нельзя.
+1 NOTE https://altarchives.ru/census1917
 0 @S6207@ SOUR
 1 TITL ГААК. Перепись 1917 г. Именной указатель. Немышин Филипп Никитович
 1 PUBL Мышланское, Битковская волость, Барнаульский уезд. В поле даты поселения «старожил». Анкеты села в ф. 233, оп. 1, д. 232.
@@ -47620,6 +47626,9 @@
 1 NOTE https://istmat.org/files/uploads/55343/spisok_naselennyh_mest_tomskoy_gubernii_1911.pdf#page=156
 1 NOTE ГААК, ф. 29, оп. 1, д. 1254, 1908–1910. Дело названо по деревне Мышлановой. Принадлежность к селу не установлена.
 1 NOTE https://altarchives.ru/case/538603359
+1 NOTE Сверка 13 страниц указателя по волости «Битков». Среди 614 записей Мышланское, Болтовское и Лушниково.
+1 NOTE По селению «Битк» выдача пуста. Состав семей в самих Битках по этой выборке установить нельзя.
+1 NOTE https://altarchives.ru/census1917
 0 @S6208@ SOUR
 1 TITL ГААК. Перепись 1917 г. Именной указатель. Немыкин Никифор Александрович
 1 PUBL Белоглазово, Чарышская волость, Змеиногорский уезд. В поле даты поселения «1892».
@@ -73528,4 +73537,546 @@
 2 SOUR @S7515@
 1 SOUR @S7515@
 2 PAGE В конце перечня Григорий Тимофеевич Бакланов назван братом Егора.
+0 @S7518@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 3. Белкин Василий Михайлович
+1 PUBL «Бессмертный барак», запись № 1875249. с. Битки. Высылка в 1931 г. Состав семьи.
+1 NOTE https://bessmertnybarak.com/books/person/1875249/
+1 NOTE Жена в электронной передаче «Фекга Коргиговга». Чтение по записи УВД с теми же годами рождения и высылки.
+1 NOTE Для сверки ф. 40, оп. 1, д. 11, 1934–1935 гг., 19 л. В заголовке совпадают ФИО и село, сам документ не проверен.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471577871
+0 @S7519@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 3. Белкина Ульяна Ивановна
+1 PUBL «Бессмертный барак», запись № 1875257. с. Битки. Высылка в 1931 г. Состав семьи.
+1 NOTE https://bessmertnybarak.com/books/person/1875257/
+1 NOTE Дочь названа с отчеством. Отца в записи нет.
+0 @S7520@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 3. Белкин Василий Филиппович
+1 PUBL «Бессмертный барак», запись № 1875250. Битковский район. Высылка в 1930 г. Состав семьи.
+1 NOTE https://bessmertnybarak.com/books/person/1875250/
+1 NOTE Указана также внучка Валентина. Её родители не названы. Приписывать её Александру оснований нет.
+0 @S7521@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 3. Белкин Степан Филиппович
+1 PUBL «Бессмертный барак», запись № 1875253. Битковский район. Высылка в 1931 г. Состав семьи.
+1 NOTE https://bessmertnybarak.com/books/person/1875253/
+1 NOTE Клавдия названа женой Степана. Материнство по отношению к его детям не указано.
+0 @S7522@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 3. Белкина Зоя Сергеевна
+1 PUBL «Бессмертный барак», запись № 1875255. Битковский район. Высылка в 1931 г. Состав семьи.
+1 NOTE https://bessmertnybarak.com/books/person/1875255/
+1 NOTE У матери и дочери разница в 59 лет по годам рождения. Проверить возраст Матрены и степень родства по семейному делу.
+1 NOTE Имена первых двух детей искажены в публикации как «Нигогай» и «Мигагл». Чтение по указателю Битковского района.
+0 @S7523@ SOUR
+1 TITL Открытый список. Белкина Александра Ивановна
+1 PUBL Карточка по данным УВД Томской области. Битковский район.
+1 NOTE https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=%D0%91%D0%B5%D0%BB%D0%BA%D0%B8%D0%BD&olsearch-liveplace=%D0%91%D0%B8%D1%82%D0%BA%D0%BE%D0%B2%D1%81%D0%BA&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption
+1 NOTE Выдача по фамилии Белкин и месту проживания «Битковск». Сопоставлены имя, год рождения и состав семьи.
+0 @S7524@ SOUR
+1 TITL Открытый список. Белкин Александр Васильевич
+1 PUBL Карточка по данным УВД Томской области. Битковский район.
+1 NOTE https://ru.openlist.wiki/Белкин_Александр_Васильевич_%281911%29
+0 @S7525@ SOUR
+1 TITL Открытый список. Белкин Матвей Степанович
+1 PUBL Карточка по данным УВД Томской области. Битковский район.
+1 NOTE https://ru.openlist.wiki/Белкин_Матвей_Степанович_%281919%29
+0 @S7526@ SOUR
+1 TITL Открытый список. Белкина Анна Степановна
+1 PUBL Карточка по данным УВД Томской области. Битковский район.
+1 NOTE https://ru.openlist.wiki/Белкина_Анна_Степановна_%281912%29
+0 @S7527@ SOUR
+1 TITL Открытый список. Белкина Евдокия Гавриловна
+1 PUBL Карточка по данным УВД Томской области. Битковский район.
+1 NOTE https://ru.openlist.wiki/Белкина_Евдокия_Гавриловна_%281878%29
+1 NOTE Фамилия по записи УВД. Девичья фамилия неизвестна.
+0 @S7528@ SOUR
+1 TITL Открытый список. Белкин Иван Александрович
+1 PUBL Карточка по данным УВД Томской области. Битковский район.
+1 NOTE https://ru.openlist.wiki/Белкин_Иван_Александрович_%281900%29
+0 @S7529@ SOUR
+1 TITL Открытый список. Белкин Николай Иванович
+1 PUBL Карточка по данным УВД Томской области. Битковский район.
+1 NOTE https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=%D0%91%D0%B5%D0%BB%D0%BA%D0%B8%D0%BD&olsearch-liveplace=%D0%91%D0%B8%D1%82%D0%BA%D0%BE%D0%B2%D1%81%D0%BA&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption
+1 NOTE Выдача по фамилии Белкин и месту проживания «Битковск». Сопоставлены имя, год рождения и состав семьи.
+0 @S7530@ SOUR
+1 TITL Открытый список. Белкина Анна Ивановна
+1 PUBL Карточка по данным УВД Томской области. Битковский район.
+1 NOTE https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=%D0%91%D0%B5%D0%BB%D0%BA%D0%B8%D0%BD&olsearch-liveplace=%D0%91%D0%B8%D1%82%D0%BA%D0%BE%D0%B2%D1%81%D0%BA&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption
+1 NOTE Выдача по фамилии Белкин и месту проживания «Битковск». Сопоставлены имя, год рождения и состав семьи.
+0 @S7531@ SOUR
+1 TITL Открытый список. Белкина Клавдия Алексеевна
+1 PUBL Карточка по данным УВД Томской области. Битковский район.
+1 NOTE https://ru.openlist.wiki/Белкина_Клавдия_Алексеевна_%281881%29
+1 NOTE Фамилия по записи УВД. Девичья фамилия неизвестна.
+0 @S7532@ SOUR
+1 TITL Открытый список. Белкина Матрена Андреевна
+1 PUBL Карточка по данным УВД Томской области. Битковский район.
+1 NOTE https://ru.openlist.wiki/Белкина_Матрена_Андреевна_%281841%29
+1 NOTE Фамилия по записи УВД. Девичья фамилия неизвестна.
+0 @S7533@ SOUR
+1 TITL Открытый список. Белкин Михаил Иванович
+1 PUBL Указатель по фильтру места проживания «Битковск». Проверена строка выдачи, отдельная карточка не прочитана.
+1 NOTE https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=%D0%91%D0%B5%D0%BB%D0%BA%D0%B8%D0%BD&olsearch-liveplace=%D0%91%D0%B8%D1%82%D0%BA%D0%BE%D0%B2%D1%81%D0%BA&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption
+1 NOTE Выдача по фамилии Белкин и месту проживания «Битковск». Сопоставлены имя, год рождения и состав семьи.
+1 NOTE Чтение имени по строке выдачи. Проверить по печатному тому и списку членов семьи.
+0 @S7534@ SOUR
+1 TITL Открытый список. Белкина Александра Дмитриевна
+1 PUBL Карточка по данным УВД Томской области. с. Битки.
+1 NOTE https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=%D0%91%D0%B5%D0%BB%D0%BA%D0%B8%D0%BD&olsearch-liveplace=%D0%91%D0%B8%D1%82%D0%BA%D0%BE%D0%B2%D1%81%D0%BA&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption
+1 NOTE Выдача по фамилии Белкин и месту проживания «Битковск». Сопоставлены имя, год рождения и состав семьи.
+0 @S7535@ SOUR
+1 TITL Открытый список. Белкин Василий Филиппович
+1 PUBL Указатель по фильтру места проживания «Битковск». Проверена строка выдачи, отдельная карточка не прочитана.
+1 NOTE https://ru.openlist.wiki/Белкин_Василий_Филиппович_%281874%29
+0 @S7536@ SOUR
+1 TITL Открытый список. Белкин Степан Филиппович
+1 PUBL Указатель по фильтру места проживания «Битковск». Проверена строка выдачи, отдельная карточка не прочитана.
+1 NOTE https://ru.openlist.wiki/Белкин_Степан_Филиппович_%281872%29
+0 @S7537@ SOUR
+1 TITL Открытый список. Белкина Зоя Сергеевна
+1 PUBL Указатель по фильтру места проживания «Битковск». Проверена строка выдачи, отдельная карточка не прочитана.
+1 NOTE https://ru.openlist.wiki/Белкина_Зоя_Сергеевна_%281900%29
+0 @S7538@ SOUR
+1 TITL Открытый список. Белкина Ульяна Ивановна
+1 PUBL Карточка по данным УВД Томской области и Книги памяти. с. Битки.
+1 NOTE https://ru.openlist.wiki/Белкина_Ульяна_Ивановна_%281896%29
+0 @S7539@ SOUR
+1 TITL Открытый список. Белкин Василий Михайлович
+1 PUBL Карточка по данным УВД Томской области и Книги памяти. с. Битки.
+1 NOTE https://ru.openlist.wiki/Белкин_Василий_Михайлович_%281884%29
+0 @S7540@ SOUR
+1 TITL Открытый список. Белкина Фекла Корниловна
+1 PUBL Карточка по данным УВД Томской области. с. Битки.
+1 NOTE https://ru.openlist.wiki/Белкина_Фекла_Корниловна_%281886%29
+1 NOTE Фамилия по записи УВД. Девичья фамилия неизвестна.
+0 @I7667@ INDI
+1 NAME Александра Ивановна /Белкина/
+2 GIVN Александра Ивановна
+2 SURN Белкина
+2 ROMN Aleksandra Ivanovna /Belkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Ivanovna
+3 SURN Belkina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F6202@
+0 @I7668@ INDI
+1 NAME Александр Васильевич /Белкин/
+2 GIVN Александр Васильевич
+2 SURN Белкин
+2 ROMN Aleksandr Vasilyevich /Belkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Vasilyevich
+3 SURN Belkin
+2 SOUR @S7524@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX M
+1 SOUR @S7520@
+1 SOUR @S7524@
+1 BIRT
+2 DATE 1911
+2 SOUR @S7520@
+2 SOUR @S7524@
+1 FAMC @F6198@
+0 @I7669@ INDI
+1 NAME Матвей Степанович /Белкин/
+2 GIVN Матвей Степанович
+2 SURN Белкин
+2 ROMN Matvey Stepanovich /Belkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey Stepanovich
+3 SURN Belkin
+2 SOUR @S7525@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX M
+1 SOUR @S7521@
+1 SOUR @S7525@
+1 BIRT
+2 DATE 1919
+2 SOUR @S7521@
+2 SOUR @S7525@
+1 FAMC @F6200@
+0 @I7670@ INDI
+1 NAME Анна Степановна /Белкина/
+2 GIVN Анна Степановна
+2 SURN Белкина
+2 ROMN Anna Stepanovna /Belkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Stepanovna
+3 SURN Belkina
+2 SOUR @S7526@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX F
+1 SOUR @S7521@
+1 SOUR @S7526@
+1 BIRT
+2 DATE 1912
+2 SOUR @S7521@
+2 SOUR @S7526@
+1 FAMC @F6200@
+0 @I7671@ INDI
+1 NAME Евдокия Гавриловна /Белкина/
+2 GIVN Евдокия Гавриловна
+2 SURN Белкина
+2 ROMN Evdokiya Gavrilovna /Belkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Gavrilovna
+3 SURN Belkina
+2 SOUR @S7527@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX F
+1 SOUR @S7520@
+1 SOUR @S7527@
+1 BIRT
+2 DATE 1878
+2 SOUR @S7520@
+2 SOUR @S7527@
+1 FAMS @F6197@
+0 @I7672@ INDI
+1 NAME Иван Александрович /Белкин/
+2 GIVN Иван Александрович
+2 SURN Белкин
+2 ROMN Ivan Aleksandrovich /Belkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Aleksandrovich
+3 SURN Belkin
+2 SOUR @S7528@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX M
+1 SOUR @S7522@
+1 SOUR @S7528@
+1 BIRT
+2 DATE 1900
+2 SOUR @S7522@
+2 SOUR @S7528@
+1 FAMS @F6201@
+0 @I7673@ INDI
+1 NAME Николай Иванович /Белкин/
+2 GIVN Николай Иванович
+2 SURN Белкин
+2 ROMN Nikolay Ivanovich /Belkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ivanovich
+3 SURN Belkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F6202@
+0 @I7674@ INDI
+1 NAME Анна Ивановна /Белкина/
+2 GIVN Анна Ивановна
+2 SURN Белкина
+2 ROMN Anna Ivanovna /Belkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Ivanovna
+3 SURN Belkina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F6202@
+0 @I7675@ INDI
+1 NAME Клавдия Алексеевна /Белкина/
+2 GIVN Клавдия Алексеевна
+2 SURN Белкина
+2 ROMN Klavdiya Alekseevna /Belkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Alekseevna
+3 SURN Belkina
+2 SOUR @S7531@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX F
+1 SOUR @S7521@
+1 SOUR @S7531@
+1 BIRT
+2 DATE 1881
+2 SOUR @S7521@
+2 SOUR @S7531@
+1 FAMS @F6199@
+0 @I7676@ INDI
+1 NAME Матрена Андреевна /Белкина/
+2 GIVN Матрена Андреевна
+2 SURN Белкина
+2 ROMN Matrena Andreevna /Belkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena Andreevna
+3 SURN Belkina
+2 SOUR @S7532@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX F
+1 SOUR @S7522@
+1 SOUR @S7532@
+1 BIRT
+2 DATE 1841
+2 SOUR @S7522@
+2 SOUR @S7532@
+1 EVEN
+2 TYPE Передана на иждивение
+2 DATE 1932
+2 SOUR @S7522@
+1 FAMS @F6203@
+0 @I7677@ INDI
+1 NAME Михаил Иванович /Белкин/
+2 GIVN Михаил Иванович
+2 SURN Белкин
+2 ROMN Mikhail Ivanovich /Belkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanovich
+3 SURN Belkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F6202@
+0 @I7678@ INDI
+1 NAME Александра Дмитриевна /Белкина/
+2 GIVN Александра Дмитриевна
+2 SURN Белкина
+2 ROMN Aleksandra Dmitrievna /Belkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Dmitrievna
+3 SURN Belkina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F6196@
+0 @I7679@ INDI
+1 NAME Василий Филиппович /Белкин/
+2 GIVN Василий Филиппович
+2 SURN Белкин
+2 ROMN Vasiliy Filippovich /Belkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Filippovich
+3 SURN Belkin
+2 SOUR @S7535@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7520@
+1 SOUR @S7535@
+1 BIRT
+2 DATE 1874
+2 SOUR @S7520@
+2 SOUR @S7535@
+1 EVEN
+2 TYPE Высылка
+2 DATE 1930
+2 SOUR @S7520@
+3 PAGE Битковский район, по тексту статьи о главе семьи.
+1 EVEN
+2 TYPE Снятие с учёта
+2 DATE 1948
+2 SOUR @S7520@
+1 FAMS @F6197@
+1 FAMS @F6198@
+0 @I7680@ INDI
+1 NAME Степан Филиппович /Белкин/
+2 GIVN Степан Филиппович
+2 SURN Белкин
+2 ROMN Stepan Filippovich /Belkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Filippovich
+3 SURN Belkin
+2 SOUR @S7536@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7521@
+1 SOUR @S7536@
+1 BIRT
+2 DATE 1872
+2 SOUR @S7521@
+2 SOUR @S7536@
+1 EVEN
+2 TYPE Высылка
+2 DATE 1931
+2 SOUR @S7521@
+3 PAGE Битковский район, по тексту статьи о главе семьи.
+1 FAMS @F6199@
+1 FAMS @F6200@
+0 @I7681@ INDI
+1 NAME Зоя Сергеевна /Белкина/
+2 GIVN Зоя Сергеевна
+2 SURN Белкина
+2 ROMN Zoya Sergeevna /Belkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Zoya Sergeevna
+3 SURN Belkina
+2 SOUR @S7537@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7522@
+1 SOUR @S7537@
+1 BIRT
+2 DATE 1900
+2 SOUR @S7522@
+2 SOUR @S7537@
+1 EVEN
+2 TYPE Высылка
+2 DATE 1931
+2 SOUR @S7522@
+3 PAGE Битковский район, по тексту статьи о главе семьи.
+1 FAMS @F6201@
+1 FAMS @F6202@
+1 FAMC @F6203@
+0 @I7682@ INDI
+1 NAME Ульяна Ивановна /Белкина/
+2 GIVN Ульяна Ивановна
+2 SURN Белкина
+2 ROMN Ulyana Ivanovna /Belkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana Ivanovna
+3 SURN Belkina
+2 SOUR @S7538@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX F
+1 SOUR @S7519@
+1 SOUR @S7538@
+1 BIRT
+2 DATE 1896
+2 SOUR @S7519@
+2 SOUR @S7538@
+1 EVEN
+2 TYPE Высылка
+2 DATE 1931
+2 SOUR @S7519@
+3 PAGE с. Битки, по тексту статьи о главе семьи.
+1 FAMS @F6196@
+0 @I7683@ INDI
+1 NAME Василий Михайлович /Белкин/
+2 GIVN Василий Михайлович
+2 SURN Белкин
+2 ROMN Vasiliy Mikhailovich /Belkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Mikhailovich
+3 SURN Belkin
+2 SOUR @S7539@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX M
+1 SOUR @S7518@
+1 SOUR @S7539@
+1 BIRT
+2 DATE 1884
+2 SOUR @S7518@
+2 SOUR @S7539@
+1 EVEN
+2 TYPE Высылка
+2 DATE 1931
+2 SOUR @S7518@
+3 PAGE с. Битки, по тексту статьи о главе семьи.
+1 EVEN
+2 TYPE Передан на иждивение
+2 DATE 1947
+2 SOUR @S7518@
+2 SOUR @S7539@
+1 FAMS @F6195@
+0 @I7684@ INDI
+1 NAME Фекла Корниловна /Белкина/
+2 GIVN Фекла Корниловна
+2 SURN Белкина
+2 ROMN Fekla Kornilovna /Belkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Fekla Kornilovna
+3 SURN Belkina
+2 SOUR @S7540@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX F
+1 SOUR @S7518@
+1 SOUR @S7540@
+1 BIRT
+2 DATE 1886
+2 SOUR @S7518@
+2 SOUR @S7540@
+1 EVEN
+2 TYPE Снятие с учёта
+2 DATE 1947
+2 SOUR @S7518@
+1 FAMS @F6195@
+0 @F6195@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7683@
+1 WIFE @I7684@
+1 MARR Y
+2 SOUR @S7518@
+3 PAGE В составе семьи прямо указан супруг.
+1 SOUR @S7518@
+0 @F6196@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7682@
+1 CHIL @I7678@
+2 SOUR @S7519@
+3 PAGE В записи Ульяны названа дочь Александра Дмитриевна.
+1 SOUR @S7519@
+0 @F6197@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7679@
+1 WIFE @I7671@
+1 MARR Y
+2 SOUR @S7520@
+3 PAGE В составе семьи прямо указан супруг.
+1 SOUR @S7520@
+0 @F6198@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7679@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7668@
+2 SOUR @S7520@
+3 PAGE Перечень детей в записи главы семьи, позиция 1.
+1 SOUR @S7520@
+0 @F6199@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7680@
+1 WIFE @I7675@
+1 MARR Y
+2 SOUR @S7521@
+3 PAGE В составе семьи прямо указан супруг.
+1 SOUR @S7521@
+0 @F6200@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7680@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7670@
+2 SOUR @S7521@
+3 PAGE Перечень детей в записи главы семьи, позиция 1.
+1 CHIL @I7669@
+2 SOUR @S7521@
+3 PAGE Перечень детей в записи главы семьи, позиция 2.
+1 SOUR @S7521@
+0 @F6201@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7672@
+1 WIFE @I7681@
+1 MARR Y
+2 SOUR @S7522@
+3 PAGE В составе семьи прямо указан супруг.
+1 SOUR @S7522@
+0 @F6202@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7681@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7673@
+2 SOUR @S7522@
+3 PAGE Перечень детей в записи главы семьи, позиция 1.
+1 CHIL @I7677@
+2 SOUR @S7522@
+3 PAGE Перечень детей в записи главы семьи, позиция 2.
+1 CHIL @I7667@
+2 SOUR @S7522@
+3 PAGE Перечень детей в записи главы семьи, позиция 3.
+1 CHIL @I7674@
+2 SOUR @S7522@
+3 PAGE Перечень детей в записи главы семьи, позиция 4.
+1 SOUR @S7522@
+0 @F6203@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7676@
+1 CHIL @I7681@
+2 SOUR @S7522@
+3 PAGE Матрена названа матерью Зои.
+1 SOUR @S7522@
 0 TRLR
