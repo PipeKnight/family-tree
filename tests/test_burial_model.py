@@ -39,7 +39,7 @@ class BurialModelTests(unittest.TestCase):
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
             "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996", "p3009",
-            "p936", "p1185", "p1333", "p1334", "p1365", "p1639", "p3247", "p3254", "p3263", "p3268", "p3272", "p3334", "p3390", "p3515", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
+            "p936", "p1185", "p1333", "p1334", "p1365", "p1639", "p1765", "p3247", "p3254", "p3263", "p3268", "p3272", "p3334", "p3390", "p3515", "p1835", "p1846", "p1894", "p1917", "p1932", "p1938", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
         })
         self.assertEqual(people["p1639"]["name"], "Матвей Иванов")
         self.assertEqual(people["p1639"]["death"], {"date": "22 APR 1783", "place": ""})
@@ -54,6 +54,11 @@ class BurialModelTests(unittest.TestCase):
         for ref, death, burial in [("p1333", "28 JUN 1809", "29 JUN 1809"), ("p1334", "12 APR 1813", "")]:
             self.assertEqual(people[ref]["death"], {"date": death, "place": vyshegorod})
             self.assertEqual(people[ref]["burial"], {"date": burial, "place": vyshegorod})
+        self.assertEqual(people["p1765"]["name"], "Иван Васильевич Выродов")
+        self.assertEqual(people["p1765"]["death"], {"date": "1842", "place": ""})
+        self.assertEqual(people["p1765"]["burial"], {
+            "date": "", "place": "Донской монастырь, Москва",
+        })
         # ОБД № 3146461 names the initial burial village. № 61957406 supplies the hospital.
         self.assertEqual(people["p3009"]["name"], "Михаил Георгиевич Бадьев")
         self.assertEqual(people["p3009"]["death"], {"date": "4 AUG 1943", "place": ""})
@@ -136,7 +141,7 @@ class BurialModelTests(unittest.TestCase):
         self.assertEqual(veteran["birth"]["date"], "1926")
         self.assertEqual(veteran["death"], {"date": "1980", "place": ""})
         self.assertEqual(veteran["burial"], {"date": "", "place": "Сузун"})
-        for other in ("p3267", "p3499", "p1668"):
+        for other in ("p3267", "p3499", "p3667"):
             self.assertEqual(people[other]["name"], veteran["name"])
             self.assertFalse(people[other]["burial"]["place"])
             self.assertFalse(people[other]["death"]["date"])

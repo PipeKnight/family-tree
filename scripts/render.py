@@ -399,22 +399,22 @@ REVIEWED_ALIASES = {
     "@I7181@": ("Александра Яковлевна /Зеляева/", "@S7041@"),
     "@I6564@": ("Т /Неустроева/", "@S6995@"),
     "@I8112@": ("Валентина Фисовна /Немыкина/", "@S6987@"),
-    "@I6362@": ("Августа Дмитриевна /Палецкая/", "@S6964@"),
+    "@I8361@": ("Августа Дмитриевна /Палецкая/", "@S6964@"),
     "@I6686@": ("Елена Владимировна /Неустроева/", "@S6920@"),
     "@I6924@": ("Таисия Никитична /Малькова/", "@S6762@"),
     # Second settlement list, 1890, GAAK 3/1/825, fol. 182, entry 28.
     "@I6477@": ("Никита Филлипов /Немыкин/", "@S6217@"),
     "@I6483@": ("Анфея Ефимовна /Мингалева/", "@S6474@"),
     "@I6601@": ("Анисия Михайловна /Левина/", "@S6434@"),
-    "@I6353@": ("Ольга Александровна /Утешева/", "@S6329@"),
+    "@I8352@": ("Ольга Александровна /Утешева/", "@S6329@"),
 }
 REVIEWED_DEATH_NOTICES = {
     "@I7640@": "@S7467@",  # Chingizskoye, 1815. The bride’s father had already died.
     "@I6491@": "@S7176@",  # Bitki school notice for the Litavrina and Neustroeva sisters, 2018
-    "@I6433@": "@S7027@",  # Novaya Zhizn, 6 November 2009, p. 11
+    "@I8432@": "@S7027@",  # Novaya Zhizn, 6 November 2009, p. 11
     "@I7955@": "@S6995@",  # Daughter’s letter, 12 June 1999
     "@I7120@": "@S6959@",  # Family notice, 8 April 1995
-    "@I6360@": "@S6932@",  # Director of Raitop, 1991
+    "@I8359@": "@S6932@",  # Director of Raitop, 1991
     "@I8202@": "@S6940@",  # Bitki, 1992
     "@I6922@": "@S6761@",  # Sharchino household extract, death noted without date
     # Fathers explicitly deceased by the wedding. No date of death given.

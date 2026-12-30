@@ -882,7 +882,7 @@ class RendererTests(unittest.TestCase):
         mother = fixture.replace(old, "0 @I8112@ INDI\n1 NAME Валентина /Немыкина/\n"
                                  "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6329@")
         self.assertTrue(self.build(mother)["people"]["p6"]["deathRecorded"])
-        daughter = fixture.replace(old, "0 @I6353@ INDI\n1 NAME Ольга Александровна /Немыкина/\n"
+        daughter = fixture.replace(old, "0 @I8352@ INDI\n1 NAME Ольга Александровна /Немыкина/\n"
                                    "1 _PUBLIC_MODE NAMEONLY\n1 NAME Ольга Александровна /Утешева/\n"
                                    "2 TYPE aka\n2 SOUR @S6329@")
         card = self.build(daughter)["people"]["p6"]
@@ -893,7 +893,7 @@ class RendererTests(unittest.TestCase):
                         src.replace("2 SOUR @S6329@", ""),
                         src.replace("2 SOUR @S6329@", "2 SOUR @S6329@\n3 NOTE Текст"),
                         src.replace("2 SOUR @S6329@", "2 SOUR @S6329@\n2 DATE 26 MAY 2001"),
-                        re.sub(r"@I(?:8112|6353)@", "@DEMO6@", src)):
+                        re.sub(r"@I(?:8112|8352)@", "@DEMO6@", src)):
                 with self.assertRaises(ValueError):
                     self.build(bad)
         with self.assertRaises(ValueError):
@@ -908,7 +908,7 @@ class RendererTests(unittest.TestCase):
         card = self.build(fixture)["people"]["p6"]
         self.assertTrue(card["deathRecorded"])
         self.assertFalse(card["death"]["date"])
-        for bad in (fixture.replace("@I6491@", "@I6425@"),
+        for bad in (fixture.replace("@I6491@", "@I8424@"),
                     fixture.replace("@S7176@", "@S6248@"),
                     fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 1 FEB 2018")):
             with self.assertRaises(ValueError):
