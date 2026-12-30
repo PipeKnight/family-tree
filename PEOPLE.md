@@ -974,7 +974,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Никита Семенов | Nikita Semenov |  |
 | Никифор | Nikifor |  |
 | Никифор Дмитриев | Nikifor Dmitriev |  |
-| Никифор Иванов | Nikifor Ivanov |  |
+| Никифор Иванов Соловьев | Nikifor Ivanov Solovyev | Соловьев Никифор Иванов |
 | Никифор Семенов | Nikifor Semenov |  |
 | Никифор Степанов | Nikifor Stepanov |  |
 | Николай | Nikolay |  |
