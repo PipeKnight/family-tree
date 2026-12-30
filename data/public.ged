@@ -36417,6 +36417,10 @@
 1 SOUR @S6136@
 1 FAMC @F5838@
 1 SOUR @S6946@
+1 SOUR @S6938@
+1 SOUR @S7550@
+1 SOUR @S7549@
+1 SOUR @S7555@
 0 @I6419@ INDI
 1 NAME Александр Федорович
 2 GIVN Александр Федорович
@@ -36555,6 +36559,8 @@
 1 SOUR @S7123@
 1 SOUR @S7128@
 1 SOUR @S7176@
+1 SOUR @S7565@
+1 FAMS @F6204@
 0 @I6426@ INDI
 1 NAME Иван Григорьевич /Неустроев/
 2 GIVN Иван Григорьевич
@@ -37659,6 +37665,12 @@
 1 DEAT Y
 2 SOUR @S7176@
 1 SOUR @S7176@
+1 SOUR @S7556@
+1 SOUR @S7561@
+1 SOUR @S7563@
+1 SOUR @S7565@
+1 SOUR @S7570@
+1 FAMS @F6206@
 0 @I6492@ INDI
 1 NAME Сергей /Неустроев/
 2 GIVN Сергей
@@ -37849,25 +37861,44 @@
 1 _PUBLIC_MODE MASKED
 1 FAMC @F5857@
 0 @I6508@ INDI
-1 NAME Алена
-2 GIVN Алена
-2 ROMN Alena
+1 NAME Алена Владимировна /Симачева/
+2 GIVN Алена Владимировна
+2 SURN Симачева
+2 ROMN Alena Vladimirovna /Simacheva/
 3 TYPE Cyrillic transliteration
-3 GIVN Alena
+3 GIVN Alena Vladimirovna
+3 SURN Simacheva
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6248@
+1 SOUR @S7556@
+1 SOUR @S7557@
+1 SOUR @S7558@
+1 SOUR @S7559@
+1 SOUR @S7565@
+1 SOUR @S7572@
+1 FAMC @F6206@
+1 FAMS @F6208@
+1 FAMS @F6211@
 0 @I6509@ INDI
-1 NAME Юля
-2 GIVN Юля
-2 ROMN Yulya
+1 NAME Юля Владимировна /Литаврина/
+2 GIVN Юля Владимировна
+2 SURN Литаврина
+2 ROMN Yulya Vladimirovna /Litavrina/
 3 TYPE Cyrillic transliteration
-3 GIVN Yulya
+3 GIVN Yulya Vladimirovna
+3 SURN Litavrina
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6248@
+1 SOUR @S7556@
+1 SOUR @S7560@
+1 SOUR @S7563@
+1 SOUR @S7565@
+1 SOUR @S7569@
+1 FAMC @F6206@
 0 @I6510@ INDI
 1 NAME Денис
 2 GIVN Денис
@@ -37878,6 +37909,9 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6248@
+1 SOUR @S7128@
+1 SOUR @S7565@
+1 FAMC @F6204@
 0 @I6511@ INDI
 1 NAME Юлия Ивановна /Ревягина/
 2 GIVN Юлия Ивановна
@@ -44190,6 +44224,13 @@
 1 NOTE Там же, д. 634, 139 л. Задание от 09.09.1963 на обучение связи в радиоклубах касается военнообязанных запаса и допризывников.
 1 NOTE http://opisi.garf.su/default.asp?base=garf&menu=2&v=7&node=154&fond=958&opis=3578&delo=3219257
 1 NOTE Проверены карточки дел. Неизвестно, есть ли в книге фамилии, данные о Новосибирске или о слушательницах. Учёба Люды там не доказана.
+1 NOTE В 1991 г. «Новая жизнь» называет Люду Неустроеву среди бывших воспитанниц «Колокольчика». По стажу воспитательницы
+2 CONT это другое поколение. Та запись не устанавливает фамилию старшей дочери Евдокии.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/086/2/
+1 NOTE В агрофирме «Битки» в 1991 г. работали два Сергея Неустроевых. Лишь у ученика А. И. Бирюлина отчество Александрович.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/047/
+1 NOTE Упомянут также Михаил Александрович Неустроев. Родители обоих в этих статьях не названы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/088/
 0 @S5471@ SOUR
 1 TITL «Новая жизнь», Сузун, 1963, № 21, с. 3. М. Колбин. «С трактора — на ферму»
 1 PUBL 24 апреля. Скан. Два Александра Неустроева. Григорьевич сменил Цаплина. Федорович работал с женой в первом отделении.
@@ -47975,6 +48016,10 @@
 2 CONT дочери Валентина Ивановна Литаврина и Надежда Ивановна Неустроева. Внуки Алена, Юля и Денис. Кто чьи дети, не сказано.
 1 NOTE В июне 1941 г. отец Марии ушёл на фронт. Мать осталась с сыном и дочерью. Имён нет.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1987/079/2/
+1 NOTE По очерку о Владимире Литаврине удалось определить семью Алены и Юли. Обе дочери названы вместе с родителями.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/037/
+1 NOTE Поздравления 2013 г. связывают имена племянниц и сыновей с Надеждой. Имена внуков есть и в поздравлении 2012 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2013/008/5/
 0 @S6249@ SOUR
 1 TITL «Новая жизнь», Сузун, 1982, № 11, с. 4. Скан НГОНБ
 1 PUBL 26 января. В. Майстер, «Совет да любовь». В 1981 г. в Битковском сельсовете сыграли свадьбу шофёр Сергей
@@ -48307,6 +48352,8 @@
 1 TITL ГАНО. Р-1020, оп. 2, д. 1758, л. 11. Скан и указатель
 1 PUBL № 54. Николай Васильевич Литаврин, механик Битковского зерносовхоза. 24.03.1970. В № 55 И. Г. Мурунов.
 1 NOTE https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-2-d-1758-l-11/?tbd=490329
+1 NOTE У отца Владимира Литаврина в очерке 1996 г. совпали ФИО и хозяйство. Нужна проверка перехода с должности механика.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/037/
 0 @S6321@ SOUR
 1 TITL «Новая жизнь», Сузун, 1971, № 047-048, с. 4. Скан НГОНБ
 1 PUBL 20 апреля. Николай Васильевич Литаврин, заместитель председателя окружной избирательной комиссии
@@ -59530,6 +59577,8 @@
 1 TITL «Новая жизнь», Сузун, 8 августа 1991, № 95 (7801), с. 1. Уборочная. Скан НГОНБ
 1 PUBL Николай Михайлович Неустроев и Михаил Сергеевич Соловей. Для сверки сезона и второго отделения.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/095/
+1 NOTE В. Майстер, «Рожь убрана». В третьем отделении у В. Н. Литаврина Сергей Леонидович Неустроев и Евгений Александрович Арсенов.
+1 NOTE Николай Васильевич Литаврин вывозил зерно. Владлен Николаевич Симачев возглавлял звено в первом отделении.
 0 @S6939@ SOUR
 1 TITL «Новая жизнь», Сузун, 30 апреля 1992, № 53 (7914), с. 2. В. Майстер, «По материнскому наказу». Скан НГОНБ
 1 PUBL Шарчино. Владимир Васильевич Неустроев, Галина Ивановна, дочери Елена и Оля.
@@ -60869,6 +60918,8 @@
 1 TITL «Новая жизнь», Сузун, 2002, № 45, с. 11. 9 ноября. «Нет ничего красивей дерева»
 1 PUBL Скан НГОНБ. Лесник Сергей Александрович Неустроев. Его работы выставляли в Битках. Родители не названы.
 1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2002/045/11/
+1 NOTE У ученика моторного цеха «Битков» то же полное имя. Для проверки нужны сведения о переходе в лесное хозяйство.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/047/
 0 @S7031@ SOUR
 1 TITL «Новая жизнь», Сузун, 2003, № 43, с. 5. 25 октября. «Любой груз доставим в срок»
 1 PUBL Скан НГОНБ. Водитель Сергей Сергеевич Неустроев, «Сузунагротранс».
@@ -74222,4 +74273,396 @@
 1 NOTE В донесении место рождения дано по позднему делению, только Новосибирская область. Родство с семьёй Зои Сергеевны не установлено.
 1 SOUR @S7545@
 1 SOUR @S7546@
+0 @S7548@ SOUR
+1 TITL «Новая жизнь», Сузун, 18.04.1991, № 47, с. 1. Скан НГОНБ
+1 PUBL В. Майстер, «Страда врасплох не застанет». В «Битках» Сергей Александрович Неустроев работает у А. И.
+2 CONT Бирюлина в моторном цехе. Сергей Леонидович Неустроев ремонтирует комбайны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/047/
+1 NOTE Для сверки двух Сергеев. Сузунский архив, ф. 86, оп. 2, д. 673, приказы по личному составу за 1991 г., 227 л. Только описание.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471679458
+0 @S7549@ SOUR
+1 TITL «Новая жизнь», Сузун, 22.08.1991, № 101, с. 1. Скан НГОНБ
+1 PUBL В. Литаврин, «Наметили — выполним». Звеньевой называет отца Николая Васильевича. Сергей Леонидович
+2 CONT Неустроев зимой ремонтирует комбайны, Евгений Александрович Арсенов заведует машинным двором.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/101/
+0 @S7550@ SOUR
+1 TITL «Новая жизнь», Сузун, 15.08.1991, № 98, с. 1. Скан НГОНБ
+1 PUBL В. Майстер, «В честь передовиков». У Владимира Николаевича Литаврина работали Сергей Леонидович
+2 CONT Неустроев, Василий Николаевич Янкович и Евгений Александрович Арсенов.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/098/
+0 @S7551@ SOUR
+1 TITL «Новая жизнь», Сузун, 18.07.1991, № 86, с. 2. Текст НГОНБ, OCR
+1 PUBL У снимка В. Москвина. Люда Неустроева ходила в «Колокольчик» в Битках к Л. И. Шушаковой. Стаж
+2 CONT воспитательницы — 16 лет. Не приписывать эту фамилию старшей дочери Евдокии из очерка 1963 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/086/2/
+0 @S7552@ SOUR
+1 TITL «Новая жизнь», Сузун, 24.07.1991, № 88, с. 1. Текст НГОНБ, OCR
+1 PUBL В. Майстер, «Все сено в стогах». Михаил Александрович Неустроев на заготовке кормов в агрофирме
+2 CONT «Битки». Номер отделения для Михаила и имена родителей не сообщаются.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/088/
+0 @S7553@ SOUR
+1 TITL «Новая жизнь», Сузун, 14.11.1991, № 136, с. 1. Текст НГОНБ, OCR
+1 PUBL Николай Васильевич Литаврин вывозил зерно от звена своего сына Владимира.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1991/136/
+0 @S7554@ SOUR
+1 TITL «Новая жизнь», Сузун, 03.07.1992, № 79, с. 3. Текст НГОНБ, OCR
+1 PUBL Вместе на посевной работали Сергей Леонидович Неустроев и Владимир Николаевич Литаврин. Сергей был
+2 CONT сеяльщиком, Владимир подвозил семена.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1992/079/3/
+0 @S7555@ SOUR
+1 TITL «Новая жизнь», Сузун, 08.01.1994, № 3, с. 2. Текст НГОНБ, OCR
+1 PUBL Артамоновское отделение агрофирмы «Битки». У Владимира Николаевича Литаврина работал Евгений
+2 CONT Александрович Арсенов. Отец звеньевого — Николай Васильевич Литаврин.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/003/2/
+0 @S7556@ SOUR
+1 TITL «Новая жизнь», Сузун, 14.09.1996, № 37, с. 1. Текст НГОНБ, OCR
+1 PUBL В. Фомичев, «Продолжая семейные традиции». Владимир Николаевич Литаврин из Битков, отец Николай
+2 CONT Васильевич, жена Валентина Ивановна. Их дочери Алена и Юля, старшая Алена.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1996/037/
+1 NOTE В 1987 г. у дочери Марии совпали имя, фамилия и профессия. Алена и Юля названы внучками в 1987 г. и дочерьми в 1996 г.
+1 NOTE В 2013 г. Валя, Алена и Юля вместе поздравляют сестру и тётю Надежду Неустроеву. Сверено с поздравлениями 2006 и 2011 гг.
+0 @S7557@ SOUR
+1 TITL «Новая жизнь», Сузун, 19.12.1997, № 51, с. 4. Текст НГОНБ, OCR
+1 PUBL «Молодо, не зелено». Евгений Симачев, сын Владлена Николаевича, в ноябре женился на Алене, дочери
+2 CONT Владимира Николаевича Литаврина. Фамилии невесты в статье нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1997/051/4/
+0 @S7558@ SOUR
+1 TITL «Новая жизнь», Сузун, 11.12.1999, № 50, с. 12. Текст НГОНБ, OCR
+1 PUBL Поздравление Алене Симачевой подписали родители, Юля, Алеша, бабушки, дедушка и Неустроевы. Точное
+2 CONT родство каждого подписавшегося не указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1999/050/12/
+0 @S7559@ SOUR
+1 TITL «Новая жизнь», Сузун, 23.12.2000, № 53, с. 12. Текст НГОНБ, OCR
+1 PUBL Поздравление дочери, сестре и маме Алене Симачевой от мамы, папы, Юли и Алешеньки. Имя отца ребёнка не
+2 CONT указано.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2000/053/12/
+0 @S7560@ SOUR
+1 TITL «Новая жизнь», Сузун, 23.06.2001, № 25, с. 12. Текст НГОНБ, OCR
+1 PUBL Юле Литавриной исполнилось 18 лет. В тексте ниже читаются мама, папа, Алена, Алеша. Из-за перемешанных
+2 CONT колонок подпись требует проверки по изображению.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2001/025/12/
+0 @S7561@ SOUR
+1 TITL «Новая жизнь», Сузун, 17.03.2006, № 11, с. 11. Текст НГОНБ, OCR
+1 PUBL Юбилей Валентины Ивановны Литавриной. Мама, Надя, Денис и Саша поздравляют дочь, сестру и тётю.
+2 CONT Отдельно подписались дочери с зятьями и внуки Алеша и Темочка.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2006/011/11/
+0 @S7562@ SOUR
+1 TITL «Новая жизнь», Сузун, 29.11.2007, № 48, с. 11. Текст НГОНБ, OCR
+1 PUBL Анастасию Георгиевну Литаврину поздравляют внучки Алена и Юля и правнуки Алеша и Артем. Не указано,
+2 CONT через кого проходит родство.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2007/048/11/
+0 @S7563@ SOUR
+1 TITL «Новая жизнь», Сузун, 17.03.2011, № 11, с. 15. Текст НГОНБ, OCR
+1 PUBL Валентине Ивановне Литавриной 55 лет. Дочь, сестру и тётю поздравляют мама, Надежда, Денис и Александр.
+2 CONT Маму, тёщу и бабушку поздравляют Юля, Сергей и Артем.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2011/011/15/
+0 @S7564@ SOUR
+1 TITL «Новая жизнь», Сузун, 29.11.2012, № 48, с. 5. Текст НГОНБ, OCR
+1 PUBL Анастасии Георгиевне Литавриной 95 лет. Поздравление подписали внучки Юля и Алена. Указаний на
+2 CONT биологическое родство с отцом девочек нет.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/048/5/
+0 @S7565@ SOUR
+1 TITL «Новая жизнь», Сузун, 21.02.2013, № 8, с. 5. Текст НГОНБ, OCR
+1 PUBL Два поздравления Надежде Ивановне Неустроевой. Маму поздравляют сыновья Александр и Денис. Сестру и
+2 CONT тётю с 55-летием поздравляют Валя, Алена и Юля. Фамилии сыновей и их отец не названы.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2013/008/5/
+1 NOTE Имена сыновей совпали с парой внуков Марии Муруновой за 2012 г. На той же полосе совпали сестра и обе племянницы.
+1 NOTE Не установлено, был ли Сергей Неустроев, муж Надежды в сообщении о свадьбе 1981 г., отцом кого-либо из сыновей.
+0 @S7566@ SOUR
+1 TITL «Новая жизнь», Сузун, 26.11.2014, № 48, с. 18. Текст НГОНБ, OCR
+1 PUBL Н. Палецкая, «Ровесница революции». Анастасия Георгиевна Бадьева, мать Татьяна Матвеевна. Первый муж
+2 CONT пропал без вести в 1942 г. В 1950 г. Анастасия встретила Николая Васильевича Литаврина. Он принял
+2 CONT четверых её детей, позднее родились ещё двое. Имена детей не указаны.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2014/048/18/
+1 NOTE Статья относит отъезд семьи Татьяны Матвеевны в Артамоново к младенчеству Анастасии. Упомянута запись 1918 г. о восьми детях.
+1 NOTE Паспортную книжку и документы о пропавшем муже не видели. Девичья фамилия и мать Владимира Литаврина не установлены.
+0 @S7567@ SOUR
+1 TITL «Новая жизнь», Сузун, 20.01.1992, № 9, с. 3. Текст НГОНБ, OCR
+1 PUBL Анастасия Георгиевна Бадьева в списке получателей удостоверений к медали за доблестный труд в годы
+2 CONT войны. Факт выдачи удостоверения не проверен.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1992/009/3/
+0 @S7568@ SOUR
+1 TITL «Новая жизнь», Сузун, 18.03.2015, № 11, с. 14. Текст НГОНБ, OCR
+1 PUBL Анастасия Георгиевна Бадьева названа труженицей тыла из Битков.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2015/011/14/
+0 @S7569@ SOUR
+1 TITL «Новая жизнь», Сузун, 26.04.1994, № 50, с. 4. Текст НГОНБ, OCR
+1 PUBL «Праздник птиц». Юля Литаврина среди пятиклассников Битковской школы. Сопоставление с восьмым классом
+2 CONT осенью 1996 г. и поздравлением в июне 2001 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1994/050/4/
+0 @S7570@ SOUR
+1 TITL «Новая жизнь», Сузун, 01.05.1999, № 18, с. 3. Текст НГОНБ, OCR
+1 PUBL Валентина Ивановна Литаврина, главный экономист хозяйства. Должность согласуется с очерком 1987 г. о
+2 CONT семье Муруновых.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1999/018/3/
+0 @S7571@ SOUR
+1 TITL «Новая жизнь», Сузун, 02.07.2009, № 27, с. 5. Текст НГОНБ, OCR
+1 PUBL Евгений Владленович Симачев, капитан команды ООО «Битки». Отчество совпадает с именем отца в очерке
+2 CONT 1997 г.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2009/027/5/
+0 @S7572@ SOUR
+1 TITL «Новая жизнь», Сузун, 15.04.1989, № 47, с. 2. Текст НГОНБ, OCR
+1 PUBL Среди учеников Битковской школы названы Алена Литаврина и Женя Симачев. В школьном списке нет отчеств.
+2 CONT Родство и фамилию при рождении он не устанавливает.
+1 NOTE https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/1989/047/2/
+0 @I7687@ INDI
+1 NAME Сергей Александрович /Неустроев/
+2 GIVN Сергей Александрович
+2 SURN Неустроев
+2 ROMN Sergey Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Aleksandrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7548@
+0 @I7688@ INDI
+1 NAME Сергей Леонидович /Неустроев/
+2 GIVN Сергей Леонидович
+2 SURN Неустроев
+2 ROMN Sergey Leonidovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Leonidovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7548@
+1 SOUR @S6938@
+1 SOUR @S7550@
+1 SOUR @S7549@
+1 SOUR @S7554@
+0 @I7689@ INDI
+1 NAME Михаил Александрович /Неустроев/
+2 GIVN Михаил Александрович
+2 SURN Неустроев
+2 ROMN Mikhail Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Aleksandrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7552@
+0 @I7690@ INDI
+1 NAME Владимир Николаевич /Литаврин/
+2 GIVN Владимир Николаевич
+2 SURN Литаврин
+2 ROMN Vladimir Nikolaevich /Litavrin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Nikolaevich
+3 SURN Litavrin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7556@
+1 SOUR @S6938@
+1 SOUR @S7550@
+1 SOUR @S7549@
+1 SOUR @S7553@
+1 SOUR @S7554@
+1 SOUR @S7555@
+1 SOUR @S7557@
+1 FAMC @F6205@
+1 FAMS @F6206@
+0 @I7691@ INDI
+1 NAME Николай Васильевич /Литаврин/
+2 GIVN Николай Васильевич
+2 SURN Литаврин
+2 ROMN Nikolay Vasilyevich /Litavrin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Vasilyevich
+3 SURN Litavrin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7556@
+1 SOUR @S7549@
+1 SOUR @S6938@
+1 SOUR @S7553@
+1 SOUR @S7555@
+1 SOUR @S7566@
+1 FAMS @F6205@
+1 FAMS @F6209@
+0 @I7692@ INDI
+1 NAME Александр
+2 GIVN Александр
+2 ROMN Aleksandr
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7565@
+1 SOUR @S7128@
+1 FAMC @F6204@
+0 @I7693@ INDI
+1 NAME Евгений Владленович /Симачев/
+2 GIVN Евгений Владленович
+2 SURN Симачев
+2 ROMN Evgeniy Vladlenovich /Simachev/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniy Vladlenovich
+3 SURN Simachev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7557@
+1 SOUR @S7571@
+1 FAMC @F6207@
+1 FAMS @F6208@
+0 @I7694@ INDI
+1 NAME Владлен Николаевич /Симачев/
+2 GIVN Владлен Николаевич
+2 SURN Симачев
+2 ROMN Vladlen Nikolaevich /Simachev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladlen Nikolaevich
+3 SURN Simachev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S6938@
+1 SOUR @S7550@
+1 SOUR @S7557@
+1 FAMS @F6207@
+0 @I7695@ INDI
+1 NAME Анастасия Георгиевна /Бадьева/
+2 GIVN Анастасия Георгиевна
+2 SURN Бадьева
+2 ROMN Anastasiya Georgievna /Badyeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Georgievna
+3 SURN Badyeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7566@
+1 SOUR @S7567@
+1 SOUR @S7568@
+1 FAMC @F6210@
+1 FAMS @F6209@
+1 FAMS @F6212@
+0 @I7696@ INDI
+1 NAME Татьяна Матвеевна /Бадьева/
+2 GIVN Татьяна Матвеевна
+2 SURN Бадьева
+2 ROMN Tatyana Matveevna /Badyeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Matveevna
+3 SURN Badyeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7566@
+1 FAMS @F6210@
+0 @I7697@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE MASKED
+1 FAMS @F6212@
+0 @I7698@ INDI
+1 NAME Алеша
+2 GIVN Алеша
+2 ROMN Alesha
+3 TYPE Cyrillic transliteration
+3 GIVN Alesha
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7559@
+1 SOUR @S7558@
+1 SOUR @S7561@
+1 SOUR @S7562@
+1 FAMC @F6211@
+0 @F6204@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6425@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I6510@
+2 SOUR @S7565@
+2 SOUR @S7128@
+1 CHIL @I7692@
+2 SOUR @S7565@
+2 SOUR @S7128@
+1 SOUR @S7565@
+1 SOUR @S7128@
+0 @F6205@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7691@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7690@
+2 SOUR @S7556@
+2 SOUR @S7549@
+2 SOUR @S7553@
+2 SOUR @S7555@
+1 SOUR @S7556@
+1 SOUR @S7549@
+1 SOUR @S7553@
+1 SOUR @S7555@
+0 @F6206@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7690@
+1 WIFE @I6491@
+1 MARR Y
+2 SOUR @S7556@
+1 CHIL @I6508@
+2 SOUR @S7556@
+2 SOUR @S7557@
+2 SOUR @S7565@
+1 CHIL @I6509@
+2 SOUR @S7556@
+2 SOUR @S7563@
+2 SOUR @S7565@
+1 SOUR @S7556@
+1 SOUR @S6248@
+1 SOUR @S7565@
+1 SOUR @S7561@
+1 SOUR @S7563@
+0 @F6207@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7694@
+1 CHIL @I7693@
+2 SOUR @S7557@
+1 SOUR @S7557@
+1 SOUR @S6938@
+0 @F6208@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7693@
+1 WIFE @I6508@
+1 MARR
+2 DATE NOV 1997
+2 SOUR @S7557@
+1 SOUR @S7557@
+0 @F6209@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7691@
+1 WIFE @I7695@
+1 MARR Y
+2 SOUR @S7566@
+1 SOUR @S7566@
+0 @F6210@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7696@
+1 CHIL @I7695@
+2 SOUR @S7566@
+1 SOUR @S7566@
+0 @F6211@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6508@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7698@
+2 SOUR @S7559@
+2 SOUR @S7558@
+1 SOUR @S7559@
+1 SOUR @S7558@
+0 @F6212@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7697@
+1 WIFE @I7695@
+1 MARR Y
+2 SOUR @S7566@
+1 SOUR @S7566@
 0 TRLR

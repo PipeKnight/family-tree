@@ -214,10 +214,12 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексий Иоаннов Глинских | Aleksiy Ioannov Glinskikh | Глинских Алексий Иоаннов |
 | Алексий Иосифов Масленников | Aleksiy Iosifov Maslennikov | Масленников Алексий Иосифов |
 | Алексий Иустинович Глинских | Aleksiy Iustinovich Glinskikh | Глинских Алексий Иустинович |
-| Алена | Alena |  |
+| Алена Владимировна Симачева | Alena Vladimirovna Simacheva | Симачева Алена Владимировна |
+| Алеша | Alesha |  |
 | Ананий Андреев | Ananiy Andreev |  |
 | Анастасия | Anastasiya |  |
 | Анастасия Алексеевна Неустроева | Anastasiya Alekseevna Neustroeva | Неустроева Анастасия Алексеевна |
+| Анастасия Георгиевна Бадьева | Anastasiya Georgievna Badyeva | Бадьева Анастасия Георгиевна |
 | Анастасия Димитриева | Anastasiya Dimitrieva |  |
 | Анастасия Дионисиева | Anastasiya Dionisieva |  |
 | Анастасия Евфимиевна Шибанова | Anastasia Evfimievna | Шибанова Анастасия Евфимиевна |
@@ -593,10 +595,12 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Владимир Неустроев | Vladimir Neustroev |  |
 | Владимир Николаев | Vladimir Nikolayev |  |
 | Владимир Николаевич Безсонов | Vladimir Nikolaevich Bezsonov | Безсонов Владимир Николаевич |
+| Владимир Николаевич Литаврин | Vladimir Nikolaevich Litavrin | Литаврин Владимир Николаевич |
 | Владимир Николаевич Немыкин | Vladimir Nikolaevich Nemykin | Немыкин Владимир Николаевич |
 | Владимир Обозный |  |  |
 | Владимир Петрович Неустроев | Vladimir Petrovich Neustroev | Неустроев Владимир Петрович |
 | Владимир Сидорович Колбин | Vladimir Sidorovich Kolbin | Колбин Владимир Сидорович |
+| Владлен Николаевич Симачев | Vladlen Nikolaevich Simachev | Симачев Владлен Николаевич |
 | Володя Неустроев | Volodya Neustroev |  |
 | Всеволод Алексеев Меринов | Vsevolod Alekseev Merinov | Меринов Всеволод Алексеев |
 | Всеволод Алексиев Меринов | Vsevolod Aleksiev Merinov | Меринов Всеволод Алексиев |
@@ -771,6 +775,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евгений Александрович Арсенов | Evgeniy Aleksandrovich Arsenov | Арсенов Евгений Александрович |
 | Евгений Александрович Палецкий | Evgeniy Aleksandrovich Paletskiy | Палецкий Евгений Александрович |
 | Евгений Васильевич Горшков | Evgeniy Vasilyevich | Горшков Евгений Васильевич |
+| Евгений Владленович Симачев | Evgeniy Vladlenovich Simachev | Симачев Евгений Владленович |
 | Евгений Григорьев | Evgeniy Grigoryev |  |
 | Евгений Иванович Немыкин | Evgeniy Ivanovich Nemykin | Немыкин Евгений Иванович |
 | Евгений Игоревич Лупашин | Evgenii Igorevich Lupashin | Лупашин Евгений Игоревич |
@@ -2018,6 +2023,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Иванович Покровский |  | Покровский Сергей Иванович |
 | Сергей Игнатьев | Sergey Ignatev |  |
 | Сергей Кнутарев |  |  |
+| Сергей Леонидович Неустроев | Sergey Leonidovich Neustroev | Неустроев Сергей Леонидович |
 | Сергей М Неустроев | Sergey M Neustroev | Неустроев Сергей М |
 | Сергей Михайлович Арапов | Sergey Mikhaylovich Arapov | Арапов Сергей Михайлович |
 | Сергей Михайлович Неустроев | Sergey Mikhaylovich Neustroev | Неустроев Сергей Михайлович |
@@ -2142,6 +2148,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Татьяна Келдушева |  |  |
 | Татьяна Константиновна Левина | Tatyana Konstantinovna Levina | Левина Татьяна Константиновна |
 | Татьяна Лупашина | Tatyana Lupashina |  |
+| Татьяна Матвеевна Бадьева | Tatyana Matveevna Badyeva | Бадьева Татьяна Матвеевна |
 | Татьяна Михайловна Неустроева | Tatyana Mikhaylovna Neustroeva | Неустроева Татьяна Михайловна |
 | Татьяна Немыкина | Tatyana Nemykina |  |
 | Татьяна Никитина | Tatyana Nikitina |  |
@@ -2309,7 +2316,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Юлия Александровна Неустроева | Yuliya Aleksandrovna Neustroeva | Неустроева Юлия Александровна |
 | Юлия Ивановна Булышкина | Yuliya Ivanovna Bulyshkina | Булышкина Юлия Ивановна |
 | Юлия Ивановна Ревягина | Yuliya Ivanovna Revyagina | Ревягина Юлия Ивановна |
-| Юля | Yulya |  |
+| Юля Владимировна Литаврина | Yulya Vladimirovna Litavrina | Литаврина Юля Владимировна |
 | Юля Николаевна | Yulya Nikolaevna |  |
 | Юра Неустроев | Yura Neustroev |  |
 | Юрий Готлибович Вирт | Yuriy Gotlibovich Virt | Вирт Юрий Готлибович |
