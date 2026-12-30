@@ -297,9 +297,11 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий | Vasiliy |  |
 | Василий Алексеевич Лупашин | Vasily Alexeyevich Lupashin | Лупашин Василий Алексеевич |
 | Василий Андреев | Vasiliy Andreev |  |
+| Василий Андреевич Выродов | Vasiliy Andreevich Vyrodov | Выродов Василий Андреевич |
 | Василий Андреевич Молчанов | Vasiliy Andreevich Molchanov | Молчанов Василий Андреевич |
 | Василий Антонович | Vasiliy Antonovich |  |
 | Василий Васильевич Барышников | Vasiliy Vasilyevich | Барышников Василий Васильевич |
+| Василий Владимирович Куколь-Яснопольский | Vasiliy Vladimirovich Kukol-Yasnopolsky | Куколь-Яснопольский Василий Владимирович |
 | Василий Григорьев | Vasiliy Grigoryev |  |
 | Василий Гриднев |  |  |
 | Василий Дмитриев | Vasiliy Dmitriyev |  |
@@ -466,6 +468,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Покровский |  |  |
 | Дмитрий Сергеев | Dmitriy Sergeev |  |
 | Дмитрий Степанов | Dmitriy Stepanov |  |
+| Дмитрий Яковлевич Курносов | Dmitriy Yakovlevich Kurnosov | Курносов Дмитрий Яковлевич |
 | Домна Александрова | Domna Aleksandrova |  |
 | Домника | Domnika |  |
 | Домника Николаевна | Domnika Nikolaevna |  |
@@ -550,6 +553,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Екатерина Алексеевна Волкова | Ekaterina Alekseevna Volkova | Волкова Екатерина Алексеевна |
 | Екатерина Алексеевна Елчанинова | Ekaterina Alekseevna Elchaninova | Елчанинова Екатерина Алексеевна |
 | Екатерина Андреева | Ekaterina Andreeva |  |
+| Екатерина Владимировна Куколь-Яснопольская | Ekaterina Vladimirovna Kukol-Yasnopolskaya | Куколь-Яснопольская Екатерина Владимировна |
+| Екатерина Владимировна Курносова | Ekaterina Vladimirovna Kurnosova | Курносова Екатерина Владимировна |
 | Екатерина Карпова | Ekaterina Karpova |  |
 | Екатерина Максимовна Масленникова | Ekaterina Maksimovna | Масленникова Екатерина Максимовна |
 | Екатерина Мартинова | Ekaterina Martinova |  |
@@ -637,6 +642,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Васильев | Ivan Vasilyev |  |
 | Иван Васильев Ломанов | Ivan Vasilyev Lomanov | Ломанов Иван Васильев |
 | Иван Васильевич Бахтеяров | Ivan Vasilevich Bakhteyarov | Бахтеяров Иван Васильевич |
+| Иван Васильевич Выродов | Ivan Vasilyevich Vyrodov | Выродов Иван Васильевич |
 | Иван Григорьев | Ivan Grigorev |  |
 | Иван Григорьев | Ivan Grigoryev |  |
 | Иван Давыдов Фокин | Ivan Davydov Fokin | Фокин Иван Давыдов |
@@ -894,7 +900,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Максимова | Mariya Maksimova |  |
 | Мария Никитична | Mariya Nikitichna |  |
 | Мария Николаевна | Mariya Nikolaevna |  |
+| Мария Николаевна Козловская | Mariya Nikolaevna Kozlovskaya | Козловская Мария Николаевна |
 | Мария Николаевна Одигитриевская | Mariya Nikolayevna Odigitriyevskaya | Одигитриевская Мария Николаевна |
+| Мария Николаевна Салтыкова | Mariya Nikolaevna Saltykova | Салтыкова Мария Николаевна |
 | Мария Павловна Масленникова | Mariya Pavlovna Maslennikova | Масленникова Мария Павловна |
 | Мария Симеоновна | Mariya Simeonovna |  |
 | Мария Степанова Барышникова | Maria Stepanova Baryshnikova | Барышникова Мария Степанова |
@@ -991,6 +999,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Николаевич | Mikhail Nikolayevich |  |
 | Михаил Осипович Лупашин | Mikhail Osipovich Lupashin | Лупашин Михаил Осипович |
 | Михаил Родин | Mikhail Rodin |  |
+| Михаил Семёнович Козловский | Mikhail Semenovich Kozlovskiy | Козловский Михаил Семёнович |
 | Михаил Сергиевич Кулагин | Mikhail Sergievich | Кулагин Михаил Сергиевич |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаил Шпанов | Mihail Shpanov |  |
@@ -1168,6 +1177,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пётр Васильев | Pyotr Vasilyev |  |
 | Пётр Григорьевич Замыцкий | Pyotr Grigoryevich Zamytskiy | Замыцкий Пётр Григорьевич |
 | Пётр Дмитриевич Замыцкий | Pyotr Dmitrievich Zamytskiy | Замыцкий Пётр Дмитриевич |
+| Пётр Дмитриевич Курносов | Pyotr Dmitrievich Kurnosov | Курносов Пётр Дмитриевич |
 | Пётр Дмитриевич Мац | Petr Dmitrievich Mats | Мац Пётр Дмитриевич |
 | Пётр Евдокимович Волков | Pyotr Evdokimovich | Волков Пётр Евдокимович |
 | Пётр Евсеев | Pyotr Yevseyev |  |
@@ -1235,6 +1245,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Гавриилович | Sergey Gavriilovich |  |
 | Сергей Григорьев сын Замыцкой | Sergey Grigoryev syn Zamytskoy | Замыцкой Сергей Григорьев сын |
 | Сергей Григорьевич Замыцкий | Sergey Grigoryevich Zamytskiy | Замыцкий Сергей Григорьевич |
+| Сергей Дмитриевич Курносов | Sergey Dmitrievich Kurnosov | Курносов Сергей Дмитриевич |
 | Сергей Евгеньевич | Sergey Evgenyevich |  |
 | Сергей Ефимович Ломанов | Sergei Efimovich Lomanov | Ломанов Сергей Ефимович |
 | Сергей Ефимович Ломонов | Sergei Efimovich Lomonov | Ломонов Сергей Ефимович |

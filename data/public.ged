@@ -40589,4 +40589,239 @@
 1 TITL РГАДА, ф. 1354, оп. 150, ч. 2. Опись планов специального межевания Боровского уезда, л. 48, «Ш» № 17–18
 1 PUBL Кадр 62 справа. В № 18 названы капитан Димитрий Петров и его жена Анна Алексеева Мац, владельцы второй части Ширякиной пустоши № 272. Девичья фамилия и дата брака не указаны.
 1 NOTE https://rgada.info/poisk/index2.php?str=1354-opis_150-2&page=62&view=osd
+0 @I6452@ INDI
+1 NAME Михаил Семёнович /Козловский/
+2 GIVN Михаил Семёнович
+2 SURN Козловский
+2 ROMN Mikhail Semenovich /Kozlovskiy/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Semenovich
+3 SURN Kozlovskiy
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F5926@
+1 SOUR @S5948@
+0 @I6453@ INDI
+1 NAME Мария Николаевна /Козловская/
+2 GIVN Мария Николаевна
+2 SURN Козловская
+2 ROMN Mariya Nikolaevna /Kozlovskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Nikolaevna
+3 SURN Kozlovskaya
+1 NAME Мария Николаевна /Салтыкова/
+2 GIVN Мария Николаевна
+2 SURN Салтыкова
+2 ROMN Mariya Nikolaevna /Saltykova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Nikolaevna
+3 SURN Saltykova
+2 TYPE maiden
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F5926@
+1 SOUR @S5948@
+0 @I6454@ INDI
+1 NAME Василий Андреевич /Выродов/
+2 GIVN Василий Андреевич
+2 SURN Выродов
+2 ROMN Vasiliy Andreevich /Vyrodov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Andreevich
+3 SURN Vyrodov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F5927@
+1 SOUR @S5948@
+0 @I6455@ INDI
+1 NAME Иван Васильевич /Выродов/
+2 GIVN Иван Васильевич
+2 SURN Выродов
+2 ROMN Ivan Vasilyevich /Vyrodov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilyevich
+3 SURN Vyrodov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 DEAT
+2 DATE 1842
+2 SOUR @S5948@
+3 PAGE С. 127, прим. 7
+1 BURI
+2 PLAC Донской монастырь, Москва
+1 FAMC @F5927@
+1 SOUR @S5948@
+2 PAGE С. 127
+0 @I6456@ INDI
+1 NAME Василий Владимирович /Куколь-Яснопольский/
+2 GIVN Василий Владимирович
+2 SURN Куколь-Яснопольский
+2 ROMN Vasiliy Vladimirovich /Kukol-Yasnopolsky/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Vladimirovich
+3 SURN Kukol-Yasnopolsky
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F5928@
+1 SOUR @S5948@
+0 @I6457@ INDI
+1 NAME Екатерина Владимировна /Курносова/
+2 GIVN Екатерина Владимировна
+2 SURN Курносова
+2 ROMN Ekaterina Vladimirovna /Kurnosova/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Vladimirovna
+3 SURN Kurnosova
+1 NAME Екатерина Владимировна /Куколь-Яснопольская/
+2 GIVN Екатерина Владимировна
+2 SURN Куколь-Яснопольская
+2 ROMN Ekaterina Vladimirovna /Kukol-Yasnopolskaya/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Vladimirovna
+3 SURN Kukol-Yasnopolskaya
+2 TYPE maiden
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F5928@
+1 FAMS @F5929@
+1 SOUR @S5948@
+1 SOUR @S5949@
+0 @I6458@ INDI
+1 NAME Дмитрий Яковлевич /Курносов/
+2 GIVN Дмитрий Яковлевич
+2 SURN Курносов
+2 ROMN Dmitriy Yakovlevich /Kurnosov/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Yakovlevich
+3 SURN Kurnosov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 BIRT
+2 DATE 1835
+2 PLAC Харьков
+2 SOUR @S5948@
+3 PAGE С. 128
+1 FAMC @F5929@
+1 FAMS @F5930@
+1 SOUR @S5948@
+2 PAGE С. 128
+1 SOUR @S5949@
+1 SOUR @S5950@
+0 @I6459@ INDI
+1 NAME Сергей Дмитриевич /Курносов/
+2 GIVN Сергей Дмитриевич
+2 SURN Курносов
+2 ROMN Sergey Dmitrievich /Kurnosov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Dmitrievich
+3 SURN Kurnosov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F5930@
+1 SOUR @S5948@
+1 SOUR @S5951@
+0 @I6460@ INDI
+1 NAME Пётр Дмитриевич /Курносов/
+2 GIVN Пётр Дмитриевич
+2 SURN Курносов
+2 ROMN Pyotr Dmitrievich /Kurnosov/
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Dmitrievich
+3 SURN Kurnosov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F5930@
+1 SOUR @S5948@
+1 SOUR @S5950@
+1 SOUR @S5951@
+0 @F5926@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6452@
+1 WIFE @I6453@
+1 NOTE В статье Мария Николаевна названа вдовой Михаила Семёновича. Год её смерти спорен.
+1 SOUR @S5948@
+2 PAGE С. 126
+0 @F5927@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6454@
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Иван прямо назван сыном Василия Андреевича. Принадлежность каждого двора в 1782 году предстоит проверить.
+1 CHIL @I6455@
+2 SOUR @S5948@
+3 PAGE С. 127
+1 SOUR @S5948@
+2 PAGE С. 127
+0 @F5928@ FAM
+1 _STATUS CONFIRMED
+1 NOTE Василий и Екатерина названы братом и сестрой при описании наследования Ильинского. Родители здесь не названы.
+1 CHIL @I6456@
+2 SOUR @S5948@
+3 PAGE С. 128
+1 CHIL @I6457@
+2 SOUR @S5948@
+3 PAGE С. 128
+1 SOUR @S5948@
+2 PAGE С. 128
+0 @F5929@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I6457@
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Дмитрий назван сыном Екатерины. Подтверждается и заголовком дела о внесении в родословную книгу.
+1 CHIL @I6458@
+2 SOUR @S5948@
+3 PAGE С. 128
+2 SOUR @S5949@
+3 PAGE Заголовок дела
+1 SOUR @S5948@
+2 PAGE С. 128
+1 SOUR @S5949@
+2 PAGE Заголовок дела
+0 @F5930@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6458@
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Сергей и Пётр указаны как сыновья Дмитрия Яковлевича. О Петре также есть отдельное дело 1889 года.
+1 CHIL @I6459@
+2 SOUR @S5948@
+3 PAGE С. 129
+1 CHIL @I6460@
+2 SOUR @S5948@
+3 PAGE С. 129
+2 SOUR @S5950@
+3 PAGE Заголовок дела
+1 SOUR @S5948@
+2 PAGE С. 129
+0 @S5948@ SOUR
+1 TITL Е. А. Назарян. Усадьба Ильинское Боровского уезда. Земля Боровская. Страницы истории, вып. 1. Боровск, 2015, с. 126–131
+1 PUBL Исследование с архивными ссылками, с. 126–129, прим. 1–20. Козловские, Выродовы, Куколь-Яснопольские и Курносовы. Смена владельца не доказывает родство между семьями.
+1 NOTE https://www.borovskold.ru/files/ZB_SI_1_Sbornik.pdf#page=126
+0 @S5949@ SOUR
+1 TITL ГАКО, Ф-66, оп. 2, д. 877, 06.07–09.11.1867, 29 л.
+1 PUBL Заголовок дела о внесении в родословную книгу Дмитрия Яковлевича Курносова с матерью Екатериной Владимировной.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/1964064493
+0 @S5950@ SOUR
+1 TITL ГАКО, Ф-66, оп. 2, д. 2108, 21.06–03.07.1889, 9 л.
+1 PUBL В заголовке дела о свидетельстве о дворянском происхождении Пётр назван сыном Дмитрия Яковлевича Курносова.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/2044108985
+0 @S5951@ SOUR
+1 TITL ГАКО, Ф-66, оп. 2, д. 2977 и 2978, 15–16.03.1901, по 4 л.
+1 PUBL В заголовках решений названы студент Пётр Дмитриевич и поручик Сергей Дмитриевич Курносовы. Родство дано по публикации Е. А. Назарян.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/2060565708
+1 NOTE https://archive.admoblkaluga.ru/gako/object/2060565821
 0 TRLR
