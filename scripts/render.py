@@ -418,6 +418,7 @@ REVIEWED_DEATH_NOTICES = {
     "@I6203@": "@S6940@",  # Bitki, 1992
     "@I6922@": "@S6761@",  # Sharchino household extract, death noted without date
     # Fathers explicitly deceased by the wedding. No date of death given.
+    "@I7884@": "@S7658@",
     "@I6869@": "@S6701@",
     "@I6862@": "@S6698@",
     "@I6865@": "@S6699@",

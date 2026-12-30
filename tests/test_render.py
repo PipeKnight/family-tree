@@ -154,6 +154,18 @@ class RendererTests(unittest.TestCase):
         self.assertIn("p2101", siblings["children"])
         self.assertNotIn("p1233", siblings["children"])
         self.assertIn({"id": "p1233", "kind": "IDENTITY"}, people["p3154"]["researchLinks"])
+        by_id = bookmarks["people"]
+        merinov = next(f for f in tree["families"].values() if by_id["@I7737@"] in f["children"])
+        self.assertTrue(merinov["marriageRecorded"])
+        self.assertEqual(set(merinov["children"]), {by_id["@I7737@"], by_id["@I6749@"]})
+        for child, parent in [("@I6747@", "p3183"), ("@I6748@", "p3184")]:
+            origin = next(f for f in tree["families"].values() if by_id[child] in f["children"])
+            self.assertEqual(origin["partners"], [parent])
+            self.assertEqual(origin["status"], "confirmed")
+        self.assertNotEqual(by_id["@I113@"], "p3183")
+        self.assertEqual(people["p3225"]["death"]["date"], "15 JAN 1891")
+        self.assertIn({"id": by_id["@I7015@"], "kind": "IDENTITY"}, people["p3186"]["researchLinks"])
+        self.assertIn({"id": by_id["@I6788@"], "kind": "IDENTITY"}, people["p3191"]["researchLinks"])
         for invalid in ("1923", "4 JAN 1924"):
             head, rest = raw.split("0 @I7708@ INDI", 1)
             changed = head + "0 @I7708@ INDI" + rest.replace("2 DATE 1924", "2 DATE " + invalid, 1)

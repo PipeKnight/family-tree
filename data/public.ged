@@ -50267,6 +50267,8 @@
 1 SOUR @S6659@
 1 SOUR @S7593@
 1 FAMS @F5918@
+1 FAMC @F6270@
+1 SOUR @S7654@
 0 @I6748@ INDI
 1 NAME Наталия Прокопьева
 2 GIVN Наталия Прокопьева
@@ -50280,6 +50282,8 @@
 1 SOUR @S6659@
 1 SOUR @S7593@
 1 FAMS @F5918@
+1 FAMC @F6271@
+1 SOUR @S7654@
 0 @I6749@ INDI
 1 NAME Николай Петрович /Меринов/
 2 GIVN Николай Петрович
@@ -50879,9 +50883,14 @@
 1 SOUR @S6658@
 0 @F5918@ FAM
 1 _STATUS CONFIRMED
+1 SOUR @S7654@
 1 HUSB @I6747@
 1 WIFE @I6748@
-1 MARR Y
+1 MARR
+2 DATE 4 MAR 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 21.02.1888 по старому стилю.
+2 SOUR @S7654@
 2 SOUR @S6659@
 2 SOUR @S7593@
 1 CHIL @I7737@
@@ -51162,6 +51171,11 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6673@
 1 FAMS @F5931@
+1 ASSO @I7880@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7656@
+2 SOUR @S6673@
 0 @I6787@ INDI
 1 NAME Устинья Егорова
 2 GIVN Устинья Егорова
@@ -51197,6 +51211,11 @@
 2 SOUR @S6673@
 1 NOTE В графе ребёнка указано имя. Отчество и фамилия приведены по записи об отце.
 1 FAMC @F5931@
+1 ASSO @I7881@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7656@
+2 SOUR @S6673@
 0 @F5930@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6783@
@@ -56709,6 +56728,11 @@
 1 FAMS @F6008@
 1 SOUR @S7646@
 1 FAMS @F6262@
+1 ASSO @I7882@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7657@
+2 SOUR @S6825@
 0 @I6998@ INDI
 1 NAME Ольга Филипова
 2 GIVN Ольга Филипова
@@ -57141,6 +57165,11 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6831@
 1 FAMS @F6014@
+1 ASSO @I7876@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7593@
+2 SOUR @S6831@
 0 @I7016@ INDI
 1 NAME София Иоаннова
 2 GIVN София Иоаннова
@@ -75564,6 +75593,7 @@
 1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Василий Меринов, 1890
 1 PUBL Ф. 6, оп. 8, д. 100, ч. I, л. 8 об.–9, м. № 19. Цифровой образ метрической книги.
 1 NOTE https://metriki.gaso-ural.ru/show/images/2428000/
+1 NOTE Восприемники Алексий Иосифов Масленников и девица Анисия Афанасиева Меринова. Родство не указано.
 1 NOTE По именам обоих супругов и приходу та же пара, что в 1894 г. в записи № 35 о Николае (S6659).
 0 @I7737@ INDI
 1 NAME Василий Петрович /Меринов/
@@ -78405,4 +78435,1036 @@
 1 CHIL @I7872@
 2 SOUR @S7653@
 1 SOUR @S7653@
+0 @I7873@ INDI
+1 NAME Анна Иосифова /Меринова/
+2 GIVN Анна Иосифова
+2 SURN Меринова
+2 ROMN Anna Iosifova /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Iosifova
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7654@
+1 FAMS @F6270@
+0 @I7874@ INDI
+1 NAME Прокопий Афанасиев /Таланкин/
+2 GIVN Прокопий Афанасиев
+2 SURN Таланкин
+2 ROMN Prokopiy Afanasiev /Talankin/
+3 TYPE Cyrillic transliteration
+3 GIVN Prokopiy Afanasiev
+3 SURN Talankin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7654@
+1 FAMS @F6271@
+0 @I7875@ INDI
+1 NAME Алексей Иосифов /Масленников/
+2 GIVN Алексей Иосифов
+2 SURN Масленников
+2 ROMN Aleksey Iosifov /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Iosifov
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7655@
+1 ASSO @I7876@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7655@
+2 SOUR @S7593@
+0 @I7876@ INDI
+1 NAME Алексий Иосифов /Масленников/
+2 GIVN Алексий Иосифов
+2 SURN Масленников
+2 ROMN Aleksiy Iosifov /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy Iosifov
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7593@
+1 ASSO @I7875@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7655@
+2 SOUR @S7593@
+1 ASSO @I7015@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7593@
+2 SOUR @S6831@
+0 @I7877@ INDI
+1 NAME Анисия Афанасиева /Меринова/
+2 GIVN Анисия Афанасиева
+2 SURN Меринова
+2 ROMN Anisiya Afanasieva /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anisiya Afanasieva
+3 SURN Merinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7593@
+0 @I7878@ INDI
+1 NAME Пелагия Алексиева /Гаринских/
+2 GIVN Пелагия Алексиева
+2 SURN Гаринских
+2 ROMN Pelagiya Aleksieva /Garinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Aleksieva
+3 SURN Garinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7656@
+1 FAMS @F6272@
+0 @I7879@ INDI
+1 NAME Спиридон Михайлов
+2 GIVN Спиридон Михайлов
+2 ROMN Spiridon Mikhaylov
+3 TYPE Cyrillic transliteration
+3 GIVN Spiridon Mikhaylov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7656@
+1 FAMC @F6272@
+1 FAMS @F6274@
+0 @I7880@ INDI
+1 NAME Иван Васильев /Глинских/
+2 GIVN Иван Васильев
+2 SURN Глинских
+2 ROMN Ivan Vasilev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7656@
+1 FAMS @F6273@
+1 ASSO @I6786@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7656@
+2 SOUR @S6673@
+0 @I7881@ INDI
+1 NAME Евгения Ивановна /Глинских/
+2 GIVN Евгения Ивановна
+2 SURN Глинских
+2 ROMN Evgeniya Ivanovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniya Ivanovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7656@
+1 FAMC @F6273@
+1 FAMS @F6274@
+1 ASSO @I6788@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7656@
+2 SOUR @S6673@
+0 @I7882@ INDI
+1 NAME Алексий Иоаннов /Глинских/
+2 GIVN Алексий Иоаннов
+2 SURN Глинских
+2 ROMN Aleksiy Ioannov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy Ioannov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7657@
+1 FAMS @F6275@
+1 ASSO @I6997@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7657@
+2 SOUR @S6825@
+0 @I7883@ INDI
+1 NAME Анастасия Васильева /Лошникова/
+2 GIVN Анастасия Васильева
+2 SURN Лошникова
+2 ROMN Anastasiya Vasileva /Loshnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Vasileva
+3 SURN Loshnikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7657@
+1 FAMS @F6275@
+0 @I7884@ INDI
+1 NAME Григорий Георгиев /Безсонов/
+2 GIVN Григорий Георгиев
+2 SURN Безсонов
+2 ROMN Grigoriy Georgiev /Bezsonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Georgiev
+3 SURN Bezsonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7658@
+1 DEAT Y
+2 SOUR @S7658@
+1 FAMS @F6276@
+0 @I7885@ INDI
+1 NAME Максим Григорьевич /Безсонов/
+2 GIVN Максим Григорьевич
+2 SURN Безсонов
+2 ROMN Maksim Grigorevich /Bezsonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Grigorevich
+3 SURN Bezsonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7658@
+1 FAMC @F6276@
+1 FAMS @F6278@
+1 ASSO @I7888@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7659@
+2 SOUR @S7658@
+0 @I7886@ INDI
+1 NAME Иосиф Артемиев /Корюков/
+2 GIVN Иосиф Артемиев
+2 SURN Корюков
+2 ROMN Iosif Artemiev /Koryukov/
+3 TYPE Cyrillic transliteration
+3 GIVN Iosif Artemiev
+3 SURN Koryukov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7658@
+1 FAMS @F6277@
+0 @I7887@ INDI
+1 NAME Гликерия Иосифовна /Корюкова/
+2 GIVN Гликерия Иосифовна
+2 SURN Корюкова
+2 ROMN Glikeriya Iosifovna /Koryukova/
+3 TYPE Cyrillic transliteration
+3 GIVN Glikeriya Iosifovna
+3 SURN Koryukova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7658@
+1 FAMC @F6277@
+1 FAMS @F6278@
+0 @I7888@ INDI
+1 NAME Максим Григорьев /Безсонов/
+2 GIVN Максим Григорьев
+2 SURN Безсонов
+2 ROMN Maksim Grigorev /Bezsonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Grigorev
+3 SURN Bezsonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7659@
+1 FAMS @F6280@
+1 ASSO @I7885@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7659@
+2 SOUR @S7658@
+0 @I7889@ INDI
+1 NAME Исидор /Глинских/
+2 GIVN Исидор
+2 SURN Глинских
+2 ROMN Isidor /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Isidor
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7659@
+1 FAMS @F6279@
+0 @I7890@ INDI
+1 NAME Ольга Исидоровна /Глинских/
+2 GIVN Ольга Исидоровна
+2 SURN Глинских
+2 ROMN Olga Isidorovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Isidorovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7659@
+1 FAMC @F6279@
+1 FAMS @F6280@
+0 @I7891@ INDI
+1 NAME Николай Ермолаев /Глинских/
+2 GIVN Николай Ермолаев
+2 SURN Глинских
+2 ROMN Nikolay Ermolaev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Ermolaev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7660@
+1 FAMS @F6282@
+0 @I7892@ INDI
+1 NAME Никита Феодоров /Широков/
+2 GIVN Никита Феодоров
+2 SURN Широков
+2 ROMN Nikita Feodorov /Shirokov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikita Feodorov
+3 SURN Shirokov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7660@
+1 FAMS @F6281@
+0 @I7893@ INDI
+1 NAME Ирина Никитична /Широкова/
+2 GIVN Ирина Никитична
+2 SURN Широкова
+2 ROMN Irina Nikitichna /Shirokova/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Nikitichna
+3 SURN Shirokova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7660@
+1 FAMC @F6281@
+1 FAMS @F6282@
+0 @I7894@ INDI
+1 NAME Константин Григориев /Семенов/
+2 GIVN Константин Григориев
+2 SURN Семенов
+2 ROMN Konstantin Grigoriev /Semenov/
+3 TYPE Cyrillic transliteration
+3 GIVN Konstantin Grigoriev
+3 SURN Semenov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7661@
+1 FAMS @F6284@
+0 @I7895@ INDI
+1 NAME Исидор /Глинских/
+2 GIVN Исидор
+2 SURN Глинских
+2 ROMN Isidor /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Isidor
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7661@
+1 FAMS @F6283@
+0 @I7896@ INDI
+1 NAME Павла Исидоровна /Глинских/
+2 GIVN Павла Исидоровна
+2 SURN Глинских
+2 ROMN Pavla Isidorovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavla Isidorovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7661@
+1 FAMC @F6283@
+1 FAMS @F6284@
+0 @I7897@ INDI
+1 NAME Петр Феодотов /Таланкин/
+2 GIVN Петр Феодотов
+2 SURN Таланкин
+2 ROMN Petr Feodotov /Talankin/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Feodotov
+3 SURN Talankin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7662@
+1 FAMS @F6285@
+0 @I7898@ INDI
+1 NAME Максим Петрович /Таланкин/
+2 GIVN Максим Петрович
+2 SURN Таланкин
+2 ROMN Maksim Petrovich /Talankin/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Petrovich
+3 SURN Talankin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7662@
+1 FAMC @F6285@
+1 FAMS @F6287@
+0 @I7899@ INDI
+1 NAME Георгий Васильев /Глинских/
+2 GIVN Георгий Васильев
+2 SURN Глинских
+2 ROMN Georgiy Vasilev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy Vasilev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7662@
+1 FAMS @F6286@
+0 @I7900@ INDI
+1 NAME Екатерина Георгиевна /Глинских/
+2 GIVN Екатерина Георгиевна
+2 SURN Глинских
+2 ROMN Ekaterina Georgievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Georgievna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7662@
+1 FAMC @F6286@
+1 FAMS @F6287@
+0 @I7901@ INDI
+1 NAME Григорий Пантелеев /Пестряков/
+2 GIVN Григорий Пантелеев
+2 SURN Пестряков
+2 ROMN Grigoriy Panteleev /Pestryakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Panteleev
+3 SURN Pestryakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7663@
+1 FAMS @F6289@
+0 @I7902@ INDI
+1 NAME Иоанн Григорьев /Глинских/
+2 GIVN Иоанн Григорьев
+2 SURN Глинских
+2 ROMN Ioann Grigorev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Grigorev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7663@
+1 FAMS @F6288@
+0 @I7903@ INDI
+1 NAME Мария Ивановна /Глинских/
+2 GIVN Мария Ивановна
+2 SURN Глинских
+2 ROMN Mariya Ivanovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Ivanovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7663@
+1 FAMC @F6288@
+1 FAMS @F6289@
+0 @I7904@ INDI
+1 NAME Евфимий Сергиев /Глинских/
+2 GIVN Евфимий Сергиев
+2 SURN Глинских
+2 ROMN Evfimiy Sergiev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Evfimiy Sergiev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7664@
+1 FAMS @F6290@
+0 @I7905@ INDI
+1 NAME Андрей Евфимиевич /Глинских/
+2 GIVN Андрей Евфимиевич
+2 SURN Глинских
+2 ROMN Andrey Evfimievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Evfimievich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7664@
+1 FAMC @F6290@
+1 FAMS @F6292@
+0 @I7906@ INDI
+1 NAME Клавдия Васильева
+2 GIVN Клавдия Васильева
+2 ROMN Klavdiya Vasileva
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Vasileva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7664@
+1 FAMC @F6291@
+1 FAMS @F6292@
+0 @I7907@ INDI
+1 NAME Фекла Иосифова /Мясникова/
+2 GIVN Фекла Иосифова
+2 SURN Мясникова
+2 ROMN Fekla Iosifova /Myasnikova/
+3 TYPE Cyrillic transliteration
+3 GIVN Fekla Iosifova
+3 SURN Myasnikova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7664@
+1 FAMS @F6291@
+0 @I7908@ INDI
+1 NAME Сотий Богданов /Глинских/
+2 GIVN Сотий Богданов
+2 SURN Глинских
+2 ROMN Sotiy Bogdanov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Sotiy Bogdanov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7665@
+1 FAMS @F6294@
+0 @I7909@ INDI
+1 NAME Евдокия Иоаннова
+2 GIVN Евдокия Иоаннова
+2 ROMN Evdokiya Ioannova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Ioannova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7665@
+1 FAMC @F6293@
+1 FAMS @F6294@
+0 @I7910@ INDI
+1 NAME Агрипина Иосифова /Бурлова/
+2 GIVN Агрипина Иосифова
+2 SURN Бурлова
+2 ROMN Agripina Iosifova /Burlova/
+3 TYPE Cyrillic transliteration
+3 GIVN Agripina Iosifova
+3 SURN Burlova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7665@
+1 FAMS @F6293@
+0 @I7911@ INDI
+1 NAME Евстигней Алексиев /Глинских/
+2 GIVN Евстигней Алексиев
+2 SURN Глинских
+2 ROMN Evstigney Aleksiev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Evstigney Aleksiev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7666@
+1 FAMS @F6296@
+0 @I7912@ INDI
+1 NAME Афанасий Авксентиев /Медведев/
+2 GIVN Афанасий Авксентиев
+2 SURN Медведев
+2 ROMN Afanasiy Avksentiev /Medvedev/
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Avksentiev
+3 SURN Medvedev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7666@
+1 FAMS @F6295@
+0 @I7913@ INDI
+1 NAME Мария Афанасьевна /Медведева/
+2 GIVN Мария Афанасьевна
+2 SURN Медведева
+2 ROMN Mariya Afanasyevna /Medvedeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Afanasyevna
+3 SURN Medvedeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7666@
+1 FAMC @F6295@
+1 FAMS @F6296@
+0 @I7914@ INDI
+1 NAME Георгий Васильев /Глинских/
+2 GIVN Георгий Васильев
+2 SURN Глинских
+2 ROMN Georgiy Vasilev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy Vasilev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7667@
+1 FAMS @F6297@
+0 @I7915@ INDI
+1 NAME Исидор Георгиевич /Глинских/
+2 GIVN Исидор Георгиевич
+2 SURN Глинских
+2 ROMN Isidor Georgievich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Isidor Georgievich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7667@
+1 FAMC @F6297@
+1 DEAT
+2 DATE 15 JAN 1891
+2 NOTE 3 января по старому стилю.
+2 SOUR @S7667@
+1 NOTE Погребение 5 января по старому стилю.
+1 BURI
+2 DATE 17 JAN 1891
+1 SOUR @S7667@
+0 @I7916@ INDI
+1 NAME Георгий Корнилиев /Таланкин/
+2 GIVN Георгий Корнилиев
+2 SURN Таланкин
+2 ROMN Georgiy Korniliev /Talankin/
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy Korniliev
+3 SURN Talankin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7668@
+1 FAMS @F6298@
+0 @I7917@ INDI
+1 NAME Пелагия
+2 GIVN Пелагия
+2 ROMN Pelagiya
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7668@
+1 FAMS @F6298@
+1 DEAT
+2 DATE 15 JAN 1891
+2 NOTE 3 января по старому стилю.
+2 SOUR @S7668@
+1 NOTE Погребение 5 января по старому стилю.
+1 BURI
+2 DATE 17 JAN 1891
+1 SOUR @S7668@
+0 @F6270@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7873@
+1 CHIL @I6747@
+2 SOUR @S7654@
+1 SOUR @S7654@
+0 @F6271@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7874@
+1 CHIL @I6748@
+2 SOUR @S7654@
+1 SOUR @S7654@
+0 @F6272@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7878@
+1 CHIL @I7879@
+2 SOUR @S7656@
+1 SOUR @S7656@
+0 @F6273@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7880@
+1 CHIL @I7881@
+2 SOUR @S7656@
+1 SOUR @S7656@
+0 @F6274@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7879@
+1 WIFE @I7881@
+1 MARR
+2 DATE 28 OCT 1891
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 16.10.1891 по старому стилю.
+2 SOUR @S7656@
+1 SOUR @S7656@
+0 @F6275@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7882@
+1 WIFE @I7883@
+1 MARR
+2 DATE 21 MAY 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 09.05.1888 по старому стилю.
+2 SOUR @S7657@
+1 SOUR @S7657@
+0 @F6276@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7884@
+1 CHIL @I7885@
+2 SOUR @S7658@
+1 SOUR @S7658@
+0 @F6277@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7886@
+1 CHIL @I7887@
+2 SOUR @S7658@
+1 SOUR @S7658@
+0 @F6278@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7885@
+1 WIFE @I7887@
+1 MARR
+2 DATE 21 OCT 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 09.10.1888 по старому стилю.
+2 SOUR @S7658@
+1 SOUR @S7658@
+0 @F6279@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7889@
+1 CHIL @I7890@
+2 SOUR @S7659@
+1 SOUR @S7659@
+0 @F6280@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7888@
+1 WIFE @I7890@
+1 MARR
+2 DATE 25 JAN 1891
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 13.01.1891 по старому стилю.
+2 SOUR @S7659@
+1 SOUR @S7659@
+0 @F6281@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7892@
+1 CHIL @I7893@
+2 SOUR @S7660@
+1 SOUR @S7660@
+0 @F6282@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7891@
+1 WIFE @I7893@
+1 MARR
+2 DATE 11 NOV 1889
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 30.10.1889 по старому стилю.
+2 SOUR @S7660@
+1 SOUR @S7660@
+0 @F6283@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7895@
+1 CHIL @I7896@
+2 SOUR @S7661@
+1 SOUR @S7661@
+0 @F6284@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7894@
+1 WIFE @I7896@
+1 MARR
+2 DATE 23 NOV 1891
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 11.11.1891 по старому стилю.
+2 SOUR @S7661@
+1 SOUR @S7661@
+0 @F6285@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7897@
+1 CHIL @I7898@
+2 SOUR @S7662@
+1 SOUR @S7662@
+0 @F6286@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7899@
+1 CHIL @I7900@
+2 SOUR @S7662@
+1 SOUR @S7662@
+0 @F6287@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7898@
+1 WIFE @I7900@
+1 MARR
+2 DATE 27 NOV 1891
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 15.11.1891 по старому стилю.
+2 SOUR @S7662@
+1 SOUR @S7662@
+0 @F6288@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7902@
+1 CHIL @I7903@
+2 SOUR @S7663@
+1 SOUR @S7663@
+0 @F6289@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7901@
+1 WIFE @I7903@
+1 MARR
+2 DATE 23 JAN 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 11.01.1888 по старому стилю.
+2 SOUR @S7663@
+1 SOUR @S7663@
+0 @F6290@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7904@
+1 CHIL @I7905@
+2 SOUR @S7664@
+1 SOUR @S7664@
+0 @F6291@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7907@
+1 CHIL @I7906@
+2 SOUR @S7664@
+1 SOUR @S7664@
+0 @F6292@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7905@
+1 WIFE @I7906@
+1 MARR
+2 DATE 17 FEB 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 05.02.1888 по старому стилю.
+2 SOUR @S7664@
+1 SOUR @S7664@
+0 @F6293@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I7910@
+1 CHIL @I7909@
+2 SOUR @S7665@
+1 SOUR @S7665@
+0 @F6294@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7908@
+1 WIFE @I7909@
+1 MARR
+2 DATE 20 JUL 1891
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 08.07.1891 по старому стилю.
+2 SOUR @S7665@
+1 SOUR @S7665@
+0 @F6295@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7912@
+1 CHIL @I7913@
+2 SOUR @S7666@
+1 SOUR @S7666@
+0 @F6296@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7911@
+1 WIFE @I7913@
+1 MARR
+2 DATE 29 JUL 1891
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 17.07.1891 по старому стилю.
+2 SOUR @S7666@
+1 SOUR @S7666@
+0 @F6297@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7914@
+1 CHIL @I7915@
+2 SOUR @S7667@
+1 SOUR @S7667@
+0 @F6298@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7916@
+1 WIFE @I7917@
+1 MARR Y
+2 SOUR @S7668@
+1 SOUR @S7668@
+0 @S7654@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Петр Афанасиев Меринов и Наталия, венчание № 13, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. II, л. 353 об.–354. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562900/
+1 NOTE https://metriki.gaso-ural.ru/show/images/562928/
+1 NOTE 21 февраля. Жених 25 лет, сын вдовы Анны Мериновой, невеста 16 лет, дочь Прокопия Афанасиева. Ср. S7593 и S6659.
+1 NOTE Отчество Анны читается предположительно как Иосифова, фамилия Прокопия как Таланкин. Фамилия самой невесты не указана.
+1 NOTE Поручитель Александр Максимов Масленников записан при соседних № 12 и 14. Для № 13 состав поручителей другой.
+0 @S7655@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Свидетель Алексей Иосифов Масленников, ноябрь 1890
+1 PUBL Ф. 6, оп. 8, д. 100, ч. II, л. 87–88 об., вкладные листы при № 42. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428083/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428084/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428085/
+1 NOTE При № 42 записана Евдокия Петрова. На л. 88 в копии и на обороте читается Анастасия Петрова. Не смешивать имена.
+1 NOTE В свидетельских записях назван Алексей Иосифов Масленников. За свидетелей расписался другой человек. Родство не указано.
+1 NOTE Проверить по дворовой росписи совпадение с восприемником из № 19 (S7593) и отцом Марии из № 55 (S6831).
+0 @S7656@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Спиридон и Евгения, венчание № 36, 1891
+1 PUBL Ф. 6, оп. 8, д. 100, ч. II, л. 202 об.–203. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428259/
+1 NOTE 16 октября. Жених 18 лет, сын вдовы Пелагии Алексиевой. Чтение её фамилии Гаринских предварительное.
+1 NOTE У жениха записано «Спиридон Михайлов».
+1 NOTE Евгения, 16 лет, дочь Ивана Васильева Глинских. В S6673 возраст подходит, но в венчании нет имени матери и точной даты рождения.
+0 @S7657@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Алексий Иоаннов Глинских и Анастасия Васильева, № 20, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. II, л. 355 об.–356. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562992/
+1 NOTE https://metriki.gaso-ural.ru/show/images/562968/
+1 NOTE 9 мая (чтение дня предварительное). Рядовой, 28 лет, и вдова, 27 лет. Её фамилия читается предположительно как Лошникова.
+1 NOTE В S6825 у отставного рядового с таким именем жена Ольга. Для отождествления нужны сведения о службе и перемене семейного положения.
+0 @S7658@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Максим Безсонов, венчание № 32, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. II, л. 359 об.–360. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562807/
+1 NOTE https://metriki.gaso-ural.ru/show/images/562974/
+1 NOTE 9 октября. Максим, 19, сын умершего Григория Георгиева Безсонова из Нейво-Рудянского завода. У невесты возраст 16.
+1 NOTE Имя невесты предварительно Гликерия, фамилия её отца предположительно Корюков. Сверить с исповедными росписями.
+0 @S7659@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Ольга Глинских и Максим, венчание № 2, 1891
+1 PUBL Ф. 6, оп. 8, д. 100, ч. II, л. 188 об.–189. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428236/
+1 NOTE 13 января. Максим Григорьев Безсонов из Нейво-Рудянского завода, вдовец 21 года. Ольга, 21 год, дочь Исидора Глинских.
+1 NOTE Отчество отца не разобрано.
+1 NOTE Ср. жениха из S7658. Проверить смерть первой жены. Чтение фамилии жениха требует сверки.
+0 @S7660@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Николай Глинских и Ирина, венчание № 39, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. II, л. 837 об.–838. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1779998/
+1 NOTE 30 октября. Николай Ермолаев Глинских, 30 лет. Ирина, 17 лет, дочь Никиты Феодорова Широкова из Верх-Нейвинского завода.
+1 NOTE Поручитель Алексий Ермолаев Глинских. Степень родства не указана.
+0 @S7661@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Константин и дочь Исидора Глинских, венчание № 39, 1891
+1 PUBL Ф. 6, оп. 8, д. 100, ч. II, л. 203 об.–204. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428261/
+1 NOTE 11 ноября. Жених 29 лет, второй брак. У невесты 24 года, имя предварительно Павла. Отчество отца требует сверки с № 2 за январь.
+0 @S7662@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Венчание № 40, дочь Георгия Васильева Глинских, 1891
+1 PUBL Ф. 6, оп. 8, д. 100, ч. II, л. 203 об.–204. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428261/
+1 NOTE 15 ноября. Жених 33 лет, сын Петра Феодотова, невеста 19 лет. Чтения Максим, Таланкин и Екатерина предварительные.
+1 NOTE У двух Георгиев Васильевых в других записях разные жёны. Имя матери невесты здесь не приведено.
+0 @S7663@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Мария Глинских и Григорий, венчание № 1, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. II, л. 349 об.–350. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562756/
+1 NOTE https://metriki.gaso-ural.ru/show/images/563094/
+1 NOTE 11 января. Жених 22 лет, фамилия предварительно Пестряков. Невеста 17 лет, дочь Иоанна Григорьева Глинских. Мать не названа.
+0 @S7664@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Андрей Глинских и Клавдия, венчание № 3, 1888
+1 PUBL Ф. 6, оп. 7, д. 170, ч. II, л. 350 об.–351. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/563072/
+1 NOTE https://metriki.gaso-ural.ru/show/images/562368/
+1 NOTE 5 февраля. Андрей, 22 года, и Клавдия Васильева, 18 лет, дочь вдовы. Имя отца жениха предположительно Евфимий.
+1 NOTE Отчество Андрея условно по этому чтению. Имя матери невесты требует сверки.
+1 NOTE В № 40 за 1895 г. у отца Василия иное предварительное отчество и другая жена. Не отождествлены.
+0 @S7665@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Венчание Глинских, № 30, 1891
+1 PUBL Ф. 6, оп. 8, д. 100, ч. II, л. 199 об.–200. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428254/
+1 NOTE 8 июля. Жених вдов, имя читается как Сотий, возможно Фотий. Невеста Евдокия Иоаннова, дочь вдовы. Имена в этой строке требуют сверки.
+0 @S7666@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Венчание Глинских, № 31, 1891
+1 PUBL Ф. 6, оп. 8, д. 100, ч. II, л. 199 об.–200. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428254/
+1 NOTE 17 июля. Вдовец 28 лет, предположительно Евстигней. Мария, 17 лет, дочь Афанасия Авксентиева Медведева (чтение неуверенное).
+1 NOTE По невесте среди поручителей Игнатий Степанов Масленников. Степень родства не указана.
+0 @S7667@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Сын Георгия Васильева Глинских, м. № 1, 1891
+1 PUBL Ф. 6, оп. 8, д. 100, ч. III, л. 206 об. и 209. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428265/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428268/
+1 NOTE Смерть 3 января, погребение 5 января. Имя ребёнка читается как Исидор, 12 лет. Мать не названа. Между графами находится вклейка.
+1 NOTE Отец записан отдельно от одноимённых мужчин, включая отца невесты в № 40. Отчество и фамилия ребёнка даны по отцу.
+0 @S7668@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Пелагия, жена Георгия Корнилиева Таланкина, ж. № 1, 1891
+1 PUBL Ф. 6, оп. 8, д. 100, ч. III, л. 206 об. и 209. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428265/
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428268/
+1 NOTE Смерть 3 января, погребение 5 января. Возраст 23 года. Отчество Пелагии не разобрано. Её собственная фамилия в записи не приведена.
 0 TRLR
