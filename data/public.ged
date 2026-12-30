@@ -49441,6 +49441,7 @@
 1 SOUR @S6224@
 1 BIRT
 2 DATE 1868
+2 SOUR @S7794@
 2 SOUR @S6488@
 2 SOUR @S6224@
 2 SOUR @S6515@
@@ -52317,6 +52318,7 @@
 1 SOUR @S6489@
 1 BIRT
 2 DATE 1868
+2 SOUR @S7794@
 2 SOUR @S6489@
 2 SOUR @S6516@
 1 ASSO @I6481@
@@ -52347,6 +52349,7 @@
 1 SOUR @S6490@
 1 BIRT
 2 DATE 1904
+2 SOUR @S7794@
 2 SOUR @S6490@
 2 SOUR @S6517@
 1 ASSO @I6481@
@@ -52382,6 +52385,7 @@
 2 SOUR @S6488@
 2 SOUR @S6491@
 1 SOUR @S6518@
+1 SOUR @S7794@
 0 @I6636@ INDI
 1 NAME Виктор В /Неустроев/
 2 GIVN Виктор В
@@ -52400,6 +52404,7 @@
 2 SOUR @S6488@
 2 SOUR @S6492@
 1 SOUR @S6519@
+1 SOUR @S7794@
 0 @I6637@ INDI
 1 NAME Евдокия Антоновна /Матвеева/
 2 GIVN Евдокия Антоновна
@@ -91448,4 +91453,16 @@
 1 NOTE https://metriki.gaso-ural.ru/show/images/2428265/
 1 NOTE https://metriki.gaso-ural.ru/show/images/2428268/
 1 NOTE Смерть 3 января, погребение 5 января. Возраст 23 года. Отчество Пелагии не разобрано. Её собственная фамилия в записи не приведена.
+0 @S7794@ SOUR
+1 TITL «Открытый список». Неустроевы из Володарки, Чистюньский район. Пять строк именного указателя
+1 PUBL Поиск по фамилии и месту проживания. В выдаче видны имена и годы рождения. Место рождения не заполнено.
+1 NOTE https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=Неустроев&olsearch-liveplace=Чистюньский&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption
+1 NOTE https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=Неустроев&olsearch-liveplace=Володарки&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption
+1 NOTE https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=Неустроев&olsearch-liveplace=Чистюньского&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption
+1 NOTE В трёх выдачах совпадают ссылки на пять формуляров. Это не три независимых свидетельства. Инициалы и родственные роли не раскрыты.
+1 NOTE https://ru.openlist.wiki/Неустроева_Анна_Семеновна_%281868%29
+1 NOTE https://ru.openlist.wiki/Неустроев_Терентий_Петрович_%281868%29
+1 NOTE https://ru.openlist.wiki/Неустроев_Николай_В._%281925%29
+1 NOTE https://ru.openlist.wiki/Неустроев_Виктор_В._%281930%29
+1 NOTE https://ru.openlist.wiki/Неустроева_Анна_Иосифовна_%281904%29
 0 TRLR
