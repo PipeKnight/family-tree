@@ -32,7 +32,7 @@ VETTED_HISTORICAL_DATES = {
     "@I7826@": ("31 JAN 1919", "27 MAR 1999"),
     "@I7827@": ("29 SEP 1926", "3 APR 1986"),
     "@I7705@": ("3 NOV 1924", "17 DEC 1998"),  # GASO R-2921/1/1400, fol. 271 and Novouralsk, p. 123
-    "@I6202@": ("7 OCT 1918", "30 MAY 2004"),  # Suzun Memorial, record 6766
+    "@I8201@": ("7 OCT 1918", "30 MAY 2004"),  # Suzun Memorial, record 6766
     "@I7082@": ("3 DEC 1924", "18 OCT 2004"),  # Suzun Memorial 4388 corrects the wartime report
     # Sharchino school notice (1996) and family account (2008). Ivan’s birth year differs by source.
     "@I7128@": ("BET 1921 AND 1922", "24 JAN 1996"),
@@ -42,10 +42,10 @@ VETTED_HISTORICAL_DATES = {
     "@I6629@": ("1927", "21 NOV 2014"),  # Iskitim Book of Memory, record 659
     "@I6536@": ("1927", "BET 1944 AND 1945"),  # Suzun Memorial, record 4734
     "@I6519@": ("4 JAN 1923", "19 JUN 2011"),  # Suzun Memorial, record 2632
-    "@I5955@": ("26 AUG 1920", "22 APR 2005"),
-    "@I5967@": ("1921", "30 OCT 1995"),
-    "@I5928@": ("1 FEB 1925", "25 AUG 2012"),
-    "@I5938@": ("14 DEC 1922", "26 JAN 1995"),
+    "@I7954@": ("26 AUG 1920", "22 APR 2005"),
+    "@I7966@": ("1921", "30 OCT 1995"),
+    "@I7927@": ("1 FEB 1925", "25 AUG 2012"),
+    "@I7937@": ("14 DEC 1922", "26 JAN 1995"),
     "@I29@": ("20 JUL 1915", "27 NOV 1987"),
     "@I30@": ("6 JUL 1913", "4 MAY 1982"),
     "@I31@": ("17 NOV 1898", "11 AUG 1980"),
@@ -278,42 +278,42 @@ APPROVED_ADDITIONAL_BIRTHS = {
     "@I6596@": {"DATE": "1939"},
     "@I6597@": {"DATE": "1942"},
     # Bitki rural council registers: year only, individually reviewed.
-    "@I5929@": {"DATE": "1927"},
-    "@I5930@": {"DATE": "1929"},
-    "@I5931@": {"DATE": "1938"},
-    "@I5932@": {"DATE": "1941"},
-    "@I5940@": {"DATE": "1925"},
-    "@I5941@": {"DATE": "1928"},
-    "@I5944@": {"DATE": "1936"},
-    "@I5947@": {"DATE": "1932"},
-    "@I5948@": {"DATE": "1935"},
-    "@I5949@": {"DATE": "1941"},
+    "@I7928@": {"DATE": "1927"},
+    "@I7929@": {"DATE": "1929"},
+    "@I7930@": {"DATE": "1938"},
+    "@I7931@": {"DATE": "1941"},
+    "@I7939@": {"DATE": "1925"},
+    "@I7940@": {"DATE": "1928"},
+    "@I7943@": {"DATE": "1936"},
+    "@I7946@": {"DATE": "1932"},
+    "@I7947@": {"DATE": "1935"},
+    "@I7948@": {"DATE": "1941"},
     # Shigaevo, household 49, row 4. Only the recorded year is approved.
-    "@I5968@": {"DATE": "1927"},
+    "@I7967@": {"DATE": "1927"},
     # Pervomaisky, register rows 4–8. Approval covers years only.
-    "@I5972@": {"DATE": "1923"},
-    "@I5973@": {"DATE": "1925"},
-    "@I5974@": {"DATE": "1928"},
-    "@I5975@": {"DATE": "1930"},
-    "@I5976@": {"DATE": "1934"},
+    "@I7971@": {"DATE": "1923"},
+    "@I7972@": {"DATE": "1925"},
+    "@I7973@": {"DATE": "1928"},
+    "@I7974@": {"DATE": "1930"},
+    "@I7975@": {"DATE": "1934"},
     # Novosibirsk Book of Memory, vol. 3. Publish only the listed birth year.
-    "@I6029@": {"DATE": "1924"},
-    "@I6032@": {"DATE": "1922"},
-    "@I6033@": {"DATE": "1923"},
-    "@I6034@": {"DATE": "1927"},
-    "@I6037@": {"DATE": "1925"},
-    "@I6038@": {"DATE": "1929"},
-    "@I6040@": {"DATE": "1933"},
+    "@I8028@": {"DATE": "1924"},
+    "@I8031@": {"DATE": "1922"},
+    "@I8032@": {"DATE": "1923"},
+    "@I8033@": {"DATE": "1927"},
+    "@I8036@": {"DATE": "1925"},
+    "@I8037@": {"DATE": "1929"},
+    "@I8039@": {"DATE": "1933"},
     # Ploskoe and Sharchino household registers, six children. Years only.
-    "@I6063@": {"DATE": "1930"},
-    "@I6064@": {"DATE": "1935"},
-    "@I6066@": {"DATE": "1922"},
-    "@I6067@": {"DATE": "1931"},
-    "@I6070@": {"DATE": "1930"},
-    "@I6071@": {"DATE": "1935"},
+    "@I8062@": {"DATE": "1930"},
+    "@I8063@": {"DATE": "1935"},
+    "@I8065@": {"DATE": "1922"},
+    "@I8066@": {"DATE": "1931"},
+    "@I8069@": {"DATE": "1930"},
+    "@I8070@": {"DATE": "1935"},
     # Sharchino, 5th section, household 96, rows 6 and 7.
-    "@I6079@": {"DATE": "1937"},
-    "@I6080@": {"DATE": "1940"},
+    "@I8078@": {"DATE": "1937"},
+    "@I8079@": {"DATE": "1940"},
     "@H09@": {"DATE": "19 APR 1939", "PLAC": "город Ленинград республиканского подчинения, РСФСР, СССР"},
     "@I93@": {"DATE": "23 SEP 1953", "PLAC": "рабочий посёлок Никольская Пестравка, Николо-Пестравский район, Пензенская область, РСФСР, СССР"},
 }
@@ -393,12 +393,12 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
-    "@I6197@": ("Наташа /Неустроева/", "@S5694@"),
+    "@I8196@": ("Наташа /Неустроева/", "@S5694@"),
     "@I7171@": ("Александра Павловна /Шатоба/", "@S7040@"),
     "@I7178@": ("Клавдия Яковлевна /Лыкова/", "@S7041@"),
     "@I7181@": ("Александра Яковлевна /Зеляева/", "@S7041@"),
     "@I6564@": ("Т /Неустроева/", "@S6995@"),
-    "@I6113@": ("Валентина Фисовна /Немыкина/", "@S6987@"),
+    "@I8112@": ("Валентина Фисовна /Немыкина/", "@S6987@"),
     "@I6362@": ("Августа Дмитриевна /Палецкая/", "@S6964@"),
     "@I6686@": ("Елена Владимировна /Неустроева/", "@S6920@"),
     "@I6924@": ("Таисия Никитична /Малькова/", "@S6762@"),
@@ -412,10 +412,10 @@ REVIEWED_DEATH_NOTICES = {
     "@I7640@": "@S7467@",  # Chingizskoye, 1815. The bride’s father had already died.
     "@I6491@": "@S7176@",  # Bitki school notice for the Litavrina and Neustroeva sisters, 2018
     "@I6433@": "@S7027@",  # Novaya Zhizn, 6 November 2009, p. 11
-    "@I5956@": "@S6995@",  # Daughter’s letter, 12 June 1999
+    "@I7955@": "@S6995@",  # Daughter’s letter, 12 June 1999
     "@I7120@": "@S6959@",  # Family notice, 8 April 1995
     "@I6360@": "@S6932@",  # Director of Raitop, 1991
-    "@I6203@": "@S6940@",  # Bitki, 1992
+    "@I8202@": "@S6940@",  # Bitki, 1992
     "@I6922@": "@S6761@",  # Sharchino household extract, death noted without date
     # Fathers explicitly deceased by the wedding. No date of death given.
     "@I7884@": "@S7658@",
@@ -429,7 +429,7 @@ REVIEWED_DEATH_NOTICES = {
     "@I6803@": "@S6680@",
     "@I6805@": "@S6680@",
     "@I6601@": "@S6431@",
-    "@I6113@": "@S6329@",
+    "@I8112@": "@S6329@",
     "@I6489@": "@S6352@",
     "@I6563@": "@S6406@",
 }

@@ -190,6 +190,8 @@ def chapter(year, files, records, cases, search_names):
     lines += [
         f"Ссылка у записи открывает карточку дела в ГАКО. Нужный кадр указан в подписи ссылки. {archive_links} · [Журнал сверки]({JOURNAL}#журнал-работы).",
     ]
+    if year == 1907:
+        lines += ["", "**В другой общине.** [Матрона Осиповна Медведева из деревни Замыцка](../borovsk-old-believers.ru.md) умерла 6 января 1907 года. Запись первой Покровской старообрядческой общины Боровска не входит в итог Феодоровской церкви."]
     if year == 1909:
         lines += ["", "**К записи о Серафиме, муж. № 16.** В таблице у отца прочитано «Андрей Герасимов», в выписке 6 декабря — «Андрей Евдокимов». [Оба чтения и проверка по документам моряка](../maternal-open-records.ru.md#серафим-андреевич-волков)."]
     for section, heading in SECTIONS:
@@ -228,6 +230,7 @@ def build():
     }
     early_years = {int(row["year"]): (row["cases"], row["folios"]) for row in read_tsv(BOOK / "early-coverage.tsv")}
     early_catalog = {row["case"]: row["url"] for row in read_tsv(BOOK / "early-catalog.tsv")}
+    parish_index = {int(row["year"]): row for row in read_tsv(BOOK / "early-parish-index.tsv")}
     contents = [
         "# Метрические книги Феодоровской церкви села Лукьянова",
         "",
@@ -277,10 +280,22 @@ def build():
             codes, folios = early_years[year]
             links = " · ".join(f"[{code}]({early_catalog[code]})" for code in codes.split(" · "))
             detail = f"{links}. Образы по этим шифрам в кабинете не найдены"
+            if year in parish_index:
+                entry = parish_index[year]
+                code = entry["case"]
+                if code not in codes.split(" · "):
+                    detail += f". Дополнительно по описи [{code}]({early_catalog[code]})"
+                number = code.rsplit("/", 1)[1]
+                detail += (f". В [справочнике](../lukyanovo-shishkin-pravlenie.ru.md#метрики-до-и-после-пожара)"
+                           f" за этот год «{entry['wording']}». Проверить д. {number}")
             if year in (1818, 1821, 1856):
                 detail += ". В заголовке дела о Боровске уезд отдельно не назван"
             if year == 1842:
                 detail += ". В заголовке д. 88 указан 1841 год. Лукьяново названо в д. 93"
+            if year == 1852:
+                detail += (". В музее хранится [выписка для бракосочетания](https://exponat-online.ru/exhibit/16698907/)"
+                           " с датой 02.09.1852 под печатью. [ММКП 3457/6](../../requests/maloyaroslavets-lukyanovo-1852.md)."
+                           " Год события и имена неизвестны")
             if year == 1854:
                 detail += ". Д. 1479 описывает приход Никольского. Проверить также " + case_link(("Ф-79/1/130", "96967138"))
             if folios:
@@ -306,6 +321,8 @@ def build():
             f"[{len(records[section])}](../lukyanovo-surnames/{files[section].name})" if section in records else None
             for section, _ in SECTIONS
         ]
+        if year == 1907:
+            detail += ". [Замыцка в книге Покровской общины](../borovsk-old-believers.ru.md)"
         index.append((label, *counts, detail))
     contents += list(markdown_table(("Год", "Рождения", "Венчания", "Смерти", "Доступность"), index))
     write(BOOK / "README.ru.md", contents)

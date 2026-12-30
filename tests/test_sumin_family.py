@@ -18,21 +18,21 @@ class SuminFamilyTests(unittest.TestCase):
             bookmarks=json.loads((data / "public-ids.json").read_text(encoding="utf-8")),
         )
         people = tree["people"]
-        for old, current in [("p1514", "p1516"), ("p1515", "p1517"), ("p1520", "p1513")]:
+        for old, current in [("p3513", "p3515"), ("p3514", "p3516"), ("p3519", "p3512")]:
             self.assertNotIn(old, people)
             self.assertEqual(tree["redirects"][old], current)
 
-        galina, lyudmila = people["p1513"], people["p1526"]
+        galina, lyudmila = people["p3512"], people["p3525"]
         self.assertEqual(galina["name"], "Галина Михайловна Неустроева")
         self.assertIn("Галина Михайловна Сумина", galina["aliases"])
         self.assertEqual(galina["surnameEvidence"], "hypothesis")
         self.assertEqual(lyudmila["name"], "Людмила Михайловна Турченкова")
-        self.assertEqual(people["p1517"]["name"], "Евдокия Яковлевна Сумина")
+        self.assertEqual(people["p3516"]["name"], "Евдокия Яковлевна Сумина")
         self.assertEqual(galina["asChild"], lyudmila["asChild"])
         self.assertEqual(len(galina["asChild"]), 1)
         family = tree["families"][galina["asChild"][0]]
-        self.assertCountEqual(family["partners"], ["p1516", "p1517"])
+        self.assertCountEqual(family["partners"], ["p3515", "p3516"])
         self.assertEqual(family["status"], "confirmed")
-        self.assertNotIn("p1521", family["children"])
-        self.assertIn({"id": "p1521", "kind": "IDENTITY"}, lyudmila["researchLinks"])
-        self.assertNotIn("p1520", [link["id"] for link in galina.get("researchLinks", [])])
+        self.assertNotIn("p3520", family["children"])
+        self.assertIn({"id": "p3520", "kind": "IDENTITY"}, lyudmila["researchLinks"])
+        self.assertNotIn("p3519", [link["id"] for link in galina.get("researchLinks", [])])
