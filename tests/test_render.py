@@ -1076,7 +1076,17 @@ for (const cw of [390,1280]){
       assert.equal(get("query").value,q);
       assert(active().length>0&&!active().includes(home));
       assert(profile.children.every(c=>c.tagName==="article"&&c.querySelector("h2")&&c.children.some(k=>k.className==="kin-list")));
-      assert(profile.children.every(c=>c.querySelector("h2").textContent.toLowerCase().includes(q.toLowerCase())));
+      // The Cyrillic query also finds patronymics recorded only as search aliases.
+      const matchesName=name=>name.toLowerCase().includes(q.toLowerCase());
+      const expected=Object.keys(data.people).filter(id=>{
+        const p=data.people[id];
+        return [p.name,...p.aliases,...p.maidenNames].some(matchesName);
+      });
+      assert.deepEqual(active().sort(),expected.sort());
+      for(const card of profile.children){
+        assert.equal(card.querySelector("h2").textContent,shown(card.dataset.person));
+        assert(card.children[0].children.some(row=>matchesName(row.textContent||"")));
+      }
       assert(get("name-index").hidden);
       get("query").value="zz-no-results-zz";get("query").emit("input");
       assert.deepEqual(active(),[]);assert(get("list-panel").hidden);assert(get("name-index").hidden);
