@@ -123,6 +123,8 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(family["status"], "confirmed")
         for i in range(3018, 3034, 3):
             self.assertEqual(people[f"p{i}"]["birth"], {"date": "1924", "place": ""})
+        self.assertEqual(people["p3043"]["name"], "Имя неизвестно")
+        self.assertEqual(people["p3045"]["name"], "Александр")
         self.assertEqual(people["p3027"]["name"], people["p3033"]["name"])
         self.assertEqual(people["p3033"]["nameEvidence"], "hypothesis")
         self.assertFalse(any({"p3027", "p3033"} <= set(f["children"]) for f in tree["families"].values()))

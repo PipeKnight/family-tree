@@ -779,7 +779,6 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дорофей | Dorofey |  |
 | Дорофей Михайлович | Dorofey Mikhaylovich |  |
 | Дорофей Феодоров | Dorofey Feodorov |  |
-| Е | E |  |
 | Е Илясова | E Ilyasova |  |
 | Евгений Александрович Арсенов | Evgeniy Aleksandrovich Arsenov | Арсенов Евгений Александрович |
 | Евгений Александрович Палецкий | Evgeniy Aleksandrovich Paletskiy | Палецкий Евгений Александрович |
