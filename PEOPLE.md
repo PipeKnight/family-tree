@@ -1581,6 +1581,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Надежда Леонидовна | Nadezhda Leonidovna |  |
 | Надежда Немыкина | Nadezhda Nemykina |  |
 | Надежда Неустроева | Nadezhda Neustroeva |  |
+| Надежда Николаевна Невструева | Nadezhda Nikolaevna Nevstrueva | Невструева Надежда Николаевна |
 | Надежда Павловна | Nadezhda Pavlovna |  |
 | Надежда Петровна | Nadezhda Petrovna |  |
 | Надежда Покровская |  |  |

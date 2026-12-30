@@ -1,5 +1,13 @@
 # Указатель источников семейного древа
 
+## Плоская, Тогур и Томск. Спецпереселенцы и учительница Невструева
+
+**Описи ГАТО.** [Семь запросов, 151 уникальная ссылка](research/bitki-togur-bank-search.tsv) и [260 заголовков двух описей](research/bitki-togur-bank-inventories.tsv) с прямыми ссылками. У [Нарымской конторы Сельхозбанка](https://archtomsk.tomica.ru/object/943788) найдены [списки к выдаче кредитов](https://archtomsk.tomica.ru/object/1498060) и [переписка с комендатурой](https://archtomsk.tomica.ru/object/1498062). [Р-634/1/240](https://archtomsk.tomica.ru/object/2372560) содержит протоколы собраний по сельхозналогу. [Р-656/1/92](https://archtomsk.tomica.ru/object/2374880) относится к Широковскому, [Р-662/1/203](https://archtomsk.tomica.ru/object/2376506) к Суготскому сельсовету. [Разбор](research/bitki-togur-bank.ru.md). По заголовкам нельзя подтвердить присутствие Матрёны Петровны Неустроевой или её родственников.
+
+**Публикации документов.** В [описи Томского облсовета](https://archtomsk.tomica.ru/object/944348) сопоставлены [д. 37](https://archtomsk.tomica.ru/object/1625340), [48](https://archtomsk.tomica.ru/object/1625362), [54](https://archtomsk.tomica.ru/object/1625374) и [57](https://archtomsk.tomica.ru/object/1625380). В сборнике «В нарымской дальней стороне» [№ 118, с. 172](https://archmem.ams3.digitaloceanspaces.com/files/YHzYVC8so9LkMaE.pdf#page=172) ссылается на прежнее д. 37, [№ 59, с. 104–107](https://archmem.ams3.digitaloceanspaces.com/files/YHzYVC8so9LkMaE.pdf#page=104) на прежнее д. 54. Оба фрагмента о латышских переселенцах. Дата [№ 95](https://archmem.ams3.digitaloceanspaces.com/files/YHzYVC8so9LkMaE.pdf#page=144) выходит за пределы нынешнего д. 57.
+
+**«Красное знамя», Томск, сканы НБ ТГУ.** [26.12.1948, № 256, с. 1](https://www.lib.tsu.ru/mminfo/2012/000024359/1948/1948_256.pdf#page=1) называет Надежду Николаевну Невструеву, [08.03.1949, № 46, с. 3](https://www.lib.tsu.ru/mminfo/2012/000024359/1949/1949_046.pdf#page=3) указывает её место на снимке и номер школы. Фотография сопоставлена по четырём учительницам и наградам. [Карточка ГАТО](https://archtomsk.tomica.ru/object/269138) не содержит сведений о работе. [Сверка и разбор однофамильцев](research/bitki-tomsk-1948.ru.md) · [Все 260 ссылок на 1948 год](research/bitki-tomsk-1948.tsv).
+
 ## Битки. Военные записи Неустроевых и наградные дела ГА РФ
 
 ### Районные карточки и военные указатели
