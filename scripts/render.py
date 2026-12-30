@@ -24,6 +24,13 @@ HISTORICAL_DEATH = 1975
 # Reviewed dates transcribed from headstones and regional memorial records for named historical profiles.
 # Match both dates for these exact IDs; this does not relax the general cutoff.
 VETTED_HISTORICAL_DATES = {
+    # Novouralsk Book of Remembrance, 2nd edition, 2025, pp. 122–123, 195, 275, 325
+    "@I7822@": ("25 JUN 1924", "2002"),
+    "@I7823@": ("19 JAN 1921", "23 JUL 1996"),
+    "@I7824@": ("14 JUL 1923", "18 JAN 1994"),
+    "@I7825@": ("14 JAN 1921", "25 JUN 2007"),
+    "@I7826@": ("31 JAN 1919", "27 MAR 1999"),
+    "@I7827@": ("29 SEP 1926", "3 APR 1986"),
     "@I7705@": ("3 NOV 1924", "17 DEC 1998"),  # GASO R-2921/1/1400, fol. 271 and Novouralsk, p. 123
     "@I6202@": ("7 OCT 1918", "30 MAY 2004"),  # Suzun Memorial, record 6766
     "@I7082@": ("3 DEC 1924", "18 OCT 2004"),  # Suzun Memorial 4388 corrects the wartime report
@@ -181,6 +188,12 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Upper Tagil, S7634–S7638. Keep the two Polyakov records separate.
+    "@I7828@": {"DATE": "1924"},
+    "@I7831@": {"DATE": "1924"},
+    "@I7834@": {"DATE": "1924"},
+    "@I7838@": {"DATE": "1924"},
+    "@I7842@": {"DATE": "1924"},
     # Upper Tagil register, S7582–S7587, S7590–S7592 and S7599–S7620. Year only.
     "@I7755@": {"DATE": "1924"},
     "@I7758@": {"DATE": "1924"},

@@ -136,6 +136,15 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(people["p3077"]["name"], "Геннадий Иванович Глинских")
         self.assertNotIn("p3077", family["children"])
         self.assertEqual(people["p3077"]["nameEvidence"], "hypothesis")
+        for i in (3138, 3141, 3144, 3148, 3152):
+            self.assertEqual(people[f"p{i}"]["birth"], {"date": "1924", "place": ""})
+        self.assertEqual(people["p3138"]["name"], people["p3141"]["name"])
+        polyakov = next(f for f in tree["families"].values() if "p3141" in f["children"])
+        self.assertEqual(set(polyakov["partners"]), {"p3139", "p3140"})
+        self.assertFalse(any("p3138" in f["children"] for f in tree["families"].values()))
+        polevskoy = next(f for f in tree["families"].values() if "p3131" in f["children"])
+        self.assertEqual(polevskoy["partners"], ["p3130"])
+        self.assertEqual(polevskoy["status"], "confirmed")
         for invalid in ("1923", "4 JAN 1924"):
             head, rest = raw.split("0 @I7708@ INDI", 1)
             changed = head + "0 @I7708@ INDI" + rest.replace("2 DATE 1924", "2 DATE " + invalid, 1)

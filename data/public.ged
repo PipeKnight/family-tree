@@ -77108,4 +77108,513 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7599@
+0 @S7621@ SOUR
+1 TITL Указатель ГАСО «Раскулаченные». Александр Иванович Глинских, Полевской, № 368
+1 PUBL ГАСО, Р-88/6/1772, л. 1–17. В 1934 г. 70 лет. Назван сын Алексей Александрович.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/368/
+1 NOTE Постановление № 269 от 23.04.1934, выписка № 9283. Решение РИКа о раскулачивании отменено. Высылка не установлена.
+0 @S7622@ SOUR
+1 TITL Указатель ГАСО «Раскулаченные». Алексей Александрович Глинских, Полевской, № 369
+1 PUBL ГАСО, Р-2136/2/1, л. 85 и д. 2, л. 32–35, 88, 92 об., 97 об. Отец Александр Иванович. Семья из шести человек.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/369/
+0 @I7820@ INDI
+1 NAME Александр Иванович /Глинских/
+2 GIVN Александр Иванович
+2 SURN Глинских
+2 ROMN Aleksandr Ivanovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Ivanovich
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7621@
+1 FAMS @F6254@
+0 @I7821@ INDI
+1 NAME Алексей Александрович /Глинских/
+2 GIVN Алексей Александрович
+2 SURN Глинских
+2 ROMN Aleksey Aleksandrovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Aleksandrovich
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7622@
+1 FAMC @F6254@
+0 @F6254@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7820@
+1 CHIL @I7821@
+2 SOUR @S7621@
+2 SOUR @S7622@
+1 SOUR @S7621@
+1 SOUR @S7622@
+0 @S7623@ SOUR
+1 TITL Книга памяти участников Великой Отечественной войны Новоуральского городского округа, 2-е изд., 2025
+1 PUBL С. 122. Александр Егорович Глинских. Биографическая статья.
+1 NOTE https://www.nmuseum.ru/images/banners/война-в-лицах/01-готовая_книга-памяти-2025-сжато.pdf#page=122
+1 NOTE Старшина, автоматчик 108-го пограничного полка в апреле 1943 – мае 1945 г.
+0 @I7822@ INDI
+1 NAME Александр Егорович /Глинских/
+2 GIVN Александр Егорович
+2 SURN Глинских
+2 ROMN Aleksandr Egorovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Egorovich
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7623@
+1 SOUR @S7629@
+1 BIRT
+2 DATE 25 JUN 1924
+2 PLAC Верхний Тагил
+2 SOUR @S7623@
+3 PAGE С. 122
+1 DEAT
+2 DATE 2002
+2 SOUR @S7623@
+3 PAGE С. 122
+1 NOTE Старшина, автоматчик 108-го пограничного полка в апреле 1943 – мае 1945 г.
+0 @S7624@ SOUR
+1 TITL Книга памяти участников Великой Отечественной войны Новоуральского городского округа, 2-е изд., 2025
+1 PUBL С. 123. Михаил Павлович Глинских. Биографическая статья.
+1 NOTE https://www.nmuseum.ru/images/banners/война-в-лицах/01-готовая_книга-памяти-2025-сжато.pdf#page=123
+1 NOTE Матрос, радиометрист, наблюдатель. Указаны 47-я зенитная батарея и 127-й отдельный зенитный артиллерийский дивизион.
+0 @I7823@ INDI
+1 NAME Михаил Павлович /Глинских/
+2 GIVN Михаил Павлович
+2 SURN Глинских
+2 ROMN Mikhail Pavlovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Pavlovich
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7624@
+1 SOUR @S7630@
+1 SOUR @S7631@
+1 BIRT
+2 DATE 19 JAN 1921
+2 PLAC Верхний Тагил
+2 SOUR @S7624@
+3 PAGE С. 123
+1 DEAT
+2 DATE 23 JUL 1996
+2 SOUR @S7624@
+3 PAGE С. 123
+1 NOTE Матрос, радиометрист, наблюдатель. Указаны 47-я зенитная батарея и 127-й отдельный зенитный артиллерийский дивизион.
+0 @S7625@ SOUR
+1 TITL Книга памяти участников Великой Отечественной войны Новоуральского городского округа, 2-е изд., 2025
+1 PUBL С. 195. Николай Григорьевич Клюкин. Биографическая статья.
+1 NOTE https://www.nmuseum.ru/images/banners/война-в-лицах/01-готовая_книга-памяти-2025-сжато.pdf#page=195
+1 NOTE Артиллерист 531-го артиллерийского полка, май – сентябрь 1942 г. Медаль «За отвагу».
+0 @I7824@ INDI
+1 NAME Николай Григорьевич /Клюкин/
+2 GIVN Николай Григорьевич
+2 SURN Клюкин
+2 ROMN Nikolay Grigoryevich /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Grigoryevich
+3 SURN Klyukin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7625@
+1 SOUR @S7632@
+1 BIRT
+2 DATE 14 JUL 1923
+2 PLAC Верхний Тагил
+2 SOUR @S7625@
+3 PAGE С. 195
+1 DEAT
+2 DATE 18 JAN 1994
+2 SOUR @S7625@
+3 PAGE С. 195
+1 NOTE Артиллерист 531-го артиллерийского полка, май – сентябрь 1942 г. Медаль «За отвагу».
+0 @S7626@ SOUR
+1 TITL Книга памяти участников Великой Отечественной войны Новоуральского городского округа, 2-е изд., 2025
+1 PUBL С. 275. Василий Александрович Меринов. Биографическая статья.
+1 NOTE https://www.nmuseum.ru/images/banners/война-в-лицах/01-готовая_книга-памяти-2025-сжато.pdf#page=275
+1 NOTE Механик, 48 осст, Дальневосточный фронт. Медаль «За победу над Японией».
+0 @I7825@ INDI
+1 NAME Василий Александрович /Меринов/
+2 GIVN Василий Александрович
+2 SURN Меринов
+2 ROMN Vasiliy Aleksandrovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Aleksandrovich
+3 SURN Merinov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7626@
+1 BIRT
+2 DATE 14 JAN 1921
+2 PLAC Верхний Тагил
+2 SOUR @S7626@
+3 PAGE С. 275
+1 DEAT
+2 DATE 25 JUN 2007
+2 SOUR @S7626@
+3 PAGE С. 275
+1 NOTE Механик, 48 осст, Дальневосточный фронт. Медаль «За победу над Японией».
+0 @S7627@ SOUR
+1 TITL Книга памяти участников Великой Отечественной войны Новоуральского городского округа, 2-е изд., 2025
+1 PUBL С. 325. Иван Яковлевич Поляков. Биографическая статья.
+1 NOTE https://www.nmuseum.ru/images/banners/война-в-лицах/01-готовая_книга-памяти-2025-сжато.pdf#page=325
+1 NOTE Водитель. Указаны 443-й и 345-й зенитные артиллерийские полки. Медаль «За оборону Кавказа».
+0 @I7826@ INDI
+1 NAME Иван Яковлевич /Поляков/
+2 GIVN Иван Яковлевич
+2 SURN Поляков
+2 ROMN Ivan Yakovlevich /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Yakovlevich
+3 SURN Polyakov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7627@
+1 BIRT
+2 DATE 31 JAN 1919
+2 PLAC Верхний Тагил
+2 SOUR @S7627@
+3 PAGE С. 325
+1 DEAT
+2 DATE 27 MAR 1999
+2 SOUR @S7627@
+3 PAGE С. 325
+1 NOTE Водитель. Указаны 443-й и 345-й зенитные артиллерийские полки. Медаль «За оборону Кавказа».
+0 @S7628@ SOUR
+1 TITL Книга памяти участников Великой Отечественной войны Новоуральского городского округа, 2-е изд., 2025
+1 PUBL С. 122. Виктор Иванович Глинских. Биографическая статья.
+1 NOTE https://www.nmuseum.ru/images/banners/война-в-лицах/01-готовая_книга-памяти-2025-сжато.pdf#page=122
+1 NOTE Пулемётчик, 130-й гвардейский стрелковый полк, 44-я гвардейская стрелковая дивизия.
+0 @I7827@ INDI
+1 NAME Виктор Иванович /Глинских/
+2 GIVN Виктор Иванович
+2 SURN Глинских
+2 ROMN Viktor Ivanovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Viktor Ivanovich
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7628@
+1 SOUR @S7633@
+1 BIRT
+2 DATE 29 SEP 1926
+2 PLAC Верхний Тагил
+2 NOTE Дата по Книге памяти. В биографической карточке указано 26 сентября. Место по карточке.
+2 SOUR @S7633@
+2 SOUR @S7628@
+3 PAGE С. 122
+1 DEAT
+2 DATE 3 APR 1986
+2 SOUR @S7628@
+3 PAGE С. 122
+1 NOTE Пулемётчик, 130-й гвардейский стрелковый полк, 44-я гвардейская стрелковая дивизия.
+0 @S7629@ SOUR
+1 TITL Александр Егорович Глинских. Указатель юбилейной картотеки ЦАМО
+1 PUBL Шкаф 10, ящик 14, № 183. Верхний Тагил, 1924. Орден Отечественной войны II степени, представление 06.11.1985.
+1 NOTE https://poisk.re/awards/anniversaries/1513115050
+0 @S7630@ SOUR
+1 TITL Михаил Павлович Глинских. Указатель юбилейной картотеки ЦАМО
+1 PUBL Шкаф 10, ящик 14, № 89. Верхний Тагил, 1921. Орден Отечественной войны II степени, представление 06.04.1985.
+1 NOTE https://poisk.re/awards/anniversaries/1513115102
+0 @S7631@ SOUR
+1 TITL Михаил Павлович Глинских. Указатель учётно-послужной картотеки ЦАМО
+1 PUBL Шкаф 152, ящик 14. В.-Тагил, 1921. Кировградский РВК. Служба с сентября 1940 г. по 09.08.1946.
+1 NOTE https://poisk.re/person/sailors/5461650
+0 @S7632@ SOUR
+1 TITL Николай Григорьевич Клюкин. Указатель юбилейной картотеки ЦАМО
+1 PUBL Шкаф 26, ящик 1, № 89. Верхний Тагил, 1923. Орден Отечественной войны II степени, представление 06.04.1985.
+1 NOTE https://poisk.re/awards/anniversaries/1523352703
+0 @S7633@ SOUR
+1 TITL Виктор Иванович Глинских. Биографическая карточка «Путь героя» на Поиск.Ре
+1 PUBL Верхний Тагил, 26.09.1926. Совпадают полк, дивизия, послевоенное место работы в Новоуральске. Дату рождения нужно сверить.
+1 NOTE https://poisk.re/way/1911784
+0 @S7634@ SOUR
+1 TITL Федор Константинович Поляков. Указатель учётно-послужной картотеки ЦАМО
+1 PUBL Шкаф 164, ящик 6. Верх.-Тагил, 1924. Невьянский РВК. Майор технической службы. Служба 20.08.1942–23.05.1964.
+1 NOTE https://poisk.re/person/officers/5466930
+1 NOTE День рождения отличается от чтения в акте № 56 на пять дней. Родители в указателе не названы.
+0 @I7828@ INDI
+1 NAME Федор Константинович /Поляков/
+2 GIVN Федор Константинович
+2 SURN Поляков
+2 ROMN Fedor Konstantinovich /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Konstantinovich
+3 SURN Polyakov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7634@
+1 BIRT
+2 DATE 1924
+0 @S7635@ SOUR
+1 TITL Верхний Тагил. Федор Поляков, 1924, л. 54 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 54 и об. Скан акта о рождении.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440748/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440749/
+1 NOTE № 56 от 30 января. Отец Константин, 22 года, сам заявил о рождении. Матери 18 лет, чтение имени предварительное. Графа 11 — 1/1.
+1 NOTE Отчество ребёнка по имени отца.
+0 @I7829@ INDI
+1 NAME Константин /Поляков/
+2 GIVN Константин
+2 SURN Поляков
+2 ROMN Konstantin /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Konstantin
+3 SURN Polyakov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7635@
+1 FAMS @F6255@
+0 @I7830@ INDI
+1 NAME Зина
+2 GIVN Зина
+2 ROMN Zina
+3 TYPE Cyrillic transliteration
+3 GIVN Zina
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7635@
+1 FAMS @F6255@
+0 @I7831@ INDI
+1 NAME Федор Константинович /Поляков/
+2 GIVN Федор Константинович
+2 SURN Поляков
+2 ROMN Fedor Konstantinovich /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Konstantinovich
+3 SURN Polyakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7635@
+1 FAMC @F6255@
+1 BIRT
+2 DATE 1924
+0 @F6255@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7829@
+1 WIFE @I7830@
+1 CHIL @I7831@
+2 SOUR @S7635@
+3 PAGE л. 54 и об., графы 4 и 7
+1 SOUR @S7635@
+0 @S7636@ SOUR
+1 TITL Верхний Тагил. Сергей и его дядя, 1924, л. 50 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 50 и об. Скан акта о рождении.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440740/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440741/
+1 NOTE № 52. Фамилия ребёнка перекрыта пометой. После имени отца видны дополнительные буквы. Фамилия и имя заявителя требуют сверки.
+1 NOTE Отчество ребёнка по имени отца.
+0 @I7832@ INDI
+1 NAME Илья
+2 GIVN Илья
+2 ROMN Ilya
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7636@
+1 FAMS @F6256@
+0 @I7833@ INDI
+1 NAME Александра
+2 GIVN Александра
+2 ROMN Aleksandra
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7636@
+1 FAMS @F6256@
+0 @I7834@ INDI
+1 NAME Сергей Ильич
+2 GIVN Сергей Ильич
+2 ROMN Sergey Ilyich
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Ilyich
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7636@
+1 FAMC @F6256@
+1 BIRT
+2 DATE 1924
+0 @I7835@ INDI
+1 NAME Александр /Глинских/
+2 GIVN Александр
+2 SURN Глинских
+2 ROMN Aleksandr /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Glinskikh
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7636@
+0 @F6256@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7832@
+1 WIFE @I7833@
+1 CHIL @I7834@
+2 SOUR @S7636@
+3 PAGE л. 50 и об., графы 4 и 7
+1 SOUR @S7636@
+1 NOTE В графе 12 назван дядя Сергея, предположительно Александр Глинских. Сторона родства неизвестна.
+0 @S7637@ SOUR
+1 TITL Верхний Тагил. Валентина и её бабушка, 1924, л. 60 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 60 и об. Скан акта о рождении.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440760/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440761/
+1 NOTE № 62 от 2 февраля. Возраст родителей 24 и 20 лет. Чтения Клюковы и Меринова предварительные, проверить также Крюковы и Маринова.
+1 NOTE Отчество ребёнка по имени отца.
+0 @I7836@ INDI
+1 NAME Василий /Клюков/
+2 GIVN Василий
+2 SURN Клюков
+2 ROMN Vasiliy /Klyukov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+3 SURN Klyukov
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7637@
+1 FAMS @F6257@
+0 @I7837@ INDI
+1 NAME Надежда
+2 GIVN Надежда
+2 ROMN Nadezhda
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7637@
+1 FAMS @F6257@
+0 @I7838@ INDI
+1 NAME Валентина Васильевна /Клюкова/
+2 GIVN Валентина Васильевна
+2 SURN Клюкова
+2 ROMN Valentina Vasilyevna /Klyukova/
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Vasilyevna
+3 SURN Klyukova
+1 SEX F
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7637@
+1 FAMC @F6257@
+1 BIRT
+2 DATE 1924
+0 @I7839@ INDI
+1 NAME Татьяна /Меринова/
+2 GIVN Татьяна
+2 SURN Меринова
+2 ROMN Tatyana /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana
+3 SURN Merinova
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7637@
+0 @F6257@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7836@
+1 WIFE @I7837@
+1 CHIL @I7838@
+2 SOUR @S7637@
+3 PAGE л. 60 и об., графы 4 и 7
+1 SOUR @S7637@
+1 NOTE В графе 12 бабушка Валентины, предположительно Татьяна Меринова. Сторона родства неизвестна.
+0 @S7638@ SOUR
+1 TITL Верхний Тагил. Зоя и её бабушка, 1924, л. 92 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 92 и об. Скан акта о рождении.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440824/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440825/
+1 NOTE № 94 от 29 февраля. Родителям 38 и 28 лет. Проверить фамилию семьи, имя матери и чтение имени и фамилии заявительницы.
+1 NOTE Отчество ребёнка по имени отца.
+0 @I7840@ INDI
+1 NAME Федор /Пятин/
+2 GIVN Федор
+2 SURN Пятин
+2 ROMN Fedor /Pyatin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor
+3 SURN Pyatin
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7638@
+1 FAMS @F6258@
+0 @I7841@ INDI
+1 NAME Елизавета
+2 GIVN Елизавета
+2 ROMN Elizaveta
+3 TYPE Cyrillic transliteration
+3 GIVN Elizaveta
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7638@
+1 FAMS @F6258@
+0 @I7842@ INDI
+1 NAME Зоя Федоровна /Пятина/
+2 GIVN Зоя Федоровна
+2 SURN Пятина
+2 ROMN Zoya Fedorovna /Pyatina/
+3 TYPE Cyrillic transliteration
+3 GIVN Zoya Fedorovna
+3 SURN Pyatina
+1 SEX F
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7638@
+1 FAMC @F6258@
+1 BIRT
+2 DATE 1924
+0 @I7843@ INDI
+1 NAME Матрена /Клюкина/
+2 GIVN Матрена
+2 SURN Клюкина
+2 ROMN Matrena /Klyukina/
+3 TYPE Cyrillic transliteration
+3 GIVN Matrena
+3 SURN Klyukina
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7638@
+0 @F6258@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7840@
+1 WIFE @I7841@
+1 CHIL @I7842@
+2 SOUR @S7638@
+3 PAGE л. 92 и об., графы 4 и 7
+1 SOUR @S7638@
+1 NOTE В графе 12 бабушка Зои, предположительно Матрена Клюкина. Сторона родства неизвестна.
 0 TRLR
