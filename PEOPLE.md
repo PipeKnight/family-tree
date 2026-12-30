@@ -634,6 +634,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Геннадий Валентинович Масленников | Gennadiy Valentinovich Maslennikov | Масленников Геннадий Валентинович |
 | Геннадий И Неустроев | Gennadiy I Neustroev | Неустроев Геннадий И |
 | Геннадий Неустроев | Gennadiy Neustroev |  |
+| Геннадий Никитич Данилов | Gennadiy Nikitich Danilov | Данилов Геннадий Никитич |
+| Геннадий Никитович Данилов | Gennadiy Nikitovich Danilov | Данилов Геннадий Никитович |
 | Георгий | Georgiy |  |
 | Георгий Васильев Глинских | Georgiy Vasilev Glinskikh | Глинских Георгий Васильев |
 | Георгий Григорьевич Матвеев | Georgiy Grigoryevich Matveev | Матвеев Георгий Григорьевич |
@@ -957,6 +959,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Зинаида Малькова | Zinaida Malkova |  |
 | Зинаида Покровская |  |  |
 | Зоя Архиповна Неустроева | Zoya Arkhipovna Neustroeva | Неустроева Зоя Архиповна |
+| Зоя Ивановна Коновалова | Zoya Ivanovna Konovalova | Коновалова Зоя Ивановна |
+| Зоя Ивановна Леонова | Zoya Ivanovna Leonova | Леонова Зоя Ивановна |
 | Зоя Петровна Пирожкова | Zoya Petrovna Pirozhkova | Пирожкова Зоя Петровна |
 | И В Ольховский | I V Olkhovskiy | Ольховский И В |
 | И Н Неустроев | I N Neustroev | Неустроев И Н |
@@ -1071,6 +1075,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Ф Немыкин | Ivan F Nemykin | Немыкин Иван Ф |
 | Иван Федоров Коновалов | Ivan Fedorov Konovalov | Коновалов Иван Федоров |
 | Иван Федорович Матвеев | Ivan Fedorovich Matveev | Матвеев Иван Федорович |
+| Иван Федорович Несмеянов | Ivan Fedorovich Nesmeyanov | Несмеянов Иван Федорович |
 | Иван Феодорович Лупашин | Ivan Feodorovich Lupashin | Лупашин Иван Феодорович |
 | Иван Филатович Немыкин | Ivan Filatovich Nemykin | Немыкин Иван Филатович |
 | Иван Филимонович Немыкин | Ivan Filimonovich Nemykin | Немыкин Иван Филимонович |

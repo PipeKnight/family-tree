@@ -70391,16 +70391,21 @@
 1 _PUBLIC Y
 1 SOUR @S7392@
 1 SOUR @S7384@
+1 NOTE Место рождения в ОБД «Верхний Сусун», в Дрездене Werchnij Sussun. Вариант записи Верх-Сузуна.
 1 SOUR @S7381@
 1 BIRT
-2 DATE 1900
-2 SOUR @S7392@
+2 DATE 2 JAN 1900
+2 SOUR @S7492@
 1 DEAT
 2 DATE 16 MAR 1942
 2 SOUR @S7392@
+2 SOUR @S7492@
+2 SOUR @S7493@
 1 BURI
-2 PLAC Цайтхайн II, Германия
-1 NOTE Дата по указателю ОБД. У Сузунского мемориала 10 марта, у областной публикации 10 сентября 1942 г. Нужен оригинал.
+2 PLAC Цайтхайн II (Якобсталь), Германия
+1 SOUR @S7493@
+1 SOUR @S7494@
+1 NOTE Рождение по № 333150. В ОБД лишь год. У Сузунского мемориала 10 марта, у областной публикации 10 сентября 1942 г. Нужен оригинал.
 1 NOTE Верх-Сузун. По списку на 1910 г. возраст тёзки расходится примерно на два года.
 1 EVEN
 2 TYPE Пленение под Вязьмой по ОБД
@@ -70445,6 +70450,22 @@
 1 DEAT
 2 DATE 6 SEP 1942
 2 SOUR @S7381@
+2 SOUR @S7500@
+2 SOUR @S7501@
+1 BURI
+2 PLAC Цайтхайн, Германия
+1 SOUR @S7500@
+1 NAME Иван Федорович /Несмеянов/
+2 GIVN Иван Федорович
+2 SURN Несмеянов
+2 ROMN Ivan Fedorovich /Nesmeyanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fedorovich
+3 SURN Nesmeyanov
+2 TYPE aka
+2 SOUR @S7500@
+2 SOUR @S7501@
+1 NOTE Вариант по № 134078. Совпадают село, год рождения и дата смерти, в списке по району есть оба отчества.
 1 NAME Иван Егорович /Несьмиянов/
 2 GIVN Иван Егорович
 2 SURN Несьмиянов
@@ -70535,9 +70556,13 @@
 1 DEAT
 2 DATE 8 SEP 1942
 2 SOUR @S7393@
+2 SOUR @S7495@
+2 SOUR @S7496@
 1 BURI
 2 DATE 9 SEP 1942
-2 PLAC Цайтхайн II, Германия
+2 PLAC Цайтхайн II (Якобсталь), Германия
+1 SOUR @S7494@
+1 SOUR @S7496@
 1 EVEN
 2 TYPE Пленение под Черниговом
 2 DATE 8 AUG 1941
@@ -70622,6 +70647,13 @@
 2 DATE 23 OCT 1942
 2 SOUR @S7381@
 1 NOTE Тараданово, Сузунский район. Пункт 1.
+1 NOTE У Геннадия Никитича совпали село, год и даты пленения и смерти. Имя и отчество иные.
+1 ASSO @I7655@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7381@
+2 SOUR @S7502@
+2 SOUR @S7503@
 1 FAMS @F6171@
 0 @I7568@ INDI
 1 NAME Ольга /Данилова/
@@ -70863,11 +70895,14 @@
 1 BIRT
 2 DATE 16 JAN 1916
 2 SOUR @S7395@
+2 SOUR @S7497@
+1 NOTE В дрезденском указателе № 789358 названы Битки. В № 47705 указана только область.
 1 DEAT
 2 DATE 12 NOV 1941
 2 SOUR @S7395@
 1 BURI
-2 PLAC Цайтхайн, Германия
+2 PLAC Цайтхайн (Эренхайн), Германия
+1 SOUR @S7498@
 1 NAME Александр Дмитриевич /Полоцкий/
 2 GIVN Александр Дмитриевич
 2 SURN Полоцкий
@@ -70877,6 +70912,7 @@
 3 SURN Polotskiy
 2 TYPE aka
 2 SOUR @S7396@
+2 SOUR @S7499@
 1 EVEN
 2 TYPE Пленение под Минском
 2 DATE 2 JUL 1941
@@ -72957,4 +72993,155 @@
 2 SOUR @S6907@
 2 SOUR @S7488@
 2 SOUR @S7489@
+0 @S7490@ SOUR
+1 TITL «Открытый список». Зоя Ивановна Леонова (Коновалова)
+1 PUBL Сводная запись по УВД Томской области. Верх-Сузун, спецпоселение, 1929 г. Реабилитация 31.07.1996.
+1 NOTE https://ru.openlist.wiki/Леонова_Зоя_Ивановна_%281920%29
+0 @S7491@ SOUR
+1 TITL «Бессмертный барак». Томский список, № 1354611
+1 PUBL Именной указатель. Зоя Ивановна Леонова, 1920 г. Вариант фамилии и родство здесь не указаны.
+1 NOTE https://bessmertnybarak.com/books/person/1354611/
+0 @S7492@ SOUR
+1 TITL Дрезден. Указатель военнопленных, № 333150
+1 PUBL Konowalow, Iwan. Имя отца Michej. Werchnij Sussun, Gebiet Nowossibirsk. 02.01.1900 – 16.03.1942.
+1 NOTE https://www.stsg.de/cms/dokstelle/content/auskuenfte/sowjetische-buerger/kriegsgefangene/datenbank/db-kriegsgefangene?page=5&suchwort=Konowalow&beginn=Name%20beginnt%20mit
+0 @S7493@ SOUR
+1 TITL Цайтхайн. Книга погибших, Иван Михеевич Коновалов
+1 PUBL Konovalov Ivan Mixeevich, 1900 – 16.03.1942. Jacobsthal.
+1 NOTE https://www.stsg.de/cms/zeithain/totenbuecher/totenbuch_sowjetische_kriegsgefangene/totenbuch?suchwort=Konoval&beginn=Anfangsbuchstabe%20Nachname
+0 @S7494@ SOUR
+1 TITL Дрезден. Воинское кладбище Цайтхайн-Якобсталь
+1 PUBL Описание кладбища КII у вокзала Якобсталь. Участок 409.
+1 NOTE https://ru.stsg.de/cms/node/11065
+0 @S7495@ SOUR
+1 TITL Дрезден. Указатель военнопленных, № 329414
+1 PUBL Kljandin Filipp, имя отца Filipp. Jerschowo, Gebiet Nowossibirsk. 20.09.1911 – 08.09.1942.
+1 NOTE https://www.stsg.de/cms/dokstelle/content/auskuenfte/sowjetische-buerger/kriegsgefangene/datenbank/db-kriegsgefangene?suchwort=Kljand&beginn=Name%20beginnt%20mit
+0 @S7496@ SOUR
+1 TITL Цайтхайн. Книга погибших, Филипп Филиппович Кляндин
+1 PUBL Klyandin Filipp Filippovich, 20.09.1911 – 08.09.1942. Jacobsthal.
+1 NOTE https://www.stsg.de/cms/zeithain/totenbuecher/totenbuch_sowjetische_kriegsgefangene/totenbuch?suchwort=Klyan&beginn=Anfangsbuchstabe%20Nachname
+0 @S7497@ SOUR
+1 TITL Дрезден. Указатель военнопленных, № 789358
+1 PUBL Palezkij Alexandr, имя отца Dmitrij. Bitki, Bezirk Susun, Gebiet Nowossibirsk. 16.01.1916 – 12.11.1941.
+1 NOTE https://www.stsg.de/cms/dokstelle/content/auskuenfte/sowjetische-buerger/kriegsgefangene/datenbank/db-kriegsgefangene?suchwort=Palezk&beginn=Name%20beginnt%20mit
+0 @S7498@ SOUR
+1 TITL Цайтхайн. Книга погибших, Александр Дмитриевич Палецкий
+1 PUBL Paleckij Aleksandr Dmitrievich, 16.01.1916 – 12.11.1941. Ehrenhain Zeithain.
+1 NOTE https://www.stsg.de/cms/zeithain/totenbuecher/totenbuch_sowjetische_kriegsgefangene/totenbuch?suchwort=Palec&beginn=Anfangsbuchstabe%20Nachname
+0 @S7499@ SOUR
+1 TITL Дрезден. Указатель военнопленных, № 47705
+1 PUBL Polozkij Alexandr, имя отца Dmitrij. Gebiet Nowossibirsk. 16.01.1916 – 12.11.1941.
+1 NOTE https://www.stsg.de/cms/dokstelle/content/auskuenfte/sowjetische-buerger/kriegsgefangene/datenbank/db-kriegsgefangene?suchwort=Polozk&beginn=Name%20beginnt%20mit
+0 @S7500@ SOUR
+1 TITL ОБД «Мемориал». Иван Федорович Несмеянов
+1 PUBL Указатель ЦАМО, 58/977526/88. Шталаг IV B, № 134078. Мышланка, 1906. Смерть 06.09.1942. Цайтхайн.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300992278
+0 @S7501@ SOUR
+1 TITL Дрезден. Указатель военнопленных, № 602455
+1 PUBL Nesmejanow Iwan, имя отца Fjodor. Myschlanka, Gebiet Nowossibirsk. 1906 – 06.09.1942.
+1 NOTE https://www.stsg.de/cms/dokstelle/content/auskuenfte/sowjetische-buerger/kriegsgefangene/datenbank/db-kriegsgefangene?suchwort=Nesmej&beginn=Name%20beginnt%20mit
+0 @S7502@ SOUR
+1 TITL ОБД «Мемориал». Геннадий Никитич Данилов, № 35213
+1 PUBL Указатель ЦАМО, 58/977527/106. Тараданово, 22.01.1905. Смерть 23.10.1942. Цайтхайн II.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=301083684
+0 @S7503@ SOUR
+1 TITL ОБД «Мемориал». Геннадий Никитич Данилов, № 35213
+1 PUBL Указатель ЦАМО, 58/977520/1953. Шталаг IV H (304). Пленён 20.03.1942. Участок 409, блок I, ряд 11.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=300210655
+0 @S7504@ SOUR
+1 TITL Сузунский мемориал. Геннадий Никитович Данилов
+1 PUBL Карточка 2082. Тараданово, сержант. Обе даты и номер 35213. Ссылка на документ 301083684.
+1 NOTE https://suzun-spr.ru/residents/danilov_grigoriy-2082/
+0 @S7505@ SOUR
+1 TITL Цайтхайн. Книга погибших, Геннадий Никитович Данилов
+1 PUBL Danilov Gennadij Nikitovich. 22.01.1905 – 23.10.1942. Jacobsthal.
+1 NOTE https://www.stsg.de/cms/zeithain/totenbuecher/totenbuch_sowjetische_kriegsgefangene/totenbuch?suchwort=Danilov&beginn=Anfangsbuchstabe%20Nachname
+0 @S7506@ SOUR
+1 TITL Дрезден. Указатель военнопленных, № 645825 и 109292
+1 PUBL Danilow Gennadij, имя отца Nikita. В № 645825 есть дата 22.01.1905 и Taradanowo. Обе записи дают 23.10.1942.
+1 NOTE https://www.stsg.de/cms/dokstelle/content/auskuenfte/sowjetische-buerger/kriegsgefangene/datenbank/db-kriegsgefangene?page=3&suchwort=Danilow&beginn=Name%20beginnt%20mit
+0 @I7654@ INDI
+1 NAME Зоя Ивановна /Леонова/
+2 GIVN Зоя Ивановна
+2 SURN Леонова
+2 ROMN Zoya Ivanovna /Leonova/
+3 TYPE Cyrillic transliteration
+3 GIVN Zoya Ivanovna
+3 SURN Leonova
+1 NAME Зоя Ивановна /Коновалова/
+2 GIVN Зоя Ивановна
+2 SURN Коновалова
+2 ROMN Zoya Ivanovna /Konovalova/
+3 TYPE Cyrillic transliteration
+3 GIVN Zoya Ivanovna
+3 SURN Konovalova
+2 TYPE aka
+2 SOUR @S7490@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SEX F
+1 SOUR @S7490@
+1 BIRT
+2 DATE 1920
+2 SOUR @S7490@
+2 SOUR @S7491@
+1 NOTE В указателе место проживания — Верх-Сузун. Последовательность фамилий и родители не установлены.
+1 EVEN
+2 TYPE Направление на спецпоселение
+2 DATE 1929
+2 SOUR @S7490@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 31 JUL 1996
+2 SOUR @S7490@
+0 @I7655@ INDI
+1 NAME Геннадий Никитич /Данилов/
+2 GIVN Геннадий Никитич
+2 SURN Данилов
+2 ROMN Gennadiy Nikitich /Danilov/
+3 TYPE Cyrillic transliteration
+3 GIVN Gennadiy Nikitich
+3 SURN Danilov
+1 NAME Геннадий Никитович /Данилов/
+2 GIVN Геннадий Никитович
+2 SURN Данилов
+2 ROMN Gennadiy Nikitovich /Danilov/
+3 TYPE Cyrillic transliteration
+3 GIVN Gennadiy Nikitovich
+3 SURN Danilov
+2 TYPE aka
+2 SOUR @S7504@
+2 SOUR @S7505@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7502@
+1 SOUR @S7503@
+1 SOUR @S7504@
+1 BIRT
+2 DATE 22 JAN 1905
+2 PLAC Тараданово
+2 SOUR @S7502@
+2 SOUR @S7506@
+1 DEAT
+2 DATE 23 OCT 1942
+2 SOUR @S7502@
+2 SOUR @S7503@
+2 SOUR @S7505@
+1 BURI
+2 PLAC Цайтхайн II (Якобсталь), Германия
+1 SOUR @S7505@
+1 SOUR @S7494@
+1 EVEN
+2 TYPE Пленение
+2 DATE 20 MAR 1942
+2 SOUR @S7503@
+1 NOTE Сержант. Шталаг IV H (304), № 35213. Участок 409, блок I, ряд 11.
+1 NOTE В сводке по Тараданову при тех же датах указан Григорий Яковлевич. Имя жены требует сверки с оригиналом.
+1 ASSO @I7567@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7381@
+2 SOUR @S7502@
+2 SOUR @S7503@
 0 TRLR
