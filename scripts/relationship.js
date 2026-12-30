@@ -14,7 +14,7 @@ const FamilyRelationships = (() => {
     }
     function pair(a,b,k,s,h){add(a,b,k,s,h);add(b,a,inverse[k],s,h);}
     for(const [household,f] of Object.entries(families)){
-      const ps=[...new Set(f.partners)], cs=[...new Set(f.children)];
+      const ps=[...new Set(f.partners)], cs=[...new Set(f.children)].filter(c=>!f.householdChildren?.includes(c));
       for(const p of ps) for(const c of cs) pair(c,p,"up",f.status);
       if(f.marriageRecorded===true && ps.length===2) pair(ps[0],ps[1],"mate",f.status);
       if(!ps.length) for(let i=0;i<cs.length;i++) for(const c of cs.slice(i+1)) pair(cs[i],c,"sib",f.status,household);

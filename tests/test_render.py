@@ -73,6 +73,9 @@ class RendererTests(unittest.TestCase):
         for unsafe in (mpvo + "?PRIVATE", mpvo + "#PRIVATE", mpvo.replace("ru/", "ru.example/"),
                        mpvo.replace("ломанов", "../ломанов"), "https://vov.mos.ru/media/filer_public/file.jpg"):
             self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
+        for unsafe in ("https://poisk.re/person/nominal/123?name=PRIVATE",
+                       "https://elib.tomsk.ru/elib/data/2026/2026-4141-web/PRIVATE.jpg"):
+            self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
         for unsafe in ("javascript:alert(1)", url+"#PRIVATE", url+" PRIVATE", url+"\n2 RESN privacy"):
             self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
         for bad in (src.replace("1 TITL", "1 RESN privacy\n1 TITL"),
@@ -82,6 +85,93 @@ class RendererTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.build(bad)
 
+    def test_nemykin_repression_records_do_not_identify_lyudmilas_father(self):
+        raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        tree = renderer.build_data(renderer.parse(raw), public=True, bookmarks=bookmarks)
+        people = tree["people"]
+        for pid in ("p3399", "p3400", "p3401"):
+            self.assertEqual(people[pid]["status"], "confirmed")
+            self.assertEqual(people[pid]["death"]["date"], "18 NOV 1937")
+        self.assertEqual(people["p3401"]["birth"]["date"], "1902")
+        self.assertEqual(people["p32"]["death"]["date"], "")
+        group = {f"p{i}" for i in range(3399, 3409)}
+        families = [f for f in tree["families"].values()
+                    if group.intersection(f["partners"] + f["children"])]
+        self.assertCountEqual(
+            [(f["partners"], f["children"], f["status"]) for f in families],
+            [([], ["p3399", "p3400"], "hypothesis"),
+             (["p3400"], ["p3401"], "hypothesis"),
+             ([], ["p3402", "p3403", "p3404"], "hypothesis"),
+             (["p3405", "p3406"], ["p3407"], "hypothesis")])
+        self.assertEqual(people["p3407"]["name"], "Параскева")
+        self.assertEqual(people["p3407"]["birth"]["place"], "")
+
+    def test_upper_tagil_1924_births_and_namesakes(self):
+        raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
+        bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
+        tree = renderer.build_data(renderer.parse(raw), public=True, bookmarks=bookmarks)
+        people = tree["people"]
+        veteran = people["p3015"]
+        self.assertEqual(veteran["birth"]["date"], "3 NOV 1924")
+        self.assertEqual(veteran["death"]["date"], "17 DEC 1998")
+        self.assertEqual(veteran["militaryEvents"][0]["source"],
+                         "https://poisk.re/awards/anniversaries/1513115078")
+        self.assertIn({"id": "p1916", "kind": "IDENTITY"}, people["p3013"]["researchLinks"])
+        family = next(f for f in tree["families"].values() if "p3015" in f["children"])
+        self.assertEqual(set(family["partners"]), {"p3013", "p3014"})
+        self.assertEqual(family["status"], "confirmed")
+        for i in range(3018, 3034, 3):
+            self.assertEqual(people[f"p{i}"]["birth"], {"date": "1924", "place": ""})
+        self.assertEqual(people["p3043"]["name"], "Имя неизвестно")
+        self.assertEqual(people["p3045"]["name"], "Александр")
+        self.assertEqual(people["p3027"]["name"], people["p3033"]["name"])
+        self.assertEqual(people["p3033"]["nameEvidence"], "hypothesis")
+        self.assertFalse(any({"p3027", "p3033"} <= set(f["children"]) for f in tree["families"].values()))
+        for i in range(3065, 3129, 3):
+            self.assertEqual(people[f"p{i}"]["birth"], {"date": "1924", "place": ""})
+        self.assertEqual(people["p3047"]["birth"]["date"], "3 MAR 1890")
+        brothers = next(f for f in tree["families"].values() if "p3047" in f["children"])
+        self.assertIn(bookmarks["people"]["@I6749@"], brothers["children"])
+        self.assertEqual(people["p3077"]["name"], "Геннадий Иванович Глинских")
+        self.assertNotIn("p3077", family["children"])
+        self.assertEqual(people["p3077"]["nameEvidence"], "hypothesis")
+        for i in (3138, 3141, 3144, 3148, 3152):
+            self.assertEqual(people[f"p{i}"]["birth"], {"date": "1924", "place": ""})
+        self.assertEqual(people["p3138"]["name"], people["p3141"]["name"])
+        polyakov = next(f for f in tree["families"].values() if "p3141" in f["children"])
+        self.assertEqual(set(polyakov["partners"]), {"p3139", "p3140"})
+        self.assertFalse(any("p3138" in f["children"] for f in tree["families"].values()))
+        polevskoy = next(f for f in tree["families"].values() if "p3131" in f["children"])
+        self.assertEqual(polevskoy["partners"], ["p3130"])
+        self.assertEqual(polevskoy["status"], "confirmed")
+        twin = next(f for f in tree["families"].values() if "p3172" in f["children"])
+        self.assertEqual(set(twin["children"]), {"p3172", "p3173"})
+        self.assertEqual(people["p3172"]["death"]["date"], "18 JUL 1889")
+        self.assertEqual(people[bookmarks["people"]["@I7028@"]]["death"]["date"], "8 APR 1889")
+        self.assertEqual(people["p3154"]["birth"]["date"], "11 JAN 1889")
+        siblings = next(f for f in tree["families"].values() if "p3154" in f["children"])
+        self.assertIn("p2101", siblings["children"])
+        self.assertNotIn("p1916", siblings["children"])
+        self.assertIn({"id": "p1916", "kind": "IDENTITY"}, people["p3154"]["researchLinks"])
+        by_id = bookmarks["people"]
+        merinov = next(f for f in tree["families"].values() if by_id["@I7737@"] in f["children"])
+        self.assertTrue(merinov["marriageRecorded"])
+        self.assertEqual(set(merinov["children"]), {by_id["@I7737@"], by_id["@I6749@"]})
+        for child, parent in [("@I6747@", "p3183"), ("@I6748@", "p3184")]:
+            origin = next(f for f in tree["families"].values() if by_id[child] in f["children"])
+            self.assertEqual(origin["partners"], [parent])
+            self.assertEqual(origin["status"], "confirmed")
+        self.assertNotEqual(by_id["@I113@"], "p3183")
+        self.assertEqual(people["p3225"]["death"]["date"], "15 JAN 1891")
+        self.assertIn({"id": by_id["@I7015@"], "kind": "IDENTITY"}, people["p3186"]["researchLinks"])
+        self.assertIn({"id": by_id["@I6788@"], "kind": "IDENTITY"}, people["p3191"]["researchLinks"])
+        for invalid in ("1923", "4 JAN 1924"):
+            head, rest = raw.split("0 @I7708@ INDI", 1)
+            changed = head + "0 @I7708@ INDI" + rest.replace("2 DATE 1924", "2 DATE " + invalid, 1)
+            with self.assertRaisesRegex(ValueError, "individually approved facts"):
+                renderer.build_data(renderer.parse(changed), public=True, bookmarks=bookmarks)
+
     def test_military_cards_preserve_disagreements_and_masking(self):
         raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
         bookmarks = json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8"))
@@ -89,6 +179,29 @@ class RendererTests(unittest.TestCase):
         for person in people.values():
             if person["masked"]:
                 self.assertNotIn("militaryEvents", person)
+        nikita = people["p3393"]
+        self.assertIn("Никита Павлович Неустроев", nikita["name"])
+        capture, camp = nikita["militaryEvents"]
+        self.assertEqual((capture["date"], capture["place"]), ("14 MAY 1916", "Луцк"))
+        self.assertEqual(camp["date"], "26 JUN 1916")
+        self.assertIn("Визельбург", camp["place"])
+        self.assertTrue(capture["source"].endswith("/chelovek_plen30196431/"))
+        self.assertIn({"id": "p3370", "kind": "KINSHIP"}, nikita["researchLinks"])
+        prisoner = people["p3398"]
+        self.assertEqual(prisoner["militaryEvents"][0]["date"], "MAY 1915")
+        self.assertEqual(people["p2032"]["militaryEvents"][0]["date"], "1916")
+        grigoriy = people["p2040"]
+        self.assertEqual([e["date"] for e in grigoriy["militaryEvents"]], ["27 SEP 1942", "19 DEC 1942", "MAY 1943"])
+        self.assertEqual(grigoriy["militaryEvents"][0]["source"], "https://poisk.re/person/nominal/8776100")
+        self.assertEqual(grigoriy["militaryEvents"][2]["source"], "https://elib.tomsk.ru/elib/data/2026/2026-4141-web/10168.jpg")
+        self.assertFalse(grigoriy.get("deathRecorded", False))
+        self.assertEqual(people["p2041"]["militaryEvents"][0]["source"], "https://obd-memorial.ru/html/info.htm?id=51985756")
+        for left, right in (("p3848", "p2032"), ("p2033", "p2034")):
+            for x, y in ((left, right), (right, left)):
+                self.assertIn({"id": y, "kind": "IDENTITY"}, people[x]["researchLinks"])
+        self.assertIn({"id": "p3397", "kind": "IDENTITY"}, prisoner["researchLinks"])
+        for pid in ("p3393", "p3397", "p3398"):
+            self.assertFalse(people[pid].get("deathRecorded", False))
         gavriil = people["p1222"]
         entries = gavriil["militaryEvents"]
         self.assertEqual([e["date"] for e in entries], ["1 JUL 1943", "16 OCT 1943", "24 JAN 1944", ""])
@@ -116,6 +229,109 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(egor["death"]["date"], "")
         self.assertIn("205 зенад", people["p992"]["militaryEvents"][-1]["title"])
         self.assertIn("1385719", people[bookmarks["people"]["@I152@"]]["militaryEvents"][0]["source"])
+
+        self.assertIn("Молчанов", people["p1225"]["name"])
+        for pid in ("p1225", "p1226", "p1227", "p1228"):
+            self.assertFalse(people[pid].get("militaryEvents"))
+        self.assertIn("Алексей Филиппович Немыкин", people["p3354"]["name"])
+        self.assertIn("Борис Иванович Немыкин", people["p3356"]["name"])
+        for pid, date, card, missing, source in [
+            ("p3354", "23 JUN 1940", "nemykin_AL_FIL-4351", "8 AUG 1941", "1135958"),
+            ("p3356", "2 JUL 1941", "nemykin_BOR_IV-4352", "26 OCT 1941", "50903772"),
+            ("p2373", "1941", "nemykin_IV_EG-4354", "SEP 1941", None),
+        ]:
+            draft, loss = people[pid]["militaryEvents"]
+            url = f"https://suzun-spr.ru/residents/{card}/"
+            self.assertEqual((draft["date"], draft["source"]), (date, url))
+            self.assertEqual(loss["date"], missing)
+            self.assertEqual(loss["source"], f"https://obd-memorial.ru/html/info.htm?id={source}" if source else url)
+            self.assertEqual(people[pid]["birth"]["place"], "Мышланка")
+        for pid in ("p3354", "p3356", "p2373", "p3228"):
+            self.assertFalse(people[pid].get("deathRecorded"))
+            self.assertEqual(people[pid]["death"]["date"], "")
+        for event in people["p3228"]["militaryEvents"]:
+            self.assertEqual(event["source"], "https://obd-memorial.ru/html/info.htm?id=72030750")
+        draft, service = people["p3228"]["militaryEvents"]
+        self.assertEqual(draft["date"], "4 SEP 1939")
+        self.assertEqual((service["place"], service["date"]), ("Владивосток", ""))
+        self.assertIn("отделения связи", service["title"])
+        self.assertIn("с дороги", service["detail"])
+        capture = people["p3898"]["militaryEvents"][1]
+        self.assertEqual((capture["place"], capture["date"]), ("Житомир", "15 NOV 1943"))
+        self.assertIn("300571623", capture["source"])
+        boris = people["p3356"]["militaryEvents"][1]
+        self.assertEqual(boris["date"], "26 OCT 1941")
+        self.assertIn("12 января 1942", boris["detail"])
+        self.assertIn("Жихарево", boris["place"])
+        self.assertFalse(people["p3356"].get("deathRecorded", False))
+        mikhail = people["p3363"]
+        self.assertEqual(mikhail["name"], "Михаил Филиппович Немыкин")
+        events = {e["date"]: e for e in mikhail["militaryEvents"]}
+        for day, record, tab in (
+            ("1936", 1274507234, "Card"),
+            ("25 JUN 1941", 29637764, "Award"),
+            ("29 AUG 1943", 21136092, "Award"),
+            ("20 MAY 1945", 29637764, "Award"),
+            ("6 APR 1985", 1512830741, "Ubil"),
+        ):
+            url = f"https://podvignaroda.ru/?#id={record}&tab=navDetailMan{tab}"
+            self.assertEqual(events[day]["source"], url)
+            for bad in (url + "&extra=1", url + "Other", url.replace(".ru/", ".ru.example/")):
+                self.assertIsNone(renderer.MILITARY_RECORD.fullmatch(bad))
+        self.assertIn("22856050", events["4 AUG 1944"]["source"])
+        self.assertIn("Раменского", events["4 AUG 1944"]["title"])
+        self.assertNotIn("29 AUG 1943", [e["date"] for e in people["p3354"]["militaryEvents"]])
+        ivan = people["p2042"]
+        self.assertEqual(ivan["birth"], {"date": "1917", "place": "Авдеевка"})
+        self.assertEqual([e["source"] for e in ivan["militaryEvents"]], [
+            "https://poisk.re/awards/cards/1274506905",
+            "https://poisk.re/awards/anniversaries/1512830657",
+        ])
+        self.assertEqual(people["p3247"]["militaryEvents"][0]["date"], "29 MAR 1944")
+        self.assertEqual(people["p3264"]["militaryEvents"][0]["date"], "SEP 1940")
+        fyodor = people["p3254"]
+        self.assertEqual(fyodor["birth"]["date"], "AUG 1910")
+        self.assertEqual(fyodor["death"]["date"], "4 JAN 1942")
+        self.assertEqual(fyodor["death"]["place"], "")
+        self.assertEqual([e["date"] for e in fyodor["militaryEvents"]], ["15 AUG 1941", "3 OCT 1941"])
+        self.assertIn("91661972", fyodor["militaryEvents"][1]["source"])
+        self.assertEqual(people["p3237"]["militaryEvents"][1]["date"], "SEP 1945")
+        nosyrev, = people["p3268"]["militaryEvents"]
+        self.assertEqual((nosyrev["title"], nosyrev["date"]), ("Призыв", "14 SEP 1941"))
+        url = "https://suzun-spr.ru/residents/nosyrev_AL_IV-4438/"
+        self.assertEqual(nosyrev["source"], url)
+        self.assertEqual(fyodor["militaryEvents"][0]["source"],
+                         "https://suzun-spr.ru/residents/neustroev_F_IVAN-4385/")
+        for bad in (url + "?a=1", url + "extra/", url.replace(".ru/", ".ru.example/")):
+            self.assertIsNone(renderer.MILITARY_RECORD.fullmatch(bad))
+        self.assertIn("54-й", nosyrev["detail"])
+        self.assertEqual(people["p3268"]["death"]["date"], "27 JUN 1942")
+        ivan = people["p3272"]["militaryEvents"]
+        self.assertEqual([e["date"] for e in ivan], ["SEP 1941", "15 MAR 1943", "19 MAR 1948"])
+        self.assertIn("52975426", ivan[1]["source"])
+        self.assertIn("Коровьего Ручья", ivan[1]["detail"])
+        self.assertIn("66821271", ivan[2]["source"])
+        self.assertIn("39 лет", people["p3237"]["militaryEvents"][0]["detail"])
+        departure, award = people["p3234"]["militaryEvents"]
+        self.assertEqual(departure["date"], "18 JUL 1941")
+        self.assertEqual(award["status"], "hypothesis")
+        self.assertIn("41874683", award["source"])
+        self.assertTrue(people["p3271"]["deathRecorded"])
+        self.assertEqual(people["p3271"]["death"]["date"], "")
+        self.assertEqual(people["p3228"]["birth"]["place"], "Мышланка")
+        self.assertEqual(people["p3237"]["birth"]["date"], "1 FEB 1925")
+        self.assertEqual(
+            people["p3237"]["birth"]["place"],
+            "село Битки, Битковский район, Черепановский уезд, "
+            "Новониколаевская губерния, РСФСР, СССР",
+        )
+        self.assertCountEqual(
+            [(e["title"], e["date"]) for e in people["p3264"]["militaryEvents"][1:3]],
+            [("Демобилизация", "SEP 1945"), ("Медаль «За боевые заслуги»", "12 SEP 1945")],
+        )
+        for pid, count in (("p3237", 3), ("p3247", 3), ("p3264", 4)):
+            self.assertEqual(len(people[pid]["militaryEvents"]), count)
+            self.assertEqual(people[pid]["militaryEvents"][-1]["date"], "6 APR 1985")
 
     def test_vladimir_branch_publication_follows_generation(self):
         raw = (ROOT / "data/public.ged").read_text(encoding="utf-8")
@@ -512,6 +728,26 @@ class RendererTests(unittest.TestCase):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 self.build(self.example.replace(old, value))
 
+    def test_household_membership_is_not_birth_or_free_text(self):
+        data = self.example.replace("1 BIRT\n2 DATE 2 OCT 1871", "1 _PUBLIC_MODE NAMEONLY")
+        data = data.replace("1 FAMC @DF1@", "1 FAMC @DF1@\n2 PEDI other")
+        f = self.build(data)["families"]["f1"]
+        self.assertEqual(f["householdChildren"], ["p3"])
+        self.assertTrue(f["distinctParentage"])
+        for bad in ["2 NOTE private", "2 PEDI other\n3 NOTE private", "2 PEDI other\n2 PEDI birth", "2 PEDI private"]:
+            with self.assertRaises(ValueError):
+                self.build(data.replace("2 PEDI other", bad))
+
+    def test_unnamed_household_child_has_only_fixed_membership(self):
+        data = self.example.replace("1 NAME Аглая /Вымышленная/\n1 BIRT\n2 DATE 2 OCT 1871",
+                                    "1 NAME Имя неизвестно\n1 _PUBLIC_MODE MASKED")
+        data = data.replace("1 FAMC @DF1@", "1 FAMC @DF1@\n2 PEDI other")
+        tree = self.build(data)
+        self.assertEqual(tree["families"]["f1"]["householdChildren"], ["p3"])
+        for bad in ["2 NOTE private", "2 PEDI other\n3 NOTE private", "2 PEDI birth", "2 PEDI other\n2 PEDI other"]:
+            with self.assertRaises(ValueError):
+                self.build(data.replace("2 PEDI other", bad))
+
     def test_nameonly_can_have_no_known_surname(self):
         old = "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
         new = ("1 NAME Зоя\n2 GIVN Зоя\n2 ROMN Zoya\n"
@@ -521,6 +757,41 @@ class RendererTests(unittest.TestCase):
         self.assertEqual(person["romanized"], ["Zoya"])
         with self.assertRaises(ValueError):
             self.build(self.example.replace(old, new + "\n2 SURN invented"))
+
+    def test_nameonly_can_have_only_a_recorded_surname(self):
+        old = "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        new = ("1 NAME /Примерова/\n2 SURN Примерова\n2 ROMN /Primerova/\n"
+               "3 TYPE Cyrillic transliteration\n3 SURN Primerova\n1 _PUBLIC_MODE NAMEONLY")
+        person = self.build(self.example.replace(old, new))["people"]["p6"]
+        self.assertEqual(person["name"], "Примерова")
+        self.assertEqual(person["romanized"], ["Primerova"])
+        for bad in ("", "2 SURN Другая\n", "2 SURN Примерова\n2 GIVN Зоя\n",
+                    "2 SURN Примерова\n3 NOTE private\n", "2 SURN Примерова\n2 TYPE maiden\n"):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, new.replace("2 SURN Примерова\n", bad)))
+        with self.assertRaises(ValueError):
+            self.build(self.example.replace(old, new.replace("/Primerova/", "Zoya /Primerova/")))
+
+    def test_surname_only_nameonly_requires_matching_components(self):
+        old = "1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        surname = ("1 NAME /Примерова/\n2 SURN Примерова\n2 ROMN /Primerova/\n"
+                   "3 TYPE Cyrillic transliteration\n3 SURN Primerova\n1 _PUBLIC_MODE NAMEONLY")
+        person = self.build(self.example.replace(old, surname))["people"]["p6"]
+        self.assertEqual(person["name"], "Примерова")
+        self.assertEqual(person["romanized"], ["Primerova"])
+        for bad in (
+            surname.replace("2 SURN Примерова\n", ""),
+            surname.replace("2 SURN Примерова", "2 SURN Другая"),
+            surname.replace("2 SURN", "2 GIVN Зоя\n2 SURN"),
+            surname.replace("3 SURN", "3 GIVN Zoya\n3 SURN"),
+            surname.replace("3 SURN Primerova", "3 SURN Other"),
+            surname.replace("2 ROMN /", "2 ROMN Zoya /"),
+            surname.replace("NAMEONLY", "MASKED"),
+            surname + "\n1 NOTE extra",
+            surname + "\n1 BIRT\n2 DATE 1875",
+        ):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, bad))
 
     def grandparent_fixture(self):
         old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
@@ -585,6 +856,227 @@ class RendererTests(unittest.TestCase):
         ):
             with self.subTest(changed=changed), self.assertRaises(ValueError):
                 self.build(changed)
+
+    def test_sharchino_approved_dates_alias_and_death_are_scoped(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        sources = ("0 @S6761@ SOUR\n1 TITL Выписка 1946–1948\n"
+                   "0 @S6762@ SOUR\n1 TITL Выписка 1949–1960\n0 TRLR")
+        base = self.example.replace("0 TRLR", sources)
+        veteran = base.replace(old, "0 @I6916@ INDI\n1 NAME Александр Максимович /Мальков/\n"
+                                "1 BIRT\n2 DATE 1923\n1 DEAT\n2 DATE 19 SEP 1979")
+        wife = base.replace(old, "0 @I6924@ INDI\n1 NAME Таисья Никитична /Малькова/\n"
+                             "1 _PUBLIC_MODE NAMEONLY\n1 NAME Таисия Никитична /Малькова/\n"
+                             "2 TYPE aka\n2 SOUR @S6762@")
+        notice = base.replace(old, "0 @I6922@ INDI\n1 NAME Нина Гуреевна /Белоусова/\n"
+                               "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6761@")
+        self.assertEqual(self.build(veteran)["people"]["p6"]["death"]["date"], "19 SEP 1979")
+        self.assertIn("Таисия Никитична Малькова", self.build(wife)["people"]["p6"]["aliases"])
+        self.assertTrue(self.build(notice)["people"]["p6"]["deathRecorded"])
+        for bad in (veteran.replace("@I6916@", "@DEMO6@"), veteran.replace("1923", "1924"),
+                    veteran.replace("19 SEP", "20 SEP"), wife.replace("@I6924@", "@DEMO6@"),
+                    wife.replace("2 SOUR @S6762@", "2 SOUR @S6761@"),
+                    wife.replace("Таисия Никитична", "Таисия Николаевна"),
+                    notice.replace("@I6922@", "@DEMO6@"),
+                    notice.replace("2 SOUR @S6761@", "2 SOUR @S6762@")):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                self.build(bad)
+
+    def test_myshlanka_patronymic_variant_is_bound_to_the_second_list(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        lists = "0 @S6216@ SOUR\n1 TITL Дело 823\n0 @S6217@ SOUR\n1 TITL Дело 825\n0 TRLR"
+        fixture = self.example.replace("0 TRLR", lists).replace(
+            old, "0 @I8476@ INDI\n1 NAME Никита Филипов /Немыкин/\n1 _PUBLIC_MODE NAMEONLY\n"
+                 "1 NAME Никита Филлипов /Немыкин/\n2 TYPE aka\n2 SOUR @S6217@")
+        card = self.build(fixture)["people"]["p6"]
+        self.assertIn("Никита Филлипов Немыкин", card["aliases"])
+        self.assertFalse(card["maidenNames"])
+        for bad in (fixture.replace("@I8476@", "@DEMO6@"),
+                    fixture.replace("2 SOUR @S6217@", "2 SOUR @S6216@"),
+                    fixture.replace("Филлипов", "Филиппов")):
+            with self.assertRaises(ValueError):
+                self.build(bad)
+
+    def test_suzun_notice_only_allows_the_reviewed_facts(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        notice = "0 @S6329@ SOUR\n1 TITL Извещение\n0 @OTHER@ SOUR\n1 TITL Документ\n0 TRLR"
+        fixture = self.example.replace("0 TRLR", notice)
+        mother = fixture.replace(old, "0 @I8112@ INDI\n1 NAME Валентина /Немыкина/\n"
+                                 "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6329@")
+        self.assertTrue(self.build(mother)["people"]["p6"]["deathRecorded"])
+        daughter = fixture.replace(old, "0 @I8352@ INDI\n1 NAME Ольга Александровна /Немыкина/\n"
+                                   "1 _PUBLIC_MODE NAMEONLY\n1 NAME Ольга Александровна /Утешева/\n"
+                                   "2 TYPE aka\n2 SOUR @S6329@")
+        card = self.build(daughter)["people"]["p6"]
+        self.assertIn("Ольга Александровна Утешева", card["aliases"])
+        self.assertFalse(card["maidenNames"])
+        for src in (mother, daughter):
+            for bad in (src.replace("2 SOUR @S6329@", "2 SOUR @OTHER@"),
+                        src.replace("2 SOUR @S6329@", ""),
+                        src.replace("2 SOUR @S6329@", "2 SOUR @S6329@\n3 NOTE Текст"),
+                        src.replace("2 SOUR @S6329@", "2 SOUR @S6329@\n2 DATE 26 MAY 2001"),
+                        re.sub(r"@I(?:8112|8352)@", "@DEMO6@", src)):
+                with self.assertRaises(ValueError):
+                    self.build(bad)
+        with self.assertRaises(ValueError):
+            self.build(daughter.replace("/Утешева/", "/Другая/"))
+
+    def test_bitki_sisters_notice_records_only_valentinas_death(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        notice = "0 @S7176@ SOUR\n1 TITL Извещение школы\n0 TRLR"
+        fixture = self.example.replace("0 TRLR", notice).replace(
+            old, "0 @I8490@ INDI\n1 NAME Валентина Ивановна /Литаврина/\n"
+                 "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S7176@")
+        card = self.build(fixture)["people"]["p6"]
+        self.assertTrue(card["deathRecorded"])
+        self.assertFalse(card["death"]["date"])
+        for bad in (fixture.replace("@I8490@", "@I8424@"),
+                    fixture.replace("@S7176@", "@S6248@"),
+                    fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 1 FEB 2018")):
+            with self.assertRaises(ValueError):
+                self.build(bad)
+
+    def test_bitki_death_notice_is_bound_to_the_person_and_source(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        notice = ("0 @S6352@ SOUR\n1 TITL Извещение\n"
+                  "0 @S6329@ SOUR\n1 TITL Другое извещение\n0 TRLR")
+        fixture = self.example.replace("0 TRLR", notice).replace(
+            old, "0 @I8488@ INDI\n1 NAME Иван Гаврилович /Мурунов/\n"
+                 "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6352@")
+        card = self.build(fixture)["people"]["p6"]
+        self.assertTrue(card["deathRecorded"])
+        self.assertFalse(card["death"]["date"])
+        for bad in (fixture.replace("@I8488@", "@I8112@"),
+                    fixture.replace("2 SOUR @S6352@", "2 SOUR @S6329@"),
+                    fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 8 SEP 1983")):
+            with self.assertRaises(ValueError):
+                self.build(bad)
+
+    def test_weddings_identify_only_the_deceased_fathers(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        sources = "".join(f"0 @S{i}@ SOUR\n1 TITL Венчание\n" for i in (*range(6684, 6688), 7467))
+        for ref, name, source in (
+            ("@I7640@", "Трофим /Неустроев/", "@S7467@"),
+            ("@I6815@", "Сидор Харитонов /Киселев/", "@S6684@"),
+            ("@I6821@", "Авдий /Глинских/", "@S6685@"),
+            ("@I6823@", "Алексий Григорьев /Глинских/", "@S6686@"),
+        ):
+            fixture = self.example.replace("0 TRLR", sources + "0 TRLR").replace(
+                old, f"0 {ref} INDI\n1 NAME {name}\n"
+                     f"1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR {source}")
+            card = self.build(fixture)["people"]["p6"]
+            self.assertTrue(card["deathRecorded"])
+            self.assertFalse(card["death"]["date"])
+            for bad in (fixture.replace(ref, "@I6824@"),
+                        fixture.replace(f"2 SOUR {source}", "2 SOUR @S6687@"),
+                        fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 1878")):
+                with self.assertRaises(ValueError):
+                    self.build(bad)
+
+    def test_tagil_cross_presentation_is_not_a_death_date(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        notice = ("0 @S6680@ SOUR\n1 TITL Вручение крестов\n"
+                  "0 @S6670@ SOUR\n1 TITL Присоединение\n0 TRLR")
+        for ref, name in (("@I6803@", "Василий Дмитриевич /Глинских/"),
+                          ("@I6805@", "Иоанн Лазаревич /Драчев/")):
+            fixture = self.example.replace("0 TRLR", notice).replace(
+                old, f"0 {ref} INDI\n1 NAME {name}\n"
+                     "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6680@")
+            card = self.build(fixture)["people"]["p6"]
+            self.assertTrue(card["deathRecorded"])
+            self.assertFalse(card["death"]["date"])
+            for bad in (fixture.replace(ref, "@I6781@"),
+                        fixture.replace("2 SOUR @S6680@", "2 SOUR @S6670@"),
+                        fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 20 DEC 1915")):
+                with self.assertRaises(ValueError):
+                    self.build(bad)
+
+    def test_sharchino_notice_allows_only_the_cited_undated_death(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        notice = ("0 @S6406@ SOUR\n1 TITL Извещение\n"
+                  "0 @S6352@ SOUR\n1 TITL Другой источник\n0 TRLR")
+        fixture = self.example.replace("0 TRLR", notice).replace(
+            old, "0 @I8562@ INDI\n1 NAME Надежда Леонидовна\n"
+                 "1 _PUBLIC_MODE NAMEONLY\n1 DEAT Y\n2 SOUR @S6406@")
+        card = self.build(fixture)["people"]["p6"]
+        self.assertTrue(card["deathRecorded"])
+        self.assertFalse(card["death"]["date"])
+        for bad in (fixture.replace("@I8562@", "@I8488@"),
+                    fixture.replace("2 SOUR @S6406@", "2 SOUR @S6352@"),
+                    fixture.replace("1 DEAT Y", "1 DEAT Y\n2 DATE 23 JUL 1987")):
+            with self.assertRaises(ValueError):
+                self.build(bad)
+
+    def test_suzun_public_dates_are_record_specific(self):
+        old = "0 @DEMO6@ INDI\n1 NAME Зоя /Примерова/\n1 BIRT\n2 DATE 1875"
+        new = ("0 @I7931@ INDI\n1 NAME Зоя /Примерова/\n1 _PUBLIC_MODE GRANDPARENT"
+               "\n1 BIRT\n2 DATE 1941")
+        fixture = self.example.replace(old, new)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["birth"]["date"], "1941")
+        for changed in ("1942", "1 FEB 1941", "1941\n2 PLAC Битки", "1941\n1 DEAT Y"):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(fixture.replace("1941", changed))
+        shigaevo = self.example.replace(old, new.replace("I7931", "I7967").replace("1941", "1927"))
+        self.assertEqual(self.build(shigaevo)["people"]["p6"]["birth"]["date"], "1927")
+        for changed in ("1928", "1 JAN 1927", "1927\n2 PLAC Шигаево", "1927\n1 DEAT Y"):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(shigaevo.replace("1927", changed))
+        for ref, year in (("I7971", "1923"), ("I7972", "1925"), ("I7973", "1928"),
+                          ("I7974", "1930"), ("I7975", "1934"),
+                          ("I8028", "1924"), ("I8031", "1922"), ("I8032", "1923"),
+                          ("I8033", "1927"), ("I8036", "1925"), ("I8037", "1929"),
+                          ("I8039", "1933"), ("I8062", "1930"), ("I8063", "1935"),
+                          ("I8065", "1922"), ("I8066", "1931"), ("I8069", "1930"),
+                          ("I8070", "1935"), ("I8078", "1937"), ("I8079", "1940")):
+            record = new.replace("I7931", ref).replace("1941", year)
+            fixture = self.example.replace(old, record)
+            with self.subTest(ref=ref):
+                self.assertEqual(self.build(fixture)["people"]["p6"]["birth"]["date"], year)
+            for changed in (str(int(year) + 1), f"1 JAN {year}", f"{year}\n2 PLAC Первомайский", f"{year}\n1 DEAT Y"):
+                with self.subTest(ref=ref, changed=changed), self.assertRaises(ValueError):
+                    self.build(self.example.replace(old, record.replace(year, changed)))
+        pair = ("0 @I7927@ INDI\n1 NAME Пример /Примеров/\n1 BIRT\n2 DATE 1 FEB 1925"
+                "\n1 DEAT\n2 DATE 25 AUG 2012")
+        fixture = self.example.replace(old, pair)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "25 AUG 2012")
+        with self.assertRaises(ValueError):
+            self.build(fixture.replace("25 AUG 2012", "25 AUG 2011"))
+
+        dmitriy = pair.replace("I7927", "I7966").replace("1 FEB 1925", "1921").replace("25 AUG 2012", "30 OCT 1995")
+        fixture = self.example.replace(old, dmitriy)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "30 OCT 1995")
+        for changed in (dmitriy.replace("1921", "1920"), dmitriy.replace("30 OCT", "31 OCT"),
+                        dmitriy.replace("I7966", "I7927")):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, changed))
+
+        serafim = pair.replace("I7927", "I8518").replace("1 FEB 1925", "4 JAN 1923").replace("25 AUG 2012", "19 JUN 2011")
+        fixture = self.example.replace(old, serafim)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "19 JUN 2011")
+        for changed in (serafim.replace("1923", "1924"), serafim.replace("2011", "2012"), serafim.replace("I8518", "I7927")):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, changed))
+
+        anatoliy = pair.replace("I7927", "I8628").replace("1 FEB 1925", "1927").replace("25 AUG 2012", "21 NOV 2014")
+        fixture = self.example.replace(old, anatoliy)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "21 NOV 2014")
+        for changed in (anatoliy.replace("1927", "1928"), anatoliy.replace("21 NOV", "20 NOV"),
+                        anatoliy.replace("I8628", "I6630")):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, changed))
+
+        fedor = pair.replace("I7927", "I8535").replace("1 FEB 1925", "1927").replace("25 AUG 2012", "BET 1944 AND 1945")
+        fixture = self.example.replace(old, fedor)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "BET 1944 AND 1945")
+        for changed in (fedor.replace("1927", "1928"), fedor.replace("1945", "1946"), fedor.replace("I8535", "I7927")):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, changed))
+
+        petr = pair.replace("I7927", "I7954").replace("1 FEB 1925", "26 AUG 1920").replace("25 AUG 2012", "22 APR 2005")
+        fixture = self.example.replace(old, petr)
+        self.assertEqual(self.build(fixture)["people"]["p6"]["death"]["date"], "22 APR 2005")
+        for changed in (petr.replace("1920", "1921"), petr.replace("2005", "2006"), petr.replace("I7954", "I7927")):
+            with self.subTest(changed=changed), self.assertRaises(ValueError):
+                self.build(self.example.replace(old, changed))
 
     def test_public_bookmarks_preserve_existing_ids_and_validate_redirects(self):
         records = renderer.parse(self.owner_fixture())
@@ -922,6 +1414,13 @@ assert.equal(kinFor("m").partners.get("f").statuses.size,2);
 families.pair.marriageRecorded=false;
 families.known.marriageRecorded=false;
 assert.equal(kinFor("m").partners.get("f").statuses.size,2);
+families.known.householdChildren=["s"];
+assert.equal(kinFor("s").parents.size,0);
+assert.equal(kinFor("c").siblings.has("s"),false);
+assert.equal(kinFor("s").household.has("m"),true);
+assert.equal(kinFor("m").household.has("s"),true);
+assert.equal(kinFor("m").children.has("s"),false);
+delete families.known.householdChildren;
 families.pair.distinctParentage=true;
 check("c","m",["confirmed","hypothesis"]);
 """
