@@ -95,7 +95,7 @@ test("public URLs reflect current links and show only one expanded route when co
     'from pathlib import Path; import json; from scripts.render import build_data, parse; '+
     'p=Path("data/public.ged"); b=json.loads(p.with_name("public-ids.json").read_text(encoding="utf-8")); '+
     'print(json.dumps(build_data(parse(p.read_text(encoding="utf-8-sig")),public=True,bookmarks=b)))'],
-    {cwd:root,encoding:"utf8"}));
+    {cwd:root,encoding:"utf8",maxBuffer:8*1024*1024}));
   const {people,families}=peopleAndFamilies;
   const familyGraph=graph(people,families);
   function checkPair(a,b) {
