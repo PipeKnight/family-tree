@@ -42001,4 +42001,31 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S880108@
 2 SOUR @S880085@
+0 @S880109@ SOUR
+1 TITL ГА РФ. Именная опись дел лишённых избирательных прав. Лупашин Антон Иванович
+1 PUBL Ф. А-5248, оп. 17, д. 5652. Карточка дела в электронном каталоге.
+1 NOTE В заголовке приведено полное имя. Год рождения и место не указаны. Листы дела не просмотрены.
+1 NOTE http://opisi.garf.su/default.asp?base=garf&menu=2&v=7&node=464&fond=593&opis=4734&delo=4612768
+0 @S880110@ SOUR
+1 TITL В. А. Власов, О. В. Степанова, А. В. Тишкина. Коллективизация и раскулачивание в Пензенском крае
+1 PUBL С. 261. Строка Антона Ивановича Лупашина. Печатное издание.
+1 NOTE https://web.archive.org/web/20130413083337id_/http://penza-online.ru/download/news/news_attach_25022_23232_kollektivizaciy.pdf#page=261
+0 @I6519@ INDI
+1 NAME Антон Иванович /Лупашин/
+2 GIVN Антон Иванович
+2 SURN Лупашин
+2 ROMN Anton Ivanovich /Lupashin/
+3 TYPE Cyrillic transliteration
+3 GIVN Anton Ivanovich
+3 SURN Lupashin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S880109@
+1 ASSO @I24@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S880109@
+2 SOUR @S880110@
+2 SOUR @S3@
 0 TRLR
