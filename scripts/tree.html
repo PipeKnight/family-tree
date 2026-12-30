@@ -53,10 +53,11 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .panel{padding:clamp(.8rem,2vw,1.35rem)}#tree-panel{padding:0;overflow:hidden}
 .graph-head{padding:.75rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
 .graph-heading{display:flex;align-items:center;gap:.45rem 1rem;flex-wrap:wrap}
-.group-toggle{display:inline-flex;align-items:center;gap:.48rem;min-height:38px;margin:0;padding:0 .65rem;border:1px solid var(--line);border-radius:.5rem;background:var(--surface);font-size:.84rem;cursor:pointer}
-.group-toggle:hover{border-color:var(--accent)}
-.group-toggle input{width:1rem;height:1rem;min-height:0;padding:0;margin:0;accent-color:var(--accent);flex:none}
-@media(pointer:coarse){.group-toggle{min-height:44px}}
+.group-scope{display:flex;flex-wrap:wrap;gap:.15rem;max-width:100%;padding:.2rem;border-radius:.68rem;background:#e6eaec}
+.group-scope button{min-height:38px;padding:.35rem .65rem;border:0;border-radius:.5rem;background:transparent;font-size:.84rem;line-height:1.2;text-align:center}
+.group-scope button:hover{background:#f5f6f7}
+.group-scope button[aria-pressed=true]{background:#fff;box-shadow:0 1px 5px #182c3f20;color:#104b48;font-weight:720}
+@media(max-width:680px),(pointer:coarse){.group-scope button{min-height:44px;flex:1 1 auto}}
 .graph-head h2{font-size:1.13rem;margin:0}.graph-head p{margin:0;font-size:.84rem}.graph-tools button,.graph-tools select{min-height:38px;margin:0;line-height:1.15}
 .graph-tools select{width:auto}.graph-tools button{font-weight:680}.graph-tools .zoom{min-width:40px;text-align:center}
 #stage{height:clamp(27rem,62vh,42rem);overflow:auto;position:relative;overscroll-behavior:contain;border-block:1px solid var(--line);isolation:isolate;background-color:#fdfefe;background-image:radial-gradient(#d8e1e4 .9px,transparent 1px);background-size:20px 20px;cursor:grab}
@@ -155,7 +156,11 @@ __ANCESTORS_CSS__
 </aside>
 <section class="panel" id="tree-panel" aria-label="Интерактивная схема древа">
 <div class="graph-head"><div class="graph-heading"><div><h2 id="graph-title" tabindex="-1">Семейные связи</h2><p id="graph-count" class="muted" aria-live="polite"></p></div>
-<label class="group-toggle"><input type="checkbox" id="show-all-groups" autocomplete="off" aria-controls="stage" aria-describedby="graph-count">Показать все отдельные группы</label></div>
+<div class="group-scope" role="group" aria-label="Состав древа" aria-describedby="graph-count">
+<button id="scope-main" type="button" aria-pressed="true" aria-controls="stage">Основное древо</button>
+<button id="scope-surnames" type="button" aria-pressed="false" aria-controls="stage">+ однофамильцы</button>
+<button id="scope-all" type="button" aria-pressed="false" aria-controls="stage">+ все остальные</button>
+</div></div>
 <div class="graph-tools" role="group" aria-label="Настройки схемы">
 <button type="button" id="smaller" class="zoom" aria-label="Уменьшить масштаб">−</button><button type="button" id="larger" class="zoom" aria-label="Увеличить масштаб">+</button>
 <output id="scale" aria-label="Масштаб">100%</output><button type="button" id="fit">Вместить</button><button type="button" id="home">К началу</button>
@@ -1071,8 +1076,16 @@ const svgNS="http://www.w3.org/2000/svg";
 function svg(tag,attrs){const n=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n;}
 const stage=el("stage"),space=el("space"),world=el("world"),wires=el("wires"),dots=el("people");
 const detail=el("graph-details"), detailContent=el("detail-content");
-const groupToggle=el("show-all-groups"), buttons=new Map();
-const buildVisibleBoard=()=>familyBoard(groupToggle.checked?null:matchingBoardGroups);
+const scopeControls=new Map(["main","surnames","all"].map(scope=>[scope,el("scope-"+scope)]));
+const mainBoardGroup=new Set([groupByPerson.get(homePerson)]);
+let boardScope="main";
+const buttons=new Map();
+function setBoardScope(scope){
+  boardScope=scope;
+  for(const [key,control] of scopeControls)control.setAttribute("aria-pressed",String(key===scope));
+}
+setBoardScope(boardScope);
+const buildVisibleBoard=()=>familyBoard(boardScope==="all"?null:boardScope==="surnames"?matchingBoardGroups:mainBoardGroup);
 let diagram=buildVisibleBoard();
 let zoom=1, primed=false, activeCard=null, showDetail=false;
 const bound=(v,a,b)=>Math.max(a,Math.min(v,b));
@@ -1208,14 +1221,16 @@ function renderBoardDetail(id){
 }
 function revealBoardGroup(id){
   // A direct link or an explicit search selection must never open a blank
-  // card. Make the expanded filter state visible in the checkbox as well.
+  // card. Expand only to the smallest scope that contains the selected group.
   if(!id||diagram.position.has(id))return;
-  groupToggle.checked=true;
+  setBoardScope(matchingBoardGroups.has(groupByPerson.get(id))?"surnames":"all");
   diagram=buildVisibleBoard();
   if(primed){graph();sizeWorld();}
 }
-groupToggle.addEventListener("change",()=>{
+for(const [scope,control] of scopeControls)control.addEventListener("click",()=>{
+  if(scope===boardScope)return;
   const prior=diagram.position.get(selected);
+  setBoardScope(scope);
   diagram=buildVisibleBoard();
   if(!primed)return;
   graph();sizeWorld();
