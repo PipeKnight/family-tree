@@ -26266,6 +26266,12 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5319@
 2 SOUR @S7581@
+1 ASSO @I7844@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7639@
+2 SOUR @S6674@
+2 SOUR @S5319@
 0 @I5924@ INDI
 1 NAME Владимир Дмитриевич /Глинских/
 2 GIVN Владимир Дмитриевич
@@ -51235,6 +51241,7 @@
 1 FAMS @F5932@
 1 SOUR @S6820@
 1 SOUR @S6821@
+1 SOUR @S7639@
 0 @I6790@ INDI
 1 NAME Татиана Георгиева
 2 GIVN Татиана Георгиева
@@ -51249,6 +51256,7 @@
 1 FAMS @F5932@
 1 SOUR @S6820@
 1 SOUR @S6821@
+1 SOUR @S7639@
 0 @I6791@ INDI
 1 NAME Андрей Васильевич /Глинских/
 2 GIVN Андрей Васильевич
@@ -51345,6 +51353,10 @@
 1 CHIL @I6986@
 2 SOUR @S6821@
 1 SOUR @S6821@
+1 CHIL @I7844@
+2 SOUR @S7639@
+3 PAGE Ч. I, л. 767 об.–768, м. № 1
+1 SOUR @S7639@
 0 @F5933@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6792@
@@ -56695,6 +56707,8 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6825@
 1 FAMS @F6008@
+1 SOUR @S7646@
+1 FAMS @F6262@
 0 @I6998@ INDI
 1 NAME Ольга Филипова
 2 GIVN Ольга Филипова
@@ -57494,6 +57508,14 @@
 2 SOUR @S6838@
 1 NOTE Имя в метрике — Агрипина. Отчество и фамилия приведены по отцу.
 1 FAMC @F5960@
+1 DEAT
+2 DATE 8 APR 1889
+2 NOTE 27.03.1889 по старому стилю.
+2 SOUR @S7642@
+1 NOTE Погребение 29.03.1889 по старому стилю.
+1 BURI
+2 DATE 10 APR 1889
+1 SOUR @S7642@
 0 @S6839@ SOUR
 1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Василий Глинских, 1888
 1 PUBL Ф. 6, оп. 7, д. 170, ч. I, л. 325 об., м. № 57. Цифровой образ.
@@ -77617,4 +77639,770 @@
 3 PAGE л. 92 и об., графы 4 и 7
 1 SOUR @S7638@
 1 NOTE В графе 12 бабушка Зои, предположительно Матрена Клюкина. Сторона родства неизвестна.
+0 @S7639@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Василий Глинских, мужской № 1, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. I, л. 767 об.–768. Цифровой образ. Титул на л. 767.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1779928/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1779927/
+1 NOTE Родители — Василий Авдиев Глинских и его законная жена Татиана Георгиева. Рождение в декабре, крещение в январе.
+0 @I7844@ INDI
+1 NAME Василий Васильевич /Глинских/
+2 GIVN Василий Васильевич
+2 SURN Глинских
+2 ROMN Vasiliy Vasilyevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Vasilyevich
+3 SURN Glinskikh
+1 NAME Василий
+2 TYPE aka
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+2 SOUR @S7639@
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7639@
+1 BIRT
+2 DATE 11 JAN 1889
+2 NOTE 30 декабря 1888 г. по старому стилю. Год следует из перехода через Новый год в записи № 1.
+2 SOUR @S7639@
+1 CHR
+2 DATE 13 JAN 1889
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 1 января 1889 г. по старому стилю.
+2 SOUR @S7639@
+1 NOTE Отчество и фамилия по записи об отце. По тем же родителям установлен брат Андрей, родившийся в 1895 году.
+1 FAMC @F5932@
+1 ASSO @I5923@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7639@
+2 SOUR @S6674@
+2 SOUR @S5319@
+2 NOTE В обоих источниках брат Андрея Васильевича Глинских 1895 г. р. В деле 1773 проверить возраст Василия и родителей братьев.
+0 @S7640@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Феодор Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. III, л. 844 об.–845, м. № 22. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1780005/
+1 NOTE 9 и 11 марта. Сын Василия Петрова Глинских. В графе возраста один год.
+0 @S7641@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Григорий Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. III, л. 846 об.–847, м. № 28. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1780007/
+1 NOTE 25 и 27 марта. Сын Александра Глинских. Отчество отца читается предположительно Матфеев.
+0 @S7642@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Агрипина Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. III, л. 846 об.–847, ж. № 10. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1780007/
+1 NOTE 27 и 29 марта. Отец Иоанн Иоаннов Глинских. Возраст 9 месяцев согласуется с рождением 18 июня 1888 г., ж. № 47.
+0 @S7643@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. III, л. 850 об.–851, м. № 40. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1780011/
+1 NOTE 5 и 7 мая. Сын Агапа Васильева Глинских, четыре недели. Чтение имени отца проверить. Мать не названа.
+0 @S7644@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Агрипина Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. III, л. 855 об.–856, ж. № 36. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1780016/
+1 NOTE 6 и 8 июля. Отчество отца Иоаннов. Имя отца предположительно Фотий. Возраст в неделях, ср. близнецов на л. 794 об.
+0 @S7645@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Наталия Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. III, л. 865 об.–866, ж. № 62. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1780026/
+1 NOTE 3 и 5 декабря. Дочь Максима Харитонова Глинских, 3 месяца. Ср. № 84 о рождении.
+0 @S7646@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Николай Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. III, л. 867 об.–868, м. № 78. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1780028/
+1 NOTE 13 и 15 декабря. Сын отставного рядового Алексия Иоаннова Глинских. Совпадают полное имя, статус и приход с № 56 за 1890 г.
+0 @S7647@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Наталия Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. III, л. 868 об.–869, ж. № 70. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1780029/
+1 NOTE 26 и 28 декабря. Отчество отца Алексиев. Имя читается предположительно Антипий. У августовских тёзок другие отцы.
+0 @S7648@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. I, л. 784 об.–785, м. № 39. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1779945/
+1 NOTE 7 апреля. Имена родителей и отчество отца читаются неуверенно. В № 40 об умерших возраст подходит, но запись об отце расходится.
+0 @S7649@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Николай Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. I, л. 786 об.–787, м. № 41. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1779947/
+1 NOTE 1 мая. Петр Исидоров Глинских и его законная жена Анисия Исакиева. Имена матери и отчество отца требуют сверки.
+0 @S7650@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Агрипина и Евфросиния Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. I, л. 794 об.–795, ж. № 66 и 67. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1779955/
+1 NOTE 18 июня. В записи прямо указаны близнецы. Чтение имён родителей Фотий Иоаннов и Лукия Авдиева предварительное.
+0 @S7651@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Наталия Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. I, л. 801 об.–802, ж. № 83. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1779962/
+1 NOTE 14 и 15 августа. Александр Глинских и Анастасия. Отчества родителей предположительно Матфеев и Сергиева.
+0 @S7652@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Наталия Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. I, л. 802 об.–803, ж. № 84. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1779963/
+1 NOTE 15 августа. Максим Харитонов Глинских и Зиновия. Чтение отчества матери Афанасьева предварительное.
+0 @S7653@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Наталия Глинских, 1889
+1 PUBL Ф. 6, оп. 7, д. 179, ч. I, л. 802 об.–803, ж. № 85. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1779963/
+1 NOTE 15 августа. Александр Петров Глинских и Ксения Михайлова. Соседняя запись о другой Наталии.
+0 @I7845@ INDI
+1 NAME Василий Петров /Глинских/
+2 GIVN Василий Петров
+2 SURN Глинских
+2 ROMN Vasiliy Petrov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Petrov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7640@
+1 FAMS @F6259@
+0 @I7846@ INDI
+1 NAME Феодор Васильевич /Глинских/
+2 GIVN Феодор Васильевич
+2 SURN Глинских
+2 ROMN Feodor Vasilyevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Vasilyevich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7640@
+1 FAMC @F6259@
+1 DEAT
+2 DATE 21 MAR 1889
+2 NOTE 09.03.1889 по старому стилю.
+2 SOUR @S7640@
+1 NOTE Погребение 11.03.1889 по старому стилю.
+1 BURI
+2 DATE 23 MAR 1889
+1 SOUR @S7640@
+1 NOTE Фамилия по записи об отце. Отчество образовано от его имени.
+0 @F6259@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7845@
+1 CHIL @I7846@
+2 SOUR @S7640@
+1 SOUR @S7640@
+0 @I7847@ INDI
+1 NAME Александр Матфеев /Глинских/
+2 GIVN Александр Матфеев
+2 SURN Глинских
+2 ROMN Aleksandr Matfeev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Matfeev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7641@
+1 FAMS @F6260@
+1 ASSO @I7864@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7641@
+2 SOUR @S7651@
+0 @I7848@ INDI
+1 NAME Григорий Александрович /Глинских/
+2 GIVN Григорий Александрович
+2 SURN Глинских
+2 ROMN Grigoriy Aleksandrovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Aleksandrovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7641@
+1 FAMC @F6260@
+1 DEAT
+2 DATE 6 APR 1889
+2 NOTE 25.03.1889 по старому стилю.
+2 SOUR @S7641@
+1 NOTE Погребение 27.03.1889 по старому стилю.
+1 BURI
+2 DATE 8 APR 1889
+1 SOUR @S7641@
+1 NOTE Фамилия по записи об отце. Отчество образовано от его имени.
+0 @F6260@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7847@
+1 CHIL @I7848@
+2 SOUR @S7641@
+1 SOUR @S7641@
+0 @I7849@ INDI
+1 NAME Агап Васильев /Глинских/
+2 GIVN Агап Васильев
+2 SURN Глинских
+2 ROMN Agap Vasilev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Agap Vasilev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7643@
+1 FAMS @F6261@
+1 ASSO @I6844@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S7643@
+2 SOUR @S6816@
+0 @I7850@ INDI
+1 NAME Иоанн Агапович /Глинских/
+2 GIVN Иоанн Агапович
+2 SURN Глинских
+2 ROMN Ioann Agapovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Agapovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7643@
+1 FAMC @F6261@
+1 DEAT
+2 DATE 17 MAY 1889
+2 NOTE 05.05.1889 по старому стилю.
+2 SOUR @S7643@
+1 NOTE Погребение 07.05.1889 по старому стилю.
+1 BURI
+2 DATE 19 MAY 1889
+1 SOUR @S7643@
+1 NOTE Фамилия по записи об отце. Отчество образовано от его имени.
+0 @F6261@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7849@
+1 CHIL @I7850@
+2 SOUR @S7643@
+1 SOUR @S7643@
+0 @I7851@ INDI
+1 NAME Николай Алексеевич /Глинских/
+2 GIVN Николай Алексеевич
+2 SURN Глинских
+2 ROMN Nikolay Alekseevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Alekseevich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7646@
+1 FAMC @F6262@
+1 DEAT
+2 DATE 25 DEC 1889
+2 NOTE 13.12.1889 по старому стилю.
+2 SOUR @S7646@
+1 NOTE Погребение 15.12.1889 по старому стилю.
+1 BURI
+2 DATE 27 DEC 1889
+1 SOUR @S7646@
+1 NOTE Фамилия по записи об отце. Отчество образовано от его имени.
+0 @F6262@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6997@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I7851@
+2 SOUR @S7646@
+1 SOUR @S7646@
+0 @I7852@ INDI
+1 NAME Антипий Алексиев /Глинских/
+2 GIVN Антипий Алексиев
+2 SURN Глинских
+2 ROMN Antipiy Aleksiev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Antipiy Aleksiev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7647@
+1 FAMS @F6263@
+0 @I7853@ INDI
+1 NAME Наталия /Глинских/
+2 GIVN Наталия
+2 SURN Глинских
+2 ROMN Nataliya /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7647@
+1 FAMC @F6263@
+1 NAME Наталия Антипиевна /Глинских/
+2 GIVN Наталия Антипиевна
+2 SURN Глинских
+2 ROMN Nataliya Antipievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Antipievna
+3 SURN Glinskikh
+2 TYPE aka
+2 SOUR @S7647@
+2 _NAME_EVIDENCE HYPOTHESIS
+1 NOTE В дополнительном имени отчество предположительное из-за неуверенного чтения имени отца.
+1 DEAT
+2 DATE 7 JAN 1890
+2 NOTE 26.12.1889 по старому стилю.
+2 SOUR @S7647@
+1 NOTE Погребение 28.12.1889 по старому стилю.
+1 BURI
+2 DATE 9 JAN 1890
+1 SOUR @S7647@
+1 NOTE Фамилия по записи об отце.
+0 @F6263@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7852@
+1 CHIL @I7853@
+2 SOUR @S7647@
+1 SOUR @S7647@
+0 @I7854@ INDI
+1 NAME Иаков Акакиев /Глинских/
+2 GIVN Иаков Акакиев
+2 SURN Глинских
+2 ROMN Iakov Akakiev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Iakov Akakiev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7648@
+1 FAMS @F6264@
+0 @I7855@ INDI
+1 NAME Александра
+2 GIVN Александра
+2 ROMN Aleksandra
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7648@
+1 FAMS @F6264@
+0 @I7856@ INDI
+1 NAME Иоанн /Глинских/
+2 GIVN Иоанн
+2 SURN Глинских
+2 ROMN Ioann /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7648@
+1 FAMC @F6264@
+1 NAME Иоанн Яковлевич /Глинских/
+2 GIVN Иоанн Яковлевич
+2 SURN Глинских
+2 ROMN Ioann Yakovlevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Yakovlevich
+3 SURN Glinskikh
+2 TYPE aka
+2 SOUR @S7648@
+2 _NAME_EVIDENCE HYPOTHESIS
+1 NOTE В дополнительном имени отчество предположительное из-за неуверенного чтения имени отца.
+1 BIRT
+2 DATE 19 APR 1889
+2 NOTE 07.04.1889 по старому стилю.
+2 SOUR @S7648@
+1 CHR
+2 DATE 19 APR 1889
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 07.04.1889 по старому стилю.
+2 SOUR @S7648@
+1 NOTE Фамилия по записи об отце.
+0 @F6264@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7854@
+1 WIFE @I7855@
+1 MARR Y
+2 SOUR @S7648@
+1 CHIL @I7856@
+2 SOUR @S7648@
+1 SOUR @S7648@
+0 @I7857@ INDI
+1 NAME Петр Исидоров /Глинских/
+2 GIVN Петр Исидоров
+2 SURN Глинских
+2 ROMN Petr Isidorov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Isidorov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7649@
+1 FAMS @F6265@
+0 @I7858@ INDI
+1 NAME Анисия Исакиева
+2 GIVN Анисия Исакиева
+2 ROMN Anisiya Isakieva
+3 TYPE Cyrillic transliteration
+3 GIVN Anisiya Isakieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7649@
+1 FAMS @F6265@
+0 @I7859@ INDI
+1 NAME Николай Петрович /Глинских/
+2 GIVN Николай Петрович
+2 SURN Глинских
+2 ROMN Nikolay Petrovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Petrovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7649@
+1 FAMC @F6265@
+1 BIRT
+2 DATE 13 MAY 1889
+2 NOTE 01.05.1889 по старому стилю.
+2 SOUR @S7649@
+1 CHR
+2 DATE 13 MAY 1889
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 01.05.1889 по старому стилю.
+2 SOUR @S7649@
+1 NOTE Фамилия по записи об отце. Отчество образовано от его имени.
+0 @F6265@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7857@
+1 WIFE @I7858@
+1 MARR Y
+2 SOUR @S7649@
+1 CHIL @I7859@
+2 SOUR @S7649@
+1 SOUR @S7649@
+0 @I7860@ INDI
+1 NAME Фотий Иоаннов /Глинских/
+2 GIVN Фотий Иоаннов
+2 SURN Глинских
+2 ROMN Fotiy Ioannov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Fotiy Ioannov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7650@
+1 FAMS @F6266@
+0 @I7861@ INDI
+1 NAME Лукия Авдиева
+2 GIVN Лукия Авдиева
+2 ROMN Lukiya Avdieva
+3 TYPE Cyrillic transliteration
+3 GIVN Lukiya Avdieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7650@
+1 FAMS @F6266@
+0 @I7862@ INDI
+1 NAME Агрипина /Глинских/
+2 GIVN Агрипина
+2 SURN Глинских
+2 ROMN Agripina /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Agripina
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7650@
+1 FAMC @F6266@
+1 NAME Агрипина Фотиевна /Глинских/
+2 GIVN Агрипина Фотиевна
+2 SURN Глинских
+2 ROMN Agripina Fotievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Agripina Fotievna
+3 SURN Glinskikh
+2 TYPE aka
+2 SOUR @S7650@
+2 _NAME_EVIDENCE HYPOTHESIS
+1 NOTE В дополнительном имени отчество предположительное из-за неуверенного чтения имени отца.
+1 BIRT
+2 DATE 30 JUN 1889
+2 NOTE 18.06.1889 по старому стилю.
+2 SOUR @S7650@
+1 CHR
+2 DATE 30 JUN 1889
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 18.06.1889 по старому стилю.
+2 SOUR @S7650@
+1 DEAT
+2 DATE 18 JUL 1889
+2 NOTE 06.07.1889 по старому стилю.
+2 SOUR @S7644@
+1 NOTE Погребение 08.07.1889 по старому стилю.
+1 BURI
+2 DATE 20 JUL 1889
+1 SOUR @S7644@
+1 NOTE Фамилия по записи об отце.
+0 @I7863@ INDI
+1 NAME Евфросиния /Глинских/
+2 GIVN Евфросиния
+2 SURN Глинских
+2 ROMN Evfrosiniya /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Evfrosiniya
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7650@
+1 FAMC @F6266@
+1 NAME Евфросиния Фотиевна /Глинских/
+2 GIVN Евфросиния Фотиевна
+2 SURN Глинских
+2 ROMN Evfrosiniya Fotievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Evfrosiniya Fotievna
+3 SURN Glinskikh
+2 TYPE aka
+2 SOUR @S7650@
+2 _NAME_EVIDENCE HYPOTHESIS
+1 NOTE В дополнительном имени отчество предположительное из-за неуверенного чтения имени отца.
+1 BIRT
+2 DATE 30 JUN 1889
+2 NOTE 18.06.1889 по старому стилю.
+2 SOUR @S7650@
+1 CHR
+2 DATE 30 JUN 1889
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 18.06.1889 по старому стилю.
+2 SOUR @S7650@
+1 NOTE Фамилия по записи об отце.
+0 @F6266@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7860@
+1 WIFE @I7861@
+1 MARR Y
+2 SOUR @S7650@
+1 CHIL @I7862@
+2 SOUR @S7650@
+1 CHIL @I7863@
+2 SOUR @S7650@
+1 SOUR @S7650@
+0 @I7864@ INDI
+1 NAME Александр Матфеев /Глинских/
+2 GIVN Александр Матфеев
+2 SURN Глинских
+2 ROMN Aleksandr Matfeev /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Matfeev
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7651@
+1 FAMS @F6267@
+0 @I7865@ INDI
+1 NAME Анастасия Сергиева
+2 GIVN Анастасия Сергиева
+2 ROMN Anastasiya Sergieva
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Sergieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7651@
+1 FAMS @F6267@
+0 @I7866@ INDI
+1 NAME Наталия Александровна /Глинских/
+2 GIVN Наталия Александровна
+2 SURN Глинских
+2 ROMN Nataliya Aleksandrovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Aleksandrovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7651@
+1 FAMC @F6267@
+1 BIRT
+2 DATE 26 AUG 1889
+2 NOTE 14.08.1889 по старому стилю.
+2 SOUR @S7651@
+1 CHR
+2 DATE 27 AUG 1889
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 15.08.1889 по старому стилю.
+2 SOUR @S7651@
+1 NOTE Фамилия по записи об отце. Отчество образовано от его имени.
+0 @F6267@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7864@
+1 WIFE @I7865@
+1 MARR Y
+2 SOUR @S7651@
+1 CHIL @I7866@
+2 SOUR @S7651@
+1 SOUR @S7651@
+0 @I7867@ INDI
+1 NAME Максим Харитонов /Глинских/
+2 GIVN Максим Харитонов
+2 SURN Глинских
+2 ROMN Maksim Kharitonov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Kharitonov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7652@
+1 FAMS @F6268@
+0 @I7868@ INDI
+1 NAME Зиновия Афанасьева
+2 GIVN Зиновия Афанасьева
+2 ROMN Zinoviya Afanasyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Zinoviya Afanasyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 SOUR @S7652@
+1 FAMS @F6268@
+0 @I7869@ INDI
+1 NAME Наталия Максимовна /Глинских/
+2 GIVN Наталия Максимовна
+2 SURN Глинских
+2 ROMN Nataliya Maksimovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Maksimovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7652@
+1 FAMC @F6268@
+1 BIRT
+2 DATE 27 AUG 1889
+2 NOTE 15.08.1889 по старому стилю.
+2 SOUR @S7652@
+1 CHR
+2 DATE 27 AUG 1889
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 15.08.1889 по старому стилю.
+2 SOUR @S7652@
+1 DEAT
+2 DATE 15 DEC 1889
+2 NOTE 03.12.1889 по старому стилю.
+2 SOUR @S7645@
+1 NOTE Погребение 05.12.1889 по старому стилю.
+1 BURI
+2 DATE 17 DEC 1889
+1 SOUR @S7645@
+1 NOTE Фамилия по записи об отце. Отчество образовано от его имени.
+0 @F6268@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7867@
+1 WIFE @I7868@
+1 MARR Y
+2 SOUR @S7652@
+1 CHIL @I7869@
+2 SOUR @S7652@
+1 SOUR @S7652@
+0 @I7870@ INDI
+1 NAME Александр Петров /Глинских/
+2 GIVN Александр Петров
+2 SURN Глинских
+2 ROMN Aleksandr Petrov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Petrov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7653@
+1 FAMS @F6269@
+0 @I7871@ INDI
+1 NAME Ксения Михайлова
+2 GIVN Ксения Михайлова
+2 ROMN Kseniya Mikhaylova
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Mikhaylova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7653@
+1 FAMS @F6269@
+0 @I7872@ INDI
+1 NAME Наталия Александровна /Глинских/
+2 GIVN Наталия Александровна
+2 SURN Глинских
+2 ROMN Nataliya Aleksandrovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Aleksandrovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7653@
+1 FAMC @F6269@
+1 BIRT
+2 DATE 27 AUG 1889
+2 NOTE 15.08.1889 по старому стилю.
+2 SOUR @S7653@
+1 CHR
+2 DATE 27 AUG 1889
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 15.08.1889 по старому стилю.
+2 SOUR @S7653@
+1 NOTE Фамилия по записи об отце. Отчество образовано от его имени.
+0 @F6269@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7870@
+1 WIFE @I7871@
+1 MARR Y
+2 SOUR @S7653@
+1 CHIL @I7872@
+2 SOUR @S7653@
+1 SOUR @S7653@
 0 TRLR
