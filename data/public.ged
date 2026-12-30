@@ -30460,9 +30460,11 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S5459@
+1 SOUR @S7511@
 1 ASSO @I6089@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
+2 SOUR @S7511@
 2 SOUR @S5459@
 2 SOUR @S5460@
 1 FAMS @F5914@
@@ -30491,6 +30493,7 @@
 1 ASSO @I6088@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
+2 SOUR @S7511@
 2 SOUR @S5459@
 2 SOUR @S5460@
 0 @I6090@ INDI
@@ -32478,6 +32481,7 @@
 1 ASSO @I6202@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
+2 SOUR @S7507@
 2 SOUR @S5664@
 2 SOUR @S5649@
 1 ASSO @I6176@
@@ -32607,12 +32611,32 @@
 1 _PUBLIC Y
 1 SOUR @S5664@
 1 BIRT
-2 DATE 1918
+2 DATE 7 OCT 1918
+2 PLAC Артамоново
+2 SOUR @S7507@
 2 SOUR @S5664@
-2 PLAC Артомоново
+3 PAGE Только 1918 год и написание «Артомоново»
+1 DEAT
+2 DATE 30 MAY 2004
+2 SOUR @S7507@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призыв
+2 DATE 22 APR 1941
+2 _PUBLIC_DETAIL Кировский РВК. Новосибирская область указана в районной карточке.
+2 SOUR @S7507@
+2 SOUR @S7508@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Медаль «За боевые заслуги»
+2 DATE 20 AUG 1943
+2 _PUBLIC_DETAIL Старший сержант. 138 озенпрб ПВО Тульского дивизионного района ПВО. Дата награды из районной карточки.
+2 SOUR @S7507@
+2 SOUR @S7508@
 1 EVEN
 2 TYPE Представление к ордену Отечественной войны II степени
 2 DATE 6 APR 1985
+2 SOUR @S7507@
 2 SOUR @S5664@
 1 ASSO @I6176@
 2 RELA Possible identity match
@@ -32623,11 +32647,13 @@
 1 ASSO @I6195@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
+2 SOUR @S7507@
 2 SOUR @S5664@
 2 SOUR @S5649@
 1 ASSO @I6516@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
+2 SOUR @S7507@
 2 SOUR @S5664@
 2 SOUR @S6285@
 0 @I6203@ INDI
@@ -37957,6 +37983,7 @@
 1 ASSO @I6202@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
+2 SOUR @S7507@
 2 SOUR @S6285@
 2 SOUR @S5664@
 0 @I6517@ INDI
@@ -44257,6 +44284,11 @@
 1 NOTE Для проверки года и места рождения матери сопоставить общую картотеку награждённых и картотеку матерей-героинь ГА РФ.
 1 NOTE Путеводитель ГА РФ, т. 7, с. 1140–1141. Личная карточка не просмотрена. Имена детей проверять по наградной анкете.
 1 NOTE https://statearchive.ru/assets/files/Putevoditel-tom7.pdf#page=1140
+1 NOTE ГА РФ, Р-7523, оп. 91. Найдены описания. Номер указа проверить по протоколу № 16 за август 1967 г., д. 125.
+1 NOTE http://opisi.garf.su/default.asp?base=garf&menu=2&v=7&node=655&fond=410&opis=188&delo=1093694
+1 NOTE 11 августа охватывают т. 4 (д. 129, № 1780–1789-VII) и т. 5 (д. 130, № 1790–1824-VII). Наличие указа в них не установлено.
+1 NOTE http://opisi.garf.su/default.asp?base=garf&menu=2&v=7&node=655&fond=410&opis=188&delo=1093698
+1 NOTE http://opisi.garf.su/default.asp?base=garf&menu=2&v=7&node=655&fond=410&opis=188&delo=1093699
 0 @S5531@ SOUR
 1 TITL ГАНО. Р-1020, оп.1, д.852, л.219об, п. 91. Неустроева Евдокия Минеевна
 1 PUBL Скан. колхозница Сузунского района
@@ -45031,6 +45063,8 @@
 1 NOTE Дату вручения охватывают заголовки Р-7523/58/1617 и 1619. Оба дела в читальный зал не выдают. Наличие протокола № 577 неизвестно.
 1 NOTE http://opisi.garf.su/default.asp?base=garf&menu=2&v=7&node=655&cd=22574780&fond=410&opis=168&delo=1038075
 1 NOTE http://opisi.garf.su/default.asp?base=garf&menu=2&v=7&node=655&cd=22574942&fond=410&opis=168&delo=1038077
+1 NOTE Другой протокол № 3 за тот же период в описи 53, д. 63, 130 л. Проверить запись за 24 ноября. Известно только описание.
+1 NOTE http://opisi.garf.su/default.asp?base=garf&menu=2&v=7&node=655&fond=410&opis=144&delo=1034973
 0 @S5666@ SOUR
 1 TITL ГАНО, ф. Р-1020, оп. 1, д. 993, л. 244–246. Караканская МТС, 1957 г.
 1 PUBL Скан. На л. 244 графа 4 означает начало работы по освоению целины. На л. 245 у обоих Неустроевых указан 1953 г.
@@ -73154,4 +73188,66 @@
 2 SOUR @S7381@
 2 SOUR @S7502@
 2 SOUR @S7503@
+0 @S7507@ SOUR
+1 TITL Сузунский мемориал. Ефим Тихонович Неустроев, № 6766
+1 PUBL Районная карточка. Родился 07.10.1918 в с. Артамоново, умер 30.05.2004. Кировский РВК, 22.04.1941. Старшина.
+1 NOTE https://suzun-spr.ru/residents/neustroev_efim-6766/
+1 NOTE Медаль «За боевые заслуги» 20.08.1943 и орден Отечественной войны II степени 06.04.1985. Ссылка карточки на запись № 1512867331.
+1 NOTE https://pamyat-naroda.ru/heroes/podvig-chelovek_yubileinaya_kartoteka1512867331/
+1 NOTE У тракториста Ярковского совхоза совпадают ФИО и дата рождения. Проверить военную службу по его личной карточке.
+1 NOTE В описании сузунского фото совпадает конечный год, но 1945–2004 — крайние даты дела. Сверить портрет и подпись.
+0 @S7508@ SOUR
+1 TITL Ефим Тихонович Неустроев. Медаль «За боевые заслуги»
+1 PUBL Указатель POISK.RE № 17843836. ЦАМО, ф. 33, оп. 682526, д. 1613. Старший сержант, 1918 г. р. Кировский РВК, 22.04.1941.
+1 NOTE https://poisk.re/awards/17843836
+1 NOTE 138 озенпрб ПВО Тульский див. р-н ПВО. Подвиг 13 и 15 июля 1943 г. Дата представления не заполнена. Скан не проверен.
+0 @S7509@ SOUR
+1 TITL Александр Федорович Неустроев. Именной список потерь 45-го Сибирского стрелкового полка
+1 PUBL Указатель РГВИА № 14745682 и выписка проекта. Ф. 16196, оп. 1, д. 803, кадр 10228692, № 325. Пропал без вести 27.04.1915.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie14745682/
+1 NOTE https://gwar.mil.ru/heroes/document/10000693/?page_id=10228692
+1 NOTE В указателе «Шаршинская вол.», Барнаульский уезд Томской губернии. Село не названо.
+0 @S7510@ SOUR
+1 TITL Сузунский мемориал. Александр «Фёлорович» Неустроев, № 8288
+1 PUBL Районная карточка. Стрелок 45-го Сибирского стрелкового полка, пропал без вести 27.04.1915.
+1 NOTE https://suzun-spr.ru/residents/neustroev_alex_fedor-8288/
+1 NOTE Место рождения дано как с. Шарчино Шарчинской волости. Сверить с оригиналом из-за разночтений в отчестве и волости.
+0 @S7511@ SOUR
+1 TITL Сузунский мемориал. Мефодий Степанович Неустроев, № 8308
+1 PUBL Районная карточка. Село Шарчино. Ефрейтор 139-го пехотного Моршанского полка, пропал без вести 28.02.1915.
+1 NOTE https://suzun-spr.ru/residents/neustroev_m_step-8308/
+1 NOTE Отчество и дата относятся к записи о пропаже. В карточке пленного из Шарчина отчество не установлено.
+0 @S7512@ SOUR
+1 TITL Сузунский мемориал. Григорий Неустроев, № 8497
+1 PUBL Районная карточка. Гренадер, пропал без вести 12.11.1914. Указана Битковская волость. Отчества и селения нет.
+1 NOTE https://suzun-spr.ru/residents/neustroev_gri-8497/
+1 NOTE Для сравнения — гренадер с тем же именем и датой в указателе РГВИА № 10225601. Там «Верхн. вол.». Тождество проверить.
+1 NOTE https://gwar.mil.ru/heroes/chelovek_donesenie10225601/
+1 NOTE Ф. 16196, оп. 1, д. 39, кадр 10011839.
+1 NOTE https://gwar.mil.ru/heroes/document/10001218/?page_id=10011839
+0 @I7656@ INDI
+1 NAME Александр Федорович /Неустроев/
+2 GIVN Александр Федорович
+2 SURN Неустроев
+2 ROMN Aleksandr Fedorovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Fedorovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7509@
+1 SOUR @S7510@
+0 @I7657@ INDI
+1 NAME Григорий /Неустроев/
+2 GIVN Григорий
+2 SURN Неустроев
+2 ROMN Grigoriy /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7512@
 0 TRLR
