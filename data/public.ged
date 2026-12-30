@@ -50259,6 +50259,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6659@
+1 SOUR @S7593@
 1 FAMS @F5918@
 0 @I6748@ INDI
 1 NAME Наталия Прокопьева
@@ -50271,6 +50272,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6659@
+1 SOUR @S7593@
 1 FAMS @F5918@
 0 @I6749@ INDI
 1 NAME Николай Петрович /Меринов/
@@ -50875,6 +50877,10 @@
 1 WIFE @I6748@
 1 MARR Y
 2 SOUR @S6659@
+2 SOUR @S7593@
+1 CHIL @I7737@
+2 SOUR @S7593@
+1 SOUR @S7593@
 1 CHIL @I6749@
 2 SOUR @S6659@
 1 SOUR @S6659@
@@ -75532,4 +75538,1574 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7592@
+0 @S7593@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Василий Меринов, 1890
+1 PUBL Ф. 6, оп. 8, д. 100, ч. I, л. 8 об.–9, м. № 19. Цифровой образ метрической книги.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428000/
+1 NOTE По именам обоих супругов и приходу та же пара, что в 1894 г. в записи № 35 о Николае (S6659).
+0 @I7737@ INDI
+1 NAME Василий Петрович /Меринов/
+2 GIVN Василий Петрович
+2 SURN Меринов
+2 ROMN Vasiliy Petrovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Petrovich
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7593@
+1 FAMC @F5918@
+1 BIRT
+2 DATE 3 MAR 1890
+2 NOTE 19.02.1890 по старому стилю.
+2 SOUR @S7593@
+1 CHR
+2 DATE 3 MAR 1890
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 19.02.1890 по старому стилю.
+2 SOUR @S7593@
+1 NOTE Отчество и фамилия по записи об отце.
+0 @S7594@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иоанн Клюкин, 1890
+1 PUBL Ф. 6, оп. 8, д. 100, ч. I, л. 9 об.–10, м. № 22. Цифровой образ метрической книги.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428001/
+1 NOTE Чтение отчества Герасима предварительное. Сверить варианты Силонов и Силанов по браку.
+0 @I7738@ INDI
+1 NAME Герасим Силонов /Клюкин/
+2 GIVN Герасим Силонов
+2 SURN Клюкин
+2 ROMN Gerasim Silonov /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Gerasim Silonov
+3 SURN Klyukin
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7594@
+1 FAMS @F6227@
+0 @I7739@ INDI
+1 NAME Мария Тимофеева
+2 GIVN Мария Тимофеева
+2 ROMN Mariya Timofeeva
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Timofeeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7594@
+1 FAMS @F6227@
+0 @I7740@ INDI
+1 NAME Иоанн Герасимович /Клюкин/
+2 GIVN Иоанн Герасимович
+2 SURN Клюкин
+2 ROMN Ioann Gerasimovich /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Gerasimovich
+3 SURN Klyukin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7594@
+1 FAMC @F6227@
+1 BIRT
+2 DATE 11 MAR 1890
+2 NOTE 27.02.1890 по старому стилю.
+2 SOUR @S7594@
+1 CHR
+2 DATE 12 MAR 1890
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 28.02.1890 по старому стилю.
+2 SOUR @S7594@
+1 NOTE Отчество и фамилия по записи об отце.
+0 @F6227@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7738@
+1 WIFE @I7739@
+1 MARR Y
+2 SOUR @S7594@
+1 CHIL @I7740@
+2 SOUR @S7594@
+3 PAGE л. 9 об.–10, м. № 22
+1 SOUR @S7594@
+0 @S7595@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Василий Глинских, 1890
+1 PUBL Ф. 6, оп. 8, д. 100, ч. I, л. 10 об.–11, м. № 25. Цифровой образ метрической книги.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428002/
+1 NOTE Отчество Иоанна похоже на Аникиев, требуется сверка. Мать читается предположительно.
+1 NOTE Не отождествлён с отцом Геннадия из акта за ноябрь 1924 г. В том акте возможное отчество начинается с «Васи…».
+0 @I7741@ INDI
+1 NAME Иоанн /Глинских/
+2 GIVN Иоанн
+2 SURN Глинских
+2 ROMN Ioann /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7595@
+1 FAMS @F6228@
+0 @I7742@ INDI
+1 NAME Акилина Стефанова
+2 GIVN Акилина Стефанова
+2 ROMN Akilina Stefanova
+3 TYPE Cyrillic transliteration
+3 GIVN Akilina Stefanova
+1 SEX F
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7595@
+1 FAMS @F6228@
+0 @I7743@ INDI
+1 NAME Василий Иванович /Глинских/
+2 GIVN Василий Иванович
+2 SURN Глинских
+2 ROMN Vasiliy Ivanovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Ivanovich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7595@
+1 FAMC @F6228@
+1 BIRT
+2 DATE 17 MAR 1890
+2 NOTE 05.03.1890 по старому стилю.
+2 SOUR @S7595@
+1 CHR
+2 DATE 18 MAR 1890
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 06.03.1890 по старому стилю.
+2 SOUR @S7595@
+1 NOTE Отчество и фамилия по записи об отце.
+0 @F6228@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7741@
+1 WIFE @I7742@
+1 MARR Y
+2 SOUR @S7595@
+1 CHIL @I7743@
+2 SOUR @S7595@
+3 PAGE л. 10 об.–11, м. № 25
+1 SOUR @S7595@
+0 @S7596@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Евдокия Полякова, 1890
+1 PUBL Ф. 6, оп. 8, д. 100, ч. I, л. 10 об.–11, ж. № 13. Цифровой образ метрической книги.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428002/
+1 NOTE Отчество Иосифа требует сверки. Графа рождения помечена «февраля», крещение в марте.
+0 @I7744@ INDI
+1 NAME Иосиф Евсевиев /Поляков/
+2 GIVN Иосиф Евсевиев
+2 SURN Поляков
+2 ROMN Iosif Evseviev /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Iosif Evseviev
+3 SURN Polyakov
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7596@
+1 FAMS @F6229@
+0 @I7745@ INDI
+1 NAME Пелагия Стефанова
+2 GIVN Пелагия Стефанова
+2 ROMN Pelagiya Stefanova
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Stefanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7596@
+1 FAMS @F6229@
+0 @I7746@ INDI
+1 NAME Евдокия Иосифовна /Полякова/
+2 GIVN Евдокия Иосифовна
+2 SURN Полякова
+2 ROMN Evdokiya Iosifovna /Polyakova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Iosifovna
+3 SURN Polyakova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7596@
+1 FAMC @F6229@
+1 BIRT
+2 DATE 9 MAR 1890
+2 NOTE 25.02.1890 по старому стилю.
+2 SOUR @S7596@
+1 CHR
+2 DATE 13 MAR 1890
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 01.03.1890 по старому стилю.
+2 SOUR @S7596@
+1 NOTE Отчество и фамилия по записи об отце.
+0 @F6229@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7744@
+1 WIFE @I7745@
+1 MARR Y
+2 SOUR @S7596@
+1 CHIL @I7746@
+2 SOUR @S7596@
+3 PAGE л. 10 об.–11, ж. № 13
+1 SOUR @S7596@
+0 @S7597@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Василий Поляков, 1890
+1 PUBL Ф. 6, оп. 8, д. 100, ч. I, л. 16 об.–17, м. № 35. Цифровой образ метрической книги.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428008/
+1 NOTE У Евдокии в № 13 другое отчество отца и другая мать.
+0 @I7747@ INDI
+1 NAME Иосиф Димитриев /Поляков/
+2 GIVN Иосиф Димитриев
+2 SURN Поляков
+2 ROMN Iosif Dimitriev /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Iosif Dimitriev
+3 SURN Polyakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7597@
+1 FAMS @F6230@
+0 @I7748@ INDI
+1 NAME Васса Алексиева
+2 GIVN Васса Алексиева
+2 ROMN Vassa Aleksieva
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa Aleksieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7597@
+1 FAMS @F6230@
+0 @I7749@ INDI
+1 NAME Василий Иосифович /Поляков/
+2 GIVN Василий Иосифович
+2 SURN Поляков
+2 ROMN Vasiliy Iosifovich /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Iosifovich
+3 SURN Polyakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7597@
+1 FAMC @F6230@
+1 BIRT
+2 DATE 21 APR 1890
+2 NOTE 09.04.1890 по старому стилю.
+2 SOUR @S7597@
+1 CHR
+2 DATE 22 APR 1890
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 10.04.1890 по старому стилю.
+2 SOUR @S7597@
+1 NOTE Отчество и фамилия по записи об отце.
+0 @F6230@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7747@
+1 WIFE @I7748@
+1 MARR Y
+2 SOUR @S7597@
+1 CHIL @I7749@
+2 SOUR @S7597@
+3 PAGE л. 16 об.–17, м. № 35
+1 SOUR @S7597@
+0 @S7598@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Василий Глинских, 1890
+1 PUBL Ф. 6, оп. 8, д. 100, ч. I, л. 20 об.–21, м. № 45. Цифровой образ метрической книги.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428012/
+1 NOTE На имя сына наложена поздняя помета. Чтение имени, отчества отца и имени матери предварительное.
+1 NOTE Для сверки нужны второй экземпляр и брак родителей. Отец читается Петр, не Василий.
+0 @I7750@ INDI
+1 NAME Петр Филиппов /Глинских/
+2 GIVN Петр Филиппов
+2 SURN Глинских
+2 ROMN Petr Filippov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Filippov
+3 SURN Glinskikh
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7598@
+1 FAMS @F6231@
+0 @I7751@ INDI
+1 NAME Марина Иоаннова
+2 GIVN Марина Иоаннова
+2 ROMN Marina Ioannova
+3 TYPE Cyrillic transliteration
+3 GIVN Marina Ioannova
+1 SEX F
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7598@
+1 FAMS @F6231@
+0 @I7752@ INDI
+1 NAME Василий Петрович /Глинских/
+2 GIVN Василий Петрович
+2 SURN Глинских
+2 ROMN Vasiliy Petrovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Petrovich
+3 SURN Glinskikh
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S7598@
+1 FAMC @F6231@
+1 BIRT
+2 DATE 7 MAY 1890
+2 NOTE 25.04.1890 по старому стилю.
+2 SOUR @S7598@
+1 CHR
+2 DATE 7 MAY 1890
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 25.04.1890 по старому стилю.
+2 SOUR @S7598@
+1 NOTE Отчество и фамилия по записи об отце.
+0 @F6231@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7750@
+1 WIFE @I7751@
+1 MARR Y
+2 SOUR @S7598@
+1 CHIL @I7752@
+2 SOUR @S7598@
+3 PAGE л. 20 об.–21, м. № 45
+1 SOUR @S7598@
+0 @S7599@ SOUR
+1 TITL Верхний Тагил. Виталий Поляков, 1924, л. 104 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 104 и об. Запись о рождении № 106. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440848/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440849/
+1 NOTE Чтение имён сына и матери предварительное, возможна Мария. Заявительница Любовь названа тётей.
+1 NOTE Сторона родства не указана. Фамилию заявительницы нужно сверить. Графа 11 — трое родившихся, один жив.
+0 @I7753@ INDI
+1 NAME Василий /Поляков/
+2 GIVN Василий
+2 SURN Поляков
+2 ROMN Vasiliy /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+3 SURN Polyakov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7599@
+1 FAMS @F6232@
+0 @I7754@ INDI
+1 NAME Марина
+2 GIVN Марина
+2 ROMN Marina
+3 TYPE Cyrillic transliteration
+3 GIVN Marina
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7599@
+1 FAMS @F6232@
+0 @I7755@ INDI
+1 NAME Виталий Васильевич /Поляков/
+2 GIVN Виталий Васильевич
+2 SURN Поляков
+2 ROMN Vitaliy Vasilyevich /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vitaliy Vasilyevich
+3 SURN Polyakov
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7599@
+1 FAMC @F6232@
+1 BIRT
+2 DATE 1924
+0 @F6232@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7753@
+1 WIFE @I7754@
+1 CHIL @I7755@
+2 SOUR @S7599@
+3 PAGE л. 104 и об.
+1 SOUR @S7599@
+1 NOTE Любовь названа тётей в графе заявителя. Сторона родства не установлена.
+0 @S7600@ SOUR
+1 TITL Верхний Тагил. Павел Меринов, 1924, л. 114 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 114 и об. Запись о рождении № 116. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440868/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440869/
+1 NOTE Акт составлен 11 марта. Заявитель — отец. У родителей трое родившихся, двое живы.
+1 NOTE Возраст Петра похож на 29, последняя цифра неясна. У матери, вероятно, 22.
+0 @I7756@ INDI
+1 NAME Петр /Меринов/
+2 GIVN Петр
+2 SURN Меринов
+2 ROMN Petr /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Merinov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7600@
+1 FAMS @F6233@
+0 @I7757@ INDI
+1 NAME Валентина
+2 GIVN Валентина
+2 ROMN Valentina
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7600@
+1 FAMS @F6233@
+0 @I7758@ INDI
+1 NAME Павел Петрович /Меринов/
+2 GIVN Павел Петрович
+2 SURN Меринов
+2 ROMN Pavel Petrovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Petrovich
+3 SURN Merinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7600@
+1 FAMC @F6233@
+1 BIRT
+2 DATE 1924
+0 @F6233@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7756@
+1 WIFE @I7757@
+1 CHIL @I7758@
+2 SOUR @S7600@
+3 PAGE л. 114 и об.
+1 SOUR @S7600@
+0 @S7601@ SOUR
+1 TITL Верхний Тагил. Владимир Маслянников, 1924, л. 140 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 140 и об. Запись о рождении № 143. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440920/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440921/
+1 NOTE В графах пола и имени есть исправления. По исправленному тексту Владимир Маслянников. У родителей похоже на Масленниковы.
+1 NOTE Имя отца перекрыто пометой. Имя матери читается предварительно.
+0 @I7759@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7601@
+1 FAMS @F6234@
+0 @I7760@ INDI
+1 NAME Наталья
+2 GIVN Наталья
+2 ROMN Natalya
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7601@
+1 FAMS @F6234@
+0 @I7761@ INDI
+1 NAME Владимир /Маслянников/
+2 GIVN Владимир
+2 SURN Маслянников
+2 ROMN Vladimir /Maslyannikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir
+3 SURN Maslyannikov
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7601@
+1 FAMC @F6234@
+1 BIRT
+2 DATE 1924
+0 @F6234@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7759@
+1 WIFE @I7760@
+1 CHIL @I7761@
+2 SOUR @S7601@
+3 PAGE л. 140 и об.
+1 SOUR @S7601@
+0 @S7602@ SOUR
+1 TITL Верхний Тагил. Фаина Глинских, 1924, л. 174 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 174 и об. Запись о рождении № 180?. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440976/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1440977/
+1 NOTE Родителям 34 и 26 лет. У отца возможно Михаил или Тихон, имена обоих требуют сверки. Месяц читается предположительно.
+1 NOTE Графа 11 — первый ребёнок. Имя Иван в графе заявителя не перенесено в графу отца.
+0 @I7762@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7602@
+1 FAMS @F6235@
+0 @I7763@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7602@
+1 FAMS @F6235@
+0 @I7764@ INDI
+1 NAME Фаина /Глинских/
+2 GIVN Фаина
+2 SURN Глинских
+2 ROMN Faina /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Faina
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7602@
+1 FAMC @F6235@
+1 BIRT
+2 DATE 1924
+0 @F6235@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7762@
+1 WIFE @I7763@
+1 CHIL @I7764@
+2 SOUR @S7602@
+3 PAGE л. 174 и об.
+1 SOUR @S7602@
+0 @S7603@ SOUR
+1 TITL Верхний Тагил. Геннадий Глинских, 1924, л. 203 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 203 и об. Запись о рождении № 285. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441026/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441027/
+1 NOTE Слабая запись. Чтение имён сына и матери предварительное. Графа 11 — двое родившихся, двое живы.
+1 NOTE В ноябрьской записи о Геннадии (S7581) другой отец и другая дата рождения.
+0 @I7765@ INDI
+1 NAME Иван /Глинских/
+2 GIVN Иван
+2 SURN Глинских
+2 ROMN Ivan /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7603@
+1 FAMS @F6236@
+0 @I7766@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7603@
+1 FAMS @F6236@
+0 @I7767@ INDI
+1 NAME Геннадий Иванович /Глинских/
+2 GIVN Геннадий Иванович
+2 SURN Глинских
+2 ROMN Gennadiy Ivanovich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Gennadiy Ivanovich
+3 SURN Glinskikh
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7603@
+1 FAMC @F6236@
+1 BIRT
+2 DATE 1924
+0 @F6236@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7765@
+1 WIFE @I7766@
+1 CHIL @I7767@
+2 SOUR @S7603@
+3 PAGE л. 203 и об.
+1 SOUR @S7603@
+0 @S7604@ SOUR
+1 TITL Верхний Тагил. Анна Меринова, 1924, л. 205 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 205 и об. Запись о рождении № 287. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441030/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441031/
+1 NOTE Сокращение «Ал-др» раскрыто предположительно. Имя матери и чтение имени дочери требуют сверки. Графа 11 — первый ребёнок.
+0 @I7768@ INDI
+1 NAME Александр /Меринов/
+2 GIVN Александр
+2 SURN Меринов
+2 ROMN Aleksandr /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Merinov
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7604@
+1 FAMS @F6237@
+0 @I7769@ INDI
+1 NAME Анастасия
+2 GIVN Анастасия
+2 ROMN Anastasiya
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7604@
+1 FAMS @F6237@
+0 @I7770@ INDI
+1 NAME Анна Александровна /Меринова/
+2 GIVN Анна Александровна
+2 SURN Меринова
+2 ROMN Anna Aleksandrovna /Merinova/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Aleksandrovna
+3 SURN Merinova
+1 SEX F
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7604@
+1 FAMC @F6237@
+1 BIRT
+2 DATE 1924
+0 @F6237@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7768@
+1 WIFE @I7769@
+1 CHIL @I7770@
+2 SOUR @S7604@
+3 PAGE л. 205 и об.
+1 SOUR @S7604@
+0 @S7605@ SOUR
+1 TITL Верхний Тагил. Зина Глинских, 1924, л. 215 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 215 и об. Запись о рождении № 293. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441045/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441046/
+1 NOTE Имя дочери оставлено в краткой форме. Возраст отца 22, матери 19 лет. Чтение имени матери предварительное.
+1 NOTE Первый ребёнок. Возраст Василия расходится с возрастом отца Геннадия на л. 271.
+0 @I7771@ INDI
+1 NAME Василий /Глинских/
+2 GIVN Василий
+2 SURN Глинских
+2 ROMN Vasiliy /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7605@
+1 FAMS @F6238@
+0 @I7772@ INDI
+1 NAME Татьяна
+2 GIVN Татьяна
+2 ROMN Tatyana
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7605@
+1 FAMS @F6238@
+0 @I7773@ INDI
+1 NAME Зина Васильевна /Глинских/
+2 GIVN Зина Васильевна
+2 SURN Глинских
+2 ROMN Zina Vasilyevna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Zina Vasilyevna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7605@
+1 FAMC @F6238@
+1 BIRT
+2 DATE 1924
+0 @F6238@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7771@
+1 WIFE @I7772@
+1 CHIL @I7773@
+2 SOUR @S7605@
+3 PAGE л. 215 и об.
+1 SOUR @S7605@
+0 @S7606@ SOUR
+1 TITL Верхний Тагил. Надежда Глинских, 1924, л. 221 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 221 и об. Запись о рождении № 299. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441057/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441058/
+1 NOTE Чтение имени отца по сокращению предварительное. Имя матери пока не разобрано надёжно.
+1 NOTE В графе возраста читаются 49 и 42, в графе 11 предположительно одиннадцать рождений, семеро живы.
+0 @I7774@ INDI
+1 NAME Дмитрий /Глинских/
+2 GIVN Дмитрий
+2 SURN Глинских
+2 ROMN Dmitriy /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy
+3 SURN Glinskikh
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7606@
+1 FAMS @F6239@
+0 @I7775@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7606@
+1 FAMS @F6239@
+0 @I7776@ INDI
+1 NAME Надежда Дмитриевна /Глинских/
+2 GIVN Надежда Дмитриевна
+2 SURN Глинских
+2 ROMN Nadezhda Dmitrievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Dmitrievna
+3 SURN Glinskikh
+1 SEX F
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7606@
+1 FAMC @F6239@
+1 BIRT
+2 DATE 1924
+0 @F6239@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7774@
+1 WIFE @I7775@
+1 CHIL @I7776@
+2 SOUR @S7606@
+3 PAGE л. 221 и об.
+1 SOUR @S7606@
+0 @S7607@ SOUR
+1 TITL Верхний Тагил. Зинаида Полякова, 1924, л. 233 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 233 и об. Запись о рождении № 311. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441080/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441081/
+1 NOTE Имя матери прочитано по сокращению. В графе 11 три рождения, трое живы.
+0 @I7777@ INDI
+1 NAME Иван /Поляков/
+2 GIVN Иван
+2 SURN Поляков
+2 ROMN Ivan /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+3 SURN Polyakov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7607@
+1 FAMS @F6240@
+0 @I7778@ INDI
+1 NAME Екатерина
+2 GIVN Екатерина
+2 ROMN Ekaterina
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7607@
+1 FAMS @F6240@
+0 @I7779@ INDI
+1 NAME Зинаида Ивановна /Полякова/
+2 GIVN Зинаида Ивановна
+2 SURN Полякова
+2 ROMN Zinaida Ivanovna /Polyakova/
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida Ivanovna
+3 SURN Polyakova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7607@
+1 FAMC @F6240@
+1 BIRT
+2 DATE 1924
+0 @F6240@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7777@
+1 WIFE @I7778@
+1 CHIL @I7779@
+2 SOUR @S7607@
+3 PAGE л. 233 и об.
+1 SOUR @S7607@
+0 @S7608@ SOUR
+1 TITL Верхний Тагил. Сергей Меринов, 1924, л. 248 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 248 и об. Запись о рождении № 326. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441109/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441110/
+1 NOTE Имя сына и раскрытие сокращения имени матери требуют сверки. Возраст родителей читается как 39 и 38 лет.
+1 NOTE В графе 11 восемь рождений, шестеро живы. У Павла на л. 114 другая мать и другой возраст отца.
+0 @I7780@ INDI
+1 NAME Петр /Меринов/
+2 GIVN Петр
+2 SURN Меринов
+2 ROMN Petr /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Merinov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7608@
+1 FAMS @F6241@
+0 @I7781@ INDI
+1 NAME Александра
+2 GIVN Александра
+2 ROMN Aleksandra
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7608@
+1 FAMS @F6241@
+0 @I7782@ INDI
+1 NAME Сергей Петрович /Меринов/
+2 GIVN Сергей Петрович
+2 SURN Меринов
+2 ROMN Sergey Petrovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Petrovich
+3 SURN Merinov
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7608@
+1 FAMC @F6241@
+1 BIRT
+2 DATE 1924
+0 @F6241@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7780@
+1 WIFE @I7781@
+1 CHIL @I7782@
+2 SOUR @S7608@
+3 PAGE л. 248 и об.
+1 SOUR @S7608@
+0 @S7609@ SOUR
+1 TITL Верхний Тагил. Александра Глинских, 1924, л. 287 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 287 и об. Запись о рождении № 362. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441182/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441183/
+1 NOTE После имени Дмитрия видно «Пет…». Отец 42 лет, мать 38. Десять рождений, пятеро живы. Чтение имени матери по сокращению.
+0 @I7783@ INDI
+1 NAME Дмитрий /Глинских/
+2 GIVN Дмитрий
+2 SURN Глинских
+2 ROMN Dmitriy /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7609@
+1 FAMS @F6242@
+0 @I7784@ INDI
+1 NAME Наталья
+2 GIVN Наталья
+2 ROMN Natalya
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7609@
+1 FAMS @F6242@
+0 @I7785@ INDI
+1 NAME Александра Дмитриевна /Глинских/
+2 GIVN Александра Дмитриевна
+2 SURN Глинских
+2 ROMN Aleksandra Dmitrievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Dmitrievna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7609@
+1 FAMC @F6242@
+1 BIRT
+2 DATE 1924
+0 @F6242@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7783@
+1 WIFE @I7784@
+1 CHIL @I7785@
+2 SOUR @S7609@
+3 PAGE л. 287 и об.
+1 SOUR @S7609@
+0 @S7610@ SOUR
+1 TITL Верхний Тагил. Зинаида Полякова, 1924, л. 292 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 292 и об. Запись о рождении № 367. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441192/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441193/
+1 NOTE Запись в ноябре. Поздняя помета закрывает часть имени дочери и дату, чтение предварительное. Родителям 27 и 19 лет.
+0 @I7786@ INDI
+1 NAME Тимофей /Поляков/
+2 GIVN Тимофей
+2 SURN Поляков
+2 ROMN Timofey /Polyakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey
+3 SURN Polyakov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7610@
+1 FAMS @F6243@
+0 @I7787@ INDI
+1 NAME Наталья
+2 GIVN Наталья
+2 ROMN Natalya
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7610@
+1 FAMS @F6243@
+0 @I7788@ INDI
+1 NAME Зинаида Тимофеевна /Полякова/
+2 GIVN Зинаида Тимофеевна
+2 SURN Полякова
+2 ROMN Zinaida Timofeevna /Polyakova/
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida Timofeevna
+3 SURN Polyakova
+1 SEX F
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7610@
+1 FAMC @F6243@
+1 BIRT
+2 DATE 1924
+0 @F6243@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7786@
+1 WIFE @I7787@
+1 CHIL @I7788@
+2 SOUR @S7610@
+3 PAGE л. 292 и об.
+1 SOUR @S7610@
+0 @S7611@ SOUR
+1 TITL Верхний Тагил. Иван Масленников, 1924, л. 293 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 293 и об. Запись о рождении № 368. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441194/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441195/
+1 NOTE Чтение фамилии по двум графам, возможен вариант Мосленников. Имя отца перекрыто пометой, у матери возможно «Таня».
+1 NOTE Отчество сына условно. Родителям 24 и 25 лет. По обороту четверо родившихся, двое живы. С Петром Павловичем не отождествлён.
+0 @I7789@ INDI
+1 NAME Петр /Масленников/
+2 GIVN Петр
+2 SURN Масленников
+2 ROMN Petr /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr
+3 SURN Maslennikov
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7611@
+1 FAMS @F6244@
+0 @I7790@ INDI
+1 NAME Таня
+2 GIVN Таня
+2 ROMN Tanya
+3 TYPE Cyrillic transliteration
+3 GIVN Tanya
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7611@
+1 FAMS @F6244@
+0 @I7791@ INDI
+1 NAME Иван Петрович /Масленников/
+2 GIVN Иван Петрович
+2 SURN Масленников
+2 ROMN Ivan Petrovich /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Petrovich
+3 SURN Maslennikov
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7611@
+1 FAMC @F6244@
+1 BIRT
+2 DATE 1924
+0 @F6244@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7789@
+1 WIFE @I7790@
+1 CHIL @I7791@
+2 SOUR @S7611@
+3 PAGE л. 293 и об.
+1 SOUR @S7611@
+0 @S7612@ SOUR
+1 TITL Верхний Тагил. Михаил Глинских, 1924, л. 300 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 300 и об. Запись о рождении № 375. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441208/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441209/
+1 NOTE Имя отца закрыто, возможно Евгений. Мать и имя сына прочитаны предположительно. Возраст 27 и 23.
+0 @I7792@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7612@
+1 FAMS @F6245@
+0 @I7793@ INDI
+1 NAME Евдокия
+2 GIVN Евдокия
+2 ROMN Evdokiya
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7612@
+1 FAMS @F6245@
+0 @I7794@ INDI
+1 NAME Михаил /Глинских/
+2 GIVN Михаил
+2 SURN Глинских
+2 ROMN Mikhail /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail
+3 SURN Glinskikh
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7612@
+1 FAMC @F6245@
+1 BIRT
+2 DATE 1924
+0 @F6245@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7792@
+1 WIFE @I7793@
+1 CHIL @I7794@
+2 SOUR @S7612@
+3 PAGE л. 300 и об.
+1 SOUR @S7612@
+0 @S7613@ SOUR
+1 TITL Верхний Тагил. Александр Глинских, 1924, л. 307 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 307 и об. Запись о рождении № 382. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441222/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441223/
+1 NOTE Через имя отца проходит помета. Чтение Алексей и отчество сына требуют проверки. Родителям 44 и 27.
+1 NOTE Числа на обороте похожи на 4 и 5. Противоречие оставлено открытым.
+0 @I7795@ INDI
+1 NAME Алексей /Глинских/
+2 GIVN Алексей
+2 SURN Глинских
+2 ROMN Aleksey /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey
+3 SURN Glinskikh
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7613@
+1 FAMS @F6246@
+0 @I7796@ INDI
+1 NAME Клавдия
+2 GIVN Клавдия
+2 ROMN Klavdiya
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7613@
+1 FAMS @F6246@
+0 @I7797@ INDI
+1 NAME Александр Алексеевич /Глинских/
+2 GIVN Александр Алексеевич
+2 SURN Глинских
+2 ROMN Aleksandr Alekseevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Alekseevich
+3 SURN Glinskikh
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7613@
+1 FAMC @F6246@
+1 BIRT
+2 DATE 1924
+0 @F6246@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7795@
+1 WIFE @I7796@
+1 CHIL @I7797@
+2 SOUR @S7613@
+3 PAGE л. 307 и об.
+1 SOUR @S7613@
+0 @S7614@ SOUR
+1 TITL Верхний Тагил. Михаил Меринов, 1924, л. 313 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 313 и об. Запись о рождении № 388. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441234/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441235/
+1 NOTE Чтение имён предварительное. Имя отца можно прочесть и как Макар. Возраст 26 и 22 года. В графе 11 три рождения, двое живы.
+0 @I7798@ INDI
+1 NAME Максим /Меринов/
+2 GIVN Максим
+2 SURN Меринов
+2 ROMN Maksim /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim
+3 SURN Merinov
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7614@
+1 FAMS @F6247@
+0 @I7799@ INDI
+1 NAME Любовь
+2 GIVN Любовь
+2 ROMN Lyubov
+3 TYPE Cyrillic transliteration
+3 GIVN Lyubov
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7614@
+1 FAMS @F6247@
+0 @I7800@ INDI
+1 NAME Михаил Максимович /Меринов/
+2 GIVN Михаил Максимович
+2 SURN Меринов
+2 ROMN Mikhail Maksimovich /Merinov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Maksimovich
+3 SURN Merinov
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7614@
+1 FAMC @F6247@
+1 BIRT
+2 DATE 1924
+0 @F6247@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7798@
+1 WIFE @I7799@
+1 CHIL @I7800@
+2 SOUR @S7614@
+3 PAGE л. 313 и об.
+1 SOUR @S7614@
+0 @S7615@ SOUR
+1 TITL Верхний Тагил. Николай Клюкин, 1924, л. 332 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 332 и об. Запись о рождении № 408. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441272/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441273/
+1 NOTE Мать записана отдельно под фамилией Клюкина. Фамилия отца неясна, возможное чтение Крючков. Родителям по 24 года.
+1 NOTE У ребёнка фамилия Клюкин. Это не устанавливает девичью фамилию матери или брак. На обороте первый ребёнок.
+0 @I7801@ INDI
+1 NAME Яков
+2 GIVN Яков
+2 ROMN Yakov
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7615@
+1 FAMS @F6248@
+0 @I7802@ INDI
+1 NAME Елена /Клюкина/
+2 GIVN Елена
+2 SURN Клюкина
+2 ROMN Elena /Klyukina/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena
+3 SURN Klyukina
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7615@
+1 FAMS @F6248@
+0 @I7803@ INDI
+1 NAME Николай Яковлевич /Клюкин/
+2 GIVN Николай Яковлевич
+2 SURN Клюкин
+2 ROMN Nikolay Yakovlevich /Klyukin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Yakovlevich
+3 SURN Klyukin
+1 SEX M
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7615@
+1 FAMC @F6248@
+1 BIRT
+2 DATE 1924
+0 @F6248@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7801@
+1 WIFE @I7802@
+1 CHIL @I7803@
+2 SOUR @S7615@
+3 PAGE л. 332 и об.
+1 SOUR @S7615@
+0 @S7616@ SOUR
+1 TITL Верхний Тагил. Нина Глинских, 1924, л. 336 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 336 и об. Запись о рождении № 412. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441280/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441281/
+1 NOTE Родителям 30 и 24 года. На обороте две двойки. На л. 69 у Андрея того же возраста иное чтение имени и возраста матери.
+0 @I7804@ INDI
+1 NAME Андрей /Глинских/
+2 GIVN Андрей
+2 SURN Глинских
+2 ROMN Andrey /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7616@
+1 FAMS @F6249@
+0 @I7805@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7616@
+1 FAMS @F6249@
+0 @I7806@ INDI
+1 NAME Нина Андреевна /Глинских/
+2 GIVN Нина Андреевна
+2 SURN Глинских
+2 ROMN Nina Andreevna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina Andreevna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7616@
+1 FAMC @F6249@
+1 BIRT
+2 DATE 1924
+0 @F6249@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7804@
+1 WIFE @I7805@
+1 CHIL @I7806@
+2 SOUR @S7616@
+3 PAGE л. 336 и об.
+1 SOUR @S7616@
+0 @S7617@ SOUR
+1 TITL Верхний Тагил. Тамара Глинских, 1924, л. 337 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 337 и об. Запись о рождении № 413. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441282/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441283/
+1 NOTE Возраст 31 и 25 лет. Чтение имени матери по сокращению. Трое родившихся, трое живы.
+0 @I7807@ INDI
+1 NAME Степан /Глинских/
+2 GIVN Степан
+2 SURN Глинских
+2 ROMN Stepan /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7617@
+1 FAMS @F6250@
+0 @I7808@ INDI
+1 NAME Евдокия
+2 GIVN Евдокия
+2 ROMN Evdokiya
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7617@
+1 FAMS @F6250@
+0 @I7809@ INDI
+1 NAME Тамара Степановна /Глинских/
+2 GIVN Тамара Степановна
+2 SURN Глинских
+2 ROMN Tamara Stepanovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Tamara Stepanovna
+3 SURN Glinskikh
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7617@
+1 FAMC @F6250@
+1 BIRT
+2 DATE 1924
+0 @F6250@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7807@
+1 WIFE @I7808@
+1 CHIL @I7809@
+2 SOUR @S7617@
+3 PAGE л. 337 и об.
+1 SOUR @S7617@
+0 @S7618@ SOUR
+1 TITL Верхний Тагил. Фаина Глинских, 1924, л. 349 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 349 и об. Запись о рождении № 425. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441306/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441307/
+1 NOTE Фамилия и имя дочери требуют сверки с другим экземпляром. Родителям 27 и 18 лет. На обороте предположительно первенец.
+1 NOTE Девичья фамилия Ольги не установлена. Доказательств, что она дочь Павла Масленникова, нет.
+0 @I7810@ INDI
+1 NAME Дмитрий /Глинских/
+2 GIVN Дмитрий
+2 SURN Глинских
+2 ROMN Dmitriy /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy
+3 SURN Glinskikh
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7618@
+1 FAMS @F6251@
+0 @I7811@ INDI
+1 NAME Ольга
+2 GIVN Ольга
+2 ROMN Olga
+3 TYPE Cyrillic transliteration
+3 GIVN Olga
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7618@
+1 FAMS @F6251@
+0 @I7812@ INDI
+1 NAME Фаина Дмитриевна /Глинских/
+2 GIVN Фаина Дмитриевна
+2 SURN Глинских
+2 ROMN Faina Dmitrievna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Faina Dmitrievna
+3 SURN Glinskikh
+1 SEX F
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7618@
+1 FAMC @F6251@
+1 BIRT
+2 DATE 1924
+0 @F6251@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7810@
+1 WIFE @I7811@
+1 CHIL @I7812@
+2 SOUR @S7618@
+3 PAGE л. 349 и об.
+1 SOUR @S7618@
+0 @S7619@ SOUR
+1 TITL Верхний Тагил. Зинаида Глинских, 1924, л. 257 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 257 и об. Запись о рождении № 335. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441127/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441128/
+1 NOTE Чтение имени дочери и дня рождения (27?) предварительное. Родителям 29 и 22 года. Двое родившихся, оба живы.
+0 @I7813@ INDI
+1 NAME Иван /Глинских/
+2 GIVN Иван
+2 SURN Глинских
+2 ROMN Ivan /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+3 SURN Glinskikh
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7619@
+1 FAMS @F6252@
+0 @I7814@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7619@
+1 FAMS @F6252@
+0 @I7815@ INDI
+1 NAME Зинаида Ивановна /Глинских/
+2 GIVN Зинаида Ивановна
+2 SURN Глинских
+2 ROMN Zinaida Ivanovna /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida Ivanovna
+3 SURN Glinskikh
+1 SEX F
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7619@
+1 FAMC @F6252@
+1 BIRT
+2 DATE 1924
+0 @F6252@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7813@
+1 WIFE @I7814@
+1 CHIL @I7815@
+2 SOUR @S7619@
+3 PAGE л. 257 и об.
+1 SOUR @S7619@
+0 @S7620@ SOUR
+1 TITL Верхний Тагил. Нина Полякова, 1924, л. 276 и об.
+1 PUBL ГАСО, ф. Р-2921, оп. 1, д. 1400, л. 276 и об. Запись о рождении № 351. Цифровой образ.
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441161/
+1 NOTE https://metriki.gaso-ural.ru/show/images/1441162/
+1 NOTE Имя отца пока неясно, возможно Егор. У матери «Ал-дра». Родителям 34 и 32 года. Шесть рождений, трое живы.
+0 @I7816@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7620@
+1 FAMS @F6253@
+0 @I7817@ INDI
+1 NAME Александра
+2 GIVN Александра
+2 ROMN Aleksandra
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra
+1 _NAME_EVIDENCE HYPOTHESIS
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7620@
+1 FAMS @F6253@
+0 @I7818@ INDI
+1 NAME Нина /Полякова/
+2 GIVN Нина
+2 SURN Полякова
+2 ROMN Nina /Polyakova/
+3 TYPE Cyrillic transliteration
+3 GIVN Nina
+3 SURN Polyakova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S7620@
+1 FAMC @F6253@
+1 BIRT
+2 DATE 1924
+0 @F6253@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7816@
+1 WIFE @I7817@
+1 CHIL @I7818@
+2 SOUR @S7620@
+3 PAGE л. 276 и об.
+1 SOUR @S7620@
+0 @I7819@ INDI
+1 NAME Любовь
+2 GIVN Любовь
+2 ROMN Lyubov
+3 TYPE Cyrillic transliteration
+3 GIVN Lyubov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7599@
 0 TRLR
