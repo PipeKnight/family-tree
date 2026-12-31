@@ -153,6 +153,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Козьмич Волков | Aleksandr Kozmich Volkov | Волков Александр Козьмич |
 | Александр Константинович Безсонов | Aleksandr Konstantinovich Bezsonov | Безсонов Александр Константинович |
 | Александр Константинович Бессонов | Aleksandr Konstantinovich Bessonov | Бессонов Александр Константинович |
+| Александр Константинович Неустроев | Aleksandr Konstantinovich Neustroev | Неустроев Александр Константинович |
 | Александр Ларионов | Aleksandr Larionov |  |
 | Александр Леонидович Арсенов | Aleksandr Leonidovich Arsenov | Арсенов Александр Леонидович |
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
@@ -569,6 +570,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Валентина | Valentina |  |
 | Валентина А Неустроева | Valentina A Neustroeva | Неустроева Валентина А |
 | Валентина Александровна Малькова | Valentina Aleksandrovna Malkova | Малькова Валентина Александровна |
+| Валентина Александровна Неустроева | Valentina Aleksandrovna Neustroeva | Неустроева Валентина Александровна |
 | Валентина Алексеевна Кулагина | Valentina Alekseevna Kulagina | Кулагина Валентина Алексеевна |
 | Валентина Антоновна Неустроева | Valentina Antonovna Neustroeva | Неустроева Валентина Антоновна |
 | Валентина Васильевна Клюкова | Valentina Vasilyevna Klyukova | Клюкова Валентина Васильевна |
@@ -1033,7 +1035,6 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дорофей | Dorofey |  |
 | Дорофей Михайлович | Dorofey Mikhaylovich |  |
 | Дорофей Феодоров | Dorofey Feodorov |  |
-| Е А Неустроева | E A Neustroeva | Неустроева Е А |
 | Е Илясова | E Ilyasova |  |
 | Евгений | Evgeniy |  |
 | Евгений Александрович Арсенов | Evgeniy Aleksandrovich Arsenov | Арсенов Евгений Александрович |
