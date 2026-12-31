@@ -378,6 +378,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Андрей Пимонович Неустроев | Andrey Pimonovich Neustroev | Неустроев Андрей Пимонович |
 | Андрей Покровский |  |  |
 | Андрей Поликарпович Чернышов | Andrey Polikarpovich Chernyshov | Чернышов Андрей Поликарпович |
+| Андрей Семёнов Яковлев | Andrey Semyonov Yakovlev | Яковлев Андрей Семёнов |
 | Андрей Сидоров Сапожников | Andrey Sidorov Sapozhnikov | Сапожников Андрей Сидоров |
 | Андрей Фадеевич Богомолов | Andrey Fadeevich Bogomolov | Богомолов Андрей Фадеевич |
 | Андрей Яковлевич | Andrey Yakovlevich |  |
@@ -1572,6 +1573,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иоанн Александрович Глинских | Ioann Aleksandrovich Glinskikh | Глинских Иоанн Александрович |
 | Иоанн Алексеевич | Ioann Alekseevich |  |
 | Иоанн Алексиев Глинских | Ioann Aleksiev Glinskikh | Глинских Иоанн Алексиев |
+| Иоанн Андреев | Ioann Andreev |  |
 | Иоанн Антонович Глинских | Ioann Antonovich Glinskikh | Глинских Иоанн Антонович |
 | Иоанн Артемиев Меринов | Ioann Artemiev Merinov | Меринов Иоанн Артемиев |
 | Иоанн Васильевич Глинских | Ioann Vasilevich Glinskikh | Глинских Иоанн Васильевич |
@@ -2490,6 +2492,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Параскева Семенова Ломанова | Paraskeva Semenova Lomanova | Ломанова Параскева Семенова |
 | Параскева Сергиева | Paraskeva Sergieva |  |
 | Параскева Симеоновна | Paraskeva Simeonovna |  |
+| Параскева Тимофеева | Paraskeva Timofeyeva |  |
 | Парасковья Андреевна Матвеева | Paraskovya Andreevna Matveeva | Матвеева Парасковья Андреевна |
 | Пафнутий Фёдорович Безбородов | Pafnutiy Fyodorovich Bezborodov | Безбородов Пафнутий Фёдорович |
 | Пахом | Pakhom |  |
@@ -2517,6 +2520,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагея Никоновна Неустроева | Pelageya Nikonovna Neustroeva | Неустроева Пелагея Никоновна |
 | Пелагея Романовна | Pelageya Romanovna |  |
 | Пелагея Сергиевна Кулагина | Pelageya Sergievna | Кулагина Пелагея Сергиевна |
+| Пелагея Тимофеева | Pelageya Timofeyeva |  |
 | Пелагея Феофановна Некрасова | Pelageya Feofanovna Nekrasova | Некрасова Пелагея Феофановна |
 | Пелагея Фёдорова Меринова | Pelageya Fyodorova Merinova | Меринова Пелагея Фёдорова |
 | Пелагея Фёдоровна Меринова | Pelageya Fyodorovna Merinova | Меринова Пелагея Фёдоровна |
@@ -2531,6 +2535,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Михаилова | Pelagiya Mikhailova |  |
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
 | Пелагия Стефанова | Pelagiya Stefanova |  |
+| Пелагия Тимофеева | Pelagiya Timofeyeva |  |
 | Пелагия Титова | Pelagiya Titova |  |
 | Пелогея Степановна Немыкина | Pelogeya Stepanovna Nemykina | Немыкина Пелогея Степановна |
 | Петр | Petr |  |
@@ -2949,6 +2954,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Тимофей Иванов | Timofey Ivanov |  |
 | Тимофей Иванович Пирожков | Timofey Ivanovich Pirozhkov | Пирожков Тимофей Иванович |
 | Тимофей Константинович Ломанов | Timofei Konstantinovich Lomanov | Ломанов Тимофей Константинович |
+| Тимофей Лазарев | Timofey Lazarev |  |
 | Тимофей Максимов | Timofey Maksimov |  |
 | Тимофей Немыкин | Timofey Nemykin |  |
 | Тимофей Николаевич Желяев | Timofey Nikolaevich Zhelyaev | Желяев Тимофей Николаевич |

@@ -99823,4 +99823,310 @@
 1 PUBL ГАКО, Ф-33, оп. 4, д. 404, кадр 312. Поимённая выписка проекта.
 1 NOTE https://github.com/PipeKnight/family-tree/blob/43b4e501/research/lukyanovo-surnames/1891-births.tsv
 1 NOTE Отец записан в выписке как Тимофей Егоров, мать Евдокия Алексеева. Это извлечение из того же источника, отдельного подтверждения не даёт.
+0 @I9038@ INDI
+1 NAME Тимофей Лазарев
+2 GIVN Тимофей Лазарев
+2 ROMN Timofey Lazarev
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Lazarev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9011@
+1 SOUR @S9041@
+1 SOUR @S5011@
+0 @I9039@ INDI
+1 NAME Евдокия Алексеева
+2 GIVN Евдокия Алексеева
+2 ROMN Evdokiya Alekseeva
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Alekseeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9011@
+1 SOUR @S9041@
+1 SOUR @S5011@
+0 @I9040@ INDI
+1 NAME Параскева Тимофеева
+2 GIVN Параскева Тимофеева
+2 ROMN Paraskeva Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Paraskeva Timofeyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9011@
+1 SOUR @S9042@
+2 PAGE жен. № 22, 13 и 14 октября 1886 года ст. ст.
+1 SOUR @S5011@
+2 PAGE Кадр 125, жен. № 22
+1 BIRT
+2 DATE 25 OCT 1886
+2 SOUR @S9042@
+3 PAGE жен. № 22, 13 и 14 октября 1886 года ст. ст.
+2 SOUR @S5011@
+3 PAGE Кадр 125, жен. № 22
+1 CHR
+2 DATE 26 OCT 1886
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9042@
+3 PAGE жен. № 22, 13 и 14 октября 1886 года ст. ст.
+2 SOUR @S5011@
+3 PAGE Кадр 125, жен. № 22
+1 NOTE Отчество образовано от имени отца по выписке. У родителей указано село Лукьяново.
+2 SOUR @S9042@
+3 PAGE жен. № 22, 13 и 14 октября 1886 года ст. ст.
+2 SOUR @S5011@
+3 PAGE Кадр 125, жен. № 22
+0 @I9041@ INDI
+1 NAME Пелагея Тимофеева
+2 GIVN Пелагея Тимофеева
+2 ROMN Pelageya Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Timofeyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9011@
+1 SOUR @S9043@
+2 PAGE жен. № 7 и муж. № 18, 28 и 30 апреля 1889 года ст. ст.
+1 SOUR @S5259@
+2 PAGE Кадр 9, жен. № 7 и муж. № 18
+1 BIRT
+2 DATE 10 MAY 1889
+2 SOUR @S9043@
+3 PAGE жен. № 7 и муж. № 18, 28 и 30 апреля 1889 года ст. ст.
+2 SOUR @S5259@
+3 PAGE Кадр 9, жен. № 7 и муж. № 18
+1 CHR
+2 DATE 12 MAY 1889
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9043@
+3 PAGE жен. № 7 и муж. № 18, 28 и 30 апреля 1889 года ст. ст.
+2 SOUR @S5259@
+3 PAGE Кадр 9, жен. № 7 и муж. № 18
+1 NOTE Отчество образовано от имени отца по выписке. Селение не указано в выписке. В тот же день крестили Тимофея Степанова. Среди его крёстных назван Тимофей Лазарев.
+2 SOUR @S9043@
+3 PAGE жен. № 7 и муж. № 18, 28 и 30 апреля 1889 года ст. ст.
+2 SOUR @S5259@
+3 PAGE Кадр 9, жен. № 7 и муж. № 18
+1 ASSO @I9043@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Подходят возраст и отчество. В круге обеих записей повторяются имена Степана Яковлева и Андрея Гаврилова. Родители невесты не названы.
+2 SOUR @S9043@
+3 PAGE жен. № 7 и муж. № 18, 28 и 30 апреля 1889 года ст. ст.
+2 SOUR @S5259@
+3 PAGE Кадр 9, жен. № 7 и муж. № 18
+2 SOUR @S9044@
+3 PAGE № 1, 7 января 1907 года ст. ст.
+2 SOUR @S5013@
+3 PAGE Кадр 244, № 1
+2 SOUR @S5015@
+3 PAGE Кадр 688, № 1
+2 SOUR @S9047@
+3 PAGE жен. № 25, 12 и 13 октября 1885 года ст. ст.
+2 SOUR @S5011@
+3 PAGE Кадр 93, жен. № 25
+2 SOUR @S9048@
+3 PAGE муж. № 2, 16 и 18 января 1887 года ст. ст.
+2 SOUR @S5011@
+3 PAGE Кадр 153, муж. № 2
+0 @I9042@ INDI
+1 NAME Андрей Семёнов /Яковлев/
+2 GIVN Андрей Семёнов
+2 SURN Яковлев
+2 ROMN Andrey Semyonov /Yakovlev/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Semyonov
+3 SURN Yakovlev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9012@
+1 SOUR @S9044@
+1 SOUR @S5013@
+1 SOUR @S5015@
+0 @I9043@ INDI
+1 NAME Пелагия Тимофеева
+2 GIVN Пелагия Тимофеева
+2 ROMN Pelagiya Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Timofeyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9012@
+1 SOUR @S9044@
+1 SOUR @S5013@
+1 SOUR @S5015@
+1 ASSO @I9041@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9043@
+2 SOUR @S5259@
+2 SOUR @S9044@
+2 SOUR @S5013@
+2 SOUR @S5015@
+2 SOUR @S9047@
+2 SOUR @S5011@
+2 SOUR @S9048@
+2 SOUR @S5011@
+0 @I9044@ INDI
+1 NAME Иоанн Андреев
+2 GIVN Иоанн Андреев
+2 ROMN Ioann Andreev
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Andreev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9012@
+1 SOUR @S9045@
+2 PAGE муж. № 10, 2 и 3 мая 1909 года ст. ст.
+1 SOUR @S5013@
+2 PAGE Кадр 319, муж. № 10
+1 BIRT
+2 DATE 15 MAY 1909
+2 SOUR @S9045@
+3 PAGE муж. № 10, 2 и 3 мая 1909 года ст. ст.
+2 SOUR @S5013@
+3 PAGE Кадр 319, муж. № 10
+1 CHR
+2 DATE 16 MAY 1909
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9045@
+3 PAGE муж. № 10, 2 и 3 мая 1909 года ст. ст.
+2 SOUR @S5013@
+3 PAGE Кадр 319, муж. № 10
+1 NOTE Отчество образовано от имени отца по выписке. Родители из сельца Константинова. Крёстная Евдокия Семёнова.
+2 SOUR @S9045@
+3 PAGE муж. № 10, 2 и 3 мая 1909 года ст. ст.
+2 SOUR @S5013@
+3 PAGE Кадр 319, муж. № 10
+0 @I9045@ INDI
+1 NAME Александр Андреев
+2 GIVN Александр Андреев
+2 ROMN Aleksandr Andreev
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Andreev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9012@
+1 SOUR @S9046@
+2 PAGE муж. № 26, 26 и 27 сентября 1910 года ст. ст.
+1 SOUR @S5013@
+2 PAGE Кадр 380, муж. № 26
+1 BIRT
+2 DATE 9 OCT 1910
+2 SOUR @S9046@
+3 PAGE муж. № 26, 26 и 27 сентября 1910 года ст. ст.
+2 SOUR @S5013@
+3 PAGE Кадр 380, муж. № 26
+1 CHR
+2 DATE 10 OCT 1910
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9046@
+3 PAGE муж. № 26, 26 и 27 сентября 1910 года ст. ст.
+2 SOUR @S5013@
+3 PAGE Кадр 380, муж. № 26
+1 NOTE Отчество образовано от имени отца по выписке. Родители из сельца Константинова. Крёстная Евдокия Семёнова.
+2 SOUR @S9046@
+3 PAGE муж. № 26, 26 и 27 сентября 1910 года ст. ст.
+2 SOUR @S5013@
+3 PAGE Кадр 380, муж. № 26
+0 @F9011@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9038@
+1 WIFE @I9039@
+1 CHIL @I9040@
+2 SOUR @S9042@
+3 PAGE жен. № 22, 13 и 14 октября 1886 года ст. ст.
+2 SOUR @S5011@
+3 PAGE Кадр 125, жен. № 22
+1 CHIL @I9041@
+2 SOUR @S9043@
+3 PAGE жен. № 7 и муж. № 18, 28 и 30 апреля 1889 года ст. ст.
+2 SOUR @S5259@
+3 PAGE Кадр 9, жен. № 7 и муж. № 18
+1 MARR
+2 DATE 9 NOV 1883
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9041@
+3 PAGE № 10, 28 октября 1883 года ст. ст.
+2 SOUR @S5011@
+3 PAGE Кадр 47, № 10
+2 NOTE Жених из Лукьянова, 18 лет. Невесте 17 лет, название села прочитано как «Мочалово?». Оба первым браком.
+1 SOUR @S9041@
+2 PAGE № 10, 28 октября 1883 года ст. ст.
+1 SOUR @S5011@
+2 PAGE Кадр 47, № 10
+0 @F9012@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9042@
+1 WIFE @I9043@
+1 CHIL @I9044@
+2 SOUR @S9045@
+3 PAGE муж. № 10, 2 и 3 мая 1909 года ст. ст.
+2 SOUR @S5013@
+3 PAGE Кадр 319, муж. № 10
+1 CHIL @I9045@
+2 SOUR @S9046@
+3 PAGE муж. № 26, 26 и 27 сентября 1910 года ст. ст.
+2 SOUR @S5013@
+3 PAGE Кадр 380, муж. № 26
+1 MARR
+2 DATE 20 JAN 1907
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9044@
+3 PAGE № 1, 7 января 1907 года ст. ст.
+2 SOUR @S5013@
+3 PAGE Кадр 244, № 1
+2 SOUR @S5015@
+3 PAGE Кадр 688, № 1
+2 NOTE Жених из сельца Константинова, 24 года. Невеста из Лукьянова, 17 лет. Оба первым браком. Среди поручителей Степан Яковлев Горшков.
+1 SOUR @S9044@
+2 PAGE № 1, 7 января 1907 года ст. ст.
+1 SOUR @S5013@
+2 PAGE Кадр 244, № 1
+1 SOUR @S5015@
+2 PAGE Кадр 688, № 1
+0 @S9041@ SOUR
+1 TITL Лукьяново, 1883, выписка проекта, № 10, 28 октября ст. ст.
+1 PUBL Выписка из метрической книги ГАКО, кадр 47.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/92876b5b/research/lukyanovo-surnames/1883-marriages.tsv
+0 @S9042@ SOUR
+1 TITL Лукьяново, 1886, выписка проекта, жен. № 22, 13 и 14 октября ст. ст.
+1 PUBL Выписка из метрической книги ГАКО, кадр 125.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/92876b5b/research/lukyanovo-surnames/1886-births.tsv
+0 @S9043@ SOUR
+1 TITL Лукьяново, 1889, выписка проекта, жен. № 7 и муж. № 18, 28 и 30 апреля ст. ст.
+1 PUBL Выписка из метрической книги ГАКО, кадр 9.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/92876b5b/research/lukyanovo-surnames/1889-births.tsv
+0 @S9044@ SOUR
+1 TITL Лукьяново, 1907, выписка проекта, № 1, 7 января ст. ст.
+1 PUBL Выписка из метрической книги ГАКО, кадр 244.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/92876b5b/research/lukyanovo-surnames/1907-marriages.tsv
+0 @S9045@ SOUR
+1 TITL Лукьяново, 1909, выписка проекта, муж. № 10, 2 и 3 мая ст. ст.
+1 PUBL Выписка из метрической книги ГАКО, кадр 319.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/92876b5b/research/lukyanovo-surnames/1909-births.tsv
+0 @S9046@ SOUR
+1 TITL Лукьяново, 1910, выписка проекта, муж. № 26, 26 и 27 сентября ст. ст.
+1 PUBL Выписка из метрической книги ГАКО, кадр 380.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/92876b5b/research/lukyanovo-surnames/1910-births.tsv
+0 @S9047@ SOUR
+1 TITL Лукьяново, 1885, выписка проекта, жен. № 25, 12 и 13 октября ст. ст.
+1 PUBL Выписка из метрической книги ГАКО, кадр 93.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/92876b5b/research/lukyanovo-surnames/1885-births.tsv
+0 @S9048@ SOUR
+1 TITL Лукьяново, 1887, выписка проекта, муж. № 2, 16 и 18 января ст. ст.
+1 PUBL Выписка из метрической книги ГАКО, кадр 153.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/92876b5b/research/lukyanovo-surnames/1887-births.tsv
 0 TRLR
