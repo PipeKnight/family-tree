@@ -717,6 +717,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Федорович Матвеев | Vasiliy Fedorovich Matveev | Матвеев Василий Федорович |
 | Василий Федорович Немыкин | Vasiliy Fedorovich Nemykin | Немыкин Василий Федорович |
 | Василий Феодоров Барышников | Vasiliy Feodorov Baryshnikov | Барышников Василий Феодоров |
+| Василий Феоктистов Маркин | Vasiliy Feoktistov Markin | Маркин Василий Феоктистов |
 | Василий Филипов Куршев | Vasily Filipov Kurshev | Куршев Василий Филипов |
 | Василий Филиппович Белкин | Vasiliy Filippovich Belkin | Белкин Василий Филиппович |
 | Василий Филиппович Жиляев | Vasily Filippovich Zhilyaev | Жиляев Василий Филиппович |

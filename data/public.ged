@@ -22980,6 +22980,15 @@
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
 2 SOUR @S5010@
 3 PAGE Кадр 235, 1877, жен. № 9
+1 ASSO @I9056@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE В выписках прихода за подходящий год только у одной Марии отец Иван. В записи о смерти указано Кудиново, родители и место рождения неизвестны. При ошибке в возрасте на год есть другие кандидатки. Нужна запись о браке с Василием Маркиным.
+2 SOUR @S5010@
+3 PAGE 1877, жен. № 9, кадр 235
+2 SOUR @S9057@
+2 SOUR @S5266@
+3 PAGE 1905, умершие, жен. № 1, кадр 761
 0 @I5830@ INDI
 1 NAME Афанасий
 2 GIVN Афанасий
@@ -100487,4 +100496,68 @@
 1 TITL Выписка о венчании Фёдора и Агриппины Ивановой в Лукьянове, 1892, № 9
 1 PUBL Выписка проекта. ГАКО, Ф-33/4/406, кадр 168.
 1 NOTE https://github.com/PipeKnight/family-tree/blob/4eddee7f/research/lukyanovo-metrical-book/1892.ru.md#L88
+0 @I9055@ INDI
+1 NAME Василий Феоктистов /Маркин/
+2 GIVN Василий Феоктистов
+2 SURN Маркин
+2 ROMN Vasiliy Feoktistov /Markin/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Feoktistov
+3 SURN Markin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9016@
+1 SOUR @S9057@
+1 SOUR @S5266@
+0 @I9056@ INDI
+1 NAME Мария Иванова
+2 GIVN Мария Иванова
+2 ROMN Mariya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9016@
+1 SOUR @S9057@
+1 SOUR @S5266@
+2 PAGE 1905, умершие, жен. № 1, кадр 761
+1 NOTE В записи о смерти названа женой Василия Феоктистова Маркина из сельца Кудинова. Девичья фамилия неизвестна.
+1 BIRT
+2 DATE ABT 1877
+2 SOUR @S9057@
+2 SOUR @S5266@
+3 PAGE 1905, умершие, жен. № 1, кадр 761
+2 NOTE По возрасту при смерти, 27 лет.
+1 DEAT
+2 DATE 18 JAN 1905
+2 SOUR @S9057@
+2 SOUR @S5266@
+3 PAGE 1905, умершие, жен. № 1, кадр 761
+2 NOTE В книге смерть 5 января и погребение 8 января ст. ст. Указано сельцо Кудиново.
+1 BURI
+2 DATE 21 JAN 1905
+1 ASSO @I5829@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE В выписках прихода за подходящий год только у одной Марии отец Иван. В записи о смерти указано Кудиново, родители и место рождения неизвестны. При ошибке в возрасте на год есть другие кандидатки. Нужна запись о браке с Василием Маркиным.
+2 SOUR @S5010@
+3 PAGE 1877, жен. № 9, кадр 235
+2 SOUR @S9057@
+2 SOUR @S5266@
+3 PAGE 1905, умершие, жен. № 1, кадр 761
+0 @F9016@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9055@
+1 WIFE @I9056@
+1 SOUR @S9057@
+1 SOUR @S5266@
+2 PAGE 1905, умершие, жен. № 1, кадр 761
+1 NOTE Супруг назван в записи о смерти Марии. Дата и место венчания неизвестны.
+0 @S9057@ SOUR
+1 TITL Выписка о смерти Марии Ивановой, жены Василия Феоктистова Маркина, 1905
+1 PUBL Выписка проекта. ГАКО, Ф-33, оп. 4, д. 562, кадр 761, жен. № 1.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/2ee85408/research/lukyanovo-metrical-book/1905.ru.md#L108
 0 TRLR
