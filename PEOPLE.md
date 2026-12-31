@@ -2901,6 +2901,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Таня | Tanya |  |
 | Таня Ревягина | Tanya Revyagina |  |
 | Тарас Федоров | Taras Fedorov |  |
+| Тарасий Иванов | Tarasiy Ivanov |  |
 | Тарасий Прокопиев Глинских | Tarasiy Prokopiev Glinskikh | Глинских Тарасий Прокопиев |
 | Татиана Георгиева | Tatiana Georgieva |  |
 | Татиана Герасимова | Tatiana Gerasimova |  |

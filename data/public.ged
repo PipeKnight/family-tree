@@ -22720,6 +22720,21 @@
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
 2 SOUR @S5273@
 3 PAGE Л. 985 об.–986, кадр 994, двор № 21
+1 ASSO @I9046@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE В 1862 году у Анны вместе записаны Вера, Иван и Тимофей Васильевы. У дочерей Веры из Старого Рыбина крёстным указан Иван Васильев из Лукьянова. У сына Тимофея крёстная Вера Васильева из Старого Рыбина. Смена селения не прослежена.
+2 SOUR @S5273@
+3 PAGE Л. 985 об., кадр 994, двор № 21
+2 SOUR @S9050@
+2 SOUR @S5010@
+3 PAGE 1873, Кадр 125, жен. № 23, 19 и 20 августа
+2 SOUR @S9051@
+2 SOUR @S5010@
+3 PAGE 1875, Л. 179 об.–180, кадр 183, жен. № 14, 1 и 2 мая
+2 SOUR @S9052@
+2 SOUR @S5010@
+3 PAGE 1875, Л. 185 об.–186, кадр 189, муж. № 24, 22 и 23 октября
 0 @I5833@ INDI
 1 NAME Параскева Никитина
 2 GIVN Параскева Никитина
@@ -100129,4 +100144,256 @@
 1 TITL Лукьяново, 1887, выписка проекта, муж. № 2, 16 и 18 января ст. ст.
 1 PUBL Выписка из метрической книги ГАКО, кадр 153.
 1 NOTE https://github.com/PipeKnight/family-tree/blob/92876b5b/research/lukyanovo-surnames/1887-births.tsv
+0 @I9046@ INDI
+1 NAME Вера Васильева
+2 GIVN Вера Васильева
+2 ROMN Vera Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Vasilyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9013@
+1 SOUR @S9050@
+1 SOUR @S5010@
+1 SOUR @S9051@
+1 SOUR @S5010@
+1 ASSO @I5822@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+2 SOUR @S9050@
+2 SOUR @S5010@
+2 SOUR @S9051@
+2 SOUR @S5010@
+2 SOUR @S9052@
+2 SOUR @S5010@
+0 @I9047@ INDI
+1 NAME Наталия
+2 GIVN Наталия
+2 ROMN Nataliya
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9013@
+1 SOUR @S9050@
+1 SOUR @S5010@
+2 PAGE 1873, Кадр 125, жен. № 23, 19 и 20 августа
+1 BIRT
+2 DATE 31 AUG 1873
+2 SOUR @S9050@
+2 SOUR @S5010@
+3 PAGE 1873, Кадр 125, жен. № 23, 19 и 20 августа
+2 NOTE Дата в выписке по старому стилю 19.08.1873.
+1 CHR
+2 DATE 1 SEP 1873
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9050@
+2 SOUR @S5010@
+3 PAGE 1873, Кадр 125, жен. № 23, 19 и 20 августа
+2 NOTE Дата в выписке по старому стилю 20.08.1873.
+1 NOTE В записи указано Старое Рыбино. Восприемник Иван Васильев из Лукьянова. Отец не назван.
+2 SOUR @S9050@
+2 SOUR @S5010@
+3 PAGE 1873, Кадр 125, жен. № 23, 19 и 20 августа
+0 @I9048@ INDI
+1 NAME Ирина
+2 GIVN Ирина
+2 ROMN Irina
+3 TYPE Cyrillic transliteration
+3 GIVN Irina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9013@
+1 SOUR @S9051@
+1 SOUR @S5010@
+2 PAGE 1875, Л. 179 об.–180, кадр 183, жен. № 14, 1 и 2 мая
+1 BIRT
+2 DATE 13 MAY 1875
+2 SOUR @S9051@
+2 SOUR @S5010@
+3 PAGE 1875, Л. 179 об.–180, кадр 183, жен. № 14, 1 и 2 мая
+2 NOTE Дата в выписке по старому стилю 01.05.1875.
+1 CHR
+2 DATE 14 MAY 1875
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9051@
+2 SOUR @S5010@
+3 PAGE 1875, Л. 179 об.–180, кадр 183, жен. № 14, 1 и 2 мая
+2 NOTE Дата в выписке по старому стилю 02.05.1875.
+1 NOTE В записи указано Старое Рыбино. Восприемник Иван Васильев из Лукьянова. Отец не назван.
+2 SOUR @S9051@
+2 SOUR @S5010@
+3 PAGE 1875, Л. 179 об.–180, кадр 183, жен. № 14, 1 и 2 мая
+0 @I9049@ INDI
+1 NAME Иван Васильев
+2 GIVN Иван Васильев
+2 ROMN Ivan Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilyev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9014@
+1 SOUR @S9053@
+1 SOUR @S5273@
+2 PAGE 1862, Л. 989 об., кадр 998, двор № 48
+1 BIRT
+2 DATE ABT 1826
+2 SOUR @S9053@
+2 SOUR @S5273@
+3 PAGE 1862, Л. 989 об., кадр 998, двор № 48
+2 NOTE В исповедной ведомости указан возраст 36 лет.
+1 RESI
+2 DATE 1862
+2 PLAC сельцо Константиново, Боровский уезд, Калужская губерния
+2 SOUR @S9053@
+2 SOUR @S5273@
+3 PAGE 1862, Л. 989 об., кадр 998, двор № 48
+0 @I9050@ INDI
+1 NAME Вера Васильева
+2 GIVN Вера Васильева
+2 ROMN Vera Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Vasilyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9014@
+1 SOUR @S9053@
+1 SOUR @S5273@
+2 PAGE 1862, Л. 989 об., кадр 998, двор № 48
+1 BIRT
+2 DATE ABT 1827
+2 SOUR @S9053@
+2 SOUR @S5273@
+3 PAGE 1862, Л. 989 об., кадр 998, двор № 48
+2 NOTE В исповедной ведомости указан возраст 35 лет.
+1 RESI
+2 DATE 1862
+2 PLAC сельцо Константиново, Боровский уезд, Калужская губерния
+2 SOUR @S9053@
+2 SOUR @S5273@
+3 PAGE 1862, Л. 989 об., кадр 998, двор № 48
+0 @I9051@ INDI
+1 NAME Тарасий Иванов
+2 GIVN Тарасий Иванов
+2 ROMN Tarasiy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Tarasiy Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9014@
+1 SOUR @S9054@
+1 SOUR @S5303@
+2 PAGE 1868, Кадр 764, муж. № 9, 25 и 26 февраля
+1 BIRT
+2 DATE 8 MAR 1868
+2 SOUR @S9054@
+2 SOUR @S5303@
+3 PAGE 1868, Кадр 764, муж. № 9, 25 и 26 февраля
+2 NOTE Дата в выписке по старому стилю 25.02.1868.
+1 CHR
+2 DATE 9 MAR 1868
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9054@
+2 SOUR @S5303@
+3 PAGE 1868, Кадр 764, муж. № 9, 25 и 26 февраля
+2 NOTE Дата в выписке по старому стилю 26.02.1868.
+1 NOTE Селение родителей — Константиново. Отчество образовано от имени отца по выписке.
+2 SOUR @S9054@
+2 SOUR @S5303@
+3 PAGE 1868, Кадр 764, муж. № 9, 25 и 26 февраля
+0 @I9052@ INDI
+1 NAME Афанасий Иванов
+2 GIVN Афанасий Иванов
+2 ROMN Afanasiy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9014@
+1 SOUR @S9055@
+1 SOUR @S5010@
+2 PAGE 1870, Кадр 36, муж. № 14, 27 и 28 июня
+1 BIRT
+2 DATE 9 JUL 1870
+2 SOUR @S9055@
+2 SOUR @S5010@
+3 PAGE 1870, Кадр 36, муж. № 14, 27 и 28 июня
+2 NOTE Дата в выписке по старому стилю 27.06.1870.
+1 CHR
+2 DATE 10 JUL 1870
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9055@
+2 SOUR @S5010@
+3 PAGE 1870, Кадр 36, муж. № 14, 27 и 28 июня
+2 NOTE Дата в выписке по старому стилю 28.06.1870.
+1 NOTE Селение родителей — Константиново. Отчество образовано от имени отца по выписке.
+2 SOUR @S9055@
+2 SOUR @S5010@
+3 PAGE 1870, Кадр 36, муж. № 14, 27 и 28 июня
+0 @F9013@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I9046@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I9047@
+2 SOUR @S9050@
+2 SOUR @S5010@
+3 PAGE 1873, Кадр 125, жен. № 23, 19 и 20 августа
+1 CHIL @I9048@
+2 SOUR @S9051@
+2 SOUR @S5010@
+3 PAGE 1875, Л. 179 об.–180, кадр 183, жен. № 14, 1 и 2 мая
+1 SOUR @S9050@
+1 SOUR @S5010@
+2 PAGE 1873, Кадр 125, жен. № 23, 19 и 20 августа
+1 SOUR @S9051@
+1 SOUR @S5010@
+2 PAGE 1875, Л. 179 об.–180, кадр 183, жен. № 14, 1 и 2 мая
+0 @F9014@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9049@
+1 WIFE @I9050@
+1 CHIL @I9051@
+2 SOUR @S9054@
+2 SOUR @S5303@
+3 PAGE 1868, Кадр 764, муж. № 9, 25 и 26 февраля
+1 CHIL @I9052@
+2 SOUR @S9055@
+2 SOUR @S5010@
+3 PAGE 1870, Кадр 36, муж. № 14, 27 и 28 июня
+1 SOUR @S9053@
+1 SOUR @S5273@
+2 PAGE 1862, Л. 989 об., кадр 998, двор № 48
+0 @S9050@ SOUR
+1 TITL Выписка о крещении, приход Лукьянова, 1873, Кадр 125, жен. № 23, 19 и 20 августа
+1 PUBL Выписка проекта. ГАКО, Ф-33/6/1357.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/09fa9b83/research/lukyanovo-surnames/1873-births.tsv
+0 @S9051@ SOUR
+1 TITL Выписка о крещении, приход Лукьянова, 1875, Л. 179 об.–180, кадр 183, жен. № 14, 1 и 2 мая
+1 PUBL Выписка проекта. ГАКО, Ф-33/6/1357.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/09fa9b83/research/lukyanovo-surnames/1875-births.tsv
+0 @S9052@ SOUR
+1 TITL Выписка о крещении, приход Лукьянова, 1875, Л. 185 об.–186, кадр 189, муж. № 24, 22 и 23 октября
+1 PUBL Выписка проекта. ГАКО, Ф-33/6/1357.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/09fa9b83/research/lukyanovo-surnames/1875-births.tsv
+0 @S9053@ SOUR
+1 TITL Выписка из росписи, приход Лукьянова, 1862, Л. 989 об., кадр 998, двор № 48
+1 PUBL Выписка проекта. ГАКО, Ф-273/1/226.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/09fa9b83/research/lukyanovo-archive-session-2026-12-06.ru.md#L344
+0 @S9054@ SOUR
+1 TITL Выписка о крещении, приход Лукьянова, 1868, Кадр 764, муж. № 9, 25 и 26 февраля
+1 PUBL Выписка проекта. ГАКО, Ф-33/4/258.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/09fa9b83/research/lukyanovo-surnames/1868-births.tsv
+0 @S9055@ SOUR
+1 TITL Выписка о крещении, приход Лукьянова, 1870, Кадр 36, муж. № 14, 27 и 28 июня
+1 PUBL Выписка проекта. ГАКО, Ф-33/6/1357.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/09fa9b83/research/lukyanovo-surnames/1870-births.tsv
 0 TRLR
