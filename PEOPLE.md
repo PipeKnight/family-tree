@@ -180,6 +180,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Сергеевич | Aleksandr Sergeevich |  |
 | Александр Сергиевич Шибанов | Aleksandr Sergievich | Шибанов Александр Сергиевич |
 | Александр Слоботчиков | Aleksandr Slobotchikov |  |
+| Александр Спиридонов | Aleksandr Spiridonov |  |
 | Александр Степанович Барышников | Aleksandr Stepanovich | Барышников Александр Степанович |
 | Александр Тимофеевич Пирожков | Aleksandr Timofeevich Pirozhkov | Пирожков Александр Тимофеевич |
 | Александр Трофимович Арсенов | Aleksandr Trofimovich Arsenov | Арсенов Александр Трофимович |
