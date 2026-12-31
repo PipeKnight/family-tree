@@ -84018,22 +84018,26 @@
 1 TITL ОБД «Мемориал» № 54282856. ЦАМО, ф. 58, оп. 18002, д. 852
 1 PUBL Федор Митрофанович Немыкин. 1903, Подеруги, призван 06.11.1943 Прохоровским РВК, 134 сд.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=54282856
-1 NOTE Именной указатель, скан донесения не открылся. Погиб 19.08.1944. Первичное захоронение в Бжесце.
+1 NOTE Скан 24, № 3, кадр 4. Жена Ксения Максимовна. Погиб 19.08.1944. Первичное захоронение в Бжесце по указателю.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54282828&p=4
 0 @S7212@ SOUR
 1 TITL ОБД «Мемориал» № 52590448. ЦАМО, ф. 58, оп. 818883, д. 1997
 1 PUBL Федор Максимович Немыкин. 1919, Михайловка, 98 сд. Горьковский район Омской области.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=52590448
-1 NOTE Именной указатель, скан донесения не открылся. Пропал без вести 23.08.1942. Дата смерти неизвестна.
+1 NOTE Скан 56, последняя строка, кадр 55. Водитель. Пропал без вести 23.08.1942. Правая часть строки пустая.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52544307&p=55
 0 @S7213@ SOUR
 1 TITL ОБД «Мемориал» № 56608604. ЦАМО, ф. 58, оп. 18003, д. 260
 1 PUBL Федор Федосеевич Немыкин. 1903, Курская область, Енакиевский РВК. 328 сд, гибель 03.02.1945.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=56608604
-1 NOTE Именной указатель, скан донесения не открылся. Первичное захоронение записано как Паульскоф.
+1 NOTE Скан 323, № 267, кадр 4. Жена Немыкина, отчество Матвеевна. В указателе первичное захоронение Паульскоф.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=56608571&p=4
 0 @S7214@ SOUR
 1 TITL ОБД «Мемориал» № 1152365431. ЦАМО, ф. 7773, оп. 77855с, д. 34
 1 PUBL Федор Федосеевич Немыкин. 1903, Курская область, Инакеевский РВК. 1105 сп 328 сд, 03.02.1945.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=1152365431
-1 NOTE Именной указатель, скан донесения не открылся. Первичное захоронение указано в деревне Паульской.
+1 NOTE Скан 49, № 73, кадр 51. Жена Федосья Матвеевна Немыкина. В указателе первичное захоронение в деревне Паульской.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1152364107&p=51
 0 @I7318@ INDI
 1 NAME Николай Иванович /Немыкин/
 2 GIVN Николай Иванович
@@ -84172,6 +84176,11 @@
 1 BURI
 2 PLAC колония Бжесце
 1 NOTE Первичное захоронение на дивизионном кладбище по указателю № 54282856. Дата погребения не дана.
+1 SOUR @S8828@
+1 SOUR @S8829@
+1 SOUR @S8830@
+1 SOUR @S8831@
+1 FAMS @F7046@
 0 @I7324@ INDI
 1 NAME Григорий Сергеевич /Немыкин/
 2 GIVN Григорий Сергеевич
@@ -84265,8 +84274,9 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7209@
-1 _NAME_EVIDENCE HYPOTHESIS
 1 FAMS @F6084@
+1 SOUR @S7213@
+1 SOUR @S7214@
 0 @F6084@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I7326@
@@ -84275,7 +84285,10 @@
 2 SOUR @S7209@
 3 PAGE Кадр 5, последняя строка пункта 20. Прямо названа жена. Дата брака неизвестна.
 1 SOUR @S7209@
-1 NOTE Имя жены читается предположительно как Федосья. В документе отчество Матвеевна.
+1 SOUR @S7214@
+2 PAGE Скан 49, № 73. Жена Немыкина Федосья Матвеевна. Чтение сверено с пунктом 20 июньского приказа.
+1 SOUR @S7213@
+2 PAGE Скан 323, № 267. Жена, отчество Матвеевна. Имя в этой копии менее отчётливо.
 0 @S7215@ SOUR
 1 TITL ЦАМО, юбилейная картотека награждений, шкаф 41, ящик 20, документ 77
 1 PUBL Филипп Андреевич Немыкин, 1906 г. р. Именной указатель Поиск.Ре, место рождения — село Святославка.
@@ -98882,4 +98895,389 @@
 1 NOTE https://obd-memorial.ru/html/info.htm?id=1997880081
 1 NOTE https://obd-memorial.ru/html/info.htm?id=1997880058&p=6
 1 NOTE В указателе Гавриловка отнесена к Кагановичскому району Фрунзенской области Киргизской ССР по делению военного времени.
+0 @S8814@ SOUR
+1 TITL ЦАМО, Ленинградский ВПП/530762/43074. Ленинградский ВПП. Федор Сергеевич Немыкин
+1 PUBL ОБД № 82035736, кадр 721, скан 61, графа 11. Регистрационная карточка от 22.12.1943. Жена Евдокия Афанасьевна, Варвара 15 лет и Валентина 13 лет.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=82035736
+1 NOTE https://obd-memorial.ru/html/info.htm?id=82034488&p=721
+0 @S8815@ SOUR
+1 TITL ЦАМО, 8362/453621/86. 78-й запасной стрелковый полк. Федор Сергеевич Немыкин
+1 PUBL ОБД № 1984729681, кадр 4, скан 86, № 59. Жена Немыкина Евдокия. Сокращение отчества сверено с карточкой ВПП.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1984729681
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1984729883&p=4
+0 @S8816@ SOUR
+1 TITL ЦАМО, 8329/453608/21. 48-й запасной стрелковый полк. Федор Сергеевич Немыкин
+1 PUBL ОБД № 1985045917, кадр 2, скан 37, № 54. Жена Евдокия, дети Варвара 15 лет и Валя 13 лет. Саженский район.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1985045917
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1985046440&p=2
+0 @S8817@ SOUR
+1 TITL ЦАМО, 8329/453609/32. 48-й запасной стрелковый полк. Именной список
+1 PUBL ОБД № 1989577541, кадр 34, скан 313, № 92. Федор Сергеевич Немыкин. Жена Евдокия Афанасьевна, дети 15 и 13 лет. Деревня Стрельниково.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1989577541
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1989577435&p=34
+0 @S8818@ SOUR
+1 TITL ЦАМО, 8362/453621/39. 78-й запасной стрелковый полк. Федор Сергеевич Немыкин
+1 PUBL ОБД № 1992877011, кадр 17, скан 179, бледная строка. По указателю 1897 г. р., Стрельниково, прибыл 28.10.1943. Скан бледный. Графу семьи отдельно не расшифровываем.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1992877011
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1992876907&p=17
+0 @S8819@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 18001, д. 1103. Именной список потерь 40-й гвардейской стрелковой дивизии
+1 PUBL ОБД № 3704989, кадр 40, скан 137, № 6. Федор Митрофанович Немыкин 1922 г. р., отец Митрофан Петрович. Погиб 21.01.1943. Место первичного захоронения по указателю.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=3704989
+1 NOTE https://obd-memorial.ru/html/info.htm?id=3704637&p=40
+0 @S8820@ SOUR
+1 TITL ВМЦ 61-489. Братская могила в центре хутора Трофимов Ростовской области
+1 PUBL ОБД № 261204727, кадр 6, список, № 109. Рядовой Федор Митрофанович Немыкин. Год рождения и день гибели совпадают. Акта переноса в этой строке нет.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=261204727
+1 NOTE https://obd-memorial.ru/html/info.htm?id=261204612&p=6
+0 @S8821@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 18002, д. 730. Список потерь. Сержант Федор Семенович Немыкин
+1 PUBL ОБД № 55200181, кадр 3, скан 71, № 2. 1917, Красный Лог. Воздушный стрелок-радист 140 БАКП. Погиб 30.07.1944. Жена Елизавета Тихоновна.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55200181
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55200176&p=3
+0 @S8822@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 18002, д. 1181. Список потерь. Ефрейтор Федор Калинович Немыкин
+1 PUBL ОБД № 6467612, кадр 3, скан 305, № 5. По указателю В. Ольшанец, 1923. В графе родных отец. Имя бледное, полное чтение не установлено.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=6467612
+1 NOTE https://obd-memorial.ru/html/info.htm?id=6467603&p=3
+0 @S8823@ SOUR
+1 TITL ЦАМО, 8651/81811/20. 380-й запасной стрелковый полк. Немыкин Федор Григорич
+1 PUBL ОБД № 1986221622, кадр 6, скан 180, ВУС 133. Год рождения 1908. В графе семьи жена Немыкина, инициалы неразборчивы.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1986221622
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1986221589&p=6
+0 @S8824@ SOUR
+1 TITL ЦАМО, 8651/81811/16. 380-й запасной стрелковый полк. Федор Немыкин
+1 PUBL ОБД № 1986549550, кадр 5, скан 328, ВУС 133. В указателе «Григореевич (Григорьевич)». Совпадают год, военкомат, часть, местность и соседи по списку.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1986549550
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1986549317&p=5
+0 @S8825@ SOUR
+1 TITL ЦАМО, Курский ВПП/109743/43. Курский ВПП. Команда № 873
+1 PUBL ОБД № 90644398, кадр 36, скан 361, № 13. Федор Дмитриевич Немыкин, 1915, шофёр, ВУС 26. Прохоровский район. Второй экземпляр списка в ф. 8210.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=90644398
+1 NOTE https://obd-memorial.ru/html/info.htm?id=90644350&p=36
+0 @S8826@ SOUR
+1 TITL ЦАМО, Курский ВПП/109743/15. Курский горвоенкомат. Направление на пересыльный пункт
+1 PUBL ОБД № 90710071, кадр 1, скан 399, № 7. Федор Дмитриевич Немыкин, 1915. Шофёр, ВУС 26. Проживание и место рождения не приравнены.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=90710071
+1 NOTE https://obd-memorial.ru/html/info.htm?id=90710063&p=1
+0 @S8827@ SOUR
+1 TITL ЦАМО, 8210/81777/11. 9-я запасная стрелковая дивизия. Команда № 873
+1 PUBL ОБД № 1987710967, кадр 18, скан 179, № 13. Тот же список, что в Курском ВПП. Срок прибытия 17.06.1944. Дата прибытия в указателе 15.06.1944.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1987710967
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1987709279&p=18
+0 @S8828@ SOUR
+1 TITL ЦАМО, 8217/85474/6. Федор Митрофанович Немыкин, 1903 г. р.
+1 PUBL ОБД № 1996083605, кадр 3, скан 21, № 13. Белгородский ВПП. Подяруженский сельсовет по указателю. Список № 8, ВУС 133.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1996083605
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1996083591&p=3
+0 @S8829@ SOUR
+1 TITL ЦАМО, Тамбовский ВПП/224417/30. Федор Митрофанович Немыкин, 1903 г. р.
+1 PUBL ОБД № 1150865602, кадр 2, скан 645, № 3. Тамбовский ВПП. Шофёр, 1903 г. р., ВУС 133, Прохоровский район.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1150865602
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1150864894&p=2
+0 @S8830@ SOUR
+1 TITL ЦАМО, Тамбовский ВПП/224417/52. Федор Митрофанович Немыкин, 1903 г. р.
+1 PUBL ОБД № 1153675728, кадр 1, скан 620, № 2. Тамбовский ВПП. Список от 30 января 1944 г. в 16-ю запасную стрелковую бригаду.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1153675728
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1153675725&p=1
+0 @S8831@ SOUR
+1 TITL ЦАМО, 8217/85472/3. Федор Митрофанович Немыкин, 1903 г. р.
+1 PUBL ОБД № 1992330191, кадр 5, скан 77, № 2. Второй экземпляр тамбовского списка. ВУС 133, шофёр, 37-й танковый полк.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1992330191
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1992330188&p=5
+0 @I8638@ INDI
+1 NAME Федор Сергеевич /Немыкин/
+2 GIVN Федор Сергеевич
+2 SURN Немыкин
+2 ROMN Fedor Sergeevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Sergeevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8817@
+1 SOUR @S8814@
+1 SOUR @S8815@
+1 SOUR @S8816@
+1 SOUR @S8818@
+1 BIRT
+2 DATE 1897
+2 PLAC деревня Стрельниково
+2 SOUR @S8817@
+1 NOTE В указателе есть варианты Стрельников и Стрельнинка. Место названо по списку 48-го запасного полка.
+1 FAMS @F7044@
+1 FAMS @F7045@
+0 @I8639@ INDI
+1 NAME Евдокия Афанасьевна /Немыкина/
+2 GIVN Евдокия Афанасьевна
+2 SURN Немыкина
+2 ROMN Evdokiya Afanasyevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Afanasyevna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8815@
+1 SOUR @S8814@
+1 SOUR @S8816@
+1 SOUR @S8817@
+1 FAMS @F7044@
+0 @F7044@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8638@
+1 WIFE @I8639@
+1 SOUR @S8817@
+2 PAGE Строка 92. Прямо названа жена Евдокия Афанасьевна. Фамилия записана в списке 78-го полка, № 59.
+1 SOUR @S8814@
+1 SOUR @S8815@
+1 SOUR @S8816@
+0 @I8640@ INDI
+1 NAME Варвара Федоровна
+2 GIVN Варвара Федоровна
+2 ROMN Varvara Fedorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Fedorovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8814@
+1 SOUR @S8816@
+1 FAMC @F7045@
+0 @I8641@ INDI
+1 NAME Валентина Федоровна
+2 GIVN Валентина Федоровна
+2 ROMN Valentina Fedorovna
+3 TYPE Cyrillic transliteration
+3 GIVN Valentina Fedorovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8814@
+1 SOUR @S8816@
+1 FAMC @F7045@
+0 @F7045@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8638@
+1 CHIL @I8640@
+2 SOUR @S8814@
+3 PAGE Графа 11. Варвара, 15 лет. Отчество по отцу. Фамилия и мать отдельно не указаны.
+2 SOUR @S8816@
+2 SOUR @S8817@
+1 CHIL @I8641@
+2 SOUR @S8814@
+3 PAGE Графа 11. Валентина, 13 лет. В списке № 54 Валя. Отчество по отцу. Фамилия и мать отдельно не указаны.
+2 SOUR @S8816@
+2 SOUR @S8817@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8814@
+1 SOUR @S8816@
+1 SOUR @S8817@
+0 @I8642@ INDI
+1 NAME Ксения Максимовна /Немыкина/
+2 GIVN Ксения Максимовна
+2 SURN Немыкина
+2 ROMN Kseniya Maksimovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Maksimovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S7211@
+1 FAMS @F7046@
+0 @F7046@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I7323@
+1 WIFE @I8642@
+1 SOUR @S7211@
+2 PAGE Скан 24, № 3. Жена Немыкина Ксения Максимовна, Подеруги.
+0 @I8643@ INDI
+1 NAME Федор Митрофанович /Немыкин/
+2 GIVN Федор Митрофанович
+2 SURN Немыкин
+2 ROMN Fedor Mitrofanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Mitrofanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8819@
+1 SOUR @S8820@
+1 BIRT
+2 DATE 1922
+2 SOUR @S8819@
+1 DEAT
+2 DATE 21 JAN 1943
+2 SOUR @S8819@
+1 BURI
+2 PLAC западнее хутора Нижне-Потаповка
+1 NOTE Первичное захоронение по указателю ОБД в 2 км западнее хутора. Позднее внесён в список могилы 61-489 в хуторе Трофимов. Дата и обстоятельства переноса не установлены.
+1 FAMC @F7047@
+0 @I8644@ INDI
+1 NAME Митрофан Петрович /Немыкин/
+2 GIVN Митрофан Петрович
+2 SURN Немыкин
+2 ROMN Mitrofan Petrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mitrofan Petrovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8819@
+1 FAMS @F7047@
+0 @F7047@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8644@
+1 CHIL @I8643@
+2 SOUR @S8819@
+3 PAGE Скан 137, строка 6. В графе родных назван отец Немыкин Митрофан Петрович.
+1 SOUR @S8819@
+0 @I8645@ INDI
+1 NAME Федор Семенович /Немыкин/
+2 GIVN Федор Семенович
+2 SURN Немыкин
+2 ROMN Fedor Semenovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Semenovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8821@
+1 BIRT
+2 DATE 1917
+2 PLAC деревня Красный Лог
+2 SOUR @S8821@
+1 DEAT
+2 DATE 30 JUL 1944
+2 SOUR @S8821@
+1 FAMS @F7048@
+0 @I8646@ INDI
+1 NAME Елизавета Тихоновна /Немыкина/
+2 GIVN Елизавета Тихоновна
+2 SURN Немыкина
+2 ROMN Elizaveta Tikhonovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Elizaveta Tikhonovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8821@
+1 FAMS @F7048@
+0 @F7048@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8645@
+1 WIFE @I8646@
+1 SOUR @S8821@
+2 PAGE Скан 71, № 2. Жена Елизавета Тихоновна Немыкина.
+0 @I8647@ INDI
+1 NAME Федор Калинович /Немыкин/
+2 GIVN Федор Калинович
+2 SURN Немыкин
+2 ROMN Fedor Kalinovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Kalinovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8822@
+1 BIRT
+2 DATE 1923
+2 PLAC село В. Ольшанец
+2 SOUR @S8822@
+1 DEAT
+2 DATE 2 JUL 1944
+2 SOUR @S8822@
+1 BURI
+2 PLAC севернее города Выборга
+1 NOTE Согласно указателю ОБД умер от ран. Первичное захоронение в 3 км севернее Выборга.
+1 FAMC @F7049@
+0 @I8648@ INDI
+1 NAME /Немыкин/
+2 SURN Немыкин
+2 ROMN /Nemykin/
+3 TYPE Cyrillic transliteration
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8822@
+1 FAMS @F7049@
+0 @F7049@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8648@
+1 CHIL @I8647@
+2 SOUR @S8822@
+3 PAGE Скан 305, № 5. В графе родных указан отец. Имя не восстановлено из отчества сына.
+1 SOUR @S8822@
+0 @I8649@ INDI
+1 NAME Федор Григорич /Немыкин/
+2 GIVN Федор Григорич
+2 SURN Немыкин
+2 ROMN Fedor Grigorich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Grigorich
+3 SURN Nemykin
+1 NAME Федор Григорьевич /Немыкин/
+2 TYPE aka
+2 GIVN Федор Григорьевич
+2 SURN Немыкин
+2 ROMN Fedor Grigoryevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Grigoryevich
+3 SURN Nemykin
+1 NAME Федор Григореевич /Немыкин/
+2 TYPE aka
+2 GIVN Федор Григореевич
+2 SURN Немыкин
+2 ROMN Fedor Grigoreevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Grigoreevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8823@
+1 SOUR @S8824@
+1 BIRT
+2 DATE 1908
+2 SOUR @S8823@
+1 FAMS @F7050@
+0 @I8650@ INDI
+1 NAME /Немыкина/
+2 SURN Немыкина
+2 ROMN /Nemykina/
+3 TYPE Cyrillic transliteration
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8823@
+1 SOUR @S8824@
+1 FAMS @F7050@
+0 @F7050@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8649@
+1 WIFE @I8650@
+1 SOUR @S8823@
+2 PAGE Скан 180, строка с ВУС 133. Прямо указана жена Немыкина. Инициалы и число детей требуют уточнения.
+1 SOUR @S8824@
+0 @I8651@ INDI
+1 NAME Федор Дмитриевич /Немыкин/
+2 GIVN Федор Дмитриевич
+2 SURN Немыкин
+2 ROMN Fedor Dmitrievich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Dmitrievich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8826@
+1 SOUR @S8825@
+1 SOUR @S8827@
+1 BIRT
+2 DATE 1915
+2 SOUR @S8826@
+1 NOTE Шофёр, ВУС 26. В Курском ВПП и 9-й запасной дивизии сохранены экземпляры списка команды № 873, строка 13.
 0 TRLR
