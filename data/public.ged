@@ -99280,4 +99280,65 @@
 2 DATE 1915
 2 SOUR @S8826@
 1 NOTE Шофёр, ВУС 26. В Курском ВПП и 9-й запасной дивизии сохранены экземпляры списка команды № 873, строка 13.
+0 @S8832@ SOUR
+1 TITL Анна Герасимовна Коробкина, 1931. Сведения УВД Томской области
+1 PUBL «Открытый список». Сузунский район, спецпоселение. В поле места смерти указано «в заключении». Дата смерти и населённый пункт не названы.
+1 NOTE https://ru.openlist.wiki/Коробкина_Анна_Герасимовна_%281931%29
+0 @S8833@ SOUR
+1 TITL Вера Герасимовна Коробкина, 1933. Сведения УВД Томской области
+1 PUBL «Открытый список». Родилась на спецпоселении. Год высылки семьи 1931. Имена родителей не приведены. Томская область указана по позднейшему делению.
+1 NOTE https://ru.openlist.wiki/Коробкина_Вера_Герасимовна_%281933%29
+0 @S8834@ SOUR
+1 TITL Список репрессированных. Томская область. Анна Герасимовна Коробкина
+1 PUBL «Бессмертный барак», именной указатель. Год рождения 1931. Повтор сведений о том же лице.
+1 NOTE https://bessmertnybarak.com/books/person/1341923/
+0 @S8835@ SOUR
+1 TITL Список репрессированных. Томская область. Вера Герасимовна Коробкина
+1 PUBL «Бессмертный барак», именной указатель. Год рождения 1933. Родители не названы.
+1 NOTE https://bessmertnybarak.com/books/person/1341933/
+0 @S8836@ SOUR
+1 TITL Список репрессированных. Томская область. Иван Герасимович Коробкин
+1 PUBL «Бессмертный барак», именной указатель. Полное отчество и 1936 год. Предположительный дубль с сокращением «Герасим.» не принят за отдельное свидетельство. Двор неизвестен.
+1 NOTE https://bessmertnybarak.com/books/person/1341906/
+1 NOTE https://bessmertnybarak.com/books/person/1341905/
+0 @I8652@ INDI
+1 NAME Анна Герасимовна /Коробкина/
+2 GIVN Анна Герасимовна
+2 SURN Коробкина
+2 ROMN Anna Gerasimovna /Korobkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Gerasimovna
+3 SURN Korobkina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 SOUR @S8832@
+1 SOUR @S8834@
+0 @I8653@ INDI
+1 NAME Вера Герасимовна /Коробкина/
+2 GIVN Вера Герасимовна
+2 SURN Коробкина
+2 ROMN Vera Gerasimovna /Korobkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Gerasimovna
+3 SURN Korobkina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SEX F
+1 SOUR @S8833@
+1 SOUR @S8835@
+0 @I8654@ INDI
+1 NAME Иван Герасимович /Коробкин/
+2 GIVN Иван Герасимович
+2 SURN Коробкин
+2 ROMN Ivan Gerasimovich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Gerasimovich
+3 SURN Korobkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8836@
 0 TRLR

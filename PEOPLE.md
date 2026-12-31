@@ -420,6 +420,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Васильевна Неустроева | Anna Vasilyevna Neustroeva | Неустроева Анна Васильевна |
 | Анна Гаврииловна | Anna Gavriilovna |  |
 | Анна Гавриловна | Anna Gavrilovna |  |
+| Анна Герасимовна Коробкина | Anna Gerasimovna Korobkina | Коробкина Анна Герасимовна |
 | Анна Григорьева | Anna Grigoreva |  |
 | Анна Григорьева Меринова | Anna Grigoreva Merinova | Меринова Анна Григорьева |
 | Анна Григорьевна Глухова | Anna Grigorevna Glukhova | Глухова Анна Григорьевна |
@@ -738,6 +739,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Вера Валентиновна Масленникова | Vera Valentinovna Maslennikova | Масленникова Вера Валентиновна |
 | Вера Васильева | Vera Vasileva |  |
 | Вера Васильева | Vera Vasilyeva |  |
+| Вера Герасимовна Коробкина | Vera Gerasimovna Korobkina | Коробкина Вера Герасимовна |
 | Вера Дмитриевна | Vera Dmitrievna |  |
 | Вера Евтихиева | Vera Evtikhieva |  |
 | Вера Ивановна Немыкина | Vera Ivanovna Nemykina | Немыкина Вера Ивановна |
@@ -1364,6 +1366,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Володин | Ivan Volodin |  |
 | Иван Гаврилов | Ivan Gavrilov |  |
 | Иван Гаврилович Мурунов | Ivan Gavrilovich Murunov | Мурунов Иван Гаврилович |
+| Иван Герасимович Коробкин | Ivan Gerasimovich Korobkin | Коробкин Иван Герасимович |
 | Иван Глинских | Ivan Glinskikh |  |
 | Иван Григорьев | Ivan Grigorev |  |
 | Иван Григорьев | Ivan Grigoryev |  |
