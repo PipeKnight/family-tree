@@ -16801,6 +16801,19 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Ivan Vasilyev
 3 SURN Lomanov
+1 NAME Иван Васильев /Ломонов/
+2 TYPE aka
+2 GIVN Иван Васильев
+2 SURN Ломонов
+2 ROMN Ivan Vasilyev /Lomonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilyev
+3 SURN Lomonov
+2 SOUR @S5012@
+3 PAGE Л. 351 об.–352, кадр 399, 1901, муж. № 10
+2 SOUR @S5264@
+3 PAGE Л. 112 об.–113, кадр 114, 1901, муж. № 10
+2 NOTE Написание по повторной выписке. Ранее фамилия прочитана как Ломанов.
 1 _PUBLIC Y
 1 SEX M
 1 _STATUS CONFIRMED

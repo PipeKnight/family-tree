@@ -1370,6 +1370,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Васильев | Ivan Vasilyev |  |
 | Иван Васильев Глинских | Ivan Vasilev Glinskikh | Глинских Иван Васильев |
 | Иван Васильев Ломанов | Ivan Vasilyev Lomanov | Ломанов Иван Васильев |
+| Иван Васильев Ломонов | Ivan Vasilyev Lomonov | Ломонов Иван Васильев |
 | Иван Васильев Пирошков | Ivan Vasilev Piroshkov | Пирошков Иван Васильев |
 | Иван Васильевич Бахтеяров | Ivan Vasilevich Bakhteyarov | Бахтеяров Иван Васильевич |
 | Иван Васильевич Выродов | Ivan Vasilyevich Vyrodov | Выродов Иван Васильевич |
