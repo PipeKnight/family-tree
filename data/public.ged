@@ -15830,6 +15830,9 @@
 2 SOUR @S9031@
 2 SOUR @S5013@
 2 SOUR @S5010@
+1 NOTE У другого Димитрия Тимофеева из Анниной (№ 23, кадр 188) та же расчётная возрастная группа. В № 24 отец Тимофей Васильев, мать Параскева Семенова. Для сверки с женихом 1903 г. важны родители и день рождения.
+1 SOUR @S9059@
+2 PAGE Сопоставление муж. № 23 и 24 за 1875 г.
 0 @I5438@ INDI
 1 NAME Агриппина Тимофеевна /Ломанова/
 2 TYPE maiden
@@ -100661,4 +100664,298 @@
 1 PUBL Выписки проекта. ГАКО, Ф-33, оп. 4, д. 413, кадры 379 и 399.
 1 NOTE https://github.com/PipeKnight/family-tree/blob/218da38e/research/lukyanovo-metrical-book/1896.ru.md#L59
 1 NOTE https://github.com/PipeKnight/family-tree/blob/218da38e/research/lukyanovo-metrical-book/1896.ru.md#L158
+0 @I9060@ INDI
+1 NAME Тимофей
+2 GIVN Тимофей
+2 ROMN Timofey
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9018@
+1 SOUR @S9059@
+1 SOUR @S5010@
+1 ASSO @I9063@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9059@
+2 SOUR @S5010@
+0 @I9061@ INDI
+1 NAME Наталия Стефанова
+2 GIVN Наталия Стефанова
+2 ROMN Nataliya Stefanova
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Stefanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9018@
+1 SOUR @S9059@
+1 SOUR @S5010@
+1 ASSO @I9064@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9059@
+2 SOUR @S5010@
+0 @I9062@ INDI
+1 NAME Димитрий
+2 GIVN Димитрий
+2 ROMN Dimitriy
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy
+1 NAME Димитрий Тимофеев
+2 TYPE aka
+2 GIVN Димитрий Тимофеев
+2 ROMN Dimitriy Timofeyev
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy Timofeyev
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9018@
+1 SOUR @S9059@
+1 SOUR @S5010@
+2 PAGE 1875, родившиеся, муж. № 23, кадр 188
+1 BIRT
+2 DATE 1 NOV 1875
+2 PLAC деревня Аннина, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1875, родившиеся, муж. № 23, кадр 188
+2 NOTE По старому стилю 20.10.1875.
+1 CHR
+2 DATE 2 NOV 1875
+2 PLAC село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1875, родившиеся, муж. № 23, кадр 188
+2 NOTE По старому стилю 21.10.1875. Восприемники Александр Семенов и Евдокия Петрова.
+1 NOTE Отец записан в выписке как «Тимофей Евсевьев?». У мальчика из соседней записи № 24 другие родители. В смерти № 11 за 1876 год назван сын Никифора Сергеева.
+1 SOUR @S5010@
+2 PAGE 1875, муж. № 23 и 24, кадры 188–189. 1876, умершие, муж. № 11, кадр 228.
+0 @F9018@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9060@
+1 WIFE @I9061@
+1 CHIL @I9062@
+2 SOUR @S5010@
+3 PAGE 1875, родившиеся, муж. № 23, кадр 188
+1 SOUR @S9059@
+1 SOUR @S5010@
+2 PAGE 1875, родившиеся, муж. № 23, кадр 188
+1 NOTE В выписке отчество отца «Евсевьев?» сомнительно. В Анниной у Марфы 1872 г. та же запись имени матери и крёстного, но отец Тимофей Софронов. Тождество родителей требует сверки.
+0 @I9063@ INDI
+1 NAME Тимофей Софронов
+2 GIVN Тимофей Софронов
+2 ROMN Timofey Sofronov
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Sofronov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9019@
+1 SOUR @S9059@
+1 SOUR @S5301@
+1 SOUR @S5303@
+1 SOUR @S5010@
+1 ASSO @I9060@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9059@
+2 SOUR @S5010@
+0 @I9064@ INDI
+1 NAME Наталия Стефанова
+2 GIVN Наталия Стефанова
+2 ROMN Nataliya Stefanova
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Stefanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9019@
+1 SOUR @S9059@
+1 SOUR @S5301@
+1 SOUR @S5303@
+1 SOUR @S5010@
+1 ASSO @I9061@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9059@
+2 SOUR @S5010@
+0 @I9065@ INDI
+1 NAME Варвара
+2 GIVN Варвара
+2 ROMN Varvara
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara
+1 NAME Варвара Тимофеева
+2 TYPE aka
+2 GIVN Варвара Тимофеева
+2 ROMN Varvara Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Timofeyeva
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9019@
+1 SOUR @S9059@
+1 SOUR @S5301@
+2 PAGE 1866, родившиеся, жен. № 16, кадр 822
+1 BIRT
+2 DATE 13 DEC 1866
+2 PLAC деревня Аннина, Боровский уезд, Калужская губерния
+2 SOUR @S5301@
+3 PAGE 1866, родившиеся, жен. № 16, кадр 822
+2 NOTE По старому стилю 01.12.1866.
+1 CHR
+2 DATE 13 DEC 1866
+2 PLAC село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S5301@
+3 PAGE 1866, родившиеся, жен. № 16, кадр 822
+2 NOTE По старому стилю 01.12.1866. Восприемники Андриан Иванов и Матрёна Иванова.
+0 @I9066@ INDI
+1 NAME Иван
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+1 NAME Иван Тимофеев
+2 TYPE aka
+2 GIVN Иван Тимофеев
+2 ROMN Ivan Timofeyev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Timofeyev
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9019@
+1 SOUR @S9059@
+1 SOUR @S5303@
+2 PAGE 1868, родившиеся, муж. № 29, кадр 773
+1 BIRT
+2 DATE 29 SEP 1868
+2 PLAC деревня Аннина, Боровский уезд, Калужская губерния
+2 SOUR @S5303@
+3 PAGE 1868, родившиеся, муж. № 29, кадр 773
+2 NOTE По старому стилю 17.09.1868.
+1 CHR
+2 DATE 30 SEP 1868
+2 PLAC село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S5303@
+3 PAGE 1868, родившиеся, муж. № 29, кадр 773
+2 NOTE По старому стилю 18.09.1868. Восприемники Никифор Миронов и Матрона Миронова.
+0 @I9067@ INDI
+1 NAME Дарья
+2 GIVN Дарья
+2 ROMN Darya
+3 TYPE Cyrillic transliteration
+3 GIVN Darya
+1 NAME Дарья Тимофеева
+2 TYPE aka
+2 GIVN Дарья Тимофеева
+2 ROMN Darya Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Timofeyeva
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9019@
+1 SOUR @S9059@
+1 SOUR @S5010@
+2 PAGE 1871, родившиеся, жен. № 7, кадр 63
+1 BIRT
+2 DATE 27 MAR 1871
+2 PLAC деревня Аннина, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1871, родившиеся, жен. № 7, кадр 63
+2 NOTE По старому стилю 15.03.1871.
+1 CHR
+2 DATE 28 MAR 1871
+2 PLAC село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1871, родившиеся, жен. № 7, кадр 63
+2 NOTE По старому стилю 16.03.1871. Восприемники Иосиф Стефанов? и Ирина Семенова.
+1 DEAT
+2 DATE 28 AUG 1871
+2 PLAC деревня Аннина, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1871, умершие, жен. № 14, кадр 83
+2 NOTE По старому стилю умерла 16 августа, погребена 18 августа. Назван отец Тимофей Софронов. Пять месяцев согласуются с рождением 15 марта.
+1 BURI
+2 DATE 30 AUG 1871
+0 @I9068@ INDI
+1 NAME Марфа
+2 GIVN Марфа
+2 ROMN Marfa
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa
+1 NAME Марфа Тимофеева
+2 TYPE aka
+2 GIVN Марфа Тимофеева
+2 ROMN Marfa Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Timofeyeva
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9019@
+1 SOUR @S9059@
+1 SOUR @S5010@
+2 PAGE 1872, родившиеся, жен. № 14, кадр 93
+1 BIRT
+2 DATE 6 SEP 1872
+2 PLAC деревня Аннина, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1872, родившиеся, жен. № 14, кадр 93
+2 NOTE По старому стилю 25.08.1872.
+1 CHR
+2 DATE 7 SEP 1872
+2 PLAC село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1872, родившиеся, жен. № 14, кадр 93
+2 NOTE По старому стилю 26.08.1872. Восприемники Александр Семенов и Анна Семенова.
+0 @F9019@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9063@
+1 WIFE @I9064@
+1 CHIL @I9065@
+2 SOUR @S5301@
+3 PAGE 1866, родившиеся, жен. № 16, кадр 822
+1 CHIL @I9066@
+2 SOUR @S5303@
+3 PAGE 1868, родившиеся, муж. № 29, кадр 773
+1 CHIL @I9067@
+2 SOUR @S5010@
+3 PAGE 1871, родившиеся, жен. № 7, кадр 63
+1 CHIL @I9068@
+2 SOUR @S5010@
+3 PAGE 1872, родившиеся, жен. № 14, кадр 93
+1 SOUR @S9059@
+1 SOUR @S5301@
+2 PAGE 1866, родившиеся, жен. № 16, кадр 822
+1 SOUR @S5303@
+2 PAGE 1868, родившиеся, муж. № 29, кадр 773
+1 SOUR @S5010@
+2 PAGE 1871, родившиеся, жен. № 7, кадр 63
+1 SOUR @S5010@
+2 PAGE 1872, родившиеся, жен. № 14, кадр 93
+1 NOTE В 1866 г. мать названа Наталией Степановой, в 1868, 1871 и 1872 гг. Стефановой. У Марфы и Димитрия из № 23 за 1875 г. один из восприемников назван Александром Семеновым.
+0 @S9059@ SOUR
+1 TITL Выписки проекта. Два Димитрия Тимофеевых в приходе Лукьянова и семьи из Анниной
+1 PUBL ГАКО, Ф-33, оп. 6, д. 1357, кадры 63, 83, 93, 188–189, 228. Оп. 4, д. 245, кадр 822 и д. 258, кадр 773.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/8c8a2aa1/research/lukyanovo-metrical-book/1866.ru.md#L56
+1 NOTE https://github.com/PipeKnight/family-tree/blob/8c8a2aa1/research/lukyanovo-metrical-book/1868.ru.md#L72
+1 NOTE https://github.com/PipeKnight/family-tree/blob/8c8a2aa1/research/lukyanovo-metrical-book/1871.ru.md#L26
+1 NOTE https://github.com/PipeKnight/family-tree/blob/8c8a2aa1/research/lukyanovo-metrical-book/1871.ru.md#L139
+1 NOTE https://github.com/PipeKnight/family-tree/blob/8c8a2aa1/research/lukyanovo-metrical-book/1872.ru.md#L48
+1 NOTE https://github.com/PipeKnight/family-tree/blob/8c8a2aa1/research/lukyanovo-metrical-book/1875.ru.md#L65
+1 NOTE https://github.com/PipeKnight/family-tree/blob/8c8a2aa1/research/lukyanovo-metrical-book/1876.ru.md#L114
 0 TRLR
