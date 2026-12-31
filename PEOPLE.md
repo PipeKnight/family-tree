@@ -2215,11 +2215,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Настя Петрова | Nastya Petrova |  |
 | Наталия | Nataliya |  |
 | Наталия Александровна Глинских | Nataliya Aleksandrovna Glinskikh | Глинских Наталия Александровна |
+| Наталия Андреева | Nataliya Andreeva |  |
 | Наталия Антипиевна Глинских | Nataliya Antipievna Glinskikh | Глинских Наталия Антипиевна |
 | Наталия Герасимовна Неустроева | Nataliya Gerasimovna Neustroeva | Неустроева Наталия Герасимовна |
 | Наталия Глинских | Nataliya Glinskikh |  |
 | Наталия Евдокимова Горшкова |  | Горшкова Наталия Евдокимова |
 | Наталия Евдокимовна Волкова | Nataliya Evdokimovna | Волкова Наталия Евдокимовна |
+| Наталия Евсеева | Nataliya Evseeva |  |
 | Наталия Ларионовна | Nataliya Larionovna |  |
 | Наталия Максимовна Глинских | Nataliya Maksimovna Glinskikh | Глинских Наталия Максимовна |
 | Наталия Миронова | Nataliya Mironova |  |
