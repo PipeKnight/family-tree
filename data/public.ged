@@ -21812,6 +21812,17 @@
 2 SOUR @S5273@
 3 PAGE Л. 985 об.–986, кадр 994, двор № 21
 2 NOTE Совпадают имя с отчеством, селение и возраст. Иван из того же двора далее выступает поручителем на венчании Максима и восприемником у его дочери Анастасии.
+1 ASSO @I9069@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE В Лукьянове у Максима Димитриева и Дарьи Захаровой в 1873–1879 гг. родились трое детей. В 1886 г. при смерти Евдокии отец назван так же. Нет фамилии и имени матери. Проверить рождение в 1881–1882 гг., в том числе в Юрьевском.
+2 SOUR @S5010@
+3 PAGE 1870, брак № 3, кадр 47. 1873, 1876 и 1879, кадры 128, 212 и 282.
+2 SOUR @S9060@
+2 SOUR @S5011@
+3 PAGE 1886, умершие, жен. № 18, 14 и 15 апреля ст. ст., кадр 137
+2 SOUR @S9061@
+3 PAGE 1886, умершие, жен. № 18, кадр 226
 0 @I5788@ INDI
 1 NAME Дарья Захарова
 2 GIVN Дарья Захарова
@@ -100958,4 +100969,90 @@
 1 NOTE https://github.com/PipeKnight/family-tree/blob/8c8a2aa1/research/lukyanovo-metrical-book/1872.ru.md#L48
 1 NOTE https://github.com/PipeKnight/family-tree/blob/8c8a2aa1/research/lukyanovo-metrical-book/1875.ru.md#L65
 1 NOTE https://github.com/PipeKnight/family-tree/blob/8c8a2aa1/research/lukyanovo-metrical-book/1876.ru.md#L114
+0 @I9069@ INDI
+1 NAME Максим Димитриев
+2 GIVN Максим Димитриев
+2 ROMN Maksim Dimitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Dimitriev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9020@
+1 SOUR @S9060@
+1 SOUR @S5011@
+1 SOUR @S9061@
+1 ASSO @I5787@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+2 SOUR @S9060@
+2 SOUR @S5011@
+2 SOUR @S9061@
+0 @I9070@ INDI
+1 NAME Евдокия
+2 GIVN Евдокия
+2 ROMN Evdokiya
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya
+1 NAME Евдокия Максимова
+2 TYPE aka
+2 GIVN Евдокия Максимова
+2 ROMN Evdokiya Maksimova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Maksimova
+2 NOTE Отчество по прямо названному отцу. В консисторском экземпляре «дочь Евдокія».
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9020@
+1 SOUR @S9060@
+1 SOUR @S5011@
+2 PAGE 1886, умершие, жен. № 18, 14 и 15 апреля ст. ст., кадр 137
+1 SOUR @S9061@
+2 PAGE 1886, умершие, жен. № 18, кадр 226
+1 BIRT
+2 DATE ABT 1882
+2 SOUR @S9060@
+2 SOUR @S5011@
+3 PAGE 1886, умершие, жен. № 18, 14 и 15 апреля ст. ст., кадр 137
+2 SOUR @S9061@
+3 PAGE 1886, умершие, жен. № 18, кадр 226
+2 NOTE Оценка по возрасту при смерти. Если исполнилось четыре полных года, родилась с 15 апреля 1881 по 14 апреля 1882 ст. ст. Место рождения неизвестно.
+1 DEAT
+2 DATE 26 APR 1886
+2 PLAC село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9060@
+2 SOUR @S5011@
+3 PAGE 1886, умершие, жен. № 18, 14 и 15 апреля ст. ст., кадр 137
+2 SOUR @S9061@
+3 PAGE 1886, умершие, жен. № 18, кадр 226
+2 NOTE Умерла 14 апреля, погребена 15 апреля ст. ст. В записи четыре года, дочь Максима Димитриева. Мать и фамилия не названы.
+1 BURI
+2 DATE 27 APR 1886
+0 @F9020@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9069@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I9070@
+2 SOUR @S9060@
+2 SOUR @S5011@
+3 PAGE 1886, умершие, жен. № 18, 14 и 15 апреля ст. ст., кадр 137
+2 SOUR @S9061@
+3 PAGE 1886, умершие, жен. № 18, кадр 226
+1 SOUR @S9060@
+1 SOUR @S5011@
+2 PAGE 1886, умершие, жен. № 18, 14 и 15 апреля ст. ст., кадр 137
+1 SOUR @S9061@
+2 PAGE 1886, умершие, жен. № 18, кадр 226
+1 NOTE Запись о смерти называет отца Евдокии. Его возможное тождество с Максимом Димитриевым Ломоновым показано отдельно.
+0 @S9060@ SOUR
+1 TITL Выписка проекта. Евдокия, дочь Максима Димитриева, Лукьяново, 1886
+1 PUBL Два экземпляра одной записи о смерти. ГАКО, Ф-33, оп. 6, д. 1358, кадр 137 и оп. 4, д. 395, кадр 226.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/3a0bdd9f/research/lukyanovo-metrical-book/1886.ru.md#L126
+0 @S9061@ SOUR
+1 TITL Метрическая книга Боровского уезда за 1886 г., том 2. Лукьяново
+1 PUBL ГАКО, Ф-33, оп. 4, д. 395. Консисторский экземпляр. Для Евдокии использована выписка проекта.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/38369117
 0 TRLR

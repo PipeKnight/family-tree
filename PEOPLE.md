@@ -1879,6 +1879,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Максим Григорьев Безсонов | Maksim Grigorev Bezsonov | Безсонов Максим Григорьев |
 | Максим Григорьевич Безсонов | Maksim Grigorevich Bezsonov | Безсонов Максим Григорьевич |
 | Максим Данилов Лаптев | Maksim Danilov Laptev | Лаптев Максим Данилов |
+| Максим Димитриев | Maksim Dimitriev |  |
 | Максим Димитриев Ломонов | Maksim Dimitriev Lomonov | Ломонов Максим Димитриев |
 | Максим Дмитриевич Левин | Maksim Dmitrievich Levin | Левин Максим Дмитриевич |
 | Максим Иванов Меринов | Maksim Ivanov Merinov | Меринов Максим Иванов |
