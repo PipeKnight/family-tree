@@ -100462,4 +100462,330 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S8896@
+0 @S8897@ SOUR
+1 TITL ГААК. Указатель анкет переписи 1917 года. Неустроев Дмитрий Иванович
+1 PUBL Южаково, Бийская волость Бийского уезда Томской губернии. В графе о поселении указано «старожил». Анкета не просмотрена.
+1 NOTE https://altarchives.ru/census1917/682041535
+0 @I8684@ INDI
+1 NAME Дмитрий Иванович /Неустроев/
+2 GIVN Дмитрий Иванович
+2 SURN Неустроев
+2 ROMN Dmitriy Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8897@
+0 @S8898@ SOUR
+1 TITL ГААК. Указатель анкет переписи 1917 года. Неустроев Иван Андреевич
+1 PUBL Южаково, Бийская волость Бийского уезда Томской губернии. В графе о поселении указано «старожил». Анкета не просмотрена.
+1 NOTE https://altarchives.ru/census1917/682032715
+0 @I8685@ INDI
+1 NAME Иван Андреевич /Неустроев/
+2 GIVN Иван Андреевич
+2 SURN Неустроев
+2 ROMN Ivan Andreevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Andreevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8898@
+0 @S8899@ SOUR
+1 TITL ГААК. Указатель анкет переписи 1917 года. Неустроев Семен Андреевич
+1 PUBL Южаково, Бийская волость Бийского уезда Томской губернии. В графе о поселении указано «старожил». Анкета не просмотрена.
+1 NOTE https://altarchives.ru/census1917/682032775
+0 @I8686@ INDI
+1 NAME Семен Андреевич /Неустроев/
+2 GIVN Семен Андреевич
+2 SURN Неустроев
+2 ROMN Semen Andreevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Andreevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8899@
+0 @S8900@ SOUR
+1 TITL В. Г. Волков. История сузунских фамилий. Налимовы в с. Сузунском, 1868 г.
+1 PUBL Индустриальное наследие Сибири. Новосибирск, 2016. С. 310–311 и 331, прим. 126. Пересказ списка.
+1 NOTE ГАТО, ф. 502, оп. 1, д. 173, № 10. Рекрутский список.
+1 NOTE https://archportal.nso.ru/upload/iblock/98e/98e74fb7b2ddeb428b5c0904cd3a6fbf.pdf#page=157
+1 NOTE https://archportal.nso.ru/upload/iblock/98e/98e74fb7b2ddeb428b5c0904cd3a6fbf.pdf#page=167
+1 NOTE https://www.academia.edu/30199701/
+0 @S8901@ SOUR
+1 TITL В. Г. Волков. История сузунских фамилий. Налимовы в с. Сузунском, 1910 г.
+1 PUBL Индустриальное наследие Сибири. Новосибирск, 2016. С. 310–311 и 331, прим. 127. Пересказ списка.
+1 NOTE Отдел архива администрации Сузунского района, ф. 7, оп. 1, д. 17, № 258 по публикации.
+1 NOTE https://archportal.nso.ru/upload/iblock/98e/98e74fb7b2ddeb428b5c0904cd3a6fbf.pdf#page=157
+1 NOTE https://archportal.nso.ru/upload/iblock/98e/98e74fb7b2ddeb428b5c0904cd3a6fbf.pdf#page=167
+1 NOTE https://www.academia.edu/30199701/
+0 @I8687@ INDI
+1 NAME Петр Иванов /Налимов/
+2 GIVN Петр Иванов
+2 SURN Налимов
+2 ROMN Petr Ivanov /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Ivanov
+3 SURN Nalimov
+1 NAME Петр Иванович /Налимов/
+2 TYPE aka
+2 GIVN Петр Иванович
+2 SURN Налимов
+2 ROMN Petr Ivanovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Ivanovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8900@
+1 BIRT
+2 DATE ABT 1838
+2 SOUR @S8900@
+3 PAGE Прим. 126. Возраст в публикации — 30 лет.
+1 RESI
+2 DATE 1868
+2 PLAC с. Сузунское
+2 SOUR @S8900@
+3 PAGE Прим. 126
+1 FAMS @F7055@
+1 FAMS @F7056@
+1 FAMC @F7057@
+0 @I8688@ INDI
+1 NAME Авдотья Николаева
+2 GIVN Авдотья Николаева
+2 ROMN Avdotya Nikolaeva
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Nikolaeva
+1 NAME Авдотья Николаевна
+2 TYPE aka
+2 GIVN Авдотья Николаевна
+2 ROMN Avdotya Nikolaevna
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Nikolaevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8900@
+1 BIRT
+2 DATE ABT 1838
+2 SOUR @S8900@
+3 PAGE Прим. 126. Возраст в публикации — 30 лет.
+1 RESI
+2 DATE 1868
+2 PLAC с. Сузунское
+2 SOUR @S8900@
+3 PAGE Прим. 126
+1 FAMS @F7055@
+1 NOTE Николаева — отчество в исторической форме. Фамилия не названа.
+0 @I8689@ INDI
+1 NAME Яков Петрович /Налимов/
+2 GIVN Яков Петрович
+2 SURN Налимов
+2 ROMN Yakov Petrovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Petrovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8900@
+1 BIRT
+2 DATE ABT 1860
+2 SOUR @S8900@
+3 PAGE Прим. 126. Возраст в публикации — 8 лет.
+1 RESI
+2 DATE 1868
+2 PLAC с. Сузунское
+2 SOUR @S8900@
+3 PAGE Прим. 126
+1 FAMC @F7056@
+0 @I8690@ INDI
+1 NAME Мирон /Налимов/
+2 GIVN Мирон
+2 SURN Налимов
+2 ROMN Miron /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Miron
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8900@
+1 BIRT
+2 DATE ABT 1845
+2 SOUR @S8900@
+3 PAGE Прим. 126. Возраст в публикации — 23 года.
+1 RESI
+2 DATE 1868
+2 PLAC с. Сузунское
+2 SOUR @S8900@
+3 PAGE Прим. 126
+1 FAMC @F7057@
+0 @I8691@ INDI
+1 NAME Дмитрий /Налимов/
+2 GIVN Дмитрий
+2 SURN Налимов
+2 ROMN Dmitriy /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8900@
+1 BIRT
+2 DATE ABT 1851
+2 SOUR @S8900@
+3 PAGE Прим. 126. Возраст в публикации — 17 лет.
+1 RESI
+2 DATE 1868
+2 PLAC с. Сузунское
+2 SOUR @S8900@
+3 PAGE Прим. 126
+1 FAMC @F7057@
+0 @I8692@ INDI
+1 NAME Абрам /Налимов/
+2 GIVN Абрам
+2 SURN Налимов
+2 ROMN Abram /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Abram
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8900@
+1 BIRT
+2 DATE ABT 1856
+2 SOUR @S8900@
+3 PAGE Прим. 126. Возраст в публикации — 12 лет.
+1 RESI
+2 DATE 1868
+2 PLAC с. Сузунское
+2 SOUR @S8900@
+3 PAGE Прим. 126
+1 FAMC @F7057@
+0 @I8693@ INDI
+1 NAME Яков Петров /Налимов/
+2 GIVN Яков Петров
+2 SURN Налимов
+2 ROMN Yakov Petrov /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Petrov
+3 SURN Nalimov
+1 NAME Яков Петрович /Налимов/
+2 TYPE aka
+2 GIVN Яков Петрович
+2 SURN Налимов
+2 ROMN Yakov Petrovich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Petrovich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8901@
+1 BIRT
+2 DATE ABT 1859
+2 SOUR @S8901@
+3 PAGE Прим. 127. Возраст в публикации — 51 год.
+1 RESI
+2 DATE 1910
+2 PLAC с. Сузунское
+2 SOUR @S8901@
+3 PAGE Прим. 127
+1 FAMS @F7058@
+1 ASSO @I8689@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст 8 лет в 1868 г. и 51 год в 1910 г. совместим. Проверить рождение и брак Якова в Сузунском.
+2 SOUR @S8900@
+2 SOUR @S8901@
+0 @I8694@ INDI
+1 NAME Петр Яковлевич /Налимов/
+2 GIVN Петр Яковлевич
+2 SURN Налимов
+2 ROMN Petr Yakovlevich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Yakovlevich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8901@
+1 BIRT
+2 DATE ABT 1905
+2 SOUR @S8901@
+3 PAGE Прим. 127. Возраст в публикации — 5 лет.
+1 RESI
+2 DATE 1910
+2 PLAC с. Сузунское
+2 SOUR @S8901@
+3 PAGE Прим. 127
+1 FAMC @F7058@
+1 ASSO @I8679@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Совпадают село, имя и имя отца. Пять лет в 1910 г. дают около 1905 г., в Книге памяти 1902 г. Нужны метрика и анкета по д. 14582.
+2 SOUR @S8901@
+2 SOUR @S8891@
+2 SOUR @S8892@
+0 @I8695@ INDI
+1 NAME Александр Яковлевич /Налимов/
+2 GIVN Александр Яковлевич
+2 SURN Налимов
+2 ROMN Aleksandr Yakovlevich /Nalimov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Yakovlevich
+3 SURN Nalimov
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8901@
+1 BIRT
+2 DATE ABT 1910
+2 SOUR @S8901@
+3 PAGE Прим. 127. Возраст в публикации — один месяц.
+1 RESI
+2 DATE 1910
+2 PLAC с. Сузунское
+2 SOUR @S8901@
+3 PAGE Прим. 127
+1 FAMC @F7058@
+0 @F7055@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8687@
+1 WIFE @I8688@
+1 SOUR @S8900@
+2 PAGE Прим. 126. Авдотья названа женой Петра.
+0 @F7056@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8687@
+1 CHIL @I8689@
+2 SOUR @S8900@
+3 PAGE Прим. 126. Яков назван сыном Петра.
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8900@
+1 NOTE Публикация не называет мать Якова отдельно.
+0 @F7057@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8687@
+2 SOUR @S8900@
+1 CHIL @I8690@
+2 SOUR @S8900@
+1 CHIL @I8691@
+2 SOUR @S8900@
+1 CHIL @I8692@
+2 SOUR @S8900@
+1 SOUR @S8900@
+2 PAGE Прим. 126. Мирон, Дмитрий и Абрам названы братьями Петра.
+1 NOTE Общие родители в пересказе не названы.
+0 @F7058@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8693@
+1 CHIL @I8694@
+2 SOUR @S8901@
+3 PAGE Прим. 127. Сын Петр, 5 лет.
+1 CHIL @I8695@
+2 SOUR @S8901@
+3 PAGE Прим. 127. Сын Александр, один месяц.
+1 SOUR @S8901@
+1 NOTE Мать в опубликованном фрагменте не названа.
 0 TRLR
