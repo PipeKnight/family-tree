@@ -2148,6 +2148,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Петрович Неустроев | Mikhail Petrovich Neustroev | Неустроев Михаил Петрович |
 | Михаил Полиектович Неустроев | Mikhail Poliektovich Neustroev | Неустроев Михаил Полиектович |
 | Михаил Родин | Mikhail Rodin |  |
+| Михаил Самсонович Неустроев | Mikhail Samsonovich Neustroev | Неустроев Михаил Самсонович |
+| Михаил Семенович Неустроев | Mikhail Semenovich Neustroev | Неустроев Михаил Семенович |
 | Михаил Семёнович Козловский | Mikhail Semenovich Kozlovskiy | Козловский Михаил Семёнович |
 | Михаил Сергиевич Кулагин | Mikhail Sergievich | Кулагин Михаил Сергиевич |
 | Михаил Устинович | Mikhail Ustinovich |  |
@@ -2577,6 +2579,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Петр Харлампиевич Меринов | Petr Kharlampievich Merinov | Меринов Петр Харлампиевич |
 | Петр Харлампович Меринов | Petr Kharlampovich Merinov | Меринов Петр Харлампович |
 | Петр Яковлевич | Petr Yakovlevich |  |
+| Петр Яковлевич Налимов | Petr Yakovlevich Nalimov | Налимов Петр Яковлевич |
 | Петр Яковлевич Ревягин | Petr Yakovlevich Revyagin | Ревягин Петр Яковлевич |
 | Пимен Харитонов Неустроев | Pimen Kharitonov Neustroev | Неустроев Пимен Харитонов |
 | Пимон Иванович Неустроев | Pimon Ivanovich Neustroev | Неустроев Пимон Иванович |
@@ -3022,6 +3025,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федор Никифорович Немыкин | Fedor Nikiforovich Nemykin | Немыкин Федор Никифорович |
 | Федор Пав. Немыкин | Fedor Pav. Nemykin | Немыкин Федор Пав. |
 | Федор Павлович Немыкин | Fedor Pavlovich Nemykin | Немыкин Федор Павлович |
+| Федор Петрович Налимов | Fedor Petrovich Nalimov | Налимов Федор Петрович |
 | Федор Пирожков | Fedor Pirozhkov |  |
 | Федор Пятин | Fedor Pyatin |  |
 | Федор Родионович Налимов | Fedor Rodionovich Nalimov | Налимов Федор Родионович |
