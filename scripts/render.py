@@ -395,6 +395,10 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    # TsGA Moscow 203/782/279, birth 830, same event as 2123/2/9.
+    "@I9001@": ("Феодосий Ларионов /Гардеев/", "@S9006@"),
+    "@I9007@": ("Савелий Ларионов /Гордеев/", "@S9006@"),
+    "@I9008@": ("Анастасия Феодосиева /Гардеева/", "@S9006@"),
     "@I8196@": ("Наташа /Неустроева/", "@S5694@"),
     "@I7171@": ("Александра Павловна /Шатоба/", "@S7040@"),
     "@I7178@": ("Клавдия Яковлевна /Лыкова/", "@S7041@"),

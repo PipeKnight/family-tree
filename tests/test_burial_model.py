@@ -36,7 +36,20 @@ class BurialModelTests(unittest.TestCase):
             "p3400": "Павел Романович Немыкин",
             "p3401": "Федор Павлович Немыкин",
         }
-        self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
+        # The Kozlov records give a cemetery, without specifying the place of death.
+        lobkovo = {
+            "p3959": ("28 JAN 1914", "29 JAN 1914"),
+            "p3960": ("2 SEP 1913", "5 SEP 1913"),
+            "p3961": ("23 JUL 1910", "24 JUL 1910"),
+            "p3962": ("17 FEB 1899", "19 FEB 1899"),
+            "p3963": ("12 AUG 1900", "14 AUG 1900"),
+        }
+        for ref, (death, burial) in lobkovo.items():
+            self.assertEqual(people[ref]["death"], {"date": death, "place": ""})
+            self.assertEqual(people[ref]["burial"], {
+                "date": burial, "place": "Калитниковое кладбище, Москва, Московская губерния",
+            })
+        self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | lobkovo.keys() | {
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
             "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996", "p3009",
             "p936", "p1185", "p1333", "p1334", "p1365", "p1639", "p1765", "p1805", "p1807", "p1809", "p1811", "p1892",
