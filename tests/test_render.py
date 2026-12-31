@@ -179,6 +179,13 @@ class RendererTests(unittest.TestCase):
         for person in people.values():
             if person["masked"]:
                 self.assertNotIn("militaryEvents", person)
+        reserve, = people["p4100"]["militaryEvents"]
+        self.assertEqual(reserve["date"], "15 JUL 1900")
+        self.assertIn("Запасный рядовой", reserve["title"])
+        scan = "https://ya.ru/archive/catalog/f45f9f4d-fc24-4f93-973f-92a651e69355/129"
+        self.assertEqual(reserve["source"], scan)
+        self.assertIsNone(renderer.MILITARY_RECORD.fullmatch(scan + "?extra=1"))
+        self.assertEqual(people["p4101"]["maidenNames"], ["Параскева Дмитриева Пронина"])
         nikita = people["p3393"]
         self.assertIn("Никита Павлович Неустроев", nikita["name"])
         capture, camp = nikita["militaryEvents"]

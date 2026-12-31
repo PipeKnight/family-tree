@@ -38,11 +38,11 @@ class BurialModelTests(unittest.TestCase):
         }
         # The Kozlov records give a cemetery, without specifying the place of death.
         lobkovo = {
-            "p3959": ("28 JAN 1914", "29 JAN 1914"),
-            "p3960": ("2 SEP 1913", "5 SEP 1913"),
-            "p3961": ("23 JUL 1910", "24 JUL 1910"),
-            "p3962": ("17 FEB 1899", "19 FEB 1899"),
-            "p3963": ("12 AUG 1900", "14 AUG 1900"),
+            "p4119": ("28 JAN 1914", "29 JAN 1914"),
+            "p4120": ("2 SEP 1913", "5 SEP 1913"),
+            "p4121": ("23 JUL 1910", "24 JUL 1910"),
+            "p4122": ("17 FEB 1899", "19 FEB 1899"),
+            "p4123": ("12 AUG 1900", "14 AUG 1900"),
         }
         for ref, (death, burial) in lobkovo.items():
             self.assertEqual(people[ref]["death"], {"date": death, "place": ""})

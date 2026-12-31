@@ -396,7 +396,6 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
     # TsGA Moscow 203/782/279, birth 830, same event as 2123/2/9.
-    "@I9001@": ("Феодосий Ларионов /Гардеев/", "@S9006@"),
     "@I9007@": ("Савелий Ларионов /Гордеев/", "@S9006@"),
     "@I9008@": ("Анастасия Феодосиева /Гардеева/", "@S9006@"),
     "@I8196@": ("Наташа /Неустроева/", "@S5694@"),
@@ -843,6 +842,7 @@ MILITARY_RECORD = re.compile(
     r"|ais\.arhivpnz\.ru/Pages/StorageFiles/StorageFilesList\.aspx\?ItemId=[0-9]+&ItemType=5"
     r"|poisk\.re/(?:person/nominal|awards/(?:cards|anniversaries))/[0-9]+"
     r"|elib\.tomsk\.ru/elib/data/[0-9]{4}/[0-9]{4}-[0-9]{4}-web/[0-9]+\.jpg"
+    r"|ya\.ru/archive/catalog/f45f9f4d-fc24-4f93-973f-92a651e69355/129"
     r"|suzun-spr\.ru/residents/[A-Za-z_]+-[0-9]+/"
     r"|metriki\.gaso-ural\.ru/show/images/[0-9]+/)"
 )
