@@ -101055,4 +101055,333 @@
 1 TITL Метрическая книга Боровского уезда за 1886 г., том 2. Лукьяново
 1 PUBL ГАКО, Ф-33, оп. 4, д. 395. Консисторский экземпляр. Для Евдокии использована выписка проекта.
 1 NOTE https://archive.admoblkaluga.ru/gako/object/38369117
+0 @I9071@ INDI
+1 NAME Феодор Евфимов
+2 GIVN Феодор Евфимов
+2 ROMN Feodor Evfimov
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Evfimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9021@
+1 SOUR @S9062@
+1 SOUR @S9063@
+1 ASSO @I9075@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9062@
+2 SOUR @S9063@
+2 SOUR @S9064@
+2 SOUR @S9065@
+0 @I9072@ INDI
+1 NAME Акилина Тимофеева
+2 GIVN Акилина Тимофеева
+2 ROMN Akilina Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Akilina Timofeyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9021@
+1 SOUR @S9062@
+1 SOUR @S9063@
+1 ASSO @I9076@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9062@
+2 SOUR @S9063@
+2 SOUR @S9064@
+2 SOUR @S9065@
+0 @I9073@ INDI
+1 NAME Михаил
+2 GIVN Михаил
+2 ROMN Mikhail
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail
+1 NAME Михаил Феодоров
+2 TYPE aka
+2 GIVN Михаил Феодоров
+2 ROMN Mikhail Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Feodorov
+2 NOTE Отчество по имени отца в метрической записи.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9021@
+1 SOUR @S9062@
+2 PAGE 1892, кадр 653, муж. № 158
+1 BIRT
+2 DATE 7 NOV 1892
+2 SOUR @S9062@
+3 PAGE 1892, кадр 653, муж. № 158
+2 NOTE По старому стилю 26.10.1892. На листе 1892 год, в распознанном заголовке 1893. Помета под номером о событии в другом приходе требует сверки.
+1 CHR
+2 DATE 8 NOV 1892
+2 PLAC Москва, Московская губерния
+2 SOUR @S9062@
+3 PAGE 1892, кадр 653, муж. № 158
+2 NOTE По старому стилю 27.10.1892.
+0 @I9074@ INDI
+1 NAME Анастасия
+2 GIVN Анастасия
+2 ROMN Anastasiya
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya
+1 NAME Анастасия Феодорова
+2 TYPE aka
+2 GIVN Анастасия Феодорова
+2 ROMN Anastasiya Feodorova
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Feodorova
+2 NOTE Отчество по имени отца в метрической записи.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9021@
+1 SOUR @S9063@
+2 PAGE 1893, кадр 333, жен. № 110
+1 BIRT
+2 DATE 24 DEC 1893
+2 SOUR @S9063@
+3 PAGE 1893, кадр 333, жен. № 110
+2 NOTE По старому стилю 12.12.1893. Месяц с предыдущего листа, кадр 332. Отец записан как Феодор Евфимиев.
+1 CHR
+2 DATE 25 DEC 1893
+2 PLAC Москва, Московская губерния
+2 SOUR @S9063@
+3 PAGE 1893, кадр 333, жен. № 110
+2 NOTE По старому стилю 13.12.1893.
+0 @F9021@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9071@
+1 WIFE @I9072@
+1 CHIL @I9073@
+2 SOUR @S9062@
+3 PAGE 1892, кадр 653, муж. № 158
+1 CHIL @I9074@
+2 SOUR @S9063@
+3 PAGE 1893, кадр 333, жен. № 110
+1 SOUR @S9062@
+2 PAGE 1892, кадр 653, муж. № 158
+1 SOUR @S9063@
+2 PAGE 1893, кадр 333, жен. № 110
+1 NOTE Село Мосалово, Ильинская волость, Боровский уезд. Отец Феодор Евфимов и Евфимиев. В обоих крещениях Василий Тимофеев и Анна из Шубинки или Шубина. Фамилия Белова в этих записях не названа.
+0 @I9075@ INDI
+1 NAME Феодор Ефимов /Белов/
+2 GIVN Феодор Ефимов
+2 SURN Белов
+2 ROMN Feodor Efimov /Belov/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Efimov
+3 SURN Belov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9022@
+1 SOUR @S9064@
+1 SOUR @S9065@
+1 ASSO @I9071@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9062@
+2 SOUR @S9063@
+2 SOUR @S9064@
+2 SOUR @S9065@
+0 @I9076@ INDI
+1 NAME Акилина Тимофеева
+2 GIVN Акилина Тимофеева
+2 ROMN Akilina Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Akilina Timofeyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9022@
+1 SOUR @S9064@
+1 SOUR @S9065@
+1 ASSO @I9072@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9062@
+2 SOUR @S9063@
+2 SOUR @S9064@
+2 SOUR @S9065@
+0 @I9077@ INDI
+1 NAME Александр
+2 GIVN Александр
+2 ROMN Aleksandr
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+1 NAME Александр Феодоров
+2 TYPE aka
+2 GIVN Александр Феодоров
+2 ROMN Aleksandr Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Feodorov
+2 NOTE Отчество по имени отца в метрической записи.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9022@
+1 SOUR @S9064@
+2 PAGE 1897, кадр 52, муж. № 41
+1 BIRT
+2 DATE 4 DEC 1897
+2 SOUR @S9064@
+3 PAGE 1897, кадр 52, муж. № 41
+2 NOTE По старому стилю 22.11.1897. Крёстный Василий Тимофеев Тимофеев.
+1 CHR
+2 DATE 5 DEC 1897
+2 PLAC Москва, Московская губерния
+2 SOUR @S9064@
+3 PAGE 1897, кадр 52, муж. № 41
+2 NOTE По старому стилю 23.11.1897.
+1 DEAT
+2 DATE 6 JUL 1898
+2 SOUR @S9064@
+3 PAGE 1897, кадр 52, муж. № 41
+2 NOTE Приписка под именем в записи о рождении, 24.06.1898 ст. ст. Место смерти не указано.
+0 @I9078@ INDI
+1 NAME Елена
+2 GIVN Елена
+2 ROMN Elena
+3 TYPE Cyrillic transliteration
+3 GIVN Elena
+1 NAME Елена Феодорова
+2 TYPE aka
+2 GIVN Елена Феодорова
+2 ROMN Elena Feodorova
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Feodorova
+2 NOTE Отчество по имени отца в метрической записи.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9022@
+1 SOUR @S9065@
+2 PAGE 1901, кадр 153, жен. № 13
+1 BIRT
+2 DATE 28 MAY 1901
+2 SOUR @S9065@
+3 PAGE 1901, кадр 153, жен. № 13
+2 NOTE По старому стилю 15.05.1901. Вновь названы оба родителя.
+1 CHR
+2 DATE 30 MAY 1901
+2 PLAC Москва, Московская губерния
+2 SOUR @S9065@
+3 PAGE 1901, кадр 153, жен. № 13
+2 NOTE По старому стилю 17.05.1901.
+0 @F9022@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9075@
+1 WIFE @I9076@
+1 CHIL @I9077@
+2 SOUR @S9064@
+3 PAGE 1897, кадр 52, муж. № 41
+1 CHIL @I9078@
+2 SOUR @S9065@
+3 PAGE 1901, кадр 153, жен. № 13
+1 SOUR @S9064@
+2 PAGE 1897, кадр 52, муж. № 41
+1 SOUR @S9065@
+2 PAGE 1901, кадр 153, жен. № 13
+1 NOTE Мосылово или Мосалово, Ильинская волость, Боровский уезд. Совпадают полные имена супругов и место жительства в Москве. Происхождение жены до брака неизвестно.
+0 @I9079@ INDI
+1 NAME Михаил Иванов /Сенаторов/
+2 GIVN Михаил Иванов
+2 SURN Сенаторов
+2 ROMN Mikhail Ivanov /Senatorov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanov
+3 SURN Senatorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9023@
+1 SOUR @S9066@
+0 @I9080@ INDI
+1 NAME Акилина Тимофеева
+2 GIVN Акилина Тимофеева
+2 ROMN Akilina Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Akilina Timofeyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9023@
+1 SOUR @S9066@
+0 @I9081@ INDI
+1 NAME Василий
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+1 NAME Василий Михаилов
+2 TYPE aka
+2 GIVN Василий Михаилов
+2 ROMN Vasiliy Mikhailov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Mikhailov
+2 NOTE Отчество по имени отца в метрической записи.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9023@
+1 SOUR @S9066@
+2 PAGE 1893, кадр 103, муж. № 1
+1 BIRT
+2 DATE 13 JAN 1893
+2 SOUR @S9066@
+3 PAGE 1893, кадр 103, муж. № 1
+2 NOTE По старому стилю 01.01.1893. На листе 1893 год. Дело начинается в 1888 году.
+1 CHR
+2 DATE 15 JAN 1893
+2 PLAC Москва, Московская губерния
+2 SOUR @S9066@
+3 PAGE 1893, кадр 103, муж. № 1
+2 NOTE По старому стилю 03.01.1893.
+1 DEAT
+2 DATE 2 JUL 1893
+2 SOUR @S9066@
+3 PAGE 1893, кадр 103, муж. № 1
+2 NOTE Приписка под именем в записи о рождении, 20.06.1893 ст. ст. Место смерти не указано.
+0 @F9023@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9079@
+1 WIFE @I9080@
+1 CHIL @I9081@
+2 SOUR @S9066@
+3 PAGE 1893, кадр 103, муж. № 1
+1 SOUR @S9066@
+2 PAGE 1893, кадр 103, муж. № 1
+1 NOTE Село Мосалово Ильинской волости Боровского уезда. С рождения сына Феодора Евфимова до рождения Василия прошло 67 дней. Матерей с одинаковыми именами различаем.
+0 @S9062@ SOUR
+1 TITL ЦГА Москвы. Рождение и крещение, 1892 г., муж. № 158. Церковь Флора и Лавра в Ямской Коломенской слободе.
+1 PUBL ЦГА Москвы, ф. 203, оп. 776, д. 1162, кадр 653. Цифровая копия метрической книги.
+1 NOTE https://ya.ru/archive/catalog/88dad170-604a-4e01-91a6-378e3ecad53a/653
+0 @S9063@ SOUR
+1 TITL ЦГА Москвы. Рождение и крещение, 1893 г., жен. № 110. Церковь Успенская в Кожевниках.
+1 PUBL ЦГА Москвы, ф. 203, оп. 776, д. 1123, кадр 333. Цифровая копия метрической книги.
+1 NOTE https://ya.ru/archive/catalog/017bf6d5-f5fb-4f8d-bddb-82fed2c8981f/333
+1 NOTE https://ya.ru/archive/catalog/017bf6d5-f5fb-4f8d-bddb-82fed2c8981f/332
+0 @S9064@ SOUR
+1 TITL ЦГА Москвы. Рождение и крещение, 1897 г., муж. № 41. Церковь Троицкая в Больших Лужниках.
+1 PUBL ЦГА Москвы, ф. 203, оп. 776, д. 1072, кадр 52. Цифровая копия метрической книги.
+1 NOTE https://ya.ru/archive/catalog/4b8d6c50-d588-4950-a272-9806e56050f7/52
+0 @S9065@ SOUR
+1 TITL ЦГА Москвы. Рождение и крещение, 1901 г., жен. № 13. Церковь Троицкая в Больших Лужниках.
+1 PUBL ЦГА Москвы, ф. 203, оп. 776, д. 1072, кадр 153. Цифровая копия метрической книги.
+1 NOTE https://ya.ru/archive/catalog/4b8d6c50-d588-4950-a272-9806e56050f7/153
+0 @S9066@ SOUR
+1 TITL ЦГА Москвы. Рождение и крещение, 1893 г., муж. № 1. Церковь Троицкая в Больших Лужниках.
+1 PUBL ЦГА Москвы, ф. 203, оп. 776, д. 1071, кадр 103. Цифровая копия метрической книги.
+1 NOTE https://ya.ru/archive/catalog/c9f43227-c25b-48fa-a249-f416c1057718/103
 0 TRLR

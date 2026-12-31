@@ -98,6 +98,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Акилина Никифорова | Akilina Nikiforova |  |
 | Акилина Степанова | Akilina Stepanova |  |
 | Акилина Стефанова | Akilina Stefanova |  |
+| Акилина Тимофеева | Akilina Timofeyeva |  |
 | Акилина Тимофеевна Ломанова | Akilina Timofeyevna | Ломанова Акилина Тимофеевна |
 | Аким Нефедов | Akim Nefedov |  |
 | Аксений Игнатиев Ждановских | Akseniy Ignatiev Zhdanovskikh | Ждановских Аксений Игнатиев |
@@ -188,6 +189,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Федорович | Aleksandr Fedorovich |  |
 | Александр Федорович Немыкин | Aleksandr Fedorovich Nemykin | Немыкин Александр Федорович |
 | Александр Федорович Неустроев | Aleksandr Fedorovich Neustroev | Неустроев Александр Федорович |
+| Александр Феодоров | Aleksandr Feodorov |  |
 | Александр Филатович Немыкин | Aleksandr Filatovich Nemykin | Немыкин Александр Филатович |
 | Александр Филиппович Немыкин | Aleksandr Filippovich Nemykin | Немыкин Александр Филиппович |
 | Александр Филиппович Отставнов | Aleksandr Filippovich Otstavnov | Отставнов Александр Филиппович |
@@ -326,6 +328,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анастасия Спиридонова | Anastasiya Spiridonova |  |
 | Анастасия Стефанова Масленикова | Anastasiya Stefanova Maslenikova | Масленикова Анастасия Стефанова |
 | Анастасия Стефановна Масленикова | Anastasiya Stefanovna Maslenikova | Масленикова Анастасия Стефановна |
+| Анастасия Феодорова | Anastasiya Feodorova |  |
 | Анастасия Феодосиева Гардеева | Anastasiya Feodosieva Gardeeva | Гардеева Анастасия Феодосиева |
 | Анастасия Феодосиева Гордеева | Anastasiya Feodosieva Gordeeva | Гордеева Анастасия Феодосиева |
 | Анастасия Фомова Солдатова | Anastasiya Fomova Soldatova | Солдатова Анастасия Фомова |
@@ -688,6 +691,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Минеевич Налимов | Vasiliy Mineevich Nalimov | Налимов Василий Минеевич |
 | Василий Минеевич Ревягин | Vasiliy Mineevich Revyagin | Ревягин Василий Минеевич |
 | Василий Митрофанов | Vasiliy Mitrofanov |  |
+| Василий Михаилов | Vasiliy Mikhailov |  |
 | Василий Михайлович Белкин | Vasiliy Mikhailovich Belkin | Белкин Василий Михайлович |
 | Василий Михайлович Налимов | Vasiliy Mikhaylovich Nalimov | Налимов Василий Михайлович |
 | Василий Немыкин | Vasiliy Nemykin |  |
@@ -1253,6 +1257,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елена Никифоровна Волкова | Elena Nikiforovna Volkova | Волкова Елена Никифоровна |
 | Елена Никифоровна Киркина | Elena Nikiforovna Kirkina | Киркина Елена Никифоровна |
 | Елена Степанова | Elena Stepanova |  |
+| Елена Феодорова | Elena Feodorova |  |
 | Елена Феодоровна | Elena Feodorovna |  |
 | Елена Феодосиева | Elena Feodosieva |  |
 | Елизавета | Elizaveta |  |
@@ -2129,6 +2134,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Егорович Левин | Mikhail Egorovich Levin | Левин Михаил Егорович |
 | Михаил Егорович Храбсков | Mikhail Yegorovich Khrabskov | Храбсков Михаил Егорович |
 | Михаил Ефимович Ломанов | Mikhail Efimovich | Ломанов Михаил Ефимович |
+| Михаил Иванов Сенаторов | Mikhail Ivanov Senatorov | Сенаторов Михаил Иванов |
 | Михаил Иванович Белкин | Mikhail Ivanovich Belkin | Белкин Михаил Иванович |
 | Михаил Иванович Булышкин | Mikhail Ivanovich Bulyshkin | Булышкин Михаил Иванович |
 | Михаил Иванович Корюков | Mikhail Ivanovich Koryukov | Корюков Михаил Иванович |
@@ -2167,6 +2173,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Устинович | Mikhail Ustinovich |  |
 | Михаил Устинович Неустроев | Mikhail Ustinovich Neustroev | Неустроев Михаил Устинович |
 | Михаил Федорович Матвеев | Mikhail Fedorovich Matveev | Матвеев Михаил Федорович |
+| Михаил Феодоров | Mikhail Feodorov |  |
 | Михаил Филиппович Кляндин | Mikhail Filippovich Klyandin | Кляндин Михаил Филиппович |
 | Михаил Филиппович Немыкин | Mikhail Filippovich Nemykin | Немыкин Михаил Филиппович |
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
@@ -3088,8 +3095,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Феодор Агапович Глинских | Feodor Agapovich Glinskikh | Глинских Феодор Агапович |
 | Феодор Васильевич Глинских | Feodor Vasilyevich Glinskikh | Глинских Феодор Васильевич |
 | Феодор Григорьев Барышников | Feodor Grigoryev Baryshnikov | Барышников Феодор Григорьев |
+| Феодор Евфимов | Feodor Evfimov |  |
 | Феодор Ермилов | Feodor Ermilov |  |
 | Феодор Ермолаев Глинских | Feodor Ermolaev Glinskikh | Глинских Феодор Ермолаев |
+| Феодор Ефимов Белов | Feodor Efimov Belov | Белов Феодор Ефимов |
 | Феодор Замыцкий | Feodor Zamytskiy |  |
 | Феодор Иванов | Feodor Ivanov |  |
 | Феодор Никанорович Масленников | Feodor Nikanorovich Maslennikov | Масленников Феодор Никанорович |
