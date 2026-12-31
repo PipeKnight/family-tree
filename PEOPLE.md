@@ -2399,6 +2399,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ольга Никонова | Olga Nikonova |  |
 | Ольга Павловна | Olga Pavlovna |  |
 | Ольга Петровна Бахтеярова | Olga Petrovna Bakhteyarova | Бахтеярова Ольга Петровна |
+| Ольга Спиридоновна Немыкина | Olga Spiridonovna Nemykina | Немыкина Ольга Спиридоновна |
 | Ольга Стефанова | Olga Stefanova |  |
 | Ольга Филипова | Olga Filipova |  |
 | Ольга Филипповна Полякова | Olga Filippovna Polyakova | Полякова Ольга Филипповна |
@@ -3002,6 +3003,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федор Федорович Немыкин | Fedor Fedorovich Nemykin | Немыкин Федор Федорович |
 | Федор Федосеевич Немыкин | Fedor Fedoseevich Nemykin | Немыкин Федор Федосеевич |
 | Федор Федотов | Fedor Fedotov |  |
+| Федор Филипович Немыкин | Fedor Filipovich Nemykin | Немыкин Федор Филипович |
+| Федор Филиппович Немыкин | Fedor Filippovich Nemykin | Немыкин Федор Филиппович |
 | Федор Яковлевич | Fedor Yakovlevich |  |
 | Федора | Fedora |  |
 | Федора Давыдовна | Fedora Davydovna |  |
