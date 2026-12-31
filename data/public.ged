@@ -48822,6 +48822,8 @@
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2538878
 1 SOUR @S5433@
 1 SOUR @S5434@
 1 BIRT
@@ -48832,6 +48834,8 @@
 2 SOUR @S5433@
 2 SOUR @S5434@
 2 SOUR @S6511@
+2 SOUR @S8880@
+3 PAGE PERSONID 2538878
 1 RESI
 2 PLAC деревня Плоская
 2 SOUR @S6470@
@@ -49789,18 +49793,24 @@
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8884@
+2 PAGE PERSONID 2221471, дело П-501
 1 SOUR @S5463@
 1 BIRT
 2 DATE 1902
 2 PLAC Новопокровка
 2 SOUR @S5463@
 2 SOUR @S6529@
+2 SOUR @S8884@
+3 PAGE PERSONID 2221471, дело П-501
 1 DEAT
 2 DATE 18 NOV 1937
 2 PLAC Омск, Омская область
 2 SOUR @S5463@
 2 SOUR @S6529@
 3 PAGE Дата расстрела. Место смерти указано отдельно в публикации «Бессмертного барака».
+2 SOUR @S8884@
+3 PAGE PERSONID 2221471, дело П-501
 1 FAMC @F6360@
 1 SOUR @S6529@
 2 PAGE Место захоронения по именному указателю — Омск. Дата и кладбище неизвестны.
@@ -49921,6 +49931,7 @@
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8885@
 1 SOUR @S5469@
 1 SOUR @S6530@
 0 @I8099@ INDI
@@ -55305,6 +55316,10 @@
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2538215
+1 SOUR @S8888@
+2 PAGE PERSONID 2416710
 1 SOUR @S6119@
 1 BIRT
 2 DATE 1896
@@ -55315,16 +55330,24 @@
 2 SOUR @S6218@
 2 SOUR @S6521@
 2 SOUR @S6524@
+2 SOUR @S8880@
+3 PAGE PERSONID 2538215
+2 SOUR @S8888@
+3 PAGE PERSONID 2416710
 1 RESI
 2 PLAC посёлок Гореловка, Чаинский район
 2 SOUR @S6495@
 2 SOUR @S6218@
 2 SOUR @S6119@
+2 SOUR @S8888@
+3 PAGE PERSONID 2416710
 1 OCCU Статистик Гореловской участковой комендатуры
 2 DATE 1937
 2 SOUR @S6495@
 2 SOUR @S6119@
 2 SOUR @S6218@
+2 SOUR @S8888@
+3 PAGE PERSONID 2416710
 1 DEAT
 2 DATE 3 OCT 1937
 2 SOUR @S6495@
@@ -55333,6 +55356,8 @@
 2 SOUR @S6219@
 3 PAGE Акт от 3 октября 1937 г., № 75. Том 12, л. 132–135 по публикации.
 2 SOUR @S6524@
+2 SOUR @S8888@
+3 PAGE PERSONID 2416710
 1 SOUR @S6152@
 1 ASSO @I8469@
 2 RELA Possible kinship
@@ -55378,12 +55403,16 @@
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2538216
 1 SOUR @S6120@
 1 BIRT
 2 DATE 1864
 2 SOUR @S6486@
 2 SOUR @S6120@
 2 SOUR @S6525@
+2 SOUR @S8880@
+3 PAGE PERSONID 2538216
 1 SOUR @S6486@
 1 EVEN
 2 TYPE Направление на спецпоселение
@@ -55443,12 +55472,16 @@
 1 SEX F
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2538218
 1 SOUR @S6122@
 1 BIRT
 2 DATE 1901
 2 SOUR @S6475@
 2 SOUR @S6122@
 2 SOUR @S6520@
+2 SOUR @S8880@
+3 PAGE PERSONID 2538218
 1 SOUR @S6475@
 1 FAMS @F6437@
 1 EVEN
@@ -55470,6 +55503,7 @@
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8880@
 1 SOUR @S6123@
 1 SOUR @S6477@
 1 FAMC @F6437@
@@ -55486,6 +55520,7 @@
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8880@
 1 SOUR @S6124@
 1 SOUR @S6478@
 1 FAMC @F6437@
@@ -56523,6 +56558,8 @@
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2538843
 1 SOUR @S6222@
 1 BIRT
 2 DATE 1890
@@ -56530,6 +56567,8 @@
 2 SOUR @S6470@
 2 SOUR @S6222@
 2 SOUR @S6512@
+2 SOUR @S8880@
+3 PAGE PERSONID 2538843
 1 EVEN
 2 TYPE Решение о спецпоселении
 2 DATE 6 JUN 1931
@@ -56624,6 +56663,8 @@
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2538856
 1 SOUR @S6225@
 1 SOUR @S6229@
 1 BIRT
@@ -56633,6 +56674,8 @@
 2 SOUR @S6225@
 2 SOUR @S6229@
 2 SOUR @S6513@
+2 SOUR @S8880@
+3 PAGE PERSONID 2538856
 1 EVEN
 2 TYPE Решение о спецпоселении
 2 DATE 6 JUN 1931
@@ -56684,6 +56727,7 @@
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8880@
 1 SOUR @S6226@
 1 SOUR @S6230@
 1 SOUR @S6474@
@@ -61789,10 +61833,14 @@
 3 SURN Nemykin
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8885@
+2 PAGE PERSONID 439682
 1 SOUR @S6646@
 1 BIRT
 2 DATE 1901
 2 SOUR @S6646@
+2 SOUR @S8885@
+3 PAGE PERSONID 439682
 1 RESI
 2 PLAC Призначное
 2 SOUR @S6646@
@@ -72387,11 +72435,15 @@
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8881@
+2 PAGE PERSONID 1913937, дело П-2826
 1 SOUR @S6704@
 1 BIRT
 2 DATE 1876
 2 PLAC Корочанский уезд, Курская губерния
 2 SOUR @S6704@
+2 SOUR @S8881@
+3 PAGE PERSONID 1913937, дело П-2826
 1 RESI
 2 PLAC село Святославка, Ижморский район
 2 SOUR @S6704@
@@ -72914,11 +72966,21 @@
 3 SURN Neustroev
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2538854
 1 SOUR @S6738@
 1 BIRT
 2 DATE 1862
 2 SOUR @S6738@
+2 SOUR @S8880@
+3 PAGE PERSONID 2538854
 1 NOTE В переписи 1917 г. сходное имя и то же отчество. Нужна проверка возраста и состава двора.
+1 EVEN
+2 TYPE Решение о спецпоселении по указателю
+2 DATE 13 JUL 1931
+2 SOUR @S8880@
+3 PAGE PERSONID 2538854
+2 NOTE Даты отправки и прибытия неизвестны.
 0 @I6892@ INDI
 1 NAME Федосей Иванович /Неустроев/
 2 GIVN Федосей Иванович
@@ -73081,14 +73143,28 @@
 3 SURN Nemykin
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8885@
+2 PAGE PERSONID 447115
 1 SOUR @S6745@
 1 BIRT
 2 DATE 1882
 2 SOUR @S6745@
+2 SOUR @S8885@
+3 PAGE PERSONID 447115
 1 RESI
 2 PLAC Призначное
 2 SOUR @S6745@
 1 NOTE Направлен на спецпоселение в 1931 г. Место высылки неизвестно. Связь с Николаем Петровичем не установлена.
+1 EVEN
+2 TYPE Решение о спецпоселении
+2 DATE 1931
+2 SOUR @S8885@
+3 PAGE PERSONID 447115
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 7 JUL 1998
+2 SOUR @S8885@
+3 PAGE PERSONID 447115
 0 @F5975@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I6893@
@@ -80855,10 +80931,14 @@
 2 SOUR @S7057@
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2538872
 1 SOUR @S7057@
 1 BIRT
 2 DATE 1864
 2 SOUR @S7057@
+2 SOUR @S8880@
+3 PAGE PERSONID 2538872
 1 NOTE В заголовке также Парамоновна. В списке семьи Пахомовна. С Евдокией Минеевной из Битков не отождествлена.
 1 ASSO @I6891@
 2 RELA Possible kinship
@@ -80867,6 +80947,12 @@
 3 CONT Сверить состав семьи по трём книгам Андронова 1928 г., ф. Р-17, оп. 1, д. 1–3.
 2 SOUR @S7057@
 2 SOUR @S6738@
+1 EVEN
+2 TYPE Решение о спецпоселении по указателю
+2 DATE 13 JUL 1931
+2 SOUR @S8880@
+3 PAGE PERSONID 2538872
+2 NOTE Даты отправки и прибытия неизвестны.
 0 @S7058@ SOUR
 1 TITL «Мемориал», № 2318948. Марк Плиектович Неустроев, 1916.
 1 PUBL УВД Томской области. Андроново. Решение 13 июля 1931 г. Спецпоселение. В семье Полиекта Ивановича без указания роли.
@@ -80881,10 +80967,14 @@
 3 SURN Neustroev
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2538849
 1 SOUR @S7058@
 1 BIRT
 2 DATE 1916
 2 SOUR @S7058@
+2 SOUR @S8880@
+3 PAGE PERSONID 2538849
 1 ASSO @I6891@
 2 RELA Possible kinship
 2 _HYPOTHESIS KINSHIP
@@ -80892,6 +80982,12 @@
 3 CONT Сверить состав семьи по трём книгам Андронова 1928 г., ф. Р-17, оп. 1, д. 1–3.
 2 SOUR @S7058@
 2 SOUR @S6738@
+1 EVEN
+2 TYPE Решение о спецпоселении по указателю
+2 DATE 13 JUL 1931
+2 SOUR @S8880@
+3 PAGE PERSONID 2538849
+2 NOTE Даты отправки и прибытия неизвестны.
 0 @S7059@ SOUR
 1 TITL «Мемориал», № 2318949. Михаил Полиектович Неустроев, 1918.
 1 PUBL УВД Томской области. Андроново. Решение 13 июля 1931 г. Спецпоселение. В семье Полиекта Ивановича без указания роли.
@@ -80906,10 +81002,14 @@
 3 SURN Neustroev
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2538851
 1 SOUR @S7059@
 1 BIRT
 2 DATE 1918
 2 SOUR @S7059@
+2 SOUR @S8880@
+3 PAGE PERSONID 2538851
 1 ASSO @I6891@
 2 RELA Possible kinship
 2 _HYPOTHESIS KINSHIP
@@ -80917,6 +81017,12 @@
 3 CONT Сверить состав семьи по трём книгам Андронова 1928 г., ф. Р-17, оп. 1, д. 1–3.
 2 SOUR @S7059@
 2 SOUR @S6738@
+1 EVEN
+2 TYPE Решение о спецпоселении по указателю
+2 DATE 13 JUL 1931
+2 SOUR @S8880@
+3 PAGE PERSONID 2538851
+2 NOTE Даты отправки и прибытия неизвестны.
 0 @S7060@ SOUR
 1 TITL «Мемориал», № 2318950. Григорий Полиектович Неустроев, 1922.
 1 PUBL УВД Томской области. Андроново. Решение 13 июля 1931 г. Спецпоселение. В семье Полиекта Ивановича без указания роли.
@@ -80932,6 +81038,7 @@
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8880@
 1 SOUR @S7060@
 1 ASSO @I6891@
 2 RELA Possible kinship
@@ -80979,12 +81086,26 @@
 3 SURN Neustroev
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8881@
+2 PAGE PERSONID 1913947, дело П-2552
 1 SOUR @S7062@
 1 BIRT
 2 DATE 1903
 2 PLAC Андроново
 2 SOUR @S7062@
+2 SOUR @S8881@
+3 PAGE PERSONID 1913947, дело П-2552
 1 NOTE Район рождения не указан. Отчество Севостьянович дано по указателю.
+1 EVEN
+2 TYPE Арест
+2 DATE 31 OCT 1937
+2 SOUR @S8881@
+3 PAGE PERSONID 1913947, дело П-2552
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 5 NOV 1937
+2 SOUR @S8881@
+3 PAGE PERSONID 1913947, дело П-2552
 0 @I7197@ INDI
 1 NAME Григорий Севастьянович /Неустроев/
 2 GIVN Григорий Севастьянович
@@ -83838,11 +83959,15 @@
 3 SURN Nemykin
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8886@
+2 PAGE PERSONID 911425
 1 SOUR @S7193@
 1 BIRT
 2 DATE 1895
 2 PLAC Призначное
 2 SOUR @S7193@
+2 SOUR @S8886@
+3 PAGE PERSONID 911425
 1 EVEN
 2 TYPE Арест
 2 DATE 22 SEP 1937
@@ -98708,12 +98833,16 @@
 1 SEX M
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
+1 SOUR @S8887@
+2 PAGE PERSONID 1515759
 1 SOUR @S8804@
 1 BIRT
 2 DATE 1895
 2 PLAC Андроново
 2 SOUR @S8804@
 2 NOTE В указателе район не уточнён. Принадлежность к Тюменцевскому приходу не установлена.
+2 SOUR @S8887@
+3 PAGE PERSONID 1515759
 1 RESI
 2 PLAC станция Матай
 2 SOUR @S8804@
@@ -98723,6 +98852,16 @@
 2 DATE 22 MAY 1939
 2 SOUR @S8804@
 3 PAGE Железнодорожная коллегия Верховного суда СССР. Дело прекращено.
+1 EVEN
+2 TYPE Арест
+2 DATE 31 JAN 1938
+2 SOUR @S8887@
+3 PAGE PERSONID 1515759
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 15 APR 1938
+2 SOUR @S8887@
+3 PAGE PERSONID 1515759
 0 @I8630@ INDI
 1 NAME Никита Сергеевич /Неустроев/
 2 GIVN Никита Сергеевич
@@ -99968,4 +100107,127 @@
 1 SOUR @S8867@
 2 PAGE Письмо вдовы. Имени мужа нет. Муж погиб в октябре 1965 г.
 1 NOTE В письме упомянуты пятеро детей без имён. Происхождение каждого ребёнка отдельно не установлено.
+0 @S8880@ SOUR
+1 TITL «Мемориал». УВД Томской области. Дисковая версия в таблицах NextGIS
+1 PUBL Указатель. Таблица persons.csv, BOOK 292. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+1 NOTE Дата решения в учётной записи может относиться ко всей семье. Родственные роли в этой версии не указаны.
+0 @S8881@ SOUR
+1 TITL «Мемориал». Книга памяти Кемеровской области. Дисковая версия в таблицах NextGIS
+1 PUBL Указатель. Таблица persons.csv, BOOK 270. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+1 NOTE Номера П-2552 и П-2826 взяты из таблицы дел. Подлинники не просмотрены.
+0 @S8882@ SOUR
+1 TITL «Мемориал». Книга памяти Хабаровского края. Дисковая версия в таблицах NextGIS
+1 PUBL Указатель. Таблица persons.csv, BOOK 260. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+1 NOTE Немыкин Аверкий Андреевич. П-80512 по таблице дел. Станция Корфовская указана по месту проживания.
+0 @S8883@ SOUR
+1 TITL «Мемориал». Книга памяти Ставропольского края. Дисковая версия в таблицах NextGIS
+1 PUBL Указатель. Таблица persons.csv, BOOK 245. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+1 NOTE Немыкин Федор Иванович. В полях рождения и проживания стоит «с. Расшеватского». Родство не указано.
+0 @S8884@ SOUR
+1 TITL «Мемориал». Книга памяти Омской области. Дисковая версия в таблицах NextGIS
+1 PUBL Указатель. Таблица persons.csv, BOOK 281. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+1 NOTE Федор Павлович Немыкин. П-501. Указатель подтверждает дату смерти, место погребения здесь не проверялось.
+0 @S8885@ SOUR
+1 TITL «Мемориал». УВД Белгородской области. Дисковая версия в таблицах NextGIS
+1 PUBL Указатель. Таблица persons.csv, BOOK 23. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+1 NOTE Призначное в графе проживания. Место высылки по этой записи не установлено.
+0 @S8886@ SOUR
+1 TITL «Мемориал». Книга памяти Белгородской области. Дисковая версия в таблицах NextGIS
+1 PUBL Указатель. Таблица persons.csv, BOOK 76. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+1 NOTE Алексей Никитович Немыкин, 1895 г. В графе рождения указано Призначное.
+0 @S8887@ SOUR
+1 TITL «Мемориал». ДКНБ РК по г. Алматы. Дисковая версия в таблицах NextGIS
+1 PUBL Указатель. Таблица persons.csv, BOOK 226. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+1 NOTE Петр Иванович Неустроев. Андроново в графе рождения, станция Матай в графе проживания.
+0 @S8888@ SOUR
+1 TITL «Мемориал». Книга памяти Томской области. Дисковая версия в таблицах NextGIS
+1 PUBL Указатель. Таблица persons.csv, BOOK 291. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+1 NOTE Иван Филатович Немыкин. Статистик Гореловской участковой комендатуры.
+0 @S8889@ SOUR
+1 TITL «Последний адрес». Немыкин Аверкий Андреевич. Станция Корфовская
+1 PUBL Выписка из той же Книги памяти Хабаровского края. 1888 г., с. Призначное Курской губернии, дело П-80512.
+1 NOTE https://www.poslednyadres.ru/order_sign/1697/?params%5Bdir%5D=d&params%5Blst%5D=products&params%5Bsort%5D=LOCATION
+0 @I8677@ INDI
+1 NAME Аверкий Андреевич /Немыкин/
+2 GIVN Аверкий Андреевич
+2 SURN Немыкин
+2 ROMN Averkiy Andreevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Averkiy Andreevich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8882@
+2 PAGE PERSONID 2686273, дело П-80512
+1 SOUR @S8889@
+1 BIRT
+2 DATE 1888
+2 PLAC село Призначное, Курская губерния
+2 SOUR @S8889@
+2 SOUR @S8882@
+3 PAGE PERSONID 2686273, дело П-80512
+1 RESI
+2 PLAC станция Корфовская
+2 SOUR @S8889@
+2 SOUR @S8882@
+3 PAGE PERSONID 2686273, дело П-80512
+1 EVEN
+2 TYPE Арест
+2 DATE 7 MAR 1938
+2 SOUR @S8882@
+3 PAGE PERSONID 2686273, дело П-80512
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 15 APR 1938
+2 SOUR @S8882@
+3 PAGE PERSONID 2686273, дело П-80512
+1 DEAT
+2 DATE 27 MAY 1938
+2 SOUR @S8882@
+3 PAGE PERSONID 2686273, дело П-80512
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 15 FEB 1957
+2 SOUR @S8882@
+3 PAGE PERSONID 2686273, дело П-80512
+1 NOTE Место смерти не указано. Связь с семьёй Никиты Немыкина не установлена.
+0 @I8678@ INDI
+1 NAME Федор Иванович /Немыкин/
+2 GIVN Федор Иванович
+2 SURN Немыкин
+2 ROMN Fedor Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Ivanovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8883@
+2 PAGE PERSONID 2376226
+1 BIRT
+2 DATE 1890
+2 PLAC Расшеватское
+2 SOUR @S8883@
+3 PAGE PERSONID 2376226
+2 NOTE Написание в графе рождения «с. Расшеватского».
+1 RESI
+2 PLAC Расшеватское
+2 SOUR @S8883@
+3 PAGE PERSONID 2376226
+1 EVEN
+2 TYPE Арест
+2 DATE 10 MAR 1932
+2 SOUR @S8883@
+3 PAGE PERSONID 2376226
+1 NOTE Связь с Битками и отцовство в отношении Людмилы не установлены.
 0 TRLR

@@ -42,6 +42,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Авдотья Тимофеева Бахтеярова | Avdotya Timofeeva Bakhteyarova | Бахтеярова Авдотья Тимофеева |
 | Авдотья Федорова Замыцкая | Avdotya Fedorova Zamytskaya | Замыцкая Авдотья Федорова |
 | Авдотья Федорова Лошакова | Avdotya Fedorova Loshakova | Лошакова Авдотья Федорова |
+| Аверкий Андреевич Немыкин | Averkiy Andreevich Nemykin | Немыкин Аверкий Андреевич |
 | Аврам Стефанов Протопопов | Avram Stefanov Protopopov | Протопопов Аврам Стефанов |
 | Агап Васильев Глинских | Agap Vasilev Glinskikh | Глинских Агап Васильев |
 | Агап Иванов Сапожников | Agap Ivanov Sapozhnikov | Сапожников Агап Иванов |
