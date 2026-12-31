@@ -4,7 +4,7 @@
 
 **Адресат** — [Государственный архив Калужской области](https://archive.admoblkaluga.ru/gako/contacts).
 
-[Основания и просмотренные годы](../research/lukyanovo-timofey-marriage.ru.md). [Запрос о рекрутских делах](kaluga-lukyanovo-timofey-recruits.md) касается другого фонда. Если архив уже предложит копии за 1865 год по [общему перечню](kaluga-lukyanovo-archive-gaps.md), исключить повторный поиск по полученным листам.
+[Основания и просмотренные годы](../research/lukyanovo-timofey-marriage.ru.md). [Запрос о рекрутских делах](kaluga-lukyanovo-timofey-recruits.md) касается другого фонда. В [письме от 12 декабря](kaluga-lukyanovo-archive-gaps.md) уже задан вопрос о доступности книги за 1865 год. До отправки проверить, не поступили ли копии. Полученные листы исключить из заказа.
 
 ## Текст обращения
 
