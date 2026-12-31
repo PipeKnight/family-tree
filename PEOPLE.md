@@ -2944,6 +2944,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Терентий Петрович Неустроев | Terentiy Petrovich Neustroev | Неустроев Терентий Петрович |
 | Тимофей Васильев | Timofey Vasilyev |  |
 | Тимофей Васильев Ломанов | Timofey Vasilyev Lomanov | Ломанов Тимофей Васильев |
+| Тимофей Егоров | Timofey Egorov |  |
 | Тимофей Захарович Кудрявцев | Timofey Zakharovich Kudryavtsev | Кудрявцев Тимофей Захарович |
 | Тимофей Иванов | Timofey Ivanov |  |
 | Тимофей Иванович Пирожков | Timofey Ivanovich Pirozhkov | Пирожков Тимофей Иванович |

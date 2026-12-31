@@ -5821,6 +5821,13 @@
 1 SOUR @S2126223143@
 1 SOUR @S2132219962@
 1 SOUR @S203780492175@
+1 ASSO @I9037@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9040@
+2 SOUR @S5261@
+2 SOUR @S5014@
+2 SOUR @S5275@
 0 @I171@ INDI
 1 NAME Борис Фёдорович /Ломанов/
 2 SURN Ломанов
@@ -99738,4 +99745,82 @@
 1 PUBL Государственный архив Смоленской области. Рукопись в Яндекс Поиске по архивам.
 1 NOTE https://yandex.ru/archive/catalog/6752c34b-4a28-4f7f-8a8c-71a95f787d93/83
 1 NOTE Богоявленская церковь города Гжатска, № 2.
+0 @I9035@ INDI
+1 NAME Тимофей Егоров
+2 GIVN Тимофей Егоров
+2 ROMN Timofey Egorov
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Egorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9010@
+1 SOUR @S9040@
+1 SOUR @S5261@
+0 @I9036@ INDI
+1 NAME Евдокия Алексеева
+2 GIVN Евдокия Алексеева
+2 ROMN Evdokiya Alekseeva
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Alekseeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9010@
+1 SOUR @S9040@
+1 SOUR @S5261@
+0 @I9037@ INDI
+1 NAME Евдокия Тимофеева
+2 GIVN Евдокия Тимофеева
+2 ROMN Evdokiya Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Timofeyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9010@
+1 SOUR @S9040@
+1 SOUR @S5261@
+1 BIRT
+2 DATE 15 AUG 1891
+2 SOUR @S9040@
+3 PAGE Жен. № 13, 3 августа ст. ст.
+2 SOUR @S5261@
+3 PAGE Кадр 312
+1 CHR
+2 DATE 16 AUG 1891
+2 PLAC Феодоровская церковь, село Лукьяново, Боровский уезд, Калужская губерния
+2 SOUR @S9040@
+3 PAGE Жен. № 13, 4 августа ст. ст.
+2 SOUR @S5261@
+3 PAGE Кадр 312
+1 NOTE Отчество образовано от имени отца по выписке. В венчании № 6 от 6 апреля 1912 года ст. ст. у Евдокии Тимофеевой совпадают село, возраст и отчество. Родители невесты не названы.
+2 SOUR @S5014@
+3 PAGE Кадр 23, венчание № 6
+1 ASSO @I170@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9040@
+2 SOUR @S5261@
+2 SOUR @S5014@
+2 SOUR @S5275@
+0 @F9010@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9035@
+1 WIFE @I9036@
+1 CHIL @I9037@
+2 SOUR @S9040@
+3 PAGE Родители Евдокии, жен. № 13
+2 SOUR @S5261@
+3 PAGE Кадр 312, жен. № 13
+1 SOUR @S9040@
+1 SOUR @S5261@
+2 PAGE Кадр 312, жен. № 13
+0 @S9040@ SOUR
+1 TITL Выписка из метрической книги Лукьянова за 1891 год, жен. № 13
+1 PUBL ГАКО, Ф-33, оп. 4, д. 404, кадр 312. Поимённая выписка проекта.
+1 NOTE https://github.com/PipeKnight/family-tree/blob/43b4e501/research/lukyanovo-surnames/1891-births.tsv
+1 NOTE Отец записан в выписке как Тимофей Егоров, мать Евдокия Алексеева. Это извлечение из того же источника, отдельного подтверждения не даёт.
 0 TRLR
