@@ -2168,6 +2168,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Надежда Ивановна Мурунова | Nadezhda Ivanovna Murunova | Мурунова Надежда Ивановна |
 | Надежда Ивановна Неустроева | Nadezhda Ivanovna Neustroeva | Неустроева Надежда Ивановна |
 | Надежда Леонидовна | Nadezhda Leonidovna |  |
+| Надежда Михайловна | Nadezhda Mikhailovna |  |
 | Надежда Немыкина | Nadezhda Nemykina |  |
 | Надежда Неустроева | Nadezhda Neustroeva |  |
 | Надежда Никифорова | Nadezhda Nikiforova |  |
@@ -2254,6 +2255,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Никита Петров Брицын | Nikita Petrov Britsyn | Брицын Никита Петров |
 | Никита Родионов | Nikita Rodionov |  |
 | Никита Семенов | Nikita Semenov |  |
+| Никита Сергеевич Неустроев | Nikita Sergeevich Neustroev | Неустроев Никита Сергеевич |
 | Никита Феодоров Широков | Nikita Feodorov Shirokov | Широков Никита Феодоров |
 | Никита Филипов Немыкин | Nikita Filipov Nemykin | Немыкин Никита Филипов |
 | Никита Филлипов Немыкин | Nikita Fillipov Nemykin | Немыкин Никита Филлипов |

@@ -40,7 +40,7 @@ class BurialModelTests(unittest.TestCase):
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
             "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996", "p3009",
             "p936", "p1185", "p1333", "p1334", "p1365", "p1639", "p1765", "p1805", "p1807", "p1809", "p1811", "p1892",
-            "p3247", "p3254", "p3263", "p3268", "p3272", "p3334", "p3390", "p3515", "p3834", "p3845", "p3893", "p3916", "p3931", "p3937", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
+            "p3247", "p3254", "p3263", "p3268", "p3272", "p3334", "p3390", "p3515", "p3834", "p3845", "p3893", "p3916", "p3931", "p3937", "p3940", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
         })
         self.assertEqual(people["p1639"]["name"], "Матвей Иванов")
         self.assertEqual(people["p1639"]["death"], {"date": "22 APR 1783", "place": ""})
@@ -255,6 +255,12 @@ class BurialModelTests(unittest.TestCase):
         self.assertEqual(people["p3834"]["death"], {"date": "6 MAR 1943", "place": ""})
         self.assertEqual(people["p3834"]["burial"], {
             "date": "", "place": "город Балаклея, Балаклейский район, Харьковская область, Украинская ССР, СССР",
+        })
+        # ОБД 6526619, row 19. The burial column gives no date.
+        self.assertEqual(people["p3940"]["name"], "Никита Сергеевич Неустроев")
+        self.assertEqual(people["p3940"]["death"], {"date": "24 FEB 1945", "place": ""})
+        self.assertEqual(people["p3940"]["burial"], {
+            "date": "", "place": "мыза Орданга, Латвийская ССР",
         })
         # Two lists give only the initial. The comparison with p3845 is unresolved.
         self.assertEqual(people["p3937"]["name"], "Ф Пирожников")
