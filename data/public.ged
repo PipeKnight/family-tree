@@ -55439,6 +55439,8 @@
 2 SOUR @S6487@
 2 SOUR @S6121@
 2 SOUR @S6526@
+2 SOUR @S8902@
+3 PAGE PERSONID 1057565
 1 ASSO @I8468@
 2 RELA Possible identity match
 2 _HYPOTHESIS IDENTITY
@@ -55449,18 +55451,26 @@
 2 DATE 1931
 2 PLAC село Белоглазово
 2 SOUR @S6487@
+2 SOUR @S8902@
+3 PAGE PERSONID 1057565
 1 EVEN
 2 TYPE Арест
 2 DATE 24 APR 1931
 2 SOUR @S6487@
 2 SOUR @S6526@
+2 SOUR @S8902@
+3 PAGE PERSONID 1057565
 1 EVEN
 2 TYPE Прекращение дела за отсутствием состава преступления
 2 DATE 8 JUN 1931
 2 SOUR @S6487@
 2 SOUR @S6526@
+2 SOUR @S8902@
+3 PAGE PERSONID 1057565
 1 SOUR @S6526@
 1 SOUR @S7300@
+1 SOUR @S8902@
+2 PAGE PERSONID 1057565
 0 @I8407@ INDI
 1 NAME Елена Алексеевна /Немыкина/
 2 GIVN Елена Алексеевна
@@ -81852,9 +81862,33 @@
 2 DATE 1909
 2 PLAC Курская губерния
 2 SOUR @S7085@
+2 SOUR @S8890@
+3 PAGE PERSONID 1707307
 1 RESI
 2 DATE 1938
 2 PLAC с. Порошино, Кытмановский район
+2 SOUR @S7085@
+2 SOUR @S8890@
+3 PAGE PERSONID 1707307
+1 SOUR @S8890@
+2 PAGE PERSONID 1707307
+1 EVEN
+2 TYPE Арест
+2 DATE 14 JUL 1938
+2 SOUR @S8890@
+3 PAGE PERSONID 1707307
+2 SOUR @S7085@
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 19 OCT 1939
+2 SOUR @S8890@
+3 PAGE PERSONID 1707307
+2 SOUR @S7085@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 4 AUG 1993
+2 SOUR @S8890@
+3 PAGE PERSONID 1707307
 2 SOUR @S7085@
 0 @S7086@ SOUR
 1 TITL Книга памяти Алтайского края, т. 3, ч. 2. «Бессмертный барак». Григорий Ефремович Неустроев
@@ -88276,6 +88310,8 @@
 2 DATE 1911
 2 PLAC Томская губерния
 2 SOUR @S7299@
+2 SOUR @S8890@
+3 PAGE PERSONID 1707306
 1 EVEN
 2 TYPE Арест
 2 DATE 28 SEP 1944
@@ -88289,6 +88325,19 @@
 2 DATE 29 MAY 1997
 2 SOUR @S7299@
 1 NOTE Председатель колхоза «Красная заря», село Родино Родинского района. Родство с семьёй из Мышланки не установлено.
+1 SOUR @S8890@
+2 PAGE PERSONID 1707306
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 11 OCT 1944
+2 SOUR @S8890@
+3 PAGE PERSONID 1707306
+1 RESI
+2 DATE 1944
+2 PLAC с. Родино, Родинский район
+2 SOUR @S8890@
+3 PAGE PERSONID 1707306
+2 SOUR @S7299@
 0 @I7497@ INDI
 1 NAME Федор Андрианович /Неустроев/
 2 GIVN Федор Андрианович
@@ -92126,6 +92175,8 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7462@
 1 SOUR @S7463@
+1 SOUR @S8888@
+1 SOUR @S8880@
 0 @I7636@ INDI
 1 NAME Ефим Андреевич /Коробкин/
 2 GIVN Ефим Андреевич
@@ -92141,12 +92192,35 @@
 2 DATE 1895
 2 PLAC с. Мышлянка
 2 SOUR @S7464@
-1 DEAT Y
+2 SOUR @S8888@
+3 PAGE PERSONID 2412940
+1 DEAT
+2 DATE 19 MAR 1938
+2 SOUR @S8888@
+3 PAGE PERSONID 2412940
 2 SOUR @S7464@
 1 EVEN
 2 TYPE Реабилитация
 2 DATE 25 AUG 1961
 2 SOUR @S7464@
+1 SOUR @S8888@
+2 PAGE PERSONID 2412940
+1 RESI
+2 DATE 1938
+2 PLAC пос. Симоновка, Зырянский район
+2 SOUR @S8888@
+3 PAGE PERSONID 2412940
+2 SOUR @S7464@
+1 EVEN
+2 TYPE Арест
+2 DATE 10 FEB 1938
+2 SOUR @S8888@
+3 PAGE PERSONID 2412940
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 12 MAR 1938
+2 SOUR @S8888@
+3 PAGE PERSONID 2412940
 0 @I7637@ INDI
 1 NAME Василий Герасимович /Коробкин/
 2 GIVN Василий Герасимович
@@ -100788,4 +100862,278 @@
 3 PAGE Прим. 127. Сын Александр, один месяц.
 1 SOUR @S8901@
 1 NOTE Мать в опубликованном фрагменте не названа.
+0 @S8902@ SOUR
+1 TITL «Мемориал». Книга памяти Алтайского края. Дисковая версия в таблицах NextGIS
+1 PUBL Именной указатель, persons.csv, BOOK 137. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+0 @S8903@ SOUR
+1 TITL «Мемориал». База данных о жертвах репрессий Приморского края. Дисковая версия в таблицах NextGIS
+1 PUBL Именной указатель, persons.csv, BOOK 243. Номера записей приведены по полю PERSONID.
+1 NOTE https://github.com/nextgis/memorial_data/blob/bd55aedf68391f97095ae39096a904e697d43002/data/lists.memo.ru-disk/lists.memo.ru-disk.zip
+0 @S8904@ SOUR
+1 TITL Книга памяти Алтайского края, т. 3, ч. 2. Михаил Данилович Немыкин
+1 PUBL Электронная статья «Бессмертного барака». В названии села разночтение с дисковой версией.
+1 NOTE https://bessmertnybarak.com/books/person/2432953/
+0 @S8905@ SOUR
+1 TITL Список репрессированных. Томская область. Ефим Андреевич Коробкин
+1 PUBL Электронная статья «Бессмертного барака». Под именем указан только год рождения 1893.
+1 NOTE https://bessmertnybarak.com/books/person/1341903/
+0 @I8696@ INDI
+1 NAME Макар Андреевич /Немыкин/
+2 GIVN Макар Андреевич
+2 SURN Немыкин
+2 ROMN Makar Andreevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Makar Andreevich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8882@
+2 PAGE PERSONID 1822262, дело П-85761
+1 BIRT
+2 DATE 1906
+2 SOUR @S8882@
+3 PAGE PERSONID 1822262, дело П-85761
+1 RESI
+2 DATE 1938
+2 PLAC д. Котиково
+2 SOUR @S8882@
+3 PAGE PERSONID 1822262, дело П-85761
+1 EVEN
+2 TYPE Арест
+2 DATE 10 AUG 1938
+2 SOUR @S8882@
+3 PAGE PERSONID 1822262, дело П-85761
+1 EVEN
+2 TYPE Прекращение дела
+2 DATE 3 MAR 1939
+2 SOUR @S8882@
+3 PAGE PERSONID 1822262, дело П-85761
+1 NOTE В графе рождения «Курская обл.». Дело прекращено, освобождён. Родство с Аверкием Андреевичем не установлено.
+0 @I8697@ INDI
+1 NAME Терентий Афанасьевич /Немыкин/
+2 GIVN Терентий Афанасьевич
+2 SURN Немыкин
+2 ROMN Terentiy Afanasevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Terentiy Afanasevich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8885@
+2 PAGE PERSONID 443698
+1 BIRT
+2 DATE 1888
+2 SOUR @S8885@
+3 PAGE PERSONID 443698
+1 RESI
+2 DATE 1930
+2 PLAC Призначное
+2 SOUR @S8885@
+3 PAGE PERSONID 443698
+1 EVEN
+2 TYPE Решение о спецпоселении
+2 DATE 1930
+2 SOUR @S8885@
+3 PAGE PERSONID 443698
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 3 FEB 1997
+2 SOUR @S8885@
+3 PAGE PERSONID 443698
+1 NOTE Указано спецпоселение. Место назначения и состав семьи в этой строке не приведены.
+0 @I8698@ INDI
+1 NAME Дмитрий Николаевич /Немыкин/
+2 GIVN Дмитрий Николаевич
+2 SURN Немыкин
+2 ROMN Dmitriy Nikolaevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Nikolaevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8886@
+0 @I8699@ INDI
+1 NAME Михаил Данилович /Немыкин/
+2 GIVN Михаил Данилович
+2 SURN Немыкин
+2 ROMN Mikhail Danilovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Danilovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8890@
+2 PAGE PERSONID 1723754
+1 SOUR @S8904@
+1 BIRT
+2 DATE 1896
+2 PLAC Курская губерния
+2 SOUR @S8890@
+3 PAGE PERSONID 1723754
+1 RESI
+2 DATE 1937
+2 PLAC с. Николаевка
+2 SOUR @S8890@
+3 PAGE PERSONID 1723754
+2 NOTE В другой публикации указана Никодаевка Ключевского района.
+2 SOUR @S8904@
+1 EVEN
+2 TYPE Арест
+2 DATE 15 OCT 1937
+2 SOUR @S8890@
+3 PAGE PERSONID 1723754
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 31 OCT 1937
+2 SOUR @S8890@
+3 PAGE PERSONID 1723754
+1 DEAT
+2 DATE 14 NOV 1937
+2 PLAC г. Славгород
+2 SOUR @S8890@
+3 PAGE PERSONID 1723754
+2 SOUR @S8904@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 5 NOV 1991
+2 SOUR @S8890@
+3 PAGE PERSONID 1723754
+1 NOTE В электронном издании село напечатано как Никодаевка. Имя отца по отчеству не доказывает родство с Данилой Антоновичем.
+0 @I8700@ INDI
+1 NAME Никифор Сильверстович /Немыкин/
+2 GIVN Никифор Сильверстович
+2 SURN Немыкин
+2 ROMN Nikifor Silverstovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor Silverstovich
+3 SURN Nemykin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8903@
+2 PAGE PERSONID 2666966, дело П-32545
+1 BIRT
+2 DATE 1892
+2 PLAC Тамбовская губерния
+2 SOUR @S8903@
+3 PAGE PERSONID 2666966, дело П-32545
+1 RESI
+2 DATE 1937
+2 PLAC г. Владивосток
+2 SOUR @S8903@
+3 PAGE PERSONID 2666966, дело П-32545
+1 EVEN
+2 TYPE Арест
+2 DATE 25 FEB 1937
+2 SOUR @S8903@
+3 PAGE PERSONID 2666966, дело П-32545
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 10 JUN 1937
+2 SOUR @S8903@
+3 PAGE PERSONID 2666966, дело П-32545
+1 DEAT
+2 DATE 10 JUN 1937
+2 SOUR @S8903@
+3 PAGE PERSONID 2666966, дело П-32545
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 31 MAY 1958
+2 SOUR @S8903@
+3 PAGE PERSONID 2666966, дело П-32545
+1 NOTE Отличать от Никифора Александровича из Белоглазова. Место смерти не выводится из места жительства.
+0 @I8701@ INDI
+1 NAME Ефим Андреевич /Коробкин/
+2 GIVN Ефим Андреевич
+2 SURN Коробкин
+2 ROMN Efim Andreevich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Efim Andreevich
+3 SURN Korobkin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2505985
+1 SOUR @S8905@
+1 BIRT
+2 DATE 1893
+2 SOUR @S8880@
+3 PAGE PERSONID 2505985
+2 SOUR @S8905@
+1 RESI
+2 PLAC с. Мышланка
+2 SOUR @S8880@
+3 PAGE PERSONID 2505985
+1 EVEN
+2 TYPE Решение о спецпоселении
+2 DATE 12 DEC 1930
+2 SOUR @S8880@
+3 PAGE PERSONID 2505985
+1 NOTE Село дано в графе проживания. День решения не устанавливает дату отправки. Родство с Василием Ефимовичем не доказано.
+1 ASSO @I7636@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Сходные названия села в разных графах, полное имя совпало. Годы рождения 1893 и 1895. Нужна анкета 1938 г.
+2 SOUR @S8880@
+3 PAGE PERSONID 2505985
+2 SOUR @S8888@
+3 PAGE PERSONID 2412940
+2 SOUR @S7464@
+0 @I8702@ INDI
+1 NAME Григорий Ефимович /Коробкин/
+2 GIVN Григорий Ефимович
+2 SURN Коробкин
+2 ROMN Grigoriy Efimovich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Efimovich
+3 SURN Korobkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8880@
+0 @I8703@ INDI
+1 NAME Михаил Ефимович /Коробкин/
+2 GIVN Михаил Ефимович
+2 SURN Коробкин
+2 ROMN Mikhail Efimovich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Efimovich
+3 SURN Korobkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8880@
+0 @I8704@ INDI
+1 NAME Прасковья Егоровна /Коробкина/
+2 GIVN Прасковья Егоровна
+2 SURN Коробкина
+2 ROMN Praskovya Egorovna /Korobkina/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Egorovna
+3 SURN Korobkina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8880@
+2 PAGE PERSONID 2506025
+1 BIRT
+2 DATE 1894
+2 SOUR @S8880@
+3 PAGE PERSONID 2506025
+1 RESI
+2 PLAC с. Мышланка
+2 SOUR @S8880@
+3 PAGE PERSONID 2506025
+1 EVEN
+2 TYPE Решение о спецпоселении
+2 DATE 12 DEC 1930
+2 SOUR @S8880@
+3 PAGE PERSONID 2506025
+1 NOTE Супруг и дети в этой строке не названы. Одинаковая дата в списке не подтверждает брак.
 0 TRLR
