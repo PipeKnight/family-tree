@@ -73,6 +73,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Агрипина Ивановна Глинских | Agripina Ivanovna Glinskikh | Глинских Агрипина Ивановна |
 | Агрипина Иосифова Бурлова | Agripina Iosifova Burlova | Бурлова Агрипина Иосифова |
 | Агрипина Матвеевна Меринова | Agripina Matveevna Merinova | Меринова Агрипина Матвеевна |
+| Агрипина Наумова | Agripina Naumova |  |
 | Агрипина Фотиевна Глинских | Agripina Fotievna Glinskikh | Глинских Агрипина Фотиевна |
 | Агрипина Яковлева | Agripina Yakovleva |  |
 | Агриппина | Agrippina |  |
@@ -759,6 +760,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Степанович Тощаев | Vasily Stepanovich Toshchaev | Тощаев Василий Степанович |
 | Василий Степанович Тощеев | Vasily Stepanovich Toshcheev | Тощеев Василий Степанович |
 | Василий Тимофеев | Vasiliy Timofeyev |  |
+| Василий Тимофеев Тимофеев | Vasiliy Timofeyev Timofeyev | Тимофеев Василий Тимофеев |
 | Василий Тимофеевич Пирожков | Vasiliy Timofeevich Pirozhkov | Пирожков Василий Тимофеевич |
 | Василий Уварович Немикин | Vasiliy Uvarovich Nemikin | Немикин Василий Уварович |
 | Василий Федорович Матвеев | Vasiliy Fedorovich Matveev | Матвеев Василий Федорович |
@@ -1230,6 +1232,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евфимия | Evfimiya |  |
 | Евфимия Антоновна | Evfimiya Antonovna |  |
 | Евфимия Семенова | Evfimiya Semenova |  |
+| Евфросиния Васильева Иванова | Evfrosiniya Vasilyeva Ivanova | Иванова Евфросиния Васильева |
 | Евфросиния Глинских | Evfrosiniya Glinskikh |  |
 | Евфросиния Егорова | Evfrosiniya Egorova |  |
 | Евфросиния Ефимовна Ломанова | Evfrosiniya Efimovna | Ломанова Евфросиния Ефимовна |
@@ -1436,6 +1439,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Зинаида Лаврентьева | Zinaida Lavrentyeva |  |
 | Зинаида Лаврентьева Шибанова | Zinaida Lavrentyeva Shibanova | Шибанова Зинаида Лаврентьева |
 | Зинаида Малькова | Zinaida Malkova |  |
+| Зинаида Михайлова | Zinaida Mikhaylova |  |
 | Зинаида Покровская |  |  |
 | Зинаида Тимофеевна Полякова | Zinaida Timofeevna Polyakova | Полякова Зинаида Тимофеевна |
 | Зиновия Афанасьева | Zinoviya Afanasyeva |  |
@@ -1802,6 +1806,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Клавдия Алексеевна Белкина | Klavdiya Alekseevna Belkina | Белкина Клавдия Алексеевна |
 | Клавдия Болдырева | Klawdija Boldarewa |  |
 | Клавдия Васильева | Klavdiya Vasileva |  |
+| Клавдия Васильева | Klavdiya Vasilyeva |  |
 | Клавдия Глинских | Klavdiya Glinskikh |  |
 | Клавдия Григорьевна Горшкова | Klavdiya Grigoryevna Gorshkova | Горшкова Клавдия Григорьевна |
 | Клавдия Дмитриевна Глинских | Klavdiya Dmitrievna Glinskikh | Глинских Клавдия Дмитриевна |
@@ -2428,6 +2433,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Наталья Тимофеевна Неустроева | Natalya Timofeevna Neustroeva | Неустроева Наталья Тимофеевна |
 | Наталья Фотеевна | Natalya Foteevna |  |
 | Наташа Неустроева | Natasha Neustroeva |  |
+| Наум Егоров Мамонов | Naum Egorov Mamonov | Мамонов Наум Егоров |
 | Неизвестно Варламова | Neizvestno Warlamowa |  |
 | Неизвестно Покровская |  |  |
 | Неизвестно Силачёв |  |  |
@@ -2640,6 +2646,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Павел Ефимов | Pavel Efimov |  |
 | Павел Ефимович Ломанов | Pavel Efimovich | Ломанов Павел Ефимович |
 | Павел Ив Полецкий | Pavel Iv Poletskiy | Полецкий Павел Ив |
+| Павел Иванов | Pavel Ivanov |  |
+| Павел Иванов Кашинский | Pavel Ivanov Kashinskiy | Кашинский Павел Иванов |
 | Павел Иванович Глинских | Pavel Ivanovich Glinskikh | Глинских Павел Иванович |
 | Павел Иванович Немыкин | Pavel Ivanovich Nemykin | Немыкин Павел Иванович |
 | Павел Иванович Палецкий | Pavel Ivanovich Paletskiy | Палецкий Павел Иванович |
@@ -2680,6 +2688,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Параскева Сергиева | Paraskeva Sergieva |  |
 | Параскева Симеоновна | Paraskeva Simeonovna |  |
 | Параскева Тимофеева | Paraskeva Timofeyeva |  |
+| Параскева Федорова | Paraskeva Fedorova |  |
 | Параскева Якимова | Paraskeva Yakimova |  |
 | Парасковья Андреевна Матвеева | Paraskovya Andreevna Matveeva | Матвеева Парасковья Андреевна |
 | Пафнутий Фёдорович Безбородов | Pafnutiy Fyodorovich Bezborodov | Безбородов Пафнутий Фёдорович |

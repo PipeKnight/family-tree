@@ -50,12 +50,22 @@ class BurialModelTests(unittest.TestCase):
                 "date": burial, "place": "Калитниковое кладбище, Москва, Московская губерния",
             })
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | lobkovo.keys() | {
-            "p4203", "p4236", "p4238", "p4310", "p4326", "p4328",
+            "p4203", "p4236", "p4238", "p4310", "p4326", "p4328", "p4424",
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
             "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996", "p3009",
             "p936", "p1185", "p1333", "p1334", "p1365", "p1639", "p1765", "p1805", "p1807", "p1809", "p1811", "p1892",
             "p3247", "p3254", "p3263", "p3268", "p3272", "p3334", "p3390", "p3515", "p3834", "p3845", "p3893", "p3916", "p3931", "p3937", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
         })
+        # ЦГА Москвы, 203/776/427, кадр 151. Разница в возрасте пока не объяснена.
+        self.assertEqual(people["p4424"]["name"], "Анна Васильева")
+        self.assertEqual(people["p4424"]["death"], {"date": "20 JAN 1899", "place": ""})
+        self.assertEqual(people["p4424"]["burial"], {
+            "date": "22 JAN 1899", "place": "Даниловское кладбище, Москва, Московская губерния",
+        })
+        self.assertEqual(people["p4421"]["birth"], {"date": "9 JUL 1897", "place": ""})
+        self.assertFalse(people["p4421"].get("deathRecorded"))
+        self.assertEqual(people["p4421"]["death"], {"date": "", "place": ""})
+        self.assertIn({"id": "p4424", "kind": "IDENTITY"}, people["p4421"]["researchLinks"])
         # ЦГА Москвы, 2122/2/151, кадры 304 и 325. Место смерти не выведено из места погребения.
         for ref, name, death, burial in (
             ("p4326", "Евдокия Степанова", "7 JUL 1915", "8 JUL 1915"),
