@@ -111799,4 +111799,356 @@
 2 PAGE ГАКО, Ф-33/6/1360, кадр 277, 1908, жен. № 14, выписка, ст. ст.
 1 SOUR @S5020@
 2 PAGE ГАКО, Ф-33/4/568, кадр 647, 1908, жен. № 14, выписка, ст. ст.
+0 @I9348@ INDI
+1 NAME Николай Константинов
+2 GIVN Николай Константинов
+2 ROMN Nikolay Konstantinov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Konstantinov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9103@
+1 SOUR @S9210@
+2 PAGE 203/780/2678, л. 111, № 51, кадр 112
+1 BIRT
+2 DATE ABT 1875
+2 SOUR @S9210@
+3 PAGE 203/780/2678, л. 111, № 51, кадр 112
+2 NOTE По венчанию, 24 года. Фамилии в записи нет.
+0 @I9349@ INDI
+1 NAME Гликерия Егорова /Перенкова/
+2 GIVN Гликерия Егорова
+2 SURN Перенкова
+2 ROMN Glikeriya Egorova /Perenkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Glikeriya Egorova
+3 SURN Perenkova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9103@
+1 SOUR @S9210@
+2 PAGE 203/780/2678, л. 111, № 51, кадр 112
+1 BIRT
+2 DATE ABT 1879
+2 SOUR @S9210@
+3 PAGE 203/780/2678, л. 111, № 51, кадр 112
+2 NOTE По венчанию, 20 лет и 5 месяцев. Фамилия по записи до брака.
+0 @I9350@ INDI
+1 NAME Евфимий Максимов
+2 GIVN Евфимий Максимов
+2 ROMN Evfimiy Maksimov
+3 TYPE Cyrillic transliteration
+3 GIVN Evfimiy Maksimov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9210@
+0 @I9351@ INDI
+1 NAME Николай Константинов /Седов/
+2 GIVN Николай Константинов
+2 SURN Седов
+2 ROMN Nikolay Konstantinov /Sedov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Konstantinov
+3 SURN Sedov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9104@
+1 SOUR @S9211@
+1 SOUR @S9212@
+1 ASSO @I9355@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9211@
+2 SOUR @S9212@
+2 SOUR @S9213@
+2 SOUR @S9214@
+0 @I9352@ INDI
+1 NAME Лукерья Егорова /Седова/
+2 GIVN Лукерья Егорова
+2 SURN Седова
+2 ROMN Lukerya Egorova /Sedova/
+3 TYPE Cyrillic transliteration
+3 GIVN Lukerya Egorova
+3 SURN Sedova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9104@
+1 SOUR @S9211@
+1 SOUR @S9212@
+1 ASSO @I9356@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9211@
+2 SOUR @S9212@
+2 SOUR @S9213@
+2 SOUR @S9214@
+0 @I9353@ INDI
+1 NAME Наталья
+2 GIVN Наталья
+2 ROMN Natalya
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya
+1 NAME Наталья Николаева
+2 TYPE aka
+2 GIVN Наталья Николаева
+2 ROMN Natalya Nikolaeva
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya Nikolaeva
+2 NOTE Отчество по имени отца.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9104@
+1 SOUR @S9211@
+2 PAGE 203/776/944, л. 58, жен. № 127, кадр 59
+1 BIRT
+2 DATE 22 AUG 1900
+2 SOUR @S9211@
+3 PAGE 203/776/944, л. 58, жен. № 127, кадр 59
+2 NOTE По старому стилю 09.08.1900.
+1 CHR
+2 DATE 26 AUG 1900
+2 PLAC Москва, Московская губерния
+2 SOUR @S9211@
+3 PAGE 203/776/944, л. 58, жен. № 127, кадр 59
+2 NOTE По старому стилю 13.08.1900.
+0 @I9354@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 NAME Анна Николаева
+2 TYPE aka
+2 GIVN Анна Николаева
+2 ROMN Anna Nikolaeva
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Nikolaeva
+2 NOTE Отчество по имени отца.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9104@
+1 SOUR @S9212@
+2 PAGE 2124/2/29, жен. № 644, кадр 226
+1 BIRT
+2 DATE 18 DEC 1901
+2 SOUR @S9212@
+3 PAGE 2124/2/29, жен. № 644, кадр 226
+2 NOTE По старому стилю 05.12.1901.
+1 CHR
+2 DATE 22 DEC 1901
+2 PLAC Москва, Московская губерния
+2 SOUR @S9212@
+3 PAGE 2124/2/29, жен. № 644, кадр 226
+2 NOTE По старому стилю 09.12.1901.
+0 @I9355@ INDI
+1 NAME Николай Константинов /Сусанин/
+2 GIVN Николай Константинов
+2 SURN Сусанин
+2 ROMN Nikolay Konstantinov /Susanin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Konstantinov
+3 SURN Susanin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9105@
+1 SOUR @S9213@
+1 SOUR @S9214@
+1 SOUR @S9215@
+1 ASSO @I9351@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9211@
+2 SOUR @S9212@
+2 SOUR @S9213@
+2 SOUR @S9214@
+0 @I9356@ INDI
+1 NAME Гликерия Егорова
+2 GIVN Гликерия Егорова
+2 ROMN Glikeriya Egorova
+3 TYPE Cyrillic transliteration
+3 GIVN Glikeriya Egorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9105@
+1 SOUR @S9213@
+1 SOUR @S9214@
+1 SOUR @S9215@
+1 ASSO @I9352@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9211@
+2 SOUR @S9212@
+2 SOUR @S9213@
+2 SOUR @S9214@
+0 @I9357@ INDI
+1 NAME Василий
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+1 NAME Василий Николаев
+2 TYPE aka
+2 GIVN Василий Николаев
+2 ROMN Vasiliy Nikolaev
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Nikolaev
+2 NOTE Отчество по имени отца.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9105@
+1 SOUR @S9213@
+2 PAGE 203/780/3056, л. 111, муж. № 234, кадр 112
+1 BIRT
+2 DATE 1 JAN 1904
+2 SOUR @S9213@
+3 PAGE 203/780/3056, л. 111, муж. № 234, кадр 112
+2 NOTE По старому стилю 19.12.1903.
+1 CHR
+2 DATE 3 JAN 1904
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9213@
+3 PAGE 203/780/3056, л. 111, муж. № 234, кадр 112
+2 NOTE По старому стилю 21.12.1903.
+0 @I9358@ INDI
+1 NAME Иван
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+1 NAME Иван Николаев
+2 TYPE aka
+2 GIVN Иван Николаев
+2 ROMN Ivan Nikolaev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Nikolaev
+2 NOTE Отчество по имени отца.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9105@
+1 SOUR @S9214@
+2 PAGE 2124/2/34, л. 34, муж. № 93, кадр 37
+1 SOUR @S9215@
+2 PAGE 203/782/289, муж. № 93, кадр 34
+1 BIRT
+2 DATE 13 FEB 1906
+2 SOUR @S9214@
+3 PAGE 2124/2/34, л. 34, муж. № 93, кадр 37
+2 SOUR @S9215@
+3 PAGE 203/782/289, муж. № 93, кадр 34
+2 NOTE По старому стилю 31.01.1906.
+1 CHR
+2 DATE 18 FEB 1906
+2 PLAC Москва, Московская губерния
+2 SOUR @S9214@
+3 PAGE 2124/2/34, л. 34, муж. № 93, кадр 37
+2 SOUR @S9215@
+3 PAGE 203/782/289, муж. № 93, кадр 34
+2 NOTE По старому стилю 05.02.1906.
+0 @F9103@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9348@
+1 WIFE @I9349@
+1 MARR
+2 DATE 20 NOV 1899
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9210@
+3 PAGE 203/780/2678, л. 111, № 51, кадр 112
+2 NOTE 8 ноября 1899 г. ст. ст. Поручители по жениху Василий Константинов и Евфимий Максимов. Фамилия Евфимия не указана.
+1 SOUR @S9210@
+2 PAGE 203/780/2678, л. 111, № 51, кадр 112
+0 @F9104@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9351@
+1 WIFE @I9352@
+1 MARR Y
+2 SOUR @S9211@
+3 PAGE 203/776/944, л. 58, жен. № 127, кадр 59
+2 SOUR @S9212@
+3 PAGE 2124/2/29, жен. № 644, кадр 226
+1 CHIL @I9353@
+2 SOUR @S9211@
+3 PAGE 203/776/944, л. 58, жен. № 127, кадр 59
+1 CHIL @I9354@
+2 SOUR @S9212@
+3 PAGE 2124/2/29, жен. № 644, кадр 226
+1 SOUR @S9211@
+2 PAGE 203/776/944, л. 58, жен. № 127, кадр 59
+1 SOUR @S9212@
+2 PAGE 2124/2/29, жен. № 644, кадр 226
+0 @F9105@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9355@
+1 WIFE @I9356@
+1 MARR Y
+2 SOUR @S9213@
+3 PAGE 203/780/3056, л. 111, муж. № 234, кадр 112
+2 SOUR @S9214@
+3 PAGE 2124/2/34, л. 34, муж. № 93, кадр 37
+2 SOUR @S9215@
+3 PAGE 203/782/289, муж. № 93, кадр 34
+1 CHIL @I9357@
+2 SOUR @S9213@
+3 PAGE 203/780/3056, л. 111, муж. № 234, кадр 112
+1 CHIL @I9358@
+2 SOUR @S9214@
+3 PAGE 2124/2/34, л. 34, муж. № 93, кадр 37
+2 SOUR @S9215@
+3 PAGE 203/782/289, муж. № 93, кадр 34
+1 SOUR @S9213@
+2 PAGE 203/780/3056, л. 111, муж. № 234, кадр 112
+1 SOUR @S9214@
+2 PAGE 2124/2/34, л. 34, муж. № 93, кадр 37
+1 SOUR @S9215@
+2 PAGE 203/782/289, муж. № 93, кадр 34
+0 @S9210@ SOUR
+1 TITL ЦГА Москвы. Черкизово. Венчание Николая Константинова и Гликерии Егоровой Перенковой
+1 PUBL ЦГА Москвы, 203/780/2678, л. 111, № 51, кадр 112. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/47e5c2b6-e76a-4191-8af8-a40792246195/112
+1 NOTE 8 ноября 1899 года ст. ст. Жених 24 лет из деревни Павлова Добринской волости Боровского уезда. Невеста из села Смолинского Верейского уезда, 20 лет 5 месяцев. Среди поручителей жениха Евфимий Максимов из села Лукьянова без фамилии.
+1 NOTE https://ya.ru/archive/catalog/47e5c2b6-e76a-4191-8af8-a40792246195/2
+1 NOTE https://ya.ru/archive/catalog/47e5c2b6-e76a-4191-8af8-a40792246195/115
+0 @S9211@ SOUR
+1 TITL ЦГА Москвы. Скорбященская церковь при Бахрушинской больнице. Наталья
+1 PUBL ЦГА Москвы, 203/776/944, л. 58, жен. № 127, кадр 59. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/f618ed58-e22c-4852-bb89-3327c80daf0c/59
+1 NOTE 9 и 13 августа 1900 года ст. ст. Николай Константинов Седов из Павлова Добринской волости Боровского уезда, жена Лукерья Егорова Седова. У мужа № 1065 от 3 августа. Восприемница Макрина Семенова из Зарайского уезда.
+1 NOTE https://ya.ru/archive/catalog/f618ed58-e22c-4852-bb89-3327c80daf0c/57
+0 @S9212@ SOUR
+1 TITL ЦГА Москвы. Василие-Кесарийская церковь. Анна
+1 PUBL ЦГА Москвы, 2124/2/29, жен. № 644, кадр 226. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/8267043d-b430-4c01-8851-8c807f33b9d9/226
+1 NOTE 5 и 9 декабря 1901 года ст. ст. Николай Константинов Седов из Павлова Добринской волости Боровского уезда, жена Гликерия Егорова. № 1169 за 1901 год. Восприемница Анна Александрова из Московского уезда.
+0 @S9213@ SOUR
+1 TITL ЦГА Москвы. Черкизово. Василий
+1 PUBL ЦГА Москвы, 203/780/3056, л. 111, муж. № 234, кадр 112. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/317658df-77ef-495c-8516-9534106473fd/112
+1 NOTE 19 и 21 декабря 1903 года ст. ст. Николай Константинов Сусанин из деревни Павловой Добринской волости Боровского уезда, жена Гликерия Егорова. Восприемница Макрина Семенова из Зарайского уезда.
+1 NOTE https://ya.ru/archive/catalog/317658df-77ef-495c-8516-9534106473fd/2
+0 @S9214@ SOUR
+1 TITL ЦГА Москвы. Василие-Кесарийская церковь. Иван
+1 PUBL ЦГА Москвы, 2124/2/34, л. 34, муж. № 93, кадр 37. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/852bbbb1-2847-4e71-aed4-2925d1885d48/37
+1 NOTE 31 января и 5 февраля 1906 года ст. ст. Ратник 1-го разряда Николай Константинов Сусанин из Павлова Добринской волости Боровского уезда и его жена Лукерья Егорова. Восприемница Анна Александрова из Московского уезда.
+1 NOTE https://ya.ru/archive/catalog/852bbbb1-2847-4e71-aed4-2925d1885d48/38
+0 @S9215@ SOUR
+1 TITL ЦГА Москвы. Василие-Кесарийская церковь. Второй экземпляр записи об Иване
+1 PUBL ЦГА Москвы, 203/782/289, муж. № 93, кадр 34. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/11e6271a-2552-43fd-a4b2-e794f4ac11ea/34
+1 NOTE Тот же акт 1906 года. В распознавании этого экземпляра есть искажения имён.
 0 TRLR
