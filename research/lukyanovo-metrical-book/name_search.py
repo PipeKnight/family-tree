@@ -248,6 +248,12 @@ def list_names(written):
 
 # Cross-references to other registers are tied to one participant and transcription.
 # See ../lukyanovo-foundling-home.ru.md, ЦГА Москвы 108/3/1675, № 15904.
+# ЦГА Москвы, 108/3/1727 № 6665 and 108/3/1736 № 6967. Neither father is named.
+CHILD_PATRONYMICS = {
+    ("church-1901-births-F18", "Васса", "Александра Иванова Владимирова"): ("Иванова", "Ивановна"),
+    ("church-1904-births-F18", "Васса", "Анна Филиппова Верина?"): ("Сергеева", "Сергеевна"),
+}
+
 MARRIAGE_ALIASES = {
     ("church-1906-marriages-1", "bride", "Татиана Петрова Чогунова?"): "Татьяна Петрова Голубева",
 }
@@ -259,6 +265,11 @@ def record_names(section, row):
         father = first(row, "father_as_written", "father")
         child = child_name(first(row, "child_as_written", "child"), father, row["sex"], row.get("notes", ""),
                            civil=row["series"] == "civil")
+        key = (row.get("record_id"), child.as_written, first(row, "mother_as_written", "mother"))
+        if father in ("", "[отец не указан]") and key in CHILD_PATRONYMICS:
+            old, modern = CHILD_PATRONYMICS[key]
+            child = SearchName(child.as_written, f"{child.as_written} {old}", f"{child.as_written} {modern}",
+                               patronymic=old, patronymic_basis="other_record")
         yield "child", child, locality
         yield "father", written_name(father), locality
         yield "mother", written_name(first(row, "mother_as_written", "mother")), locality

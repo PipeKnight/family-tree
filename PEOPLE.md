@@ -794,11 +794,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Васса Алексиева | Vassa Aleksieva |  |
 | Васса Евфимова | Vassa Evfimova |  |
 | Васса Емелианова | Vassa Emelianova |  |
+| Васса Иванова | Vassa Ivanova |  |
 | Васса Исидорова | Vassa Isidorova |  |
 | Васса Матвеева Масленикова | Vassa Matveeva Maslenikova | Масленикова Васса Матвеева |
 | Васса Михаилова | Vassa Mikhailova |  |
 | Васса Михайлова | Vassa Mikhaylova |  |
 | Васса Никитина | Vassa Nikitina |  |
+| Васса Сергеева | Vassa Sergeeva |  |
 | Васса Феодорова | Vassa Feodorova |  |
 | Васса Яковлева | Vassa Yakovleva |  |
 | Вениамин Александрович Сидоров |  | Сидоров Вениамин Александрович |

@@ -38,6 +38,25 @@ class LukyanovoNameSearchTests(unittest.TestCase):
         self.assertEqual(name.modern_search_name, "Мария Лаврентьевна Горбанова")
         self.assertEqual(name.surname_basis, "recorded")
 
+    def test_foundling_patronymic_is_not_a_father_or_surname(self):
+        for year, mother, patronymic in ((1901, "Александра Иванова Владимирова", "Иванова"),
+                                         (1904, "Анна Филиппова Верина?", "Сергеева")):
+            row = {"record_id": f"church-{year}-births-F18", "series": "church", "sex": "F",
+                   "child_as_written": "Васса", "mother_as_written": mother}
+
+            def child(**changes):
+                return next(names.record_names("births", {**row, **changes}))[1]
+
+            self.assertEqual(child(father_as_written="[отец не указан]"), child())
+            self.assertEqual(child().as_written, "Васса")
+            self.assertEqual(child().search_name, "Васса " + patronymic)
+            self.assertEqual(child().patronymic_basis, "other_record")
+            self.assertEqual((child().surname, child().surname_basis), ("", ""))
+            self.assertEqual(child(record_id=f"church-{year}-births-F19").search_name, "")
+            self.assertEqual(child(mother_as_written="").search_name, "")
+            self.assertEqual(child(child_as_written="Мария").search_name, "")
+            self.assertNotEqual(child(father_as_written="Петр Ильин").patronymic_basis, "other_record")
+
     def test_other_record_applies_only_to_the_matching_bride(self):
         row = {"record_id": "church-1906-marriages-1", "groom_as_written": "Афанасий Степанов Горшков",
                "bride_as_written": "Татиана Петрова Чогунова?"}
