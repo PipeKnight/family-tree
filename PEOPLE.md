@@ -805,6 +805,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Васса Яковлева | Vassa Yakovleva |  |
 | Вениамин Александрович Сидоров |  | Сидоров Вениамин Александрович |
 | Вера | Vera |  |
+| Вера Александровна | Vera Aleksandrovna |  |
 | Вера Алексеевна Шишкина | Vera Alekseevna Shishkina | Шишкина Вера Алексеевна |
 | Вера Ануфрева | Vera Anufreva |  |
 | Вера Афанасьевна Неустроева | Vera Afanasevna Neustroeva | Неустроева Вера Афанасьевна |

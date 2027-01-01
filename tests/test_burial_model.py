@@ -56,7 +56,15 @@ class BurialModelTests(unittest.TestCase):
         })
         self.assertIn({"id": "p4436", "kind": "IDENTITY"}, people["p4175"]["researchLinks"])
         self.assertIn({"id": "p4433", "kind": "IDENTITY"}, people["p4174"]["researchLinks"])
+        # Острицы, 1901, жен. № 6. Место смерти Веры в книге отдельно не указано.
+        self.assertEqual(people["p4468"]["birth"], {"date": "26 SEP 1900", "place": ""})
+        self.assertEqual(people["p4468"]["death"], {"date": "29 JAN 1901", "place": ""})
+        self.assertEqual(people["p4468"]["burial"], {
+            "date": "31 JAN 1901",
+            "place": "приходское кладбище Благовещенской церкви, село Острицы, Гжатский уезд, Смоленская губерния",
+        })
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | lobkovo.keys() | {
+            "p4468",
             "p4172", "p4173", "p4430", "p4436", "p4176", "p4180", "p4203", "p4236", "p4238", "p4310", "p4326", "p4328", "p4424",
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
             "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996", "p3009",
