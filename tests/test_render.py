@@ -398,6 +398,8 @@ class RendererTests(unittest.TestCase):
         reft = people["p45"]["familyHistory"]
         self.assertIn("Энергостроитель", reft["sourceLabel"])
         self.assertEqual(len(reft["additionalSources"]), 2)
+        self.assertIn("Семья подтвердила", reft["paragraphs"][1])
+        self.assertIn("Валерий Валентинович", reft["paragraphs"][2])
         for i, (word, page) in enumerate([("Маленький скрипач", "№1-80"), ("чёрно-белые", "53-82"),
                                           ("Вьетнам сегодня", "10-86")]):
             self.assertIn(word, reft["paragraphs"][i])
