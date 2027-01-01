@@ -1013,7 +1013,8 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
         # Neither the commission nor the shop reports give a family identifier.
         if (ref == "@I40@" and mode == "GRANDPARENT" and not node.all("RESN")
                 and names[:1] == ["Людмила Фёдоровна Масленникова"]
-                and {"@S8918@", "@S8919@", "@S8920@", "@S8921@", "@S8928@", "@S8929@"} <= {
+                and {"@S8918@", "@S8919@", "@S8920@", "@S8921@", "@S8928@", "@S8929@",
+                     "@S8930@", "@S8931@"} <= {
                     c.value for c in node.all("SOUR") if c.value in sources and not c.all("RESN")
                 }):
             tree["people"][key]["familyHistory"] = {
@@ -1026,7 +1027,9 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                     "26 января 1989 года её утвердили в составе избирательной комиссии участка № 125/293. "
                     "В решении Асбестовского горисполкома совпадают полное имя, должность и станция.",
                     "Гипотеза. В июне и сентябре 1989 года газета назвала Л. Ф. Масленникову председателем "
-                    "цехкома электроцеха. Совпадают инициалы и цех, но полного имени в этих заметках нет.",
+                    "цехкома электроцеха. Совпадают инициалы и цех, но полного имени в этих заметках нет. "
+                    "Полное имя стоит проверить в протоколе выборов, намеченных на сентябрь–октябрь 1989 года. "
+                    "В ноябре газета уже называет председателем профкома электроцеха Ю. Сухарева.",
                 ],
                 "source": "https://sukharev-y.ru/?p=22244",
                 "sourceLabel": "Юрий Сухарев о Людмиле Фёдоровне, 24 декабря 2025 года",
@@ -1041,6 +1044,10 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                      "sourceLabel": "30 июня 1989 года, с. 1"},
                     {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/40-89.pdf#page=1",
                      "sourceLabel": "29 сентября 1989 года, с. 1"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/31-89.pdf#page=1",
+                     "sourceLabel": "Сроки выборов, 28 июля 1989 года, с. 1"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/47-89.pdf#page=2",
+                     "sourceLabel": "Состав участников дискуссии, 24 ноября 1989 года, с. 2"},
                 ],
             }
         # The newspaper identifies the winner by initials. Family testimony

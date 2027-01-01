@@ -388,8 +388,11 @@ class RendererTests(unittest.TestCase):
         self.assertIn("председателем цехкома", engineer["paragraphs"][3])
         self.assertEqual([link["source"].rsplit("/", 1)[1] for link in [engineer, *engineer["additionalSources"]]],
                          ["?p=22244", "up-1996_0428.pdf#page=21", "6-89.pdf#page=2",
-                          "51-88.pdf#page=1", "27-89.pdf#page=1", "40-89.pdf#page=1"])
-        for citation in ("@S8928@", "@S8929@"):
+                          "51-88.pdf#page=1", "27-89.pdf#page=1", "40-89.pdf#page=1",
+                          "31-89.pdf#page=1", "47-89.pdf#page=2"])
+        self.assertIn("сентябрь–октябрь 1989", engineer["paragraphs"][3])
+        self.assertIn("Ю. Сухарева", engineer["paragraphs"][3])
+        for citation in ("@S8928@", "@S8929@", "@S8930@", "@S8931@"):
             without = raw.replace(f"1 SOUR {citation}\n", "")
             self.assertNotIn("familyHistory", snapshot(without)["people"]["p44"])
         reft = people["p45"]["familyHistory"]
