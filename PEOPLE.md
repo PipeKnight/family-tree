@@ -125,6 +125,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Акулина Козьмина | Akulina Kozmina |  |
 | Акулина Матвеева | Akulina Matveeva |  |
 | Акулина Петрова | Akulina Petrova |  |
+| Акулина Тимофеева Белова | Akulina Timofeyeva Belova | Белова Акулина Тимофеева |
 | Александр | Aleksandr |  |
 | Александр Александрович | Aleksandr Aleksandrovich |  |
 | Александр Александрович Горемыкин | Aleksandr Aleksandrovich Goremykin | Горемыкин Александр Александрович |
@@ -318,6 +319,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Алексий Александрович Глинских | Aleksiy Aleksandrovich Glinskikh | Глинских Алексий Александрович |
 | Алексий Григорьев Глинских | Aleksiy Grigorev Glinskikh | Глинских Алексий Григорьев |
 | Алексий Димитриев Поляков | Aleksiy Dimitriev Polyakov | Поляков Алексий Димитриев |
+| Алексий Иванов Власов | Aleksiy Ivanov Vlasov | Власов Алексий Иванов |
 | Алексий Ильин | Aleksiy Ilyin |  |
 | Алексий Иоаннов Глинских | Aleksiy Ioannov Glinskikh | Глинских Алексий Иоаннов |
 | Алексий Иосифов Масленников | Aleksiy Iosifov Maslennikov | Масленников Алексий Иосифов |
@@ -1688,6 +1690,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иоанн Александрович | Ioann Aleksandrovich |  |
 | Иоанн Александрович Глинских | Ioann Aleksandrovich Glinskikh | Глинских Иоанн Александрович |
 | Иоанн Алексеевич | Ioann Alekseevich |  |
+| Иоанн Алексиев | Ioann Aleksiev |  |
 | Иоанн Алексиев Глинских | Ioann Aleksiev Glinskikh | Глинских Иоанн Алексиев |
 | Иоанн Андреев | Ioann Andreev |  |
 | Иоанн Антонович Глинских | Ioann Antonovich Glinskikh | Глинских Иоанн Антонович |
@@ -1716,6 +1719,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иоанн Степанович Барышников | Ioann Stepanovich | Барышников Иоанн Степанович |
 | Иоанн Стефанов | Ioann Stefanov |  |
 | Иоанн Тимофеев | Ioann Timofeyev |  |
+| Иоанн Феодоров | Ioann Feodorov |  |
 | Иоанн Харлампиевич Меринов | Ioann Kharlampievich Merinov | Меринов Иоанн Харлампиевич |
 | Иоанн Яковлевич Глинских | Ioann Yakovlevich Glinskikh | Глинских Иоанн Яковлевич |
 | Иов Матвеев Маслеников | Iov Matveev Maslenikov | Маслеников Иов Матвеев |
@@ -2097,6 +2101,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Кириллова | Mariya Kirillova |  |
 | Мария Климентьевна Арсенова | Mariya Klimentyevna Arsenova | Арсенова Мария Климентьевна |
 | Мария Козьминична Волкова | Mariya Kozminichna Volkova | Волкова Мария Козьминична |
+| Мария Константинова | Mariya Konstantinova |  |
 | Мария Кузьминична Палецкая | Mariya Kuzminichna Paletskaya | Палецкая Мария Кузьминична |
 | Мария Лаврентьевна Горбанова | Mariya Lavrentyevna Gorbanova | Горбанова Мария Лаврентьевна |
 | Мария Максимова | Mariya Maksimova |  |
@@ -3315,6 +3320,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Феодор Агапович Глинских | Feodor Agapovich Glinskikh | Глинских Феодор Агапович |
 | Феодор Васильевич Глинских | Feodor Vasilyevich Glinskikh | Глинских Феодор Васильевич |
 | Феодор Григорьев Барышников | Feodor Grigoryev Baryshnikov | Барышников Феодор Григорьев |
+| Феодор Евфимиев Белов | Feodor Evfimiev Belov | Белов Феодор Евфимиев |
 | Феодор Евфимов | Feodor Evfimov |  |
 | Феодор Ермилов | Feodor Ermilov |  |
 | Феодор Ермолаев Глинских | Feodor Ermolaev Glinskikh | Глинских Феодор Ермолаев |

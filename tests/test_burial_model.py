@@ -49,8 +49,15 @@ class BurialModelTests(unittest.TestCase):
             self.assertEqual(people[ref]["burial"], {
                 "date": burial, "place": "Калитниковое кладбище, Москва, Московская губерния",
             })
+        # Яузская больница, 203/776/951, жен. № 86. Название кладбища исправлено в книге.
+        self.assertEqual(people["p4436"]["death"], {"date": "24 APR 1903", "place": ""})
+        self.assertEqual(people["p4436"]["burial"], {
+            "date": "26 APR 1903", "place": "Калитниковое кладбище, Москва, Московская губерния",
+        })
+        self.assertIn({"id": "p4436", "kind": "IDENTITY"}, people["p4175"]["researchLinks"])
+        self.assertIn({"id": "p4433", "kind": "IDENTITY"}, people["p4174"]["researchLinks"])
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | lobkovo.keys() | {
-            "p4172", "p4173", "p4430", "p4176", "p4180", "p4203", "p4236", "p4238", "p4310", "p4326", "p4328", "p4424",
+            "p4172", "p4173", "p4430", "p4436", "p4176", "p4180", "p4203", "p4236", "p4238", "p4310", "p4326", "p4328", "p4424",
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
             "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996", "p3009",
             "p936", "p1185", "p1333", "p1334", "p1365", "p1639", "p1765", "p1805", "p1807", "p1809", "p1811", "p1892",

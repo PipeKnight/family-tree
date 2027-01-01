@@ -101670,6 +101670,14 @@
 2 SOUR @S9063@
 2 SOUR @S9064@
 2 SOUR @S9065@
+1 ASSO @I9334@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9064@
+2 SOUR @S9065@
+2 SOUR @S9205@
+2 SOUR @S9206@
+2 SOUR @S9207@
 0 @I9076@ INDI
 1 NAME Акилина Тимофеева
 2 GIVN Акилина Тимофеева
@@ -101690,6 +101698,14 @@
 2 SOUR @S9063@
 2 SOUR @S9064@
 2 SOUR @S9065@
+1 ASSO @I9337@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9064@
+2 SOUR @S9065@
+2 SOUR @S9205@
+2 SOUR @S9206@
+2 SOUR @S9207@
 0 @I9077@ INDI
 1 NAME Александр
 2 GIVN Александр
@@ -111350,4 +111366,250 @@
 1 NOTE Акилина Тимофеева Сенаторова, 27 лет. Заголовок года на кадре 282, раздел иноприходных на кадре 297. Муж и селение не обозначены.
 1 NOTE https://ya.ru/archive/catalog/e5dd63b8-ddd7-4f02-82f4-78e40537d6aa/282
 1 NOTE https://ya.ru/archive/catalog/e5dd63b8-ddd7-4f02-82f4-78e40537d6aa/297
+0 @I9334@ INDI
+1 NAME Феодор Евфимиев /Белов/
+2 GIVN Феодор Евфимиев
+2 SURN Белов
+2 ROMN Feodor Evfimiev /Belov/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Evfimiev
+3 SURN Belov
+1 NAME Феодор Ефимов /Белов/
+2 TYPE aka
+2 GIVN Феодор Ефимов
+2 SURN Белов
+2 ROMN Feodor Efimov /Belov/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Efimov
+3 SURN Belov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9099@
+1 SOUR @S9206@
+2 PAGE 203/776/1126, кадр 111, № 52
+1 SOUR @S9207@
+2 PAGE 203/776/1126, л. 197, кадр 223, муж. № 81
+1 BIRT
+2 DATE ABT 1871
+2 SOUR @S9206@
+3 PAGE 203/776/1126, кадр 111, № 52
+2 NOTE Оценка по возрасту в записи 1903 года (32 лет).
+1 ASSO @I9075@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9064@
+2 SOUR @S9065@
+2 SOUR @S9205@
+2 SOUR @S9206@
+2 SOUR @S9207@
+0 @I9335@ INDI
+1 NAME Мария Димитриева
+2 GIVN Мария Димитриева
+2 ROMN Mariya Dimitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Dimitrieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9099@
+1 SOUR @S9206@
+2 PAGE 203/776/1126, кадр 111, № 52
+1 SOUR @S9207@
+2 PAGE 203/776/1126, л. 197, кадр 223, муж. № 81
+1 BIRT
+2 DATE ABT 1875
+2 SOUR @S9206@
+3 PAGE 203/776/1126, кадр 111, № 52
+2 NOTE Оценка по возрасту в записи 1903 года (28 лет).
+0 @I9336@ INDI
+1 NAME Иоанн
+2 GIVN Иоанн
+2 ROMN Ioann
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+1 NAME Иоанн Феодоров
+2 TYPE aka
+2 GIVN Иоанн Феодоров
+2 ROMN Ioann Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Feodorov
+2 NOTE Отчество по имени отца в метрической записи.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9099@
+1 SOUR @S9207@
+2 PAGE 203/776/1126, л. 197, кадр 223, муж. № 81
+1 BIRT
+2 DATE 16 AUG 1904
+2 SOUR @S9207@
+3 PAGE 203/776/1126, л. 197, кадр 223, муж. № 81
+2 NOTE По старому стилю 03.08.1904.
+1 CHR
+2 DATE 17 AUG 1904
+2 PLAC Москва, Московская губерния
+2 SOUR @S9207@
+3 PAGE 203/776/1126, л. 197, кадр 223, муж. № 81
+2 NOTE По старому стилю 04.08.1904.
+0 @I9337@ INDI
+1 NAME Акулина Тимофеева /Белова/
+2 GIVN Акулина Тимофеева
+2 SURN Белова
+2 ROMN Akulina Timofeyeva /Belova/
+3 TYPE Cyrillic transliteration
+3 GIVN Akulina Timofeyeva
+3 SURN Belova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9205@
+2 PAGE 203/776/951, кадр 424, жен. № 86
+1 BIRT
+2 DATE ABT 1875
+2 SOUR @S9205@
+3 PAGE 203/776/951, кадр 424, жен. № 86
+2 NOTE Оценка по возрасту в записи 1903 года (28 лет).
+1 DEAT
+2 DATE 24 APR 1903
+2 SOUR @S9205@
+3 PAGE 203/776/951, кадр 424, жен. № 86
+2 NOTE 11 апреля 1903 г. ст. ст.
+1 BURI
+2 DATE 26 APR 1903
+2 PLAC Калитниковое кладбище, Москва, Московская губерния
+1 ASSO @I9076@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9064@
+2 SOUR @S9065@
+2 SOUR @S9205@
+2 SOUR @S9206@
+2 SOUR @S9207@
+0 @I9338@ INDI
+1 NAME Алексий Иванов /Власов/
+2 GIVN Алексий Иванов
+2 SURN Власов
+2 ROMN Aleksiy Ivanov /Vlasov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy Ivanov
+3 SURN Vlasov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9100@
+1 SOUR @S9208@
+1 SOUR @S9209@
+0 @I9339@ INDI
+1 NAME Мария Константинова
+2 GIVN Мария Константинова
+2 ROMN Mariya Konstantinova
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Konstantinova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9100@
+1 SOUR @S9208@
+1 SOUR @S9209@
+0 @I9340@ INDI
+1 NAME Иоанн
+2 GIVN Иоанн
+2 ROMN Ioann
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+1 NAME Иоанн Алексиев
+2 TYPE aka
+2 GIVN Иоанн Алексиев
+2 ROMN Ioann Aleksiev
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Aleksiev
+2 NOTE Отчество по имени отца в метрической записи.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9100@
+1 SOUR @S9208@
+2 PAGE 2121/2/229, кадр 167, муж. № 2
+1 SOUR @S9209@
+2 PAGE 203/782/15, кадр 266, муж. № 2
+1 BIRT
+2 DATE 17 JAN 1906
+2 SOUR @S9208@
+3 PAGE 2121/2/229, кадр 167, муж. № 2
+2 SOUR @S9209@
+3 PAGE 203/782/15, кадр 266, муж. № 2
+2 NOTE По старому стилю 04.01.1906.
+1 CHR
+2 DATE 17 JAN 1906
+2 PLAC Москва, Московская губерния
+2 SOUR @S9208@
+3 PAGE 2121/2/229, кадр 167, муж. № 2
+2 SOUR @S9209@
+3 PAGE 203/782/15, кадр 266, муж. № 2
+2 NOTE По старому стилю 04.01.1906.
+0 @F9099@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9334@
+1 WIFE @I9335@
+1 MARR
+2 DATE 25 OCT 1903
+2 PLAC Москва, Московская губерния
+2 SOUR @S9206@
+3 PAGE 203/776/1126, кадр 111, № 52
+2 NOTE 12 октября 1903 г. ст. ст. Для обоих брак второй.
+1 CHIL @I9336@
+2 SOUR @S9207@
+3 PAGE 203/776/1126, л. 197, кадр 223, муж. № 81
+1 SOUR @S9206@
+2 PAGE 203/776/1126, кадр 111, № 52
+1 SOUR @S9207@
+2 PAGE 203/776/1126, л. 197, кадр 223, муж. № 81
+0 @F9100@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9338@
+1 WIFE @I9339@
+1 MARR Y
+2 SOUR @S9208@
+3 PAGE 2121/2/229, кадр 167, муж. № 2
+2 SOUR @S9209@
+3 PAGE 203/782/15, кадр 266, муж. № 2
+1 CHIL @I9340@
+2 SOUR @S9208@
+3 PAGE 2121/2/229, кадр 167, муж. № 2
+2 SOUR @S9209@
+3 PAGE 203/782/15, кадр 266, муж. № 2
+1 SOUR @S9208@
+2 PAGE 2121/2/229, кадр 167, муж. № 2
+1 SOUR @S9209@
+2 PAGE 203/782/15, кадр 266, муж. № 2
+0 @S9205@ SOUR
+1 TITL ЦГА Москвы. Яузская больница. Смерть Акулины Тимофеевой Беловой
+1 PUBL ЦГА Москвы, 203/776/951, кадр 424, жен. № 86. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/aefb6030-2eac-461f-a34e-2167fdbc3eea/424
+1 NOTE 11 и 13 апреля 1903 г. ст. ст. Крестьянка из Мосалова Ильинской волости Боровского уезда, 28 лет. В графе погребения исправление, сверху читается Калитниковое. Муж не указан.
+0 @S9206@ SOUR
+1 TITL ЦГА Москвы. Успенская в Кожевниках. Второй брак Феодора и Марии
+1 PUBL ЦГА Москвы, 203/776/1126, кадр 111, № 52. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/436ba97b-10ac-4ad4-8cee-ae87b0317e85/111
+1 NOTE 12 октября 1903 г. ст. ст. Феодор Евфимиев Белов из Мосалова, 32 года, и вдова Мария Димитриева из Гжатского уезда, 28 лет. Оба вторым браком. Октябрь на кадре 108. Первая жена не названа.
+1 NOTE https://ya.ru/archive/catalog/436ba97b-10ac-4ad4-8cee-ae87b0317e85/108
+0 @S9207@ SOUR
+1 TITL ЦГА Москвы. Успенская в Кожевниках. Рождение и крещение Иоанна
+1 PUBL ЦГА Москвы, 203/776/1126, л. 197, кадр 223, муж. № 81. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/436ba97b-10ac-4ad4-8cee-ae87b0317e85/223
+1 NOTE 3 и 4 августа 1904 г. ст. ст. Родители Феодор Ефимов Белов и Мария Димитриева. Восприемники Константин Васильев Ильинов и Мария Константинова Власова. Август на кадре 222.
+1 NOTE https://ya.ru/archive/catalog/436ba97b-10ac-4ad4-8cee-ae87b0317e85/222
+0 @S9208@ SOUR
+1 TITL ЦГА Москвы. Успенская в Кожевниках. Иоанн, сын Алексия Иванова Власова
+1 PUBL ЦГА Москвы, 2121/2/229, кадр 167, муж. № 2. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/6fe9ca80-7754-4f54-abd2-c368554affe1/167
+1 NOTE 4 января 1906 г. ст. ст. Отец Алексий Иванов Власов, мать Мария Константинова. Восприемники из Мосалова Константин Васильев Ильинов и Мария Димитриева Белова.
+0 @S9209@ SOUR
+1 TITL ЦГА Москвы. Успенская в Кожевниках. Другой экземпляр записи Власовых
+1 PUBL ЦГА Москвы, 203/782/15, кадр 266, муж. № 2. Цифровая копия.
+1 NOTE https://ya.ru/archive/catalog/904093f3-dda7-4407-a661-ee665c941c48/266
+1 NOTE Тот же акт 4 января 1906 г. ст. ст. в другой книге, в распознавании неверный год.
 0 TRLR
