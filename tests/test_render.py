@@ -73,7 +73,10 @@ class RendererTests(unittest.TestCase):
         for unsafe in (mpvo + "?PRIVATE", mpvo + "#PRIVATE", mpvo.replace("ru/", "ru.example/"),
                        mpvo.replace("ломанов", "../ломанов"), "https://vov.mos.ru/media/filer_public/file.jpg"):
             self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
-        for unsafe in ("https://poisk.re/person/nominal/123?name=PRIVATE",
+        memory_book = "https://yakovlbibl.ru/vspomnim-vsex-poimenno/"
+        self.assertEqual(self.build(src.replace(url, memory_book))["people"]["p1"]["militaryEvents"][0]["source"],
+                         memory_book)
+        for unsafe in (memory_book+"?q=PRIVATE", memory_book+"PRIVATE", "https://poisk.re/person/nominal/123?name=PRIVATE",
                        "https://elib.tomsk.ru/elib/data/2026/2026-4141-web/PRIVATE.jpg"):
             self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
         for unsafe in ("javascript:alert(1)", url+"#PRIVATE", url+" PRIVATE", url+"\n2 RESN privacy"):
@@ -376,7 +379,37 @@ class RendererTests(unittest.TestCase):
         expected = {"p7": "Степан Барышников стал отчимом", "p182": "Степан Барышников стал отчимом",
                     "p181": "отчимом", "p331": "обвенчались 22 января 1897 года",
                     "p339": "падчерицами", "p343": "уже после смерти Евдокии"}
-        self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected))
+        self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected) | {"p44", "p45"})
+        engineer = people["p44"]["familyHistory"]
+        self.assertIn("электромонтёром СДТУ", engineer["paragraphs"][0])
+        self.assertIn("Заслуженный энергетик Российской Федерации", engineer["paragraphs"][1])
+        self.assertIn("125/293", engineer["paragraphs"][2])
+        self.assertTrue(engineer["paragraphs"][3].startswith("Гипотеза."))
+        self.assertIn("председателем цехкома", engineer["paragraphs"][3])
+        self.assertEqual([link["source"].rsplit("/", 1)[1] for link in [engineer, *engineer["additionalSources"]]],
+                         ["?p=22244", "up-1996_0428.pdf#page=21", "6-89.pdf#page=2",
+                          "51-88.pdf#page=1", "27-89.pdf#page=1", "40-89.pdf#page=1",
+                          "31-89.pdf#page=1", "47-89.pdf#page=2"])
+        self.assertIn("сентябрь–октябрь 1989", engineer["paragraphs"][3])
+        self.assertIn("Ю. Сухарева", engineer["paragraphs"][3])
+        for citation in ("@S8928@", "@S8929@", "@S8930@", "@S8931@"):
+            without = raw.replace(f"1 SOUR {citation}\n", "")
+            self.assertNotIn("familyHistory", snapshot(without)["people"]["p44"])
+        reft = people["p45"]["familyHistory"]
+        self.assertIn("Энергостроитель", reft["sourceLabel"])
+        self.assertEqual(len(reft["additionalSources"]), 2)
+        self.assertIn("Семья подтвердила", reft["paragraphs"][1])
+        self.assertIn("Валерий Валентинович", reft["paragraphs"][2])
+        for i, (word, page) in enumerate([("Маленький скрипач", "№1-80"), ("чёрно-белые", "53-82"),
+                                          ("Вьетнам сегодня", "10-86")]):
+            self.assertIn(word, reft["paragraphs"][i])
+            link = [reft, *reft["additionalSources"]][i]
+            self.assertTrue(link["source"].endswith(f"/{page}.pdf#page=2"))
+        for ref, lead in (("@S8912@", "@S8918@"), ("@S8916@", "@S8921@")):
+            without = raw.replace(f"1 SOUR {ref}\n", "").replace(f"1 SOUR {lead}\n", "")
+            remaining = snapshot(without)["people"]
+            for key in ("p44", "p45"):
+                self.assertNotIn("familyHistory", remaining[key])
         for key, wording in expected.items():
             history = people[key]["familyHistory"]
             self.assertIn(wording, " ".join(history["paragraphs"]))

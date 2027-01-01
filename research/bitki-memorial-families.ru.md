@@ -93,6 +93,8 @@
 
 ## Володарка. Пять записей о Неустроевых
 
+[Книги дворов 1929 г. и протоколы выселения 1930–1931 гг.](bitki-volodarka.ru.md) позволяют проверить состав этой группы по месту прежнего жительства.
+
 **S7794.** В [25 запросах к «Открытому списку»](bitki-volodarka-openlist.tsv) проверены фамилии Неустроев, Неуструев и Немыкин по месту рождения и проживания. Три выдачи по месту проживания с вариантами [«Чистюньский»](https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=Неустроев&olsearch-liveplace=Чистюньский&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption), [«Володарки»](https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=Неустроев&olsearch-liveplace=Володарки&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption) и [«Чистюньского»](https://ru.openlist.wiki/Служебная:OlSearch?olsearch-name=Неустроев&olsearch-liveplace=Чистюньского&olsearch-run=1&olsearch-advform=1#OlSearch-results-caption) указывают на одни и те же пять формуляров. Имена и годы сверены по строкам выдачи. Графа места рождения пуста. При открытии полных текстов сайт ограничил чтение (HTTP 429).
 
 | Имя в указателе, ссылка на формуляр | Год рождения | «Мемориал», сохранённая карточка | Ранний указатель |

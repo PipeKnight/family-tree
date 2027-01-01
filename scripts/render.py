@@ -158,6 +158,7 @@ LUKYANOVO_DAUGHTER_HISTORY = (
     "Родной отец — Григорий Горшков. Степан Барышников стал отчимом после того, "
     "как 25 апреля 1917 года обвенчался с её матерью Натальей Евдокимовной.",
 )
+REFT_PHOTO_SOURCE = "https://sukharev-y.ru/wp-content/uploads/2014/09/53-82.pdf#page=2"
 REVIEWED_FAMILY_HISTORIES = {
     "@H11@": ("Мария Григорьевна Ломанова", LUKYANOVO_DAUGHTER_HISTORY),
     "@I167@": ("Елизавета Григорьевна Горшкова", LUKYANOVO_DAUGHTER_HISTORY),
@@ -188,6 +189,22 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # S9000, family list in the Novosibirsk memory book, birth year only.
+    "@I8853@": {"DATE": "1929"},
+    # Prokhorovka enlistment office, 1947. S8958–8959 and officer list S8974, years only.
+    "@I8768@": {"DATE": "1924"},
+    "@I8770@": {"DATE": "1922"},
+    "@I8776@": {"DATE": "1922"},
+    "@I8790@": {"DATE": "1922"},
+    # Sergey in the Transcaucasian transit register (S8947), separate from I8481.
+    "@I8751@": {"DATE": "1924"},
+    # Molotov transit record and Lysva draft index (S8944–S8945). Year only.
+    "@I8731@": {"DATE": "1923"},
+    # Zorino, household 470 and the separate military record (S8937–S8940). Years only.
+    "@I8727@": {"DATE": "1924"},
+    "@I8728@": {"DATE": "1929"},
+    "@I8729@": {"DATE": "1935"},
+    "@I8730@": {"DATE": "1925"},
     # Upper Tagil, S7634–S7638. Keep the two Polyakov records separate.
     "@I7828@": {"DATE": "1924"},
     "@I7831@": {"DATE": "1924"},
@@ -318,6 +335,8 @@ APPROVED_ADDITIONAL_BIRTHS = {
     "@I93@": {"DATE": "23 SEP 1953", "PLAC": "рабочий посёлок Никольская Пестравка, Николо-Пестравский район, Пензенская область, РСФСР, СССР"},
 }
 IDENTITY_HINTS = {
+    "BITKI_LYUDA": "Старшая дочь Евдокии · возможно, Людмила Фёдоровна Немыкина",
+    "BITKI_LYUDMILA": "Возможно, Люда из семьи Неустроевых в Битках",
     "SHABALIN_1933": "Брат Таисьи · 1933",
     "SHABALIN_1934": "Муж Марии · 1934",
     "WWI_LOSS_INDEX": "Картотека Первой мировой войны",
@@ -395,6 +414,7 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    "@I8753@": ("Просковья Федоровна /Немыкина/", "@S8958@"),
     "@I8196@": ("Наташа /Неустроева/", "@S5694@"),
     "@I7171@": ("Александра Павловна /Шатоба/", "@S7040@"),
     "@I7178@": ("Клавдия Яковлевна /Лыкова/", "@S7041@"),
@@ -839,6 +859,7 @@ MILITARY_RECORD = re.compile(
     r"|ais\.arhivpnz\.ru/Pages/StorageFiles/StorageFilesList\.aspx\?ItemId=[0-9]+&ItemType=5"
     r"|poisk\.re/(?:person/nominal|awards/(?:cards|anniversaries))/[0-9]+"
     r"|elib\.tomsk\.ru/elib/data/[0-9]{4}/[0-9]{4}-[0-9]{4}-web/[0-9]+\.jpg"
+    r"|yakovlbibl\.ru/vspomnim-vsex-poimenno/"
     r"|suzun-spr\.ru/residents/[A-Za-z_]+-[0-9]+/"
     r"|metriki\.gaso-ural\.ru/show/images/[0-9]+/)"
 )
@@ -1007,6 +1028,76 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
             tree["people"][key]["familyHistory"] = {
                 "paragraphs": list(history[1]),
                 "source": LUKYANOVO_UNIONS_SOURCE,
+            }
+        # Neither the commission nor the shop reports give a family identifier.
+        if (ref == "@I40@" and mode == "GRANDPARENT" and not node.all("RESN")
+                and names[:1] == ["Людмила Фёдоровна Масленникова"]
+                and {"@S8918@", "@S8919@", "@S8920@", "@S8921@", "@S8928@", "@S8929@",
+                     "@S8930@", "@S8931@"} <= {
+                    c.value for c in node.all("SOUR") if c.value in sources and not c.all("RESN")
+                }):
+            tree["people"][key]["familyHistory"] = {
+                "paragraphs": [
+                    "В 1970 году Людмила Фёдоровна начала работать на Рефтинской ГРЭС. "
+                    "Сначала она была электромонтёром СДТУ электроцеха, затем стала инженером. "
+                    "Она помогала внедрять на станции микропроцессорную технику связи.",
+                    "27 марта 1996 года Людмиле Фёдоровне присвоили почётное звание "
+                    "«Заслуженный энергетик Российской Федерации». В указе она названа инженером Рефтинской ГРЭС.",
+                    "26 января 1989 года её утвердили в составе избирательной комиссии участка № 125/293. "
+                    "В решении Асбестовского горисполкома совпадают полное имя, должность и станция.",
+                    "Гипотеза. В июне и сентябре 1989 года газета назвала Л. Ф. Масленникову председателем "
+                    "цехкома электроцеха. Совпадают инициалы и цех, но полного имени в этих заметках нет. "
+                    "Полное имя стоит проверить в протоколе выборов, намеченных на сентябрь–октябрь 1989 года. "
+                    "В ноябре газета уже называет председателем профкома электроцеха Ю. Сухарева.",
+                ],
+                "source": "https://sukharev-y.ru/?p=22244",
+                "sourceLabel": "Юрий Сухарев о Людмиле Фёдоровне, 24 декабря 2025 года",
+                "additionalSources": [
+                    {"source": "https://yeltsin.ru/uploads/upload/2015/06/12/up-1996_0428.pdf#page=21",
+                     "sourceLabel": "Указ № 428, с. 11, л. 148"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/6-89.pdf#page=2",
+                     "sourceLabel": "«Огни Рефта», 10 февраля 1989 года, с. 2"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/51-88.pdf#page=1",
+                     "sourceLabel": "23 декабря 1988 года, с. 1"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/27-89.pdf#page=1",
+                     "sourceLabel": "30 июня 1989 года, с. 1"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/40-89.pdf#page=1",
+                     "sourceLabel": "29 сентября 1989 года, с. 1"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/31-89.pdf#page=1",
+                     "sourceLabel": "Сроки выборов, 28 июля 1989 года, с. 1"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/47-89.pdf#page=2",
+                     "sourceLabel": "Состав участников дискуссии, 24 ноября 1989 года, с. 2"},
+                ],
+            }
+        # The newspaper identifies the winner by initials. Family testimony
+        # confirms the position and hobby. Require all four unrestricted sources.
+        if (ref == "@I41@" and mode != "MASKED" and not node.all("RESN")
+                and names[:1] == ["Валерий Валентинович Масленников"]
+                and {"@S8911@", "@S8912@", "@S8916@", "@S8917@"} <= {
+                    c.value for c in node.all("SOUR") if c.value in sources and not c.all("RESN")
+                }):
+            tree["people"][key]["familyHistory"] = {
+                "paragraphs": [
+                    "Валерий работал начальником смены ЦТАИ Рефтинской ГРЭС и увлекался фотографией. "
+                    "В январе 1980 года газета сообщила о его первой премии на фотоконкурсе. Среди работ "
+                    "Валерия были «Маленький скрипач», «Наташа», «Опасная ситуация» и серия «Школа».",
+                    "В 1982 году на конкурсе «Люблю я рефтинскую землю» Валерий разделил первое место "
+                    "с Ю. И. Кадниковым. Жюри отметило чёрно-белые снимки Валерия и цветные снимки Кадникова. "
+                    "В заметке Е. Шиляевой стоят инициалы В. В. Семья подтвердила и должность Валерия, "
+                    "и его увлечение фотографией.",
+                    "Вернувшись из командировки, Валерий устроил фотовыставку «Вьетнам сегодня». "
+                    "Её около двух месяцев показывали в зимнем саду Дворца культуры Рефтинского, "
+                    "затем во Дворце пионеров Асбеста. В феврале 1986 года Валерий рассказал там ребятам, "
+                    "как живут их сверстники во Вьетнаме. В рассказе об этой встрече газета называет "
+                    "фотографа из ЦТАИ по имени и отчеству — Валерий Валентинович.",
+                ],
+                "source": "https://sukharev-y.ru/wp-content/uploads/2014/09/№1-80.pdf#page=2",
+                "sourceLabel": "«Энергостроитель», 4 января 1980 года, с. 2",
+                "additionalSources": [
+                    {"source": REFT_PHOTO_SOURCE, "sourceLabel": "30 декабря 1982 года, с. 2"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/10-86.pdf#page=2",
+                     "sourceLabel": "7 марта 1986 года, с. 2"},
+                ],
             }
         if death_recorded:
             tree["people"][key]["deathRecorded"] = True
