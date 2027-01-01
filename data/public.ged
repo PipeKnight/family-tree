@@ -19521,6 +19521,14 @@
 2 NOTE Возраст по записи 75 лет.
 1 BURI
 2 DATE 10 APR 1906
+1 ASSO @I9269@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст, село и близкое спорное чтение имени главы двора. Нужна запись с женой и детьми.
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 93
+2 SOUR @S5267@
+3 PAGE 1906, муж. № 6, 26.03.1906 ст. ст., кадр 874
 0 @F5276@ FAM
 1 HUSB @I5458@
 1 WIFE @I5492@
@@ -23572,6 +23580,14 @@
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
 2 SOUR @S5010@
 3 PAGE Л. 243 об.–244, кадр 247, 1877, венчание № 1
+1 ASSO @I9265@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст, село и отчество, Иван Платонов на венчании. В росписи в одном дворе с Ильёй есть Иван и Платон.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 19
+2 SOUR @S5010@
+3 PAGE 1877, № 1, 07.01.1877 ст. ст., кадр 247
 0 @I5835@ INDI
 1 NAME Наталия Миронова
 2 GIVN Наталия Миронова
@@ -23762,6 +23778,12 @@
 1 CHIL @I5882@
 2 SOUR @S5012@
 3 PAGE Л. 227 об.–228, кадр 265, 1898, жен. № 34
+1 CHIL @I9284@
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 2, 01.01.1880 ст. ст., кадр 305
+1 CHIL @I9285@
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 22, 23.09.1882 ст. ст., кадр 12
 0 @S5304@ SOUR
 1 TITL ГАКО. Метрическая книга Лукьянова за 1902 год, консисторский экземпляр
 1 PUBL ГАКО, Ф-33, оп. 4, д. 556
@@ -108199,4 +108221,2007 @@
 1 PUBL ЦГА Москвы, 203/776/193, кадр 137. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
 1 NOTE https://ya.ru/archive/catalog/b5b43d6e-bfd6-4109-9d0c-d1eb78444c11/137
 1 NOTE Елизавета, 24 и 30 апреля. Иван Иларионов Дворянчиков и Надежда Петрова. Восприемник Евдоким Васильев Волков из той же деревни Рылова и Екатерина Иванова Кузнецова из Тяпина.
+0 @I9251@ INDI
+1 NAME Димитрий Иванов
+2 GIVN Димитрий Иванов
+2 ROMN Dimitriy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Dimitriy Ivanov
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 38
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 38
+1 BIRT
+2 DATE ABT 1810
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 38
+2 NOTE Оценка по возрасту 52 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 38
+1 NOTE Двор № 10. Возраст 52.
+1 FAMS @F9077@
+0 @I9252@ INDI
+1 NAME Мавра Лаврентьева
+2 GIVN Мавра Лаврентьева
+2 ROMN Mavra Lavrentyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Lavrentyeva
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 33
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 33
+1 BIRT
+2 DATE ABT 1813
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 33
+2 NOTE Оценка по возрасту 49 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 33
+1 NOTE Двор № 10. Жена димитрия. Возраст 49.
+1 FAMS @F9077@
+0 @I9253@ INDI
+1 NAME Иван Димитриев
+2 GIVN Иван Димитриев
+2 ROMN Ivan Dimitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dimitriev
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 39
+2 NOTE Отчество по названному отцу.
+1 NAME Иван
+2 TYPE aka
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 39
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 39
+1 BIRT
+2 DATE ABT 1848
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 39
+2 NOTE Оценка по возрасту 14 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 39
+1 NOTE Двор № 10. Сын димитрия и мавры. Возраст 14.  В выписке «Иван».
+1 FAMC @F9077@
+1 ASSO @I9292@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Сыну Димитрия 14 в 1862 году, умершему Ивану Дмитриеву 19 в 1867 году. Не названы родители.
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 39
+2 SOUR @S9189@
+3 PAGE 1867, муж. № 26, 23.11.1867 ст. ст., кадр 893
+0 @I9254@ INDI
+1 NAME Анна Димитриева
+2 GIVN Анна Димитриева
+2 ROMN Anna Dimitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Dimitrieva
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 34
+2 NOTE Отчество по названному отцу.
+1 NAME Анна
+2 TYPE aka
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 34
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 34
+1 BIRT
+2 DATE ABT 1854
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 34
+2 NOTE Оценка по возрасту 8 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 34
+1 NOTE Двор № 10. Дочь димитрия и мавры. Возраст 8.  В выписке «Анна».
+1 FAMC @F9077@
+0 @I9255@ INDI
+1 NAME Дарья Димитриева
+2 GIVN Дарья Димитриева
+2 ROMN Darya Dimitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Dimitrieva
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 35
+2 NOTE Отчество по названному отцу.
+1 NAME Дарья
+2 TYPE aka
+2 GIVN Дарья
+2 ROMN Darya
+3 TYPE Cyrillic transliteration
+3 GIVN Darya
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 35
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 35
+1 BIRT
+2 DATE ABT 1857
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 35
+2 NOTE Оценка по возрасту 5 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 35
+1 NOTE Двор № 10. Дочь димитрия и мавры. Возраст 5.  В выписке «Дарья».
+1 FAMC @F9077@
+1 ASSO @I9275@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст невесты, имя её дочери Мавры и восприемница Анна Димитриева у Домникии. В венчании родители не названы.
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 35
+2 SOUR @S5010@
+3 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+2 SOUR @S5011@
+3 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+0 @I9256@ INDI
+1 NAME Корней
+2 GIVN Корней
+2 ROMN Korney
+3 TYPE Cyrillic transliteration
+3 GIVN Korney
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5273@
+1 FAMS @F9078@
+0 @I9257@ INDI
+1 NAME Наталия Яковлева
+2 GIVN Наталия Яковлева
+2 ROMN Nataliya Yakovleva
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Yakovleva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5273@
+1 FAMS @F9078@
+0 @I9258@ INDI
+1 NAME Иван
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 17
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 17
+1 BIRT
+2 DATE ABT 1838
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 17
+2 NOTE Оценка по возрасту 24 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 17
+1 NOTE Двор № 5. В группе «дети их». Возраст 24. Возраст по предварительному чтению, происхождение от Платона не установлено.
+1 FAMS @F9079@
+1 ASSO @I9286@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Обе пары с именами Иван и Матрона Степанова. Отчество мужа в росписи не указано.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 17
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+0 @I9259@ INDI
+1 NAME Матрона Степанова
+2 GIVN Матрона Степанова
+2 ROMN Matrona Stepanova
+3 TYPE Cyrillic transliteration
+3 GIVN Matrona Stepanova
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+1 BIRT
+2 DATE ABT 1838
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+2 NOTE Оценка по возрасту 24 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+1 NOTE Двор № 5. Жена ивана. Возраст 24.
+1 FAMS @F9079@
+1 ASSO @I9287@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Муж Иван, село, имя и отчество жены. Проверить отчество Ивана в росписи.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+1 ASSO @I9293@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Согласуется возраст. В 1883 г. у Ивана Платонова второй брак. В смерти Матроны нет имени мужа.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+2 SOUR @S5010@
+3 PAGE 1879, жен. № 5, 04.03.1879 ст. ст., кадр 297
+0 @I9260@ INDI
+1 NAME Стефан Иванов
+2 GIVN Стефан Иванов
+2 ROMN Stefan Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan Ivanov
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 18
+2 NOTE Отчество по названному отцу.
+1 NAME Стефан
+2 TYPE aka
+2 GIVN Стефан
+2 ROMN Stefan
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 18
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 18
+1 BIRT
+2 DATE ABT 1857
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 18
+2 NOTE Оценка по возрасту 5 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 18
+1 NOTE Двор № 5. Сын ивана и матроны. Возраст 5.  В выписке «Стефан».
+1 FAMC @F9079@
+1 ASSO @I9274@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст, соседство в росписи с Ильёй Васильевым и трое общих поручителей у жениха и Анастасии. Встречаются и у других пар.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 18
+2 SOUR @S5010@
+3 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+2 SOUR @S5011@
+3 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+0 @I9261@ INDI
+1 NAME Анастасия Иванова
+2 GIVN Анастасия Иванова
+2 ROMN Anastasiya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Ivanova
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 13
+2 NOTE Отчество по названному отцу.
+1 NAME Анастасия
+2 TYPE aka
+2 GIVN Анастасия
+2 ROMN Anastasiya
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 13
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 13
+1 BIRT
+2 DATE ABT 1859
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 13
+2 NOTE Оценка по возрасту 3 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 13
+1 NOTE Двор № 5. Дочь ивана и матроны. Возраст 3.  В выписке «Анастасия».
+1 FAMC @F9079@
+1 ASSO @I9280@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст, поручители у Стефана и Анастасии и Илья Васильев в их дворе. Нужна запись с именами родителей.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 13
+2 SOUR @S5010@
+3 PAGE 1877, № 4, 23.01.1877 ст. ст., кадр 247
+2 SOUR @S5010@
+3 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+0 @I9262@ INDI
+1 NAME Илья Васильев
+2 GIVN Илья Васильев
+2 ROMN Ilya Vasilyev
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Vasilyev
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 16
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 16
+1 BIRT
+2 DATE ABT 1814
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 16
+2 NOTE Оценка по возрасту 48 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 16
+1 NOTE Двор № 5. Возраст 48.
+1 FAMS @F9080@
+0 @I9263@ INDI
+1 NAME Мавра Меркуриева
+2 GIVN Мавра Меркуриева
+2 ROMN Mavra Merkurieva
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Merkurieva
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 14
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 14
+1 BIRT
+2 DATE ABT 1821
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 14
+2 NOTE Оценка по возрасту 41 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 14
+1 NOTE Двор № 5. Жена ильи. Возраст 41.
+1 FAMS @F9080@
+0 @I9264@ INDI
+1 NAME Марфа Ильина
+2 GIVN Марфа Ильина
+2 ROMN Marfa Ilyina
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Ilyina
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 15
+2 NOTE Отчество по названному отцу.
+1 NAME Марфа
+2 TYPE aka
+2 GIVN Марфа
+2 ROMN Marfa
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 15
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 15
+1 BIRT
+2 DATE ABT 1845
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 15
+2 NOTE Оценка по возрасту 17 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 15
+1 NOTE Двор № 5. Дочь ильи и мавры. Возраст 17.  В выписке «Марфа».
+1 FAMC @F9080@
+0 @I9265@ INDI
+1 NAME Андрей Ильин
+2 GIVN Андрей Ильин
+2 ROMN Andrey Ilyin
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Ilyin
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 19
+2 NOTE Отчество по названному отцу.
+1 NAME Андрей
+2 TYPE aka
+2 GIVN Андрей
+2 ROMN Andrey
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 19
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 19
+1 BIRT
+2 DATE ABT 1858
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 19
+2 NOTE Оценка по возрасту 4 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 19
+1 NOTE Двор № 5. Сын ильи и мавры. Возраст 4.  В выписке «Андрей».
+1 FAMC @F9080@
+1 ASSO @I5834@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст, село и отчество, Иван Платонов на венчании. В росписи в одном дворе с Ильёй есть Иван и Платон.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 19
+2 SOUR @S5010@
+3 PAGE 1877, № 1, 07.01.1877 ст. ст., кадр 247
+0 @I9266@ INDI
+1 NAME Филимон Савельев
+2 GIVN Филимон Савельев
+2 ROMN Filimon Savelyev
+3 TYPE Cyrillic transliteration
+3 GIVN Filimon Savelyev
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 91
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 91
+1 BIRT
+2 DATE ABT 1798
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 91
+2 NOTE Оценка по возрасту 64 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 91
+1 NOTE Двор № 25. Возраст 64. Проверить чтение Филипп по записи о смерти 1878 года.
+1 FAMS @F9081@
+1 ASSO @I9300@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст и отчество согласуются. Филимон и Филипп разные имена. Необходим оригинал росписи.
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 91
+2 SOUR @S5010@
+3 PAGE 1878, муж. № 9, 16.04.1878 ст. ст., кадр 276
+0 @I9267@ INDI
+1 NAME Марфа Васильева
+2 GIVN Марфа Васильева
+2 ROMN Marfa Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Vasilyeva
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, ж. № 93
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 25, ж. № 93
+1 BIRT
+2 DATE ABT 1813
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, ж. № 93
+2 NOTE Оценка по возрасту 49 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, ж. № 93
+1 NOTE Двор № 25. Жена филимона. Возраст 49. Материнство по отношению к Никифору или Петру не установлено.
+1 FAMS @F9081@
+0 @I9268@ INDI
+1 NAME Никифор
+2 GIVN Никифор
+2 ROMN Nikifor
+3 TYPE Cyrillic transliteration
+3 GIVN Nikifor
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 92
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 92
+1 BIRT
+2 DATE ABT 1819
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 92
+2 NOTE Оценка по возрасту 43 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 92
+1 NOTE Двор № 25. В группе «дети». Возраст 43. Личность отца требует сверки. Отчество не восстановлено.
+1 FAMS @F9082@
+0 @I9269@ INDI
+1 NAME Пётр
+2 GIVN Пётр
+2 ROMN Pyotr
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 93
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 93
+1 BIRT
+2 DATE ABT 1831
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 93
+2 NOTE Оценка по возрасту 31 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 93
+1 NOTE Двор № 25. В группе «дети». Возраст 31. Личность отца требует сверки. Отчество не восстановлено.
+1 FAMS @F9083@
+1 ASSO @I5539@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст, село и близкое спорное чтение имени главы двора. Нужна запись с женой и детьми.
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 93
+2 SOUR @S5267@
+3 PAGE 1906, муж. № 6, 26.03.1906 ст. ст., кадр 874
+0 @I9270@ INDI
+1 NAME Марьяна Лаврентьева
+2 GIVN Марьяна Лаврентьева
+2 ROMN Maryana Lavrentyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Maryana Lavrentyeva
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 94
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 94
+1 BIRT
+2 DATE ABT 1821
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 94
+2 NOTE Оценка по возрасту 41 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 94
+1 NOTE Двор № 25. Жена никифора. Возраст 41.
+1 FAMS @F9082@
+0 @I9271@ INDI
+1 NAME Гликерия Лаврова
+2 GIVN Гликерия Лаврова
+2 ROMN Glikeriya Lavrova
+3 TYPE Cyrillic transliteration
+3 GIVN Glikeriya Lavrova
+2 _NAME_EVIDENCE HYPOTHESIS
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 95
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 95
+1 BIRT
+2 DATE ABT 1834
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 95
+2 NOTE Оценка по возрасту 28 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 95
+1 _NAME_EVIDENCE HYPOTHESIS
+1 NOTE Двор № 25. Жена петра. Возраст 28. Оба слова под вопросом из-за штампа. Не исправлено на Лаврентьеву. В выписке «Гликерия? Лаврова?».
+1 FAMS @F9083@
+0 @I9272@ INDI
+1 NAME Федор Петров
+2 GIVN Федор Петров
+2 ROMN Fedor Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Petrov
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 94
+2 NOTE Отчество по названному отцу.
+1 NAME Федор
+2 TYPE aka
+2 GIVN Федор
+2 ROMN Fedor
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 94
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 94
+1 BIRT
+2 DATE ABT 1858
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 94
+2 NOTE Оценка по возрасту 4 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 94
+1 NOTE Двор № 25. Сын петра и его жены. Возраст 4.  В выписке «Федор».
+1 FAMC @F9083@
+0 @I9273@ INDI
+1 NAME Василий Петров
+2 GIVN Василий Петров
+2 ROMN Vasiliy Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Petrov
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 95
+2 NOTE Отчество по названному отцу.
+1 NAME Василий
+2 TYPE aka
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 95
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 95
+1 BIRT
+2 DATE ABT 1860
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 95
+2 NOTE Оценка по возрасту 2 в записи за 1862 год.
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 95
+1 NOTE Двор № 25. Сын петра и его жены. Возраст 2.  В выписке «Василий».
+1 FAMC @F9083@
+0 @I9274@ INDI
+1 NAME Стефан Иванов
+2 GIVN Стефан Иванов
+2 ROMN Stefan Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan Ivanov
+2 SOUR @S5010@
+3 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+1 NAME Степан Иванов
+2 TYPE aka
+2 GIVN Степан Иванов
+2 ROMN Stepan Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Ivanov
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+1 SOUR @S5010@
+2 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+1 SOUR @S5011@
+2 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+1 SOUR @S5279@
+2 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+1 BIRT
+2 DATE ABT 1858
+2 SOUR @S5010@
+3 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+2 NOTE Оценка по возрасту 18 в записи за 1876 год.
+1 NOTE Венчался первым браком. В 1893 году Степан.
+1 FAMS @F9084@
+1 ASSO @I9260@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст, соседство в росписи с Ильёй Васильевым и трое общих поручителей у жениха и Анастасии. Встречаются и у других пар.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 18
+2 SOUR @S5010@
+3 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+2 SOUR @S5011@
+3 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+0 @I9275@ INDI
+1 NAME Дарья Димитриева
+2 GIVN Дарья Димитриева
+2 ROMN Darya Dimitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Dimitrieva
+2 SOUR @S5010@
+3 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+1 NAME Дария Димитриева
+2 TYPE aka
+2 GIVN Дария Димитриева
+2 ROMN Dariya Dimitrieva
+3 TYPE Cyrillic transliteration
+3 GIVN Dariya Dimitrieva
+2 SOUR @S5011@
+3 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+1 SOUR @S5010@
+2 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+1 SOUR @S5011@
+2 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+1 SOUR @S5279@
+2 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+1 BIRT
+2 DATE ABT 1858
+2 SOUR @S5010@
+3 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+2 NOTE Оценка по возрасту 18 в записи за 1876 год.
+1 NOTE Венчалась первым браком. В 1888 году Дария.
+1 FAMS @F9084@
+1 ASSO @I9255@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст невесты, имя её дочери Мавры и восприемница Анна Димитриева у Домникии. В венчании родители не названы.
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 35
+2 SOUR @S5010@
+3 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+2 SOUR @S5011@
+3 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+0 @I9276@ INDI
+1 NAME Мавра Стефанова
+2 GIVN Мавра Стефанова
+2 ROMN Mavra Stefanova
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Stefanova
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+2 NOTE Отчество по названному отцу.
+1 NAME Мавра
+2 TYPE aka
+2 GIVN Мавра
+2 ROMN Mavra
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+1 BIRT
+2 DATE 11 MAY 1881
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+1 CHR
+2 DATE 12 MAY 1881
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+1 NOTE В соседней записи другая Мавра, дочь Потапия. Смерть 1913 года требует отдельной проверки возраста и фамилии.
+1 FAMC @F9084@
+1 ASSO @I9301@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Отец Степан Иванов и село. При смерти 30 лет, по дате крещения ожидался 31 год. Необходимы фамилия и мать.
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+2 SOUR @S5014@
+3 PAGE 1913, жен. № 7, 19.02.1913 ст. ст., кадр 80
+0 @I9277@ INDI
+1 NAME Домникия Стефанова
+2 GIVN Домникия Стефанова
+2 ROMN Domnikiya Stefanova
+3 TYPE Cyrillic transliteration
+3 GIVN Domnikiya Stefanova
+2 SOUR @S5011@
+3 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+2 NOTE Отчество по названному отцу.
+1 NAME Домникия
+2 TYPE aka
+2 GIVN Домникия
+2 ROMN Domnikiya
+3 TYPE Cyrillic transliteration
+3 GIVN Domnikiya
+2 SOUR @S5011@
+3 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5011@
+2 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+1 BIRT
+2 DATE 14 JAN 1888
+2 SOUR @S5011@
+3 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+1 CHR
+2 DATE 15 JAN 1888
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+1 NOTE Восприемница Анна Димитриева. Степень родства не указана.
+1 FAMC @F9084@
+0 @I9278@ INDI
+1 NAME Анна Степанова
+2 GIVN Анна Степанова
+2 ROMN Anna Stepanova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Stepanova
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+2 NOTE Отчество по названному отцу.
+1 NAME Анна
+2 TYPE aka
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5279@
+2 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+1 SOUR @S5279@
+2 PAGE 1893, жен. № 46, 30.12.1893 ст. ст., кадр 104
+1 BIRT
+2 DATE 19 DEC 1893
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+1 CHR
+2 DATE 20 DEC 1893
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+1 DEAT
+2 DATE 11 JAN 1894
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 46, 30.12.1893 ст. ст., кадр 104
+1 BURI
+2 DATE 12 JAN 1894
+1 SOUR @S5279@
+2 PAGE 1893, жен. № 46, 30.12.1893 ст. ст., кадр 104
+1 NOTE В смерти названы отец и возраст три недели. По датам 23 дня.
+1 FAMC @F9084@
+0 @I9279@ INDI
+1 NAME Пётр Ермилов
+2 GIVN Пётр Ермилов
+2 ROMN Pyotr Ermilov
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Ermilov
+2 SOUR @S5010@
+3 PAGE 1877, № 4, 23.01.1877 ст. ст., кадр 247
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1877, № 4, 23.01.1877 ст. ст., кадр 247
+1 SOUR @S5010@
+2 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+1 SOUR @S5010@
+2 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+1 SOUR @S5010@
+2 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+1 BIRT
+2 DATE ABT 1856
+2 SOUR @S5010@
+3 PAGE 1877, № 4, 23.01.1877 ст. ст., кадр 247
+2 NOTE Оценка по возрасту 21 в записи за 1877 год.
+1 NOTE Первый брак. Запись об Анне в декабре 1879 г. требует сверки.
+1 FAMS @F9085@
+0 @I9280@ INDI
+1 NAME Анастасия Иванова
+2 GIVN Анастасия Иванова
+2 ROMN Anastasiya Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Anastasiya Ivanova
+2 SOUR @S5010@
+3 PAGE 1877, № 4, 23.01.1877 ст. ст., кадр 247
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1877, № 4, 23.01.1877 ст. ст., кадр 247
+1 SOUR @S5010@
+2 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+1 SOUR @S5010@
+2 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+1 SOUR @S5010@
+2 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+1 BIRT
+2 DATE ABT 1860
+2 SOUR @S5010@
+3 PAGE 1877, № 4, 23.01.1877 ст. ст., кадр 247
+2 NOTE Оценка по возрасту 17 в записи за 1877 год.
+1 NOTE Первый брак.
+1 FAMS @F9085@
+1 ASSO @I9261@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст, поручители у Стефана и Анастасии и Илья Васильев в их дворе. Нужна запись с именами родителей.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 13
+2 SOUR @S5010@
+3 PAGE 1877, № 4, 23.01.1877 ст. ст., кадр 247
+2 SOUR @S5010@
+3 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+0 @I9281@ INDI
+1 NAME Анна Петрова
+2 GIVN Анна Петрова
+2 ROMN Anna Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Petrova
+2 SOUR @S5010@
+3 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+2 NOTE Отчество по названному отцу.
+1 NAME Анна
+2 TYPE aka
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+2 SOUR @S5010@
+3 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+1 BIRT
+2 DATE 22 DEC 1877
+2 NOTE День закрыт частично, чтение предварительное.
+2 SOUR @S5010@
+3 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+1 CHR
+2 DATE 23 DEC 1877
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+1 NOTE День рождения частично закрыт пометой, приведён по чтению выписки.
+1 FAMC @F9085@
+0 @I9282@ INDI
+1 NAME Ирина Петрова
+2 GIVN Ирина Петрова
+2 ROMN Irina Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Petrova
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+2 NOTE Отчество по названному отцу.
+1 NAME Ирина
+2 TYPE aka
+2 GIVN Ирина
+2 ROMN Irina
+3 TYPE Cyrillic transliteration
+3 GIVN Irina
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+1 BIRT
+2 DATE 20 APR 1880
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+1 CHR
+2 DATE 21 APR 1880
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+1 FAMC @F9085@
+0 @I9283@ INDI
+1 NAME Феодора Петрова
+2 GIVN Феодора Петрова
+2 ROMN Feodora Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Feodora Petrova
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+2 NOTE Отчество по названному отцу.
+1 NAME Феодора
+2 TYPE aka
+2 GIVN Феодора
+2 ROMN Feodora
+3 TYPE Cyrillic transliteration
+3 GIVN Feodora
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+1 BIRT
+2 DATE 19 SEP 1881
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+1 CHR
+2 DATE 22 SEP 1881
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+1 FAMC @F9085@
+0 @I9284@ INDI
+1 NAME Анисия Андреева
+2 GIVN Анисия Андреева
+2 ROMN Anisiya Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Anisiya Andreeva
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 2, 01.01.1880 ст. ст., кадр 305
+2 NOTE Отчество по названному отцу.
+1 NAME Анисия
+2 TYPE aka
+2 GIVN Анисия
+2 ROMN Anisiya
+3 TYPE Cyrillic transliteration
+3 GIVN Anisiya
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 2, 01.01.1880 ст. ст., кадр 305
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1880, жен. № 2, 01.01.1880 ст. ст., кадр 305
+1 BIRT
+2 DATE 13 JAN 1880
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 2, 01.01.1880 ст. ст., кадр 305
+1 CHR
+2 DATE 14 JAN 1880
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 2, 01.01.1880 ст. ст., кадр 305
+1 FAMC @F5309@
+0 @I9285@ INDI
+1 NAME Ефросиния Андреева
+2 GIVN Ефросиния Андреева
+2 ROMN Efrosiniya Andreeva
+3 TYPE Cyrillic transliteration
+3 GIVN Efrosiniya Andreeva
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 22, 23.09.1882 ст. ст., кадр 12
+2 NOTE Отчество по названному отцу.
+1 NAME Ефросиния
+2 TYPE aka
+2 GIVN Ефросиния
+2 ROMN Efrosiniya
+3 TYPE Cyrillic transliteration
+3 GIVN Efrosiniya
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 22, 23.09.1882 ст. ст., кадр 12
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5011@
+2 PAGE 1882, жен. № 22, 23.09.1882 ст. ст., кадр 12
+1 BIRT
+2 DATE 5 OCT 1882
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 22, 23.09.1882 ст. ст., кадр 12
+1 CHR
+2 DATE 6 OCT 1882
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 22, 23.09.1882 ст. ст., кадр 12
+1 FAMC @F5309@
+0 @I9286@ INDI
+1 NAME Иван Платонов
+2 GIVN Иван Платонов
+2 ROMN Ivan Platonov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Platonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5010@
+1 FAMS @F9086@
+1 ASSO @I9258@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+2 SOUR @S5010@
+2 SOUR @S5010@
+1 ASSO @I9290@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+2 SOUR @S5010@
+2 SOUR @S5011@
+0 @I9287@ INDI
+1 NAME Матрёна Стефанова
+2 GIVN Матрёна Стефанова
+2 ROMN Matryona Stefanova
+3 TYPE Cyrillic transliteration
+3 GIVN Matryona Stefanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5010@
+1 FAMS @F9086@
+1 ASSO @I9259@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+2 SOUR @S5010@
+2 SOUR @S5010@
+0 @I9288@ INDI
+1 NAME Антоний Иванов
+2 GIVN Антоний Иванов
+2 ROMN Antoniy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Antoniy Ivanov
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+2 NOTE Отчество по названному отцу.
+1 NAME Антоний
+2 TYPE aka
+2 GIVN Антоний
+2 ROMN Antoniy
+3 TYPE Cyrillic transliteration
+3 GIVN Antoniy
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+1 BIRT
+2 DATE 15 JUL 1873
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+1 CHR
+2 DATE 16 JUL 1873
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+1 FAMC @F9086@
+0 @I9289@ INDI
+1 NAME Иван Иванов
+2 GIVN Иван Иванов
+2 ROMN Ivan Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanov
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+2 NOTE Отчество по названному отцу.
+1 NAME Иван
+2 TYPE aka
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+1 BIRT
+2 DATE 4 OCT 1876
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+1 CHR
+2 DATE 6 OCT 1876
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+1 FAMC @F9086@
+0 @I9290@ INDI
+1 NAME Иван Платонов
+2 GIVN Иван Платонов
+2 ROMN Ivan Platonov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Platonov
+2 SOUR @S5011@
+3 PAGE 1883, № 8, 22.07.1883 ст. ст., кадр 46
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5011@
+2 PAGE 1883, № 8, 22.07.1883 ст. ст., кадр 46
+1 BIRT
+2 DATE ABT 1838
+2 SOUR @S5011@
+3 PAGE 1883, № 8, 22.07.1883 ст. ст., кадр 46
+2 NOTE Оценка по возрасту 45 в записи за 1883 год.
+1 NOTE Второй брак, первая жена в записи не названа.
+1 FAMS @F9087@
+1 ASSO @I9286@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE При венчании вторым браком двое поручителей, встречающихся также у кандидатов в дети двора № 5. Не названа первая жена.
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+2 SOUR @S5011@
+3 PAGE 1883, № 8, 22.07.1883 ст. ст., кадр 46
+0 @I9291@ INDI
+1 NAME Ирина Петрова
+2 GIVN Ирина Петрова
+2 ROMN Irina Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Petrova
+2 SOUR @S5011@
+3 PAGE 1883, № 8, 22.07.1883 ст. ст., кадр 46
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5011@
+2 PAGE 1883, № 8, 22.07.1883 ст. ст., кадр 46
+1 BIRT
+2 DATE ABT 1839
+2 SOUR @S5011@
+3 PAGE 1883, № 8, 22.07.1883 ст. ст., кадр 46
+2 NOTE Оценка по возрасту 44 в записи за 1883 год.
+1 NOTE Селение Князероманова? Брачность не установлена.
+1 FAMS @F9087@
+0 @I9292@ INDI
+1 NAME Иван Дмитриев
+2 GIVN Иван Дмитриев
+2 ROMN Ivan Dmitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dmitriev
+2 SOUR @S9189@
+3 PAGE 1867, муж. № 26, 23.11.1867 ст. ст., кадр 893
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9189@
+2 PAGE 1867, муж. № 26, 23.11.1867 ст. ст., кадр 893
+1 BIRT
+2 DATE ABT 1848
+2 SOUR @S9189@
+3 PAGE 1867, муж. № 26, 23.11.1867 ст. ст., кадр 893
+2 NOTE Оценка по возрасту 19 в записи за 1867 год.
+1 DEAT
+2 DATE 5 DEC 1867
+2 SOUR @S9189@
+3 PAGE 1867, муж. № 26, 23.11.1867 ст. ст., кадр 893
+1 BURI
+2 DATE 7 DEC 1867
+1 SOUR @S9189@
+2 PAGE 1867, муж. № 26, 23.11.1867 ст. ст., кадр 893
+1 NOTE При смерти 19 лет. Родители не названы.
+1 ASSO @I9253@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Сыну Димитрия 14 в 1862 году, умершему Ивану Дмитриеву 19 в 1867 году. Не названы родители.
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 39
+2 SOUR @S9189@
+3 PAGE 1867, муж. № 26, 23.11.1867 ст. ст., кадр 893
+0 @I9293@ INDI
+1 NAME Матрона Стефанова
+2 GIVN Матрона Стефанова
+2 ROMN Matrona Stefanova
+3 TYPE Cyrillic transliteration
+3 GIVN Matrona Stefanova
+2 SOUR @S5010@
+3 PAGE 1879, жен. № 5, 04.03.1879 ст. ст., кадр 297
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1879, жен. № 5, 04.03.1879 ст. ст., кадр 297
+1 BIRT
+2 DATE ABT 1839
+2 SOUR @S5010@
+3 PAGE 1879, жен. № 5, 04.03.1879 ст. ст., кадр 297
+2 NOTE Оценка по возрасту 40 в записи за 1879 год.
+1 DEAT
+2 DATE 16 MAR 1879
+2 SOUR @S5010@
+3 PAGE 1879, жен. № 5, 04.03.1879 ст. ст., кадр 297
+1 BURI
+2 DATE 18 MAR 1879
+1 SOUR @S5010@
+2 PAGE 1879, жен. № 5, 04.03.1879 ст. ст., кадр 297
+1 NOTE При смерти 40 лет. Муж не назван.
+1 ASSO @I9259@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Согласуется возраст. В 1883 г. у Ивана Платонова второй брак. В смерти Матроны нет имени мужа.
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+2 SOUR @S5010@
+3 PAGE 1879, жен. № 5, 04.03.1879 ст. ст., кадр 297
+0 @I9294@ INDI
+1 NAME Козма Димитриев
+2 GIVN Козма Димитриев
+2 ROMN Kozma Dimitriev
+3 TYPE Cyrillic transliteration
+3 GIVN Kozma Dimitriev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5010@
+1 SOUR @S5011@
+1 FAMS @F9088@
+0 @I9295@ INDI
+1 NAME Пелагея Яковлева
+2 GIVN Пелагея Яковлева
+2 ROMN Pelageya Yakovleva
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Yakovleva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5010@
+1 SOUR @S5011@
+1 FAMS @F9088@
+0 @I9296@ INDI
+1 NAME Даниил Козмин
+2 GIVN Даниил Козмин
+2 ROMN Daniil Kozmin
+3 TYPE Cyrillic transliteration
+3 GIVN Daniil Kozmin
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 37, 06.12.1871 ст. ст., кадр 73
+2 NOTE Отчество по названному отцу.
+1 NAME Даниил
+2 TYPE aka
+2 GIVN Даниил
+2 ROMN Daniil
+3 TYPE Cyrillic transliteration
+3 GIVN Daniil
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 37, 06.12.1871 ст. ст., кадр 73
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1871, муж. № 37, 06.12.1871 ст. ст., кадр 73
+1 BIRT
+2 DATE 18 DEC 1871
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 37, 06.12.1871 ст. ст., кадр 73
+1 CHR
+2 DATE 19 DEC 1871
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 37, 06.12.1871 ст. ст., кадр 73
+1 FAMC @F9088@
+0 @I9297@ INDI
+1 NAME Пётр Козмин
+2 GIVN Пётр Козмин
+2 ROMN Pyotr Kozmin
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr Kozmin
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 38, 17.12.1873 ст. ст., кадр 129
+2 NOTE Отчество по названному отцу.
+1 NAME Пётр
+2 TYPE aka
+2 GIVN Пётр
+2 ROMN Pyotr
+3 TYPE Cyrillic transliteration
+3 GIVN Pyotr
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 38, 17.12.1873 ст. ст., кадр 129
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1873, муж. № 38, 17.12.1873 ст. ст., кадр 129
+1 BIRT
+2 DATE 29 DEC 1873
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 38, 17.12.1873 ст. ст., кадр 129
+1 CHR
+2 DATE 30 DEC 1873
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 38, 17.12.1873 ст. ст., кадр 129
+1 FAMC @F9088@
+0 @I9298@ INDI
+1 NAME Феодор Козмин
+2 GIVN Феодор Козмин
+2 ROMN Feodor Kozmin
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Kozmin
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 4, 30.01.1876 ст. ст., кадр 208
+2 NOTE Отчество по названному отцу.
+1 NAME Феодор
+2 TYPE aka
+2 GIVN Феодор
+2 ROMN Feodor
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 4, 30.01.1876 ст. ст., кадр 208
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1876, муж. № 4, 30.01.1876 ст. ст., кадр 208
+1 BIRT
+2 DATE 11 FEB 1876
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 4, 30.01.1876 ст. ст., кадр 208
+1 CHR
+2 DATE 12 FEB 1876
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 4, 30.01.1876 ст. ст., кадр 208
+1 NOTE Проверить смерть муж. № 15 в ноябре 1876 года. По датам менее десяти месяцев, записан год.
+1 FAMC @F9088@
+0 @I9299@ INDI
+1 NAME Акулина Козьмина
+2 GIVN Акулина Козьмина
+2 ROMN Akulina Kozmina
+3 TYPE Cyrillic transliteration
+3 GIVN Akulina Kozmina
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 11, 08.06.1882 ст. ст., кадр 8
+2 NOTE Отчество по названному отцу.
+1 NAME Акулина
+2 TYPE aka
+2 GIVN Акулина
+2 ROMN Akulina
+3 TYPE Cyrillic transliteration
+3 GIVN Akulina
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 11, 08.06.1882 ст. ст., кадр 8
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5011@
+2 PAGE 1882, жен. № 11, 08.06.1882 ст. ст., кадр 8
+1 BIRT
+2 DATE 20 JUN 1882
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 11, 08.06.1882 ст. ст., кадр 8
+1 CHR
+2 DATE 21 JUN 1882
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 11, 08.06.1882 ст. ст., кадр 8
+1 FAMC @F9088@
+0 @I9300@ INDI
+1 NAME Филипп Савелов
+2 GIVN Филипп Савелов
+2 ROMN Filipp Savelov
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Savelov
+2 SOUR @S5010@
+3 PAGE 1878, муж. № 9, 16.04.1878 ст. ст., кадр 276
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1878, муж. № 9, 16.04.1878 ст. ст., кадр 276
+1 BIRT
+2 DATE ABT 1799
+2 SOUR @S5010@
+3 PAGE 1878, муж. № 9, 16.04.1878 ст. ст., кадр 276
+2 NOTE Оценка по возрасту 79 в записи за 1878 год.
+1 DEAT
+2 DATE 28 APR 1878
+2 SOUR @S5010@
+3 PAGE 1878, муж. № 9, 16.04.1878 ст. ст., кадр 276
+1 BURI
+2 DATE 30 APR 1878
+1 SOUR @S5010@
+2 PAGE 1878, муж. № 9, 16.04.1878 ст. ст., кадр 276
+1 NOTE В смерти 79 лет. В росписи двора № 25 имя прочитано иначе.
+1 ASSO @I9266@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Возраст и отчество согласуются. Филимон и Филипп разные имена. Необходим оригинал росписи.
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 91
+2 SOUR @S5010@
+3 PAGE 1878, муж. № 9, 16.04.1878 ст. ст., кадр 276
+0 @I9301@ INDI
+1 NAME Мавра Степанова
+2 GIVN Мавра Степанова
+2 ROMN Mavra Stepanova
+3 TYPE Cyrillic transliteration
+3 GIVN Mavra Stepanova
+2 SOUR @S5014@
+3 PAGE 1913, жен. № 7, 19.02.1913 ст. ст., кадр 80
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5014@
+2 PAGE 1913, жен. № 7, 19.02.1913 ст. ст., кадр 80
+1 BIRT
+2 DATE ABT 1883
+2 SOUR @S5014@
+3 PAGE 1913, жен. № 7, 19.02.1913 ст. ст., кадр 80
+2 NOTE Оценка по возрасту 30 в записи за 1913 год.
+1 DEAT
+2 DATE 4 MAR 1913
+2 SOUR @S5014@
+3 PAGE 1913, жен. № 7, 19.02.1913 ст. ст., кадр 80
+1 BURI
+2 DATE 6 MAR 1913
+1 SOUR @S5014@
+2 PAGE 1913, жен. № 7, 19.02.1913 ст. ст., кадр 80
+1 NOTE Дочь Степана Иванова Камнева? При смерти 30 лет, фамилия отца читается неуверенно.
+1 FAMC @F9089@
+1 ASSO @I9276@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Отец Степан Иванов и село. При смерти 30 лет, по дате крещения ожидался 31 год. Необходимы фамилия и мать.
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+2 SOUR @S5014@
+3 PAGE 1913, жен. № 7, 19.02.1913 ст. ст., кадр 80
+0 @I9302@ INDI
+1 NAME Степан Иванов
+2 GIVN Степан Иванов
+2 ROMN Stepan Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5014@
+1 FAMS @F9089@
+0 @I9303@ INDI
+1 NAME Петр Филиппов
+2 GIVN Петр Филиппов
+2 ROMN Petr Filippov
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Filippov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5010@
+1 FAMS @F9090@
+0 @I9304@ INDI
+1 NAME Александра
+2 GIVN Александра
+2 ROMN Aleksandra
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5010@
+1 FAMS @F9090@
+0 @I9305@ INDI
+1 NAME Иван Петров
+2 GIVN Иван Петров
+2 ROMN Ivan Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Petrov
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 14, 03.05.1871 ст. ст., кадр 65
+2 NOTE Отчество по названному отцу.
+1 NAME Иван
+2 TYPE aka
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 14, 03.05.1871 ст. ст., кадр 65
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1871, муж. № 14, 03.05.1871 ст. ст., кадр 65
+1 SOUR @S5010@
+2 PAGE 1871, муж. № 19, 02.08.1871 ст. ст., кадр 83
+1 BIRT
+2 DATE 15 MAY 1871
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 14, 03.05.1871 ст. ст., кадр 65
+1 CHR
+2 DATE 16 MAY 1871
+2 PLAC Феодоровская церковь, село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 14, 03.05.1871 ст. ст., кадр 65
+1 DEAT
+2 DATE 14 AUG 1871
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 19, 02.08.1871 ст. ст., кадр 83
+1 BURI
+2 DATE 16 AUG 1871
+1 SOUR @S5010@
+2 PAGE 1871, муж. № 19, 02.08.1871 ст. ст., кадр 83
+1 NOTE В смерти три месяца, по датам до трёх месяцев не хватало одного дня. Это не Иван Петров Сурков, венчавшийся в 1889 году.
+1 FAMC @F9090@
+0 @F9077@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9251@
+1 WIFE @I9252@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 38
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 33
+1 CHIL @I9253@
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 39
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 38
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 33
+1 CHIL @I9254@
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 34
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 38
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 33
+1 CHIL @I9255@
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 35
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 38
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 33
+1 SOUR @S5273@
+2 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 38
+1 SOUR @S5273@
+2 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 33
+0 @F9078@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9256@
+1 WIFE @I9257@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 40
+2 SOUR @S5273@
+3 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 36
+1 SOUR @S5273@
+2 PAGE 1862, л. 984 об., кадр 993, двор № 10, м. № 40
+1 SOUR @S5273@
+2 PAGE 1862, л. 984 об., кадр 993, двор № 10, ж. № 36
+0 @F9079@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9258@
+1 WIFE @I9259@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 17
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+1 CHIL @I9260@
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 18
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 17
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+1 CHIL @I9261@
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 13
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 17
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 17
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 12
+0 @F9080@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9262@
+1 WIFE @I9263@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 16
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 14
+1 CHIL @I9264@
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 15
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 16
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 14
+1 CHIL @I9265@
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 19
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 16
+2 SOUR @S5273@
+3 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 14
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, м. № 16
+1 SOUR @S5273@
+2 PAGE 1862, л. 983 об., кадр 992, двор № 5, ж. № 14
+0 @F9081@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9266@
+1 WIFE @I9267@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 91
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, ж. № 93
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 91
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 25, ж. № 93
+0 @F9082@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9268@
+1 WIFE @I9270@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 92
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 94
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 92
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 94
+0 @F9083@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9269@
+1 WIFE @I9271@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 93
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 95
+1 CHIL @I9272@
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 94
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 93
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 95
+1 CHIL @I9273@
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, м. № 95
+2 SOUR @S5273@
+3 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 93
+2 SOUR @S5273@
+3 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 95
+1 SOUR @S5273@
+2 PAGE 1862, л. 986, кадр 994, двор № 25, м. № 93
+1 SOUR @S5273@
+2 PAGE 1862, л. 986 об., кадр 995, двор № 25, ж. № 95
+0 @F9084@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9274@
+1 WIFE @I9275@
+1 MARR
+2 DATE 6 FEB 1876
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+1 CHIL @I9276@
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+1 CHIL @I9277@
+2 SOUR @S5011@
+3 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+1 CHIL @I9278@
+2 SOUR @S5279@
+3 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+1 SOUR @S5010@
+2 PAGE 1876, № 5, 25.01.1876 ст. ст., кадр 221
+1 SOUR @S5010@
+2 PAGE 1881, жен. № 7, 29.04.1881 ст. ст., кадр 332
+1 SOUR @S5011@
+2 PAGE 1888, жен. № 2, 02.01.1888 ст. ст., кадр 193
+1 SOUR @S5279@
+2 PAGE 1893, жен. № 37, 07.12.1893 ст. ст., кадр 79
+0 @F9085@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9279@
+1 WIFE @I9280@
+1 MARR
+2 DATE 4 FEB 1877
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE 1877, № 4, 23.01.1877 ст. ст., кадр 247
+1 CHIL @I9281@
+2 SOUR @S5010@
+3 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+1 CHIL @I9282@
+2 SOUR @S5010@
+3 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+1 CHIL @I9283@
+2 SOUR @S5010@
+3 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+1 SOUR @S5010@
+2 PAGE 1877, № 4, 23.01.1877 ст. ст., кадр 247
+1 SOUR @S5010@
+2 PAGE 1877, жен. № 33, 10.12.1877 ст. ст., кадр 244
+1 SOUR @S5010@
+2 PAGE 1880, жен. № 10, 08.04.1880 ст. ст., кадр 308
+1 SOUR @S5010@
+2 PAGE 1881, жен. № 22, 07.09.1881 ст. ст., кадр 336
+0 @F9086@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9286@
+1 WIFE @I9287@
+1 MARR Y
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+1 CHIL @I9288@
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+1 CHIL @I9289@
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+1 SOUR @S5010@
+2 PAGE 1873, муж. № 19, 03.07.1873 ст. ст., кадр 123
+1 SOUR @S5010@
+2 PAGE 1876, муж. № 21, 22.09.1876 ст. ст., кадр 215
+0 @F9087@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9290@
+1 WIFE @I9291@
+1 MARR
+2 DATE 3 AUG 1883
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5011@
+3 PAGE 1883, № 8, 22.07.1883 ст. ст., кадр 46
+1 SOUR @S5011@
+2 PAGE 1883, № 8, 22.07.1883 ст. ст., кадр 46
+0 @F9088@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9294@
+1 WIFE @I9295@
+1 MARR Y
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 37, 06.12.1871 ст. ст., кадр 73
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 38, 17.12.1873 ст. ст., кадр 129
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 4, 30.01.1876 ст. ст., кадр 208
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 11, 08.06.1882 ст. ст., кадр 8
+1 CHIL @I9296@
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 37, 06.12.1871 ст. ст., кадр 73
+1 CHIL @I9297@
+2 SOUR @S5010@
+3 PAGE 1873, муж. № 38, 17.12.1873 ст. ст., кадр 129
+1 CHIL @I9298@
+2 SOUR @S5010@
+3 PAGE 1876, муж. № 4, 30.01.1876 ст. ст., кадр 208
+1 CHIL @I9299@
+2 SOUR @S5011@
+3 PAGE 1882, жен. № 11, 08.06.1882 ст. ст., кадр 8
+1 SOUR @S5010@
+2 PAGE 1871, муж. № 37, 06.12.1871 ст. ст., кадр 73
+1 SOUR @S5010@
+2 PAGE 1873, муж. № 38, 17.12.1873 ст. ст., кадр 129
+1 SOUR @S5010@
+2 PAGE 1876, муж. № 4, 30.01.1876 ст. ст., кадр 208
+1 SOUR @S5011@
+2 PAGE 1882, жен. № 11, 08.06.1882 ст. ст., кадр 8
+0 @F9089@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9302@
+1 CHIL @I9301@
+2 SOUR @S5014@
+3 PAGE 1913, жен. № 7, 19.02.1913 ст. ст., кадр 80
+1 SOUR @S5014@
+2 PAGE 1913, жен. № 7, 19.02.1913 ст. ст., кадр 80
+0 @F9090@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9303@
+1 WIFE @I9304@
+1 MARR Y
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 14, 03.05.1871 ст. ст., кадр 65
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 19, 02.08.1871 ст. ст., кадр 83
+1 CHIL @I9305@
+2 SOUR @S5010@
+3 PAGE 1871, муж. № 14, 03.05.1871 ст. ст., кадр 65
+1 SOUR @S5010@
+2 PAGE 1871, муж. № 14, 03.05.1871 ст. ст., кадр 65
+1 SOUR @S5010@
+2 PAGE 1871, муж. № 19, 02.08.1871 ст. ст., кадр 83
+0 @S9189@ SOUR
+1 TITL Лукьяново, смерть Ивана Дмитриева в 1867 году, муж. № 26
+1 PUBL Выписка из ГАКО, Ф-33, оп. 4, д. 250, кадр 893.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37392277
 0 TRLR
