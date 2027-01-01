@@ -46890,6 +46890,9 @@
 1 TITL Иван Иванович Неустроев, 1896 г. р. Донесение 224-й стрелковой дивизии
 1 PUBL ЦАМО, ф. 58, оп. 18001, д. 100, донесение № 20542 от 28.05.1943, кадр 6, строка 2. Скан.
 1 NOTE https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie52839767/
+1 NOTE Скан, кадр 6. № 2. 1896 г., Искитимский РВК, 05.03.1942. Убит 10.05.1943, первичное погребение юго-западнее Красного Бора. Имени жены нет.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52839767
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52707808&p=6
 0 @S5344@ SOUR
 1 TITL Сузунский райисполком. Решение от 17 декабря 1945 г., комиссия № 18
 1 PUBL Большевистская правда, 19.12.1945, № 90–91, с. 1, вторая колонка. Скан НГОНБ.
@@ -49140,6 +49143,7 @@
 1 SOUR @S6886@
 1 SOUR @S7419@
 2 PAGE Абзацы 237–238
+1 FAMC @F7121@
 0 @I8061@ INDI
 1 NAME Анна Тим.
 2 GIVN Анна Тим.
@@ -49549,6 +49553,7 @@
 1 FAMS @F6358@
 1 BIRT
 2 DATE 1900
+2 SOUR @S9047@
 2 PLAC Сузун
 2 SOUR @S5452@
 1 DEAT Y
@@ -49567,6 +49572,9 @@
 2 SOUR @S7419@
 3 PAGE Абзацы 225–226
 2 SOUR @S5452@
+1 SOUR @S9047@
+1 NOTE В списке 37 сд значится пропавшим 5 мая 1943 г., в другом указателе 5 мая 1944 г. Дата смерти не установлена.
+2 SOUR @S9047@
 0 @I8081@ INDI
 1 NAME Мария Федоровна /Неустроева/
 2 GIVN Мария Федоровна
@@ -49583,6 +49591,7 @@
 1 SOUR @S5452@
 1 SOUR @S5454@
 1 FAMS @F6357@
+1 SOUR @S9047@
 0 @I8082@ INDI
 1 NAME Елизавета Иннокентьевна /Неустроева/
 2 GIVN Елизавета Иннокентьевна
@@ -51503,8 +51512,11 @@
 1 SOUR @S5651@
 1 SOUR @S5663@
 1 BIRT
-2 DATE 1921
+2 DATE 5 SEP 1921
+2 SOUR @S9060@
+3 PAGE Л. 156, № 17. Полная дата.
 2 SOUR @S5629@
+3 PAGE Только год
 2 PLAC Артамоново
 2 SOUR @S5663@
 3 PAGE Год и место рождения по юбилейной картотеке
@@ -51533,6 +51545,14 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S5629@
 2 SOUR @S6281@
+1 SOUR @S9060@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван на службу
+2 DATE 1942
+2 SOUR @S9060@
+1 NOTE В списке возвращавшихся из Норвегии совпали полное имя, год рождения и Артамоново. Конкретный лагерь и день возвращения в строке не указаны.
+2 SOUR @S9060@
 0 @I8184@ INDI
 1 NAME Клавдия Тимофеевна /Неустроева/
 2 GIVN Клавдия Тимофеевна
@@ -62733,6 +62753,8 @@
 1 NOTE https://obd-memorial.ru/html/info.htm?id=66821271
 1 NOTE Сводка ОБД по той же записи
 1 NOTE https://obd-memorial.ru/html/info.htm?id=566821271
+1 NOTE Скан, кадр 7. Пп. 6–10. Битки, 1910 г. Жена Просковья Федоровна Неустроева. Письма прекратились в июне 1943 г. Сентябрь 1943 г. в учёте пропавших не является новой датой смерти.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=66821258&p=7
 0 @S5350@ SOUR
 1 TITL Именной список безвозвратных потерь 872-го стрелкового полка 282-й стрелковой дивизии, 14–22 марта 1943 г.
 1 PUBL ЦАМО, ф. 58, оп. 18001, д. 270, л. 188, кадр 11 из 55, приложение к № 15137с. Цифровой образ.
@@ -63249,9 +63271,12 @@
 1 HUSB @I8080@
 1 WIFE @I8081@
 1 MARR Y
+2 SOUR @S9047@
+3 PAGE № 74. Мария Федоровна названа женой.
 2 SOUR @S5451@
 1 _STATUS CONFIRMED
 1 SOUR @S5451@
+1 SOUR @S9047@
 0 @F6358@ FAM
 1 HUSB @I8080@
 1 _OTHER_PARENT UNKNOWN
@@ -63278,6 +63303,8 @@
 1 PUBL ЦАМО, ф. 58, оп. 18003, д. 313. Указатель ОБД. 1910 г. р., Сузунский РВК, красноармеец 168 сд, пропал 20 октября 1944 г.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=6523395
 1 NOTE https://poisk.re/loss/6523395
+1 NOTE Скан, кадр 3. № 14. Мать Неустроева, Шарчинский сельсовет. Личного имени нет. В графе выбытия «тоже» после 20.10.1944. Смерть эта запись не удостоверяет.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=6523371&p=3
 0 @S5444@ SOUR
 1 TITL Шарчинский сельсовет, отделение № 5. Анна Семеновна Неустроева и дети, 1943–1945
 1 PUBL Выписка отдела архива Сузунского района. Общая ссылка на ф. 31/67-Л, оп. 3, д. 14, л. 23 об.–24. Шифр требует проверки.
@@ -77769,11 +77796,24 @@
 3 PAGE Абзацы 171–172
 1 DEAT
 2 DATE 17 JUL 1942
+2 SOUR @S9041@
 2 SOUR @S6857@
 1 NOTE Указание места рождения в областной книге — «с. Шигаеве». Призван Сузунским РВК 9 декабря 1941.
 2 SOUR @S6857@
 1 SOUR @S7419@
 2 PAGE Абзацы 171–172
+1 FAMC @F7117@
+1 FAMC @F7118@
+1 SOUR @S9041@
+1 SOUR @S9061@
+1 NOTE По анкете родился в 1923 г., призван 15 ноября 1941 г. В Книге памяти 1925 г. и призыв 9 декабря. Совпадают ФИО, Шигаево и точный день гибели. Отец жил в Мерети.
+2 SOUR @S9041@
+1 BURI
+2 PLAC около деревни Кулотино, Демянский район, Новгородская область
+1 SOUR @S9062@
+2 PAGE Место погребения по документу.
+1 NOTE В августе 1949 г. найден медальон. В сообщении части гибель в этом районе названа вероятной. Точное место смерти неизвестно.
+2 SOUR @S9062@
 0 @I7065@ INDI
 1 NAME Александр Нефедович /Неустроев/
 2 GIVN Александр Нефедович
@@ -77819,6 +77859,7 @@
 1 SOUR @S6860@
 1 BIRT
 2 DATE 1920
+2 SOUR @S9040@
 2 PLAC Шигаево
 2 SOUR @S7419@
 3 PAGE Абзацы 177–178
@@ -77833,11 +77874,17 @@
 1 EVEN
 2 TYPE Пропал без вести
 2 DATE MAR 1942
+2 SOUR @S9040@
 2 SOUR @S6860@
 1 NOTE Указание места рождения в областной книге — «с. Шипаеве». Призван Сузунским РВК 26 октября 1940.
 2 SOUR @S6860@
 1 SOUR @S7419@
 2 PAGE Абзацы 177–178
+1 FAMC @F7117@
+1 SOUR @S9040@
+1 SOUR @S9041@
+1 NOTE Отец жил в Мерети. В анкете указан призыв в сентябре 1940 г., в районном списке 26 октября. Последнее письмо в июне 1941 г.
+2 SOUR @S9040@
 0 @I7068@ INDI
 1 NAME Антон Егорович /Неустроев/
 2 GIVN Антон Егорович
@@ -78045,11 +78092,19 @@
 3 PAGE Абзацы 213–214
 1 DEAT
 2 DATE 3 MAR 1944
+2 SOUR @S9048@
 2 SOUR @S6871@
 1 NOTE Указание места рождения в областной книге — «п. Первомайском». Призван Сузунским РВК 23 июня 1940.
 2 SOUR @S6871@
 1 SOUR @S7419@
 2 PAGE Абзацы 213–214
+1 SOUR @S9049@
+1 BURI
+2 PLAC дивизионное кладбище, деревня Красная Горка, Псковский район, Ленинградская область
+1 SOUR @S9048@
+2 PAGE Место погребения по документу.
+1 NOTE В другом списке 462 сп стоят 11 марта и Ладыговщина. Дату смерти оставляем по медсанбату. Дата погребения требует уточнения.
+2 SOUR @S9049@
 0 @I7075@ INDI
 1 NAME Дмитрий Иванович /Неустроев/
 2 GIVN Дмитрий Иванович
@@ -78095,6 +78150,8 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6877@
+1 FAMC @F7126@
+1 SOUR @S9054@
 0 @I7078@ INDI
 1 NAME Леонид Семенович /Неустроев/
 2 GIVN Леонид Семенович
@@ -78184,6 +78241,8 @@
 1 SOUR @S6882@
 1 BIRT
 2 DATE 1914
+2 PLAC Артамоновское
+2 SOUR @S9051@
 2 SOUR @S6882@
 1 EVEN
 2 TYPE Пропал без вести
@@ -78191,6 +78250,8 @@
 2 SOUR @S6882@
 1 NOTE Указание места рождения в областной книге — «Сузунском р-не». Призван Заельцовским РВК 24 апреля 1942.
 2 SOUR @S6882@
+1 FAMS @F7123@
+1 SOUR @S9051@
 0 @I7082@ INDI
 1 NAME Николай Михайлович /Неустроев/
 2 GIVN Николай Михайлович
@@ -78272,9 +78333,17 @@
 2 SOUR @S6885@
 1 DEAT
 2 DATE 23 JUL 1943
+2 SOUR @S9052@
 2 SOUR @S6885@
 1 NOTE Указание места рождения в областной книге — «с. Артамонове». Призван Искитимским РВК 12 октября 1941.
 2 SOUR @S6885@
+1 FAMS @F7124@
+1 BURI
+2 PLAC братская могила у шахты, Боково-Антрацитовский район, Ворошиловградская область
+1 SOUR @S9052@
+2 PAGE Место погребения по документу.
+1 NOTE В ОБД 1916 г., Артемово. В Книге памяти 1917 г., Артамоново. Совпадают ФИО, Искитимский РВК и точная дата гибели.
+2 SOUR @S9052@
 0 @I7085@ INDI
 1 NAME Серафим Андреевич /Неустроев/
 2 GIVN Серафим Андреевич
@@ -105881,4 +105950,661 @@
 1 PUBL Донесение 67 гв. сд № 39090 от 30.03.1945, кадр 19, № 25. В строке 1910 г. рождения, призыв 18.12.1944 и гибель 05.03.1945. У жены читается «Федосия Петровна». Место захоронения по графе 10 и указателю.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=4254504
 1 NOTE https://obd-memorial.ru/html/info.htm?id=4254364&p=19
+0 @S9040@ SOUR
+1 TITL ЦАМО, 58/977523/254. Андрей Дмитриевич Неустроев
+1 PUBL Скан, кадр 85. Анкета от 7 июня 1950 г., пп. 1–4, 7, 12–15. Шигаево, 1920 г. Отец Дмитрий Иванович Неустроев из Мерети. Призыв в сентябре 1940 г. Письма прекратились в июне 1941 г. Март 1942 г. по указателю.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72586179
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72586061&p=85
+0 @S9041@ SOUR
+1 TITL ЦАМО, 58/977523/345. Александр Дмитриевич Неустроев
+1 PUBL Скан, кадр 158. Сузунский РВК объединил розыск двух бойцов в исходящем № 3/580 от 26.06.1950. В анкете Александра на кадре 162 указаны Шигаево, 1923 г., призыв 15.11.1941, гибель 17.07.1942. Отец Дмитрий Иванович из Мерети.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72640749
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72640524&p=158
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72640524&p=162
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72640524&p=161
+0 @S9042@ SOUR
+1 TITL ЦАМО, 58/18002/46. Максим Нефедович Неустроев
+1 PUBL Скан, кадр 5. Л. 3, № 30. Битки, 1905 г. Жена Анна Григорьевна Неустроева в Битках. Гибель 23.12.1943 и первичная могила в балке севернее хутора Стаханова по повтору из № 27. Заголовок 1010 сп на предыдущем листе.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54842747
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54842711&p=5
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54842711&p=4
+0 @S9043@ SOUR
+1 TITL ЦАМО, 1556/2/22. Максим Нефедович Неустроев
+1 PUBL Скан, кадр 76. Книга 1010 сп, № 579. Совпадают ФИО, год рождения, полк и жена Анна из Битков. В ОБД 29.12.1943 и Большая Белозёрка, могила № 38. В строке день не выписан заново. Вариант чтения военкомата требует сверки.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1151791432
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1151790830&p=76
+0 @S9044@ SOUR
+1 TITL ЦАМО, 58/18003/99. Николай Макарович Неустроев
+1 PUBL Скан, кадр 32. Список № 4, № 2. Старший сержант 30 гв. мбр, 1921 г. Отец Макар Неустроев, Новосибирск. Ранен 14 декабря, умер в 3 ч 50 мин 15 декабря 1944 г. Место рождения в ОБД «Плосек».
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4617173
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4617052&p=32
+0 @S9045@ SOUR
+1 TITL ЦАМО, 3342/2/8. Николай Макарович Неустроев
+1 PUBL Скан, кадр 42. Л. 60, № 18. Плоское, 1921 г., Сузунский РВК, отец Макар. Указано 14 декабря 1944 г. В списке бригады это день ранения. Описание кладбища в ОБД отличается.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=2005827637
+1 NOTE https://obd-memorial.ru/html/info.htm?id=2005826624&p=42
+0 @S9046@ SOUR
+1 TITL ЦАМО, 58/818883/1579. Владимир Неустроев и отец Александр
+1 PUBL Скан, кадр 14. № 68/869. В списке 133 осбр «Владимир Алекс.», 1917 г. Отец Александр А. Неустроев. Пропал 19.08.1942. Дату передаёт повтор в графе потерь.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=51139575
+1 NOTE https://obd-memorial.ru/html/info.htm?id=51068302&p=14
+0 @S9047@ SOUR
+1 TITL ЦАМО, 58/18001/150. Инокентий Дмитриевич Неустроев
+1 PUBL Скан, кадр 10. № 74. Сузун, 1900 г., жена Мария Федоровна Неустроева. 37 сд. Пропажа 05.05.1943 по донесению. В указателе другого списка фигурирует следующий год.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52696994
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52545921&p=10
+0 @S9048@ SOUR
+1 TITL ЦАМО, 58/18002/222. Григорий Антонович Неустроев
+1 PUBL Скан, кадр 2. Л. 1, № 5. 462 сп 168 сд, 1914 г. В медсанбате зафиксирована смерть от ран 03.03.1944. Родственники не указаны. В графе погребения повтор, в ОБД Красная Горка.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=56219344
+1 NOTE https://obd-memorial.ru/html/info.htm?id=56219330&p=2
+0 @S9049@ SOUR
+1 TITL ЦАМО, 1589/2/56. Григорий Антонович Неустроев
+1 PUBL Скан, кадр 5. № 112. Тот же 462 сп, 1914 г., Первомайская, Сузунский РВК. В записи 11.03.1944, в указателе Ладыговщина. На развороте нет заголовков граф. Причина расхождения с медсанбатом неизвестна.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1151834689
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1151834665&p=5
+0 @S9050@ SOUR
+1 TITL ЦАМО, 58/818883/896. Феодор Сергеевич Неустроев
+1 PUBL Скан, кадр 8. № 71. 1918 г., Ворошиловский РВК, 415 сд. Учтён пропавшим 10.02.1942. В ОБД «Сартомоново». В последней графе нет уверенно читаемого имени родственника.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=51420792
+1 NOTE https://obd-memorial.ru/html/info.htm?id=51309596&p=8
+0 @S9051@ SOUR
+1 TITL ЦАМО, 58/818883/1809. Николай Иванович Неустроев
+1 PUBL Скан, кадр 11. № 25. Артамоновское, 1914 г., Заельцовский РВК, 148 осбр. Жена Мария Неустроева, отчество сокращено «Васил.». В графе выбытия нет точного дня.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52452368
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52435136&p=11
+0 @S9052@ SOUR
+1 TITL ЦАМО, 58/18001/286. Петр Павлович Неустроев
+1 PUBL Скан, кадр 16. Л. 87, № 11. 550 сп 126 сд, Искитимский РВК. Убит 23.07.1943, братская могила у шахты 23–25. Жена Мария Кузьмична Неустроева. В ОБД 1916 г. и Артемово.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=53005505
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52855067&p=16
+0 @S9053@ SOUR
+1 TITL ЦАМО, 58/18002/120. Алексей Николаевич Неустроев
+1 PUBL Скан, кадр 4. № 24. 1912 г., Макаровский сельсовет, 166 сд. Пропал 06.08.1943. Брат Михаил Николаевич, фамилия не повторена.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54988822
+1 NOTE https://obd-memorial.ru/html/info.htm?id=54988790&p=4
+0 @S9054@ SOUR
+1 TITL ЦАМО, 58/18004/406. Иван Семенович Неустроев
+1 PUBL Скан, кадр 4. № 28. 1922 г., Сузунский район, Искитимский РВК, 1942 г. Отец Семен Иванович Неустроев. Последнее письмо в ноябре 1942 г. В ОБД пропал в январе 1943 г.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=58157270
+1 NOTE https://obd-memorial.ru/html/info.htm?id=58157235&p=4
+0 @S9055@ SOUR
+1 TITL ЦАМО, 58/977520/37. Иван Фектистович Неустроев
+1 PUBL Скан, кадр 15. № 151. Сузунский район, 1906 г. Ташкентский ГВК, 07.08.1941. Жена Клавдия Федоровна Неустроева. Учтён пропавшим в феврале 1944 г. Форма отчества бойца сохранена по ОБД.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=60065277
+1 NOTE https://obd-memorial.ru/html/info.htm?id=60065106&p=15
+0 @S9056@ SOUR
+1 TITL ЦАМО, 58/977520/963. Яков Васильевич Неустроев
+1 PUBL Скан, кадр 3. № 11. Артамоново, 1912 г., жена Марфа Александровна Лабуа. В списке есть дата 17.04.1945 и предложение считать пропавшим с мая. По указателю призван 02.02.1942.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64012533
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64012518&p=3
+0 @S9057@ SOUR
+1 TITL ЦАМО, 58/977520/454. Яков Васильевич Неустроев
+1 PUBL Скан, кадр 8. Л. 211, № 1. Те же ФИО, год, село, Калининский РВК и жена. В ОБД призыв 22.02.1942, выбытие 17.04.1945. В строке снова упомянут май. Даты смерти нет.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64514621
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64514570&p=8
+0 @S9058@ SOUR
+1 TITL ВК Ленинградской области, отдел по г. Тосно и Тосненскому району, д. 40000110. Иван Иванович Неустроев
+1 PUBL Скан, кадр 3051. Карточка № 707. Год исправлен с 1889 на 1896. 224 сд, гибель 10.05.1943. На карточке указано место к юго-западу от Красного Бора.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1156287457
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1156282876&p=3051
+0 @S9059@ SOUR
+1 TITL ЦАМО, 58/977521/664. Михаил Егорович Неустроев
+1 PUBL Скан, кадр 3. № 13. Артамоновка, 1913 г. Призыв 16.06.1940, Сталинский РВК Кемерова. Жена Пелагея Алексеевна. Чтение её фамилии требует проверки. Пропал в декабре 1941 г.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=78182787
+1 NOTE https://obd-memorial.ru/html/info.htm?id=78182772&p=3
+0 @S9060@ SOUR
+1 TITL ГА РФ, Р-9526/6/1146. Федор Дмитриевич Неустроев
+1 PUBL Скан, кадр 170. Л. 156, № 17. Артамоново, 05.09.1921, рядовой, призыв в 1942 г. Заголовок списка советских граждан, возвращавшихся из Норвегии, на л. 154. В указателе ОБД отмечено освобождение из плена.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=79148779
+1 NOTE https://obd-memorial.ru/html/info.htm?id=79147410&p=170
+1 NOTE https://obd-memorial.ru/html/info.htm?id=79147410&p=168
+0 @S9061@ SOUR
+1 TITL ЦАМО, 58/977523/345. Открытое письмо А. Д. Неустроева родителям
+1 PUBL Кадры 159–160. Получатель Дмитрий Иванович Неустроев, Мереть. Автор передаёт братский привет сестрёнке Тане. Принадлежность письма Александру устанавливает сопроводительная записка РВК на кадре 158.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72640524&p=159
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72640524&p=160
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72640524&p=158
+0 @S9062@ SOUR
+1 TITL ЦАМО, 58/977523/345. Сообщение войсковой части 51802 о медальоне Александра Дмитриевича Неустроева
+1 PUBL Кадр 163. Участник погребения сообщает о находке в августе 1949 г. и погребении около деревни Кулотино. В ОБД «Куложино». День гибели в этом сообщении не указан.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72640524&p=163
+0 @I8877@ INDI
+1 NAME Дмитрий Иванович /Неустроев/
+2 GIVN Дмитрий Иванович
+2 SURN Неустроев
+2 ROMN Dmitriy Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9040@
+1 SOUR @S9041@
+1 SOUR @S9061@
+1 FAMS @F7117@
+0 @F7117@ FAM
+1 HUSB @I8877@
+1 CHIL @I7067@
+2 SOUR @S9040@
+3 PAGE Кадр 85, пункты 12–14
+1 CHIL @I7064@
+2 SOUR @S9041@
+3 PAGE Кадр 162, пункты 12–14
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S9040@
+1 SOUR @S9041@
+1 SOUR @S9061@
+0 @I8878@ INDI
+1 NAME Таня
+2 GIVN Таня
+2 ROMN Tanya
+3 TYPE Cyrillic transliteration
+3 GIVN Tanya
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9061@
+1 FAMC @F7118@
+0 @F7118@ FAM
+1 CHIL @I7064@
+2 SOUR @S9061@
+1 CHIL @I8878@
+2 SOUR @S9061@
+1 _STATUS CONFIRMED
+1 SOUR @S9061@
+2 PAGE Кадр 160. Александр называет Таню сестрёнкой. Родители Тани поимённо не указаны.
+0 @I8879@ INDI
+1 NAME Максим Нефедович /Неустроев/
+2 GIVN Максим Нефедович
+2 SURN Неустроев
+2 ROMN Maksim Nefedovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Nefedovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9042@
+1 SOUR @S9043@
+1 BIRT
+2 DATE 1905
+2 PLAC Битки
+2 SOUR @S9042@
+1 FAMS @F7119@
+1 DEAT
+2 DATE 23 DEC 1943
+2 SOUR @S9042@
+1 BURI
+2 PLAC балка севернее хутора Стаханова, Запорожская область
+1 SOUR @S9042@
+2 PAGE Место погребения по документу.
+1 NOTE В указателе к полковой книге дата 29 декабря, Большая Белозёрка, могила № 38. В донесении указано 23 декабря. Перенос останков документально не установлен.
+2 SOUR @S9043@
+0 @I8880@ INDI
+1 NAME Анна Григорьевна /Неустроева/
+2 GIVN Анна Григорьевна
+2 SURN Неустроева
+2 ROMN Anna Grigoryevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Grigoryevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9042@
+1 SOUR @S9043@
+1 FAMS @F7119@
+0 @F7119@ FAM
+1 HUSB @I8879@
+1 WIFE @I8880@
+1 MARR Y
+2 SOUR @S9042@
+3 PAGE № 30. Жена из Битков.
+2 SOUR @S9043@
+3 PAGE № 579. Жена Анна, Битки.
+1 _STATUS CONFIRMED
+1 SOUR @S9042@
+1 SOUR @S9043@
+0 @I8881@ INDI
+1 NAME Николай Макарович /Неустроев/
+2 GIVN Николай Макарович
+2 SURN Неустроев
+2 ROMN Nikolay Makarovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Makarovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9044@
+1 BIRT
+2 DATE 1921
+2 PLAC Плоское
+2 SOUR @S9045@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван Сузунским РВК
+2 DATE 1941
+2 SOUR @S9044@
+1 FAMC @F7120@
+1 DEAT
+2 DATE 15 DEC 1944
+2 SOUR @S9044@
+1 BURI
+2 PLAC Дрегейпаланк, Венгрия
+1 SOUR @S9044@
+2 PAGE Место погребения по документу.
+1 SOUR @S9045@
+1 NOTE В полковой книге дата 14 декабря. По списку бригады это день ранения. Смерть наступила в 3 ч 50 мин 15 декабря.
+2 SOUR @S9044@
+0 @I8882@ INDI
+1 NAME Макар /Неустроев/
+2 GIVN Макар
+2 SURN Неустроев
+2 ROMN Makar /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Makar
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9044@
+1 FAMS @F7120@
+1 SOUR @S9045@
+0 @F7120@ FAM
+1 HUSB @I8882@
+1 CHIL @I8881@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S9044@
+2 PAGE № 2. Отец Макар, отчество не указано.
+1 SOUR @S9045@
+0 @I8883@ INDI
+1 NAME /Неустроева/
+2 SURN Неустроева
+2 ROMN /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5443@
+1 FAMS @F7121@
+0 @F7121@ FAM
+1 WIFE @I8883@
+1 CHIL @I8060@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S5443@
+2 PAGE Кадр 3, № 14. Мать Неустроева, Шарчинский сельсовет. Личного имени нет.
+0 @I8884@ INDI
+1 NAME Владимир Александрович /Неустроев/
+2 GIVN Владимир Александрович
+2 SURN Неустроев
+2 ROMN Vladimir Aleksandrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Aleksandrovich
+3 SURN Neustroev
+1 NAME Владимир Алекс. /Неустроев/
+2 TYPE aka
+2 GIVN Владимир Алекс.
+2 SURN Неустроев
+2 ROMN Vladimir Aleks. /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vladimir Aleks.
+3 SURN Neustroev
+2 SOUR @S9046@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9046@
+1 BIRT
+2 DATE 1917
+2 PLAC Сузун
+2 SOUR @S9046@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пропал без вести
+2 DATE 19 AUG 1942
+2 SOUR @S9046@
+1 FAMC @F7122@
+1 NOTE Отчество раскрыто по имени отца. У старшего брата Петра совпадают имя, отчество и район, но нет точного года рождения. У Владимира Алексеевича совпадает дата потери, расходятся отчество и год рождения.
+2 SOUR @S9046@
+1 ASSO @I7956@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9046@
+2 SOUR @S5327@
+1 ASSO @I7072@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9046@
+2 SOUR @S6868@
+0 @I8885@ INDI
+1 NAME Александр /Неустроев/
+2 GIVN Александр
+2 SURN Неустроев
+2 ROMN Aleksandr /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9046@
+1 FAMS @F7122@
+0 @F7122@ FAM
+1 HUSB @I8885@
+1 CHIL @I8884@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S9046@
+2 PAGE № 68/869. Отец Александр А. Неустроев.
+0 @I8886@ INDI
+1 NAME Феодор Сергеевич /Неустроев/
+2 GIVN Феодор Сергеевич
+2 SURN Неустроев
+2 ROMN Feodor Sergeevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Sergeevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9050@
+1 BIRT
+2 DATE 1918
+2 SOUR @S9050@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пропал без вести
+2 DATE 10 FEB 1942
+2 SOUR @S9050@
+1 NOTE Возможное совпадение с Федором Семеновичем из Артамонова. Совпадают год и район рождения, отличаются отчество, военкомат и дата пропажи.
+2 SOUR @S9050@
+1 ASSO @I7086@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9050@
+2 SOUR @S6889@
+0 @I8887@ INDI
+1 NAME Мария /Неустроева/
+2 GIVN Мария
+2 SURN Неустроева
+2 ROMN Mariya /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9051@
+1 FAMS @F7123@
+0 @F7123@ FAM
+1 HUSB @I7081@
+1 WIFE @I8887@
+1 MARR Y
+2 SOUR @S9051@
+3 PAGE № 25. Жена Мария, отчество сокращено.
+1 _STATUS CONFIRMED
+1 SOUR @S9051@
+0 @I8888@ INDI
+1 NAME Мария Кузьмична /Неустроева/
+2 GIVN Мария Кузьмична
+2 SURN Неустроева
+2 ROMN Mariya Kuzmichna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Kuzmichna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9052@
+1 FAMS @F7124@
+0 @F7124@ FAM
+1 HUSB @I7084@
+1 WIFE @I8888@
+1 MARR Y
+2 SOUR @S9052@
+3 PAGE № 11. Мария Кузьмична названа женой.
+1 _STATUS CONFIRMED
+1 SOUR @S9052@
+0 @I8889@ INDI
+1 NAME Алексей Николаевич /Неустроев/
+2 GIVN Алексей Николаевич
+2 SURN Неустроев
+2 ROMN Aleksey Nikolaevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Nikolaevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9053@
+1 BIRT
+2 DATE 1912
+2 SOUR @S9053@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Пропал без вести
+2 DATE 6 AUG 1943
+2 SOUR @S9053@
+1 FAMC @F7125@
+0 @I8890@ INDI
+1 NAME Михаил Николаевич
+2 GIVN Михаил Николаевич
+2 ROMN Mikhail Nikolaevich
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Nikolaevich
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9053@
+1 FAMC @F7125@
+0 @F7125@ FAM
+1 CHIL @I8889@
+2 SOUR @S9053@
+1 CHIL @I8890@
+2 SOUR @S9053@
+1 _STATUS CONFIRMED
+1 SOUR @S9053@
+2 PAGE № 24. Михаил Николаевич назван братом. Родители и фамилия брата не указаны.
+0 @I8891@ INDI
+1 NAME Семен Иванович /Неустроев/
+2 GIVN Семен Иванович
+2 SURN Неустроев
+2 ROMN Semen Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9054@
+1 FAMS @F7126@
+0 @F7126@ FAM
+1 HUSB @I8891@
+1 CHIL @I7077@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S9054@
+2 PAGE № 28. Отец Семен Иванович.
+0 @I8892@ INDI
+1 NAME Иван Фектистович /Неустроев/
+2 GIVN Иван Фектистович
+2 SURN Неустроев
+2 ROMN Ivan Fektistovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fektistovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9055@
+1 BIRT
+2 DATE 1906
+2 SOUR @S9055@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван Ташкентским ГВК
+2 DATE 7 AUG 1941
+2 SOUR @S9055@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Учтён пропавшим без вести
+2 DATE FEB 1944
+2 SOUR @S9055@
+1 FAMS @F7127@
+0 @I8893@ INDI
+1 NAME Клавдия Федоровна /Неустроева/
+2 GIVN Клавдия Федоровна
+2 SURN Неустроева
+2 ROMN Klavdiya Fedorovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Klavdiya Fedorovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9055@
+1 FAMS @F7127@
+0 @F7127@ FAM
+1 HUSB @I8892@
+1 WIFE @I8893@
+1 MARR Y
+2 SOUR @S9055@
+3 PAGE № 151. Жена Клавдия Федоровна.
+1 _STATUS CONFIRMED
+1 SOUR @S9055@
+0 @I8894@ INDI
+1 NAME Яков Васильевич /Неустроев/
+2 GIVN Яков Васильевич
+2 SURN Неустроев
+2 ROMN Yakov Vasilyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Yakov Vasilyevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9056@
+1 BIRT
+2 DATE 1912
+2 PLAC Артамоново
+2 SOUR @S9056@
+1 SOUR @S9057@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван Калининским РВК
+2 DATE FEB 1942
+2 SOUR @S9056@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Учтён пропавшим без вести
+2 DATE MAY 1945
+2 SOUR @S9056@
+1 FAMS @F7128@
+1 NOTE В указателях расходятся числа призыва, 2 и 22 февраля. Оба списка упоминают 17 апреля и май 1945 г. Дата смерти не установлена.
+2 SOUR @S9057@
+0 @I8895@ INDI
+1 NAME Марфа Александровна /Лабуа/
+2 GIVN Марфа Александровна
+2 SURN Лабуа
+2 ROMN Marfa Aleksandrovna /Labua/
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Aleksandrovna
+3 SURN Labua
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9057@
+1 SOUR @S9056@
+1 FAMS @F7128@
+0 @F7128@ FAM
+1 HUSB @I8894@
+1 WIFE @I8895@
+1 MARR Y
+2 SOUR @S9056@
+2 SOUR @S9057@
+3 PAGE № 1. Жена Марфа Александровна Лабуа.
+1 _STATUS CONFIRMED
+1 SOUR @S9057@
+1 SOUR @S9056@
+0 @I8896@ INDI
+1 NAME Иван Иванович /Неустроев/
+2 GIVN Иван Иванович
+2 SURN Неустроев
+2 ROMN Ivan Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5343@
+1 BIRT
+2 DATE 1896
+2 SOUR @S5343@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван Искитимским РВК
+2 DATE 5 MAR 1942
+2 SOUR @S5343@
+1 DEAT
+2 DATE 10 MAY 1943
+2 SOUR @S5343@
+1 BURI
+2 PLAC юго-западнее Красного Бора, Тосненский район, Ленинградская область
+1 SOUR @S5343@
+2 PAGE Место погребения по документу.
+1 SOUR @S9058@
+1 NOTE На карточке 707 исправлен год рождения. У однофамильца из Артамонова другой военкомат, в районной биографии год гибели 1942. Проверить извещение семье.
+2 SOUR @S9058@
+1 ASSO @I7932@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5343@
+2 SOUR @S9058@
+2 SOUR @S5323@
+2 SOUR @S6875@
+0 @I8897@ INDI
+1 NAME Михаил Егорович /Неустроев/
+2 GIVN Михаил Егорович
+2 SURN Неустроев
+2 ROMN Mikhail Egorovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Egorovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9059@
+1 BIRT
+2 DATE 1913
+2 PLAC Артамоновка
+2 SOUR @S9059@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван Сталинским РВК Кемерова
+2 DATE 16 JUN 1940
+2 SOUR @S9059@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Учтён пропавшим без вести
+2 DATE DEC 1941
+2 SOUR @S9059@
+1 FAMS @F7129@
+0 @I8898@ INDI
+1 NAME Пелагея Алексеевна
+2 GIVN Пелагея Алексеевна
+2 ROMN Pelageya Alekseevna
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Alekseevna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9059@
+1 FAMS @F7129@
+0 @F7129@ FAM
+1 HUSB @I8897@
+1 WIFE @I8898@
+1 MARR Y
+2 SOUR @S9059@
+3 PAGE № 13. Жена Пелагея Алексеевна. Фамилия требует сверки.
+1 _STATUS CONFIRMED
+1 SOUR @S9059@
 0 TRLR
