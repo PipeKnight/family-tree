@@ -551,6 +551,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Афанасий Козьмин | Afanasiy Kozmin |  |
 | Афанасий Никитин | Afanasiy Nikitin |  |
 | Афанасий Степанов Горшков | Afanasiy Stepanov Gorshkov | Горшков Афанасий Степанов |
+| Афанасий Стефанов | Afanasiy Stefanov |  |
+| Афанасий Стефанов Горшков | Afanasiy Stefanov Gorshkov | Горшков Афанасий Стефанов |
 | Афанасий Ульянов | Afanasiy Ulyanov |  |
 | Афанасий Яковлев | Afanasiy Yakovlev |  |
 | Афанасия | Afanasiya |  |
@@ -809,6 +811,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Владимир Дмитриев | Vladimir Dmitriev |  |
 | Владимир Дмитриевич Глинских | Vladimir Dmitrievich Glinskikh | Глинских Владимир Дмитриевич |
 | Владимир Егорович Неустроев | Vladimir Egorovich Neustroev | Неустроев Владимир Егорович |
+| Владимир Иванов | Vladimir Ivanov |  |
+| Владимир Иванов Горшков | Vladimir Ivanov Gorshkov | Горшков Владимир Иванов |
 | Владимир Иванович Неустроев | Vladimir Ivanovich Neustroev | Неустроев Владимир Иванович |
 | Владимир Маслянников | Vladimir Maslyannikov |  |
 | Владимир Немыкин | Vladimir Nemykin |  |
@@ -1238,6 +1242,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Екатерина Георгиевна Глинских | Ekaterina Georgievna Glinskikh | Глинских Екатерина Георгиевна |
 | Екатерина Григорьевна Глухова | Ekaterina Grigorevna Glukhova | Глухова Екатерина Григорьевна |
 | Екатерина Егоровна Левина | Ekaterina Egorovna Levina | Левина Екатерина Егоровна |
+| Екатерина Иванова | Ekaterina Ivanova |  |
+| Екатерина Иванова Горшкова | Ekaterina Ivanova Gorshkova | Горшкова Екатерина Иванова |
 | Екатерина Ивановна Неустроева | Ekaterina Ivanovna Neustroeva | Неустроева Екатерина Ивановна |
 | Екатерина Ивановна Палецкая | Ekaterina Ivanovna Paletskaya | Палецкая Екатерина Ивановна |
 | Екатерина Карпова | Ekaterina Karpova |  |
@@ -1524,11 +1530,14 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Сергеевич Лупошин | Ivan Sergeevich Luposhin | Лупошин Иван Сергеевич |
 | Иван Сидоров | Ivan Sidorov |  |
 | Иван Степанов | Ivan Stepanov |  |
+| Иван Степанов Горшков | Ivan Stepanov Gorshkov | Горшков Иван Степанов |
 | Иван Степанов Пирошков | Ivan Stepanov Piroshkov | Пирошков Иван Степанов |
 | Иван Степанович | Ivan Stepanovich |  |
 | Иван Степанович Немыкин | Ivan Stepanovich Nemykin | Немыкин Иван Степанович |
 | Иван Степанович Неустроев | Ivan Stepanovich Neustroev | Неустроев Иван Степанович |
 | Иван Степанович Палецкий | Ivan Stepanovich Paletskiy | Палецкий Иван Степанович |
+| Иван Стефанов | Ivan Stefanov |  |
+| Иван Стефанов Горшков | Ivan Stefanov Gorshkov | Горшков Иван Стефанов |
 | Иван Стефанович | Ivan Stefanovich |  |
 | Иван Стефанович Немыкин | Ivan Stefanovich Nemykin | Немыкин Иван Стефанович |
 | Иван Тимофеев | Ivan Timofeev |  |
@@ -2542,6 +2551,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Параскева Иларионовна | Paraskeva Ilarionovna |  |
 | Параскева Михаилова | Paraskeva Mikhailova |  |
 | Параскева Никитина | Paraskeva Nikitina |  |
+| Параскева Петрова Радина | Paraskeva Petrova Radina | Радина Параскева Петрова |
+| Параскева Петрова Савостьянова | Paraskeva Petrova Savostyanova | Савостьянова Параскева Петрова |
 | Параскева Савельевна Неустроева | Paraskeva Savelyevna Neustroeva | Неустроева Параскева Савельевна |
 | Параскева Семенова Ломанова | Paraskeva Semenova Lomanova | Ломанова Параскева Семенова |
 | Параскева Сергиева | Paraskeva Sergieva |  |
