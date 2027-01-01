@@ -381,11 +381,17 @@ class RendererTests(unittest.TestCase):
                     "p339": "падчерицами", "p343": "уже после смерти Евдокии"}
         self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected) | {"p44", "p45"})
         engineer = people["p44"]["familyHistory"]
-        self.assertTrue(engineer["paragraphs"][0].startswith("Гипотеза."))
-        self.assertIn("125/293", engineer["paragraphs"][0])
-        self.assertIn("По инициалам нельзя", engineer["paragraphs"][1])
+        self.assertIn("электромонтёром СДТУ", engineer["paragraphs"][0])
+        self.assertIn("Заслуженный энергетик Российской Федерации", engineer["paragraphs"][1])
+        self.assertIn("125/293", engineer["paragraphs"][2])
+        self.assertTrue(engineer["paragraphs"][3].startswith("Гипотеза."))
+        self.assertIn("председателем цехкома", engineer["paragraphs"][3])
         self.assertEqual([link["source"].rsplit("/", 1)[1] for link in [engineer, *engineer["additionalSources"]]],
-                         ["6-89.pdf#page=2", "51-88.pdf#page=1", "27-89.pdf#page=1", "40-89.pdf#page=1"])
+                         ["?p=22244", "up-1996_0428.pdf#page=21", "6-89.pdf#page=2",
+                          "51-88.pdf#page=1", "27-89.pdf#page=1", "40-89.pdf#page=1"])
+        for citation in ("@S8928@", "@S8929@"):
+            without = raw.replace(f"1 SOUR {citation}\n", "")
+            self.assertNotIn("familyHistory", snapshot(without)["people"]["p44"])
         reft = people["p45"]["familyHistory"]
         self.assertIn("Энергостроитель", reft["sourceLabel"])
         self.assertEqual(len(reft["additionalSources"]), 2)
