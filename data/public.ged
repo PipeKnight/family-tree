@@ -56745,7 +56745,7 @@
 2 SOUR @S6902@
 3 PAGE Док. П-298 и П-323, п. 2. Порядок проверки возраста. Фамилии в документах нет.
 1 SOUR @S7267@
-1 NOTE В списке СПП есть полный тёзка 1924 г. рождения. Год расходится с 1921 г. в учёте семьи Матрены. Географическая помета на развороте относится к Свердловской области. Военную службу племяннику по этому списку не приписываем.
+1 NOTE В списке СПП есть полный тёзка 1924 г. рождения. Год расходится с 1921 г. в учёте семьи Матрены. По заголовку графы в Свердловской области находилась семья бойца. Военную службу племяннику по этому списку не приписываем.
 2 SOUR @S8947@
 2 SOUR @S6473@
 0 @I8482@ INDI
@@ -102214,9 +102214,12 @@
 1 NOTE https://www.lysva-library.ru/electronic-library/files/kraeved/43.pdf#page=111
 0 @S8947@ SOUR
 1 TITL ЦАМО. СПП Закавказского ВО. Сергей Ефимович Неустроев, 1924
-1 PUBL Оп. 361768, д. 3. Скан, кадр 95, запись 6137. В правой части разворота читается Свердловская область, предположительно Сухоложский район и Талицкий сельсовет. Назначение графы не установлено.
+1 PUBL Оп. 361768, д. 3. Скан, кадр 95, запись 6137. В графе «Адрес семьи» указана Свердловская область. Далее вероятно читаются Сухоложский район и Талицкий сельсовет. Место рождения не указано.
 1 NOTE https://obd-memorial.ru/html/info.htm?id=20679261
 1 NOTE https://obd-memorial.ru/html/info.htm?id=20676158&p=95
+1 NOTE Рукописная шапка над печатной таблицей, проверена на кадрах 1, 94–96. Младший сержант. По указателю прибыл из 1421 ЭГ 12 марта 1944 г., выбыл 14 марта, команда 833.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=20676158&p=94
+1 NOTE https://obd-memorial.ru/html/info.htm?id=20676158&p=96
 1 NOTE Талицкий сельсовет назван в справке о Сухоложском РВК за 1942 г. Отнесение этого военнослужащего к семье из Плоской не подтверждено.
 1 NOTE https://xn--80afqtgr.xn--p1ai/?page_id=1205
 0 @S8948@ SOUR
@@ -102382,4 +102385,298 @@
 3 PAGE Кадр 26, № 91. В графе родственников прямо указана жена.
 1 _STATUS CONFIRMED
 1 SOUR @S8950@
+0 @S8953@ SOUR
+1 TITL ГАСО, ф. Р-88, оп. 8, д. 1122, л. 1–36 и оп. 9, д. 284, л. 257. Александр Прокопьевич Неустроев
+1 PUBL Указатель «Раскулаченные. Свердловская область», № 47994. Талицкий сельсовет. Александр, 22 года на 1936 г. Прокопий Петрович прямо указан отцом. Выписка из протокола № 6 от 9 июня 1935 г.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/47994/
+0 @S8954@ SOUR
+1 TITL ГАСО, ф. Р-88, оп. 13, д. 719, л. 1–17. Максим Григорьевич Неустроев
+1 PUBL Указатель «Раскулаченные. Свердловская область», № 32329. Талицкий сельсовет. В 1932 г. Максиму 62 года, его жене Александре Васильевне 60 лет. Два сына без имён. Выписка из протокола № 8 от 16 июня 1933 г.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/32329/
+0 @S8955@ SOUR
+1 TITL ГАСО, ф. Р-88, оп. 8, д. 1126, л. 12 и оп. 6, д. 5472, л. 1–12. Семья Степана Тимофеевича Неустроева
+1 PUBL Указатель «Раскулаченные. Свердловская область», № 48056. Талица. Перечислены жена Дарья, сыновья Степан, Прохор и Павел, сноха Александра.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/48056/
+1 NOTE В заголовке после отчества стоит I. В полях указаны несовместимые 1885 год рождения и 60 лет на 1932 год. Год 1885 повторён у сына. Отчество Дарьи дано в двух вариантах.
+0 @S8956@ SOUR
+1 TITL ГАСО, ф. Р-88, оп. 6, д. 5472, л. 1–12 и оп. 9, д. 272, л. 194 об. Степан Степанович Неустроев
+1 PUBL Указатель «Раскулаченные. Свердловская область», № 53458. В графе возраста стоит 12.05.1910 г.р. Названы оба родителя, братья Прохор и Павел, сестра Александра. Родство с отцом указано и в разделе связей.
+1 NOTE https://xn--80aapawgqaulx4c1c.xn--p1ai/archive/show/53458/
+1 NOTE Слово «жена» дано в квадратных скобках. Отдельная строка о брате Степане Степановиче 22 лет может повторять самого заявителя. Нужен оригинал дела 5472, общего с записью отца.
+0 @I8738@ INDI
+1 NAME Прокопий Петрович /Неустроев/
+2 GIVN Прокопий Петрович
+2 SURN Неустроев
+2 ROMN Prokopiy Petrovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Prokopiy Petrovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8953@
+1 FAMS @F7067@
+0 @I8739@ INDI
+1 NAME Александр Прокопьевич /Неустроев/
+2 GIVN Александр Прокопьевич
+2 SURN Неустроев
+2 ROMN Aleksandr Prokopyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Prokopyevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8953@
+1 FAMC @F7067@
+0 @I8740@ INDI
+1 NAME Максим Григорьевич /Неустроев/
+2 GIVN Максим Григорьевич
+2 SURN Неустроев
+2 ROMN Maksim Grigoryevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Grigoryevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8954@
+1 FAMS @F7068@
+1 FAMS @F7069@
+0 @I8741@ INDI
+1 NAME Александра Васильевна /Неустроева/
+2 GIVN Александра Васильевна
+2 SURN Неустроева
+2 ROMN Aleksandra Vasilyevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Vasilyevna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8954@
+1 FAMS @F7068@
+0 @I8742@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8954@
+1 FAMC @F7069@
+0 @I8743@ INDI
+1 NAME Имя неизвестно
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8954@
+1 FAMC @F7069@
+0 @I8744@ INDI
+1 NAME Степан Тимофеевич /Неустроев/
+2 GIVN Степан Тимофеевич
+2 SURN Неустроев
+2 ROMN Stepan Timofeyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Timofeyevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8955@
+1 SOUR @S8956@
+1 FAMS @F7070@
+1 FAMS @F7071@
+1 FAMS @F7073@
+1 BIRT
+2 DATE 1885
+2 SOUR @S8955@
+2 SOUR @S8956@
+2 NOTE В обеих карточках указан 1885 год. В первой также стоит 60 лет в 1932 г. Требуется сверка с первичным документом.
+0 @I8745@ INDI
+1 NAME Дарья Яковлевна /Неустроева/
+2 GIVN Дарья Яковлевна
+2 SURN Неустроева
+2 ROMN Darya Yakovlevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Yakovlevna
+3 SURN Neustroeva
+1 NAME Дарья Игнатьевна /Неустроева/
+2 TYPE aka
+2 GIVN Дарья Игнатьевна
+2 SURN Неустроева
+2 ROMN Darya Ignatyevna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Darya Ignatyevna
+3 SURN Neustroeva
+2 SOUR @S8955@
+2 SOUR @S8956@
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8955@
+1 SOUR @S8956@
+1 FAMS @F7070@
+1 BIRT
+2 DATE 1887
+2 SOUR @S8955@
+2 SOUR @S8956@
+0 @I8746@ INDI
+1 NAME Степан Степанович /Неустроев/
+2 GIVN Степан Степанович
+2 SURN Неустроев
+2 ROMN Stepan Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8956@
+1 SOUR @S8955@
+1 FAMC @F7070@
+1 FAMC @F7072@
+1 FAMS @F7074@
+1 BIRT
+2 DATE 12 MAY 1910
+2 SOUR @S8956@
+0 @I8747@ INDI
+1 NAME Прохор Степанович /Неустроев/
+2 GIVN Прохор Степанович
+2 SURN Неустроев
+2 ROMN Prokhor Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Prokhor Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8955@
+1 SOUR @S8956@
+1 FAMC @F7071@
+0 @I8748@ INDI
+1 NAME Павел Степанович /Неустроев/
+2 GIVN Павел Степанович
+2 SURN Неустроев
+2 ROMN Pavel Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8955@
+1 SOUR @S8956@
+1 FAMC @F7071@
+0 @I8749@ INDI
+1 NAME Александра Степановна /Неустроева/
+2 GIVN Александра Степановна
+2 SURN Неустроева
+2 ROMN Aleksandra Stepanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Stepanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8956@
+1 FAMC @F7072@
+1 FAMC @F7073@
+0 @I8750@ INDI
+1 NAME Александра /Неустроева/
+2 GIVN Александра
+2 SURN Неустроева
+2 ROMN Aleksandra /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8955@
+1 SOUR @S8956@
+1 FAMS @F7074@
+0 @I8751@ INDI
+1 NAME Сергей Ефимович /Неустроев/
+2 GIVN Сергей Ефимович
+2 SURN Неустроев
+2 ROMN Sergey Efimovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Efimovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 SOUR @S8947@
+1 BIRT
+2 DATE 1924
+0 @F7067@ FAM
+1 HUSB @I8738@
+1 CHIL @I8739@
+2 SOUR @S8953@
+3 PAGE Состав семьи Александра. Прокопий Петрович назван отцом.
+1 _STATUS CONFIRMED
+1 SOUR @S8953@
+0 @F7068@ FAM
+1 HUSB @I8740@
+1 WIFE @I8741@
+1 MARR Y
+2 SOUR @S8954@
+1 _STATUS CONFIRMED
+1 SOUR @S8954@
+0 @F7069@ FAM
+1 HUSB @I8740@
+1 CHIL @I8742@
+2 SOUR @S8954@
+1 CHIL @I8743@
+2 SOUR @S8954@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S8954@
+1 NOTE В составе семьи Максима записаны два сына. Их имена и мать в этой строке не названы.
+0 @F7070@ FAM
+1 HUSB @I8744@
+1 WIFE @I8745@
+1 MARR Y
+2 SOUR @S8955@
+1 CHIL @I8746@
+2 SOUR @S8956@
+3 PAGE Степан Тимофеевич и Дарья прямо названы отцом и матерью.
+2 SOUR @S8955@
+3 PAGE В семье отца указан сын Степан.
+1 _STATUS CONFIRMED
+1 SOUR @S8955@
+1 SOUR @S8956@
+0 @F7071@ FAM
+1 HUSB @I8744@
+1 CHIL @I8747@
+2 SOUR @S8955@
+3 PAGE Прохор назван сыном, 18 лет.
+1 CHIL @I8748@
+2 SOUR @S8955@
+3 PAGE Павел назван сыном, 16 лет.
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S8955@
+1 SOUR @S8956@
+1 NOTE В карточке Степана Степановича оба названы братьями. Прямое указание на материнство Дарьи есть только для Степана.
+0 @F7072@ FAM
+1 CHIL @I8746@
+2 SOUR @S8956@
+1 CHIL @I8749@
+2 SOUR @S8956@
+1 _STATUS CONFIRMED
+1 SOUR @S8956@
+1 NOTE В карточке Степана Степановича Александра Степановна, 7 лет, прямо названа сестрой. Какие родители у них общие, не сказано.
+0 @F7073@ FAM
+1 HUSB @I8744@
+1 CHIL @I8749@
+2 SOUR @S8956@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS HYPOTHESIS
+1 SOUR @S8956@
+1 SOUR @S8955@
+1 NOTE Александра Степановна названа сестрой Степана в том же перечне, отчество подходит. В карточке отца дочери нет. Проверить состав семьи по делу 5472 и запись о рождении Александры.
+0 @F7074@ FAM
+1 HUSB @I8746@
+1 WIFE @I8750@
+1 _STATUS HYPOTHESIS
+1 SOUR @S8956@
+1 SOUR @S8955@
+1 NOTE В одном списке Александра, 22 года, названа снохой. В другом слово «жена» взято в скобки и повторено имя Степана как брата. Проверить имя мужа по делу 5472 и актовой записи о браке.
 0 TRLR

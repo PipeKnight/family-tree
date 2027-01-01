@@ -189,6 +189,8 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Sergey in the Transcaucasian transit register (S8947), separate from I8481.
+    "@I8751@": {"DATE": "1924"},
     # Molotov transit record and Lysva draft index (S8944–S8945). Year only.
     "@I8731@": {"DATE": "1923"},
     # Zorino, household 470 and the separate military record (S8937–S8940). Years only.
