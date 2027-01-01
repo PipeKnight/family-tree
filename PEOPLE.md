@@ -53,6 +53,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Агап Неуструев | Agap Neustruev |  |
 | Агапия | Agapiya |  |
 | Агапия Федоровна | Agapiya Fedorovna |  |
+| Агафия | Agafiya |  |
 | Агафия Иванова | Agafiya Ivanova |  |
 | Агафия Никитина | Agafiya Nikitina |  |
 | Агафья | Agafya |  |
@@ -61,6 +62,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Агафья Егорова Масленикова | Agafya Egorova Maslenikova | Масленикова Агафья Егорова |
 | Агафья Матвеевна | Agafya Matveevna |  |
 | Агафья Минеевна | Agafya Mineevna |  |
+| Агафья Павлова | Agafya Pavlova |  |
 | Агафья Петрова | Agafya Petrova |  |
 | Агния Васильевна Горшкова | Agniya Vasilyevna | Горшкова Агния Васильевна |
 | Агния Васильевна Коробкина | Agniya Vasilyevna Korobkina | Коробкина Агния Васильевна |
@@ -646,11 +648,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Афонасий Степанов | Afonasiy Stepanov |  |
 | Афросинья | Afrosinya |  |
 | Афросинья Федорова | Afrosinya Fedorova |  |
+| Барис Костянтинов | Baris Kostyantinov |  |
 | Беатриса Николаевна Неустроева | Beatrisa Nikolaevna Neustroeva | Неустроева Беатриса Николаевна |
 | Борис Григорьевич Горшков | Boris Grigoryevich | Горшков Борис Григорьевич |
 | Борис Иванов | Boris Ivanov |  |
 | Борис Иванов Бутузов | Boris Ivanov Butuzov | Бутузов Борис Иванов |
 | Борис Иванович Немыкин | Boris Ivanovich Nemykin | Немыкин Борис Иванович |
+| Борис Константинов | Boris Konstantinov |  |
 | Борис Неустроев | Boris Neustroev |  |
 | Борис Петрович Ломанов | Boris Petrovich Lomanov | Ломанов Борис Петрович |
 | Борис Степанович Барышников | Boris Stepanovich Baryshnikov | Барышников Борис Степанович |
@@ -3075,6 +3079,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Прокопий Никифорович | Prokopiy Nikiforovich |  |
 | Прокопий Петрович Неустроев | Prokopiy Petrovich Neustroev | Неустроев Прокопий Петрович |
 | Прокопий Трифонович Пирожков | Prokopiy Trifonovich Pirozhkov | Пирожков Прокопий Трифонович |
+| Прокофей | Prokofey |  |
+| Прокофей Борисович | Prokofey Borisovich |  |
 | Прокофий Иванович Немыкин | Prokofiy Ivanovich Nemykin | Немыкин Прокофий Иванович |
 | Просковья Борисовна | Proskovya Borisovna |  |
 | Просковья Ивановна Немыкина | Proskovya Ivanovna Nemykina | Немыкина Просковья Ивановна |
@@ -3573,12 +3579,14 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федора Давыдовна | Fedora Davydovna |  |
 | Федора Лаврентьева | Fedora Lavrentyeva |  |
 | Федора Михаилова | Fedora Mikhailova |  |
+| Федора Михайлова | Fedora Mikhaylova |  |
 | Федора Степанова | Fedora Stepanova |  |
 | Федора Филиппова | Fedora Filippova |  |
 | Федосей Иванов | Fedosey Ivanov |  |
 | Федосей Иванович Неустроев | Fedosey Ivanovich Neustroev | Неустроев Федосей Иванович |
 | Федосия Арсенова | Fedosija Arsjenova |  |
 | Федосия Петровна | Fedosiya Petrovna |  |
+| Федосья | Fedosya |  |
 | Федосья Иванова | Fedosya Ivanova |  |
 | Федосья Ивановна Немыкина | Fedosya Ivanovna Nemykina | Немыкина Федосья Ивановна |
 | Федосья Матвеевна Немыкина | Fedosya Matveevna Nemykina | Немыкина Федосья Матвеевна |
@@ -3586,6 +3594,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федосья Петрова | Fedosya Petrova |  |
 | Федосья Пимоновна Неустроева | Fedosya Pimonovna Neustroeva | Неустроева Федосья Пимоновна |
 | Федосья Семенова | Fedosya Semenova |  |
+| Федосья Филиппова | Fedosya Filippova |  |
 | Федот Дмитриевич | Fedot Dmitrievich |  |
 | Федот Дмитриевич Некрасов | Fedot Dmitrievich Nekrasov | Некрасов Федот Дмитриевич |
 | Федот Казмин | Fedot Kazmin |  |
@@ -3639,6 +3648,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ферапонт Ефимов | Ferapont Efimov |  |
 | Филат Миронов | Filat Mironov |  |
 | Филимон Савельев | Filimon Savelyev |  |
+| Филип Афанасьев | Filip Afanasyev |  |
+| Филип Афонасев | Filip Afonasev |  |
 | Филип Афонасьев | Filip Afonasyev |  |
 | Филип Родионов | Filip Rodionov |  |
 | Филип Фёдоров Меринов | Filip Fyodorov Merinov | Меринов Филип Фёдоров |

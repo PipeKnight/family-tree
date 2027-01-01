@@ -120770,6 +120770,13 @@
 1 NOTE В 1753 году в одном дворе дважды записаны Филип и Агрепена с разными возрастами. Не установлено, какие строки относятся к этой паре.
 1 SOUR @S9240@
 2 PAGE Л. 363–363 об., № 109, м. 526 и 530, ж. 550 и 554
+1 ASSO @I9419@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9247@
+2 SOUR @S9245@
+2 SOUR @S9237@
+2 NOTE Дочь Федора и приёмыш Борис в части Замыцких. В 1750 году Борис с Екатериной у Филиппа. В 1742 году жена Агафия вместо Агрипены, Филиппу 63 вместо ожидаемых 50. Сверить в ревизии.
 0 @I9373@ INDI
 1 NAME Агрепена Павлова
 2 GIVN Агрепена Павлова
@@ -120889,6 +120896,12 @@
 2 SOUR @S9240@
 2 SOUR @S9241@
 2 NOTE В Щиголевой есть дочь Филиппа, девяти лет в 1740 году. В 1748 году жене Моксима 18 лет вместо ожидаемых 17. В 1753 году ей 28 вместо 22. Отца невесты и брак нужно проверить.
+1 ASSO @I9421@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9247@
+2 SOUR @S9245@
+2 NOTE В части Замыцких Федора при Филиппе Афонасеве. Возраст 14 вместо ожидаемых 11 лет. Расходятся имя жены и возраст отца. Проверить по браку и ревизии.
 0 @I9375@ INDI
 1 NAME Кирила
 2 GIVN Кирила
@@ -121237,6 +121250,13 @@
 2 SOUR @S9241@
 2 SOUR @S9239@
 2 NOTE Совпадают возраст по годам (25 в 1740, 26 в 1741, 32 в 1747), имя отца и двор с Федором Сысоевым и его женой. В 1740–1741 годах рядом Ефимия, с 1747 года Федора. Проверить выбытие Ефимии и венчание с Федорой Михаиловой.
+1 ASSO @I9417@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9247@
+2 SOUR @S9238@
+2 SOUR @S9241@
+2 NOTE Рядом с Сысоевыми Дмитрий с Федорой Михайловой. У мужа в 1742 году нет отчества, возраст и помета о детях противоречат отождествлению. Сверить по ревизии.
 0 @I9382@ INDI
 1 NAME Федора Михаилова
 2 GIVN Федора Михаилова
@@ -121274,6 +121294,12 @@
 2 NOTE В 1748 году указан возраст 32 года, около 1716 года рождения.
 2 SOUR @S9241@
 3 PAGE Л. 304 об., двор 57, ж. 302
+1 ASSO @I9418@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9247@
+2 SOUR @S9241@
+2 NOTE У Федоры Михайловой муж Дмитрий, рядом Сысоев с Марией. Расходится возраст, отчество мужа в 1742 году не указано. Нужна запись о браке.
 0 @I9383@ INDI
 1 NAME Максим Артемьев
 2 GIVN Максим Артемьев
@@ -122150,6 +122176,13 @@
 1 SOUR @S9239@
 2 PAGE Л. 357, двор 38, м. 173, возраст 44
 1 NOTE В 1740 году «у них племянник». Кто именно его дядя или тётя, не указано. Сопоставление по жене, детям и повторению в одном дворе с Дмитрием. Возраст в 1747 и 1748 годах 42 вместо ожидаемых 38 и 39.
+1 ASSO @I9414@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9247@
+2 SOUR @S9246@
+2 SOUR @S9241@
+2 NOTE Совпадают имя, отчество, жена Мария, позднее сын Иван и соседство с Дмитрием. Возраст расходится. Проверить по второй ревизии.
 0 @I9409@ INDI
 1 NAME Марья Григорева
 2 GIVN Марья Григорева
@@ -122408,4 +122441,608 @@
 1 TITL ЦГА Москвы, ф. 203, оп. 747, д. 29, л. 826 об. Щиголева, 1740 год, двор 24
 1 PUBL Никольская церковь на Луже, роспись двора 21 Филиппа и соседей. Л. 827 начинается с Никонова. Родственные пометы при Леоне, Иване и вдове требуют отдельной сверки.
 1 NOTE https://ya.ru/archive/catalog/f1ea7c43-2824-4cf5-9daa-8670e2e7c145/834
+0 @I9414@ INDI
+1 NAME Феодор Сысоев
+2 GIVN Феодор Сысоев
+2 ROMN Feodor Sysoev
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Sysoev
+2 SOUR @S9247@
+3 PAGE Л. 230 об., кадр 236, двор 39, м. 147
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9127@
+1 FAMS @F9128@
+1 SOUR @S9247@
+2 PAGE Л. 230 об., кадр 236, двор 39, м. 147
+1 BIRT
+2 DATE ABT 1696
+2 NOTE По возрасту в росписи 1742 года (46). Место рождения неизвестно.
+2 SOUR @S9247@
+3 PAGE Л. 230 об., кадр 236, двор 39, м. 147
+1 NOTE После слов о детях записаны Иван и Дмитрий. У Дмитрия читается 44 при 46 годах у Феодора. Отцовство по отношению к Дмитрию не установлено.
+1 ASSO @I9408@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9247@
+2 SOUR @S9246@
+2 SOUR @S9241@
+2 NOTE Совпадают имя, отчество, жена Мария, позднее сын Иван и соседство с Дмитрием. Возраст расходится. Проверить по второй ревизии.
+0 @I9415@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+2 SOUR @S9247@
+3 PAGE Л. 230 об., кадр 236, двор 39, ж. 145
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9127@
+1 SOUR @S9247@
+2 PAGE Л. 230 об., кадр 236, двор 39, ж. 145
+1 BIRT
+2 DATE ABT 1697
+2 NOTE По возрасту в росписи 1742 года (45). Место рождения неизвестно.
+2 SOUR @S9247@
+3 PAGE Л. 230 об., кадр 236, двор 39, ж. 145
+0 @I9416@ INDI
+1 NAME Иван
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+2 SOUR @S9247@
+3 PAGE Л. 230 об., кадр 236, двор 39, м. 148
+1 NAME Иван Федорович
+2 TYPE aka
+2 GIVN Иван Федорович
+2 ROMN Ivan Fedorovich
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fedorovich
+2 SOUR @S9247@
+3 PAGE Л. 230 об., кадр 236, двор 39, м. 148
+2 NOTE Отчество для поиска по записи отца.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9128@
+1 SOUR @S9247@
+2 PAGE Л. 230 об., кадр 236, двор 39, м. 148
+1 BIRT
+2 DATE ABT 1738
+2 NOTE По возрасту в росписи 1742 года (4). Место рождения неизвестно.
+2 SOUR @S9247@
+3 PAGE Л. 230 об., кадр 236, двор 39, м. 148
+0 @I9417@ INDI
+1 NAME Дмитрей
+2 GIVN Дмитрей
+2 ROMN Dmitrey
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitrey
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9129@
+1 SOUR @S9247@
+1 ASSO @I9381@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9247@
+2 SOUR @S9238@
+2 SOUR @S9241@
+0 @I9418@ INDI
+1 NAME Федора Михайлова
+2 GIVN Федора Михайлова
+2 ROMN Fedora Mikhaylova
+3 TYPE Cyrillic transliteration
+3 GIVN Fedora Mikhaylova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9129@
+1 SOUR @S9247@
+1 ASSO @I9382@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9247@
+2 SOUR @S9241@
+0 @I9419@ INDI
+1 NAME Филип Афонасев
+2 GIVN Филип Афонасев
+2 ROMN Filip Afonasev
+3 TYPE Cyrillic transliteration
+3 GIVN Filip Afonasev
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, м. 182
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9130@
+1 FAMS @F9131@
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, м. 182
+1 BIRT
+2 DATE ABT 1679
+2 NOTE По возрасту в росписи 1742 года (63). Место рождения неизвестно.
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, м. 182
+1 ASSO @I9372@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9247@
+2 SOUR @S9245@
+2 SOUR @S9237@
+2 NOTE Дочь Федора и приёмыш Борис в части Замыцких. В 1750 году Борис с Екатериной у Филиппа. В 1742 году жена Агафия вместо Агрипены, Филиппу 63 вместо ожидаемых 50. Сверить в ревизии.
+1 ASSO @I9425@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9248@
+2 SOUR @S9247@
+2 NOTE Оба списка 1742 года называют Филиппа в части Замыцких. Различаются дочь и состав семьи, возраст и соседние строки. Проверить по сказке.
+0 @I9420@ INDI
+1 NAME Агафия
+2 GIVN Агафия
+2 ROMN Agafiya
+3 TYPE Cyrillic transliteration
+3 GIVN Agafiya
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, ж. 184
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9130@
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, ж. 184
+1 BIRT
+2 DATE ABT 1681
+2 NOTE По возрасту в росписи 1742 года (61). Место рождения неизвестно.
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, ж. 184
+0 @I9421@ INDI
+1 NAME Федора
+2 GIVN Федора
+2 ROMN Fedora
+3 TYPE Cyrillic transliteration
+3 GIVN Fedora
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, ж. 185
+1 NAME Федора Филиппова
+2 TYPE aka
+2 GIVN Федора Филиппова
+2 ROMN Fedora Filippova
+3 TYPE Cyrillic transliteration
+3 GIVN Fedora Filippova
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, ж. 185
+2 NOTE Отчество для поиска по записи отца.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9131@
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, ж. 185
+1 BIRT
+2 DATE ABT 1728
+2 NOTE По возрасту в росписи 1742 года (14). Место рождения неизвестно.
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, ж. 185
+1 NOTE В 1742 году 14 лет. Отчество для поиска по отцу. Связь с женой Максима или Макара не установлена.
+1 ASSO @I9374@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9247@
+2 SOUR @S9245@
+2 NOTE В части Замыцких Федора при Филиппе Афонасеве. Возраст 14 вместо ожидаемых 11 лет. Расходятся имя жены и возраст отца. Проверить по браку и ревизии.
+0 @I9422@ INDI
+1 NAME Барис Костянтинов
+2 GIVN Барис Костянтинов
+2 ROMN Baris Kostyantinov
+3 TYPE Cyrillic transliteration
+3 GIVN Baris Kostyantinov
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, м. 183
+1 NAME Борис Константинов
+2 TYPE aka
+2 GIVN Борис Константинов
+2 ROMN Boris Konstantinov
+3 TYPE Cyrillic transliteration
+3 GIVN Boris Konstantinov
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, м. 183
+2 NOTE Современная форма для поиска.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9130@
+2 PEDI other
+1 FAMS @F9132@
+1 FAMS @F9133@
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, м. 183
+1 BIRT
+2 DATE ABT 1721
+2 NOTE По возрасту в росписи 1742 года (21). Место рождения неизвестно.
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, м. 183
+1 NOTE Перед именем читается «приемыш». Назван в хозяйстве Филиппа. Кровное родство и юридическое усыновление не установлены. Отчество разнесено по двум строкам.
+0 @I9423@ INDI
+1 NAME Катерина
+2 GIVN Катерина
+2 ROMN Katerina
+3 TYPE Cyrillic transliteration
+3 GIVN Katerina
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, ж. 186
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9132@
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, ж. 186
+1 BIRT
+2 DATE ABT 1714
+2 NOTE По возрасту в росписи 1742 года (28). Место рождения неизвестно.
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, ж. 186
+0 @I9424@ INDI
+1 NAME Прокофей
+2 GIVN Прокофей
+2 ROMN Prokofey
+3 TYPE Cyrillic transliteration
+3 GIVN Prokofey
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, м. 184
+1 NAME Прокофей Борисович
+2 TYPE aka
+2 GIVN Прокофей Борисович
+2 ROMN Prokofey Borisovich
+3 TYPE Cyrillic transliteration
+3 GIVN Prokofey Borisovich
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, м. 184
+2 NOTE Отчество для поиска по записи отца.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9133@
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, м. 184
+1 BIRT
+2 DATE ABT 1736
+2 NOTE По возрасту в росписи 1742 года (6). Место рождения неизвестно.
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, м. 184
+1 NOTE После жены Бориса записан сын Прокофей. Разница возрастов с Борисом всего 15 лет. Проверить возраст и запись о рождении.
+0 @I9425@ INDI
+1 NAME Филип Афанасьев
+2 GIVN Филип Афанасьев
+2 ROMN Filip Afanasyev
+3 TYPE Cyrillic transliteration
+3 GIVN Filip Afanasyev
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, м. 192
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9134@
+1 FAMS @F9135@
+1 SOUR @S9248@
+2 PAGE Л. 702 об., кадр 708, двор 32, м. 192
+1 BIRT
+2 DATE ABT 1676
+2 NOTE По возрасту в росписи 1742 года (66). Место рождения неизвестно.
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, м. 192
+1 ASSO @I9419@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9248@
+2 SOUR @S9247@
+2 NOTE Оба списка 1742 года называют Филиппа в части Замыцких. Различаются дочь и состав семьи, возраст и соседние строки. Проверить по сказке.
+1 ASSO @I9431@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9249@
+2 SOUR @S9248@
+2 NOTE Совпадают Филипп, Агафья, вдова Екатерина и Марфа. У дочери Федосьи указаны резко различные возрасты. Проверить по ревизии.
+0 @I9426@ INDI
+1 NAME Агафья
+2 GIVN Агафья
+2 ROMN Agafya
+3 TYPE Cyrillic transliteration
+3 GIVN Agafya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9134@
+1 SOUR @S9248@
+0 @I9427@ INDI
+1 NAME Федосья
+2 GIVN Федосья
+2 ROMN Fedosya
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosya
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, ж. 202
+1 NAME Федосья Филиппова
+2 TYPE aka
+2 GIVN Федосья Филиппова
+2 ROMN Fedosya Filippova
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosya Filippova
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, ж. 202
+2 NOTE Отчество для поиска по записи отца.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 FAMC @F9135@
+1 SOUR @S9248@
+2 PAGE Л. 702 об., кадр 708, двор 32, ж. 202
+1 BIRT
+2 DATE ABT 1719
+2 NOTE По возрасту в росписи 1742 года (23). Место рождения неизвестно.
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, ж. 202
+1 NOTE Чтение Федосья предположительно. В соседнем деле в другом списке у Филиппа записана Федора 14 лет. Не отождествлены.
+0 @I9428@ INDI
+1 NAME Екатерина
+2 GIVN Екатерина
+2 ROMN Ekaterina
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, ж. 203
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9134@
+2 PEDI other
+1 SOUR @S9248@
+2 PAGE Л. 702 об., кадр 708, двор 32, ж. 203
+1 BIRT
+2 DATE ABT 1719
+2 NOTE По возрасту в росписи 1742 года (23). Место рождения неизвестно.
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, ж. 203
+1 NOTE Невестка, вдова. Имя мужа не приведено. Следом идут Марфа и Трофим. Их родственные связи по этому фрагменту не уточняются.
+0 @I9429@ INDI
+1 NAME Марфа
+2 GIVN Марфа
+2 ROMN Marfa
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, ж. 204
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9134@
+2 PEDI other
+1 SOUR @S9248@
+2 PAGE Л. 702 об., кадр 708, двор 32, ж. 204
+1 BIRT
+2 DATE ABT 1739
+2 NOTE По возрасту в росписи 1742 года (3). Место рождения неизвестно.
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, ж. 204
+1 NOTE Запись после вдовы Екатерины, «дочь». К кому относится помета, не установлено.
+0 @I9430@ INDI
+1 NAME Трофим
+2 GIVN Трофим
+2 ROMN Trofim
+3 TYPE Cyrillic transliteration
+3 GIVN Trofim
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, м. 193
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9134@
+2 PEDI other
+1 SOUR @S9248@
+2 PAGE Л. 702 об., кадр 708, двор 32, м. 193
+1 BIRT
+2 DATE ABT 1740
+2 NOTE По возрасту в росписи 1742 года (2). Место рождения неизвестно.
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, м. 193
+1 NOTE После Марфы, «сын». К кому относится помета, не установлено.
+0 @I9431@ INDI
+1 NAME Филип Афонасев
+2 GIVN Филип Афонасев
+2 ROMN Filip Afonasev
+3 TYPE Cyrillic transliteration
+3 GIVN Filip Afonasev
+2 SOUR @S9249@
+3 PAGE Л. 517, кадр 520, двор 36, м. 184
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9136@
+1 FAMS @F9137@
+1 SOUR @S9249@
+2 PAGE Л. 517, кадр 520, двор 36, м. 184
+1 BIRT
+2 DATE ABT 1684
+2 NOTE По возрасту в росписи 1744 года (60). Место рождения неизвестно.
+2 SOUR @S9249@
+3 PAGE Л. 517, кадр 520, двор 36, м. 184
+1 ASSO @I9425@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9249@
+2 SOUR @S9248@
+2 NOTE Совпадают Филипп, Агафья, вдова Екатерина и Марфа. У дочери Федосьи указаны резко различные возрасты. Проверить по ревизии.
+0 @I9432@ INDI
+1 NAME Агафья Павлова
+2 GIVN Агафья Павлова
+2 ROMN Agafya Pavlova
+3 TYPE Cyrillic transliteration
+3 GIVN Agafya Pavlova
+2 SOUR @S9249@
+3 PAGE Л. 517, кадр 520, двор 36, ж. 190
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9136@
+1 SOUR @S9249@
+2 PAGE Л. 517, кадр 520, двор 36, ж. 190
+1 BIRT
+2 DATE ABT 1683
+2 NOTE По возрасту в росписи 1744 года (61). Место рождения неизвестно.
+2 SOUR @S9249@
+3 PAGE Л. 517, кадр 520, двор 36, ж. 190
+0 @I9433@ INDI
+1 NAME Федосья Филиппова
+2 GIVN Федосья Филиппова
+2 ROMN Fedosya Filippova
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosya Filippova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 FAMC @F9137@
+1 SOUR @S9249@
+0 @F9127@ FAM
+1 HUSB @I9414@
+1 WIFE @I9415@
+1 _STATUS CONFIRMED
+1 SOUR @S9247@
+2 PAGE Л. 230 об., кадр 236, двор 39, м. 147
+1 SOUR @S9247@
+2 PAGE Л. 230 об., кадр 236, двор 39, ж. 145
+0 @F9128@ FAM
+1 HUSB @I9414@
+1 CHIL @I9416@
+2 SOUR @S9247@
+3 PAGE Л. 230 об., кадр 236, двор 39, м. 148
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Запись о ребёнке при отце. Мать отдельно не названа.
+1 SOUR @S9247@
+2 PAGE Л. 230 об., кадр 236, двор 39, м. 147
+0 @F9129@ FAM
+1 HUSB @I9417@
+1 WIFE @I9418@
+1 _STATUS CONFIRMED
+1 SOUR @S9247@
+2 PAGE Л. 230 об., кадр 236, двор 39, м. 149
+1 SOUR @S9247@
+2 PAGE Л. 230 об., кадр 236, двор 39, ж. 146
+0 @F9130@ FAM
+1 HUSB @I9419@
+1 WIFE @I9420@
+1 CHIL @I9422@
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, м. 183
+1 _STATUS CONFIRMED
+1 NOTE Борис указан как приёмыш. Только принадлежность к хозяйству.
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, м. 182
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, ж. 184
+0 @F9131@ FAM
+1 HUSB @I9419@
+1 CHIL @I9421@
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, ж. 185
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Запись о ребёнке при отце. Мать отдельно не названа.
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, м. 182
+0 @F9132@ FAM
+1 HUSB @I9422@
+1 WIFE @I9423@
+1 _STATUS CONFIRMED
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, м. 183
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, ж. 186
+0 @F9133@ FAM
+1 HUSB @I9422@
+1 CHIL @I9424@
+2 SOUR @S9247@
+3 PAGE Л. 232, кадр 237, двор 51, м. 184
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Запись о ребёнке при отце. Мать отдельно не названа.
+1 SOUR @S9247@
+2 PAGE Л. 232, кадр 237, двор 51, м. 183
+0 @F9134@ FAM
+1 HUSB @I9425@
+1 WIFE @I9426@
+1 CHIL @I9428@
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, ж. 203
+1 CHIL @I9429@
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, ж. 204
+1 CHIL @I9430@
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, м. 193
+1 _STATUS CONFIRMED
+1 NOTE Екатерина, Марфа и Трофим записаны в том же хозяйстве. Биологического родства эта помета не задаёт.
+1 SOUR @S9248@
+2 PAGE Л. 702 об., кадр 708, двор 32, м. 192
+1 SOUR @S9248@
+2 PAGE Л. 702 об., кадр 708, двор 32, ж. 201
+0 @F9135@ FAM
+1 HUSB @I9425@
+1 CHIL @I9427@
+2 SOUR @S9248@
+3 PAGE Л. 702 об., кадр 708, двор 32, ж. 202
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Запись о ребёнке при отце. Мать отдельно не названа.
+1 SOUR @S9248@
+2 PAGE Л. 702 об., кадр 708, двор 32, м. 192
+0 @F9136@ FAM
+1 HUSB @I9431@
+1 WIFE @I9432@
+1 _STATUS CONFIRMED
+1 SOUR @S9249@
+2 PAGE Л. 517, кадр 520, двор 36, м. 184
+1 SOUR @S9249@
+2 PAGE Л. 517, кадр 520, двор 36, ж. 190
+0 @F9137@ FAM
+1 HUSB @I9431@
+1 CHIL @I9433@
+2 SOUR @S9249@
+3 PAGE Л. 517 об., кадр 521, двор 36, ж. 191
+1 _STATUS CONFIRMED
+1 _OTHER_PARENT UNKNOWN
+1 NOTE Запись о ребёнке при отце. Мать отдельно не названа.
+1 NOTE В строке дочери читается предположительно Федосья. В поисковой форме Филиппова дано как отчество по имени отца.
+1 SOUR @S9249@
+2 PAGE Л. 517, кадр 520, двор 36, м. 184
+0 @S9247@ SOUR
+1 TITL ЦГА Москвы, ф. 203, оп. 747, д. 78. Никольская церковь на Луже, 1742 год
+1 PUBL Исповедная роспись. Л. 230 об. и 232, дворы 39 и 51. Сверено по изображению. Номера дворов и состав семей в разных списках расходятся.
+1 NOTE https://ya.ru/archive/catalog/c009d263-9a24-4d3f-85de-25e3539a3269/230
+1 NOTE https://ya.ru/archive/catalog/c009d263-9a24-4d3f-85de-25e3539a3269/235
+1 NOTE https://ya.ru/archive/catalog/c009d263-9a24-4d3f-85de-25e3539a3269/236
+1 NOTE https://ya.ru/archive/catalog/c009d263-9a24-4d3f-85de-25e3539a3269/237
+0 @S9248@ SOUR
+1 TITL ЦГА Москвы, ф. 203, оп. 747, д. 77. Никольская церковь на Луже, 1742 год
+1 PUBL Исповедная роспись. Л. 702–702 об., двор 32. Сверено по изображению. Номера дворов и состав семей в разных списках расходятся.
+1 NOTE https://ya.ru/archive/catalog/c8e4d765-457c-427a-8ecc-a92d2b77d13f/698
+1 NOTE https://ya.ru/archive/catalog/c8e4d765-457c-427a-8ecc-a92d2b77d13f/707
+1 NOTE https://ya.ru/archive/catalog/c8e4d765-457c-427a-8ecc-a92d2b77d13f/708
+0 @S9249@ SOUR
+1 TITL ЦГА Москвы, ф. 203, оп. 747, д. 100. Никольская церковь на Луже, 1744 год
+1 PUBL Исповедная роспись. Л. 517–517 об., двор 36. Сверено по изображению. Номера дворов и состав семей в разных списках расходятся.
+1 NOTE https://ya.ru/archive/catalog/ecb9a829-d36a-4e03-89e8-747df0218ce5/512
+1 NOTE https://ya.ru/archive/catalog/ecb9a829-d36a-4e03-89e8-747df0218ce5/520
+1 NOTE https://ya.ru/archive/catalog/ecb9a829-d36a-4e03-89e8-747df0218ce5/521
 0 TRLR
