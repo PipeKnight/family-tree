@@ -94,6 +94,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Акилина Артемонова | Akilina Artemonova |  |
 | Акилина Васильева Сапожникова | Akilina Vasilyeva Sapozhnikova | Сапожникова Акилина Васильева |
 | Акилина Егорова | Akilina Egorova |  |
+| Акилина Иванова | Akilina Ivanova |  |
 | Акилина Митрофанова | Akilina Mitrofanova |  |
 | Акилина Михайлова | Akilina Mikhailova |  |
 | Акилина Никифорова | Akilina Nikiforova |  |
@@ -101,6 +102,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Акилина Стефанова | Akilina Stefanova |  |
 | Акилина Тимофеева | Akilina Timofeyeva |  |
 | Акилина Тимофеевна Ломанова | Akilina Timofeyevna | Ломанова Акилина Тимофеевна |
+| Аким Лукин | Akim Lukin |  |
 | Аким Нефедов | Akim Nefedov |  |
 | Аксений Игнатиев Ждановских | Akseniy Ignatiev Zhdanovskikh | Ждановских Аксений Игнатиев |
 | Аксиния Петрова Горячева | Aksiniya Petrova Goryacheva | Горячева Аксиния Петрова |
@@ -160,6 +162,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Константинович Бессонов | Aleksandr Konstantinovich Bessonov | Бессонов Александр Константинович |
 | Александр Ларионов | Aleksandr Larionov |  |
 | Александр Леонидович Арсенов | Aleksandr Leonidovich Arsenov | Арсенов Александр Леонидович |
+| Александр Лукин | Aleksandr Lukin |  |
 | Александр Максимов Масленников | Aleksandr Maksimov Maslennikov | Масленников Александр Максимов |
 | Александр Максимович Мальков | Aleksandr Maksimovich Malkov | Мальков Александр Максимович |
 | Александр Максимович Маслеников | Aleksandr Maksimovich Maslenikov | Маслеников Александр Максимович |
@@ -746,6 +749,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василиса Зиновьева | Vasilisa Zinovyeva |  |
 | Василиса Федорова | Vasilisa Fedorova |  |
 | Васса | Vassa |  |
+| Васса Акимова | Vassa Akimova |  |
 | Васса Алексиева | Vassa Aleksieva |  |
 | Васса Евфимова | Vassa Evfimova |  |
 | Васса Емелианова | Vassa Emelianova |  |
@@ -979,6 +983,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дарья Иванова Меринова | Darya Ivanova Merinova | Меринова Дарья Иванова |
 | Дарья Кондратьева | Darya Kondrateva |  |
 | Дарья Константиновна Ломанова | Darya Konstantinovna Lomanova | Ломанова Дарья Константиновна |
+| Дарья Лукина | Darya Lukina |  |
 | Дарья Мироновна | Darya Mironovna |  |
 | Дарья Семеновна | Darya Semenovna |  |
 | Дарья Семёнова | Darya Semyonova |  |
@@ -1751,6 +1756,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Константин Григорьевич Неустроев | Konstantin Grigorjevitš Neustrojev | Неустроев Константин Григорьевич |
 | Константин Дорофеев Пирожков | Konstantin Dorofeev Pirozhkov | Пирожков Константин Дорофеев |
 | Константин Иванович Сурков | Konstantin Ivanovich | Сурков Константин Иванович |
+| Константин Лукин | Konstantin Lukin |  |
 | Константин Осипов Масленников | Konstantin Osipov Maslennikov | Масленников Константин Осипов |
 | Константин Поляков | Konstantin Polyakov |  |
 | Константин Семикастнов | Konstantin Semikastnov |  |
@@ -1854,6 +1860,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Лука Парфенович Неустроев | Luka Parfenovich Neustroev | Неустроев Лука Парфенович |
 | Лука Симеонович | Luka Simeonovich |  |
 | Лука Филиппов Черепанов | Luka Filippov Cherepanov | Черепанов Лука Филиппов |
+| Лука Фомин | Luka Fomin |  |
 | Лукерия Мануйлова | Lukeriya Manuylova |  |
 | Лукерья Васильева | Lukerya Vasilyeva |  |
 | Лукерья Григорьевна Мельникова | Lukerya Grigorevna Melnikova | Мельникова Лукерья Григорьевна |
@@ -2034,6 +2041,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марфа Ильина | Marfa Ilyina |  |
 | Марфа Карпова Жданова | Marfa Karpova Zhdanova | Жданова Марфа Карпова |
 | Марфа Константиновна Ломанова | Marfa Konstantinovna Lomanova | Ломанова Марфа Константиновна |
+| Марфа Ларионова | Marfa Larionova |  |
 | Марфа Михайлова | Marfa Mikhaylova |  |
 | Марфа Петрова | Marfa Petrova |  |
 | Марфа Петровна | Marfa Petrovna |  |
@@ -2246,6 +2254,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Назар Еремеевич | Nazar Eremeevich |  |
 | Настасия Трофимовна | Nastasiya Trofimovna |  |
 | Настасья | Nastasya |  |
+| Настасья Акимова | Nastasya Akimova |  |
 | Настасья Артемьева | Nastasya Artemyeva |  |
 | Настасья Иванова | Nastasya Ivanova |  |
 | Настасья Тимофеева | Nastasya Timofeeva |  |
@@ -2270,6 +2279,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Наталия Фёдоровна Глинских | Nataliya Fyodorovna Glinskikh | Глинских Наталия Фёдоровна |
 | Наталия Фёдоровна Ломанова | Nataliya Fyodorovna | Ломанова Наталия Фёдоровна |
 | Наталья | Natalya |  |
+| Наталья Акимова | Natalya Akimova |  |
 | Наталья Александрова |  |  |
 | Наталья Александрова | Natalya Aleksandrova |  |
 | Наталья Андриановна Глинских | Natalya Andrianovna Glinskikh | Глинских Наталья Андриановна |
@@ -2562,6 +2572,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагея Неустроева | Pelageya Neustroeva |  |
 | Пелагея Николаева | Pelageya Nikolaeva |  |
 | Пелагея Никоновна Неустроева | Pelageya Nikonovna Neustroeva | Неустроева Пелагея Никоновна |
+| Пелагея Осипова | Pelageya Osipova |  |
 | Пелагея Романовна | Pelageya Romanovna |  |
 | Пелагея Сергиевна Кулагина | Pelageya Sergievna | Кулагина Пелагея Сергиевна |
 | Пелагея Тимофеева | Pelageya Timofeyeva |  |
@@ -3113,6 +3124,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федот Дмитриевич | Fedot Dmitrievich |  |
 | Федот Дмитриевич Некрасов | Fedot Dmitrievich Nekrasov | Некрасов Федот Дмитриевич |
 | Федот Казмин | Fedot Kazmin |  |
+| Федот Лукин | Fedot Lukin |  |
 | Федот Потапович | Fedot Potapovich |  |
 | Федот Стефанов Маслеников | Fedot Stefanov Maslenikov | Маслеников Федот Стефанов |
 | Фекла Васильева | Fekla Vasilyeva |  |
@@ -3170,6 +3182,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Филиция | Filitsiya |  |
 | Фиона Федорова | Fiona Fedorova |  |
 | Фиония Дмитриевна Некрасова | Fioniya Dmitrievna Nekrasova | Некрасова Фиония Дмитриевна |
+| Фома Васильев | Foma Vasilyev |  |
 | Фома Тимофеевич Арсенов | Foma Timofeyevich Arsenov | Арсенов Фома Тимофеевич |
 | Фома Федосеевич Неустроев | Foma Fedoseevich Neustroev | Неустроев Фома Федосеевич |
 | Фома Федотов Рышков | Foma Fedotov Ryshkov | Рышков Фома Федотов |
@@ -3213,6 +3226,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Фёдор Яковлев | Fyodor Yakovlev |  |
 | Фёдор Яковлевич Врясов | Fedor Yakovlevich Vryasov | Врясов Фёдор Яковлевич |
 | Хавронья Данилова | Khavronya Danilova |  |
+| Харитина | Kharitina |  |
+| Харитина Акимова | Kharitina Akimova |  |
 | Харитон | Khariton |  |
 | Харитон Михайлович | Khariton Mikhaylovich |  |
 | Харлампий Карнилов | Harlampiy Karnilov |  |
