@@ -111612,4 +111612,191 @@
 1 PUBL ЦГА Москвы, 203/782/15, кадр 266, муж. № 2. Цифровая копия.
 1 NOTE https://ya.ru/archive/catalog/904093f3-dda7-4407-a661-ee665c941c48/266
 1 NOTE Тот же акт 4 января 1906 г. ст. ст. в другой книге, в распознавании неверный год.
+0 @I9341@ INDI
+1 NAME Сергий Иванов
+2 GIVN Сергий Иванов
+2 ROMN Sergiy Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Sergiy Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9101@
+1 SOUR @S5011@
+0 @I9342@ INDI
+1 NAME Ксения Родионова
+2 GIVN Ксения Родионова
+2 ROMN Kseniya Rodionova
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Rodionova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9101@
+1 SOUR @S5011@
+0 @I9343@ INDI
+1 NAME Гликерия
+2 GIVN Гликерия
+2 ROMN Glikeriya
+3 TYPE Cyrillic transliteration
+3 GIVN Glikeriya
+1 NAME Гликерия Сергиева
+2 TYPE aka
+2 GIVN Гликерия Сергиева
+2 ROMN Glikeriya Sergieva
+3 TYPE Cyrillic transliteration
+3 GIVN Glikeriya Sergieva
+2 NOTE Отчество по имени отца в метрической записи.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9101@
+1 SOUR @S5011@
+2 PAGE ГАКО, Ф-33/6/1358, кадр 90, 1885, жен. № 14, выписка, ст. ст.
+1 BIRT
+2 DATE 18 MAY 1885
+2 SOUR @S5011@
+3 PAGE ГАКО, Ф-33/6/1358, кадр 90, 1885, жен. № 14, выписка, ст. ст.
+2 NOTE По старому стилю 06.05.1885.
+1 CHR
+2 DATE 20 MAY 1885
+2 SOUR @S5011@
+3 PAGE ГАКО, Ф-33/6/1358, кадр 90, 1885, жен. № 14, выписка, ст. ст.
+2 NOTE По старому стилю 08.05.1885.
+1 NOTE Отец рядовой. Место рождения в выписке не указано. Восприемница Аграфена Никитина. Сведений об отце Ксении нет.
+0 @I9344@ INDI
+1 NAME Никита Антонов /Иванов/
+2 GIVN Никита Антонов
+2 SURN Иванов
+2 ROMN Nikita Antonov /Ivanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikita Antonov
+3 SURN Ivanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9102@
+1 SOUR @S5267@
+1 SOUR @S5013@
+1 SOUR @S5013@
+1 SOUR @S5020@
+0 @I9345@ INDI
+1 NAME Гликерия Сергиева
+2 GIVN Гликерия Сергиева
+2 ROMN Glikeriya Sergieva
+3 TYPE Cyrillic transliteration
+3 GIVN Glikeriya Sergieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9102@
+1 SOUR @S5267@
+1 SOUR @S5013@
+1 SOUR @S5020@
+0 @I9346@ INDI
+1 NAME Иоанн
+2 GIVN Иоанн
+2 ROMN Ioann
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+1 NAME Иоанн Никитин
+2 TYPE aka
+2 GIVN Иоанн Никитин
+2 ROMN Ioann Nikitin
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Nikitin
+2 NOTE Отчество по имени отца в метрической записи.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9102@
+1 SOUR @S5267@
+2 PAGE ГАКО, Ф-33/4/564, кадр 852, 1906, муж. № 17, выписка, ст. ст.
+1 BIRT
+2 DATE 14 AUG 1906
+2 SOUR @S5267@
+3 PAGE ГАКО, Ф-33/4/564, кадр 852, 1906, муж. № 17, выписка, ст. ст.
+2 NOTE По старому стилю 01.08.1906.
+1 CHR
+2 DATE 15 AUG 1906
+2 SOUR @S5267@
+3 PAGE ГАКО, Ф-33/4/564, кадр 852, 1906, муж. № 17, выписка, ст. ст.
+2 NOTE По старому стилю 02.08.1906.
+1 DEAT
+2 DATE 20 MAY 1907
+2 SOUR @S5013@
+3 PAGE ГАКО, Ф-33/6/1360, кадр 256, 1907, муж. № 12, выписка, ст. ст.
+2 NOTE По старому стилю 07.05.1907.
+1 BURI
+2 DATE 21 MAY 1907
+1 SOUR @S5013@
+2 PAGE ГАКО, Ф-33/6/1360, кадр 256, 1907, муж. № 12, выписка, ст. ст.
+1 NOTE Лукьяново. В обеих записях назван Никита Антонов Иванов. Возраст девять месяцев согласуется с датами. Восприемники Максим Петров Иванов и Мария Андреева.
+0 @I9347@ INDI
+1 NAME Васса
+2 GIVN Васса
+2 ROMN Vassa
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa
+1 NAME Васса Никитина
+2 TYPE aka
+2 GIVN Васса Никитина
+2 ROMN Vassa Nikitina
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa Nikitina
+2 NOTE Отчество по имени отца в метрической записи.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9102@
+1 SOUR @S5013@
+2 PAGE ГАКО, Ф-33/6/1360, кадр 277, 1908, жен. № 14, выписка, ст. ст.
+1 SOUR @S5020@
+2 PAGE ГАКО, Ф-33/4/568, кадр 647, 1908, жен. № 14, выписка, ст. ст.
+1 BIRT
+2 DATE 31 AUG 1908
+2 SOUR @S5013@
+3 PAGE ГАКО, Ф-33/6/1360, кадр 277, 1908, жен. № 14, выписка, ст. ст.
+2 SOUR @S5020@
+3 PAGE ГАКО, Ф-33/4/568, кадр 647, 1908, жен. № 14, выписка, ст. ст.
+2 NOTE По старому стилю 18.08.1908.
+1 CHR
+2 DATE 1 SEP 1908
+2 SOUR @S5013@
+3 PAGE ГАКО, Ф-33/6/1360, кадр 277, 1908, жен. № 14, выписка, ст. ст.
+2 SOUR @S5020@
+3 PAGE ГАКО, Ф-33/4/568, кадр 647, 1908, жен. № 14, выписка, ст. ст.
+2 NOTE По старому стилю 19.08.1908.
+1 NOTE Лукьяново. Восприемники Захар Васильев Антонов и Аполлинария Яковлева. В смерти одноимённой девочки в 1909 г. у отца другая фамилия.
+0 @F9101@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9341@
+1 WIFE @I9342@
+1 CHIL @I9343@
+2 SOUR @S5011@
+3 PAGE ГАКО, Ф-33/6/1358, кадр 90, 1885, жен. № 14, выписка, ст. ст.
+1 SOUR @S5011@
+2 PAGE ГАКО, Ф-33/6/1358, кадр 90, 1885, жен. № 14, выписка, ст. ст.
+0 @F9102@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9344@
+1 WIFE @I9345@
+1 CHIL @I9346@
+2 SOUR @S5267@
+3 PAGE ГАКО, Ф-33/4/564, кадр 852, 1906, муж. № 17, выписка, ст. ст.
+1 CHIL @I9347@
+2 SOUR @S5013@
+3 PAGE ГАКО, Ф-33/6/1360, кадр 277, 1908, жен. № 14, выписка, ст. ст.
+2 SOUR @S5020@
+3 PAGE ГАКО, Ф-33/4/568, кадр 647, 1908, жен. № 14, выписка, ст. ст.
+1 SOUR @S5267@
+2 PAGE ГАКО, Ф-33/4/564, кадр 852, 1906, муж. № 17, выписка, ст. ст.
+1 SOUR @S5013@
+2 PAGE ГАКО, Ф-33/6/1360, кадр 277, 1908, жен. № 14, выписка, ст. ст.
+1 SOUR @S5020@
+2 PAGE ГАКО, Ф-33/4/568, кадр 647, 1908, жен. № 14, выписка, ст. ст.
 0 TRLR

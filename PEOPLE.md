@@ -793,6 +793,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Васса Матвеева Масленикова | Vassa Matveeva Maslenikova | Масленикова Васса Матвеева |
 | Васса Михаилова | Vassa Mikhailova |  |
 | Васса Михайлова | Vassa Mikhaylova |  |
+| Васса Никитина | Vassa Nikitina |  |
 | Васса Феодорова | Vassa Feodorova |  |
 | Васса Яковлева | Vassa Yakovleva |  |
 | Вениамин Александрович Сидоров |  | Сидоров Вениамин Александрович |
@@ -947,12 +948,14 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Герасим Силонов Клюкин | Gerasim Silonov Klyukin | Клюкин Герасим Силонов |
 | Глафира Семеновна Лупашина | Glafira Semenovna Lupashina | Лупашина Глафира Семеновна |
 | Глафира Семеновна Хохлова | Glafira Semenovna Khokhlova | Хохлова Глафира Семеновна |
+| Гликерия | Glikeriya |  |
 | Гликерия Аврамова | Glikeriya Avramova |  |
 | Гликерия Васильевна Горшкова | Glikeriya Vasilyevna | Горшкова Гликерия Васильевна |
 | Гликерия Евстафиева | Glikeriya Evstafieva |  |
 | Гликерия Ермилова | Glikeriya Ermilova |  |
 | Гликерия Иосифовна Корюкова | Glikeriya Iosifovna Koryukova | Корюкова Гликерия Иосифовна |
 | Гликерия Лаврова | Glikeriya Lavrova |  |
+| Гликерия Сергиева | Glikeriya Sergieva |  |
 | Гликерья Петрова | Glikerya Petrova |  |
 | Глинских | Glinskikh |  |
 | Григорий | Grigoriy |  |
@@ -1713,6 +1716,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иоанн Константинович Ломанов | Ioann Konstantinovich Lomanov | Ломанов Иоанн Константинович |
 | Иоанн Лазаревич Драчев | Ioann Lazarevich Drachev | Драчев Иоанн Лазаревич |
 | Иоанн Матвеевич Меринов | Ioann Matveevich Merinov | Меринов Иоанн Матвеевич |
+| Иоанн Никитин | Ioann Nikitin |  |
 | Иоанн Павлович Глинских | Ioann Pavlovich Glinskikh | Глинских Иоанн Павлович |
 | Иоанн Поляков | Ioann Polyakov |  |
 | Иоанн Степанов | Ioann Stepanov |  |
@@ -2462,6 +2466,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Никанор Фёдоров | Nikanor Fyodorov |  |
 | Никита | Nikita |  |
 | Никита Алексеевич Немыкин | Nikita Alekseevich Nemykin | Немыкин Никита Алексеевич |
+| Никита Антонов Иванов | Nikita Antonov Ivanov | Иванов Никита Антонов |
 | Никита Егорович | Nikita Egorovich |  |
 | Никита Иванов | Nikita Ivanov |  |
 | Никита Иванов Алексеев | Nikita Ivanov Alekseev | Алексеев Никита Иванов |
@@ -3011,6 +3016,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергий Гаврилов Кулагин | Sergiy Gavrilov Kulagin | Кулагин Сергий Гаврилов |
 | Сергий Дмитриев | Sergiy Dmitriev |  |
 | Сергий Евфимович Смирнов | Sergiy Evfimovich Smirnov | Смирнов Сергий Евфимович |
+| Сергий Иванов | Sergiy Ivanov |  |
 | Сергий Иванович Сурков | Sergiy Ivanovich | Сурков Сергий Иванович |
 | Сергий Иларионов | Sergiy Ilarionov |  |
 | Сергий Константинович Ломанов | Sergiy Konstantinovich Lomanov | Ломанов Сергий Константинович |
