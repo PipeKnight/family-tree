@@ -33,6 +33,13 @@ function build(){
   return familyBoard();
 }
 const d=build(),edgeFor=child=>d.edges.find(e=>e.fid===people[child].asChild[0]);
+const bitki=d.edges.find(e=>families[e.fid]?.householdChildren?.includes("p44"));
+assert.equal(families[bitki.fid].status,"confirmed");
+assert.deepEqual(bitki.arrows.filter(a=>a.status==="hypothesis").map(a=>a.child),["p44"]);
+assert.equal(bitki.tentativePaths.length,1);
+const lyuda=bitki.arrows.find(a=>a.child==="p44");
+assert(bitki.tentativePaths[0].endsWith(" L"+[lyuda.x,lyuda.y]));
+assert(!bitki.paths.some(p=>p.endsWith(" L"+[lyuda.x,lyuda.y])));
 const maternal=edgeFor("p52"),paternal=edgeFor("p53");
 assert.deepEqual(new Set(families[maternal.fid].partners),new Set(["p48","p49"]));
 assert.deepEqual(new Set(families[paternal.fid].partners),new Set(["p50","p51"]));
@@ -228,7 +235,7 @@ assert.equal(new Set(ys).size,8);assert.equal(new Set(xs).size,8);
     def test_clearance_is_painted_below_each_familys_evidence_stroke(self):
         page = render.TEMPLATE.read_text(encoding="utf-8")
         graph = page[page.index("function graph()"):page.index("function boardSelection()")]
-        self.assertIn('g.append(svg("path",{d,"class":"wire-clearance"}),svg("path",{d,"class":"wire "+status}))', graph)
+        self.assertIn('g.append(svg("path",{d:tentative?d+" "+tentative:d,"class":"wire-clearance"}),svg("path",{d,"class":"wire "+status}))', graph)
         self.assertIn(".wire.hypothesis", page)
         self.assertIn("stroke-dasharray:", page)
         self.assertIn(".wire.confirmed", page)

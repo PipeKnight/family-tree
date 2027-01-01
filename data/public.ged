@@ -1155,6 +1155,17 @@
 1 SOUR @S8928@
 1 SOUR @S8929@
 1 _IDENTITY BITKI_LYUDMILA
+1 NAME Люда
+2 TYPE aka
+2 GIVN Люда
+2 ROMN Lyuda
+3 TYPE Cyrillic transliteration
+3 GIVN Lyuda
+2 SOUR @S5470@
+1 SOUR @S5470@
+1 SOUR @S5954@
+1 FAMC @F6363@
+2 PEDI other
 0 @I41@ INDI
 1 NAME Валерий Валентинович /Масленников/
 2 GIVN Валерий Валентинович
@@ -50581,21 +50592,6 @@
 2 SOUR @S7763@
 2 SOUR @S7764@
 2 SOUR @S7765@
-0 @I8101@ INDI
-1 NAME Люда
-2 GIVN Люда
-2 ROMN Lyuda
-3 TYPE Cyrillic transliteration
-3 GIVN Lyuda
-1 SEX F
-1 _STATUS CONFIRMED
-1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
-1 SOUR @S5470@
-1 FAMC @F6363@
-2 PEDI other
-1 SOUR @S5954@
-1 _IDENTITY BITKI_LYUDA
 0 @I8102@ INDI
 1 NAME Катя
 2 GIVN Катя
@@ -64069,7 +64065,10 @@
 1 MARR Y
 2 SOUR @S5470@
 3 PAGE Названы супругами. Место и дата заключения брака неизвестны.
-1 CHIL @I8101@
+1 CHIL @I40@
+2 _STATUS HYPOTHESIS
+2 NOTE В газетах старшая дочь названа Людой. Сопоставление с Людмилой Фёдоровной Немыкиной основано на имени матери, селе, возрасте и сведениях об учёбе.
+2 CONT Отчества и даты рождения в газетах нет. Для проверки нужен акт о рождении или наградная анкета матери с данными детей. Родство с Александром по крови не установлено.
 2 SOUR @S5954@
 3 PAGE Люда в числе десяти детей, подписавших письмо маме. Отец в письме не назван.
 2 SOUR @S5470@
