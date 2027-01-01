@@ -1109,6 +1109,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евдокия Матвеева Масленикова | Evdokiya Matveeva Maslenikova | Масленикова Евдокия Матвеева |
 | Евдокия Минеевна Быкова | Evdokiya Mineevna Bykova | Быкова Евдокия Минеевна |
 | Евдокия Минеевна Неустроева | Evdokiya Mineevna Neustroeva | Неустроева Евдокия Минеевна |
+| Евдокия Минеевна Семишева | Evdokiya Mineevna Semisheva | Семишева Евдокия Минеевна |
 | Евдокия Минеевна Терентьева | Evdokiya Mineevna Terenteva | Терентьева Евдокия Минеевна |
 | Евдокия Михайловна Меринова | Evdokiya Mikhaylovna Merinova | Меринова Евдокия Михайловна |
 | Евдокия Михайловна Пирожкова | Evdokiya Mikhaylovna Pirozhkova | Пирожкова Евдокия Михайловна |
@@ -1373,6 +1374,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Андреевич | Ivan Andreevich |  |
 | Иван Андреевич Левин | Ivan Andreevich Levin | Левин Иван Андреевич |
 | Иван Андреевич Молчанов | Ivan Andreevich Molchanov | Молчанов Иван Андреевич |
+| Иван Андреевич Немкин | Ivan Andreevich Nemkin | Немкин Иван Андреевич |
 | Иван Андреевич Неустроев | Ivan Andreevich Neustroev | Неустроев Иван Андреевич |
 | Иван Антонович | Ivan Antonovich |  |
 | Иван Архипович Пирожков | Ivan Arkhipovich Pirozhkov | Пирожков Иван Архипович |
@@ -2278,6 +2280,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Неизвестно Смирнова |  |  |
 | Неизвестно Сумина |  |  |
 | Неизвестно Шабалин |  |  |
+| Немкина | Nemkina |  |
 | Немыкин | Nemykin |  |
 | Немыкина | Nemykina |  |
 | Неонила Ефимова Масленикова | Neonila Efimova Maslenikova | Масленикова Неонила Ефимова |
@@ -2742,6 +2745,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Семен Сидорович Киселев | Semen Sidorovich Kiselev | Киселев Семен Сидорович |
 | Семен Степанович Неустроев | Semen Stepanovich Neustroev | Неустроев Семен Степанович |
 | Семен Степанович Тощаев | Semen Stepanovich Toshchaev | Тощаев Семен Степанович |
+| Семишев | Semishev |  |
+| Семишева | Semisheva |  |
 | Семён | Semyon |  |
 | Семён Аврамов | Semyon Avramov |  |
 | Семён Александров | Semyon Aleksandrov |  |
@@ -3028,6 +3033,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федор | Fedor |  |
 | Федор Алексеевич Никулин | Fedor Alekseevich Nikulin | Никулин Федор Алексеевич |
 | Федор Андреев | Fedor Andreev |  |
+| Федор Андреевич Немкин | Fedor Andreevich Nemkin | Немкин Федор Андреевич |
 | Федор Андрианович Неустроев | Fedor Andrianovich Neustroev | Неустроев Федор Андрианович |
 | Федор Васильев | Fedor Vasilyev |  |
 | Федор Васильевич Немыкин | Fedor Vasilevich Nemykin | Немыкин Федор Васильевич |
@@ -3211,6 +3217,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Юрий Филиппович Отставнов | Yuri Filippovich Otstavnov | Отставнов Юрий Филиппович |
 | Яков | Yakov |  |
 | Яков Алексеевич Палецкий | Yakov Alekseevich Paletskiy | Палецкий Яков Алексеевич |
+| Яков Андреевич Немкин | Yakov Andreevich Nemkin | Немкин Яков Андреевич |
 | Яков Васильев | Yakov Vasilyev |  |
 | Яков Васильевич Беседин | Yakov Vasilevich Besedin | Беседин Яков Васильевич |
 | Яков Григорьев | Yakov Grigoryev |  |

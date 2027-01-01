@@ -189,6 +189,8 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Molotov transit record and Lysva draft index (S8944–S8945). Year only.
+    "@I8731@": {"DATE": "1923"},
     # Zorino, household 470 and the separate military record (S8937–S8940). Years only.
     "@I8727@": {"DATE": "1924"},
     "@I8728@": {"DATE": "1929"},
