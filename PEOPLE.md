@@ -739,6 +739,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Логинович Неустроев | Vasiliy Loginovich Neustroev | Неустроев Василий Логинович |
 | Василий Макарович | Vasiliy Makarovich |  |
 | Василий Макарович Семыкин | Vasiliy Makarovich Semykin | Семыкин Василий Макарович |
+| Василий Максимович | Vasiliy Maksimovich |  |
 | Василий Максимович Глинских | Vasiliy Maksimovich Glinskikh | Глинских Василий Максимович |
 | Василий Маслеников | Vasiliy Maslenikov |  |
 | Василий Минеевич Налимов | Vasiliy Mineevich Nalimov | Налимов Василий Минеевич |
@@ -1090,6 +1091,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Андреевич Молчанов | Dmitriy Andreevich Molchanov | Молчанов Дмитрий Андреевич |
 | Дмитрий Андреевич Неустроев | Dmitriy Andreevich Neustroev | Неустроев Дмитрий Андреевич |
 | Дмитрий Арсенович Неустроев | Dmitriy Arsenovich Neustroev | Неустроев Дмитрий Арсенович |
+| Дмитрий Артемов | Dmitriy Artemov |  |
 | Дмитрий Артемьев | Dmitriy Artemyev |  |
 | Дмитрий Артемьевич Неустроев | Dmitriy Artemyevich Neustroev | Неустроев Дмитрий Артемьевич |
 | Дмитрий Васильевич Неустроев | Dmitriy Vasilyevich Neustroev | Неустроев Дмитрий Васильевич |
@@ -1163,7 +1165,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евгения Родионова | Evgeniya Rodionova |  |
 | Евгения Филиппова Полякова | Evgeniya Filippova Polyakova | Полякова Евгения Филиппова |
 | Евграфия Алексеевна | Evgrafiya Alekseevna |  |
+| Евдокея | Evdokeya |  |
 | Евдокея Васильева Щекалева | Evdokeya Vasilyeva Shchekaleva | Щекалева Евдокея Васильева |
+| Евдокея Максимовна | Evdokeya Maksimovna |  |
 | Евдокея Фёдорова | Evdokeya Fyodorova |  |
 | Евдоким | Evdokim |  |
 | Евдоким Васильев Волков | Evdokim Vasilyev | Волков Евдоким Васильев |
@@ -1523,6 +1527,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Давыдов Фокин | Ivan Davydov Fokin | Фокин Иван Давыдов |
 | Иван Димитриев | Ivan Dimitriev |  |
 | Иван Дмитриев | Ivan Dmitriev |  |
+| Иван Дмитриевич | Ivan Dmitriyevich |  |
 | Иван Дмитриевич Болотов | Ivan Dmitrievich Bolotov | Болотов Иван Дмитриевич |
 | Иван Дмитриевич Горемыкин | Ivan Dmitrievich Goremykin | Горемыкин Иван Дмитриевич |
 | Иван Дмитриевич Лужин | Ivan Dmitrievich Luzhin | Лужин Иван Дмитриевич |
@@ -2047,6 +2052,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Макар Фёдоров Меринов | Makar Fyodorov Merinov | Меринов Макар Фёдоров |
 | Макарий Иванов Лупашин | Makarii Ivanov Lupashin | Лупашин Макарий Иванов |
 | Максим | Maksim |  |
+| Максим Артемов | Maksim Artemov |  |
 | Максим Артемьев | Maksim Artemyev |  |
 | Максим Васил. Мальков | Maksim Vasil. Malkov | Мальков Максим Васил. |
 | Максим Васильев | Maksim Vasilyev |  |
@@ -2191,6 +2197,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марфа Константиновна Ломанова | Marfa Konstantinovna Lomanova | Ломанова Марфа Константиновна |
 | Марфа Лазарева | Marfa Lazareva |  |
 | Марфа Ларионова | Marfa Larionova |  |
+| Марфа Максимовна | Marfa Maksimovna |  |
 | Марфа Михайлова | Marfa Mikhaylova |  |
 | Марфа Никифорова | Marfa Nikiforova |  |
 | Марфа Петрова | Marfa Petrova |  |
@@ -2751,6 +2758,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагея Гаврилова Титова | Pelageya Gavrilova Titova | Титова Пелагея Гаврилова |
 | Пелагея Гавриловна Титова | Pelageya Gavrilovna Titova | Титова Пелагея Гавриловна |
 | Пелагея Даниловна Неустроева | Pelageya Danilovna Neustroeva | Неустроева Пелагея Даниловна |
+| Пелагея Дмитриевна | Pelageya Dmitriyevna |  |
 | Пелагея Евдокимова | Pelageya Evdokimova |  |
 | Пелагея Евфимиевна Шибанова | Pelageya Yefimiyevna | Шибанова Пелагея Евфимиевна |
 | Пелагея Егорова | Pelageya Egorova |  |

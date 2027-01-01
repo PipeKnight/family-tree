@@ -34159,6 +34159,13 @@
 2 SOUR @S5855@
 2 SOUR @S9241@
 2 NOTE По записям 1748 и 1753 годов Федора родилась около 1730 или 1725 года. В 1786 году возраст жены Макара даёт около 1726 года. В Щиголевой муж Максим Артемьев, в Лукьянове Макар Артемьев. Имена мужей и расчётные годы их рождения различаются. Проверить обе семьи в ревизиях.
+1 ASSO @I9392@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9242@
+2 SOUR @S5801@
+2 SOUR @S5855@
+2 NOTE Совпадают имя и отчество женщины, отчество мужа и имя сына Василия близкого возраста. В Щиголевой муж Максим, в выписке Лукьянова Макар. Разница оценок рождения женщины четыре года. Проверить обе семьи в 1782 году.
 0 @I6192@ INDI
 1 NAME Василий
 2 GIVN Василий
@@ -34188,6 +34195,13 @@
 1 NOTE Отчество для поиска образовано по имени отца.
 1 FAMC @F5830@
 1 FAMS @F5831@
+1 ASSO @I9395@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9242@
+2 SOUR @S5801@
+2 SOUR @S5855@
+2 NOTE В 1786 году сыну Максима и Феодоры Филиповой был бы 21 год. В Лукьянове сыну Макара и Федоры Филипповой 22 года. Имена отцов и селения различаются. Сверить отца и сестёр в ревизии 1782 года.
 0 @I6193@ INDI
 1 NAME Устинья
 2 GIVN Устинья
@@ -113161,6 +113175,13 @@
 2 NOTE В 1748 году указан возраст 32 года, около 1716 года рождения.
 2 SOUR @S9241@
 3 PAGE Л. 304 об., двор 57, м. 321
+1 ASSO @I9387@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9242@
+2 SOUR @S9241@
+2 SOUR @S9240@
+2 NOTE В одной деревне Дмитрий Артемов вновь записан перед Максимом Артемовым с Феодорой. Жена другая, возраст расходится. Проверить брак и состав двора по ревизии.
 0 @I9382@ INDI
 1 NAME Федора Михаилова
 2 GIVN Федора Михаилова
@@ -113230,6 +113251,13 @@
 2 NOTE В 1748 году указан возраст 16 лет, около 1732 года рождения.
 2 SOUR @S9241@
 3 PAGE Л. 304 об., двор 57, м. 322
+1 ASSO @I9391@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9242@
+2 SOUR @S9241@
+2 SOUR @S9240@
+2 NOTE Совпадают оба супруга и соседство с Дмитрием Артемовым. По возрастам 1748 и 1753 годов Максиму было бы 38 или 41, в 1770 указано 61. Нужна ревизская сказка.
 0 @I9384@ INDI
 1 NAME Федора Филиппова
 2 GIVN Федора Филиппова
@@ -113284,6 +113312,13 @@
 2 SOUR @S9240@
 2 SOUR @S9241@
 2 NOTE На том же месте после Дмитрия и Федоры до Евсея Данилова записана пара с женой Федорой. Муж в 1748 году Моксим, в 1750 Михаила, в 1753 Максим. Проверить имена и судьбу обеих пар по другим росписям.
+1 ASSO @I9392@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9242@
+2 SOUR @S9241@
+2 SOUR @S9240@
+2 NOTE Имя, отчество, муж и соседство с Дмитрием совпадают. В 1748 году ей 18, в 1770 году 40. Возраст мужа расходится более чем на 20 лет. Проверить по составу двора.
 0 @I9385@ INDI
 1 NAME Михаила
 2 GIVN Михаила
@@ -113376,4 +113411,300 @@
 1 NOTE https://ya.ru/archive/catalog/4ddec9e1-f452-4303-80a7-00f9a75927e6/298
 1 NOTE https://ya.ru/archive/catalog/4ddec9e1-f452-4303-80a7-00f9a75927e6/299
 1 NOTE По изображению. Возрасты нескольких соседних семей повторяют роспись предыдущего года. Имя Елисей и помета о сыне требуют проверки.
+0 @I9387@ INDI
+1 NAME Дмитрий Артемов
+2 GIVN Дмитрий Артемов
+2 ROMN Dmitriy Artemov
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Artemov
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 183
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9118@
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор 43, м. 183
+1 BIRT
+2 DATE ABT 1709
+2 NOTE По возрасту в росписи 1770 года (61). Место рождения не указано.
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 183
+2 NOTE У обоих Артемовых одинаковое чтение возраста 61. Проверить в ревизии. Год рождения приблизительный.
+1 ASSO @I9381@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9242@
+2 SOUR @S9241@
+2 SOUR @S9240@
+2 NOTE В одной деревне Дмитрий Артемов вновь записан перед Максимом Артемовым с Феодорой. Жена другая, возраст расходится. Проверить брак и состав двора по ревизии.
+0 @I9388@ INDI
+1 NAME Марфа Иванова
+2 GIVN Марфа Иванова
+2 ROMN Marfa Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Ivanova
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 183
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 NOTE Чтение имени сомнительно. В расшифровке Марфа, по изображению возможно Мавра. Отчество Иванова. Роль жены и матери прямо указана.
+1 FAMS @F9118@
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор 43, ж. 183
+1 BIRT
+2 DATE ABT 1716
+2 NOTE По возрасту в росписи 1770 года (54). Место рождения не указано.
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 183
+0 @I9389@ INDI
+1 NAME Иван
+2 GIVN Иван
+2 ROMN Ivan
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 184
+1 NAME Иван Дмитриевич
+2 TYPE aka
+2 GIVN Иван Дмитриевич
+2 ROMN Ivan Dmitriyevich
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Dmitriyevich
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 184
+2 NOTE Отчество для поиска образовано по имени отца.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9118@
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор 43, м. 184
+1 BIRT
+2 DATE ABT 1752
+2 NOTE По возрасту в росписи 1770 года (18). Место рождения не указано.
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 184
+0 @I9390@ INDI
+1 NAME Пелагея
+2 GIVN Пелагея
+2 ROMN Pelageya
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 184
+1 NAME Пелагея Дмитриевна
+2 TYPE aka
+2 GIVN Пелагея Дмитриевна
+2 ROMN Pelageya Dmitriyevna
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Dmitriyevna
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 184
+2 NOTE Отчество для поиска образовано по имени отца.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9118@
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор 43, ж. 184
+1 BIRT
+2 DATE ABT 1757
+2 NOTE По возрасту в росписи 1770 года (13). Место рождения не указано.
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 184
+0 @I9391@ INDI
+1 NAME Максим Артемов
+2 GIVN Максим Артемов
+2 ROMN Maksim Artemov
+3 TYPE Cyrillic transliteration
+3 GIVN Maksim Artemov
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 185
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9119@
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор 43, м. 185
+1 BIRT
+2 DATE ABT 1709
+2 NOTE По возрасту в росписи 1770 года (61). Место рождения не указано.
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 185
+2 NOTE У обоих Артемовых одинаковое чтение возраста 61. Проверить в ревизии. Год рождения приблизительный.
+1 ASSO @I9383@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9242@
+2 SOUR @S9241@
+2 SOUR @S9240@
+2 NOTE Совпадают оба супруга и соседство с Дмитрием Артемовым. По возрастам 1748 и 1753 годов Максиму было бы 38 или 41, в 1770 указано 61. Нужна ревизская сказка.
+0 @I9392@ INDI
+1 NAME Феодора Филипова
+2 GIVN Феодора Филипова
+2 ROMN Feodora Filipova
+3 TYPE Cyrillic transliteration
+3 GIVN Feodora Filipova
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 185
+1 NAME Федора Филиппова
+2 TYPE aka
+2 GIVN Федора Филиппова
+2 ROMN Fedora Filippova
+3 TYPE Cyrillic transliteration
+3 GIVN Fedora Filippova
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 185
+2 NOTE Современное написание для поиска.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9119@
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор 43, ж. 185
+1 BIRT
+2 DATE ABT 1730
+2 NOTE По возрасту в росписи 1770 года (40). Место рождения не указано.
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 185
+1 ASSO @I9384@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9242@
+2 SOUR @S9241@
+2 SOUR @S9240@
+2 NOTE Имя, отчество, муж и соседство с Дмитрием совпадают. В 1748 году ей 18, в 1770 году 40. Возраст мужа расходится более чем на 20 лет. Проверить по составу двора.
+1 ASSO @I6191@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9242@
+2 SOUR @S5801@
+2 SOUR @S5855@
+2 NOTE Совпадают имя и отчество женщины, отчество мужа и имя сына Василия близкого возраста. В Щиголевой муж Максим, в выписке Лукьянова Макар. Разница оценок рождения женщины четыре года. Проверить обе семьи в 1782 году.
+0 @I9393@ INDI
+1 NAME Марфа
+2 GIVN Марфа
+2 ROMN Marfa
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 186
+1 NAME Марфа Максимовна
+2 TYPE aka
+2 GIVN Марфа Максимовна
+2 ROMN Marfa Maksimovna
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Maksimovna
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 186
+2 NOTE Отчество для поиска образовано по имени отца.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9119@
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор 43, ж. 186
+1 BIRT
+2 DATE ABT 1755
+2 NOTE По возрасту в росписи 1770 года (15). Место рождения не указано.
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 186
+0 @I9394@ INDI
+1 NAME Евдокея
+2 GIVN Евдокея
+2 ROMN Evdokeya
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokeya
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 187
+1 NAME Евдокея Максимовна
+2 TYPE aka
+2 GIVN Евдокея Максимовна
+2 ROMN Evdokeya Maksimovna
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokeya Maksimovna
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 187
+2 NOTE Отчество для поиска образовано по имени отца.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9119@
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор 43, ж. 187
+1 BIRT
+2 DATE ABT 1762
+2 NOTE По возрасту в росписи 1770 года (8). Место рождения не указано.
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 187
+0 @I9395@ INDI
+1 NAME Василий
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 186
+1 NAME Василий Максимович
+2 TYPE aka
+2 GIVN Василий Максимович
+2 ROMN Vasiliy Maksimovich
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Maksimovich
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 186
+2 NOTE Отчество для поиска образовано по имени отца.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9119@
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор 43, м. 186
+1 BIRT
+2 DATE ABT 1765
+2 NOTE По возрасту в росписи 1770 года (5). Место рождения не указано.
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 186
+1 ASSO @I6192@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9242@
+2 SOUR @S5801@
+2 SOUR @S5855@
+2 NOTE В 1786 году сыну Максима и Феодоры Филиповой был бы 21 год. В Лукьянове сыну Макара и Федоры Филипповой 22 года. Имена отцов и селения различаются. Сверить отца и сестёр в ревизии 1782 года.
+0 @F9118@ FAM
+1 HUSB @I9387@
+1 WIFE @I9388@
+1 CHIL @I9389@
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 184
+1 CHIL @I9390@
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 184
+1 _STATUS CONFIRMED
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор № 43, «жена его», «дети их», м. и ж. 183–184
+0 @F9119@ FAM
+1 HUSB @I9391@
+1 WIFE @I9392@
+1 CHIL @I9393@
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 186
+1 CHIL @I9394@
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, ж. 187
+1 CHIL @I9395@
+2 SOUR @S9242@
+3 PAGE Л. 777 об., двор 43, м. 186
+1 _STATUS CONFIRMED
+1 SOUR @S9242@
+2 PAGE Л. 777 об., двор № 43, «жена его», «дети их», м. 185–186, ж. 185–187
+0 @S9242@ SOUR
+1 TITL ЦГА Москвы, ф. 203, оп. 747, д. 398, л. 777 об., двор № 43. Щиголева, 1770 год
+1 PUBL Исповедная роспись Никольской церкви на Луже. Изображение в Яндекс Поиске по архивам. Роспись Георгия Федорова с кадра 777, заголовок деревни на кадре 782 перед двором 37.
+1 NOTE https://ya.ru/archive/catalog/1a4e3676-b275-4d75-838e-e3d47c27cfbb/783
+1 NOTE Крестьяне разных помещиков. Общий двор не устанавливает родство Дмитрия и Максима.
 0 TRLR
