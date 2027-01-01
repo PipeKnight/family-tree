@@ -50,12 +50,21 @@ class BurialModelTests(unittest.TestCase):
                 "date": burial, "place": "Калитниковое кладбище, Москва, Московская губерния",
             })
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | lobkovo.keys() | {
-            "p4203", "p4236",
+            "p4203", "p4236", "p4238",
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
             "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996", "p3009",
             "p936", "p1185", "p1333", "p1334", "p1365", "p1639", "p1765", "p1805", "p1807", "p1809", "p1811", "p1892",
             "p3247", "p3254", "p3263", "p3268", "p3272", "p3334", "p3390", "p3515", "p3834", "p3845", "p3893", "p3916", "p3931", "p3937", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
         })
+        # ЦГА Москвы, 203/782/249, кадр 77 и 2122/2/8, кадр 230, жен. № 94.
+        self.assertEqual(people["p4238"]["name"], "Татиана Петрова")
+        self.assertEqual(people["p4238"]["death"], {"date": "2 MAY 1917", "place": ""})
+        self.assertEqual(people["p4238"]["burial"], {
+            "date": "6 MAY 1917", "place": "Семёновское кладбище, Москва, Московская губерния",
+        })
+        # У дочери указан приход, точное место смерти и кладбище не названы.
+        self.assertEqual(people["p4261"]["death"], {"date": "6 FEB 1913", "place": ""})
+        self.assertEqual(people["p4261"]["burial"], {"date": "7 FEB 1913", "place": ""})
         # ЦГА Москвы, 2126/2/86, кадр 193, жен. № 50. Место смерти не указано.
         self.assertEqual(people["p4236"]["death"], {"date": "18 JUN 1907", "place": ""})
         self.assertEqual(people["p4236"]["burial"], {

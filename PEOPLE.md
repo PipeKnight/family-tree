@@ -1296,6 +1296,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Елизавета | Elizaveta |  |
 | Елизавета Александровна | Elizaveta Aleksandrovna |  |
 | Елизавета Алексеевна Ельчанинова | Elizaveta Alekseevna Yelchaninova | Ельчанинова Елизавета Алексеевна |
+| Елизавета Афанасьева | Elizaveta Afanasyeva |  |
+| Елизавета Афанасьева Горшкова | Elizaveta Afanasyeva Gorshkova | Горшкова Елизавета Афанасьева |
 | Елизавета Васильевна Акинфова | Elizaveta Vasilyevna Akinfova | Акинфова Елизавета Васильевна |
 | Елизавета Васильевна Лужина | Elizaveta Vasilyevna Luzhina | Лужина Елизавета Васильевна |
 | Елизавета Григорьевна Барышникова |  | Барышникова Елизавета Григорьевна |
