@@ -105,6 +105,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Акилина Степанова | Akilina Stepanova |  |
 | Акилина Стефанова | Akilina Stefanova |  |
 | Акилина Тимофеева | Akilina Timofeyeva |  |
+| Акилина Тимофеева Сенаторова | Akilina Timofeyeva Senatorova | Сенаторова Акилина Тимофеева |
 | Акилина Тимофеевна Ломанова | Akilina Timofeyevna | Ломанова Акилина Тимофеевна |
 | Аким Лукин | Akim Lukin |  |
 | Аким Нефедов | Akim Nefedov |  |
@@ -808,6 +809,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Вера Ильина | Vera Ilyina |  |
 | Вера Кабанова | Vera Kabanova |  |
 | Вера Козьминична Волкова | Vera Kozminichna Volkova | Волкова Вера Козьминична |
+| Вера Михаилова | Vera Mikhailova |  |
 | Вера Неустроева | Vera Neustroeva |  |
 | Вера Савиных |  |  |
 | Вера Семенова | Vera Semenova |  |
@@ -2527,6 +2529,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Лукин Пирожков | Nikolay Lukin Pirozhkov | Пирожков Николай Лукин |
 | Николай Максимович Немыкин | Nikolay Maksimovich Nemykin | Немыкин Николай Максимович |
 | Николай Мартисович Арсенов | Nikolay Martisovich Arsenov | Арсенов Николай Мартисович |
+| Николай Михайлов Сенаторов | Nikolay Mikhailov Senatorov | Сенаторов Николай Михайлов |
 | Николай Михайлович Неустроев | Nikolay Mikhailovich Neustroev | Неустроев Николай Михайлович |
 | Николай Михайлович Неустроев | Nikolay Mikhaylovich Neustroev | Неустроев Николай Михайлович |
 | Николай Немыкин | Nikolay Nemykin |  |
