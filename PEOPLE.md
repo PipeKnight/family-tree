@@ -1082,11 +1082,13 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Димитрий Тимофеев Романов | Dimitriy Timofeyev Romanov | Романов Димитрий Тимофеев |
 | Димитрий Феодоров Брицын | Dimitriy Feodorov Britsyn | Брицын Димитрий Феодоров |
 | Диян Пимонович Неустроев | Diyan Pimonovich Neustroev | Неустроев Диян Пимонович |
+| Дмитри Артемов | Dmitri Artemov |  |
 | Дмитрий | Dmitriy |  |
 | Дмитрий Алексеев Замыцкий | Dmitriy Alekseev Zamytskiy | Замыцкий Дмитрий Алексеев |
 | Дмитрий Андреевич Молчанов | Dmitriy Andreevich Molchanov | Молчанов Дмитрий Андреевич |
 | Дмитрий Андреевич Неустроев | Dmitriy Andreevich Neustroev | Неустроев Дмитрий Андреевич |
 | Дмитрий Арсенович Неустроев | Dmitriy Arsenovich Neustroev | Неустроев Дмитрий Арсенович |
+| Дмитрий Артемьев | Dmitriy Artemyev |  |
 | Дмитрий Артемьевич Неустроев | Dmitriy Artemyevich Neustroev | Неустроев Дмитрий Артемьевич |
 | Дмитрий Васильевич Неустроев | Dmitriy Vasilyevich Neustroev | Неустроев Дмитрий Васильевич |
 | Дмитрий Глинских | Dmitriy Glinskikh |  |
@@ -1231,6 +1233,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евсегней Ермилов | Evsegney Ermilov |  |
 | Евсей | Evsey |  |
 | Евсей | Yevsey |  |
+| Евсей Афонасев | Evsey Afonasev |  |
 | Евсей Васильевич | Evsey Vasilyevich |  |
 | Евсей Иванов | Evsey Ivanov |  |
 | Евсей Иосифов | Evsey Iosifov |  |
@@ -2042,6 +2045,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Макар Фёдоров Меринов | Makar Fyodorov Merinov | Меринов Макар Фёдоров |
 | Макарий Иванов Лупашин | Makarii Ivanov Lupashin | Лупашин Макарий Иванов |
 | Максим | Maksim |  |
+| Максим Артемьев | Maksim Artemyev |  |
 | Максим Васил. Мальков | Maksim Vasil. Malkov | Мальков Максим Васил. |
 | Максим Васильев | Maksim Vasilyev |  |
 | Максим Глинских | Maksim Glinskikh |  |
@@ -2370,6 +2374,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михаил Фёдоров Меринов | Mikhail Fyodorov Merinov | Меринов Михаил Фёдоров |
 | Михаил Фёдорович Неустроев | Mikhail Fyodorovich Neustroev | Неустроев Михаил Фёдорович |
 | Михаил Шпанов | Mihail Shpanov |  |
+| Михаила | Mikhaila |  |
 | Михаило Сидоров Сапожников | Mikhailo Sidorov Sapozhnikov | Сапожников Михаило Сидоров |
 | Михайла Алексеев | Mikhayla Alekseev |  |
 | Михайла Васильев | Mikhayla Vasilev |  |
@@ -3327,6 +3332,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федора | Fedora |  |
 | Федора Давыдовна | Fedora Davydovna |  |
 | Федора Лаврентьева | Fedora Lavrentyeva |  |
+| Федора Михаилова | Fedora Mikhailova |  |
 | Федора Степанова | Fedora Stepanova |  |
 | Федора Филиппова | Fedora Filippova |  |
 | Федосей Иванов | Fedosey Ivanov |  |
