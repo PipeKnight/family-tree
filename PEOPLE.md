@@ -49,6 +49,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Аврам Стефанов Протопопов | Avram Stefanov Protopopov | Протопопов Аврам Стефанов |
 | Агап Васильев Глинских | Agap Vasilev Glinskikh | Глинских Агап Васильев |
 | Агап Иванов Сапожников | Agap Ivanov Sapozhnikov | Сапожников Агап Иванов |
+| Агап Неуструев | Agap Neustruev |  |
 | Агафия Иванова | Agafiya Ivanova |  |
 | Агафия Никитина | Agafiya Nikitina |  |
 | Агафья Васильева Сапожникова | Agafya Vasilyeva Sapozhnikova | Сапожникова Агафья Васильева |
@@ -2557,6 +2558,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Павел Ив Полецкий | Pavel Iv Poletskiy | Полецкий Павел Ив |
 | Павел Иванович Глинских | Pavel Ivanovich Glinskikh | Глинских Павел Иванович |
 | Павел Иванович Немыкин | Pavel Ivanovich Nemykin | Немыкин Павел Иванович |
+| Павел Иванович Неуструев | Pavel Ivanovich Neustruev | Неуструев Павел Иванович |
 | Павел Иванович Палецкий | Pavel Ivanovich Paletskiy | Палецкий Павел Иванович |
 | Павел Иванович Шишкин | Pavel Ivanovich Shishkin | Шишкин Павел Иванович |
 | Павел Ильин | Pavel Ilyin |  |
