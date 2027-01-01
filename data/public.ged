@@ -19848,6 +19848,10 @@
 3 PAGE 1897, кадр 207, брак № 2, поручитель по невесте
 1 SOUR @S5265@
 2 PAGE 1903, кадр 689, муж. № 6, Иоанн
+1 SOUR @S9181@
+2 PAGE Кадр 85, муж. № 133
+1 SOUR @S9182@
+2 PAGE Кадр 87, муж. № 133
 0 @I5540@ INDI
 1 NAME Евдоким Васильев /Волков/
 2 SURN Волков
@@ -19866,6 +19870,13 @@
 1 FAMS @F5290@
 1 SOUR @S5284@
 1 SOUR @S5285@
+1 ASSO @I9243@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5276@
+2 SOUR @S5277@
+2 SOUR @S9186@
+2 SOUR @S9187@
 0 @I5541@ INDI
 1 NAME Мавра Алексеева
 2 GIVN Мавра Алексеева
@@ -20294,6 +20305,8 @@
 2 PAGE Л. 117 об.–118, кадр 133, жен. № 31
 1 FAMS @F5295@
 1 FAMS @F5741@
+1 SOUR @S9183@
+2 PAGE Кадр 64, муж. № 79
 0 @I5559@ INDI
 1 NAME Анна Евдокимовна /Волкова/
 2 TYPE maiden
@@ -20957,6 +20970,8 @@
 1 SOUR @S5292@
 1 SOUR @S5292@
 1 FAMS @F5294@
+1 SOUR @S9181@
+1 SOUR @S9182@
 0 @F5294@ FAM
 1 HUSB @I5545@
 1 WIFE @I5581@
@@ -20972,6 +20987,11 @@
 1 CHIL @I5590@
 2 SOUR @S5292@
 3 PAGE Л. 207 об.–208, кадр 231, жен. № 28
+1 CHIL @I9240@
+2 SOUR @S9181@
+3 PAGE Кадр 85, муж. № 133
+2 SOUR @S9182@
+3 PAGE Кадр 87, муж. № 133
 1 CHIL @I5594@
 2 SOUR @S5294@
 3 PAGE Л. 117 об.–118, кадр 120, жен. № 30
@@ -21110,6 +21130,12 @@
 1 FAMS @F5295@
 1 FAMS @F5740@
 1 FAMS @F5741@
+1 ASSO @I9242@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5292@
+2 SOUR @S9183@
+1 SOUR @S9183@
 0 @F5295@ FAM
 1 HUSB @I5558@
 1 WIFE @I5585@
@@ -21122,6 +21148,9 @@
 1 CHIL @I5593@
 2 SOUR @S5294@
 3 PAGE Л. 73 об.–74, кадр 76, муж. № 31
+1 CHIL @I9241@
+2 SOUR @S9183@
+3 PAGE Кадр 64, муж. № 79
 1 _STATUS CONFIRMED
 1 SOUR @S5292@
 2 PAGE Л. 123 об.–124, кадр 139, брак № 3
@@ -107814,4 +107843,360 @@
 2 SOUR @S5263@
 3 PAGE Кадр 291, 1894, жен. № 9
 1 NOTE Восприемники Димитрий Иванов и Параскева Михайлова. То же имя и отчество крёстной у Пелагии в 1891 г.
+0 @I9240@ INDI
+1 NAME Алексий Космин /Волков/
+2 GIVN Алексий Космин
+2 SURN Волков
+2 ROMN Aleksiy Kosmin /Volkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy Kosmin
+3 SURN Volkov
+2 SOUR @S9181@
+3 PAGE Кадр 85, муж. № 133
+2 SOUR @S9182@
+3 PAGE Кадр 87, муж. № 133
+2 NOTE Отчество по названному отцу. Фамилия для поиска по фамилии отца.
+1 NAME Алексей Козьмич /Волков/
+2 TYPE aka
+2 GIVN Алексей Козьмич
+2 SURN Волков
+2 ROMN Aleksey Kozmich /Volkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Kozmich
+3 SURN Volkov
+2 SOUR @S9181@
+3 PAGE Кадр 85, муж. № 133
+2 SOUR @S9182@
+3 PAGE Кадр 87, муж. № 133
+2 NOTE Современная поисковая форма.
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S9181@
+2 PAGE Кадр 85, муж. № 133
+1 SOUR @S9182@
+2 PAGE Кадр 87, муж. № 133
+1 FAMC @F5294@
+1 BIRT
+2 DATE 25 FEB 1906
+2 SOUR @S9181@
+3 PAGE Кадр 85, муж. № 133
+2 SOUR @S9182@
+3 PAGE Кадр 87, муж. № 133
+2 NOTE По старому стилю 12.02.1906.
+1 CHR
+2 DATE 1 MAR 1906
+2 PLAC Москва, Московская губерния
+2 SOUR @S9181@
+3 PAGE Кадр 85, муж. № 133
+2 SOUR @S9182@
+3 PAGE Кадр 87, муж. № 133
+2 NOTE По старому стилю 16.02.1906.
+1 NOTE Имя в записи Алексий. Родители из Рыловой. Имя и отчество мужа записаны со слов жены.
+0 @I9241@ INDI
+1 NAME Роман Алексеевич /Волков/
+2 GIVN Роман Алексеевич
+2 SURN Волков
+2 ROMN Roman Alekseevich /Volkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Roman Alekseevich
+3 SURN Volkov
+2 SOUR @S9183@
+3 PAGE Кадр 64, муж. № 79
+2 NOTE Отчество по названному отцу. Фамилия для поиска по фамилии отца.
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S9183@
+2 PAGE Кадр 64, муж. № 79
+1 FAMC @F5295@
+1 BIRT
+2 DATE 7 OCT 1911
+2 SOUR @S9183@
+3 PAGE Кадр 64, муж. № 79
+2 NOTE По старому стилю 24.09.1911.
+1 CHR
+2 DATE 14 OCT 1911
+2 PLAC Москва, Московская губерния
+2 SOUR @S9183@
+3 PAGE Кадр 64, муж. № 79
+2 NOTE По старому стилю 01.10.1911.
+1 NOTE В записи Роман. Отец из Рыловой. Восприемник боровский мещанин Сергей Никифоров Киркин. Родство с Еленой не указано.
+0 @I9242@ INDI
+1 NAME Сергей Никифоров /Киркин/
+2 GIVN Сергей Никифоров
+2 SURN Киркин
+2 ROMN Sergey Nikiforov /Kirkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Nikiforov
+3 SURN Kirkin
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9183@
+1 ASSO @I5585@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5292@
+2 SOUR @S9183@
+0 @I9243@ INDI
+1 NAME Евдоким Васильев /Волков/
+2 GIVN Евдоким Васильев
+2 SURN Волков
+2 ROMN Evdokim Vasilyev /Volkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokim Vasilyev
+3 SURN Volkov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9186@
+1 SOUR @S9187@
+1 ASSO @I5540@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5276@
+2 SOUR @S5277@
+2 SOUR @S9186@
+2 SOUR @S9187@
+0 @I9244@ INDI
+1 NAME Петр Феодоров /Медведев/
+2 GIVN Петр Феодоров
+2 SURN Медведев
+2 ROMN Petr Feodorov /Medvedev/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Feodorov
+3 SURN Medvedev
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9184@
+1 SOUR @S9185@
+1 SOUR @S9186@
+1 SOUR @S9187@
+1 FAMS @F9075@
+0 @I9245@ INDI
+1 NAME Екатерина Михайлова
+2 GIVN Екатерина Михайлова
+2 ROMN Ekaterina Mikhaylova
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Mikhaylova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9184@
+1 SOUR @S9185@
+1 SOUR @S9186@
+1 SOUR @S9187@
+1 FAMS @F9075@
+0 @I9246@ INDI
+1 NAME Иулия Петрова
+2 GIVN Иулия Петрова
+2 ROMN Iuliya Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Iuliya Petrova
+2 SOUR @S9184@
+3 PAGE Кадр 126, жен. № 15
+2 SOUR @S9185@
+3 PAGE Кадр 556, жен. № 15
+2 NOTE Отчество по названному отцу.
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S9184@
+2 PAGE Кадр 126, жен. № 15
+1 SOUR @S9185@
+2 PAGE Кадр 556, жен. № 15
+1 FAMC @F9075@
+1 BIRT
+2 DATE 14 JUL 1882
+2 SOUR @S9184@
+3 PAGE Кадр 126, жен. № 15
+2 SOUR @S9185@
+3 PAGE Кадр 556, жен. № 15
+2 NOTE По старому стилю 02.07.1882.
+1 CHR
+2 DATE 16 JUL 1882
+2 PLAC Москва, Московская губерния
+2 SOUR @S9184@
+3 PAGE Кадр 126, жен. № 15
+2 SOUR @S9185@
+3 PAGE Кадр 556, жен. № 15
+2 NOTE По старому стилю 04.07.1882.
+1 NOTE Иулия. Отец из Капустиной без фамилии. Обе пары родителей и восприемников совпадают с записью о Михаиле 1884 года, включая три селения.
+0 @I9247@ INDI
+1 NAME Михаил Петров
+2 GIVN Михаил Петров
+2 ROMN Mikhail Petrov
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Petrov
+2 SOUR @S9186@
+3 PAGE Кадр 20, муж. № 11
+2 SOUR @S9187@
+3 PAGE Кадр 83, муж. № 11
+2 NOTE Отчество по названному отцу.
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 SOUR @S9186@
+2 PAGE Кадр 20, муж. № 11
+1 SOUR @S9187@
+2 PAGE Кадр 83, муж. № 11
+1 FAMC @F9075@
+1 BIRT
+2 DATE 15 NOV 1884
+2 SOUR @S9186@
+3 PAGE Кадр 20, муж. № 11
+2 SOUR @S9187@
+3 PAGE Кадр 83, муж. № 11
+2 NOTE По старому стилю 03.11.1884.
+1 CHR
+2 DATE 18 NOV 1884
+2 PLAC Москва, Московская губерния
+2 SOUR @S9186@
+3 PAGE Кадр 20, муж. № 11
+2 SOUR @S9187@
+3 PAGE Кадр 83, муж. № 11
+2 NOTE По старому стилю 06.11.1884.
+1 NOTE В книге Михаил. Отец из Капустиной. Евдоким Васильев Волков из Рылова назван восприемником.
+0 @I9248@ INDI
+1 NAME Иван Иларионов /Дворянчиков/
+2 GIVN Иван Иларионов
+2 SURN Дворянчиков
+2 ROMN Ivan Ilarionov /Dvoryanchikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Ilarionov
+3 SURN Dvoryanchikov
+1 _PUBLIC Y
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9188@
+1 FAMS @F9076@
+0 @I9249@ INDI
+1 NAME Надежда Петрова
+2 GIVN Надежда Петрова
+2 ROMN Nadezhda Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Petrova
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9188@
+1 FAMS @F9076@
+0 @I9250@ INDI
+1 NAME Елизавета Иванова
+2 GIVN Елизавета Иванова
+2 ROMN Elizaveta Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Elizaveta Ivanova
+2 SOUR @S9188@
+3 PAGE Кадр 137, жен. № 7
+2 NOTE Отчество по названному отцу.
+1 _PUBLIC Y
+1 SEX F
+1 _STATUS CONFIRMED
+1 SOUR @S9188@
+2 PAGE Кадр 137, жен. № 7
+1 FAMC @F9076@
+1 BIRT
+2 DATE 6 MAY 1896
+2 SOUR @S9188@
+3 PAGE Кадр 137, жен. № 7
+2 NOTE По старому стилю 24.04.1896.
+1 CHR
+2 DATE 12 MAY 1896
+2 PLAC Москва, Московская губерния
+2 SOUR @S9188@
+3 PAGE Кадр 137, жен. № 7
+2 NOTE По старому стилю 30.04.1896.
+1 NOTE В книге Елизавета. Отец и восприемник Евдоким Васильев Волков из Рылова.
+0 @F9075@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9244@
+1 WIFE @I9245@
+1 MARR Y
+2 SOUR @S9184@
+3 PAGE Кадр 126, жен. № 15
+2 SOUR @S9185@
+3 PAGE Кадр 556, жен. № 15
+2 SOUR @S9186@
+3 PAGE Кадр 20, муж. № 11
+2 SOUR @S9187@
+3 PAGE Кадр 83, муж. № 11
+1 CHIL @I9246@
+2 SOUR @S9184@
+3 PAGE Кадр 126, жен. № 15
+2 SOUR @S9185@
+3 PAGE Кадр 556, жен. № 15
+1 CHIL @I9247@
+2 SOUR @S9186@
+3 PAGE Кадр 20, муж. № 11
+2 SOUR @S9187@
+3 PAGE Кадр 83, муж. № 11
+1 SOUR @S9184@
+2 PAGE Кадр 126, жен. № 15
+1 SOUR @S9185@
+2 PAGE Кадр 556, жен. № 15
+1 SOUR @S9186@
+2 PAGE Кадр 20, муж. № 11
+1 SOUR @S9187@
+2 PAGE Кадр 83, муж. № 11
+0 @F9076@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9248@
+1 WIFE @I9249@
+1 MARR Y
+2 SOUR @S9188@
+3 PAGE Кадр 137, жен. № 7
+1 CHIL @I9250@
+2 SOUR @S9188@
+3 PAGE Кадр 137, жен. № 7
+1 SOUR @S9188@
+2 PAGE Кадр 137, жен. № 7
+0 @S9181@ SOUR
+1 TITL Москва, Екатерининская церковь в Воспитательном доме, 1906, муж. № 133
+1 PUBL ЦГА Москвы, 2123/2/1, кадр 85. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/4a251850-aa68-454e-b219-e363d12d5c01/85
+1 NOTE Алексий, 12 и 16 февраля. Косма Евдокимов Волков и Евдокия Иустинова, деревня Рыловая. Имя и отчество мужа со слов жены.
+0 @S9182@ SOUR
+1 TITL Москва, Екатерининская церковь в Воспитательном доме, 1906, муж. № 133
+1 PUBL ЦГА Москвы, 203/782/267, кадр 87. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/ca52a382-0f4e-4e47-973c-50698cdd9faa/87
+1 NOTE Другой экземпляр той же записи. Восприемники Феодор Никитин Антонов и Ксения Евфимиева Алексеева.
+0 @S9183@ SOUR
+1 TITL Москва, Спасская на Песках в Каретном Ряду, 1911, муж. № 79
+1 PUBL ЦГА Москвы, 203/782/340, кадр 64. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/bc9d4342-5055-415b-a8c8-3457f8e981b3/64
+1 NOTE Роман, 24 сентября и 1 октября. Алексей Евдокимов Волков из Рыловой и Елена Никифорова. Восприемники боровский мещанин Сергей Никифоров Киркин и Евфросиния Алексеева Кузьмина.
+0 @S9184@ SOUR
+1 TITL Москва, Петра и Павла на Калужской улице, 1882, жен. № 15
+1 PUBL ЦГА Москвы, 203/776/768, кадр 126. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/035d79d4-20d7-40cb-99c1-91493939a300/126
+1 NOTE Иулия, 2 и 4 июля. Петр Феодоров из Капустиной и Екатерина Михайлова. Евдоким Васильев из Рылова и Мария Макариева, жена Стефана Терентиева Мухина.
+0 @S9185@ SOUR
+1 TITL Москва, Петра и Павла на Калужской улице, 1882, жен. № 15
+1 PUBL ЦГА Москвы, 203/771/6, кадр 556. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/d5bac059-93df-496b-aa35-b3d511ec0931/556
+1 NOTE Дублет записи об Иулии. У отца и восприемника нет фамилии.
+0 @S9186@ SOUR
+1 TITL Москва, Николая Чудотворца в Голутвине, 1884, муж. № 11
+1 PUBL ЦГА Москвы, 203/776/651, кадр 20. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/774c01f7-d887-4c87-92f2-a6a82260f747/20
+1 NOTE Михаил, 3 и 6 ноября. Петр Феодоров Медведев из Капустиной и Екатерина Михаилова. Восприемник Евдоким Васильев Волков из Рылова.
+0 @S9187@ SOUR
+1 TITL Москва, Николая Чудотворца в Голутвине, 1884, муж. № 11
+1 PUBL ЦГА Москвы, 203/771/13, кадр 83. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/79bce5fb-637f-474b-9a81-cd86de40cef8/83
+1 NOTE Дублет записи о Михаиле. Восприемники Евдоким Васильев Волков из Рылова и Мария Макариева Мухина из Андреевска.
+0 @S9188@ SOUR
+1 TITL Москва, Вознесенская близ Сретенки, 1896, жен. № 7
+1 PUBL ЦГА Москвы, 203/776/193, кадр 137. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/b5b43d6e-bfd6-4109-9d0c-d1eb78444c11/137
+1 NOTE Елизавета, 24 и 30 апреля. Иван Иларионов Дворянчиков и Надежда Петрова. Восприемник Евдоким Васильев Волков из той же деревни Рылова и Екатерина Иванова Кузнецова из Тяпина.
 0 TRLR
