@@ -1,3 +1,4 @@
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import importlib.util
 import json
@@ -1822,26 +1823,33 @@ for (const cw of [390,1280]){
             renderer.render(ROOT / "data/public.ged", out, public=True)
             subprocess.run(["node", "-e", js, str(out)], check=True)
             renderer.render(ROOT / "data/public.ged", out, public=True, site=True)
-            for legacy in renderer.build_data(
+            redirects = renderer.build_data(
                 renderer.parse((ROOT / "data/public.ged").read_text(encoding="utf-8")),
                 public=True,
                 bookmarks=json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8")),
-            ).get("redirects", ()):
-                for route in ("", "tree/", "list/"):
-                    path = out.parent / route / "index.html"
-                    with self.subTest(route=route, legacy=legacy):
-                        subprocess.run(["node", "-e", js, str(path),
-                                        f"/family-tree/{route}#{legacy}"], check=True)
-            for path, route in (
+            ).get("redirects", ())
+            cases = [
+                (out.parent / route / "index.html", f"/family-tree/{route}#{legacy}")
+                for legacy in redirects for route in ("", "tree/", "list/")
+            ]
+            cases.extend([
                 (out, "/family-tree/#p54"),
                 (out.parent / "tree/index.html", "/family-tree/tree/#p0"),
                 (out.parent / "tree/index.html", "/family-tree/tree/#p54"),
                 (out.parent / "list/index.html", "/family-tree/list/"),
                 (out.parent / "list/index.html", "/family-tree/list/?q=Антон"),
                 (out.parent / "list/index.html", "/family-tree/list/#p54"),
-            ):
-                with self.subTest(path=path, route=route):
-                    subprocess.run(["node", "-e", js, str(path), route], check=True)
+            ])
+            # Independent read-only renders. Keep each Node process isolated and
+            # report failures from the unittest thread, including the original URL.
+            with ThreadPoolExecutor(max_workers=2) as pool:
+                checks = [
+                    pool.submit(subprocess.run, ["node", "-e", js, str(path), route], check=True)
+                    for path, route in cases
+                ]
+                for (path, route), check in zip(cases, checks):
+                    with self.subTest(path=path, route=route):
+                        check.result()
 
 
 if __name__ == "__main__":
