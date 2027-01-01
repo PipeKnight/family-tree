@@ -349,8 +349,31 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Marina Averyanovna
 3 SURN Lomanova
+1 NAME Марина Аверкиева
+2 TYPE aka
+2 GIVN Марина Аверкиева
+2 ROMN Marina Averkieva
+3 TYPE Cyrillic transliteration
+3 GIVN Marina Averkieva
+2 SOUR @S5012@
+3 PAGE 1897, венчание № 6, л. 172 об.–172а, кадр 208
+2 SOUR @S5250@
+3 PAGE 1897, венчание № 6, л. 197 об.–198, кадр 206
+2 SOUR @S5014@
+3 PAGE 1914, жен. № 26, л. 115 об.–116, кадр 118
+2 SOUR @S5302@
+3 PAGE 1914, жен. № 26, кадр 229
+1 NAME Марина Аверьянова
+2 TYPE aka
+2 GIVN Марина Аверьянова
+2 ROMN Marina Averyanova
+3 TYPE Cyrillic transliteration
+3 GIVN Marina Averyanova
+2 SOUR @S212227154@
+3 PAGE 1916, жен. № 179, кадр 54
+2 SOUR @S203782242310@
+3 PAGE 1916, жен. № 179, кадр 310
 1 _PUBLIC Y
-1 _PUBLIC_MODE NAMEONLY
 1 SEX F
 1 _STATUS CONFIRMED
 1 SOUR @S13@
@@ -358,6 +381,25 @@
 1 SOUR @S212227154@
 1 SOUR @S203782242310@
 1 SOUR @S5289@
+1 BIRT
+2 DATE ABT 1878
+2 NOTE При венчании 21 апреля 1897 года ст. ст. невесте было 18 лет. Если возраст точен, родилась с 22 апреля 1878 по 21 апреля 1879 ст. ст. Лапкова указана при венчании. Место рождения неизвестно.
+2 SOUR @S5012@
+3 PAGE 1897, венчание № 6, л. 172 об.–172а, кадр 208
+2 SOUR @S5250@
+3 PAGE 1897, венчание № 6, л. 197 об.–198, кадр 206
+1 NOTE В венчании и калужских крещениях Аверкиева, в московской записи 1916 года Аверьянова, в военных документах сына Аверьяновна. Девичья фамилия неизвестна. При крещении дочери в 1914 году названа Александра Аверкиева из села Рыбина.
+1 SOUR @S5014@
+2 PAGE 1914, жен. № 26, л. 115 об.–116, кадр 118
+1 SOUR @S5302@
+2 PAGE 1914, жен. № 26, кадр 229
+1 ASSO @I9204@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5012@
+2 SOUR @S5250@
+2 SOUR @S5014@
+2 SOUR @S5302@
 0 @H17@ INDI
 1 NAME Мария Павловна /Масленникова/
 2 GIVN Мария Павловна
@@ -7273,6 +7315,8 @@
 1 FAMC @F85@
 1 CHR
 2 DATE 26 JUL 1914
+2 SOUR @S5302@
+3 PAGE 1914, жен. № 26, кадр 229
 2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
 2 SOUR @S5014@
 3 PAGE Л. 115 об.–116, кадр 118, жен. № 26
@@ -7286,6 +7330,7 @@
 2 NOTE Возраст по записи 11 месяцев.
 1 BURI
 2 DATE 18 JUN 1915
+1 NOTE Восприемники Димитрий Тимофеев Ломонов и Александра Аверкиева из села Рыбина. Степень её родства с матерью неизвестна.
 0 @I410@ INDI
 1 NAME Ольга Ефимовна /Ломанова/
 2 TYPE maiden
@@ -105960,4 +106005,318 @@
 1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1213, кадр 873. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
 1 NOTE https://ya.ru/archive/catalog/303896c7-5d94-4cd8-aebc-17d8692a99fa/873
 1 NOTE Феодосия, 26 и 27 мая 1905 года. Мать Ирина Евсигнеева Никитина из Некрасовой. В выписке из консисторской книги иное чтение отчества матери и дня рождения.
+0 @I9196@ INDI
+1 NAME Евсей Иосифов
+2 GIVN Евсей Иосифов
+2 ROMN Evsey Iosifov
+3 TYPE Cyrillic transliteration
+3 GIVN Evsey Iosifov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9156@
+1 SOUR @S9156@
+1 SOUR @S5303@
+1 SOUR @S5010@
+1 SOUR @S5010@
+1 SOUR @S5010@
+1 SOUR @S5010@
+1 SOUR @S5010@
+1 FAMS @F9066@
+0 @I9197@ INDI
+1 NAME Марфа Никифорова
+2 GIVN Марфа Никифорова
+2 ROMN Marfa Nikiforova
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Nikiforova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9156@
+1 SOUR @S5303@
+1 SOUR @S5010@
+1 SOUR @S5010@
+1 SOUR @S5010@
+1 FAMS @F9066@
+0 @I9198@ INDI
+1 NAME Мария
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+2 SOUR @S9156@
+3 PAGE 1867, жен. № 5, кадр 871
+1 NAME Мария Евсеева
+2 TYPE aka
+2 GIVN Мария Евсеева
+2 ROMN Mariya Evseyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Evseyeva
+2 NOTE Отчество по записанному имени отца.
+2 SOUR @S9156@
+3 PAGE 1867, жен. № 5, кадр 871
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9156@
+2 PAGE 1867, жен. № 5, кадр 871
+1 SOUR @S9156@
+2 PAGE 1867, жен. № 18, кадр 891
+1 FAMC @F9066@
+1 BIRT
+2 DATE 10 APR 1867
+2 SOUR @S9156@
+3 PAGE 1867, жен. № 5, кадр 871
+1 CHR
+2 DATE 11 APR 1867
+2 SOUR @S9156@
+3 PAGE 1867, жен. № 5, кадр 871
+1 DEAT
+2 DATE 15 JUL 1867
+2 SOUR @S9156@
+3 PAGE 1867, жен. № 18, кадр 891
+1 BURI
+2 DATE 17 JUL 1867
+1 SOUR @S9156@
+2 PAGE 1867, жен. № 18, кадр 891
+1 NOTE Восприемник Тимофей Васильев. Он же по имени и отчеству встречается при крещении другой дочери Евсея Иосифова и Марфы Никифоровой.
+0 @I9199@ INDI
+1 NAME Ольга
+2 GIVN Ольга
+2 ROMN Olga
+3 TYPE Cyrillic transliteration
+3 GIVN Olga
+2 SOUR @S5303@
+3 PAGE 1868, жен. № 25, кадр 771
+1 NAME Ольга Евсеева
+2 TYPE aka
+2 GIVN Ольга Евсеева
+2 ROMN Olga Evseyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Evseyeva
+2 NOTE Отчество по записанному имени отца.
+2 SOUR @S5303@
+3 PAGE 1868, жен. № 25, кадр 771
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5303@
+2 PAGE 1868, жен. № 25, кадр 771
+1 FAMC @F9066@
+1 BIRT
+2 DATE 18 JUL 1868
+2 SOUR @S5303@
+3 PAGE 1868, жен. № 25, кадр 771
+1 CHR
+2 DATE 20 JUL 1868
+2 SOUR @S5303@
+3 PAGE 1868, жен. № 25, кадр 771
+1 NOTE Восприемник Тимофей Васильев. Он же по имени и отчеству встречается при крещении другой дочери Евсея Иосифова и Марфы Никифоровой.
+1 NOTE В смерти Ольги 12 февраля 1869 года назван другой отец, Ефим Савельев. Дата не присоединена.
+1 SOUR @S5010@
+2 PAGE 1869, умершие, жен. № 4, кадр 25
+0 @I9200@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+2 SOUR @S5010@
+3 PAGE 1870, жен. № 4, кадр 33
+1 NAME Анна Евсеева
+2 TYPE aka
+2 GIVN Анна Евсеева
+2 ROMN Anna Evseyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Evseyeva
+2 NOTE Отчество по записанному имени отца.
+2 SOUR @S5010@
+3 PAGE 1870, жен. № 4, кадр 33
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1870, жен. № 4, кадр 33
+1 SOUR @S5010@
+2 PAGE 1870, жен. № 8, кадр 55
+1 FAMC @F9066@
+1 BIRT
+2 DATE 6 FEB 1870
+2 SOUR @S5010@
+3 PAGE 1870, жен. № 4, кадр 33
+1 CHR
+2 DATE 7 FEB 1870
+2 SOUR @S5010@
+3 PAGE 1870, жен. № 4, кадр 33
+1 DEAT
+2 DATE 10 SEP 1870
+2 SOUR @S5010@
+3 PAGE 1870, жен. № 8, кадр 55
+1 BURI
+2 DATE 12 SEP 1870
+1 SOUR @S5010@
+2 PAGE 1870, жен. № 8, кадр 55
+0 @I9201@ INDI
+1 NAME Агриппина
+2 GIVN Агриппина
+2 ROMN Agrippina
+3 TYPE Cyrillic transliteration
+3 GIVN Agrippina
+2 SOUR @S5010@
+3 PAGE 1871, жен. № 16, кадр 67
+1 NAME Агриппина Евсеева
+2 TYPE aka
+2 GIVN Агриппина Евсеева
+2 ROMN Agrippina Evseyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Agrippina Evseyeva
+2 NOTE Отчество по записанному имени отца.
+2 SOUR @S5010@
+3 PAGE 1871, жен. № 16, кадр 67
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1871, жен. № 16, кадр 67
+1 SOUR @S5010@
+2 PAGE 1871, жен. № 13, кадр 83
+1 FAMC @F9066@
+1 BIRT
+2 DATE 27 JUN 1871
+2 SOUR @S5010@
+3 PAGE 1871, жен. № 16, кадр 67
+1 CHR
+2 DATE 28 JUN 1871
+2 SOUR @S5010@
+3 PAGE 1871, жен. № 16, кадр 67
+1 DEAT
+2 DATE 17 AUG 1871
+2 SOUR @S5010@
+3 PAGE 1871, жен. № 13, кадр 83
+1 BURI
+2 DATE 19 AUG 1871
+1 SOUR @S5010@
+2 PAGE 1871, жен. № 13, кадр 83
+0 @I9202@ INDI
+1 NAME Надежда
+2 GIVN Надежда
+2 ROMN Nadezhda
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda
+2 SOUR @S5010@
+3 PAGE 1872, жен. № 15, кадр 93
+1 NAME Надежда Евсеева
+2 TYPE aka
+2 GIVN Надежда Евсеева
+2 ROMN Nadezhda Evseyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Evseyeva
+2 NOTE Отчество по записанному имени отца.
+2 SOUR @S5010@
+3 PAGE 1872, жен. № 15, кадр 93
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE 1872, жен. № 15, кадр 93
+1 FAMC @F9066@
+1 BIRT
+2 DATE 23 SEP 1872
+2 SOUR @S5010@
+3 PAGE 1872, жен. № 15, кадр 93
+1 CHR
+2 DATE 24 SEP 1872
+2 SOUR @S5010@
+3 PAGE 1872, жен. № 15, кадр 93
+1 NOTE При крещении названы Адриан Данилов и Марфа Никитина. Связь со Старым Рыбином пока не установлена.
+1 ASSO @I9203@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9156@
+2 SOUR @S5303@
+2 SOUR @S5010@
+2 SOUR @S5013@
+2 SOUR @S5265@
+2 SOUR @S5013@
+2 SOUR @S5267@
+0 @I9203@ INDI
+1 NAME Надежда Евсеева
+2 GIVN Надежда Евсеева
+2 ROMN Nadezhda Evseyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Evseyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5013@
+1 SOUR @S5265@
+1 SOUR @S5013@
+1 SOUR @S5267@
+1 ASSO @I9202@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9156@
+2 SOUR @S5303@
+2 SOUR @S5010@
+2 SOUR @S5013@
+2 SOUR @S5265@
+2 SOUR @S5013@
+2 SOUR @S5267@
+0 @I9204@ INDI
+1 NAME Александра Аверкиева
+2 GIVN Александра Аверкиева
+2 ROMN Aleksandra Averkieva
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Averkieva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5014@
+1 SOUR @S5302@
+1 ASSO @H13@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5012@
+2 SOUR @S5250@
+2 SOUR @S5014@
+2 SOUR @S5302@
+0 @F9066@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9196@
+1 WIFE @I9197@
+1 CHIL @I9198@
+2 SOUR @S9156@
+3 PAGE 1867, жен. № 5, кадр 871
+1 CHIL @I9199@
+2 SOUR @S5303@
+3 PAGE 1868, жен. № 25, кадр 771
+1 CHIL @I9200@
+2 SOUR @S5010@
+3 PAGE 1870, жен. № 4, кадр 33
+1 CHIL @I9201@
+2 SOUR @S5010@
+3 PAGE 1871, жен. № 16, кадр 67
+1 CHIL @I9202@
+2 SOUR @S5010@
+3 PAGE 1872, жен. № 15, кадр 93
+1 SOUR @S9156@
+2 PAGE 1867, жен. № 5, кадр 871
+1 SOUR @S5303@
+2 PAGE 1868, жен. № 25, кадр 771
+1 SOUR @S5010@
+2 PAGE 1870, жен. № 4, кадр 33
+1 SOUR @S5010@
+2 PAGE 1871, жен. № 16, кадр 67
+1 SOUR @S5010@
+2 PAGE 1872, жен. № 15, кадр 93
+1 NOTE В пяти записях о рождении совпадают оба родителя и село Лукьяново. Тимофей Васильев дважды восприемник. Происхождение Надежды из этой семьи не устанавливает личность крёстной из Старого Рыбина.
+0 @S9156@ SOUR
+1 TITL ГАКО. Метрическая книга Лукьянова за 1867 год, консисторский экземпляр
+1 PUBL ГАКО, Ф-33, оп. 4, д. 250, кадры 871 и 891. Поимённая выписка проекта.
+1 NOTE https://archive.admoblkaluga.ru/gako/object/37392277
+1 NOTE https://github.com/PipeKnight/family-tree/blob/440d1dbb/research/lukyanovo-metrical-book/1867.ru.md
 0 TRLR

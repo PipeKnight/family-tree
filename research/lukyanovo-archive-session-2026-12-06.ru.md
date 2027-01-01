@@ -53,7 +53,7 @@
 | Рыбино | Ф-33, оп. 6, д. 1369 | 1886 — 17–18 (5), 1887 — 54–56 (9), 1888 — 94–96 (11), 1889 — 137–138 (7), 1890 — 173–175 (9). |
 | Рыбино | Ф-33, оп. 6, д. 1370 | 1891 — 19–23 (16), 1892 — 61–64 (10). Первые три записи 1892 года — 10, 15 и 20 января ст. ст. Следующая строка уже майская. |
 
-[Лукьяново, д. 1358](https://archive.admoblkaluga.ru/gako/object/7772512) · [Рыбино, д. 1369](https://archive.admoblkaluga.ru/gako/object/7772868) · [Рыбино, д. 1370](https://archive.admoblkaluga.ru/gako/object/7772898).
+[Лукьяново, д. 1358](https://archive.admoblkaluga.ru/gako/object/7772512) · [Рыбино, д. 1369](https://archive.admoblkaluga.ru/gako/object/7772867) · [Рыбино, д. 1370](https://archive.admoblkaluga.ru/gako/object/7772898).
 
 ## A08. Рождения в Лукьянове за 1866–1868 годы
 

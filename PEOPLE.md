@@ -76,6 +76,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Агрипина Фотиевна Глинских | Agripina Fotievna Glinskikh | Глинских Агрипина Фотиевна |
 | Агрипина Яковлева | Agripina Yakovleva |  |
 | Агриппина | Agrippina |  |
+| Агриппина Евсеева | Agrippina Evseyeva |  |
 | Агриппина Иванова | Agrippina Ivanova |  |
 | Агриппина Иванова Смирнова | Agrippina Ivanova Smirnova | Смирнова Агриппина Иванова |
 | Агриппина Ивановна Смирнова | Agrippina Ivanovna Smirnova | Смирнова Агриппина Ивановна |
@@ -205,6 +206,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Фёдорович Арсенов | Aleksandr Fedorovich Arsenov | Арсенов Александр Фёдорович |
 | Александр Фёдорович Глинских | Aleksandr Fyodorovich Glinskikh | Глинских Александр Фёдорович |
 | Александра | Aleksandra |  |
+| Александра Аверкиева | Aleksandra Averkieva |  |
 | Александра Аксениева | Aleksandra Aksenieva |  |
 | Александра Алексеевна | Aleksandra Alekseevna |  |
 | Александра Андреева | Aleksandra Andreeva |  |
@@ -452,6 +454,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Григорьевна Покровская |  | Покровская Анна Григорьевна |
 | Анна Григорьевна Ритт |  | Ритт Анна Григорьевна |
 | Анна Евдокимовна Волкова | Anna Evdokimovna | Волкова Анна Евдокимовна |
+| Анна Евсеева | Anna Evseyeva |  |
 | Анна Евтропиевна | Anna Evtropievna |  |
 | Анна Егорова | Anna Egorova |  |
 | Анна Егоровна | Anna Egorovna |  |
@@ -1176,6 +1179,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евсей | Yevsey |  |
 | Евсей Васильевич | Evsey Vasilyevich |  |
 | Евсей Иванов | Evsey Ivanov |  |
+| Евсей Иосифов | Evsey Iosifov |  |
 | Евсей Петров | Yevsey Petrov |  |
 | Евсий Феодорович | Evsiy Feodorovich |  |
 | Евстигней Алексиев Глинских | Evstigney Aleksiev Glinskikh | Глинских Евстигней Алексиев |
@@ -1970,6 +1974,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Маремьяна Семенова | Maremyana Semenova |  |
 | Мариамна Сидорова Сапожникова | Mariamna Sidorova Sapozhnikova | Сапожникова Мариамна Сидорова |
 | Марина | Marina |  |
+| Марина Аверкиева | Marina Averkieva |  |
+| Марина Аверьянова | Marina Averyanova |  |
 | Марина Аверьяновна Ломанова | Marina Averyanovna Lomanova | Ломанова Марина Аверьяновна |
 | Марина Григорьевна Глухова | Marina Grigorevna Glukhova | Глухова Марина Григорьевна |
 | Марина Евсеева | Marina Evseeva |  |
@@ -2011,6 +2017,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Евгеньевна | Mariya Evgenyevna |  |
 | Мария Евдокимова Петропавлова | Mariya Evdokimova Petropavlova | Петропавлова Мария Евдокимова |
 | Мария Евдокимовна Волкова | Mariya Evdokimovna | Волкова Мария Евдокимовна |
+| Мария Евсеева | Mariya Evseyeva |  |
 | Мария Ермолаева Глинских | Mariya Ermolaeva Glinskikh | Глинских Мария Ермолаева |
 | Мария Ефимовна Барышникова | Mariya Efimovna Baryshnikova | Барышникова Мария Ефимовна |
 | Мария Ефимовна Ломанова | Mariya Efimovna Lomanova | Ломанова Мария Ефимовна |
@@ -2085,6 +2092,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марфа Лазарева | Marfa Lazareva |  |
 | Марфа Ларионова | Marfa Larionova |  |
 | Марфа Михайлова | Marfa Mikhaylova |  |
+| Марфа Никифорова | Marfa Nikiforova |  |
 | Марфа Петрова | Marfa Petrova |  |
 | Марфа Петровна | Marfa Petrovna |  |
 | Марфа Семенова | Marfa Semenova |  |
@@ -2287,6 +2295,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Надежда Викторовна Немыкина | Nadezhda Viktorovna Nemykina | Немыкина Надежда Викторовна |
 | Надежда Димитриева | Nadezhda Dimitrieva |  |
 | Надежда Дмитриевна Глинских | Nadezhda Dmitrievna Glinskikh | Глинских Надежда Дмитриевна |
+| Надежда Евсеева | Nadezhda Evseyeva |  |
 | Надежда Ефимовна Никулина | Nadezhda Efimovna Nikulina | Никулина Надежда Ефимовна |
 | Надежда Иванова | Nadezhda Ivanova |  |
 | Надежда Ивановна Мурунова | Nadezhda Ivanovna Murunova | Мурунова Надежда Ивановна |
@@ -2519,6 +2528,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ольга Владимировна Ермошкина | Olga Vladimirovna Ermoshkina | Ермошкина Ольга Владимировна |
 | Ольга Данилова | Olga Danilova |  |
 | Ольга Диановна Неустроева | Olga Dianovna Neustroeva | Неустроева Ольга Диановна |
+| Ольга Евсеева | Olga Evseyeva |  |
 | Ольга Ефимовна Ломанова | Olga Efimovna | Ломанова Ольга Ефимовна |
 | Ольга Иванова | Olga Ivanova |  |
 | Ольга Исидоровна Глинских | Olga Isidorovna Glinskikh | Глинских Ольга Исидоровна |
