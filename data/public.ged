@@ -61955,6 +61955,31 @@
 2 DATE 1941
 2 _PUBLIC_DETAIL По наградной карточке. Даты в двух представлениях расходятся.
 2 SOUR @S6648@
+1 SOUR @S8963@
+1 EVEN
+2 TYPE Медаль «За боевые заслуги»
+2 _MILITARY Y
+2 DATE 5 MAY 1945
+2 _PUBLIC_DETAIL Повозочный транспортной роты. Доставлял боеприпасы под огнём при форсировании четырёх рек.
+2 SOUR @S8961@
+3 PAGE Л. 184, № 3.
+1 EVEN
+2 TYPE Медаль «За боевые заслуги»
+2 _MILITARY Y
+2 DATE 18 JUN 1945
+2 _PUBLIC_DETAIL Шорник полковой мастерской. 7 мая действовал с 4-й стрелковой ротой. В приказе указана и предыдущая медаль от 5 мая.
+2 SOUR @S8962@
+3 PAGE Кадр 7, № 2.
+1 FAMS @F7089@
+1 SOUR @S8969@
+2 PAGE № 9. Жена и место рождения.
+1 EVEN
+2 TYPE Служба в 136-м гвардейском стрелковом полку
+2 _MILITARY Y
+2 DATE 29 AUG 1943
+2 _PUBLIC_DETAIL 42-я гвардейская стрелковая дивизия. В последней графе указана жена Ольга Тимофеевна.
+2 SOUR @S8969@
+3 PAGE № 9.
 0 @I6735@ INDI
 1 NAME Федор Ильич /Немыкин/
 2 GIVN Федор Ильич
@@ -62011,6 +62036,14 @@
 2 SOUR @S6647@
 2 NOTE Совпадают полное имя, год рождения и село. В выписке УВД дано место жительства, в картотеке место рождения.
 3 CONT Нужны данные о семье или сведения о возвращении из ссылки к моменту призыва.
+1 SOUR @S8965@
+1 EVEN
+2 TYPE Медаль «За боевые заслуги»
+2 _MILITARY Y
+2 DATE 28 OCT 1944
+2 _PUBLIC_DETAIL Помощник заведующего складом ПФС 319-й стрелковой дивизии. Представлен к ордену Красной Звезды. По приказу получил медаль.
+2 SOUR @S8964@
+3 PAGE Кадр 2, № 2. Л. 37 и об.
 0 @F6466@ FAM
 1 _STATUS CONFIRMED
 1 HUSB @I8538@
@@ -69309,7 +69342,7 @@
 1 NOTE https://web.archive.org/web/20250811022114id_/https://lists.memo.ru/d24/f223.htm#n166
 0 @S6647@ SOUR
 1 TITL ГАБО. «Они ушли на фронт». Списки мобилизованных, Прохоровский район
-1 PUBL Электронная публикация списка, № 3380, 3424 и 3431. Последняя графа указывает населённый пункт или сельсовет.
+1 PUBL Электронная публикация списка, № 3378–3380, 3410–3412, 3418, 3424, 3431–3433. Последняя графа указывает населённый пункт или сельсовет.
 1 NOTE http://front.belgorod-archive.ru/index.php/spiski-belgorodtsev-mobilizovannykh-v-ryady-krasnoj-armii-po-prokhorovskomu-bolshetroitskomu-shebekinskomu-rajonam
 0 @S6648@ SOUR
 1 TITL ЦАМО. Василий Никитович Немыкин. Картотека награждений, шкаф 61, ящик 13
@@ -102679,4 +102712,1011 @@
 1 SOUR @S8956@
 1 SOUR @S8955@
 1 NOTE В одном списке Александра, 22 года, названа снохой. В другом слово «жена» взято в скобки и повторено имя Степана как брата. Проверить имя мужа по делу 5472 и актовой записи о браке.
+0 @S8957@ SOUR
+1 TITL Прохоровский РВК. Список от 24 июня 1946 г. Призначное
+1 PUBL ЦАМО, ф. 58, оп. 18004, д. 161. Вх. № 56800. ОБД, кадр 21, № 349–351, 355–357, 359, 361. У Федора Петровича дочь Прасковья. В № 361 имя жены предположительно «Макрида Евдок.».
+1 NOTE https://obd-memorial.ru/html/info.htm?id=57010367
+1 NOTE https://obd-memorial.ru/html/info.htm?id=57009985&p=21
+0 @S8958@ SOUR
+1 TITL Прохоровский РВК. Список-напоминание от 1 ноября 1947 г. Призначенский сельсовет
+1 PUBL ЦАМО, ф. 58, оп. 977520, д. 923. Вх. № 77630. ОБД, кадр 22, № 312, 313, 318, 319. У Федора Петровича дочь, чтение имени «Просковья Федоровна».
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64459280
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64458936&p=22
+0 @S8959@ SOUR
+1 TITL Прохоровский РВК. Список-напоминание от 1 ноября 1947 г. Родственники Немыкиных
+1 PUBL ЦАМО, ф. 58, оп. 977520, д. 923. ОБД, кадр 21, № 303, 304, 306, 311. В двух первых строках указан брат Петр Никитович. Тождество братьев-адресатов требует проверки.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64458936&p=21
+0 @S8960@ SOUR
+1 TITL Славута. Список умерших в плену. Павел Григорьевич Немыкин
+1 PUBL ЦАМО, ф. 58, оп. 18003, д. 588. Донесение № 27987 от 02.03.1945 по трём книгам лагеря. Кадр 302, № 12191. Повторы даты 23 января до № 12192 включительно. В № 12193 уже 24 января.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4523240
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4520096&p=302
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4520096&p=303
+0 @S8961@ SOUR
+1 TITL 20-й гв. воздушно-десантный стрелковый полк. Приказ № 015/н от 5 мая 1945 г.
+1 PUBL ЦАМО, ф. 33, оп. 717037, д. 113, л. 180, 184. Кадры 1 и 5. Василий Никитович Немыкин, 1909 г. р. Медаль «За боевые заслуги», № 3 в разделе. В РККА с 23.06.1941.
+1 NOTE https://podvignaroda.ru/?#id=150857477&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=150857451&tab=navDetailDocument
+0 @S8962@ SOUR
+1 TITL 20-й гв. воздушно-десантный стрелковый полк. Приказ № 033/н от 18 июня 1945 г.
+1 PUBL ЦАМО, ф. 33, оп. 717037, д. 114. Кадры 1 и 7. Василий Никитович Немыкин, № 2 в разделе. Указаны первая медаль по приказу № 015/н от 05.05.1945 и начало службы 06.09.1941.
+1 NOTE https://podvignaroda.ru/?#id=150866487&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=150866449&tab=navDetailDocument
+0 @S8963@ SOUR
+1 TITL Василий Никитович Немыкин. Наградная картотека
+1 PUBL «Подвиг народа», № 1274506423. В карточке 16/н от 5 мая и 33/н от 18 мая. Для номера первого приказа и месяца второго предпочтены сами приказы.
+1 NOTE https://podvignaroda.ru/?#id=1274506423&tab=navDetailManCard
+0 @S8964@ SOUR
+1 TITL 319-я стрелковая Двинская дивизия. Приказ № 074/н от 28 октября 1944 г.
+1 PUBL ЦАМО, ф. 33, оп. 690155, д. 6416. Кадры 1–2, № 2 раздела медалей «За боевые заслуги», и 70–71, л. 37 и об. Сергей Иванович Немыкин, 1901 г. р. На обороте резолюция от 26 октября.
+1 NOTE https://podvignaroda.ru/?#id=35473008&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=35472971&tab=navDetailDocument
+0 @S8965@ SOUR
+1 TITL Сергей Иванович Немыкин. Наградная картотека
+1 PUBL «Подвиг народа», № 1274507688. Призначное, 1901 г. р. Приказ № 74/н. Личность спецпоселенца не установлена этим источником.
+1 NOTE https://podvignaroda.ru/?#id=1274507688&tab=navDetailManCard
+0 @S8966@ SOUR
+1 TITL УС ВВС БФ. Медаль «За оборону Ленинграда». Федор Ильич Немыкин
+1 PUBL ЦВМА, ф. 88, оп. 2, д. 662. Акт, кадр 1, № 21. Сержант, удостоверение Д-42645. Две записи об одном вручении. Год и место рождения не указаны.
+1 NOTE https://podvignaroda.ru/?#id=1536993402&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=1536993380&tab=navDetailDocument
+0 @S8967@ SOUR
+1 TITL УС ВВС БФ. Медаль «За оборону Ленинграда». Федор Ильич Немыкин
+1 PUBL ЦВМА, ф. 596, оп. 9, д. 238. Акт, кадр 1, № 21. Сержант, удостоверение Д-42645. Две записи об одном вручении. Год и место рождения не указаны.
+1 NOTE https://podvignaroda.ru/?#id=1537650224&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=1537650202&tab=navDetailDocument
+0 @S8968@ SOUR
+1 TITL Центральная радиолаборатория ВВС ВМФ. Акт от 7 февраля 1946 г.
+1 PUBL ЦВМА, ф. 3, оп. 47, д. 246. Кадр 1, № 31. Старший сержант Федор Ильич Немыкин. Медаль «За победу над Германией», В 0442922. Не установлено, к какой учётной карточке относится.
+1 NOTE https://podvignaroda.ru/?#id=1537831911&tab=navDetailManAward
+1 NOTE https://podvignaroda.ru/?#id=1537831879&tab=navDetailDocument
+0 @S8969@ SOUR
+1 TITL 136-й гв. стрелковый полк. Василий Никитович Немыкин, 1909 г. р.
+1 PUBL ЦАМО, ф. 1141, оп. 2, д. 138. Список, № 9, 29 августа 1943 г. Призначное, Прохоровский РВК. В последней графе жена Ольга Тимофеевна.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=1164464891
+0 @S8970@ SOUR
+1 TITL Военный трибунал. Иван Андреевич Немыкин, 1921 г. р.
+1 PUBL ЦАМО, ф. 58, оп. 818883, д. 751, л. 274, № 47. 83-й инженерный аэродромный батальон. В графе родных названы мать и отец. Дата решения 23 марта 1942 г. Отдельных сведений об исполнении нет.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=51052016
+0 @S8971@ SOUR
+1 TITL Прохоровский РВК. Федор Павлович Немыкин, 1912 г. р.
+1 PUBL ЦАМО, ф. 58, оп. 977521, д. 679, № 10. Призначное. Призван 24 июня 1941 г. Сержант, зав. гаражом. Жена предположительно Ермакова Мария Яковлевна. Сведения о пропаже не устанавливают смерть.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=67283859
+0 @S8972@ SOUR
+1 TITL Книга 614-го отдельного медсанбата 50-й стрелковой дивизии. Филипп Павлович Немыкин
+1 PUBL ЦАМО, ф. 58, оп. А-71693, д. 2634, № 100. Уманский РВК, 19.03.1944. Смерть 11.03.1945. Указан отец в Призначном. Написание места погребения отличается от донесения дивизии.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=55994751
+0 @S8973@ SOUR
+1 TITL 50-я стрелковая дивизия. Донесение № 0782 от 25 марта 1945 г.
+1 PUBL ЦАМО, ф. 33, оп. 11458, д. 736, л. 160. Старший сержант Филипп Павлович Немыкин. Отец Павел Иванович Немыкин. Первичное погребение по машинописи в Гросс-Хартмансдорфе.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=57325727
+0 @S8974@ SOUR
+1 TITL Список потерь командиров. Семен Федорович Немыкин, 1922 г. р.
+1 PUBL ЦАМО, ф. 33, оп. 594262, д. 56, л. 348, № 2. Младший лейтенант, командир среднего танка, 43-й танковый полк. Отец Федор Захарович из Призначного.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=75979287
+0 @S8975@ SOUR
+1 TITL Иван Федорович Немыкин, 1900 г. р. Призначное
+1 PUBL ЦАМО, ф. 58, оп. 818883, д. 1090, л. 306, № 413. Индекс ОБД относит пропажу без вести к периоду с 15 января по 15 февраля 1942 г. Поимённо родные не указаны.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=51963646
+0 @S8976@ SOUR
+1 TITL Афанасий Стефанович Немыкин, 1904 г. р. Призначное
+1 PUBL ЦАМО, ф. 58, оп. 818883, д. 748, л. 28, № 124. Список от военного трибунала. Дата решения 19 февраля 1942 г. Нет имён родных. Сверить со Степановичем из списка РВК.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=50915752
+0 @I8752@ INDI
+1 NAME Федор Петрович /Немыкин/
+2 GIVN Федор Петрович
+2 SURN Немыкин
+2 ROMN Fedor Petrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Petrovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F7075@
+1 SOUR @S8957@
+2 PAGE № 359.
+1 SOUR @S8958@
+2 PAGE № 319.
+1 BIRT
+2 DATE 1900
+2 PLAC Призначное
+2 SOUR @S8957@
+3 PAGE № 359.
+2 SOUR @S8958@
+3 PAGE № 319.
+1 EVEN
+2 TYPE Учёт пропавшим без вести по списку 1946 года
+2 _MILITARY Y
+2 DATE AUG 1943
+2 _PUBLIC_DETAIL Прохоровский РВК, призван в 1941 году. В списке исправлена дата. Это не дата смерти.
+2 SOUR @S8957@
+3 PAGE Кадр 21, № 359.
+1 EVEN
+2 TYPE Учёт пропавшим без вести по списку 1947 года
+2 _MILITARY Y
+2 DATE MAR 1944
+2 _PUBLIC_DETAIL В тексте указан декабрь 1943 года, на полях март 1944 года. В обоих донесениях названа дочь.
+2 SOUR @S8958@
+3 PAGE Кадр 22, № 319.
+1 SOUR @S6647@
+2 PAGE № 3433. Совпадают ФИО, год и сельсовет. Даты направления нет.
+0 @I8753@ INDI
+1 NAME Прасковья Федоровна /Немыкина/
+2 GIVN Прасковья Федоровна
+2 SURN Немыкина
+2 ROMN Praskovya Fedorovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Fedorovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F7075@
+1 SOUR @S8957@
+1 SOUR @S8958@
+1 NAME Просковья Федоровна /Немыкина/
+2 TYPE aka
+2 GIVN Просковья Федоровна
+2 SURN Немыкина
+2 ROMN Proskovya Fedorovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Proskovya Fedorovna
+3 SURN Nemykina
+2 SOUR @S8958@
+0 @I8754@ INDI
+1 NAME Федор Павлович /Немыкин/
+2 GIVN Федор Павлович
+2 SURN Немыкин
+2 ROMN Fedor Pavlovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Pavlovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F7076@
+1 SOUR @S8957@
+2 PAGE № 349.
+1 BIRT
+2 DATE 1914
+2 PLAC Призначное
+2 SOUR @S8957@
+3 PAGE № 349.
+0 @I8755@ INDI
+1 NAME Павел Иванович /Немыкин/
+2 GIVN Павел Иванович
+2 SURN Немыкин
+2 ROMN Pavel Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7076@
+1 SOUR @S8957@
+1 ASSO @I8789@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8957@
+2 SOUR @S8972@
+2 SOUR @S8973@
+0 @I8756@ INDI
+1 NAME Афанасий Степанович /Немыкин/
+2 GIVN Афанасий Степанович
+2 SURN Немыкин
+2 ROMN Afanasiy Stepanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Stepanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F7077@
+1 SOUR @S8957@
+2 PAGE № 350.
+1 BIRT
+2 DATE 1904
+2 PLAC Призначное
+2 SOUR @S8957@
+3 PAGE № 350.
+1 ASSO @I8793@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8957@
+2 SOUR @S8976@
+2 SOUR @S6647@
+2 NOTE Призначное, Прохоровский РВК, 1904 г. р. Варианты отчества Степанович и Стефанович. В деле трибунала нужно проверить имя матери.
+0 @I8757@ INDI
+1 NAME Наталья /Немыкина/
+2 GIVN Наталья
+2 SURN Немыкина
+2 ROMN Natalya /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Natalya
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7077@
+1 SOUR @S8957@
+0 @I8758@ INDI
+1 NAME Иван Радионович /Немыкин/
+2 GIVN Иван Радионович
+2 SURN Немыкин
+2 ROMN Ivan Radionovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Radionovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _NAME_EVIDENCE HYPOTHESIS
+1 FAMC @F7078@
+1 SOUR @S8957@
+2 PAGE № 351.
+1 BIRT
+2 DATE 1921
+2 PLAC Призначное
+2 SOUR @S8957@
+3 PAGE № 351.
+1 NAME Иван Родионович /Немыкин/
+2 TYPE aka
+2 GIVN Иван Родионович
+2 SURN Немыкин
+2 ROMN Ivan Rodionovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Rodionovich
+3 SURN Nemykin
+2 SOUR @S8957@
+3 PAGE № 351. Чтение указателя ОБД 57010359.
+0 @I8759@ INDI
+1 NAME Степанида /Немыкина/
+2 GIVN Степанида
+2 SURN Немыкина
+2 ROMN Stepanida /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepanida
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7078@
+1 SOUR @S8957@
+0 @I8760@ INDI
+1 NAME Иосиф Григорьевич /Немыкин/
+2 GIVN Иосиф Григорьевич
+2 SURN Немыкин
+2 ROMN Iosif Grigorevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Iosif Grigorevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F7079@
+1 SOUR @S8957@
+2 PAGE № 355.
+1 SOUR @S8958@
+2 PAGE № 318.
+1 BIRT
+2 DATE 1915
+2 PLAC Призначное
+2 SOUR @S8957@
+3 PAGE № 355.
+2 SOUR @S8958@
+3 PAGE № 318.
+0 @I8761@ INDI
+1 NAME Григорий Михайлович /Немыкин/
+2 GIVN Григорий Михайлович
+2 SURN Немыкин
+2 ROMN Grigoriy Mikhaylovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Mikhaylovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7079@
+1 SOUR @S8957@
+1 SOUR @S8958@
+1 ASSO @I8763@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8957@
+2 SOUR @S8958@
+0 @I8762@ INDI
+1 NAME Аким Григорьевич /Немыкин/
+2 GIVN Аким Григорьевич
+2 SURN Немыкин
+2 ROMN Akim Grigorevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Akim Grigorevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F7080@
+1 SOUR @S8957@
+2 PAGE № 356.
+1 BIRT
+2 DATE 1918
+2 PLAC Призначное
+2 SOUR @S8957@
+3 PAGE № 356.
+0 @I8763@ INDI
+1 NAME Григорий /Немыкин/
+2 GIVN Григорий
+2 SURN Немыкин
+2 ROMN Grigoriy /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7080@
+1 SOUR @S8957@
+1 ASSO @I8761@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8957@
+2 SOUR @S8958@
+0 @I8764@ INDI
+1 NAME Трофим Григорьевич /Немыкин/
+2 GIVN Трофим Григорьевич
+2 SURN Немыкин
+2 ROMN Trofim Grigorevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Trofim Grigorevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F7081@
+1 SOUR @S8957@
+2 PAGE № 357.
+1 BIRT
+2 DATE 1899
+2 PLAC Призначное
+2 SOUR @S8957@
+3 PAGE № 357.
+0 @I8765@ INDI
+1 NAME Пелагея /Немыкина/
+2 GIVN Пелагея
+2 SURN Немыкина
+2 ROMN Pelageya /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7081@
+1 SOUR @S8957@
+0 @I8766@ INDI
+1 NAME Иван Петрович /Немыкин/
+2 GIVN Иван Петрович
+2 SURN Немыкин
+2 ROMN Ivan Petrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Petrovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F7082@
+1 SOUR @S8957@
+2 PAGE № 361.
+1 BIRT
+2 DATE 1910
+2 PLAC Призначное
+2 SOUR @S8957@
+3 PAGE № 361.
+0 @I8767@ INDI
+1 NAME Макрида /Немыкина/
+2 GIVN Макрида
+2 SURN Немыкина
+2 ROMN Makrida /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Makrida
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 FAMS @F7082@
+1 SOUR @S8957@
+0 @I8768@ INDI
+1 NAME Дмитрий Никитович /Немыкин/
+2 GIVN Дмитрий Никитович
+2 SURN Немыкин
+2 ROMN Dmitriy Nikitovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Nikitovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 FAMC @F7083@
+1 SOUR @S8959@
+1 BIRT
+2 DATE 1924
+0 @I8769@ INDI
+1 NAME Петр Никитович /Немыкин/
+2 GIVN Петр Никитович
+2 SURN Немыкин
+2 ROMN Petr Nikitovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Nikitovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F7083@
+1 SOUR @S8959@
+1 ASSO @I8771@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8959@
+0 @I8770@ INDI
+1 NAME Иван Никитович /Немыкин/
+2 GIVN Иван Никитович
+2 SURN Немыкин
+2 ROMN Ivan Nikitovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Nikitovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 FAMC @F7084@
+1 SOUR @S8959@
+1 BIRT
+2 DATE 1922
+0 @I8771@ INDI
+1 NAME Петр Никитович /Немыкин/
+2 GIVN Петр Никитович
+2 SURN Немыкин
+2 ROMN Petr Nikitovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Nikitovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMC @F7084@
+1 SOUR @S8959@
+1 ASSO @I8769@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8959@
+0 @I8772@ INDI
+1 NAME Иван Андреевич /Немыкин/
+2 GIVN Иван Андреевич
+2 SURN Немыкин
+2 ROMN Ivan Andreevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Andreevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F7085@
+1 SOUR @S8959@
+2 PAGE № 306.
+1 SOUR @S8970@
+2 PAGE № 47.
+1 SOUR @S8970@
+2 PAGE № 47.
+1 BIRT
+2 DATE 1921
+2 PLAC Призначное
+2 SOUR @S8959@
+3 PAGE № 306.
+2 SOUR @S8970@
+3 PAGE № 47.
+2 SOUR @S8970@
+3 PAGE № 47.
+0 @I8773@ INDI
+1 NAME Татьяна Михайловна /Немыкина/
+2 GIVN Татьяна Михайловна
+2 SURN Немыкина
+2 ROMN Tatyana Mikhaylovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatyana Mikhaylovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7085@
+1 SOUR @S8959@
+1 SOUR @S8970@
+1 SOUR @S8970@
+0 @I8774@ INDI
+1 NAME Прокофий Иванович /Немыкин/
+2 GIVN Прокофий Иванович
+2 SURN Немыкин
+2 ROMN Prokofiy Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Prokofiy Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F7086@
+1 SOUR @S8959@
+2 PAGE № 311.
+1 BIRT
+2 DATE 1907
+2 SOUR @S8959@
+3 PAGE № 311.
+1 SOUR @S6647@
+2 PAGE № 3418. Село Призначное. 9 июля 1941 г., 15 зсп.
+0 @I8775@ INDI
+1 NAME Варвара Семеновна /Немыкина/
+2 GIVN Варвара Семеновна
+2 SURN Немыкина
+2 ROMN Varvara Semenovna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Semenovna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7086@
+1 SOUR @S8959@
+0 @I8776@ INDI
+1 NAME Дмитрий Сергеевич /Немыкин/
+2 GIVN Дмитрий Сергеевич
+2 SURN Немыкин
+2 ROMN Dmitriy Sergeevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Dmitriy Sergeevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 FAMC @F7087@
+1 SOUR @S8958@
+1 BIRT
+2 DATE 1922
+0 @I8777@ INDI
+1 NAME Сергей Степанович /Немыкин/
+2 GIVN Сергей Степанович
+2 SURN Немыкин
+2 ROMN Sergey Stepanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Stepanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7087@
+1 SOUR @S8958@
+0 @I8778@ INDI
+1 NAME Петр Александрович /Немыкин/
+2 GIVN Петр Александрович
+2 SURN Немыкин
+2 ROMN Petr Aleksandrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Petr Aleksandrovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F7088@
+1 SOUR @S8958@
+2 PAGE № 313.
+1 BIRT
+2 DATE 1919
+2 SOUR @S8958@
+3 PAGE № 313.
+0 @I8779@ INDI
+1 NAME Александр Яковлевич /Немыкин/
+2 GIVN Александр Яковлевич
+2 SURN Немыкин
+2 ROMN Aleksandr Yakovlevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Yakovlevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7088@
+1 SOUR @S8958@
+0 @I8780@ INDI
+1 NAME Павел Григорьевич /Немыкин/
+2 GIVN Павел Григорьевич
+2 SURN Немыкин
+2 ROMN Pavel Grigorevich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Grigorevich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8960@
+2 PAGE № 12191.
+1 BIRT
+2 DATE 1901
+2 PLAC Прозначное
+2 SOUR @S8960@
+3 PAGE № 12191.
+1 DEAT
+2 DATE 23 JAN 1943
+2 SOUR @S8960@
+3 PAGE Кадр 302, № 12191. Умер в плену.
+1 BURI
+2 PLAC Славута
+1 SOUR @S8960@
+2 PAGE Первичное захоронение. № 12191.
+0 @I8781@ INDI
+1 NAME Архип Никифорович /Немыкин/
+2 GIVN Архип Никифорович
+2 SURN Немыкин
+2 ROMN Arkhip Nikiforovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Arkhip Nikiforovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S6647@
+2 PAGE № 3378.
+1 BIRT
+2 DATE 1900
+2 SOUR @S6647@
+3 PAGE № 3378.
+1 EVEN
+2 TYPE Направление по списку мобилизованных
+2 DATE 7 SEP 1941
+2 SOUR @S6647@
+3 PAGE Прохоровский район, № 3378. ВУС 127. Призначенский.
+0 @I8782@ INDI
+1 NAME Федор Ильич /Немыкин/
+2 GIVN Федор Ильич
+2 SURN Немыкин
+2 ROMN Fedor Ilich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Ilich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8966@
+1 SOUR @S8967@
+1 ASSO @I8783@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8966@
+2 SOUR @S8967@
+2 SOUR @S8968@
+0 @I8783@ INDI
+1 NAME Федор Ильич /Немыкин/
+2 GIVN Федор Ильич
+2 SURN Немыкин
+2 ROMN Fedor Ilich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Ilich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8968@
+1 ASSO @I8782@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8966@
+2 SOUR @S8967@
+2 SOUR @S8968@
+0 @I8784@ INDI
+1 NAME Ольга Тимофеевна /Немыкина/
+2 GIVN Ольга Тимофеевна
+2 SURN Немыкина
+2 ROMN Olga Timofeevna /Nemykina/
+3 TYPE Cyrillic transliteration
+3 GIVN Olga Timofeevna
+3 SURN Nemykina
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7089@
+1 SOUR @S8969@
+0 @I8785@ INDI
+1 NAME Андрей Петрович /Немыкин/
+2 GIVN Андрей Петрович
+2 SURN Немыкин
+2 ROMN Andrey Petrovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Andrey Petrovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7085@
+1 SOUR @S8970@
+0 @I8786@ INDI
+1 NAME Федор Павлович /Немыкин/
+2 GIVN Федор Павлович
+2 SURN Немыкин
+2 ROMN Fedor Pavlovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Pavlovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F7090@
+1 SOUR @S8971@
+2 PAGE № 10.
+1 BIRT
+2 DATE 1912
+2 PLAC Призначное
+2 SOUR @S8971@
+3 PAGE № 10.
+0 @I8787@ INDI
+1 NAME Мария Яковлевна /Ермакова/
+2 GIVN Мария Яковлевна
+2 SURN Ермакова
+2 ROMN Mariya Yakovlevna /Ermakova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Yakovlevna
+3 SURN Ermakova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 _NAME_EVIDENCE HYPOTHESIS
+1 FAMS @F7090@
+1 SOUR @S8971@
+0 @I8788@ INDI
+1 NAME Филипп Павлович /Немыкин/
+2 GIVN Филипп Павлович
+2 SURN Немыкин
+2 ROMN Filipp Pavlovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Pavlovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F7091@
+1 SOUR @S8972@
+2 PAGE № 100.
+1 SOUR @S8973@
+2 PAGE Л. 160.
+1 BIRT
+2 DATE 1921
+2 PLAC Призначное
+2 SOUR @S8972@
+3 PAGE № 100.
+2 SOUR @S8973@
+3 PAGE Л. 160.
+1 DEAT
+2 DATE 11 MAR 1945
+2 SOUR @S8972@
+2 SOUR @S8973@
+1 BURI
+2 PLAC Гросс-Хартмансдорф
+1 SOUR @S8973@
+2 PAGE Первичное погребение по донесению. Л. 160.
+0 @I8789@ INDI
+1 NAME Павел Иванович /Немыкин/
+2 GIVN Павел Иванович
+2 SURN Немыкин
+2 ROMN Pavel Ivanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Ivanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7091@
+1 SOUR @S8972@
+1 SOUR @S8973@
+1 ASSO @I8755@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8957@
+2 SOUR @S8972@
+2 SOUR @S8973@
+0 @I8790@ INDI
+1 NAME Семен Федорович /Немыкин/
+2 GIVN Семен Федорович
+2 SURN Немыкин
+2 ROMN Semen Fedorovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Semen Fedorovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE GRANDPARENT
+1 FAMC @F7092@
+1 SOUR @S8974@
+1 BIRT
+2 DATE 1922
+0 @I8791@ INDI
+1 NAME Федор Захарович /Немыкин/
+2 GIVN Федор Захарович
+2 SURN Немыкин
+2 ROMN Fedor Zakharovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Fedor Zakharovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F7092@
+1 SOUR @S8974@
+0 @I8792@ INDI
+1 NAME Иван Федорович /Немыкин/
+2 GIVN Иван Федорович
+2 SURN Немыкин
+2 ROMN Ivan Fedorovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Fedorovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8975@
+2 PAGE № 413.
+1 BIRT
+2 DATE 1900
+2 PLAC Призначное
+2 SOUR @S8975@
+3 PAGE № 413.
+0 @I8793@ INDI
+1 NAME Афанасий Стефанович /Немыкин/
+2 GIVN Афанасий Стефанович
+2 SURN Немыкин
+2 ROMN Afanasiy Stefanovich /Nemykin/
+3 TYPE Cyrillic transliteration
+3 GIVN Afanasiy Stefanovich
+3 SURN Nemykin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8976@
+2 PAGE № 124.
+1 BIRT
+2 DATE 1904
+2 PLAC Призначное
+2 SOUR @S8976@
+3 PAGE № 124.
+1 SOUR @S6647@
+2 PAGE № 3379. Полное имя, год, сельсовет.
+1 ASSO @I8756@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8957@
+2 SOUR @S8976@
+2 SOUR @S6647@
+2 NOTE Призначное, Прохоровский РВК, 1904 г. р. Варианты отчества Степанович и Стефанович. В деле трибунала нужно проверить имя матери.
+0 @F7075@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8752@
+1 CHIL @I8753@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8957@
+2 PAGE № 359. Графа родства.
+1 SOUR @S8958@
+2 PAGE № 319. Графа родства.
+0 @F7076@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8754@
+1 HUSB @I8755@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8957@
+2 PAGE № 349. Графа родства.
+0 @F7077@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8756@
+1 WIFE @I8757@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8957@
+2 PAGE № 350. Графа родства.
+0 @F7078@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8758@
+1 WIFE @I8759@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8957@
+2 PAGE № 351. Графа родства.
+0 @F7079@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8760@
+1 HUSB @I8761@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8957@
+2 PAGE № 355. Графа родства.
+1 SOUR @S8958@
+2 PAGE № 318. Графа родства.
+0 @F7080@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8762@
+1 HUSB @I8763@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8957@
+2 PAGE № 356. Графа родства.
+0 @F7081@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8764@
+1 WIFE @I8765@
+1 MARR Y
+2 SOUR @S8957@
+3 PAGE № 357. Указана жена.
+1 SOUR @S8957@
+2 PAGE № 357. Графа родства.
+0 @F7082@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8766@
+1 WIFE @I8767@
+1 MARR Y
+2 SOUR @S8957@
+3 PAGE № 361. Указана жена.
+1 SOUR @S8957@
+2 PAGE № 361. Графа родства.
+0 @F7083@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8768@
+1 CHIL @I8769@
+1 NOTE В графе родных прямо указан брат. Родители не названы.
+1 SOUR @S8959@
+2 PAGE № 303. Графа родства.
+0 @F7084@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8770@
+1 CHIL @I8771@
+1 NOTE В графе родных прямо указан брат. Родители не названы.
+1 SOUR @S8959@
+2 PAGE № 304. Графа родства.
+0 @F7085@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8772@
+1 WIFE @I8773@
+1 HUSB @I8785@
+1 SOUR @S8959@
+2 PAGE № 306. Мать и сын. Отец в этой строке не назван.
+1 SOUR @S8970@
+2 PAGE Л. 274, № 47. Оба родителя Ивана.
+0 @F7086@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8774@
+1 WIFE @I8775@
+1 MARR Y
+2 SOUR @S8959@
+3 PAGE № 311. Указана жена.
+1 SOUR @S8959@
+2 PAGE № 311. Графа родства.
+0 @F7087@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8776@
+1 HUSB @I8777@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8958@
+2 PAGE № 312. Графа родства.
+0 @F7088@ FAM
+1 _STATUS CONFIRMED
+1 CHIL @I8778@
+1 HUSB @I8779@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8958@
+2 PAGE № 313. Графа родства.
+0 @F7089@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I6734@
+1 WIFE @I8784@
+1 MARR Y
+2 SOUR @S8969@
+3 PAGE № 9. Указана жена.
+1 SOUR @S8969@
+0 @F7090@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8786@
+1 WIFE @I8787@
+1 MARR Y
+2 SOUR @S8971@
+3 PAGE № 10. Указана жена, чтение имени предварительное.
+1 SOUR @S8971@
+0 @F7091@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8789@
+1 CHIL @I8788@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8972@
+2 PAGE № 100. Указан отец.
+1 SOUR @S8973@
+2 PAGE Л. 160. Указан отец.
+0 @F7092@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8791@
+1 CHIL @I8790@
+1 _OTHER_PARENT UNKNOWN
+1 SOUR @S8974@
+2 PAGE Л. 348, № 2. Указан отец.
 0 TRLR

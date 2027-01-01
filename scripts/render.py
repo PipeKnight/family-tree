@@ -189,6 +189,11 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Prokhorovka enlistment office, 1947. S8958–8959 and officer list S8974, years only.
+    "@I8768@": {"DATE": "1924"},
+    "@I8770@": {"DATE": "1922"},
+    "@I8776@": {"DATE": "1922"},
+    "@I8790@": {"DATE": "1922"},
     # Sergey in the Transcaucasian transit register (S8947), separate from I8481.
     "@I8751@": {"DATE": "1924"},
     # Molotov transit record and Lysva draft index (S8944–S8945). Year only.
@@ -405,6 +410,7 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    "@I8753@": ("Просковья Федоровна /Немыкина/", "@S8958@"),
     "@I8196@": ("Наташа /Неустроева/", "@S5694@"),
     "@I7171@": ("Александра Павловна /Шатоба/", "@S7040@"),
     "@I7178@": ("Клавдия Яковлевна /Лыкова/", "@S7041@"),
