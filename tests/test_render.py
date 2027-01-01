@@ -1,3 +1,4 @@
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import importlib.util
 import json
@@ -182,6 +183,13 @@ class RendererTests(unittest.TestCase):
         for person in people.values():
             if person["masked"]:
                 self.assertNotIn("militaryEvents", person)
+        reserve, = people["p4500"]["militaryEvents"]
+        self.assertEqual(reserve["date"], "15 JUL 1900")
+        self.assertIn("Запасный рядовой", reserve["title"])
+        scan = "https://ya.ru/archive/catalog/f45f9f4d-fc24-4f93-973f-92a651e69355/129"
+        self.assertEqual(reserve["source"], scan)
+        self.assertIsNone(renderer.MILITARY_RECORD.fullmatch(scan + "?extra=1"))
+        self.assertEqual(people["p4501"]["maidenNames"], ["Параскева Дмитриева Пронина"])
         nikita = people["p3393"]
         self.assertIn("Никита Павлович Неустроев", nikita["name"])
         capture, camp = nikita["militaryEvents"]
@@ -771,6 +779,16 @@ class RendererTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.build(data.replace("2 PEDI other", bad))
 
+    def test_foster_and_adopted_memberships_keep_their_roles(self):
+        for kind in ("foster", "adopted"):
+            data = self.example.replace("1 FAMC @DF1@", f"1 FAMC @DF1@\n2 PEDI {kind}")
+            for sample in (data, data.replace("1 BIRT\n2 DATE 2 OCT 1871", "1 _PUBLIC_MODE NAMEONLY")):
+                with self.subTest(kind=kind, minimized="NAMEONLY" in sample):
+                    family = self.build(sample)["families"]["f1"]
+                    self.assertEqual(family["householdRoles"], {"p3": kind})
+                    self.assertEqual(family["householdChildren"], ["p3"])
+                    self.assertTrue(family["distinctParentage"])
+
     def test_bitki_one_card_and_tentative_household(self):
         raw = (ROOT / "data/public.ged").read_text()
         ids = json.loads((ROOT / "data/public-ids.json").read_text())
@@ -807,7 +825,8 @@ class RendererTests(unittest.TestCase):
         data = data.replace("1 FAMC @DF1@", "1 FAMC @DF1@\n2 PEDI other")
         tree = self.build(data)
         self.assertEqual(tree["families"]["f1"]["householdChildren"], ["p3"])
-        for bad in ["2 NOTE private", "2 PEDI other\n3 NOTE private", "2 PEDI birth", "2 PEDI other\n2 PEDI other"]:
+        for bad in ["2 NOTE private", "2 PEDI other\n3 NOTE private", "2 PEDI birth", "2 PEDI other\n2 PEDI other",
+                    "2 PEDI foster", "2 PEDI adopted"]:
             with self.assertRaises(ValueError):
                 self.build(data.replace("2 PEDI other", bad))
 
@@ -1483,10 +1502,25 @@ assert.equal(kinFor("c").siblings.has("s"),false);
 assert.equal(kinFor("s").household.has("m"),true);
 assert.equal(kinFor("m").household.has("s"),true);
 assert.equal(kinFor("m").children.has("s"),false);
+for(const [kind,label] of [["adopted","Усыновление"],["foster","Воспитание"]]){
+  families.known.householdRoles={s:kind};
+  assert.deepEqual([...kinFor("s").household.get("m").qualifiers],[label]);
+  assert.deepEqual([...kinFor("m").household.get("s").qualifiers],[label]);
+  assert.equal(kinFor("s").parents.size,0);
+  assert.equal(kinFor("c").siblings.has("s"),false);
+}
+delete families.known.householdRoles;
 families.known.hypotheticalHouseholdChildren=["s"];
 assert.deepEqual([...kinFor("s").household.get("m").statuses],["hypothesis"]);
 assert.deepEqual([...kinFor("m").household.get("s").statuses],["hypothesis"]);
 assert(kinFor("m").partners.get("f").statuses.has("confirmed"));
+families.known.householdRoles={s:"foster"};
+for(const [a,b] of [["m","s"],["s","m"]]){
+  const member=kinFor(a).household.get(b);
+  assert.deepEqual([...member.statuses],["hypothesis"]);
+  assert.deepEqual([...member.qualifiers],["Воспитание"]);
+}
+delete families.known.householdRoles;
 delete families.known.hypotheticalHouseholdChildren;
 delete families.known.householdChildren;
 families.pair.distinctParentage=true;
@@ -1868,26 +1902,33 @@ for (const cw of [390,1280]){
             renderer.render(ROOT / "data/public.ged", out, public=True)
             subprocess.run(["node", "-e", js, str(out)], check=True)
             renderer.render(ROOT / "data/public.ged", out, public=True, site=True)
-            for legacy in renderer.build_data(
+            redirects = renderer.build_data(
                 renderer.parse((ROOT / "data/public.ged").read_text(encoding="utf-8")),
                 public=True,
                 bookmarks=json.loads((ROOT / "data/public-ids.json").read_text(encoding="utf-8")),
-            ).get("redirects", ()):
-                for route in ("", "tree/", "list/"):
-                    path = out.parent / route / "index.html"
-                    with self.subTest(route=route, legacy=legacy):
-                        subprocess.run(["node", "-e", js, str(path),
-                                        f"/family-tree/{route}#{legacy}"], check=True)
-            for path, route in (
+            ).get("redirects", ())
+            cases = [
+                (out.parent / route / "index.html", f"/family-tree/{route}#{legacy}")
+                for legacy in redirects for route in ("", "tree/", "list/")
+            ]
+            cases.extend([
                 (out, "/family-tree/#p54"),
                 (out.parent / "tree/index.html", "/family-tree/tree/#p0"),
                 (out.parent / "tree/index.html", "/family-tree/tree/#p54"),
                 (out.parent / "list/index.html", "/family-tree/list/"),
                 (out.parent / "list/index.html", "/family-tree/list/?q=Антон"),
                 (out.parent / "list/index.html", "/family-tree/list/#p54"),
-            ):
-                with self.subTest(path=path, route=route):
-                    subprocess.run(["node", "-e", js, str(path), route], check=True)
+            ])
+            # Independent read-only renders. Keep each Node process isolated and
+            # report failures from the unittest thread, including the original URL.
+            with ThreadPoolExecutor(max_workers=2) as pool:
+                checks = [
+                    pool.submit(subprocess.run, ["node", "-e", js, str(path), route], check=True)
+                    for path, route in cases
+                ]
+                for (path, route), check in zip(cases, checks):
+                    with self.subTest(path=path, route=route):
+                        check.result()
 
 
 if __name__ == "__main__":

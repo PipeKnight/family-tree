@@ -36,7 +36,36 @@ class BurialModelTests(unittest.TestCase):
             "p3400": "Павел Романович Немыкин",
             "p3401": "Федор Павлович Немыкин",
         }
-        self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | {
+        # The Kozlov records give a cemetery, without specifying the place of death.
+        lobkovo = {
+            "p4519": ("28 JAN 1914", "29 JAN 1914"),
+            "p4520": ("2 SEP 1913", "5 SEP 1913"),
+            "p4521": ("23 JUL 1910", "24 JUL 1910"),
+            "p4522": ("17 FEB 1899", "19 FEB 1899"),
+            "p4523": ("12 AUG 1900", "14 AUG 1900"),
+        }
+        for ref, (death, burial) in lobkovo.items():
+            self.assertEqual(people[ref]["death"], {"date": death, "place": ""})
+            self.assertEqual(people[ref]["burial"], {
+                "date": burial, "place": "Калитниковое кладбище, Москва, Московская губерния",
+            })
+        # Яузская больница, 203/776/951, жен. № 86. Название кладбища исправлено в книге.
+        self.assertEqual(people["p4436"]["death"], {"date": "24 APR 1903", "place": ""})
+        self.assertEqual(people["p4436"]["burial"], {
+            "date": "26 APR 1903", "place": "Калитниковое кладбище, Москва, Московская губерния",
+        })
+        self.assertIn({"id": "p4436", "kind": "IDENTITY"}, people["p4575"]["researchLinks"])
+        self.assertIn({"id": "p4433", "kind": "IDENTITY"}, people["p4574"]["researchLinks"])
+        # Острицы, 1901, жен. № 6. Место смерти Веры в книге отдельно не указано.
+        self.assertEqual(people["p4468"]["birth"], {"date": "26 SEP 1900", "place": ""})
+        self.assertEqual(people["p4468"]["death"], {"date": "29 JAN 1901", "place": ""})
+        self.assertEqual(people["p4468"]["burial"], {
+            "date": "31 JAN 1901",
+            "place": "приходское кладбище Благовещенской церкви, село Острицы, Гжатский уезд, Смоленская губерния",
+        })
+        self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | lobkovo.keys() | {
+            "p4468",
+            "p4572", "p4573", "p4430", "p4436", "p4576", "p4580", "p4603", "p4236", "p4238", "p4310", "p4326", "p4328", "p4424",
             "p2374", "p2384", "p2394", "p4189", "p4191", "p4206",
             "p4132", "p4150", "p4152", "p4154", "p4180", "p4182", "p4185",
             "p4090", "p4098", "p4047", "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
@@ -80,6 +109,72 @@ class BurialModelTests(unittest.TestCase):
         self.assertEqual(people["p4047"]["death"], {"date": "21 DEC 1942", "place": ""})
         self.assertEqual(people["p4047"]["burial"], {
             "date": "", "place": "в районе деревни Громово, Великолукский район, Калининская область, РСФСР, СССР",
+        })
+        # Три церкви Замоскворецкого сорока, часть III. У Александра приписка к рождению расходится с актом.
+        for ref, death, burial in (
+            ("p4572", "13 MAR 1893", "15 MAR 1893"),
+            ("p4573", "21 APR 1894", "23 APR 1894"),
+            ("p4430", "24 DEC 1888", "26 DEC 1888"),
+            ("p4576", "5 JUL 1898", "7 JUL 1898"),
+            ("p4580", "2 JUL 1893", "3 JUL 1893"),
+        ):
+            self.assertEqual(people[ref]["death"], {"date": death, "place": ""})
+            self.assertEqual(people[ref]["burial"], {
+                "date": burial, "place": "Даниловское кладбище, Москва, Московская губерния",
+            })
+        # ЦГА Москвы, 203/776/427, кадр 151. Разница в возрасте пока не объяснена.
+        self.assertEqual(people["p4424"]["name"], "Анна Васильева")
+        self.assertEqual(people["p4424"]["death"], {"date": "20 JAN 1899", "place": ""})
+        self.assertEqual(people["p4424"]["burial"], {
+            "date": "22 JAN 1899", "place": "Даниловское кладбище, Москва, Московская губерния",
+        })
+        self.assertEqual(people["p4421"]["birth"], {"date": "9 JUL 1897", "place": ""})
+        self.assertFalse(people["p4421"].get("deathRecorded"))
+        self.assertEqual(people["p4421"]["death"], {"date": "", "place": ""})
+        self.assertIn({"id": "p4424", "kind": "IDENTITY"}, people["p4421"]["researchLinks"])
+        # ЦГА Москвы, 2122/2/151, кадры 304 и 325. Место смерти не выведено из места погребения.
+        for ref, name, death, burial in (
+            ("p4326", "Евдокия Степанова", "7 JUL 1915", "8 JUL 1915"),
+            ("p4328", "Константин Степанов", "3 APR 1915", "5 APR 1915"),
+        ):
+            self.assertEqual(people[ref]["name"], name)
+            self.assertEqual(people[ref]["death"], {"date": death, "place": ""})
+            self.assertEqual(people[ref]["burial"], {
+                "date": burial, "place": "Семёновское кладбище, Москва, Московская губерния",
+            })
+        # ЦГА Москвы, 203/776/665, № 73 и 203/776/1015, № 5. Возраст 2 недели.
+        self.assertEqual(people["p4310"]["name"], "Мария Родионова")
+        self.assertEqual(people["p4310"]["birth"], {"date": "26 FEB 1888", "place": ""})
+        self.assertEqual(people["p4310"]["death"], {"date": "11 MAR 1888", "place": ""})
+        self.assertEqual(people["p4310"]["burial"], {
+            "date": "13 MAR 1888", "place": "Лазарево кладбище, Москва, Московская губерния",
+        })
+        # ЦГА Москвы, 203/782/249, кадр 77 и 2122/2/8, кадр 230, жен. № 94.
+        # ЦГА Москвы, 108/3/1675, кадр 394, № 15904. Рыбино — место воспитания.
+        self.assertEqual(people["p4238"]["name"], "Татьяна Петрова Голубева")
+        self.assertEqual(people["p4238"]["birth"], {"date": "11 JAN 1886", "place": ""})
+        self.assertIn("Татиана Петрова", people["p4238"]["aliases"])
+        self.assertIn("Татиана Петрова Чогунова?", people["p4238"]["aliases"])
+        self.assertIn("Татиана Петрова Горшкова", people["p4238"]["aliases"])
+        self.assertEqual(people["p4238"]["maidenNames"], [])
+        self.assertEqual(people["p4238"]["death"], {"date": "2 MAY 1917", "place": ""})
+        self.assertEqual(people["p4238"]["burial"], {
+            "date": "6 MAY 1917", "place": "Семёновское кладбище, Москва, Московская губерния",
+        })
+        # У дочери указан приход, точное место смерти и кладбище не названы.
+        self.assertEqual(people["p4261"]["death"], {"date": "6 FEB 1913", "place": ""})
+        self.assertEqual(people["p4261"]["burial"], {"date": "7 FEB 1913", "place": ""})
+        # ЦГА Москвы, 2126/2/86, кадр 193, жен. № 50. Место смерти не указано.
+        self.assertEqual(people["p4236"]["death"], {"date": "18 JUN 1907", "place": ""})
+        self.assertEqual(people["p4236"]["burial"], {
+            "date": "20 JUN 1907", "place": "Пятницкое кладбище, Москва, Московская губерния",
+        })
+        # ЦГА Москвы, 203/780/4402, кадр 473, № 177. Указано только место погребения.
+        self.assertEqual(people["p4603"]["name"], "Иоанн")
+        self.assertEqual(people["p4603"]["death"], {"date": "20 SEP 1913", "place": ""})
+        self.assertEqual(people["p4603"]["burial"], {
+            "date": "21 SEP 1913",
+            "place": "приходское кладбище, село Черкизово, Московский уезд, Московская губерния",
         })
         self.assertEqual(people["p1639"]["name"], "Матвей Иванов")
         self.assertEqual(people["p1639"]["death"], {"date": "22 APR 1783", "place": ""})

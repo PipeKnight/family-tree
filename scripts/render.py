@@ -413,6 +413,9 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    # TsGA Moscow 203/782/279, birth 830, same event as 2123/2/9.
+    "@I9007@": ("Савелий Ларионов /Гордеев/", "@S19006@"),
+    "@I9008@": ("Анастасия Феодосиева /Гардеева/", "@S19006@"),
     "@I40@": ("Люда", "@S5470@"),
     "@I8753@": ("Просковья Федоровна /Немыкина/", "@S8958@"),
     "@I8196@": ("Наташа /Неустроева/", "@S5694@"),
@@ -688,7 +691,8 @@ def public_mode(node, key, source_refs=()):
             # One fixed marker only. No private text or other nested fields.
             pedi = item.children[0]
             if (not XREF.fullmatch(item.value) or len(item.children) != 1 or
-                    pedi.tag != "PEDI" or pedi.value != "other" or pedi.children):
+                    pedi.tag != "PEDI" or pedi.children or
+                    (pedi.value != "other" and not (mode == "NAMEONLY" and pedi.value in {"foster", "adopted"}))):
                 raise ValueError(f"{key}: invalid household membership")
         elif item.children:
             raise ValueError(f"{key}: nested fields are not allowed in {mode} person")
@@ -863,6 +867,7 @@ MILITARY_RECORD = re.compile(
     r"|ais\.arhivpnz\.ru/Pages/StorageFiles/StorageFilesList\.aspx\?ItemId=[0-9]+&ItemType=5"
     r"|poisk\.re/(?:person/nominal|awards/(?:cards|anniversaries))/[0-9]+"
     r"|elib\.tomsk\.ru/elib/data/[0-9]{4}/[0-9]{4}-[0-9]{4}-web/[0-9]+\.jpg"
+    r"|ya\.ru/archive/catalog/f45f9f4d-fc24-4f93-973f-92a651e69355/129"
     r"|yakovlbibl\.ru/vspomnim-vsex-poimenno/"
     r"|suzun-spr\.ru/residents/[A-Za-z_]+-[0-9]+/"
     r"|metriki\.gaso-ural\.ru/show/images/[0-9]+/)"
@@ -1152,11 +1157,12 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     # adoption or foster care. These non-birth links do not count as additional
     # biological parents and must not be coalesced with another family route.
     distinct_memberships = set()
-    household_memberships = set()
+    household_memberships = {}
     for person_ref, person_node in people.items():
         for link in person_node.all("FAMC"):
-            if link.get("PEDI").strip().upper() == "OTHER":
-                household_memberships.add((person_ref, link.value))
+            kind = link.get("PEDI").strip().upper()
+            if kind in {"OTHER", "FOSTER", "ADOPTED"}:
+                household_memberships[person_ref, link.value] = kind.lower()
             if link.get("PEDI").strip().upper() in {"ADOPTED", "FOSTER", "SEALING", "OTHER"}:
                 distinct_memberships.add((person_ref, link.value))
         for event in person_node.all("ADOP"):
@@ -1231,9 +1237,13 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                 inferred[(key, child)] = aliases[supported]
             if distinct:
                 tree["families"][key]["distinctParentage"] = True
-                # OTHER documents a child's place in the household only.
-                if (member.value, ref) in household_memberships:
-                    tree["families"][key].setdefault("householdChildren", []).append(child)
+                # Keep these links on the board, outside paths of biological descent.
+                kind = household_memberships.get((member.value, ref))
+                if kind:
+                    family = tree["families"][key]
+                    family.setdefault("householdChildren", []).append(child)
+                    if kind != "other":
+                        family.setdefault("householdRoles", {})[child] = kind
             else:
                 if include_ancestors:
                     for part in node.children:
