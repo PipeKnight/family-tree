@@ -186,6 +186,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Степанович Барышников | Aleksandr Stepanovich | Барышников Александр Степанович |
 | Александр Тимофеевич Пирожков | Aleksandr Timofeevich Pirozhkov | Пирожков Александр Тимофеевич |
 | Александр Трофимович Арсенов | Aleksandr Trofimovich Arsenov | Арсенов Александр Трофимович |
+| Александр Трофимович Налимов | Aleksandr Trofimovich Nalimov | Налимов Александр Трофимович |
 | Александр Устинович Немыкин | Aleksandr Ustinovich Nemykin | Немыкин Александр Устинович |
 | Александр Федорович | Aleksandr Fedorovich |  |
 | Александр Федорович Немыкин | Aleksandr Fedorovich Nemykin | Немыкин Александр Федорович |
@@ -520,6 +521,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Антония Афанасиева Меринова | Antoniya Afanasieva Merinova | Меринова Антония Афанасиева |
 | Анфея Ефимовна Мингалева | Anfeya Efimovna Mingaleva | Мингалева Анфея Ефимовна |
 | Анфея Ефимовна Неустроева | Anfeya Efimovna Neustroeva | Неустроева Анфея Ефимовна |
+| Анфиса Трофимовна Налимова | Anfisa Trofimovna Nalimova | Налимова Анфиса Трофимовна |
 | Аполлинария Петрова | Apollinariya Petrova |  |
 | Аполлон Тимофеев | Apollon Timofeev |  |
 | Арина | Arina |  |
@@ -1229,6 +1231,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Екатерина Петрова | Ekaterina Petrova |  |
 | Екатерина Сергиевна | Ekaterina Sergievna |  |
 | Екатерина Степанова | Ekaterina Stepanova |  |
+| Екатерина Трофимовна Налимова | Ekaterina Trofimovna Nalimova | Налимова Екатерина Трофимовна |
 | Екатерина Федоровна Агафонкина | Ekaterina Fedorovna Agafonkina | Агафонкина Екатерина Федоровна |
 | Екатерина Фёдоровна | Ekaterina Fyodorovna |  |
 | Елеазар Симеонович | Eleazar Simeonovich |  |
@@ -1509,6 +1512,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Стефанович Немыкин | Ivan Stefanovich Nemykin | Немыкин Иван Стефанович |
 | Иван Тимофеев | Ivan Timofeev |  |
 | Иван Тимофеевич Немыкин | Ivan Timofeevich Nemykin | Немыкин Иван Тимофеевич |
+| Иван Трофимович Налимов | Ivan Trofimovich Nalimov | Налимов Иван Трофимович |
 | Иван Ф Немыкин | Ivan F Nemykin | Немыкин Иван Ф |
 | Иван Федоров | Ivan Fedorov |  |
 | Иван Федоров Коновалов | Ivan Fedorov Konovalov | Коновалов Иван Федоров |
@@ -2992,6 +2996,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Трофим | Trofim |  |
 | Трофим Алекс Нимыкин | Trofim Aleks Nimykin | Нимыкин Трофим Алекс |
 | Трофим Григорьевич Немыкин | Trofim Grigorevich Nemykin | Немыкин Трофим Григорьевич |
+| Трофим Дмитриевич Налимов | Trofim Dmitrievich Nalimov | Налимов Трофим Дмитриевич |
 | Трофим Иванович | Trofim Ivanovich |  |
 | Трофим Иоаннов Глинских | Trofim Ioannov Glinskikh | Глинских Трофим Иоаннов |
 | Трофим Неустроев | Trofim Neustroev |  |
@@ -3190,6 +3195,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Хрисандр Александрович | Khrisandr Aleksandrovich |  |
 | Шура | Shura |  |
 | Ю Неустроева | Yu Neustroeva |  |
+| Юлия Александровна Налимова | Yuliya Aleksandrovna Nalimova | Налимова Юлия Александровна |
 | Юлия Александровна Неустроева | Yuliya Aleksandrovna Neustroeva | Неустроева Юлия Александровна |
 | Юлия Васильевна | Yuliya Vasilyevna |  |
 | Юлия Ивановна Булышкина | Yuliya Ivanovna Bulyshkina | Булышкина Юлия Ивановна |

@@ -189,6 +189,11 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # Zorino, household 470 and the separate military record (S8937–S8940). Years only.
+    "@I8727@": {"DATE": "1924"},
+    "@I8728@": {"DATE": "1929"},
+    "@I8729@": {"DATE": "1935"},
+    "@I8730@": {"DATE": "1925"},
     # Upper Tagil, S7634–S7638. Keep the two Polyakov records separate.
     "@I7828@": {"DATE": "1924"},
     "@I7831@": {"DATE": "1924"},
