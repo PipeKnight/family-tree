@@ -840,6 +840,7 @@ MILITARY_RECORD = re.compile(
     r"|ais\.arhivpnz\.ru/Pages/StorageFiles/StorageFilesList\.aspx\?ItemId=[0-9]+&ItemType=5"
     r"|poisk\.re/(?:person/nominal|awards/(?:cards|anniversaries))/[0-9]+"
     r"|elib\.tomsk\.ru/elib/data/[0-9]{4}/[0-9]{4}-[0-9]{4}-web/[0-9]+\.jpg"
+    r"|yakovlbibl\.ru/vspomnim-vsex-poimenno/"
     r"|suzun-spr\.ru/residents/[A-Za-z_]+-[0-9]+/"
     r"|metriki\.gaso-ural\.ru/show/images/[0-9]+/)"
 )

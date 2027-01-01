@@ -73,7 +73,10 @@ class RendererTests(unittest.TestCase):
         for unsafe in (mpvo + "?PRIVATE", mpvo + "#PRIVATE", mpvo.replace("ru/", "ru.example/"),
                        mpvo.replace("ломанов", "../ломанов"), "https://vov.mos.ru/media/filer_public/file.jpg"):
             self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
-        for unsafe in ("https://poisk.re/person/nominal/123?name=PRIVATE",
+        memory_book = "https://yakovlbibl.ru/vspomnim-vsex-poimenno/"
+        self.assertEqual(self.build(src.replace(url, memory_book))["people"]["p1"]["militaryEvents"][0]["source"],
+                         memory_book)
+        for unsafe in (memory_book+"?q=PRIVATE", memory_book+"PRIVATE", "https://poisk.re/person/nominal/123?name=PRIVATE",
                        "https://elib.tomsk.ru/elib/data/2026/2026-4141-web/PRIVATE.jpg"):
             self.assertNotIn("source", self.build(src.replace(url, unsafe))["people"]["p1"]["militaryEvents"][0])
         for unsafe in ("javascript:alert(1)", url+"#PRIVATE", url+" PRIVATE", url+"\n2 RESN privacy"):
