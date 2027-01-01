@@ -387,7 +387,10 @@ class RendererTests(unittest.TestCase):
         expected = {"p7": "Степан Барышников стал отчимом", "p182": "Степан Барышников стал отчимом",
                     "p181": "отчимом", "p331": "обвенчались 22 января 1897 года",
                     "p339": "падчерицами", "p343": "уже после смерти Евдокии"}
-        self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected) | {"p44", "p45"})
+        self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected) | {"p33", "p44", "p45"})
+        for citation in ("@S5531@", "@S7130@"):
+            without = raw.replace(f"1 SOUR {citation}\n", "")
+            self.assertNotIn("familyHistory", snapshot(without)["people"]["p33"])
         engineer = people["p44"]["familyHistory"]
         self.assertIn("электромонтёром СДТУ", engineer["paragraphs"][0])
         self.assertIn("Заслуженный энергетик Российской Федерации", engineer["paragraphs"][1])
@@ -789,10 +792,22 @@ class RendererTests(unittest.TestCase):
                     self.assertEqual(family["householdChildren"], ["p3"])
                     self.assertTrue(family["distinctParentage"])
 
-    def test_bitki_one_card_and_tentative_household(self):
+    def test_bitki_confirmed_mother_possible_father_and_tentative_household(self):
         raw = (ROOT / "data/public.ged").read_text()
         ids = json.loads((ROOT / "data/public-ids.json").read_text())
         data = renderer.build_data(renderer.parse(raw), public=True, bookmarks=ids, include_ancestors=True)
+        mother = data["people"]["p33"]
+        self.assertEqual([k for k, p in data["people"].items()
+                          if p["name"] == "Евдокия Минеевна Неустроева"], ["p33"])
+        for old in ("p3410", "p3429", "p2580"):
+            self.assertEqual(data["redirects"][old], "p33")
+            self.assertNotIn(old, data["people"])
+        self.assertFalse(mother.get("researchLinks"))
+        history = mother["familyHistory"]
+        self.assertEqual(len(history["paragraphs"]), 2)
+        self.assertTrue(all(t.startswith("Гипотеза.") for t in history["paragraphs"]))
+        self.assertTrue(history["source"].endswith("?tbd=437629"))
+        self.assertTrue(history["additionalSources"][-1]["source"].endswith("/2012/051/17/"))
         self.assertEqual(data["redirects"]["p3411"], "p44")
         self.assertNotIn("p3411", data["people"])
         person = data["people"]["p44"]
@@ -800,9 +815,13 @@ class RendererTests(unittest.TestCase):
         self.assertIn("Людмила Фёдоровна Немыкина", person["maidenNames"])
         self.assertEqual(person["status"], "confirmed")
         self.assertEqual({(p["id"], p["status"]) for p in data["ancestorLinks"]["p44"]},
-                         {("p32", "hypothesis"), ("p33", "hypothesis")})
+                         {("p32", "hypothesis"), ("p33", "confirmed")})
         families = [data["families"][fid] for fid in person["asChild"]]
-        self.assertEqual(len(families), 2)
+        self.assertEqual(len(families), 3)
+        biological = [f for f in families if "p44" not in f.get("householdChildren", [])]
+        self.assertCountEqual([(f["partners"], f["status"]) for f in biological],
+                              [(["p33"], "confirmed"), (["p32"], "hypothesis")])
+        self.assertIn("по свидетельству семьи", person["identityHint"])
         household, = [f for f in families if "p44" in f.get("householdChildren", [])]
         self.assertTrue(household["marriageRecorded"])
         self.assertEqual(household["status"], "confirmed")
