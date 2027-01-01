@@ -38,6 +38,20 @@ class LukyanovoNameSearchTests(unittest.TestCase):
         self.assertEqual(name.modern_search_name, "Мария Лаврентьевна Горбанова")
         self.assertEqual(name.surname_basis, "recorded")
 
+    def test_other_record_applies_only_to_the_matching_bride(self):
+        row = {"record_id": "church-1906-marriages-1", "groom_as_written": "Афанасий Степанов Горшков",
+               "bride_as_written": "Татиана Петрова Чогунова?"}
+
+        def bride(**changes):
+            return next(name for role, name, _ in names.record_names("marriages", {**row, **changes})
+                        if role == "bride")
+
+        self.assertEqual(bride().as_written, row["bride_as_written"])
+        self.assertEqual(bride().search_name, "Татьяна Петрова Голубева")
+        self.assertEqual(bride().surname_basis, "other_record")
+        self.assertEqual(bride(record_id="church-1906-marriages-2").search_name, "")
+        self.assertEqual(bride(bride_as_written="Татиана Петрова").search_name, "")
+
     def test_two_words_and_spouse_surnames_are_not_guessed(self):
         for written in ("Наталия Евдокимова", "Мария Воронина"):
             with self.subTest(written=written):

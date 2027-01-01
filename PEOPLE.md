@@ -3036,6 +3036,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Татьяна Никифоровна Неустроева | Tatyana Nikiforovna Neustroeva | Неустроева Татьяна Никифоровна |
 | Татьяна Николаевна Медведева | Tatyana Nikolaevna Medvedeva | Медведева Татьяна Николаевна |
 | Татьяна Петрова | Tatyana Petrova |  |
+| Татьяна Петрова Голубева | Tatyana Petrova Golubeva | Голубева Татьяна Петрова |
 | Татьяна Петровна Капустина | Tatyana Petrovna Kapustina | Капустина Татьяна Петровна |
 | Татьяна Петровна Рычкова | Tatyana Petrovna Rychkova | Рычкова Татьяна Петровна |
 | Татьяна Покровская |  |  |

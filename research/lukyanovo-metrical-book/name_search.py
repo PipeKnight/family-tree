@@ -246,6 +246,13 @@ def list_names(written):
             yield written_name(name)
 
 
+# Cross-references to other registers are tied to one participant and transcription.
+# See ../lukyanovo-foundling-home.ru.md, ЦГА Москвы 108/3/1675, № 15904.
+MARRIAGE_ALIASES = {
+    ("church-1906-marriages-1", "bride", "Татиана Петрова Чогунова?"): "Татьяна Петрова Голубева",
+}
+
+
 def record_names(section, row):
     locality = first(row, "locality_as_written", "birth_place", "death_place", "residence")
     if section == "births":
@@ -261,7 +268,14 @@ def record_names(section, row):
         yield "relative", SearchName(row.get("relative_as_written", "")), locality
     else:
         for role in ("groom", "bride"):
-            yield role, written_name(row[f"{role}_as_written"]), first(row, f"{role}_locality", f"{role}_residence")
+            written = row[f"{role}_as_written"]
+            alias = MARRIAGE_ALIASES.get((row.get("record_id"), role, written))
+            name = written_name(written)
+            if alias:
+                other = written_name(alias)
+                name = SearchName(written, alias, other.modern_search_name, other.patronymic,
+                                  other.surname, "other_record", "other_record")
+            yield role, name, first(row, f"{role}_locality", f"{role}_residence")
         excerpt = row.get("witnesses_as_written", "")
         if not excerpt and (match := WITNESS_START.search(row.get("notes", ""))):
             excerpt = match[1]

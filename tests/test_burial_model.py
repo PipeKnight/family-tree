@@ -57,7 +57,13 @@ class BurialModelTests(unittest.TestCase):
             "p3247", "p3254", "p3263", "p3268", "p3272", "p3334", "p3390", "p3515", "p3834", "p3845", "p3893", "p3916", "p3931", "p3937", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
         })
         # ЦГА Москвы, 203/782/249, кадр 77 и 2122/2/8, кадр 230, жен. № 94.
-        self.assertEqual(people["p4238"]["name"], "Татиана Петрова")
+        # ЦГА Москвы, 108/3/1675, кадр 394, № 15904. Рыбино — место воспитания.
+        self.assertEqual(people["p4238"]["name"], "Татьяна Петрова Голубева")
+        self.assertEqual(people["p4238"]["birth"], {"date": "11 JAN 1886", "place": ""})
+        self.assertIn("Татиана Петрова", people["p4238"]["aliases"])
+        self.assertIn("Татиана Петрова Чогунова?", people["p4238"]["aliases"])
+        self.assertIn("Татиана Петрова Горшкова", people["p4238"]["aliases"])
+        self.assertEqual(people["p4238"]["maidenNames"], [])
         self.assertEqual(people["p4238"]["death"], {"date": "2 MAY 1917", "place": ""})
         self.assertEqual(people["p4238"]["burial"], {
             "date": "6 MAY 1917", "place": "Семёновское кладбище, Москва, Московская губерния",
