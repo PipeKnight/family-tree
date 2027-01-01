@@ -493,6 +493,7 @@ function listResults() {
 function kinFor(id) {
   const section = {parents:new Map(), partners:new Map(), siblings:new Map(), children:new Map(), household:new Map()};
   const priority={hypothesis:0,unverified:1,confirmed:2};
+  const householdStatus=(f,other)=>f.hypotheticalHouseholdChildren?.some(c=>c===id||c===other)?"hypothesis":f.status;
   const sourceScope=f=>f.otherParentScope==="UNKNOWN"?"Второй родитель в этой записи не указан":
     f.otherParentScope==="DISTINCT_UNION"?(f.status==="confirmed"?"От другого союза":"Возможно, от другого союза"):"";
   function add(group,other,status,qualifier=""){
@@ -517,7 +518,7 @@ function kinFor(id) {
   for(const fid of people[id].asChild){
     const f=families[fid];
     if(f.householdChildren?.includes(id)){
-      for(const other of [...f.partners,...f.children])add("household",other,f.status);
+      for(const other of [...f.partners,...f.children])add("household",other,householdStatus(f,other));
       continue;
     }
     for(const parent of f.partners){
@@ -546,7 +547,7 @@ function kinFor(id) {
       shared?.sex==="F"?(confirmed?"Общая мать":"Возможная общая мать"):
       (confirmed?"Общий родитель":"Возможный общий родитель");
     for(const sibling of f.children){
-      if(f.householdChildren?.includes(sibling))add("household",sibling,f.status);
+      if(f.householdChildren?.includes(sibling))add("household",sibling,householdStatus(f,sibling));
       else add("siblings",sibling,f.status,shared?scope+": "+labelName(shared):"");
     }
   }
@@ -568,9 +569,15 @@ function kinFor(id) {
       add("partners",partner,f.status,label);
     }
     for(const child of f.children){
-      if(f.householdChildren?.includes(child))add("household",child,f.status);
+      if(f.householdChildren?.includes(child))add("household",child,householdStatus(f,child));
       else if(!repeatedParent(f,child,id))add("children",child,f.status,sourceScope(f));
     }
+  }
+  // Show one link if the same tentative parent-child pair is also
+  // mentioned in a household. Keep any independently documented roles.
+  for(const [other,entry] of section.household){
+    if(entry.statuses.size===1 && entry.statuses.has("hypothesis") &&
+       (section.parents.has(other)||section.children.has(other)))section.household.delete(other);
   }
   return section;
 }
@@ -942,10 +949,10 @@ function familyBoard(visibleGroups=null) {
     }
     for(const s of tile.specs){
       const {fid,source,rs,adjacent,detour}=s, f=tile.drawing.get(fid), ps=f.partners.map(p=>position.get(p)).sort((a,b)=>a.x-b.x);
-      const paths=[],arrows=[],junctions=[], runs=[];
+      const paths=[],arrows=[],junctions=[], runs=[],tentativePaths=[];
       // Consecutive branches are described once. Round their turns but leave
       // genuine T junctions and the child endpoint in their exact positions.
-      function draw(points){
+      function draw(points,output=paths){
         const a=[];
         for(const [x,y] of points){
           const p=a.at(-1),q=a.at(-2);
@@ -961,7 +968,7 @@ function familyBoard(visibleGroups=null) {
           const r=Math.min(8,(Math.abs(u-x)+Math.abs(v-y))/2,(Math.abs(w-x)+Math.abs(h-y))/2);
           d+=" L"+[x+Math.sign(u-x)*r,y+Math.sign(v-y)*r]+" Q"+[x,y]+" "+[x+Math.sign(w-x)*r,y+Math.sign(h-y)*r];
         }
-        paths.push(d+" L"+a.at(-1));
+        output.push(d+" L"+a.at(-1));
       }
       function bus(ends,rail){
         const by=new Map();
@@ -1021,14 +1028,23 @@ function familyBoard(visibleGroups=null) {
           status:f.status,sourceFamily:f.sourceFamily,sharedParent:f.sharedParent,scopeChildren:f.scopeChildren});
         continue;
       }
+      const track=r=>y+tile.rowY[r]-44-tile.incomingRows[r].indexOf(fid)*tile.step;
       const childPort=id=>{const c=position.get(id);return [c.x+offset(ports,id,fid,18),c.y-6];};
       const targets=new Map(rs.map(r=>[r,[]]));
       const foreignPorts=tile.incomingRows[source+1]?.filter(id=>id!==fid)
         .flatMap(id=>tile.drawing.get(id).children.filter(p=>position.get(p).row===source+1)
         .map(p=>position.get(p).x+offset(ports,p,id,18)))??[];
       for(const id of f.children){
-        const p=childPort(id);targets.get(position.get(id).row).push(p);
-        arrows.push({x:p[0],y:p[1],child:id});
+        const p=childPort(id),row=position.get(id).row;
+        const arrow={x:p[0],y:p[1],child:id};
+        if(f.hypotheticalHouseholdChildren?.includes(id)){
+          // Only the drop to this person is tentative. Keep the shared rail solid.
+          const entry=[p[0],track(row)];
+          targets.get(row).push(entry);
+          draw([entry,p],tentativePaths);
+          arrow.status="hypothesis";
+        }else targets.get(row).push(p);
+        arrows.push(arrow);
       }
       let joint=null,start=null;
       if(adjacent){
@@ -1051,7 +1067,6 @@ function familyBoard(visibleGroups=null) {
         start=[exits[0],rail];
         if(ps.length>1&&f.children.length)joint={x:start[0],y:rail};
       }
-      const track=r=>y+tile.rowY[r]-44-tile.incomingRows[r].indexOf(fid)*tile.step;
       for(const [r,children] of targets){
         const rail=track(r), ends=children.slice();
         if(start&&r===source+1)ends.push(start);
@@ -1067,7 +1082,7 @@ function familyBoard(visibleGroups=null) {
         draw([[outer,lo],[outer,hi]]);
         for(const sy of stops)if(sy>lo&&sy<hi)junctions.push({x:outer,y:sy});
       }
-      if(paths.length)edges.push({fid,paths,arrows,joint,junctions,runs});
+      if(paths.length||tentativePaths.length)edges.push({fid,paths,arrows,joint,junctions,runs,tentativePaths});
     }
   }
   const mainTile=part(parts[main],main);
@@ -1174,10 +1189,12 @@ function graph() {
     // An under-stroke interrupts unrelated lines at crossings. A real branch
     // stays joined because its entire family is painted in one group.
     const d=e.paths.join(" ");
-    g.append(svg("path",{d,"class":"wire-clearance"}),svg("path",{d,"class":"wire "+status}));
+    const tentative=e.tentativePaths?.join(" ");
+    g.append(svg("path",{d:tentative?d+" "+tentative:d,"class":"wire-clearance"}),svg("path",{d,"class":"wire "+status}));
+    if(tentative)g.append(svg("path",{d:tentative,"class":"wire hypothesis"}));
     for(const j of e.junctions)g.append(svg("circle",{cx:j.x,cy:j.y,r:2.5,"class":"branch-dot "+status}));
     if(e.joint)g.append(svg("circle",{cx:e.joint.x,cy:e.joint.y,r:3.3,"class":"joint "+status}));
-    for(const a of e.arrows)g.append(svg("path",{d:`M${a.x-3},${a.y-4} l3,4 l3,-4`,"class":"tip "+status}));
+    for(const a of e.arrows)g.append(svg("path",{d:`M${a.x-3},${a.y-4} l3,4 l3,-4`,"class":"tip "+(a.status??status)}));
     links.append(g);
   }
   wires.setAttribute("width",diagram.w);wires.setAttribute("height",diagram.h);wires.replaceChildren(links);
