@@ -1145,6 +1145,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евдокия Сумина | Evdokiya Sumina |  |
 | Евдокия Тимофеева | Evdokiya Timofeeva |  |
 | Евдокия Тимофеева | Evdokiya Timofeyeva |  |
+| Евдокия Тимофеева Матова | Evdokiya Timofeyeva Matova | Матова Евдокия Тимофеева |
 | Евдокия Тимофеевна | Evdokiya Timofeevna |  |
 | Евдокия Тимофеевна Ломанова | Evdokiya Timofeyevna | Ломанова Евдокия Тимофеевна |
 | Евдокия Устиновна | Evdokiya Ustinovna |  |
@@ -1969,6 +1970,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Марина Ревягина | Marina Revyagina |  |
 | Марина Тимофеева Масленикова | Marina Timofeeva Maslenikova | Масленикова Марина Тимофеева |
 | Марина Тимофеевна Масленикова | Marina Timofeevna Maslenikova | Масленикова Марина Тимофеевна |
+| Мария | Maria |  |
 | Мария | Mariya |  |
 | Мария Адамовна | Mariya Adamovna |  |
 | Мария Адамовна Неустроева | Mariya Adamovna Neustroeva | Неустроева Мария Адамовна |
@@ -3003,6 +3005,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Татиана Иларионова | Tatiana Ilarionova |  |
 | Татиана Лаврентьева | Tatiana Lavrentyeva |  |
 | Татиана Петрова | Tatiana Petrova |  |
+| Татиана Петрова Горшкова | Tatiana Petrova Gorshkova | Горшкова Татиана Петрова |
 | Татиана Петрова Чогунова | Tatiana Petrova Chogunova | Чогунова Татиана Петрова |
 | Татьяна | Tatyana |  |
 | Татьяна Анатольевна Петрова | Tatyana Anatolevna Petrova | Петрова Татьяна Анатольевна |
@@ -3032,6 +3035,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Татьяна Никитина | Tatyana Nikitina |  |
 | Татьяна Никифоровна Неустроева | Tatyana Nikiforovna Neustroeva | Неустроева Татьяна Никифоровна |
 | Татьяна Николаевна Медведева | Tatyana Nikolaevna Medvedeva | Медведева Татьяна Николаевна |
+| Татьяна Петрова | Tatyana Petrova |  |
 | Татьяна Петровна Капустина | Tatyana Petrovna Kapustina | Капустина Татьяна Петровна |
 | Татьяна Петровна Рычкова | Tatyana Petrovna Rychkova | Рычкова Татьяна Петровна |
 | Татьяна Покровская |  |  |
