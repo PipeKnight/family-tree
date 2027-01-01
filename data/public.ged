@@ -101136,4 +101136,254 @@
 2 SOUR @S8880@
 3 PAGE PERSONID 2506025
 1 NOTE Супруг и дети в этой строке не названы. Одинаковая дата в списке не подтверждает брак.
+0 @S8906@ SOUR
+1 TITL Книга памяти Алтайского края, т. 1. Ананий Никитич Коробкин, 1871
+1 PUBL «Бессмертный барак», электронная статья 308422. Та же книга, что в дисковом указателе.
+1 NOTE https://bessmertnybarak.com/books/person/308422/
+0 @S8907@ SOUR
+1 TITL ГААК, ф. Р-2000, оп. 7, д. 19409. Ананий Никитович Коробкин
+1 PUBL Карточка дела за 1930–1989 гг. В заголовке нет населённого пункта и года рождения. Листы не проверены.
+1 NOTE https://altarchives.ru/case/538684819
+0 @S8908@ SOUR
+1 TITL ГААК, ф. Р-2000, оп. 7, д. 16257. Матвей Николаевич, Николай Никитович и Тимофей Николаевич Коробкины
+1 PUBL Карточка дела за 1932–1989 гг. Родственные связи в заголовке не указаны. Листы не проверены.
+1 NOTE https://altarchives.ru/case/540201359
+0 @S8909@ SOUR
+1 TITL ГААК, указатель переписи 1917 г. Мышланское. Ананий Никитович Коробкин
+1 PUBL Битковская волость Барнаульского уезда Томской губернии. В графе даты поселения «старожил». Анкета не просмотрена.
+1 NOTE https://altarchives.ru/census1917/672781995
+0 @S8910@ SOUR
+1 TITL ГААК, указатель переписи 1917 г. Мышланское. Николай Никитович Коробкин
+1 PUBL Битковская волость Барнаульского уезда Томской губернии. В графе даты поселения «старожил». Анкета не просмотрена.
+1 NOTE https://altarchives.ru/census1917/672779475
+0 @I8705@ INDI
+1 NAME Ананий Никитич /Коробкин/
+2 GIVN Ананий Никитич
+2 SURN Коробкин
+2 ROMN Ananiy Nikitich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ananiy Nikitich
+3 SURN Korobkin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8890@
+2 PAGE PERSONID 1693231
+1 SOUR @S8906@
+1 BIRT
+2 DATE 1871
+2 PLAC Томская губерния
+2 SOUR @S8890@
+3 PAGE PERSONID 1693231
+2 SOUR @S8906@
+1 RESI
+2 DATE 1930
+2 PLAC с. Мышланка, Сузунский район
+2 SOUR @S8890@
+3 PAGE PERSONID 1693231
+2 SOUR @S8906@
+1 EVEN
+2 TYPE Арест
+2 DATE 14 FEB 1930
+2 SOUR @S8890@
+3 PAGE PERSONID 1693231
+2 SOUR @S8906@
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 28 APR 1930
+2 SOUR @S8890@
+3 PAGE PERSONID 1693231
+2 SOUR @S8906@
+1 EVEN
+2 TYPE Досрочное освобождение
+2 DATE 22 FEB 1933
+2 SOUR @S8890@
+3 PAGE PERSONID 1693231
+2 SOUR @S8906@
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 26 OCT 1989
+2 SOUR @S8906@
+1 NOTE Уточнить по анкете, его ли дело 19409. В заголовке отчество Никитович. Связь с четырьмя семьями марта 1930 г. не установлена.
+2 SOUR @S8907@
+1 ASSO @I8709@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Совпали имя и село. Отчества Никитович и Никитич. Сверить возраст и домочадцев в анкете 1917 г. и в деле.
+2 SOUR @S8909@
+2 SOUR @S8890@
+3 PAGE PERSONID 1693231
+0 @I8706@ INDI
+1 NAME Николай Никитович /Коробкин/
+2 GIVN Николай Никитович
+2 SURN Коробкин
+2 ROMN Nikolay Nikitovich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Nikitovich
+3 SURN Korobkin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8890@
+2 PAGE PERSONID 1703618
+1 SOUR @S8908@
+2 PAGE Заголовок дела
+1 BIRT
+2 DATE 1873
+2 PLAC Томская губерния
+2 SOUR @S8890@
+3 PAGE PERSONID 1703618
+1 RESI
+2 DATE 1932
+2 PLAC с. Мышланка, Лушниковский район
+2 SOUR @S8890@
+3 PAGE PERSONID 1703618
+1 EVEN
+2 TYPE Арест
+2 DATE 5 DEC 1932
+2 SOUR @S8890@
+3 PAGE PERSONID 1703618
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 24 JAN 1933
+2 SOUR @S8890@
+3 PAGE PERSONID 1703618
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 10 OCT 1989
+2 SOUR @S8890@
+3 PAGE PERSONID 1703618
+1 NOTE В деле 16257 совпали три полных имени и крайние годы. В указателе у троих общие даты. Родство предстоит проверить.
+1 ASSO @I8707@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE Одно дело, село и даты, отчество и возраст совместимы. Нужны сведения о семье из анкеты или метрики.
+2 SOUR @S8908@
+2 SOUR @S8890@
+3 PAGE PERSONID 1703618
+2 SOUR @S8890@
+3 PAGE PERSONID 1703617
+1 ASSO @I8708@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE Одно дело, село и даты, отчество и возраст совместимы. Нужны сведения о семье из анкеты или метрики.
+2 SOUR @S8908@
+2 SOUR @S8890@
+3 PAGE PERSONID 1703618
+2 SOUR @S8890@
+3 PAGE PERSONID 1703622
+1 ASSO @I8710@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Совпали полное имя и село. Сверить возраст и домочадцев в анкете 1917 г. и в деле.
+2 SOUR @S8910@
+2 SOUR @S8890@
+3 PAGE PERSONID 1703618
+0 @I8707@ INDI
+1 NAME Матвей Николаевич /Коробкин/
+2 GIVN Матвей Николаевич
+2 SURN Коробкин
+2 ROMN Matvey Nikolaevich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Matvey Nikolaevich
+3 SURN Korobkin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8890@
+2 PAGE PERSONID 1703617
+1 SOUR @S8908@
+2 PAGE Заголовок дела
+1 BIRT
+2 DATE 1897
+2 PLAC Томская губерния
+2 SOUR @S8890@
+3 PAGE PERSONID 1703617
+1 RESI
+2 DATE 1932
+2 PLAC с. Мышланка, Лушниковский район
+2 SOUR @S8890@
+3 PAGE PERSONID 1703617
+1 EVEN
+2 TYPE Арест
+2 DATE 5 DEC 1932
+2 SOUR @S8890@
+3 PAGE PERSONID 1703617
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 24 JAN 1933
+2 SOUR @S8890@
+3 PAGE PERSONID 1703617
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 10 OCT 1989
+2 SOUR @S8890@
+3 PAGE PERSONID 1703617
+1 NOTE В деле 16257 совпали три полных имени и крайние годы. В указателе у троих общие даты. Родство предстоит проверить.
+0 @I8708@ INDI
+1 NAME Тимофей Николаевич /Коробкин/
+2 GIVN Тимофей Николаевич
+2 SURN Коробкин
+2 ROMN Timofey Nikolaevich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Nikolaevich
+3 SURN Korobkin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8890@
+2 PAGE PERSONID 1703622
+1 SOUR @S8908@
+2 PAGE Заголовок дела
+1 BIRT
+2 DATE 1904
+2 PLAC Томская губерния
+2 SOUR @S8890@
+3 PAGE PERSONID 1703622
+1 RESI
+2 DATE 1932
+2 PLAC с. Мышланка, Лушниковский район
+2 SOUR @S8890@
+3 PAGE PERSONID 1703622
+2 NOTE В указателе «кий р-н, с. Мышланка Лушниковс». Порядок частей восстановлен по двум другим участникам дела.
+1 EVEN
+2 TYPE Арест
+2 DATE 5 DEC 1932
+2 SOUR @S8890@
+3 PAGE PERSONID 1703622
+1 EVEN
+2 TYPE Решение по делу
+2 DATE 24 JAN 1933
+2 SOUR @S8890@
+3 PAGE PERSONID 1703622
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 10 OCT 1989
+2 SOUR @S8890@
+3 PAGE PERSONID 1703622
+1 NOTE В деле 16257 совпали три полных имени и крайние годы. В указателе у троих общие даты. Родство предстоит проверить.
+0 @I8709@ INDI
+1 NAME Ананий Никитович /Коробкин/
+2 GIVN Ананий Никитович
+2 SURN Коробкин
+2 ROMN Ananiy Nikitovich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Ananiy Nikitovich
+3 SURN Korobkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8909@
+0 @I8710@ INDI
+1 NAME Николай Никитович /Коробкин/
+2 GIVN Николай Никитович
+2 SURN Коробкин
+2 ROMN Nikolay Nikitovich /Korobkin/
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Nikitovich
+3 SURN Korobkin
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8910@
 0 TRLR
