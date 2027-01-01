@@ -66,6 +66,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Аграфена Степанова | Agrafena Stepanova |  |
 | Аграфена Яковлева | Agrafena Yakovleva |  |
 | Аграфенья | Agrafenya |  |
+| Агрепена | Agrepena |  |
 | Агрефена Ермилова | Agrefena Ermilova |  |
 | Агрипена | Agripena |  |
 | Агрипена Фёдоровна | Agripena Fedorovna |  |
