@@ -455,6 +455,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Евтропиевна | Anna Evtropievna |  |
 | Анна Егорова | Anna Egorova |  |
 | Анна Егоровна | Anna Egorovna |  |
+| Анна Егоровна Доманова | Anna Egorovna Domanova | Доманова Анна Егоровна |
 | Анна Ефимова | Anna Efimova |  |
 | Анна Ефимова Масленикова | Anna Efimova Maslenikova | Масленикова Анна Ефимова |
 | Анна Иванова | Anna Ivanova |  |
@@ -715,6 +716,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Минеевич Налимов | Vasiliy Mineevich Nalimov | Налимов Василий Минеевич |
 | Василий Минеевич Ревягин | Vasiliy Mineevich Revyagin | Ревягин Василий Минеевич |
 | Василий Митрофанов | Vasiliy Mitrofanov |  |
+| Василий Митрофанович Доманов | Vasiliy Mitrofanovich Domanov | Доманов Василий Митрофанович |
 | Василий Михайлович Белкин | Vasiliy Mikhailovich Belkin | Белкин Василий Михайлович |
 | Василий Михайлович Налимов | Vasiliy Mikhaylovich Nalimov | Налимов Василий Михайлович |
 | Василий Немыкин | Vasiliy Nemykin |  |
@@ -979,6 +981,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Давыд Никитин | Davyd Nikitin |  |
 | Даниил Евсеев | Daniil Evseev |  |
 | Даниил Филиппович Ревягин | Daniil Filippovich Revyagin | Ревягин Даниил Филиппович |
+| Данил Васильевич Доманов | Danil Vasilevich Domanov | Доманов Данил Васильевич |
 | Данил Федоров Кузнеченков | Danil Fedorov Kuznechenkov | Кузнеченков Данил Федоров |
 | Данила Семёнович | Danila Semyonovich |  |
 | Данило Андреев Замытцкий | Danilo Andreev Zamytskiy | Замытцкий Данило Андреев |
@@ -1412,6 +1415,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Андреевич Немыкин | Ivan Andreevich Nemykin | Немыкин Иван Андреевич |
 | Иван Андреевич Неустроев | Ivan Andreevich Neustroev | Неустроев Иван Андреевич |
 | Иван Антонович | Ivan Antonovich |  |
+| Иван Архипович Доманов | Ivan Arkhipovich Domanov | Доманов Иван Архипович |
 | Иван Архипович Пирожков | Ivan Arkhipovich Pirozhkov | Пирожков Иван Архипович |
 | Иван Афонасьев | Ivan Afonasyev |  |
 | Иван Васильев | Ivan Vasilev |  |
@@ -1775,6 +1779,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Константин Григорьевич Неустроев | Konstantin Grigorjevitš Neustrojev | Неустроев Константин Григорьевич |
 | Константин Дорофеев Пирожков | Konstantin Dorofeev Pirozhkov | Пирожков Константин Дорофеев |
 | Константин Иванович Сурков | Konstantin Ivanovich | Сурков Константин Иванович |
+| Константин Михайлович Немкин | Konstantin Mikhaylovich Nemkin | Немкин Константин Михайлович |
 | Константин Осипов Масленников | Konstantin Osipov Maslennikov | Масленников Константин Осипов |
 | Константин Поляков | Konstantin Polyakov |  |
 | Константин Семикастнов | Konstantin Semikastnov |  |
@@ -1981,6 +1986,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Афанасьевна Медведева | Mariya Afanasyevna Medvedeva | Медведева Мария Афанасьевна |
 | Мария Васильева | Mariya Vasileva |  |
 | Мария Васильева | Mariya Vasilieva |  |
+| Мария Васильевна Доманова | Mariya Vasilevna Domanova | Доманова Мария Васильевна |
 | Мария Владимировна Глинских | Mariya Vladimirovna Glinskikh | Глинских Мария Владимировна |
 | Мария Владимировна Масленникова | Mariya Vladimirovna Maslennikova | Масленникова Мария Владимировна |
 | Мария Георгиевна Глинских | Mariya Georgievna Glinskikh | Глинских Мария Георгиевна |
@@ -2174,6 +2180,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мирон Ефимов Маслеников | Miron Efimov Maslenikov | Маслеников Мирон Ефимов |
 | Мирон Налимов | Miron Nalimov |  |
 | Мирон Родин | Miron Rodin |  |
+| Митрофан Иванович Доманов | Mitrofan Ivanovich Domanov | Доманов Митрофан Иванович |
 | Митрофан Иоаннов Глинских | Mitrofan Ioannov Glinskikh | Глинских Митрофан Иоаннов |
 | Митрофан Михайлович Немыкин | Mitrofan Mikhaylovich Nemykin | Немыкин Митрофан Михайлович |
 | Митрофан Петрович Немыкин | Mitrofan Petrovich Nemykin | Немыкин Митрофан Петрович |
@@ -2507,6 +2514,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ольга Ефимовна Ломанова | Olga Efimovna | Ломанова Ольга Ефимовна |
 | Ольга Иванова | Olga Ivanova |  |
 | Ольга Исидоровна Глинских | Olga Isidorovna Glinskikh | Глинских Ольга Исидоровна |
+| Ольга Константиновна | Olga Konstantinovna |  |
 | Ольга Немыкина | Olga Nemykina |  |
 | Ольга Неустроева | Olga Neustroeva |  |
 | Ольга Никитична Ревягина | Olga Nikitichna Revyagina | Ревягина Ольга Никитична |
@@ -2851,6 +2859,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Анатольевич Неустроев | Sergey Anatolevich Neustroev | Неустроев Сергей Анатольевич |
 | Сергей Андреевич Иванов | Sergei Andreevich Ivanov | Иванов Сергей Андреевич |
 | Сергей Андреевич Левин | Sergey Andreevich Levin | Левин Сергей Андреевич |
+| Сергей Афанасьевич Немкин | Sergey Afanasevich Nemkin | Немкин Сергей Афанасьевич |
 | Сергей Васильевич Горшков | Sergey Vasilyevich Gorshkov | Горшков Сергей Васильевич |
 | Сергей Викторов | Sergey Viktorov |  |
 | Сергей Гавриилович | Sergey Gavriilovich |  |
@@ -2886,6 +2895,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Сергей Пирожков | Sergey Pirozhkov |  |
 | Сергей Покровский |  |  |
 | Сергей Серафимович Мурунов | Sergey Serafimovich Murunov | Мурунов Сергей Серафимович |
+| Сергей Сергеевич | Sergey Sergeevich |  |
 | Сергей Сергеевич Неустроев | Sergey Sergeevich Neustroev | Неустроев Сергей Сергеевич |
 | Сергей Степанович Немыкин | Sergey Stepanovich Nemykin | Немыкин Сергей Степанович |
 | Сергей Тихонович Неустроев | Sergey Tikhonovich Neustroev | Неустроев Сергей Тихонович |
@@ -3096,6 +3106,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Трофим Неустроев | Trofim Neustroev |  |
 | Трофим Парамонов | Trofim Paramonov |  |
 | Улита Фролова | Ulita Frolova |  |
+| Ульян Евсеевич Доманов | Ulyan Evseevich Domanov | Доманов Ульян Евсеевич |
 | Ульяна | Ulyana |  |
 | Ульяна Борисова | Ulyana Borisova |  |
 | Ульяна Васильева Щекалева | Ulyana Vasilyeva Shchekaleva | Щекалева Ульяна Васильева |

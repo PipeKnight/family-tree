@@ -189,6 +189,8 @@ REVIEWED_FAMILY_HISTORIES = {
 }
 GRANDPARENT_BIRTH_CUTOFF = 1950
 APPROVED_ADDITIONAL_BIRTHS = {
+    # S9000, family list in the Novosibirsk memory book, birth year only.
+    "@I8853@": {"DATE": "1929"},
     # Prokhorovka enlistment office, 1947. S8958–8959 and officer list S8974, years only.
     "@I8768@": {"DATE": "1924"},
     "@I8770@": {"DATE": "1922"},
