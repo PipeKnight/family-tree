@@ -21731,6 +21731,20 @@
 2 SOUR @S5293@
 3 PAGE Л. 26, кадр 28, брак № 5
 2 NOTE В январе 1923 года по записи о браке ей 20 лет.
+1 ASSO @I9082@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 NOTE У Александры совпадают фамилия, отчество от имени Косма и деревня в Ильинской волости. Родители в акте брака не указаны. Проверить рождение в Вепрее за 1902 год и начало 1903 года. Поручители 1895 и 1901 годов могут быть тёзками Космы 1917 года.
+2 SOUR @S5293@
+3 PAGE 1923, брак № 5, л. 26 и об., кадры 28–29
+2 SOUR @S9067@
+3 PAGE 1917, № 1, 8 января ст. ст., кадр 99
+2 SOUR @S9068@
+3 PAGE 1917, № 1, 8 января ст. ст., кадр 302
+2 SOUR @S9069@
+3 PAGE 1895, № 9, 2 июля ст. ст., кадр 329
+2 SOUR @S9070@
+3 PAGE 1901, № 7, 28 января ст. ст., кадр 109
 0 @F5297@ FAM
 1 HUSB @I399@
 1 WIFE @I5785@
@@ -101384,4 +101398,283 @@
 1 TITL ЦГА Москвы. Рождение и крещение, 1893 г., муж. № 1. Церковь Троицкая в Больших Лужниках.
 1 PUBL ЦГА Москвы, ф. 203, оп. 776, д. 1071, кадр 103. Цифровая копия метрической книги.
 1 NOTE https://ya.ru/archive/catalog/c9f43227-c25b-48fa-a249-f416c1057718/103
+0 @I9082@ INDI
+1 NAME Косма Степанов /Щербаков/
+2 GIVN Косма Степанов
+2 SURN Щербаков
+2 ROMN Kosma Stepanov /Shcherbakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Kosma Stepanov
+3 SURN Shcherbakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9067@
+1 SOUR @S9068@
+1 ASSO @I5785@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5293@
+2 SOUR @S9067@
+2 SOUR @S9068@
+2 SOUR @S9069@
+2 SOUR @S9070@
+0 @I9083@ INDI
+1 NAME Иван Васильев /Леонов/
+2 GIVN Иван Васильев
+2 SURN Леонов
+2 ROMN Ivan Vasilyev /Leonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Vasilyev
+3 SURN Leonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9024@
+1 SOUR @S9067@
+1 SOUR @S9068@
+0 @I9084@ INDI
+1 NAME Феодосия Васильева /Петрова/
+2 GIVN Феодосия Васильева
+2 SURN Петрова
+2 ROMN Feodosiya Vasilyeva /Petrova/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodosiya Vasilyeva
+3 SURN Petrova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9024@
+1 SOUR @S9067@
+1 SOUR @S9068@
+0 @I9085@ INDI
+1 NAME Илья Степанов /Щербаков/
+2 GIVN Илья Степанов
+2 SURN Щербаков
+2 ROMN Ilya Stepanov /Shcherbakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Ilya Stepanov
+3 SURN Shcherbakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9025@
+1 SOUR @S213220017@
+1 SOUR @S9071@
+1 SOUR @S9072@
+1 ASSO @I9088@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S9071@
+2 SOUR @S9072@
+2 SOUR @S213220017@
+0 @I9086@ INDI
+1 NAME Наталия Тимофеева
+2 GIVN Наталия Тимофеева
+2 ROMN Nataliya Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Nataliya Timofeyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9025@
+1 SOUR @S213220017@
+0 @I9087@ INDI
+1 NAME Алексий
+2 GIVN Алексий
+2 ROMN Aleksiy
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy
+1 NAME Алексий Ильин
+2 TYPE aka
+2 GIVN Алексий Ильин
+2 ROMN Aleksiy Ilyin
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksiy Ilyin
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9025@
+1 SOUR @S213220017@
+2 PAGE 1918, л. 17, кадр 17, муж. № 28
+1 BIRT
+2 DATE 1918
+2 SOUR @S213220017@
+3 PAGE 1918, л. 17, кадр 17, муж. № 28
+1 CHR
+2 DATE 1918
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S213220017@
+3 PAGE 1918, л. 17, кадр 17, муж. № 28
+2 NOTE В февральской части числа 25 и 4. Предположительно 25 января и 4 февраля. Стиль дат уточнить. Восприемники Феодор Константинов Ломанов из Лукьянова и Ирина Тимофеева Ротанова.
+0 @I9088@ INDI
+1 NAME Егор Степанов /Щербаков/
+2 GIVN Егор Степанов
+2 SURN Щербаков
+2 ROMN Egor Stepanov /Shcherbakov/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Stepanov
+3 SURN Shcherbakov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9026@
+1 SOUR @S9071@
+1 SOUR @S9072@
+1 ASSO @I9085@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S9071@
+2 SOUR @S9072@
+2 SOUR @S213220017@
+0 @I9089@ INDI
+1 NAME Евдокия Евфимова
+2 GIVN Евдокия Евфимова
+2 ROMN Evdokiya Evfimova
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Evfimova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9026@
+1 SOUR @S9071@
+1 SOUR @S9072@
+0 @I9090@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 NAME Анна Егорова
+2 TYPE aka
+2 GIVN Анна Егорова
+2 ROMN Anna Egorova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Egorova
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9026@
+1 SOUR @S9071@
+2 PAGE 1913, жен. № 152, 13 июня ст. ст., кадр 302
+1 BIRT
+2 DATE 26 JUN 1913
+2 SOUR @S9071@
+3 PAGE 1913, жен. № 152, 13 июня ст. ст., кадр 302
+1 CHR
+2 DATE 26 JUN 1913
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9071@
+3 PAGE 1913, жен. № 152, 13 июня ст. ст., кадр 302
+2 NOTE Рождение и крещение 13 июня ст. ст. Восприемник Илья Степанов Щербаков.
+0 @I9091@ INDI
+1 NAME Виктор
+2 GIVN Виктор
+2 ROMN Viktor
+3 TYPE Cyrillic transliteration
+3 GIVN Viktor
+1 NAME Виктор Егоров
+2 TYPE aka
+2 GIVN Виктор Егоров
+2 ROMN Viktor Egorov
+3 TYPE Cyrillic transliteration
+3 GIVN Viktor Egorov
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9026@
+1 SOUR @S9072@
+2 PAGE 1914, муж. № 291, 21 и 30 октября ст. ст., кадр 130
+1 BIRT
+2 DATE 3 NOV 1914
+2 SOUR @S9072@
+3 PAGE 1914, муж. № 291, 21 и 30 октября ст. ст., кадр 130
+1 CHR
+2 DATE 12 NOV 1914
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9072@
+3 PAGE 1914, муж. № 291, 21 и 30 октября ст. ст., кадр 130
+2 NOTE Рождение 21 и крещение 30 октября ст. ст. Восприемник Илья Степанов Щербаков.
+0 @F9024@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9083@
+1 WIFE @I9084@
+1 MARR
+2 DATE 21 JAN 1917
+2 PLAC Москва, Московская губерния
+2 SOUR @S9067@
+3 PAGE 1917, № 1, 8 января ст. ст., кадр 99
+2 SOUR @S9068@
+3 PAGE 1917, № 1, 8 января ст. ст., кадр 302
+2 NOTE 8 января ст. ст., Николаевская церковь в Голутвине. У невесты из Ново-Шубиной поручитель Косма Степанов Щербаков. Родство поручителя с супругами не установлено.
+1 SOUR @S9067@
+2 PAGE 1917, № 1, 8 января ст. ст., кадр 99
+1 SOUR @S9068@
+2 PAGE 1917, № 1, 8 января ст. ст., кадр 302
+0 @F9025@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9085@
+1 WIFE @I9086@
+1 CHIL @I9087@
+2 SOUR @S213220017@
+3 PAGE 1918, л. 17, кадр 17, муж. № 28
+1 SOUR @S213220017@
+2 PAGE 1918, л. 17, кадр 17, муж. № 28
+1 NOTE Л. 17, № 28. Отец из Башкардова Рощинской волости Боровского уезда, мать прямо названа его женой.
+0 @F9026@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9088@
+1 WIFE @I9089@
+1 CHIL @I9090@
+2 SOUR @S9071@
+3 PAGE 1913, жен. № 152, 13 июня ст. ст., кадр 302
+1 CHIL @I9091@
+2 SOUR @S9072@
+3 PAGE 1914, муж. № 291, 21 и 30 октября ст. ст., кадр 130
+1 SOUR @S9071@
+2 PAGE 1913, жен. № 152, 13 июня ст. ст., кадр 302
+1 SOUR @S9072@
+2 PAGE 1914, муж. № 291, 21 и 30 октября ст. ст., кадр 130
+1 NOTE Башкардово, Рощинская волость, Боровский уезд. Оба раза родители названы супругами. Мать записана Евдокией Евфимовой и Ефимовой, в обеих записях тот же восприемник.
+0 @S9067@ SOUR
+1 TITL ЦГА Москвы. Венчание, 1917, № 1, 8 января ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 782, д. 128, кадр 99. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/0fd9f265-624f-422a-96c8-ce6069f3cfa6/99
+1 NOTE Брак Ивана Васильева Леонова и Феодосии Васильевой Петровой. Поручитель по невесте Косма Степанов Щербаков из Ново-Шубиной.
+0 @S9068@ SOUR
+1 TITL ЦГА Москвы. Венчание, 1917, № 1, 8 января ст. ст.
+1 PUBL ЦГА Москвы, ф. 2121, оп. 2, д. 137, кадр 302. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/b8658dbf-7586-448d-b75d-de27c789f44a/302
+1 NOTE Второй экземпляр записи о венчании Леонова и Петровой. Тот же поручитель.
+0 @S9069@ SOUR
+1 TITL ЦГА Москвы. Венчание, 1895, № 9, 2 июля ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 776, д. 114, кадр 329. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/671acb55-d1a9-46b0-a0f4-ada5aa5f5b67/329
+1 NOTE Поручитель по жениху Косма Стефанов Щербаков из Малой Шубинки. Возможное совпадение с поручителем 1917 года.
+0 @S9070@ SOUR
+1 TITL ЦГА Москвы. Венчание, 1901, № 7, 28 января ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 776, д. 7, кадр 109. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/5c02bbca-a2c2-4b71-96d7-23fe76d9e17e/109
+1 NOTE Поручитель по невесте Косьма Степанов из Ново-Шубина. Чтение фамилии Шербаков или Щербаков. Год по титулу на кадре 105.
+1 NOTE https://ya.ru/archive/catalog/5c02bbca-a2c2-4b71-96d7-23fe76d9e17e/105
+0 @S9071@ SOUR
+1 TITL ЦГА Москвы. Крещение, 1913, жен. № 152, 13 июня ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 4402, кадр 302. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/439df4f7-fe9d-4772-8224-606224caf556/302
+1 NOTE Анна, дочь Егора Степанова Щербакова и Евдокии Евфимовой. Восприемник Илья Степанов Щербаков.
+0 @S9072@ SOUR
+1 TITL ЦГА Москвы. Крещение, 1914, муж. № 291, 21 и 30 октября ст. ст.
+1 PUBL ЦГА Москвы, ф. 2132, оп. 2, д. 197, кадр 130. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/b692bd28-e64b-41af-b530-2e486e4bc893/130
+1 NOTE Виктор, сын Егора Степанова Щербакова и Евдокии Ефимовой. Восприемник Илья Степанов Щербаков.
 0 TRLR
