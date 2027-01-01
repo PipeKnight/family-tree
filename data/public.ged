@@ -47210,6 +47210,8 @@
 2 DATE 1885
 2 SOUR @S5365@
 3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 2, графа 3
+1 SOUR @S9037@
+2 PAGE № 11. Мать Ивана Никандровича.
 0 @I7970@ INDI
 1 NAME Аксинья Никандровна /Неустроева/
 2 GIVN Аксинья Никандровна
@@ -47244,11 +47246,12 @@
 1 _PUBLIC_MODE GRANDPARENT
 1 SOUR @S5365@
 1 SOUR @S5367@
-1 FAMC @F6320@
+1 FAMC @F6319@
 1 BIRT
 2 DATE 1923
 1 SOUR @S6876@
 1 SOUR @S7419@
+1 SOUR @S9037@
 0 @I7972@ INDI
 1 NAME Михаил Никандрович /Неустроев/
 2 GIVN Михаил Никандрович
@@ -62634,6 +62637,13 @@
 1 MARR Y
 2 SOUR @S5365@
 3 PAGE Л. 22 об.–23, строки 1–2. Татьяна записана женой главы. Дата и место заключения брака неизвестны.
+1 CHIL @I7971@
+2 SOUR @S5365@
+3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 4. Иван записан сыном главы Никандра Григорьевича.
+2 SOUR @S9037@
+3 PAGE Кадр 2, № 11. У Ивана Никандровича указана мать Татьяна Никифор. Неустроева, пос. Первомайский по знаку повтора.
+2 SOUR @S5366@
+3 PAGE Полное имя Татьяны Никифоровны в письме с мужем. Имя Ивана в письме отсутствует.
 1 CHIL @I7975@
 2 SOUR @S5366@
 3 PAGE С. 3. Никандр Григорьевич и Татьяна Никифоровна вместе называют Виктора своим сыном.
@@ -62641,7 +62651,7 @@
 3 PAGE Строки 1, 2 и 8. Виктор записан сыном главы.
 1 _STATUS CONFIRMED
 1 SOUR @S5365@
-2 PAGE Двор Неустроевых, строки 1, 2 и 8
+2 PAGE Двор Неустроевых, строки 1, 2, 4 и 8
 1 SOUR @S5366@
 2 PAGE Письмо родителей из колхоза «Оборона страны»
 0 @F6320@ FAM
@@ -62650,9 +62660,6 @@
 1 CHIL @I7970@
 2 SOUR @S5365@
 3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 3. Дочь главы.
-1 CHIL @I7971@
-2 SOUR @S5365@
-3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 4. Сын главы.
 1 CHIL @I7972@
 2 SOUR @S5365@
 3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 5. Сын главы по знакам повтора.
@@ -62664,7 +62671,7 @@
 3 PAGE Ф. 67, оп. 3, д. 12, л. 22 об.–23, строка 7. Сын главы по знакам повтора.
 1 _STATUS CONFIRMED
 1 SOUR @S5365@
-2 PAGE Строки 3–7. Графа родства относится к главе двора. Мать этих пятерых детей поимённо не указана.
+2 PAGE Строки 3 и 5–7. Графа родства относится к главе двора. Мать этих четырёх детей поимённо не указана.
 0 @F6318@ FAM
 1 WIFE @I7964@
 1 _OTHER_PARENT UNKNOWN
@@ -77904,6 +77911,7 @@
 1 SOUR @S6864@
 1 BIRT
 2 DATE 1923
+2 SOUR @S9032@
 2 PLAC Шарчино
 2 SOUR @S7419@
 3 PAGE Абзацы 189–190
@@ -77912,6 +77920,7 @@
 2 _MILITARY Y
 2 TYPE Призван Сузунским РВК
 2 DATE 1 MAY 1942
+2 SOUR @S9032@
 2 SOUR @S7419@
 3 PAGE Абзацы 189–190
 1 DEAT
@@ -77921,6 +77930,10 @@
 2 SOUR @S6864@
 1 SOUR @S7419@
 2 PAGE Абзацы 189–190
+1 FAMC @F7112@
+1 SOUR @S9032@
+1 NOTE Анкета от 7 июня 1950 г. сообщает о прекращении писем в июне 1942 г. Военкомат указал август, в ОБД учтён пропавшим в октябре. Дата гибели 20 августа приведена по Книге памяти.
+2 SOUR @S9032@
 0 @I7071@ INDI
 1 NAME Василий Филиппович /Неустроев/
 2 GIVN Василий Филиппович
@@ -78270,18 +78283,37 @@
 3 TYPE Cyrillic transliteration
 3 GIVN Serafim Andreevich
 3 SURN Neustroev
+1 NAME Сарпим Андреевич /Неустроев/
+2 TYPE aka
+2 GIVN Сарпим Андреевич
+2 SURN Неустроев
+2 ROMN Sarpim Andreevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Sarpim Andreevich
+3 SURN Neustroev
+2 SOUR @S9033@
 1 _STATUS CONFIRMED
 1 _PUBLIC Y
 1 SOUR @S6887@
 1 BIRT
 2 DATE 1900
+2 PLAC Шарчино
+2 SOUR @S9033@
 2 SOUR @S6887@
 1 EVEN
 2 TYPE Пропал без вести
 2 DATE DEC 1941
+2 SOUR @S9033@
 2 SOUR @S6887@
 1 NOTE Указание места рождения в областной книге — «д. Шарчино». Призван Дзержинским РВК в 1941.
 2 SOUR @S6887@
+1 FAMS @F7113@
+1 SOUR @S9033@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван Дзержинским РВК Новосибирска
+2 DATE SEP 1941
+2 SOUR @S9033@
 0 @I7086@ INDI
 1 NAME Федор Семенович /Неустроев/
 2 GIVN Федор Семенович
@@ -105481,4 +105513,372 @@
 1 PUBL Опись личных дел лиц, лишённых избирательных прав. С. 18, кадр 20, № 723. Чтение по карточке архива, в машинописи выпадает «в». Крайние годы дела 1930–1936, 17 л. В строке нет названия села и членов семьи. Само дело не просмотрено.
 1 NOTE https://altarchives.ru/case/804867895
 1 NOTE https://altarchives.ru/inventory/466051579
+0 @I8864@ INDI
+1 NAME Гаврил Терентьевич /Неустроев/
+2 GIVN Гаврил Терентьевич
+2 SURN Неустроев
+2 ROMN Gavril Terentyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Gavril Terentyevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9030@
+1 BIRT
+2 DATE 1909
+2 SOUR @S9030@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван Кермининским РВК
+2 DATE 22 NOV 1941
+2 SOUR @S9030@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Учтён пропавшим без вести
+2 DATE JAN 1943
+2 SOUR @S9030@
+1 NOTE В списке 1951 г. место рождения записано «село Шарши», Сузунский район. Возможное соответствие Шарчину требует проверки. Связь прервалась в 1942 г.
+2 SOUR @S9030@
+1 FAMS @F7110@
+0 @I8865@ INDI
+1 NAME Евдокия /Панфилова/
+2 GIVN Евдокия
+2 SURN Панфилова
+2 ROMN Evdokiya /Panfilova/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya
+3 SURN Panfilova
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9030@
+1 FAMS @F7110@
+0 @F7110@ FAM
+1 HUSB @I8864@
+1 WIFE @I8865@
+1 MARR Y
+2 SOUR @S9030@
+3 PAGE Кадр 2, № 2. Заявительница подписана «жена».
+1 _STATUS CONFIRMED
+1 SOUR @S9030@
+0 @I8866@ INDI
+1 NAME Прокопий Васильевич /Неустроев/
+2 GIVN Прокопий Васильевич
+2 SURN Неустроев
+2 ROMN Prokopiy Vasilyevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Prokopiy Vasilyevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9031@
+1 BIRT
+2 DATE 1917
+2 PLAC Шарчино
+2 SOUR @S9031@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван Биробиджанским ГВК
+2 DATE SEP 1939
+2 SOUR @S9031@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Учтён пропавшим без вести
+2 DATE JUL 1942
+2 SOUR @S9031@
+1 FAMC @F7111@
+1 NOTE В заключении военкомата на обороте указан апрель 1942 г. В указателе ОБД — июль. Имя отца в анкете не указано.
+2 SOUR @S9031@
+0 @I8867@ INDI
+1 NAME Евдокия /Неустроева/
+2 GIVN Евдокия
+2 SURN Неустроева
+2 ROMN Evdokiya /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9031@
+1 FAMS @F7111@
+0 @F7111@ FAM
+1 WIFE @I8867@
+1 CHIL @I8866@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S9031@
+2 PAGE Л. 69 об., кадр 130, пункты 12 и 13. Заявительница — мать.
+0 @I8868@ INDI
+1 NAME Надежда Ивановна /Неустроева/
+2 GIVN Надежда Ивановна
+2 SURN Неустроева
+2 ROMN Nadezhda Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Nadezhda Ivanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9032@
+1 FAMS @F7112@
+1 ASSO @I8136@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9032@
+2 SOUR @S5548@
+2 SOUR @S5565@
+2 SOUR @S9036@
+0 @F7112@ FAM
+1 WIFE @I8868@
+1 CHIL @I7070@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S9032@
+2 PAGE Л. 190, кадр 2, пункты 12 и 13. Надежда Ивановна названа матерью Василия Ивановича.
+0 @I8869@ INDI
+1 NAME /Неустроева/
+2 SURN Неустроева
+2 ROMN /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9033@
+1 FAMS @F7113@
+0 @F7113@ FAM
+1 HUSB @I7085@
+1 WIFE @I8869@
+1 MARR Y
+2 SOUR @S9033@
+3 PAGE Кадр 16, № 228. В графе родственников указана жена. Инициалы не раскрыты.
+1 _STATUS CONFIRMED
+1 SOUR @S9033@
+0 @I8870@ INDI
+1 NAME Гаврил Степанович /Неустроев/
+2 GIVN Гаврил Степанович
+2 SURN Неустроев
+2 ROMN Gavril Stepanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Gavril Stepanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9034@
+1 BIRT
+2 DATE 1919
+2 SOUR @S9034@
+1 FAMC @F7114@
+1 DEAT
+2 DATE 2 FEB 1942
+2 SOUR @S9034@
+1 BURI
+2 PLAC кладбище деревни Богданово, Дзержинский район, Смоленская область
+1 SOUR @S9034@
+2 PAGE № 81. Первичное захоронение.
+1 NOTE Мать Анна жила в Плоском. У Гавриила Степановича из районного списка указаны другой год рождения, призыв после даты этой потери и пропажа в 1944 г. Проверить по документам семей.
+2 SOUR @S9034@
+1 ASSO @I8071@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9034@
+2 SOUR @S5446@
+2 SOUR @S6870@
+0 @I8871@ INDI
+1 NAME Анна
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9034@
+1 FAMS @F7114@
+0 @F7114@ FAM
+1 WIFE @I8871@
+1 CHIL @I8870@
+1 _OTHER_PARENT UNKNOWN
+1 _STATUS CONFIRMED
+1 SOUR @S9034@
+2 PAGE Кадр 56, № 81. Названа мать Анна из Плоского, фамилия не приведена.
+0 @I8872@ INDI
+1 NAME Василий Иванович /Неустроев/
+2 GIVN Василий Иванович
+2 SURN Неустроев
+2 ROMN Vasiliy Ivanovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Ivanovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9035@
+1 DEAT
+2 DATE 20 AUG 1942
+2 SOUR @S9035@
+1 BURI
+2 PLAC у села Абганерово, Ворошиловский район, Сталинградская область
+1 SOUR @S9035@
+2 PAGE № 38. Первичное захоронение.
+1 NOTE Рядовой 204-й стрелковой дивизии. В ОБД место рождения прочитано как «Щербина», в Книге памяти у тёзки с той же датой гибели — Шарчино. В донесении нет года рождения и имени матери.
+2 SOUR @S9035@
+1 ASSO @I7070@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9035@
+2 SOUR @S6864@
+2 SOUR @S9032@
+0 @S9030@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 977524, д. 237. Гаврил Терентьевич Неустроев и Евдокия Панфилова
+1 PUBL Кермининский РВК, донесение № 63692 от 17.08.1951. Кадр 2, строка 2. В графе родства указана жена. Отчество предварительно читается «Коноевна». Год и месяц учёта пропажи по ОБД.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=73152752
+1 NOTE https://obd-memorial.ru/html/info.htm?id=73152748&p=2
+0 @S9031@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 977520, д. 3103, л. 69 и оборот. Прокопий Васильевич Неустроев
+1 PUBL Донесение № 142 от 13.01.1947. Кадры 129–130, анкета. Мать Евдокия Неустроева. Отчество предположительно «Романовна». Пункт 15 и месяц в карточке ОБД расходятся.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=7940724
+1 NOTE https://obd-memorial.ru/html/info.htm?id=7940532&p=129
+1 NOTE https://obd-memorial.ru/html/info.htm?id=7940532&p=130
+0 @S9032@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 977523, д. 236, л. 190. Василий Иванович Неустроев и мать Надежда Ивановна
+1 PUBL Анкета 07.06.1950, донесение Сузунского РВК № 39318 от 21.06.1950, кадр 2. Год, село, РВК и день призыва совпадают с Книгой памяти. В пункте 15 август, ниже помета X-42.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72949723
+1 NOTE https://obd-memorial.ru/html/info.htm?id=72949720&p=2
+0 @S9033@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 18004, д. 359. Неустроев, строка 228, и его жена
+1 PUBL Дзержинский РВК Новосибирска, донесение № 62337 от 23.07.1946, кадр 16. В строке и указателе «Сарпим». В областной книге Серафим. Совпадают отчество, 1900 г., Шарчино, РВК, год призыва и месяц пропажи.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=57483690
+1 NOTE https://obd-memorial.ru/html/info.htm?id=57483442&p=16
+0 @S9034@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 818883, д. 1092. Гаврил Степанович Неустроев и его мать Анна
+1 PUBL Штаб 18 гв. сд, донесение № 7988 от 15.05.1942, кадр 56, № 81. В строке сокращено отчество, полная форма по указателю. Дата потери и первичное захоронение повторяют верхнюю строку. У матери различимо начало отчества «Ник…».
+1 NOTE https://obd-memorial.ru/html/info.htm?id=51964907
+1 NOTE https://obd-memorial.ru/html/info.htm?id=51895326&p=56
+0 @S9035@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 818883, д. 2052. Василий Иванович Неустроев, 204 сд
+1 PUBL Штаб 204 сд, донесение № 35896 от 12.12.1942, кадр 42, № 38. Убит 20.08.1942. Место первичного захоронения у Абганерова. Чтение названия родного села спорное.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52477977
+1 NOTE https://obd-memorial.ru/html/info.htm?id=52435341&p=42
+0 @S9036@ SOUR
+1 TITL Сузунский архив, ф. 7, оп. 1, д. 182, 1944 г.
+1 PUBL Заголовок дела связывает артель «Путь Ленина» с Шарчинским сельсоветом. Не подтверждает состав семьи Надежды Ивановны.
+1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/470870180
+0 @S9037@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 977520, д. 627. Иван Никандрович Неустроев и мать Татьяна
+1 PUBL Сузунский РВК, донесение № 57100 от 31.07.1947. Кадр 2, № 11. Указана мать «Неустроева Татьяна Никифор.», место по строке выше — Первомайский. В списке 1923 г., призыв 12.03.1942, в Книге памяти — 14.03.1942.
+1 NOTE Указатель даёт «Шаргино». В списке читается «Шарчино». В печатной сводке — Первомайский. Месяц учёта пропажи октябрь 1942 г.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64169353
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64169323&p=2
+0 @I8873@ INDI
+1 NAME Павел Григорьевич /Неустроев/
+2 GIVN Павел Григорьевич
+2 SURN Неустроев
+2 ROMN Pavel Grigoryevich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Pavel Grigoryevich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9038@
+1 BIRT
+2 DATE 1914
+2 SOUR @S9038@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван Кагановичским РВК Алма-Аты
+2 DATE 1942
+2 SOUR @S9038@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Учтён пропавшим без вести
+2 DATE JUL 1942
+2 SOUR @S9038@
+1 FAMS @F7115@
+1 NOTE В указателе по Сузунскому району — «Шаргино». В тексте можно прочесть «Шарчино». Проверить по записи о рождении.
+2 SOUR @S9038@
+0 @I8874@ INDI
+1 NAME Мария Ивановна /Неустроева/
+2 GIVN Мария Ивановна
+2 SURN Неустроева
+2 ROMN Mariya Ivanovna /Neustroeva/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Ivanovna
+3 SURN Neustroeva
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9038@
+1 FAMS @F7115@
+0 @F7115@ FAM
+1 HUSB @I8873@
+1 WIFE @I8874@
+1 MARR Y
+2 SOUR @S9038@
+3 PAGE Кадр 3, строка 20. Мария Ивановна Неустроева указана женой.
+1 _STATUS CONFIRMED
+1 SOUR @S9038@
+0 @S9038@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 977520, д. 1021. Павел Григорьевич и Мария Ивановна Неустроевы
+1 PUBL Кагановичский РВК, донесение № 86395 от 30.12.1947. Кадр 3, № 20. Месяц пропажи по карточке и рукописной помете, в машинописи апрель.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64377615
+1 NOTE https://obd-memorial.ru/html/info.htm?id=64377588&p=3
+0 @I8875@ INDI
+1 NAME Александр Нефедович /Неустроев/
+2 GIVN Александр Нефедович
+2 SURN Неустроев
+2 ROMN Aleksandr Nefedovich /Neustroev/
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandr Nefedovich
+3 SURN Neustroev
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9039@
+1 BIRT
+2 DATE 1910
+2 SOUR @S9039@
+1 EVEN
+2 _MILITARY Y
+2 TYPE Призван Дзержинским РВК
+2 DATE 18 DEC 1944
+2 SOUR @S9039@
+1 FAMS @F7116@
+1 DEAT
+2 DATE 5 MAR 1945
+2 SOUR @S9039@
+1 BURI
+2 PLAC военное кладбище у усадьбы Амари, Латвийская ССР
+1 SOUR @S9039@
+2 PAGE Кадр 19, № 25, место по повтору, начиная с № 20.
+1 NOTE В ОБД «Шаргино», по скану вероятно Шарчино. В Книге памяти у тёзки 1910 г. другие даты призыва и гибели. Сведения о жене относятся к донесению 67-й гвардейской стрелковой дивизии.
+2 SOUR @S9039@
+1 ASSO @I7066@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9039@
+2 SOUR @S6859@
+0 @I8876@ INDI
+1 NAME Федосия Петровна
+2 GIVN Федосия Петровна
+2 ROMN Fedosiya Petrovna
+3 TYPE Cyrillic transliteration
+3 GIVN Fedosiya Petrovna
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9039@
+1 FAMS @F7116@
+0 @F7116@ FAM
+1 HUSB @I8875@
+1 WIFE @I8876@
+1 MARR Y
+2 SOUR @S9039@
+3 PAGE Кадр 19, № 25. В графе родства жена. Фамилии в строке нет.
+1 _STATUS CONFIRMED
+1 SOUR @S9039@
+0 @S9039@ SOUR
+1 TITL ЦАМО, ф. 58, оп. 18003, д. 434. Александр Нефедович Неустроев и Федосия Петровна
+1 PUBL Донесение 67 гв. сд № 39090 от 30.03.1945, кадр 19, № 25. В строке 1910 г. рождения, призыв 18.12.1944 и гибель 05.03.1945. У жены читается «Федосия Петровна». Место захоронения по графе 10 и указателю.
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4254504
+1 NOTE https://obd-memorial.ru/html/info.htm?id=4254364&p=19
 0 TRLR

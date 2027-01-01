@@ -867,6 +867,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гаврил Васильев | Gavril Vasilyev |  |
 | Гаврил Митрофанов | Gavril Mitrofanov |  |
 | Гаврил Сергеевич Лупашин | Gavril Sergeyevich Lupashin | Лупашин Гаврил Сергеевич |
+| Гаврил Степанович Неустроев | Gavril Stepanovich Neustroev | Неустроев Гаврил Степанович |
+| Гаврил Терентьевич Неустроев | Gavril Terentyevich Neustroev | Неустроев Гаврил Терентьевич |
 | Гаврил Титов | Gavril Titov |  |
 | Гаврила | Gavrila |  |
 | Гаврила Иванович | Gavrila Ivanovich |  |
@@ -1152,6 +1154,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евдокия Михайловна Пирожкова | Evdokiya Mikhaylovna Pirozhkova | Пирожкова Евдокия Михайловна |
 | Евдокия Михеева | Evdokiya Mikheyeva |  |
 | Евдокия Несьмиянова | Evdokiya Nesmiyanova |  |
+| Евдокия Неустроева | Evdokiya Neustroeva |  |
+| Евдокия Панфилова | Evdokiya Panfilova |  |
 | Евдокия Парамоновна Неустроева | Evdokiya Paramonovna Neustroeva | Неустроева Евдокия Парамоновна |
 | Евдокия Пахомовна Неустроева | Evdokiya Pakhomovna Neustroeva | Неустроева Евдокия Пахомовна |
 | Евдокия Петрова | Evdokiya Petrova |  |
@@ -2015,6 +2019,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Ивановна Глинских | Mariya Ivanovna Glinskikh | Глинских Мария Ивановна |
 | Мария Ивановна Кулагина | Mariya Ivanovna | Кулагина Мария Ивановна |
 | Мария Ивановна Немыкина | Mariya Ivanovna Nemykina | Немыкина Мария Ивановна |
+| Мария Ивановна Неустроева | Mariya Ivanovna Neustroeva | Неустроева Мария Ивановна |
 | Мария Исидорова | Mariya Isidorova |  |
 | Мария Карпова | Mariya Karpova |  |
 | Мария Климентьевна Арсенова | Mariya Klimentyevna Arsenova | Арсенова Мария Климентьевна |
@@ -2354,6 +2359,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Неонилла Исидорова | Neonilla Isidorova |  |
 | Нестор Евсевиевич Глинских | Nestor Evsevievich Glinskikh | Глинских Нестор Евсевиевич |
 | Неустроев | Neustroev |  |
+| Неустроева | Neustroeva |  |
 | Нефед Фролов | Nefed Frolov |  |
 | Никандр Григорьевич Неустроев | Nikandr Grigoryevich Neustroev | Неустроев Никандр Григорьевич |
 | Никанор Афанасьев Масленников | Nikanor Afanasev Maslennikov | Масленников Никанор Афанасьев |
@@ -2551,6 +2557,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Павел Васильевич Барышников | Pavel Vasilyevich | Барышников Павел Васильевич |
 | Павел Глинских | Pavel Glinskikh |  |
 | Павел Григорьевич Немыкин | Pavel Grigorevich Nemykin | Немыкин Павел Григорьевич |
+| Павел Григорьевич Неустроев | Pavel Grigoryevich Neustroev | Неустроев Павел Григорьевич |
 | Павел Данилов | Pavel Danilov |  |
 | Павел Данилович Ревягин | Pavel Danilovich Revyagin | Ревягин Павел Данилович |
 | Павел Ефимов | Pavel Efimov |  |
@@ -2739,6 +2746,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Прасковья Хоненева | Praskovya Khoneneva |  |
 | Прокопий | Prokopiy |  |
 | Прокопий Афанасиев Таланкин | Prokopiy Afanasiev Talankin | Таланкин Прокопий Афанасиев |
+| Прокопий Васильевич Неустроев | Prokopiy Vasilyevich Neustroev | Неустроев Прокопий Васильевич |
 | Прокопий Никифорович | Prokopiy Nikiforovich |  |
 | Прокопий Петрович Неустроев | Prokopiy Petrovich Neustroev | Неустроев Прокопий Петрович |
 | Прокопий Трифонович Пирожков | Prokopiy Trifonovich Pirozhkov | Пирожков Прокопий Трифонович |
@@ -2811,6 +2819,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Самсон Иванов | Samson Ivanov |  |
 | Самсон Леонтьев Храбсков | Samson Leontyev Khrabskov | Храбсков Самсон Леонтьев |
 | Самсон Леонтьевич Храбсков | Samson Leontyevich Khrabskov | Храбсков Самсон Леонтьевич |
+| Сарпим Андреевич Неустроев | Sarpim Andreevich Neustroev | Неустроев Сарпим Андреевич |
 | Сафрон Евфимович Лупашин | Safron Evfimovich Lupashin | Лупашин Сафрон Евфимович |
 | Саша Немыкин | Sasha Nemykin |  |
 | Света Васильевна Ревягина | Sveta Vasilevna Revyagina | Ревягина Света Васильевна |
@@ -3194,6 +3203,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Федосей Иванов | Fedosey Ivanov |  |
 | Федосей Иванович Неустроев | Fedosey Ivanovich Neustroev | Неустроев Федосей Иванович |
 | Федосия Арсенова | Fedosija Arsjenova |  |
+| Федосия Петровна | Fedosiya Petrovna |  |
 | Федосья Иванова | Fedosya Ivanova |  |
 | Федосья Ивановна Немыкина | Fedosya Ivanovna Nemykina | Немыкина Федосья Ивановна |
 | Федосья Матвеевна Немыкина | Fedosya Matveevna Nemykina | Немыкина Федосья Матвеевна |
