@@ -67,6 +67,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Аграфена Яковлева | Agrafena Yakovleva |  |
 | Аграфенья | Agrafenya |  |
 | Агрепена | Agrepena |  |
+| Агрепена Павлова | Agrepena Pavlova |  |
 | Агрефена Ермилова | Agrefena Ermilova |  |
 | Агрипена | Agripena |  |
 | Агрипена Фёдоровна | Agripena Fedorovna |  |
@@ -1082,6 +1083,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Димитрий Тимофеев Романов | Dimitriy Timofeyev Romanov | Романов Димитрий Тимофеев |
 | Димитрий Феодоров Брицын | Dimitriy Feodorov Britsyn | Брицын Димитрий Феодоров |
 | Диян Пимонович Неустроев | Diyan Pimonovich Neustroev | Неустроев Диян Пимонович |
+| Дмитрей Артемов | Dmitrey Artemov |  |
 | Дмитри Артемов | Dmitri Artemov |  |
 | Дмитрий | Dmitriy |  |
 | Дмитрий Алексеев Замыцкий | Dmitriy Alekseev Zamytskiy | Замыцкий Дмитрий Алексеев |
@@ -2387,6 +2389,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Михей Лукич | Mikhey Lukich |  |
 | Михей Родионович Налимов | Mikhey Rodionovich Nalimov | Налимов Михей Родионович |
 | Миша | Misha |  |
+| Моксим Артемов | Moksim Artemov |  |
 | Н В Немыкина | N V Nemykina | Немыкина Н В |
 | Н Г Арсенов | N G Arsenov | Арсенов Н Г |
 | Н Д Неустроев | N D Neustroev | Неустроев Н Д |
@@ -2481,6 +2484,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Немыкина | Nemykina |  |
 | Неонила | Neonila |  |
 | Неонила Ефимова Масленикова | Neonila Efimova Maslenikova | Масленикова Неонила Ефимова |
+| Неонила Степанова | Neonila Stepanova |  |
 | Неонилла Исидорова | Neonilla Isidorova |  |
 | Нестор Евсевиевич Глинских | Nestor Evsevievich Glinskikh | Глинских Нестор Евсевиевич |
 | Неустроев | Neustroev |  |
@@ -3376,7 +3380,9 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Феодор Тимофеев Зотов | Feodor Timofeyev Zotov | Зотов Феодор Тимофеев |
 | Феодора | Feodora |  |
 | Феодора Диановна Неустроева | Feodora Dianovna Neustroeva | Неустроева Феодора Диановна |
+| Феодора Михаилова | Feodora Mikhailova |  |
 | Феодора Петрова | Feodora Petrova |  |
+| Феодора Филипова | Feodora Filipova |  |
 | Феодосий Иларионов Гордеев | Feodosiy Ilarionov Gordeev | Гордеев Феодосий Иларионов |
 | Феодосий Ларионов Гардеев | Feodosiy Larionov Gardeev | Гардеев Феодосий Ларионов |
 | Феодосия | Feodosiya |  |
