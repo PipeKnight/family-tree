@@ -865,7 +865,6 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гавриил Алексеевич Волков | Gavriil Alekseevich Volkov | Волков Гавриил Алексеевич |
 | Гавриил Афанасьевич | Gavriil Afanasyevich |  |
 | Гавриил Евфимиевич Шибанов | Gavriil Yefimiyevich | Шибанов Гавриил Евфимиевич |
-| Гавриил Иванович Сурков | Gavriil Ivanovich | Сурков Гавриил Иванович |
 | Гавриил Петрович Мурунов | Gavriil Petrovich Murunov | Мурунов Гавриил Петрович |
 | Гавриил Степанович Неустроев | Gavriil Stepanovich Neustroev | Неустроев Гавриил Степанович |
 | Гавриил Яковлев Кулагин | Gavriil Yakovlev Kulagin | Кулагин Гавриил Яковлев |
@@ -913,6 +912,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Георгий Григорьевич Матвеев | Georgiy Grigoryevich Matveev | Матвеев Георгий Григорьевич |
 | Георгий Иванов | Georgiy Ivanov |  |
 | Георгий Иванович Глинских | Georgiy Ivanovich Glinskikh | Глинских Георгий Иванович |
+| Георгий Иванович Сурков | Georgiy Ivanovich | Сурков Георгий Иванович |
 | Георгий Иларионов Гордеев | Georgiy Ilarionov Gordeev | Гордеев Георгий Иларионов |
 | Георгий Иоаннов Глинских | Georgiy Ioannov Glinskikh | Глинских Георгий Иоаннов |
 | Георгий Корнилиев Таланкин | Georgiy Korniliev Talankin | Таланкин Георгий Корнилиев |
@@ -1783,8 +1783,10 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Клим Еремеев | Klim Eremeev |  |
 | Климентий Петрович Рычков | Klimentiy Petrovich Rychkov | Рычков Климентий Петрович |
 | Козма Максимов | Kozma Maksimov |  |
+| Козьма | Kozma |  |
 | Козьма Евдокимов Волков |  | Волков Козьма Евдокимов |
 | Козьма Евдокимович Волков | Kozma Evdokimovich Volkov | Волков Козьма Евдокимович |
+| Козьма Иванов | Kozma Ivanov |  |
 | Козьма Максимов | Kozma Maksimov |  |
 | Козьма Олимпиев | Kozma Olimpiev |  |
 | Коля | Kolya |  |
@@ -2670,6 +2672,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Васильева | Pelagiya Vasileva |  |
 | Пелагия Георгиева | Pelagiya Georgieva |  |
 | Пелагия Дмитриевна | Pelagiya Dmitrievna |  |
+| Пелагия Евдокимова | Pelagiya Evdokimova |  |
 | Пелагия Иванова | Pelagiya Ivanova |  |
 | Пелагия Ларионова | Pelagiya Larionova |  |
 | Пелагия Михаилова | Pelagiya Mikhailova |  |
