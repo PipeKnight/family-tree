@@ -34143,6 +34143,13 @@
 3 PAGE Ф-79/4/5, л. 134 об., кадр 145, двор 7, жен. № 27
 1 NOTE Лукьяново, двор № 7. Возраст по выписке 1786 года — 60. Год рождения расчётный.
 1 FAMS @F5830@
+1 ASSO @I9374@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9236@
+2 SOUR @S5801@
+2 SOUR @S5855@
+2 NOTE Федора, дочь Филиппа из владения Замыцкого, и Федора Филиппова, жена Макара в Лукьянове. Разница расчётных лет рождения 5 лет. Нужна запись о браке или переводе.
 0 @I6192@ INDI
 1 NAME Василий
 2 GIVN Василий
@@ -112699,4 +112706,256 @@
 1 PUBL Метрическая книга Рождественской церкви села Сокольникова. Снимок рукописи в Яндекс Поиске по архивам.
 1 NOTE https://ya.ru/archive/catalog/11e072a3-c4df-4b54-b428-057847bf4579/1125
 1 NOTE Второй экземпляр венчания 16 февраля 1842 г. ст. ст. Александру 19, Матрене 17. По жениху Степан Ларионов и Амвросий Фомин, по невесте Филип Терентьев и Иван Парфенов.
+0 @I9372@ INDI
+1 NAME Филип Афонасьев
+2 GIVN Филип Афонасьев
+2 ROMN Filip Afonasyev
+3 TYPE Cyrillic transliteration
+3 GIVN Filip Afonasyev
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 825 об., кадр 833, двор 21, м. 81
+1 NAME Филипп Афанасьевич
+2 TYPE aka
+2 GIVN Филипп Афанасьевич
+2 ROMN Filipp Afanasyevich
+3 TYPE Cyrillic transliteration
+3 GIVN Filipp Afanasyevich
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 825 об., кадр 833, двор 21, м. 81
+2 NOTE Современная форма для поиска.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9111@
+1 SOUR @S9236@
+2 PAGE Д. 29, л. 825 об., кадр 833, двор 21, м. 81
+1 BIRT
+2 DATE ABT 1692
+2 NOTE По возрасту в росписи 1740 года (48). Место рождения неизвестно.
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 825 об., кадр 833, двор 21, м. 81
+0 @I9373@ INDI
+1 NAME Аграфена
+2 GIVN Аграфена
+2 ROMN Agrafena
+3 TYPE Cyrillic transliteration
+3 GIVN Agrafena
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 825 об., кадр 833, двор 21, ж. 80
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9111@
+1 SOUR @S9236@
+2 PAGE Д. 29, л. 825 об., кадр 833, двор 21, ж. 80
+1 BIRT
+2 DATE ABT 1687
+2 NOTE По возрасту в росписи 1740 года (53). Место рождения неизвестно.
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 825 об., кадр 833, двор 21, ж. 80
+0 @I9374@ INDI
+1 NAME Федора
+2 GIVN Федора
+2 ROMN Fedora
+3 TYPE Cyrillic transliteration
+3 GIVN Fedora
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 81
+1 NAME Федора Филиппова
+2 TYPE aka
+2 GIVN Федора Филиппова
+2 ROMN Fedora Filippova
+3 TYPE Cyrillic transliteration
+3 GIVN Fedora Filippova
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 81
+2 NOTE Отчество для поиска по прямо указанному отцу.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9111@
+1 SOUR @S9236@
+2 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 81
+1 BIRT
+2 DATE ABT 1731
+2 NOTE По возрасту в росписи 1740 года (9). Место рождения неизвестно.
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 81
+1 ASSO @I6191@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9236@
+2 SOUR @S5801@
+2 SOUR @S5855@
+2 NOTE Федора, дочь Филиппа из владения Замыцкого, и Федора Филиппова, жена Макара в Лукьянове. Разница расчётных лет рождения 5 лет. Нужна запись о браке или переводе.
+0 @I9375@ INDI
+1 NAME Кирила
+2 GIVN Кирила
+2 ROMN Kirila
+3 TYPE Cyrillic transliteration
+3 GIVN Kirila
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, м. 82
+1 NAME Кирила Филиппов
+2 TYPE aka
+2 GIVN Кирила Филиппов
+2 ROMN Kirila Filippov
+3 TYPE Cyrillic transliteration
+3 GIVN Kirila Filippov
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, м. 82
+2 NOTE Отчество для поиска по прямо указанному отцу.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9112@
+1 FAMC @F9111@
+1 SOUR @S9236@
+2 PAGE Д. 29, л. 826, кадр 833, двор 21, м. 82
+1 BIRT
+2 DATE ABT 1718
+2 NOTE По возрасту в росписи 1740 года (22). Место рождения неизвестно.
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, м. 82
+0 @I9376@ INDI
+1 NAME Аграфена Минаева
+2 GIVN Аграфена Минаева
+2 ROMN Agrafena Minaeva
+3 TYPE Cyrillic transliteration
+3 GIVN Agrafena Minaeva
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 82
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9112@
+1 SOUR @S9236@
+2 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 82
+1 BIRT
+2 DATE ABT 1719
+2 NOTE По возрасту в росписи 1740 года (21). Место рождения неизвестно.
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 82
+0 @I9377@ INDI
+1 NAME Евсей
+2 GIVN Евсей
+2 ROMN Evsey
+3 TYPE Cyrillic transliteration
+3 GIVN Evsey
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, м. 83
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9113@
+1 SOUR @S9236@
+2 PAGE Д. 29, л. 826, кадр 833, двор 21, м. 83
+1 BIRT
+2 DATE ABT 1702
+2 NOTE По возрасту в росписи 1740 года (38). Место рождения неизвестно.
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, м. 83
+1 NOTE Записан как «брат его» после Кирилы и его жены. К кому относится местоимение, не установлено.
+0 @I9378@ INDI
+1 NAME Неонила
+2 GIVN Неонила
+2 ROMN Neonila
+3 TYPE Cyrillic transliteration
+3 GIVN Neonila
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 83
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMS @F9113@
+1 SOUR @S9236@
+2 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 83
+1 BIRT
+2 DATE ABT 1695
+2 NOTE По возрасту в росписи 1740 года (45). Место рождения неизвестно.
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 83
+0 @I9379@ INDI
+1 NAME Прасковья
+2 GIVN Прасковья
+2 ROMN Praskovya
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 84
+1 NAME Прасковья Евсеева
+2 TYPE aka
+2 GIVN Прасковья Евсеева
+2 ROMN Praskovya Evseeva
+3 TYPE Cyrillic transliteration
+3 GIVN Praskovya Evseeva
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 84
+2 NOTE Отчество для поиска по прямо указанному отцу.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9113@
+1 SOUR @S9236@
+2 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 84
+1 BIRT
+2 DATE ABT 1724
+2 NOTE По возрасту в росписи 1740 года (16). Место рождения неизвестно.
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 84
+0 @I9380@ INDI
+1 NAME Ульяна
+2 GIVN Ульяна
+2 ROMN Ulyana
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 85
+1 NAME Ульяна Евсеева
+2 TYPE aka
+2 GIVN Ульяна Евсеева
+2 ROMN Ulyana Evseeva
+3 TYPE Cyrillic transliteration
+3 GIVN Ulyana Evseeva
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 85
+2 NOTE Отчество для поиска по прямо указанному отцу.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9113@
+1 SOUR @S9236@
+2 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 85
+1 BIRT
+2 DATE ABT 1731
+2 NOTE По возрасту в росписи 1740 года (9). Место рождения неизвестно.
+2 SOUR @S9236@
+3 PAGE Д. 29, л. 826, кадр 833, двор 21, ж. 85
+0 @F9111@ FAM
+1 HUSB @I9372@
+1 WIFE @I9373@
+1 CHIL @I9374@
+1 CHIL @I9375@
+1 _STATUS CONFIRMED
+1 SOUR @S9236@
+2 PAGE Двор 21, л. 825 об.–826, супруги и дети Федора и Кирила
+0 @F9112@ FAM
+1 HUSB @I9375@
+1 WIFE @I9376@
+1 _STATUS CONFIRMED
+1 SOUR @S9236@
+2 PAGE Двор 21, л. 826, м. 82, ж. 82
+0 @F9113@ FAM
+1 HUSB @I9377@
+1 WIFE @I9378@
+1 CHIL @I9379@
+1 CHIL @I9380@
+1 _STATUS CONFIRMED
+1 SOUR @S9236@
+2 PAGE Двор 21, л. 826, м. 83, ж. 83–85
+0 @S9236@ SOUR
+1 TITL ЦГА Москвы, ф. 203, оп. 747, д. 29, л. 825 об.–826. Двор № 21, 1740 год
+1 PUBL Исповедная роспись Никольской церкви на Луже, Верейская десятина. Крестьяне Алексея Петрова сына Замыцкого. Деревня предположительно Щиголева.
+1 NOTE https://ya.ru/archive/catalog/f1ea7c43-2824-4cf5-9daa-8670e2e7c145/833
+1 NOTE Заголовок прихода на кадре 830. Жена и дети обозначены в росписи. Фамилии крестьян не указаны.
 0 TRLR

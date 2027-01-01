@@ -60,6 +60,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Аграфена большая Лошакова | Agrafena bolshaya Loshakova | Лошакова Аграфена большая |
 | Аграфена Игнатова | Agrafena Ignatova |  |
 | Аграфена меньшая Лошакова | Agrafena menshaya Loshakova | Лошакова Аграфена меньшая |
+| Аграфена Минаева | Agrafena Minaeva |  |
 | Аграфена Прокофьева | Agrafena Prokofyeva |  |
 | Аграфена Семенова | Agrafena Semenova |  |
 | Аграфена Степанова | Agrafena Stepanova |  |
@@ -1819,6 +1820,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Катерина Тимофеева Шишкина | Katerina Timofeeva Shishkina | Шишкина Катерина Тимофеева |
 | Катерина Фролова | Katerina Frolova |  |
 | Катя | Katya |  |
+| Кирила | Kirila |  |
+| Кирила Филиппов | Kirila Filippov |  |
 | Кирилл Никитин Козлов | Kirill Nikitin Kozlov | Козлов Кирилл Никитин |
 | Кирилл Феодоров | Kirill Feodorov |  |
 | Кит Минеевич Неустроев | Kit Mineevich Neustroev | Неустроев Кит Минеевич |
@@ -2470,6 +2473,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Неизвестно Шабалин |  |  |
 | Немыкин | Nemykin |  |
 | Немыкина | Nemykina |  |
+| Неонила | Neonila |  |
 | Неонила Ефимова Масленикова | Neonila Efimova Maslenikova | Масленикова Неонила Ефимова |
 | Неонилла Исидорова | Neonilla Isidorova |  |
 | Нестор Евсевиевич Глинских | Nestor Evsevievich Glinskikh | Глинских Нестор Евсевиевич |
@@ -2851,6 +2855,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Прасковья Викуловна Пирожкова | Praskovya Vikulovna Pirozhkova | Пирожкова Прасковья Викуловна |
 | Прасковья Григорьева | Praskovya Grigoryeva |  |
 | Прасковья Даниловна | Praskovya Danilovna |  |
+| Прасковья Евсеева | Praskovya Evseeva |  |
 | Прасковья Евтихиева | Praskovya Evtikhieva |  |
 | Прасковья Ивановна Немыкина | Praskovya Ivanovna Nemykina | Немыкина Прасковья Ивановна |
 | Прасковья Игнатова | Praskovya Ignatova |  |
@@ -3259,6 +3264,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ульяна Васильева Щекалева | Ulyana Vasilyeva Shchekaleva | Щекалева Ульяна Васильева |
 | Ульяна Врясова | Ulyana Vryasova |  |
 | Ульяна Дмитриевна Некрасова | Ulyana Dmitrievna Nekrasova | Некрасова Ульяна Дмитриевна |
+| Ульяна Евсеева | Ulyana Evseeva |  |
 | Ульяна Ивановна Белкина | Ulyana Ivanovna Belkina | Белкина Ульяна Ивановна |
 | Ульяна Кирилова | Ulyana Kirilova |  |
 | Ульяна Константиновна Безсонова | Ulyana Konstantinovna Bezsonova | Безсонова Ульяна Константиновна |
@@ -3380,10 +3386,12 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Ферапонт Ефимов | Ferapont Efimov |  |
 | Филат Миронов | Filat Mironov |  |
 | Филимон Савельев | Filimon Savelyev |  |
+| Филип Афонасьев | Filip Afonasyev |  |
 | Филип Родионов | Filip Rodionov |  |
 | Филип Фёдоров Меринов | Filip Fyodorov Merinov | Меринов Филип Фёдоров |
 | Филипп | Filipp |  |
 | Филипп Андреевич Немыкин | Filipp Andreevich Nemykin | Немыкин Филипп Андреевич |
+| Филипп Афанасьевич | Filipp Afanasyevich |  |
 | Филипп Григорьев | Filipp Grigorev |  |
 | Филипп Димитриев Поляков | Filipp Dimitriev Polyakov | Поляков Филипп Димитриев |
 | Филипп Дмитриев Курышев | Filipp Dmitriev Kuryshev | Курышев Филипп Дмитриев |
