@@ -17177,9 +17177,12 @@ church-1901-births-F17	1901	church	1901-07-29	mother	Ольга Григорье
 church-1901-births-M28	1901	church	1901-07-30	child	Алексий	Алексий Васильев	Алексий Васильевич	Васильев		from_named_father		сельцо Константиново	1901-births.tsv	46	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
 church-1901-births-M28	1901	church	1901-07-30	father	Василий Васильев Кедров?							сельцо Константиново	1901-births.tsv	46	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
 church-1901-births-M28	1901	church	1901-07-30	mother	Капитолина Иванова?							сельцо Константиново	1901-births.tsv	46	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
-church-1901-births-F18	1901	church	1901-08-22	child	Васса							деревня [название уточняется]	1901-births.tsv	47	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
-church-1901-births-F18	1901	church	1901-08-22	father	[отец не указан]							деревня [название уточняется]	1901-births.tsv	47	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
-church-1901-births-F18	1901	church	1901-08-22	mother	Александра Иванова?							деревня [название уточняется]	1901-births.tsv	47	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
+church-1901-births-F18	1901	church	1901-08-22	child	Васса							деревня Тяпина?	1901-births.tsv	47	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
+church-1901-births-F18	1901	church	1901-08-22	father	[отец не указан]							деревня Тяпина?	1901-births.tsv	47	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
+church-1901-births-F18	1901	church	1901-08-22	mother	Александра Иванова Владимирова		Александра Ивановна Владимирова	Иванова	Владимирова	recorded	recorded	деревня Тяпина?	1901-births.tsv	47	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
+church-1901-births-F18	1901	church	1901-08-22	godparents	Иван Иванов Иванов и Пелагия Иванова							деревня Тяпина?	1901-births.tsv	47	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
+church-1901-births-F18	1901	church	1901-08-22	godparents	Иван Иванов Иванов		Иван Иванович Иванов	Иванов	Иванов	recorded	recorded	деревня Тяпина?	1901-births.tsv	47	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
+church-1901-births-F18	1901	church	1901-08-22	godparents	Пелагия Иванова							деревня Тяпина?	1901-births.tsv	47	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
 church-1901-births-M29	1901	church	1901-09-07	child	Сергий	Сергий Петров	Сергий Петрович	Петров		from_named_father		село Лукьяново	1901-births.tsv	48	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
 church-1901-births-M29	1901	church	1901-09-07	father	Петр Евсеев [фамилия уточняется]							село Лукьяново	1901-births.tsv	48	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
 church-1901-births-M29	1901	church	1901-09-07	mother	Прасковья Иванова?							село Лукьяново	1901-births.tsv	48	Ф-33/6/1359, кадр 383 https://archive.admoblkaluga.ru/gako/object/7772543
@@ -18609,10 +18612,11 @@ church-1904-births-F17	1904	church	1904-08-01	father	Андрей Михайло
 church-1904-births-F17	1904	church	1904-08-01	mother	Ирина Иванова							сельцо Константиново	1904-births.tsv	36	Ф-33/4/560, кадр 677 https://archive.admoblkaluga.ru/gako/object/37173594
 church-1904-births-F17	1904	church	1904-08-01	godparents	Иван Павлов Сафонов? и Екатерина Михайлова							сельцо Константиново	1904-births.tsv	36	Ф-33/4/560, кадр 677 https://archive.admoblkaluga.ru/gako/object/37173594
 church-1904-births-F17	1904	church	1904-08-01	godparents	Екатерина Михайлова							сельцо Константиново	1904-births.tsv	36	Ф-33/4/560, кадр 677 https://archive.admoblkaluga.ru/gako/object/37173594
-church-1904-births-F18	1904	church	1904-08-04	child	Васса							село Рыбино	1904-births.tsv	37	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
-church-1904-births-F18	1904	church	1904-08-04	mother	Анна Филиппова Козина?							село Рыбино	1904-births.tsv	37	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
-church-1904-births-F18	1904	church	1904-08-04	godparents	Евсей Иванов [фамилия уточняется] и Александра Иванова							село Рыбино	1904-births.tsv	37	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
-church-1904-births-F18	1904	church	1904-08-04	godparents	Александра Иванова							село Рыбино	1904-births.tsv	37	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
+church-1904-births-F18	1904	church	1904-08-04	child	Васса							село Боболи	1904-births.tsv	37	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
+church-1904-births-F18	1904	church	1904-08-04	mother	Анна Филиппова Верина?							село Боболи	1904-births.tsv	37	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
+church-1904-births-F18	1904	church	1904-08-04	godparents	Евфим Иванов из Рыбина и Александра Иванова из Боболей							село Боболи	1904-births.tsv	37	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
+church-1904-births-F18	1904	church	1904-08-04	godparents	Евфим Иванов							село Боболи	1904-births.tsv	37	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
+church-1904-births-F18	1904	church	1904-08-04	godparents	Александра Иванова							село Боболи	1904-births.tsv	37	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
 church-1904-births-F19	1904	church	1904-08-05	child	Васса	Васса Димитриева	Васса Димитриевна	Димитриева		from_named_father		сельцо Кудиново	1904-births.tsv	38	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
 church-1904-births-F19	1904	church	1904-08-05	father	Димитрий Феодоров Татаринов?							сельцо Кудиново	1904-births.tsv	38	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594
 church-1904-births-F19	1904	church	1904-08-05	mother	Анна Самсонова							сельцо Кудиново	1904-births.tsv	38	Ф-33/4/560, кадр 678 https://archive.admoblkaluga.ru/gako/object/37173594

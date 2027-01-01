@@ -230,6 +230,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александра Евгеньевна | Aleksandra Evgenyevna |  |
 | Александра Егоровна | Aleksandra Egorovna |  |
 | Александра Ермилова | Aleksandra Ermilova |  |
+| Александра Иванова Владимирова | Aleksandra Ivanova Vladimirova | Владимирова Александра Иванова |
 | Александра Иванова Шишкина | Aleksandra Ivanova Shishkina | Шишкина Александра Иванова |
 | Александра Ивановна | Aleksandra Ivanovna |  |
 | Александра Ивановна Белкина | Aleksandra Ivanovna Belkina | Белкина Александра Ивановна |
@@ -503,6 +504,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Анна Никитина | Anna Nikitina |  |
 | Анна Никифоровна Кляндина | Anna Nikiforovna Klyandina | Кляндина Анна Никифоровна |
 | Анна Николаева | Anna Nikolaeva |  |
+| Анна Николаева Губанова | Anna Nikolaeva Gubanova | Губанова Анна Николаева |
 | Анна Николаева Масленикова | Anna Nikolaeva Maslenikova | Масленикова Анна Николаева |
 | Анна Николаевна | Anna Nikolayevna |  |
 | Анна Николаевна Масленикова | Anna Nikolaevna Maslenikova | Масленикова Анна Николаевна |
@@ -706,6 +708,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Василий Григорьев | Vasiliy Grigoryev |  |
 | Василий Григорьевич Грачев | Vasily Grigoryevich Grachev | Грачев Василий Григорьевич |
 | Василий Гриднев |  |  |
+| Василий Димитриев | Vasiliy Dimitriev |  |
 | Василий Дмитриев | Vasiliy Dmitriyev |  |
 | Василий Дмитриевич Глинских | Vasiliy Dmitrievich Glinskikh | Глинских Василий Дмитриевич |
 | Василий Дмитриевич Неустроев | Vasiliy Dmitrievich Neustroev | Неустроев Василий Дмитриевич |
@@ -1099,6 +1102,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Дмитрий Логинович Неустроев | Dmitriy Loginovich Neustroev | Неустроев Дмитрий Логинович |
 | Дмитрий Макаров Юшин | Dmitriy Makarov Yushin | Юшин Дмитрий Макаров |
 | Дмитрий Неустроев | Dmitriy Neustroev |  |
+| Дмитрий Николаев | Dmitriy Nikolaev |  |
 | Дмитрий Николаев | Dmitriy Nikolayev |  |
 | Дмитрий Петров Замыцкий | Dmitriy Petrov Zamytskiy | Замыцкий Дмитрий Петров |
 | Дмитрий Петрович Замыцкий | Dmitriy Petrovich Zamytskiy | Замыцкий Дмитрий Петрович |
@@ -2948,6 +2952,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Семен Борисов | Semen Borisov |  |
 | Семен Иванов | Semen Ivanov |  |
 | Семен Иванович Немыкин | Semen Ivanovich Nemykin | Немыкин Семен Иванович |
+| Семен Мефодиев Иванов | Semen Mefodiev Ivanov | Иванов Семен Мефодиев |
+| Семен Мефодьев Иванов | Semen Mefodyev Ivanov | Иванов Семен Мефодьев |
 | Семен Минеевич Пирожков | Semen Mineevich Pirozhkov | Пирожков Семен Минеевич |
 | Семен Неуструев | Semen Neustruev |  |
 | Семен Никитич Неустроев | Semen Nikitich Neustroev | Неустроев Семен Никитич |
@@ -3177,6 +3183,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Татьяна Иванова | Tatyana Ivanova |  |
 | Татьяна Ивановна Мурунова | Tatyana Ivanovna Murunova | Мурунова Татьяна Ивановна |
 | Татьяна Ивановна Неустроева | Tatyana Ivanovna Neustroeva | Неустроева Татьяна Ивановна |
+| Татьяна Игнатова | Tatyana Ignatova |  |
 | Татьяна Келдушева |  |  |
 | Татьяна Константиновна Левина | Tatyana Konstantinovna Levina | Левина Татьяна Константиновна |
 | Татьяна Лаврентьева | Tatyana Lavrentyeva |  |
