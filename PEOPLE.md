@@ -1612,6 +1612,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иван Платонов | Ivan Platonov |  |
 | Иван Покровский |  |  |
 | Иван Поляков | Ivan Polyakov |  |
+| Иван Прокофьев | Ivan Prokofyev |  |
 | Иван Прохорович Булыжкин | Ivan Prokhorovich Bulyzhkin | Булыжкин Иван Прохорович |
 | Иван Прохорович Булышкин | Ivan Prokhorovich Bulyshkin | Булышкин Иван Прохорович |
 | Иван Родионов | Ivan Rodionov |  |
