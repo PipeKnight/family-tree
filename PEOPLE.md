@@ -209,6 +209,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Филатович Немыкин | Aleksandr Filatovich Nemykin | Немыкин Александр Филатович |
 | Александр Филиппович Немыкин | Aleksandr Filippovich Nemykin | Немыкин Александр Филиппович |
 | Александр Филиппович Отставнов | Aleksandr Filippovich Otstavnov | Отставнов Александр Филиппович |
+| Александр Фомин | Aleksandr Fomin |  |
 | Александр Фёдорович Арсенов | Aleksandr Fedorovich Arsenov | Арсенов Александр Фёдорович |
 | Александр Фёдорович Глинских | Aleksandr Fyodorovich Glinskikh | Глинских Александр Фёдорович |
 | Александра | Aleksandra |  |
@@ -2240,6 +2241,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Матрена Никитина | Matrena Nikitina |  |
 | Матрена Петровна Неустроева | Matrena Petrovna Neustroeva | Неустроева Матрена Петровна |
 | Матрена Самоилова | Matrena Samoilova |  |
+| Матрена Севастианова | Matrena Sevastyanova |  |
 | Матрона Евфимиевна Шибанова | Matrona Evfimievna | Шибанова Матрона Евфимиевна |
 | Матрона Ермолаева | Matrona Ermolaeva |  |
 | Матрона Иванова | Matrona Ivanova |  |
