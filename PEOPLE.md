@@ -196,6 +196,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Александр Спиридонов | Aleksandr Spiridonov |  |
 | Александр Степанович Барышников | Aleksandr Stepanovich | Барышников Александр Степанович |
 | Александр Тимофеевич Пирожков | Aleksandr Timofeevich Pirozhkov | Пирожков Александр Тимофеевич |
+| Александр Трифонов | Aleksandr Trifonov |  |
 | Александр Трофимович Арсенов | Aleksandr Trofimovich Arsenov | Арсенов Александр Трофимович |
 | Александр Устинович Немыкин | Aleksandr Ustinovich Nemykin | Немыкин Александр Устинович |
 | Александр Федорович | Aleksandr Fedorovich |  |
@@ -788,6 +789,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Васса Михаилова | Vassa Mikhailova |  |
 | Васса Михайлова | Vassa Mikhaylova |  |
 | Васса Феодорова | Vassa Feodorova |  |
+| Васса Яковлева | Vassa Yakovleva |  |
 | Вениамин Александрович Сидоров |  | Сидоров Вениамин Александрович |
 | Вера | Vera |  |
 | Вера Алексеевна Шишкина | Vera Alekseevna Shishkina | Шишкина Вера Алексеевна |
@@ -878,6 +880,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Гавриил Евфимиевич Шибанов | Gavriil Yefimiyevich | Шибанов Гавриил Евфимиевич |
 | Гавриил Петрович Мурунов | Gavriil Petrovich Murunov | Мурунов Гавриил Петрович |
 | Гавриил Степанович Неустроев | Gavriil Stepanovich Neustroev | Неустроев Гавриил Степанович |
+| Гавриил Яковлев | Gavriil Yakovlev |  |
 | Гавриил Яковлев Кулагин | Gavriil Yakovlev Kulagin | Кулагин Гавриил Яковлев |
 | Гаврил Алексеевич Волков | Gavril Alekseevich Volkov | Волков Гаврил Алексеевич |
 | Гаврил Васильев | Gavril Vasilyev |  |
@@ -2462,6 +2465,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Никита Феодоров Широков | Nikita Feodorov Shirokov | Широков Никита Феодоров |
 | Никита Филипов Немыкин | Nikita Filipov Nemykin | Немыкин Никита Филипов |
 | Никита Филлипов Немыкин | Nikita Fillipov Nemykin | Немыкин Никита Филлипов |
+| Никита Яковлев | Nikita Yakovlev |  |
 | Никифор | Nikifor |  |
 | Никифор Александрович Немыкин | Nikifor Aleksandrovich Nemykin | Немыкин Никифор Александрович |
 | Никифор Дмитриев | Nikifor Dmitriev |  |
@@ -2543,6 +2547,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Николай Сергеевич Неустроев | Nikolay Sergeevich Neustroev | Неустроев Николай Сергеевич |
 | Николай Сергиевич Кулагин | Nikolay Sergievich | Кулагин Николай Сергиевич |
 | Николай Тихонович Неустроев | Nikolay Tikhonovich Neustroev | Неустроев Николай Тихонович |
+| Николай Трифонов | Nikolay Trifonov |  |
 | Николай Федорович | Nikolay Fedorovich |  |
 | Николай Федорович Зуев | Nikolay Fedorovich Zuev | Зуев Николай Федорович |
 | Николай Федорович Машинский | Nikolay Fedorovich Mashinskiy | Машинский Николай Федорович |
@@ -2675,6 +2680,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Параскева Сергиева | Paraskeva Sergieva |  |
 | Параскева Симеоновна | Paraskeva Simeonovna |  |
 | Параскева Тимофеева | Paraskeva Timofeyeva |  |
+| Параскева Якимова | Paraskeva Yakimova |  |
 | Парасковья Андреевна Матвеева | Paraskovya Andreevna Matveeva | Матвеева Парасковья Андреевна |
 | Пафнутий Фёдорович Безбородов | Pafnutiy Fyodorovich Bezborodov | Безбородов Пафнутий Фёдорович |
 | Пахом | Pakhom |  |
@@ -2867,6 +2873,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пётр Тихонович Неустроев | Pyotr Tikhonovich Neustroev | Неустроев Пётр Тихонович |
 | Пётр Филиппов Сурков | Pyotr Filippov Surkov | Сурков Пётр Филиппов |
 | Пётр Фёдоров | Pyotr Fyodorov |  |
+| Пётр Яковлев | Pyotr Yakovlev |  |
 | Раиса Васильевна | Raisa Vasilevna |  |
 | Раиса Никитична Неустроева | Raisa Nikitichna Neustroeva | Неустроева Раиса Никитична |
 | Родион Васильев Щекалев | Rodion Vasilyev Shchekalev | Щекалев Родион Васильев |
@@ -3191,6 +3198,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Тихон Савостьянович Неустроев | Tikhon Savostyanovich Neustroev | Неустроев Тихон Савостьянович |
 | Тома | Toma |  |
 | Тощеева | Toshcheeva |  |
+| Трифон | Trifon |  |
+| Трифон Яковлев | Trifon Yakovlev |  |
 | Трофим | Trofim |  |
 | Трофим Алекс Нимыкин | Trofim Aleks Nimykin | Нимыкин Трофим Алекс |
 | Трофим Григорьевич Немыкин | Trofim Grigorevich Nemykin | Немыкин Трофим Григорьевич |
@@ -3431,6 +3440,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Яков Козьмич | Yakov Kozmich |  |
 | Яков Максимович Немыкин | Yakov Maksimovich Nemykin | Немыкин Яков Максимович |
 | Яков Неустроев | Yakov Neustroev |  |
+| Яков Никитин | Yakov Nikitin |  |
 | Яков Никифорович Ждановских | Yakov Nikiforovich Zhdanovskikh | Ждановских Яков Никифорович |
 | Яков Николаев | Yakov Nikolaev |  |
 | Яков Петрович Немыкин | Yakov Petrovich Nemykin | Немыкин Яков Петрович |
