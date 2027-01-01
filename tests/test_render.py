@@ -745,13 +745,24 @@ class RendererTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.build(data.replace("2 PEDI other", bad))
 
+    def test_foster_and_adopted_memberships_keep_their_roles(self):
+        for kind in ("foster", "adopted"):
+            data = self.example.replace("1 FAMC @DF1@", f"1 FAMC @DF1@\n2 PEDI {kind}")
+            for sample in (data, data.replace("1 BIRT\n2 DATE 2 OCT 1871", "1 _PUBLIC_MODE NAMEONLY")):
+                with self.subTest(kind=kind, minimized="NAMEONLY" in sample):
+                    family = self.build(sample)["families"]["f1"]
+                    self.assertEqual(family["householdRoles"], {"p3": kind})
+                    self.assertEqual(family["householdChildren"], ["p3"])
+                    self.assertTrue(family["distinctParentage"])
+
     def test_unnamed_household_child_has_only_fixed_membership(self):
         data = self.example.replace("1 NAME Аглая /Вымышленная/\n1 BIRT\n2 DATE 2 OCT 1871",
                                     "1 NAME Имя неизвестно\n1 _PUBLIC_MODE MASKED")
         data = data.replace("1 FAMC @DF1@", "1 FAMC @DF1@\n2 PEDI other")
         tree = self.build(data)
         self.assertEqual(tree["families"]["f1"]["householdChildren"], ["p3"])
-        for bad in ["2 NOTE private", "2 PEDI other\n3 NOTE private", "2 PEDI birth", "2 PEDI other\n2 PEDI other"]:
+        for bad in ["2 NOTE private", "2 PEDI other\n3 NOTE private", "2 PEDI birth", "2 PEDI other\n2 PEDI other",
+                    "2 PEDI foster", "2 PEDI adopted"]:
             with self.assertRaises(ValueError):
                 self.build(data.replace("2 PEDI other", bad))
 
@@ -1427,6 +1438,14 @@ assert.equal(kinFor("c").siblings.has("s"),false);
 assert.equal(kinFor("s").household.has("m"),true);
 assert.equal(kinFor("m").household.has("s"),true);
 assert.equal(kinFor("m").children.has("s"),false);
+for(const [kind,label] of [["adopted","Усыновление"],["foster","Воспитание"]]){
+  families.known.householdRoles={s:kind};
+  assert.deepEqual([...kinFor("s").household.get("m").qualifiers],[label]);
+  assert.deepEqual([...kinFor("m").household.get("s").qualifiers],[label]);
+  assert.equal(kinFor("s").parents.size,0);
+  assert.equal(kinFor("c").siblings.has("s"),false);
+}
+delete families.known.householdRoles;
 delete families.known.householdChildren;
 families.pair.distinctParentage=true;
 check("c","m",["confirmed","hypothesis"]);

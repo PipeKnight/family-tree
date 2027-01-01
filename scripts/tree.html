@@ -489,6 +489,10 @@ function kinFor(id) {
     if(!prev)entries.set(other,{id:other,statuses:new Set([status]),qualifiers:new Set(qualifier?[qualifier]:[])});
     else{prev.statuses.add(status);if(qualifier)prev.qualifiers.add(qualifier);}
   }
+  function householdLabel(f,child){
+    const role=f.householdRoles?.[child];
+    return role==="foster"?"Воспитание":role==="adopted"?"Усыновление":"";
+  }
   // The renderer permits a repeated biological edge only for the known
   // parent of a child with an explicitly inferred co-parent. Keep the
   // original solo record in both directions. Other children and qualified
@@ -504,7 +508,8 @@ function kinFor(id) {
   for(const fid of people[id].asChild){
     const f=families[fid];
     if(f.householdChildren?.includes(id)){
-      for(const other of [...f.partners,...f.children])add("household",other,f.status);
+      for(const other of f.partners)add("household",other,f.status,householdLabel(f,id));
+      for(const other of f.children)add("household",other,f.status);
       continue;
     }
     for(const parent of f.partners){
@@ -555,7 +560,7 @@ function kinFor(id) {
       add("partners",partner,f.status,label);
     }
     for(const child of f.children){
-      if(f.householdChildren?.includes(child))add("household",child,f.status);
+      if(f.householdChildren?.includes(child))add("household",child,f.status,householdLabel(f,child));
       else if(!repeatedParent(f,child,id))add("children",child,f.status,sourceScope(f));
     }
   }
@@ -1145,7 +1150,9 @@ function graph() {
     const g=svg("g",{"data-family":e.fid,...(e.siblingsOnly?{"data-siblings-only":"true"}:{})});
     if(families[e.fid]?.householdChildren?.length){
       const title=svg("title",{});
-      title.textContent="В семье указаны дети, чьё происхождение не установлено. См. карточки.";
+      title.textContent=families[e.fid].householdRoles?
+        "Воспитание или усыновление. Точная роль указана в карточке.":
+        "В семье указаны дети, чьё происхождение не установлено. См. карточки.";
       g.append(title);
     }
     if(e.sharedParent){

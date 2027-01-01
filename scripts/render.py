@@ -667,7 +667,8 @@ def public_mode(node, key, source_refs=()):
             # One fixed marker only. No private text or other nested fields.
             pedi = item.children[0]
             if (not XREF.fullmatch(item.value) or len(item.children) != 1 or
-                    pedi.tag != "PEDI" or pedi.value != "other" or pedi.children):
+                    pedi.tag != "PEDI" or pedi.children or
+                    (pedi.value != "other" and not (mode == "NAMEONLY" and pedi.value in {"foster", "adopted"}))):
                 raise ValueError(f"{key}: invalid household membership")
         elif item.children:
             raise ValueError(f"{key}: nested fields are not allowed in {mode} person")
@@ -1061,11 +1062,12 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
     # adoption or foster care. These non-birth links do not count as additional
     # biological parents and must not be coalesced with another family route.
     distinct_memberships = set()
-    household_memberships = set()
+    household_memberships = {}
     for person_ref, person_node in people.items():
         for link in person_node.all("FAMC"):
-            if link.get("PEDI").strip().upper() == "OTHER":
-                household_memberships.add((person_ref, link.value))
+            kind = link.get("PEDI").strip().upper()
+            if kind in {"OTHER", "FOSTER", "ADOPTED"}:
+                household_memberships[person_ref, link.value] = kind.lower()
             if link.get("PEDI").strip().upper() in {"ADOPTED", "FOSTER", "SEALING", "OTHER"}:
                 distinct_memberships.add((person_ref, link.value))
         for event in person_node.all("ADOP"):
@@ -1131,9 +1133,13 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                 inferred[(key, child)] = aliases[supported]
             if distinct:
                 tree["families"][key]["distinctParentage"] = True
-                # OTHER documents a child's place in the household only.
-                if (member.value, ref) in household_memberships:
-                    tree["families"][key].setdefault("householdChildren", []).append(child)
+                # Keep these links on the board, outside paths of biological descent.
+                kind = household_memberships.get((member.value, ref))
+                if kind:
+                    family = tree["families"][key]
+                    family.setdefault("householdChildren", []).append(child)
+                    if kind != "other":
+                        family.setdefault("householdRoles", {})[child] = kind
             else:
                 if include_ancestors:
                     for part in node.children:

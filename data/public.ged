@@ -5949,6 +5949,11 @@
 1 SOUR @S5267@
 2 PAGE Кадр 847, жен. № 9
 1 NOTE В рождении Марии 1906 г. приходской экземпляр исправляет «Димитриев» на «Ломонов». Консисторский сохранил «Димитриев». В обоих жена Марина Аверкиева. Семья Евфимия Максимова Шибанова и Анисии Варсонофиевой документирована отдельно.
+1 NOTE В 1906 году при крещении Вассы из Анниной восприемник записан как Евфимий Максимов Ломанов. Имя матери Вассы совпадает с именем крёстной Евфросинии в 1908 году. Личность Марии Никитиной требует проверки.
+1 SOUR @S5267@
+2 PAGE 1906, жен. № 16, кадр 852
+1 SOUR @S5013@
+2 PAGE 1908, жен. № 20, л. 268 об.–269, кадр 279
 0 @I174@ INDI
 1 NAME Антонина Ефимовна /Ломанова/
 2 TYPE maiden
@@ -6786,6 +6791,11 @@
 1 NOTE В венчании 1891 года назван сыном Тимофея Васильева, рядового 2-й батареи 1-й запасной артиллерийской бригады. Та же часть указана при рождении 1871 года.
 1 SOUR @S5011@
 2 PAGE Л. 284 об.–285, кадр 309, брак № 4
+1 NOTE Восприемник Василия, сына Марии Никитиной Ивановой, 2 января 1911 года ст. ст.
+1 SOUR @S5270@
+2 PAGE 1911, муж. № 1, кадр 722
+1 SOUR @S5013@
+2 PAGE 1911, муж. № 1, кадр 415
 0 @I397@ INDI
 1 NAME Татиана Иларионова
 2 GIVN Татиана Иларионова
@@ -7199,6 +7209,9 @@
 2 SOUR @S5020@
 3 PAGE Кадр 649, жен. № 20
 2 NOTE В книге по старому стилю: 21 SEP 1908.
+1 NOTE Восприемники Димитрий Тимофеев Ломанов и Мария Никитина, воспитанница Московского воспитательного дома у Веры Васильевой.
+1 SOUR @S5020@
+2 PAGE 1908, жен. № 20, кадр 649
 0 @I408@ INDI
 1 NAME Михаил Ефимович /Ломанов/
 2 SURN Ломанов
@@ -100340,6 +100353,12 @@
 2 SOUR @S5010@
 2 SOUR @S9052@
 2 SOUR @S5010@
+1 ASSO @I9166@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+2 SOUR @S5013@
+2 SOUR @S5020@
 0 @I9047@ INDI
 1 NAME Наталия
 2 GIVN Наталия
@@ -104904,4 +104923,1041 @@
 1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1859, кадр 323. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
 1 NOTE https://ya.ru/archive/catalog/6c99b53c-98cd-4aaa-b069-cf210c539811/323
 1 NOTE Татьяна Петрова, вышла замуж 8 января 1906 года. Имя жениха устанавливает запись о венчании в Лукьянове. Воспитательница Праск. Никит., в выписке из метрики Параскева Семёнова.
+0 @I9166@ INDI
+1 NAME Вера Васильева
+2 GIVN Вера Васильева
+2 ROMN Vera Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Vasilyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5013@
+1 SOUR @S5020@
+1 ASSO @I9046@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+2 SOUR @S5013@
+2 SOUR @S5020@
+1 FAMS @F9052@
+0 @I9167@ INDI
+1 NAME Мария Никитина
+2 GIVN Мария Никитина
+2 ROMN Mariya Nikitina
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Nikitina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5013@
+1 SOUR @S5020@
+1 ASSO @I9184@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5013@
+2 SOUR @S5020@
+2 SOUR @S5267@
+1 FAMC @F9052@
+2 PEDI foster
+0 @I9168@ INDI
+1 NAME Вера Васильева
+2 GIVN Вера Васильева
+2 ROMN Vera Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Vera Vasilyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9144@
+1 SOUR @S9145@
+1 SOUR @S9146@
+1 FAMS @F9053@
+0 @I9169@ INDI
+1 NAME Иван Яковлев
+2 GIVN Иван Яковлев
+2 ROMN Ivan Yakovlev
+3 TYPE Cyrillic transliteration
+3 GIVN Ivan Yakovlev
+2 SOUR @S9144@
+3 PAGE № 7173, Иван Яковлев, кадр 320
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9144@
+2 PAGE № 7173, Иван Яковлев, кадр 320
+1 FAMC @F9053@
+2 PEDI foster
+1 BIRT
+2 DATE 9 JUN 1885
+2 SOUR @S9144@
+3 PAGE № 7173, Иван Яковлев, кадр 320
+1 DEAT
+2 DATE 21 JUL 1885
+2 SOUR @S9144@
+3 PAGE № 7173, Иван Яковлев, кадр 320
+1 NOTE № 7173. В приходской выписке за 9 июля есть Иван Яковлев без номера, 3 недели вместо расчётных 6. Погребение из неё не перенесено.
+0 @I9170@ INDI
+1 NAME Марья Ильина /Горшкова/
+2 GIVN Марья Ильина
+2 SURN Горшкова
+2 ROMN Marya Ilyina /Gorshkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Marya Ilyina
+3 SURN Gorshkova
+2 SOUR @S9145@
+3 PAGE Астреева, с. 386, Марья Ильина, кадр 398
+2 SOUR @S9146@
+3 PAGE № 9088, Марья Ильина, кадр 112
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9145@
+2 PAGE Астреева, с. 386, Марья Ильина, кадр 398
+1 SOUR @S9146@
+2 PAGE № 9088, Марья Ильина, кадр 112
+1 FAMC @F9053@
+2 PEDI foster
+1 BIRT
+2 DATE 30 JUL 1885
+2 SOUR @S9145@
+3 PAGE Астреева, с. 386, Марья Ильина, кадр 398
+2 SOUR @S9146@
+3 PAGE № 9088, Марья Ильина, кадр 112
+1 NOTE № 9088. Дата рождения со слов принёсшего. Фамилия надписана, её происхождение неизвестно. В 1907 году приписана к мещанам Малоярославца.
+0 @I9171@ INDI
+1 NAME Аксинья Степанова
+2 GIVN Аксинья Степанова
+2 ROMN Aksinya Stepanova
+3 TYPE Cyrillic transliteration
+3 GIVN Aksinya Stepanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9147@
+1 SOUR @S9148@
+1 FAMS @F9054@
+0 @I9172@ INDI
+1 NAME Евдокия Тимофеева
+2 GIVN Евдокия Тимофеева
+2 ROMN Evdokiya Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya Timofeyeva
+2 SOUR @S9148@
+3 PAGE № 2689, Евдокия Тимофеева, кадр 272
+1 NAME Авдотья Тимофеева
+2 TYPE aka
+2 GIVN Авдотья Тимофеева
+2 ROMN Avdotya Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Avdotya Timofeyeva
+2 SOUR @S9147@
+3 PAGE Лукьяново, с. 233, № 2689, кадр 243
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9147@
+2 PAGE Лукьяново, с. 233, № 2689, кадр 243
+1 SOUR @S9148@
+2 PAGE № 2689, Евдокия Тимофеева, кадр 272
+1 FAMC @F9054@
+2 PEDI foster
+1 BIRT
+2 DATE 8 MAR 1889
+2 SOUR @S9147@
+3 PAGE Лукьяново, с. 233, № 2689, кадр 243
+2 SOUR @S9148@
+3 PAGE № 2689, Евдокия Тимофеева, кадр 272
+1 DEAT
+2 DATE 16 MAY 1889
+2 SOUR @S9148@
+3 PAGE № 2689, Евдокия Тимофеева, кадр 272
+1 NOTE № 2689. Дата рождения со слов принёсшего. Не могла быть невестой Феодора Ломанова в 1912 году.
+0 @I9173@ INDI
+1 NAME Егор Степанов /Рябинин/
+2 GIVN Егор Степанов
+2 SURN Рябинин
+2 ROMN Egor Stepanov /Ryabinin/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Stepanov
+3 SURN Ryabinin
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9149@
+1 SOUR @S5014@
+1 FAMS @F9055@
+1 FAMS @F9065@
+0 @I9174@ INDI
+1 NAME Алексей Иванов
+2 GIVN Алексей Иванов
+2 ROMN Aleksey Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Ivanov
+2 SOUR @S9149@
+3 PAGE № 1162, Алексей Иванов, кадр 120
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9149@
+2 PAGE № 1162, Алексей Иванов, кадр 120
+1 FAMC @F9055@
+2 PEDI adopted
+1 FAMC @F9056@
+2 PEDI foster
+1 BIRT
+2 DATE 21 FEB 1895
+2 SOUR @S9149@
+3 PAGE № 1162, Алексей Иванов, кадр 120
+1 NOTE № 1162. Выдан Евфросинии Егоровой 4 марта 1895 года. В 1902 году причислен к семье усыновителя Егора Рябинина. Фамилия ребёнка в этой записи не установлена.
+0 @I9175@ INDI
+1 NAME Евфросиния Егорова
+2 GIVN Евфросиния Егорова
+2 ROMN Evfrosiniya Egorova
+3 TYPE Cyrillic transliteration
+3 GIVN Evfrosiniya Egorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9149@
+1 FAMS @F9056@
+0 @I9176@ INDI
+1 NAME Михаил Иванов
+2 GIVN Михаил Иванов
+2 ROMN Mikhail Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Ivanov
+2 SOUR @S5014@
+3 PAGE 1918, муж. № 6, кадр 295
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5014@
+2 PAGE 1918, муж. № 6, кадр 295
+1 FAMC @F9065@
+2 PEDI foster
+1 DEAT
+2 DATE 1918
+2 SOUR @S5014@
+3 PAGE 1918, муж. № 6, кадр 295
+1 BURI
+2 DATE 1918
+1 SOUR @S5014@
+2 PAGE 1918, муж. № 6, кадр 295
+1 NOTE 23 года. Умер 28 марта, погребён 30 марта. Стиль дат не указан, в полях дат сохранён год.
+0 @I9177@ INDI
+1 NAME Сергей Федоров /Петров/
+2 GIVN Сергей Федоров
+2 SURN Петров
+2 ROMN Sergey Fedorov /Petrov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Fedorov
+3 SURN Petrov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9150@
+1 FAMS @F9057@
+0 @I9178@ INDI
+1 NAME Феодор Иванов /Петров/
+2 GIVN Феодор Иванов
+2 SURN Петров
+2 ROMN Feodor Ivanov /Petrov/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Ivanov
+3 SURN Petrov
+2 SOUR @S5267@
+3 PAGE 1906, венчание № 10, кадр 867
+1 NAME Феодор Иванов
+2 TYPE aka
+2 GIVN Феодор Иванов
+2 ROMN Feodor Ivanov
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Ivanov
+2 SOUR @S9150@
+3 PAGE № 11978, Феодор Иванов, кадр 401
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9150@
+2 PAGE № 11978, Феодор Иванов, кадр 401
+1 SOUR @S5267@
+2 PAGE 1906, венчание № 10, кадр 867
+1 SOUR @S5270@
+2 PAGE 1911, муж. № 26, кадр 737
+1 SOUR @S5014@
+2 PAGE 1912, муж. № 4, кадр 30
+1 SOUR @S5014@
+2 PAGE 1914, жен. № 30, кадр 150
+1 SOUR @S5302@
+2 PAGE 1914, жен. № 30, кадр 259
+1 FAMC @F9057@
+2 PEDI adopted
+1 FAMC @F9058@
+2 PEDI foster
+1 FAMS @F9060@
+1 BIRT
+2 DATE 27 SEP 1887
+2 SOUR @S9150@
+3 PAGE № 11978, Феодор Иванов, кадр 401
+1 NOTE № 11978. Фамилия по венчанию. В книге дома совпадают имя, отчество, возраст, село и фамилия усыновителя. В 1905 году причислен к семье Сергея Федорова Петрова.
+0 @I9179@ INDI
+1 NAME Аксинья Антонова
+2 GIVN Аксинья Антонова
+2 ROMN Aksinya Antonova
+3 TYPE Cyrillic transliteration
+3 GIVN Aksinya Antonova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9150@
+1 FAMS @F9058@
+0 @I9180@ INDI
+1 NAME Матрёна Васильева
+2 GIVN Матрёна Васильева
+2 ROMN Matryona Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Matryona Vasilyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9151@
+1 SOUR @S9152@
+1 SOUR @S9153@
+1 SOUR @S9154@
+1 SOUR @S5267@
+1 FAMS @F9059@
+0 @I9181@ INDI
+1 NAME Варвара Иванова
+2 GIVN Варвара Иванова
+2 ROMN Varvara Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Ivanova
+2 SOUR @S9151@
+3 PAGE № 14542, Варвара Иванова, кадр 260
+2 SOUR @S9152@
+3 PAGE Аннина, Варвара Иванова, кадр 393
+2 SOUR @S9153@
+3 PAGE Аннина, Варвара Иванова, кадр 202
+2 SOUR @S9154@
+3 PAGE Аннина, Варвара Иванова, кадр 319
+2 SOUR @S5267@
+3 PAGE 1906, венчание № 10, кадр 867
+2 SOUR @S5270@
+3 PAGE 1911, муж. № 26, кадр 737
+2 SOUR @S5014@
+3 PAGE 1914, жен. № 30, кадр 150
+2 SOUR @S5302@
+3 PAGE 1914, жен. № 30, кадр 259
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9151@
+2 PAGE № 14542, Варвара Иванова, кадр 260
+1 SOUR @S9152@
+2 PAGE Аннина, Варвара Иванова, кадр 393
+1 SOUR @S9153@
+2 PAGE Аннина, Варвара Иванова, кадр 202
+1 SOUR @S9154@
+2 PAGE Аннина, Варвара Иванова, кадр 319
+1 SOUR @S5267@
+2 PAGE 1906, венчание № 10, кадр 867
+1 SOUR @S5270@
+2 PAGE 1911, муж. № 26, кадр 737
+1 SOUR @S5014@
+2 PAGE 1914, жен. № 30, кадр 150
+1 SOUR @S5302@
+2 PAGE 1914, жен. № 30, кадр 259
+1 FAMC @F9059@
+2 PEDI foster
+1 FAMS @F9060@
+1 BIRT
+2 DATE 8 DEC 1886
+2 SOUR @S9151@
+3 PAGE № 14542, Варвара Иванова, кадр 260
+2 SOUR @S9152@
+3 PAGE Аннина, Варвара Иванова, кадр 393
+2 SOUR @S9153@
+3 PAGE Аннина, Варвара Иванова, кадр 202
+2 SOUR @S9154@
+3 PAGE Аннина, Варвара Иванова, кадр 319
+1 DEAT
+2 DATE 1 JAN 1915
+2 SOUR @S5014@
+3 PAGE 1914, жен. № 30, кадр 150
+2 SOUR @S5302@
+3 PAGE 1914, жен. № 30, кадр 259
+1 BURI
+2 DATE 3 JAN 1915
+1 SOUR @S5014@
+2 PAGE 1914, жен. № 30, кадр 150
+1 SOUR @S5302@
+2 PAGE 1914, жен. № 30, кадр 259
+1 NOTE № 14542. Дата рождения со слов принёсшего. Совпадают воспитательница, деревня и возраст. Помета к браку 9 апреля 1906 года, венчание на следующий день. Умерла в 28 лет.
+0 @I9182@ INDI
+1 NAME Георгий
+2 GIVN Георгий
+2 ROMN Georgiy
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy
+2 SOUR @S5270@
+3 PAGE 1911, муж. № 26, кадр 737
+2 SOUR @S5014@
+3 PAGE 1912, муж. № 4, кадр 30
+1 NAME Георгий Феодоров
+2 TYPE aka
+2 GIVN Георгий Феодоров
+2 ROMN Georgiy Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Georgiy Feodorov
+2 NOTE Отчество образовано по имени отца в записи о рождении.
+2 SOUR @S5270@
+3 PAGE 1911, муж. № 26, кадр 737
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5270@
+2 PAGE 1911, муж. № 26, кадр 737
+1 SOUR @S5014@
+2 PAGE 1912, муж. № 4, кадр 30
+1 FAMC @F9060@
+1 BIRT
+2 DATE 9 NOV 1911
+2 SOUR @S5270@
+3 PAGE 1911, муж. № 26, кадр 737
+1 CHR
+2 DATE 10 NOV 1911
+2 SOUR @S5270@
+3 PAGE 1911, муж. № 26, кадр 737
+1 DEAT
+2 DATE 24 FEB 1912
+2 SOUR @S5014@
+3 PAGE 1912, муж. № 4, кадр 30
+1 BURI
+2 DATE 25 FEB 1912
+1 SOUR @S5014@
+2 PAGE 1912, муж. № 4, кадр 30
+0 @I9183@ INDI
+1 NAME Михаил Гурьев /Артамонов/
+2 GIVN Михаил Гурьев
+2 SURN Артамонов
+2 ROMN Mikhail Guryev /Artamonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Guryev
+3 SURN Artamonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5267@
+1 ASSO @I9186@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5267@
+2 SOUR @S5267@
+2 SOUR @S5013@
+2 SOUR @S5275@
+2 SOUR @S5014@
+1 FAMS @F9061@
+0 @I9186@ INDI
+1 NAME Михаил Гурьев /Артамонов/
+2 GIVN Михаил Гурьев
+2 SURN Артамонов
+2 ROMN Mikhail Guryev /Artamonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Guryev
+3 SURN Artamonov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5267@
+1 SOUR @S5013@
+1 SOUR @S5275@
+1 SOUR @S5014@
+1 SOUR @S5302@
+1 ASSO @I9183@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5267@
+2 SOUR @S5267@
+2 SOUR @S5013@
+2 SOUR @S5275@
+2 SOUR @S5014@
+1 FAMS @F9062@
+0 @I9184@ INDI
+1 NAME Мария Никитина
+2 GIVN Мария Никитина
+2 ROMN Mariya Nikitina
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Nikitina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5267@
+1 ASSO @I9167@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5013@
+2 SOUR @S5020@
+2 SOUR @S5267@
+1 FAMS @F9061@
+0 @I9185@ INDI
+1 NAME Васса
+2 GIVN Васса
+2 ROMN Vassa
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa
+2 SOUR @S5267@
+3 PAGE 1906, жен. № 16, кадр 852
+1 NAME Васса Михайлова
+2 TYPE aka
+2 GIVN Васса Михайлова
+2 ROMN Vassa Mikhaylova
+3 TYPE Cyrillic transliteration
+3 GIVN Vassa Mikhaylova
+2 NOTE Отчество образовано по имени отца в записи о рождении.
+2 SOUR @S5267@
+3 PAGE 1906, жен. № 16, кадр 852
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5267@
+2 PAGE 1906, жен. № 16, кадр 852
+1 FAMC @F9061@
+1 BIRT
+2 DATE 19 AUG 1906
+2 SOUR @S5267@
+3 PAGE 1906, жен. № 16, кадр 852
+1 CHR
+2 DATE 20 AUG 1906
+2 SOUR @S5267@
+3 PAGE 1906, жен. № 16, кадр 852
+1 NOTE Восприемники Евфимий Максимов Ломанов и Екатерина Степанова.
+0 @I9187@ INDI
+1 NAME Агриппина Иванова
+2 GIVN Агриппина Иванова
+2 ROMN Agrippina Ivanova
+3 TYPE Cyrillic transliteration
+3 GIVN Agrippina Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5267@
+1 SOUR @S5013@
+1 SOUR @S5275@
+1 SOUR @S5014@
+1 SOUR @S5302@
+1 FAMS @F9062@
+0 @I9188@ INDI
+1 NAME Михаил
+2 GIVN Михаил
+2 ROMN Mikhail
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail
+2 SOUR @S5267@
+3 PAGE 1906, муж. № 21, кадр 855
+2 SOUR @S5013@
+3 PAGE 1909, муж. № 12, кадр 343
+1 NAME Михаил Михайлов
+2 TYPE aka
+2 GIVN Михаил Михайлов
+2 ROMN Mikhail Mikhaylov
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Mikhaylov
+2 NOTE Отчество образовано по имени отца в записи о рождении.
+2 SOUR @S5267@
+3 PAGE 1906, муж. № 21, кадр 855
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5267@
+2 PAGE 1906, муж. № 21, кадр 855
+1 SOUR @S5013@
+2 PAGE 1909, муж. № 12, кадр 343
+1 FAMC @F9062@
+1 BIRT
+2 DATE 28 SEP 1906
+2 SOUR @S5267@
+3 PAGE 1906, муж. № 21, кадр 855
+1 CHR
+2 DATE 29 SEP 1906
+2 SOUR @S5267@
+3 PAGE 1906, муж. № 21, кадр 855
+1 DEAT
+2 DATE 1 MAY 1909
+2 SOUR @S5013@
+3 PAGE 1909, муж. № 12, кадр 343
+1 BURI
+2 DATE 2 MAY 1909
+1 SOUR @S5013@
+2 PAGE 1909, муж. № 12, кадр 343
+1 NOTE Умер в два года. В выписке о смерти совпадают деревня, имя, полное имя отца и возраст. Мать установлена по рождению.
+0 @I9189@ INDI
+1 NAME Матфей
+2 GIVN Матфей
+2 ROMN Matfey
+3 TYPE Cyrillic transliteration
+3 GIVN Matfey
+2 SOUR @S5013@
+3 PAGE 1910, муж. № 22, кадр 378
+1 NAME Матфей Михайлов
+2 TYPE aka
+2 GIVN Матфей Михайлов
+2 ROMN Matfey Mikhaylov
+3 TYPE Cyrillic transliteration
+3 GIVN Matfey Mikhaylov
+2 NOTE Отчество образовано по имени отца в записи о рождении.
+2 SOUR @S5013@
+3 PAGE 1910, муж. № 22, кадр 378
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5013@
+2 PAGE 1910, муж. № 22, кадр 378
+1 FAMC @F9062@
+1 BIRT
+2 DATE 18 AUG 1910
+2 SOUR @S5013@
+3 PAGE 1910, муж. № 22, кадр 378
+1 CHR
+2 DATE 19 AUG 1910
+2 SOUR @S5013@
+3 PAGE 1910, муж. № 22, кадр 378
+0 @I9190@ INDI
+1 NAME Ксения
+2 GIVN Ксения
+2 ROMN Kseniya
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya
+2 SOUR @S5275@
+3 PAGE 1912, жен. № 1, кадр 711
+2 SOUR @S5014@
+3 PAGE 1913, жен. № 8, кадр 81
+1 NAME Ксения Михайлова
+2 TYPE aka
+2 GIVN Ксения Михайлова
+2 ROMN Kseniya Mikhaylova
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Mikhaylova
+2 NOTE Отчество образовано по имени отца в записи о рождении.
+2 SOUR @S5275@
+3 PAGE 1912, жен. № 1, кадр 711
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5275@
+2 PAGE 1912, жен. № 1, кадр 711
+1 SOUR @S5014@
+2 PAGE 1913, жен. № 8, кадр 81
+1 FAMC @F9062@
+1 BIRT
+2 DATE 29 JAN 1912
+2 SOUR @S5275@
+3 PAGE 1912, жен. № 1, кадр 711
+1 CHR
+2 DATE 30 JAN 1912
+2 SOUR @S5275@
+3 PAGE 1912, жен. № 1, кадр 711
+1 DEAT
+2 DATE 22 MAR 1913
+2 SOUR @S5014@
+3 PAGE 1913, жен. № 8, кадр 81
+1 BURI
+2 DATE 23 MAR 1913
+1 SOUR @S5014@
+2 PAGE 1913, жен. № 8, кадр 81
+0 @I9191@ INDI
+1 NAME Алексей
+2 GIVN Алексей
+2 ROMN Aleksey
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey
+2 SOUR @S5014@
+3 PAGE 1914, муж. № 7, кадр 110
+2 SOUR @S5302@
+3 PAGE 1914, муж. № 7, кадр 221
+1 NAME Алексей Михайлов
+2 TYPE aka
+2 GIVN Алексей Михайлов
+2 ROMN Aleksey Mikhaylov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Mikhaylov
+2 NOTE Отчество образовано по имени отца в записи о рождении.
+2 SOUR @S5014@
+3 PAGE 1914, муж. № 7, кадр 110
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5014@
+2 PAGE 1914, муж. № 7, кадр 110
+1 SOUR @S5302@
+2 PAGE 1914, муж. № 7, кадр 221
+1 FAMC @F9062@
+1 BIRT
+2 DATE 14 MAR 1914
+2 SOUR @S5014@
+3 PAGE 1914, муж. № 7, кадр 110
+2 SOUR @S5302@
+3 PAGE 1914, муж. № 7, кадр 221
+1 CHR
+2 DATE 15 MAR 1914
+2 SOUR @S5014@
+3 PAGE 1914, муж. № 7, кадр 110
+2 SOUR @S5302@
+3 PAGE 1914, муж. № 7, кадр 221
+0 @I9192@ INDI
+1 NAME Ирина Евсигнеева /Никитина/
+2 GIVN Ирина Евсигнеева
+2 SURN Никитина
+2 ROMN Irina Evsigneyeva /Nikitina/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Evsigneyeva
+3 SURN Nikitina
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9155@
+1 SOUR @S5266@
+1 FAMS @F9063@
+0 @I9193@ INDI
+1 NAME Феодосия
+2 GIVN Феодосия
+2 ROMN Feodosiya
+3 TYPE Cyrillic transliteration
+3 GIVN Feodosiya
+2 SOUR @S9155@
+3 PAGE Выпись № 62, л. 868, Лукьяново, жен. № 20, кадр 873
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9155@
+2 PAGE Выпись № 62, л. 868, Лукьяново, жен. № 20, кадр 873
+1 SOUR @S5266@
+2 PAGE 1905, жен. № 20, кадр 742
+1 FAMC @F9063@
+1 BIRT
+2 DATE 8 JUN 1905
+2 SOUR @S9155@
+3 PAGE Выпись № 62, л. 868, Лукьяново, жен. № 20, кадр 873
+1 CHR
+2 DATE 9 JUN 1905
+2 SOUR @S9155@
+3 PAGE Выпись № 62, л. 868, Лукьяново, жен. № 20, кадр 873
+2 SOUR @S5266@
+3 PAGE 1905, жен. № 20, кадр 742
+1 NOTE В метрической выписи № 62 рождение 26 мая, мать Ирина Евсигнеева. В расшифровке консисторской книги 24 мая и Евтихиева. Крещение 27 мая в обеих записях. Даты ст. ст.
+0 @I9194@ INDI
+1 NAME Мария Никитина /Иванова/
+2 GIVN Мария Никитина
+2 SURN Иванова
+2 ROMN Mariya Nikitina /Ivanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Nikitina
+3 SURN Ivanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5270@
+1 SOUR @S5013@
+1 FAMS @F9064@
+0 @I9195@ INDI
+1 NAME Василий
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+2 SOUR @S5270@
+3 PAGE 1911, муж. № 1, кадр 722
+2 SOUR @S5013@
+3 PAGE 1911, муж. № 1, кадр 415
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5270@
+2 PAGE 1911, муж. № 1, кадр 722
+1 SOUR @S5013@
+2 PAGE 1911, муж. № 1, кадр 415
+1 FAMC @F9064@
+1 BIRT
+2 DATE 14 JAN 1911
+2 SOUR @S5270@
+3 PAGE 1911, муж. № 1, кадр 722
+2 SOUR @S5013@
+3 PAGE 1911, муж. № 1, кадр 415
+1 CHR
+2 DATE 15 JAN 1911
+2 SOUR @S5270@
+3 PAGE 1911, муж. № 1, кадр 722
+2 SOUR @S5013@
+3 PAGE 1911, муж. № 1, кадр 415
+1 NOTE Восприемники Константин Тимофеев Ломанов и Ирина Иванова. Мать названа дочерью мещанина Малоярославца. Отец не назван.
+0 @F9052@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I9166@
+1 CHIL @I9167@
+2 SOUR @S5013@
+3 PAGE 1908, жен. № 20, л. 268 об.–269, кадр 279
+2 SOUR @S5020@
+3 PAGE 1908, жен. № 20, кадр 649
+1 NOTE Воспитанница у Веры Васильевой, крёстная Евфросинии Ломановой в 1908 году. Селение Веры в выписке не названо.
+1 SOUR @S5013@
+2 PAGE 1908, жен. № 20, л. 268 об.–269, кадр 279
+1 SOUR @S5020@
+2 PAGE 1908, жен. № 20, кадр 649
+0 @F9053@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I9168@
+1 CHIL @I9169@
+2 SOUR @S9144@
+3 PAGE № 7173, Иван Яковлев, кадр 320
+1 CHIL @I9170@
+2 SOUR @S9145@
+3 PAGE Астреева, с. 386, Марья Ильина, кадр 398
+2 SOUR @S9146@
+3 PAGE № 9088, Марья Ильина, кадр 112
+1 NOTE Астреева, Ильинская волость. Иван выдан 21 июня, Марья 2 августа 1885 года. Общая воспитательница не устанавливает кровное родство.
+1 SOUR @S9144@
+2 PAGE № 7173, Иван Яковлев, кадр 320
+1 SOUR @S9145@
+2 PAGE Астреева, с. 386, Марья Ильина, кадр 398
+1 SOUR @S9146@
+2 PAGE № 9088, Марья Ильина, кадр 112
+0 @F9054@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I9171@
+1 CHIL @I9172@
+2 SOUR @S9147@
+3 PAGE Лукьяново, с. 233, № 2689, кадр 243
+2 SOUR @S9148@
+3 PAGE № 2689, Евдокия Тимофеева, кадр 272
+1 NOTE Лукьяново, воспитанница № 2689 у Аксиньи Степановой.
+1 SOUR @S9147@
+2 PAGE Лукьяново, с. 233, № 2689, кадр 243
+1 SOUR @S9148@
+2 PAGE № 2689, Евдокия Тимофеева, кадр 272
+0 @F9055@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9173@
+1 CHIL @I9174@
+2 SOUR @S9149@
+3 PAGE № 1162, Алексей Иванов, кадр 120
+1 NOTE Причисление к семье усыновителя, уведомление от 30 ноября 1902 года № 18230.
+1 SOUR @S9149@
+2 PAGE № 1162, Алексей Иванов, кадр 120
+0 @F9056@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I9175@
+1 CHIL @I9174@
+2 SOUR @S9149@
+3 PAGE № 1162, Алексей Иванов, кадр 120
+1 NOTE Воспитательница при выдаче Алексея 4 марта 1895 года.
+1 SOUR @S9149@
+2 PAGE № 1162, Алексей Иванов, кадр 120
+0 @F9057@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9177@
+1 CHIL @I9178@
+2 SOUR @S9150@
+3 PAGE № 11978, Феодор Иванов, кадр 401
+1 NOTE Усыновитель из Лукьянова. Уведомление Калужской казённой палаты от 16 мая 1905 года № 9019.
+1 SOUR @S9150@
+2 PAGE № 11978, Феодор Иванов, кадр 401
+0 @F9058@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I9179@
+1 CHIL @I9178@
+2 SOUR @S9150@
+3 PAGE № 11978, Феодор Иванов, кадр 401
+1 NOTE Воспитательница в деревне Некрасовой с 23 октября 1887 года.
+1 SOUR @S9150@
+2 PAGE № 11978, Феодор Иванов, кадр 401
+0 @F9059@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I9180@
+1 CHIL @I9181@
+2 SOUR @S9151@
+3 PAGE № 14542, Варвара Иванова, кадр 260
+2 SOUR @S9152@
+3 PAGE Аннина, Варвара Иванова, кадр 393
+2 SOUR @S9153@
+3 PAGE Аннина, Варвара Иванова, кадр 202
+2 SOUR @S9154@
+3 PAGE Аннина, Варвара Иванова, кадр 319
+2 SOUR @S5267@
+3 PAGE 1906, венчание № 10, кадр 867
+1 NOTE Воспитательница из Анниной названа и при венчании Варвары.
+1 SOUR @S9151@
+2 PAGE № 14542, Варвара Иванова, кадр 260
+1 SOUR @S9152@
+2 PAGE Аннина, Варвара Иванова, кадр 393
+1 SOUR @S9153@
+2 PAGE Аннина, Варвара Иванова, кадр 202
+1 SOUR @S9154@
+2 PAGE Аннина, Варвара Иванова, кадр 319
+1 SOUR @S5267@
+2 PAGE 1906, венчание № 10, кадр 867
+0 @F9060@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9178@
+1 WIFE @I9181@
+1 CHIL @I9182@
+2 SOUR @S5270@
+3 PAGE 1911, муж. № 26, кадр 737
+1 MARR
+2 DATE 23 APR 1906
+2 SOUR @S5267@
+3 PAGE 1906, венчание № 10, кадр 867
+1 NOTE Венчание № 10. У обоих первый брак.
+1 SOUR @S5270@
+2 PAGE 1911, муж. № 26, кадр 737
+1 SOUR @S5267@
+2 PAGE 1906, венчание № 10, кадр 867
+0 @F9061@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9183@
+1 WIFE @I9184@
+1 CHIL @I9185@
+2 SOUR @S5267@
+3 PAGE 1906, жен. № 16, кадр 852
+1 NOTE Деревня Аннина. Через 40 дней у тёзки отца другая мать ребёнка. До сверки кадров 852 и 855 две записи отцов разделены.
+1 SOUR @S5267@
+2 PAGE 1906, жен. № 16, кадр 852
+0 @F9062@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9186@
+1 WIFE @I9187@
+1 CHIL @I9188@
+2 SOUR @S5267@
+3 PAGE 1906, муж. № 21, кадр 855
+1 CHIL @I9189@
+2 SOUR @S5013@
+3 PAGE 1910, муж. № 22, кадр 378
+1 CHIL @I9190@
+2 SOUR @S5275@
+3 PAGE 1912, жен. № 1, кадр 711
+1 CHIL @I9191@
+2 SOUR @S5014@
+3 PAGE 1914, муж. № 7, кадр 110
+2 SOUR @S5302@
+3 PAGE 1914, муж. № 7, кадр 221
+1 NOTE Аннина. В четырёх записях о рождении совпадают оба родителя. Отдельно записана семья Вассы с иным именем матери.
+1 SOUR @S5267@
+2 PAGE 1906, муж. № 21, кадр 855
+1 SOUR @S5013@
+2 PAGE 1910, муж. № 22, кадр 378
+1 SOUR @S5275@
+2 PAGE 1912, жен. № 1, кадр 711
+1 SOUR @S5014@
+2 PAGE 1914, муж. № 7, кадр 110
+1 SOUR @S5302@
+2 PAGE 1914, муж. № 7, кадр 221
+0 @F9063@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I9192@
+1 CHIL @I9193@
+2 SOUR @S9155@
+3 PAGE Выпись № 62, л. 868, Лукьяново, жен. № 20, кадр 873
+2 SOUR @S5266@
+3 PAGE 1905, жен. № 20, кадр 742
+1 NOTE Выпись № 62. Разночтение отчества матери сохранено. Отец не назван.
+1 SOUR @S9155@
+2 PAGE Выпись № 62, л. 868, Лукьяново, жен. № 20, кадр 873
+1 SOUR @S5266@
+2 PAGE 1905, жен. № 20, кадр 742
+0 @F9064@ FAM
+1 _STATUS CONFIRMED
+1 WIFE @I9194@
+1 CHIL @I9195@
+2 SOUR @S5270@
+3 PAGE 1911, муж. № 1, кадр 722
+2 SOUR @S5013@
+3 PAGE 1911, муж. № 1, кадр 415
+1 NOTE Выписка о рождении Василия, восприемник Константин Тимофеев Ломанов.
+1 SOUR @S5270@
+2 PAGE 1911, муж. № 1, кадр 722
+1 SOUR @S5013@
+2 PAGE 1911, муж. № 1, кадр 415
+0 @F9065@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9173@
+1 CHIL @I9176@
+2 SOUR @S5014@
+3 PAGE 1918, муж. № 6, кадр 295
+1 NOTE Михаил Иванов назван воспитанником у Егора Степанова Рябинина. Его усыновление не установлено.
+1 SOUR @S5014@
+2 PAGE 1918, муж. № 6, кадр 295
+0 @S9144@ SOUR
+1 TITL Московский воспитательный дом. № 7173, Иван Яковлев
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1673, кадр 320. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/7ce2e710-2d02-4a4c-97ec-59384d744658/320
+1 NOTE Родился 28 мая 1885 года по документу, 21 июня передан Вере Васильевой в Астрееву. Умер 9 июля.
+0 @S9145@ SOUR
+1 TITL Московский воспитательный дом. Астреева, с. 386, Марья Ильина
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1862, кадр 398. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/fd83be0d-9f6e-4ab2-92dc-04d21d08ef5c/398
+1 NOTE У Веры Васильевой. Рождение 18 июля, выдача 2 августа 1885 года. Номер проверен по главной книге.
+0 @S9146@ SOUR
+1 TITL Московский воспитательный дом. № 9088, Марья Ильина
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1674, кадр 112. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/ee9f4659-6cae-4839-94ac-1f013c0f3148/112
+1 NOTE Над именем Горшкова. Родилась 18 июля 1885 года со слов принёсшего. Выдана Вере Васильевой в Астрееву 2 августа. Приписка к мещанам Малоярославца в 1907 году.
+0 @S9147@ SOUR
+1 TITL Московский воспитательный дом. Лукьяново, с. 233, № 2689
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1860, кадр 243. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/d9c90c1f-848b-4029-bad5-7854029591c2/243
+1 NOTE Авдотья Тимофеева у Аксиньи Степановой, 1889 год.
+0 @S9148@ SOUR
+1 TITL Московский воспитательный дом. № 2689, Евдокия Тимофеева
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1688, кадр 272. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/387c41f5-b43b-4f79-85c3-4322cb609e63/272
+1 NOTE Родилась 24 февраля 1889 года со слов принёсшего. Выдана 25 марта в Лукьяново Аксинье Степановой, умерла 4 мая.
+0 @S9149@ SOUR
+1 TITL Московский воспитательный дом. № 1162, Алексей Иванов
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1708, кадр 120. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/be78fca2-3964-4b19-9acd-6e6b168d04e2/120
+1 NOTE Родился 9 февраля 1895 года. Выдан Евфросинии Егоровой 4 марта. Вдовец Егор Степанов Рябинин из Лукьянова назван усыновителем. Уведомление Калужской казённой палаты от 30 ноября 1902 года № 18230.
+0 @S9150@ SOUR
+1 TITL Московский воспитательный дом. № 11978, Феодор Иванов
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1682, кадр 401. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/6cf6b03f-4ebc-47ad-8b49-897bd1e1d09c/401
+1 NOTE Родился 15 сентября 1887 года. Выдан 23 октября Аксинье Антоновой из Некрасовой. Усыновитель Сергей Федоров Петров из Лукьянова. Помета 4 февраля и уведомление от 16 мая 1905 года № 9019.
+0 @S9151@ SOUR
+1 TITL Московский воспитательный дом. № 14542, Варвара Иванова
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1679, кадр 260. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/96636163-a23e-47b1-a169-d451e5fe4493/260
+1 NOTE Родилась 26 ноября 1886 года со слов принёсшего. Выдана 30 декабря Матрёне Васильевой в Аннину. Помета к браку 9 апреля 1906 года.
+0 @S9152@ SOUR
+1 TITL Московский воспитательный дом. Аннина, Варвара Иванова
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1862, кадр 393. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/fd83be0d-9f6e-4ab2-92dc-04d21d08ef5c/393
+1 NOTE Воспитанница № 14542 у Матрёны Васильевой, Ильинская волость.
+0 @S9153@ SOUR
+1 TITL Московский воспитательный дом. Аннина, Варвара Иванова
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1860, кадр 202. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/d9c90c1f-848b-4029-bad5-7854029591c2/202
+1 NOTE Сверка воспитанницы № 14542 по окружной книге.
+0 @S9154@ SOUR
+1 TITL Московский воспитательный дом. Аннина, Варвара Иванова
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1861, кадр 319. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/00442bd7-5d45-4b2d-be55-073577b3e387/319
+1 NOTE Сверка воспитанницы № 14542 по окружной книге.
+0 @S9155@ SOUR
+1 TITL Московский воспитательный дом. Выпись № 62, л. 868, Лукьяново, жен. № 20
+1 PUBL ЦГА Москвы, ф. 108, оп. 3, д. 1213, кадр 873. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/303896c7-5d94-4cd8-aebc-17d8692a99fa/873
+1 NOTE Феодосия, 26 и 27 мая 1905 года. Мать Ирина Евсигнеева Никитина из Некрасовой. В выписке из консисторской книги иное чтение отчества матери и дня рождения.
 0 TRLR
