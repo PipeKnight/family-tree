@@ -7629,6 +7629,16 @@
 2 SOUR @S15779308@
 3 PAGE Строка 4, 30 мая 1916 г. ст. ст., у фольварка Бяла
 2 NOTE Записан женатым, мобилизованным, срок службы 1909 г. Чин отличается от указанного в 1914 г.
+1 FAMS @F9042@
+1 FAMS @F9043@
+1 SOUR @S9126@
+2 PAGE Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст., кадр 36
+1 SOUR @S9127@
+2 PAGE Л. 99 об., муж. № 324, 14 и 16 декабря 1913 ст. ст., кадр 104
+1 SOUR @S5013@
+2 PAGE Л. 186 об.–187, кадр 197, брак № 1, 08.01.1906 ст. ст.
+1 SOUR @S5267@
+2 PAGE Л. 854 об.–855, кадр 864, брак № 1, 08.01.1906 ст. ст.
 0 @I423@ INDI
 1 NAME Евдокия Тимофеева
 2 GIVN Евдокия Тимофеева
@@ -35804,6 +35814,14 @@
 3 PAGE 1862, л. 986 об., кадр 995, двор № 28
 2 SOUR @S5010@
 3 PAGE 1875, венчание № 8, 28 октября ст. ст., кадр 197
+1 ASSO @I9142@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9128@
+3 PAGE Жен. № 38, 30 сентября и 4 октября 1895 ст. ст., кадр 50
+2 SOUR @S5010@
+3 PAGE Кадр 197, брак № 8, 28.10.1875 ст. ст.
+2 NOTE Одна приписка и имя Лаврентия и Пелагеи. У жены разные отчества, Карпова и Егорова. Проверить другие рождения и браки.
 0 @I6277@ INDI
 1 NAME Пелагея Карпова
 2 GIVN Пелагея Карпова
@@ -99973,6 +99991,13 @@
 2 SOUR @S9090@
 2 SOUR @S9092@
 2 SOUR @S9094@
+1 ASSO @I9158@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5313@
+2 SOUR @S5011@
+2 SOUR @S5010@
+2 SOUR @S5011@
 0 @I9039@ INDI
 1 NAME Евдокия Алексеева
 2 GIVN Евдокия Алексеева
@@ -103610,4 +103635,911 @@
 1 PUBL ЦГА Москвы, ф. 2132, оп. 2, д. 6, кадр 217. Рукопись в Яндекс Поиске по архивам.
 1 NOTE https://ya.ru/archive/catalog/c9f03fe8-de87-42cd-92e8-d8faff7aad15/217
 1 NOTE Иван Степанов Горшков из Лукьянова у Екатерины, дочери Фёдора Иванова Захарова и Евдокии Александровой.
+0 @I9139@ INDI
+1 NAME Татиана Петрова
+2 GIVN Татиана Петрова
+2 ROMN Tatiana Petrova
+3 TYPE Cyrillic transliteration
+3 GIVN Tatiana Petrova
+2 SOUR @S5013@
+3 PAGE Л. 186 об.–187, кадр 197, брак № 1, 08.01.1906 ст. ст.
+2 SOUR @S5267@
+3 PAGE Л. 854 об.–855, кадр 864, брак № 1, 08.01.1906 ст. ст.
+2 SOUR @S9126@
+3 PAGE Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст., кадр 36
+1 NAME Татиана Петрова /Чогунова?/
+2 TYPE aka
+2 GIVN Татиана Петрова
+2 SURN Чогунова?
+2 ROMN Tatiana Petrova /Chogunova?/
+3 TYPE Cyrillic transliteration
+3 GIVN Tatiana Petrova
+3 SURN Chogunova?
+2 _NAME_EVIDENCE HYPOTHESIS
+2 NOTE Предварительное чтение через перенос в браке 1906 года. Воспитанница Московского воспитательного дома у Параскевы Семёновой из Рыбина.
+2 SOUR @S5013@
+3 PAGE Л. 186 об.–187, кадр 197, брак № 1, 08.01.1906 ст. ст.
+2 SOUR @S5267@
+3 PAGE Л. 854 об.–855, кадр 864, брак № 1, 08.01.1906 ст. ст.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5013@
+2 PAGE Л. 186 об.–187, кадр 197, брак № 1, 08.01.1906 ст. ст.
+1 SOUR @S5267@
+2 PAGE Л. 854 об.–855, кадр 864, брак № 1, 08.01.1906 ст. ст.
+1 SOUR @S9126@
+2 PAGE Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст., кадр 36
+1 FAMS @F9042@
+1 BIRT
+2 DATE ABT 1886
+2 SOUR @S5013@
+3 PAGE Л. 186 об.–187, кадр 197, брак № 1, 08.01.1906 ст. ст.
+2 SOUR @S5267@
+3 PAGE Л. 854 об.–855, кадр 864, брак № 1, 08.01.1906 ст. ст.
+2 NOTE Год оценён по возрасту в записи (20).
+0 @I9140@ INDI
+1 NAME Елена Афанасьева
+2 GIVN Елена Афанасьева
+2 ROMN Elena Afanasyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Afanasyeva
+2 SOUR @S9126@
+3 PAGE Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст., кадр 36
+2 NOTE Отчество по названному отцу.
+1 NAME Елена
+2 TYPE aka
+2 GIVN Елена
+2 ROMN Elena
+3 TYPE Cyrillic transliteration
+3 GIVN Elena
+2 SOUR @S9126@
+3 PAGE Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст., кадр 36
+1 NAME Елена Афанасьева /Горшкова/
+2 TYPE aka
+2 GIVN Елена Афанасьева
+2 SURN Горшкова
+2 ROMN Elena Afanasyeva /Gorshkova/
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Afanasyeva
+3 SURN Gorshkova
+2 _NAME_EVIDENCE HYPOTHESIS
+2 NOTE Фамилия для поиска по названному отцу, у ребёнка отдельно не указана.
+2 SOUR @S9126@
+3 PAGE Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст., кадр 36
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9126@
+2 PAGE Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст., кадр 36
+1 FAMC @F9042@
+1 BIRT
+2 DATE 3 APR 1915
+2 SOUR @S9126@
+3 PAGE Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст., кадр 36
+1 CHR
+2 DATE 7 APR 1915
+2 PLAC Скорбященская церковь при больнице братьев Бахрушиных, Москва, Московская губерния
+2 SOUR @S9126@
+3 PAGE Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст., кадр 36
+2 NOTE Март по соседнему листу. 21 мая в графе имени относится к памяти святой.
+0 @I9141@ INDI
+1 NAME Михаил Афанасьев
+2 GIVN Михаил Афанасьев
+2 ROMN Mikhail Afanasyev
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Afanasyev
+2 SOUR @S9127@
+3 PAGE Л. 99 об., муж. № 324, 14 и 16 декабря 1913 ст. ст., кадр 104
+2 NOTE Отчество по названному отцу.
+1 NAME Михаил
+2 TYPE aka
+2 GIVN Михаил
+2 ROMN Mikhail
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail
+2 SOUR @S9127@
+3 PAGE Л. 99 об., муж. № 324, 14 и 16 декабря 1913 ст. ст., кадр 104
+1 NAME Михаил Афанасьев /Горшков/
+2 TYPE aka
+2 GIVN Михаил Афанасьев
+2 SURN Горшков
+2 ROMN Mikhail Afanasyev /Gorshkov/
+3 TYPE Cyrillic transliteration
+3 GIVN Mikhail Afanasyev
+3 SURN Gorshkov
+2 _NAME_EVIDENCE HYPOTHESIS
+2 NOTE Фамилия для поиска по названному отцу, у ребёнка отдельно не указана.
+2 SOUR @S9127@
+3 PAGE Л. 99 об., муж. № 324, 14 и 16 декабря 1913 ст. ст., кадр 104
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9127@
+2 PAGE Л. 99 об., муж. № 324, 14 и 16 декабря 1913 ст. ст., кадр 104
+1 FAMC @F9043@
+1 BIRT
+2 DATE ABT 1908
+2 SOUR @S9127@
+3 PAGE Л. 99 об., муж. № 324, 14 и 16 декабря 1913 ст. ст., кадр 104
+2 NOTE Год оценён по возрасту в записи (5).
+1 DEAT
+2 DATE 27 DEC 1913
+2 SOUR @S9127@
+3 PAGE Л. 99 об., муж. № 324, 14 и 16 декабря 1913 ст. ст., кадр 104
+2 NOTE Сын Афанасия Степанова Горшкова из Лукьянова, пять лет. В графе кладбища «Семенов», чтение сокращённое. Место смерти отдельно не указано.
+1 BURI
+2 DATE 29 DEC 1913
+0 @I9142@ INDI
+1 NAME Лаврентий Данилов /Шибанов/
+2 GIVN Лаврентий Данилов
+2 SURN Шибанов
+2 ROMN Lavrentiy Danilov /Shibanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Lavrentiy Danilov
+3 SURN Shibanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9128@
+1 FAMS @F9044@
+1 ASSO @I6276@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9128@
+2 SOUR @S5010@
+0 @I9143@ INDI
+1 NAME Пелагея Егорова
+2 GIVN Пелагея Егорова
+2 ROMN Pelageya Egorova
+3 TYPE Cyrillic transliteration
+3 GIVN Pelageya Egorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9128@
+1 FAMS @F9044@
+0 @I9144@ INDI
+1 NAME Зинаида Лаврентьева
+2 GIVN Зинаида Лаврентьева
+2 ROMN Zinaida Lavrentyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida Lavrentyeva
+2 SOUR @S9128@
+3 PAGE Жен. № 38, 30 сентября и 4 октября 1895 ст. ст., кадр 50
+2 NOTE Отчество по названному отцу.
+1 NAME Зинаида
+2 TYPE aka
+2 GIVN Зинаида
+2 ROMN Zinaida
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida
+2 SOUR @S9128@
+3 PAGE Жен. № 38, 30 сентября и 4 октября 1895 ст. ст., кадр 50
+1 NAME Зинаида Лаврентьева /Шибанова/
+2 TYPE aka
+2 GIVN Зинаида Лаврентьева
+2 SURN Шибанова
+2 ROMN Zinaida Lavrentyeva /Shibanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Zinaida Lavrentyeva
+3 SURN Shibanova
+2 _NAME_EVIDENCE HYPOTHESIS
+2 NOTE Фамилия для поиска по названному отцу, у ребёнка отдельно не указана.
+2 SOUR @S9128@
+3 PAGE Жен. № 38, 30 сентября и 4 октября 1895 ст. ст., кадр 50
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S9128@
+2 PAGE Жен. № 38, 30 сентября и 4 октября 1895 ст. ст., кадр 50
+1 FAMC @F9044@
+1 BIRT
+2 DATE 12 OCT 1895
+2 SOUR @S9128@
+3 PAGE Жен. № 38, 30 сентября и 4 октября 1895 ст. ст., кадр 50
+1 CHR
+2 DATE 16 OCT 1895
+2 PLAC село Болшево, Московский уезд, Московская губерния
+2 SOUR @S9128@
+3 PAGE Жен. № 38, 30 сентября и 4 октября 1895 ст. ст., кадр 50
+0 @I9145@ INDI
+1 NAME Давид
+2 GIVN Давид
+2 ROMN David
+3 TYPE Cyrillic transliteration
+3 GIVN David
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 85
+1 NOTE Вдовец. После имени в выписке «Сурок?» или «Суров». Значение второго слова не установлено.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 85
+1 FAMS @F9045@
+1 BIRT
+2 DATE ABT 1792
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 85
+2 NOTE Год оценён по возрасту в записи (70).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 85
+0 @I9146@ INDI
+1 NAME Лазарь Давыдов
+2 GIVN Лазарь Давыдов
+2 ROMN Lazar Davydov
+3 TYPE Cyrillic transliteration
+3 GIVN Lazar Davydov
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 86
+2 NOTE Отчество по названному отцу.
+1 NAME Лазарь
+2 TYPE aka
+2 GIVN Лазарь
+2 ROMN Lazar
+3 TYPE Cyrillic transliteration
+3 GIVN Lazar
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 86
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 86
+1 FAMC @F9045@
+1 FAMS @F9046@
+1 BIRT
+2 DATE ABT 1824
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 86
+2 NOTE Год оценён по возрасту в записи (38).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 86
+1 ASSO @I9154@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862
+2 SOUR @S5010@
+3 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5287@
+3 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 NOTE Совпадают село, имя отца Лазаря и имя жены. Ксения Сидорова и Ксения Федорова расходятся по отчеству. Сверить л. 986.
+0 @I9147@ INDI
+1 NAME Софон? Давыдов
+2 GIVN Софон? Давыдов
+2 ROMN Sofon? Davydov
+3 TYPE Cyrillic transliteration
+3 GIVN Sofon? Davydov
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 87
+2 NOTE Отчество по названному отцу.
+1 NAME Софон?
+2 TYPE aka
+2 GIVN Софон?
+2 ROMN Sofon?
+3 TYPE Cyrillic transliteration
+3 GIVN Sofon?
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 87
+1 NOTE Возможно чтение «Софрон».
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 87
+1 FAMC @F9045@
+1 FAMS @F9047@
+1 BIRT
+2 DATE ABT 1835
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 87
+2 NOTE Год оценён по возрасту в записи (27).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 87
+0 @I9148@ INDI
+1 NAME Ксения Сидорова
+2 GIVN Ксения Сидорова
+2 ROMN Kseniya Sidorova
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Sidorova
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 82
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 82
+1 FAMS @F9046@
+1 BIRT
+2 DATE ABT 1826
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 82
+2 NOTE Год оценён по возрасту в записи (36).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 82
+1 ASSO @I9155@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862
+2 SOUR @S5010@
+3 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5287@
+3 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 NOTE Оба мужа Лазари, сыновья Давида из Лукьянова. Сидорова и Федорова требуют сверки по росписи.
+0 @I9149@ INDI
+1 NAME Анна Лазарева
+2 GIVN Анна Лазарева
+2 ROMN Anna Lazareva
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Lazareva
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 83
+2 NOTE Отчество по названному отцу.
+1 NAME Анна
+2 TYPE aka
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 83
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 83
+1 FAMC @F9046@
+1 BIRT
+2 DATE ABT 1851
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 83
+2 NOTE Год оценён по возрасту в записи (11).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 83
+0 @I9150@ INDI
+1 NAME Елена Лазарева
+2 GIVN Елена Лазарева
+2 ROMN Elena Lazareva
+3 TYPE Cyrillic transliteration
+3 GIVN Elena Lazareva
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 84
+2 NOTE Отчество по названному отцу.
+1 NAME Елена
+2 TYPE aka
+2 GIVN Елена
+2 ROMN Elena
+3 TYPE Cyrillic transliteration
+3 GIVN Elena
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 84
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 84
+1 FAMC @F9046@
+1 BIRT
+2 DATE ABT 1853
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 84
+2 NOTE Год оценён по возрасту в записи (9).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 84
+0 @I9151@ INDI
+1 NAME Марфа Лазарева
+2 GIVN Марфа Лазарева
+2 ROMN Marfa Lazareva
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa Lazareva
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 85
+2 NOTE Отчество по названному отцу.
+1 NAME Марфа
+2 TYPE aka
+2 GIVN Марфа
+2 ROMN Marfa
+3 TYPE Cyrillic transliteration
+3 GIVN Marfa
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 85
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 85
+1 FAMC @F9046@
+1 BIRT
+2 DATE ABT 1857
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 85
+2 NOTE Год оценён по возрасту в записи (5).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 85
+0 @I9152@ INDI
+1 NAME Сергий Лазарев
+2 GIVN Сергий Лазарев
+2 ROMN Sergiy Lazarev
+3 TYPE Cyrillic transliteration
+3 GIVN Sergiy Lazarev
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 88
+2 NOTE Отчество по названному отцу.
+1 NAME Сергий
+2 TYPE aka
+2 GIVN Сергий
+2 ROMN Sergiy
+3 TYPE Cyrillic transliteration
+3 GIVN Sergiy
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 88
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 88
+1 FAMC @F9046@
+1 BIRT
+2 DATE ABT 1859
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 88
+2 NOTE Год оценён по возрасту в записи (3).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 88
+0 @I9153@ INDI
+1 NAME Аграфена Прокофьева
+2 GIVN Аграфена Прокофьева
+2 ROMN Agrafena Prokofyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Agrafena Prokofyeva
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 86
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 86
+1 FAMS @F9047@
+1 BIRT
+2 DATE ABT 1835
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 86
+2 NOTE Год оценён по возрасту в записи (27).
+1 RESI
+2 DATE 1862
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 86
+0 @I9154@ INDI
+1 NAME Лазарь Давыдов
+2 GIVN Лазарь Давыдов
+2 ROMN Lazar Davydov
+3 TYPE Cyrillic transliteration
+3 GIVN Lazar Davydov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5010@
+1 SOUR @S5287@
+1 FAMS @F9048@
+1 ASSO @I9146@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+2 SOUR @S5010@
+2 SOUR @S5287@
+1 ASSO @I9158@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+2 SOUR @S5287@
+2 SOUR @S5010@
+2 SOUR @S5313@
+0 @I9155@ INDI
+1 NAME Ксения Федорова
+2 GIVN Ксения Федорова
+2 ROMN Kseniya Fedorova
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Fedorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5010@
+1 SOUR @S5287@
+1 FAMS @F9048@
+1 ASSO @I9148@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5273@
+2 SOUR @S5010@
+2 SOUR @S5287@
+1 ASSO @I9157@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+2 SOUR @S5287@
+2 SOUR @S5010@
+2 SOUR @S5313@
+0 @I9156@ INDI
+1 NAME Ирина Лазарева
+2 GIVN Ирина Лазарева
+2 ROMN Irina Lazareva
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Lazareva
+2 SOUR @S5010@
+3 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5287@
+3 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 NOTE Отчество по названному отцу.
+1 NAME Ирина
+2 TYPE aka
+2 GIVN Ирина
+2 ROMN Irina
+3 TYPE Cyrillic transliteration
+3 GIVN Irina
+2 SOUR @S5010@
+3 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5287@
+3 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+1 SOUR @S5287@
+2 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+1 FAMC @F9048@
+1 BIRT
+2 DATE 17 APR 1869
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5287@
+3 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+1 CHR
+2 DATE 18 APR 1869
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5287@
+3 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+0 @I9157@ INDI
+1 NAME Ксения Фёдорова
+2 GIVN Ксения Фёдорова
+2 ROMN Kseniya Fyodorova
+3 TYPE Cyrillic transliteration
+3 GIVN Kseniya Fyodorova
+2 SOUR @S5010@
+3 PAGE Кадр 141, жен. № 10, 22 и 24.10.1873 ст. ст.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE Кадр 141, жен. № 10, 22 и 24.10.1873 ст. ст.
+1 BIRT
+2 DATE ABT 1827
+2 SOUR @S5010@
+3 PAGE Кадр 141, жен. № 10, 22 и 24.10.1873 ст. ст.
+2 NOTE Год оценён по возрасту в записи (46).
+1 DEAT
+2 DATE 3 NOV 1873
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Кадр 141, жен. № 10, 22 и 24.10.1873 ст. ст.
+1 BURI
+2 DATE 5 NOV 1873
+1 ASSO @I9155@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+3 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5287@
+3 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5010@
+3 PAGE Кадр 141, жен. № 10, 22 и 24.10.1873 ст. ст.
+2 SOUR @S5313@
+3 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+2 NOTE Совпадают имя, отчество и село. Смерть перед вторым браком Лазаря. Муж умершей не назван.
+0 @I9158@ INDI
+1 NAME Лазарь Давыдов
+2 GIVN Лазарь Давыдов
+2 ROMN Lazar Davydov
+3 TYPE Cyrillic transliteration
+3 GIVN Lazar Davydov
+2 SOUR @S5313@
+3 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5313@
+2 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+1 FAMS @F9049@
+1 BIRT
+2 DATE ABT 1820
+2 SOUR @S5313@
+3 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+2 NOTE Год оценён по возрасту в записи (54).
+1 ASSO @I9154@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5010@
+3 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5287@
+3 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5010@
+3 PAGE Кадр 141, жен. № 10, 22 и 24.10.1873 ст. ст.
+2 SOUR @S5313@
+3 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+2 NOTE Проверить, был ли жених вдовцом Ксении. Известна смерть тёзки за полгода до венчания.
+1 ASSO @I9160@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5313@
+3 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+2 SOUR @S5010@
+3 PAGE Кадр 298, жен. № 7, 16 и 18.03.1879 ст. ст.
+2 NOTE Дочь родилась примерно в 1874–1875 годах. Мать неизвестна. Проверить рождение Анны.
+1 ASSO @I9038@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S5313@
+3 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+2 SOUR @S5011@
+3 PAGE Кадр 47, брак № 10, 28.10.1883 ст. ст.
+2 SOUR @S5010@
+3 PAGE Кадр 294, брак № 6, 15.07.1879 ст. ст.
+2 SOUR @S5011@
+3 PAGE Кадр 45, брак № 5, 24.04.1883 ст. ст.
+2 NOTE В 1874 и 1883 годах первыми поручителями у обоих Иван Васильев и Максим Димитриев. Та же пара встречается и в других семьях. Проверить рождение Тимофея в 1864–1865 годах.
+0 @I9159@ INDI
+1 NAME Варвара
+2 GIVN Варвара
+2 ROMN Varvara
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara
+2 SOUR @S5313@
+3 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+1 NAME Варвара Дмитриева?
+2 TYPE aka
+2 GIVN Варвара Дмитриева?
+2 ROMN Varvara Dmitrieva?
+3 TYPE Cyrillic transliteration
+3 GIVN Varvara Dmitrieva?
+2 _NAME_EVIDENCE HYPOTHESIS
+2 SOUR @S5313@
+3 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5313@
+2 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+1 FAMS @F9049@
+1 BIRT
+2 DATE ABT 1834
+2 SOUR @S5313@
+3 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+2 NOTE Год оценён по возрасту в записи (40).
+0 @I9160@ INDI
+1 NAME Лазарь Давыдов
+2 GIVN Лазарь Давыдов
+2 ROMN Lazar Davydov
+3 TYPE Cyrillic transliteration
+3 GIVN Lazar Davydov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S5010@
+1 FAMS @F9050@
+1 ASSO @I9158@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S5313@
+2 SOUR @S5010@
+0 @I9161@ INDI
+1 NAME Анна Лазарева
+2 GIVN Анна Лазарева
+2 ROMN Anna Lazareva
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Lazareva
+2 SOUR @S5010@
+3 PAGE Кадр 298, жен. № 7, 16 и 18.03.1879 ст. ст.
+2 NOTE Отчество по названному отцу.
+1 NAME Анна
+2 TYPE aka
+2 GIVN Анна
+2 ROMN Anna
+3 TYPE Cyrillic transliteration
+3 GIVN Anna
+2 SOUR @S5010@
+3 PAGE Кадр 298, жен. № 7, 16 и 18.03.1879 ст. ст.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S5010@
+2 PAGE Кадр 298, жен. № 7, 16 и 18.03.1879 ст. ст.
+1 FAMC @F9050@
+1 BIRT
+2 DATE ABT 1875
+2 SOUR @S5010@
+3 PAGE Кадр 298, жен. № 7, 16 и 18.03.1879 ст. ст.
+2 NOTE Год оценён по возрасту в записи (4).
+1 DEAT
+2 DATE 28 MAR 1879
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5010@
+3 PAGE Кадр 298, жен. № 7, 16 и 18.03.1879 ст. ст.
+1 BURI
+2 DATE 30 MAR 1879
+0 @F9042@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I422@
+1 WIFE @I9139@
+1 MARR
+2 DATE 21 JAN 1906
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5013@
+3 PAGE Л. 186 об.–187, кадр 197, брак № 1, 08.01.1906 ст. ст.
+2 SOUR @S5267@
+3 PAGE Л. 854 об.–855, кадр 864, брак № 1, 08.01.1906 ст. ст.
+1 CHIL @I9140@
+2 SOUR @S9126@
+3 PAGE Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст., кадр 36
+1 SOUR @S5013@
+2 PAGE Л. 186 об.–187, кадр 197, брак № 1, 08.01.1906 ст. ст.
+1 SOUR @S5267@
+2 PAGE Л. 854 об.–855, кадр 864, брак № 1, 08.01.1906 ст. ст.
+1 NOTE Татиана названа при первом венчании в Лукьянове и при крещении дочери в Москве. Второй брак Афанасия относится к 1918 году.
+0 @F9043@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I422@
+1 _OTHER_PARENT UNKNOWN
+1 CHIL @I9141@
+2 SOUR @S9127@
+3 PAGE Л. 99 об., муж. № 324, 14 и 16 декабря 1913 ст. ст., кадр 104
+1 SOUR @S9127@
+2 PAGE Л. 99 об., муж. № 324, 14 и 16 декабря 1913 ст. ст., кадр 104
+1 NOTE В записи о смерти сына названы отец и приписка к Лукьянову. Мать не указана. Проверить рождение в 1907–1908 годах.
+0 @F9044@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9142@
+1 WIFE @I9143@
+1 MARR Y
+2 SOUR @S9128@
+3 PAGE Жен. № 38, 30 сентября и 4 октября 1895 ст. ст., кадр 50
+1 CHIL @I9144@
+2 SOUR @S9128@
+3 PAGE Жен. № 38, 30 сентября и 4 октября 1895 ст. ст., кадр 50
+1 SOUR @S9128@
+2 PAGE Жен. № 38, 30 сентября и 4 октября 1895 ст. ст., кадр 50
+1 NOTE Зинаида. Родители из Лукьянова, запись о крещении в Болшеве.
+0 @F9045@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9145@
+1 CHIL @I9146@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 86
+1 CHIL @I9147@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 87
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862
+1 NOTE Двор № 23. У вдовца Давида записаны сыновья под мужскими № 86 и 87. Мать не указана.
+0 @F9046@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9146@
+1 WIFE @I9148@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862
+1 CHIL @I9149@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 83
+1 CHIL @I9150@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 84
+1 CHIL @I9151@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, жен. № 85
+1 CHIL @I9152@
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862, муж. № 88
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862
+1 NOTE Двор № 23, муж. № 86, жен. № 82 и их дети. Отчество матери сохранено по выписке.
+0 @F9047@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9147@
+1 WIFE @I9153@
+1 MARR Y
+2 SOUR @S5273@
+3 PAGE Л. 986, кадр 994, двор № 23, 1862
+1 SOUR @S5273@
+2 PAGE Л. 986, кадр 994, двор № 23, 1862
+1 NOTE Двор № 23, жен. № 86 указана женой муж. № 87. Имя мужа читается неуверенно.
+0 @F9048@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9154@
+1 WIFE @I9155@
+1 CHIL @I9156@
+2 SOUR @S5010@
+3 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+2 SOUR @S5287@
+3 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+1 SOUR @S5010@
+2 PAGE Кадр 7, жен. № 6, 05 и 06.04.1869 ст. ст.
+1 SOUR @S5287@
+2 PAGE Кадр 227, жен. № 6, 05 и 06.04.1869 ст. ст.
+1 NOTE Ирина по жен. № 6. В соседней записи № 7 другая Ирина, дочь Никифора Иосифова и Ксении Исидоровой.
+0 @F9049@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9158@
+1 WIFE @I9159@
+1 MARR
+2 DATE MAY 1874
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5313@
+3 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+1 SOUR @S5313@
+2 PAGE Кадр 418, брак № 7, май 1874 ст. ст.
+1 NOTE Оба вторым браком. Дата читается как 7 мая. Первые супруги в выписке не названы.
+0 @F9050@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9160@
+1 CHIL @I9161@
+2 SOUR @S5010@
+3 PAGE Кадр 298, жен. № 7, 16 и 18.03.1879 ст. ст.
+1 SOUR @S5010@
+2 PAGE Кадр 298, жен. № 7, 16 и 18.03.1879 ст. ст.
+1 NOTE Четырёхлетняя Анна. Отца называет запись о смерти. Мать не установлена.
+0 @S9126@ SOUR
+1 TITL Елена, дочь Афанасия Горшкова. Л. 52, жен. № 123, 21 и 25 марта 1915 ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 782, д. 631, кадр 36. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/1df3bd13-1d49-4cee-9735-1be40f6b3363/36
+1 NOTE Скорбященская церковь при больнице братьев Бахрушиных в Москве. Елена у Афанасия Степанова Горшкова и Татианы Петровой. Месяц по кадру 35, 21 мая в строке относится к святой.
+1 NOTE https://ya.ru/archive/catalog/1df3bd13-1d49-4cee-9735-1be40f6b3363/35
+0 @S9127@ SOUR
+1 TITL Михаил, сын Афанасия Горшкова. Л. 99 об., муж. № 324, 14 и 16 декабря 1913 ст. ст.
+1 PUBL ЦГА Москвы, ф. 2126, оп. 1, д. 624А, кадр 104. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/11f58d89-6af8-4586-ad20-0af8494d3d86/104
+1 NOTE Николаевская церковь в Покровском, Москва. Михаил, сын Афанасия Степанова Горшкова, 5 лет. Месяц на кадре 102, переход к 1914 году на кадре 106. В графе кладбища сокращение «Семенов».
+1 NOTE https://ya.ru/archive/catalog/11f58d89-6af8-4586-ad20-0af8494d3d86/102
+1 NOTE https://ya.ru/archive/catalog/11f58d89-6af8-4586-ad20-0af8494d3d86/106
+0 @S9128@ SOUR
+1 TITL Зинаида, дочь Лаврентия Шибанова. Жен. № 38, 30 сентября и 4 октября 1895 ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 2617, кадр 50. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/6514d004-2aa6-4254-a9c4-6b9cb5fa76ec/50
+1 NOTE Космодамианская церковь села Болшева Московского уезда. Зинаида у Лаврентия Данилова Шибанова и Пелагеи Егоровой. Титул на кадре 30.
+1 NOTE https://ya.ru/archive/catalog/6514d004-2aa6-4254-a9c4-6b9cb5fa76ec/30
 0 TRLR
