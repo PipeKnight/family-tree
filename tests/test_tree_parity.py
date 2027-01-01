@@ -61,6 +61,7 @@ class ParityTest(unittest.TestCase):
     def test_relationship_flags(self):
         lone = BASE.replace("1 WIFE @B@\n", "").replace("0 @B@ INDI\n1 FAMS @F@", "0 @B@ INDI")
         for a, b, expected in (
+            (BASE, BASE.replace("CHIL @C@", "CHIL @C@\n2 _STATUS HYPOTHESIS"), "child_statuses"),
             (BASE, BASE.replace("FAMC @F@", "FAMC @F@\n2 PEDI ADOPTED"), "pedigree_types"),
             (BASE, BASE.replace("FAMC @F@", "FAMC @F@\n1 ADOP\n2 FAMC @F@\n3 ADOP HUSB"), "adoption_links"),
             (BASE, BASE.replace("_STATUS CONFIRMED", "_STATUS HYPOTHESIS"), "family_statuses"),

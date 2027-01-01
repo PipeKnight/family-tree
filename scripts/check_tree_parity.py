@@ -17,7 +17,7 @@ LINE = re.compile(r"(\d+) (?:(@[^@\s]+@) )?([A-Za-z0-9_]+)(?: (.*))?")
 PARTNER_TAGS = {"HUSB", "WIFE", "_PARTNER"}
 METRICS = (
     "people", "families", "family_member_roles", "person_family_memberships",
-    "pedigree_types", "adoption_links", "family_statuses", "other_parent_scopes",
+    "pedigree_types", "adoption_links", "family_statuses", "child_statuses", "other_parent_scopes",
     "recorded_marriages", "inferred_coparents",
 )
 
@@ -119,6 +119,8 @@ def snapshot(lines):
             if member.tag in PARTNER_TAGS:
                 partners.add(member.value)
             else:
+                if member.all("_STATUS"):
+                    result["child_statuses"][ref, member.value, family_status(member)] += 1
                 for mark in member.all("_INFERRED_COPARENT"):
                     people_referenced.add(mark.value)
                     result["inferred_coparents"][ref, member.value, mark.value] += 1

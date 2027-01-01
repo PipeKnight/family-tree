@@ -335,8 +335,7 @@ APPROVED_ADDITIONAL_BIRTHS = {
     "@I93@": {"DATE": "23 SEP 1953", "PLAC": "рабочий посёлок Никольская Пестравка, Николо-Пестравский район, Пензенская область, РСФСР, СССР"},
 }
 IDENTITY_HINTS = {
-    "BITKI_LYUDA": "Старшая дочь Евдокии · возможно, Людмила Фёдоровна Немыкина",
-    "BITKI_LYUDMILA": "Возможно, Люда из семьи Неустроевых в Битках",
+    "BITKI_LYUDMILA": "По гипотезе, старшая дочь Евдокии Неустроевой из Битков",
     "SHABALIN_1933": "Брат Таисьи · 1933",
     "SHABALIN_1934": "Муж Марии · 1934",
     "WWI_LOSS_INDEX": "Картотека Первой мировой войны",
@@ -414,6 +413,7 @@ def vetted_grandparent_event(event, key, *, reading=None, detail=None):
 
 # Bind each documented name variant to its historical record and source.
 REVIEWED_ALIASES = {
+    "@I40@": ("Люда", "@S5470@"),
     "@I8753@": ("Просковья Федоровна /Немыкина/", "@S8958@"),
     "@I8196@": ("Наташа /Неустроева/", "@S5694@"),
     "@I7171@": ("Александра Павловна /Шатоба/", "@S7040@"),
@@ -468,7 +468,7 @@ def public_name_parts(name, key, *, romanized=False, surname_only=False, name_ty
     if romanized:
         expected["TYPE"] = "Cyrillic transliteration"
     if name_type:
-        if not match["surname"]:
+        if not match["surname"] and name_type != "aka":
             raise ValueError(f"{key}: a typed name must specify a surname")
         expected["TYPE"] = name_type
     if match["surname"] and not romanized and surname_evidence and not surname_only:
@@ -629,6 +629,8 @@ def public_mode(node, key, source_refs=()):
     if minimized and (len(married_names) > 1 or (married_names and node.get("SEX") != "F")):
         raise ValueError(f"{key}: unsupported married name in {mode} person")
     limit = (2 + bool(married_names and married_names[0] is not names[0])) if minimized else 1
+    if mode == "GRANDPARENT" and node.xref == "@I40@" and sum(n.get("TYPE") == "aka" for n in names[1:]) == 1:
+        limit += 1
     surname_only = mode == "NAMEONLY" and len(names) == 1 and names[0].value.startswith("/")
     if surname_only:
         mask_or_name = SURNAME_ONLY
@@ -646,9 +648,11 @@ def public_mode(node, key, source_refs=()):
                     public_name_parts(item, key, surname_only=True)
                     continue
                 name_type = item.get("TYPE")
-                if mode == "NAMEONLY" and item is not names[0] and name_type == "aka":
+                if (mode == "NAMEONLY" or node.xref == "@I40@") and item is not names[0] and name_type == "aka":
                     if (item.value, item.get("SOUR")) != REVIEWED_ALIASES.get(node.xref):
-                        raise ValueError(f"{key}: unreviewed alternate surname")
+                        raise ValueError(f"{key}: unreviewed alternate name")
+                    if node.xref == "@I40@" and item.first("ROMN").value != "Lyuda":
+                        raise ValueError(f"{key}: unreviewed alternate spelling")
                     public_name_parts(item, key, name_type="aka", source_refs=source_refs)
                     continue
                 if item is not names[0] and name_type not in {"maiden", "married"}:
@@ -679,7 +683,7 @@ def public_mode(node, key, source_refs=()):
                     or citation.children or citation.value not in source_refs
                     or citation.value != REVIEWED_DEATH_NOTICES.get(node.xref)):
                 raise ValueError(f"{key}: invalid death notice")
-        elif (item.tag == "FAMC" and item.children and (mode == "NAMEONLY" or
+        elif (item.tag == "FAMC" and item.children and (mode in {"NAMEONLY", "GRANDPARENT"} or
                 (mode == "MASKED" and names[0].value == "Имя неизвестно"))):
             # One fixed marker only. No private text or other nested fields.
             pedi = item.children[0]
@@ -1202,6 +1206,15 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
             marked = member.all("_INFERRED_COPARENT")
             child = aliases[member.value]
             distinct = (member.value, ref) in distinct_memberships
+            # A newspaper can identify a household without uniquely identifying
+            # one of the children. Do not weaken the spouses or the other children.
+            if member.all("_STATUS"):
+                if ((member.value, ref) not in household_memberships or child_counts[member.value] != 1
+                        or len(member.all("_STATUS")) != 1 or member.get("_STATUS") != "HYPOTHESIS"
+                        or member.first("_STATUS").children or not member.get("NOTE").strip()
+                        or not any(c.value in sources for c in member.all("SOUR"))):
+                    raise ValueError(f"{ref}: expected a sourced household membership hypothesis")
+                tree["families"][key].setdefault("hypotheticalHouseholdChildren", []).append(child)
             if marked:
                 supported = marked[0].value
                 if (len(marked) != 1 or child_counts[member.value] != 1 or distinct or len(pair) != 2 or

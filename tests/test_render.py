@@ -771,6 +771,36 @@ class RendererTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.build(data.replace("2 PEDI other", bad))
 
+    def test_bitki_one_card_and_tentative_household(self):
+        raw = (ROOT / "data/public.ged").read_text()
+        ids = json.loads((ROOT / "data/public-ids.json").read_text())
+        data = renderer.build_data(renderer.parse(raw), public=True, bookmarks=ids, include_ancestors=True)
+        self.assertEqual(data["redirects"]["p3411"], "p44")
+        self.assertNotIn("p3411", data["people"])
+        person = data["people"]["p44"]
+        self.assertIn("Люда", person["aliases"])
+        self.assertIn("Людмила Фёдоровна Немыкина", person["maidenNames"])
+        self.assertEqual(person["status"], "confirmed")
+        self.assertEqual({(p["id"], p["status"]) for p in data["ancestorLinks"]["p44"]},
+                         {("p32", "hypothesis"), ("p33", "hypothesis")})
+        families = [data["families"][fid] for fid in person["asChild"]]
+        self.assertEqual(len(families), 2)
+        household, = [f for f in families if "p44" in f.get("householdChildren", [])]
+        self.assertTrue(household["marriageRecorded"])
+        self.assertEqual(household["status"], "confirmed")
+        self.assertEqual(household["hypotheticalHouseholdChildren"], ["p44"])
+
+    def test_hypothetical_household_requires_source_and_nonbirth_link(self):
+        fixture = self.example.replace("0 TRLR", "0 @S1@ SOUR\n1 TITL Test\n0 TRLR")
+        fixture = fixture.replace("1 CHIL @DEMO3@", "1 CHIL @DEMO3@\n2 _STATUS HYPOTHESIS\n2 NOTE Basis\n2 SOUR @S1@")
+        with self.assertRaises(ValueError):
+            self.build(fixture)
+        fixture = fixture.replace("1 FAMC @DF1@", "1 FAMC @DF1@\n2 PEDI other")
+        self.assertEqual(self.build(fixture)["families"]["f1"]["hypotheticalHouseholdChildren"], ["p3"])
+        for bad in ["2 NOTE Basis", "2 SOUR @S1@"]:
+            with self.assertRaises(ValueError):
+                self.build(fixture.replace(bad, ""))
+
     def test_unnamed_household_child_has_only_fixed_membership(self):
         data = self.example.replace("1 NAME Аглая /Вымышленная/\n1 BIRT\n2 DATE 2 OCT 1871",
                                     "1 NAME Имя неизвестно\n1 _PUBLIC_MODE MASKED")
@@ -1453,6 +1483,11 @@ assert.equal(kinFor("c").siblings.has("s"),false);
 assert.equal(kinFor("s").household.has("m"),true);
 assert.equal(kinFor("m").household.has("s"),true);
 assert.equal(kinFor("m").children.has("s"),false);
+families.known.hypotheticalHouseholdChildren=["s"];
+assert.deepEqual([...kinFor("s").household.get("m").statuses],["hypothesis"]);
+assert.deepEqual([...kinFor("m").household.get("s").statuses],["hypothesis"]);
+assert(kinFor("m").partners.get("f").statuses.has("confirmed"));
+delete families.known.hypotheticalHouseholdChildren;
 delete families.known.householdChildren;
 families.pair.distinctParentage=true;
 check("c","m",["confirmed","hypothesis"]);
