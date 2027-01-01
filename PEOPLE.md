@@ -1189,6 +1189,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Евтропий Иосифович | Evtropiy Iosifovich |  |
 | Евфим |  |  |
 | Евфимий Иванович Смирнов | Evfimiy Ivanovich Smirnov | Смирнов Евфимий Иванович |
+| Евфимий Максимов Ламонов | Evfimiy Maksimov Lamonov | Ламонов Евфимий Максимов |
 | Евфимий Максимов Ломонов | Evfimiy Maksimov Lomonov | Ломонов Евфимий Максимов |
 | Евфимий Максимов Шибанов | Evfimiy Maksimov Shibanov | Шибанов Евфимий Максимов |
 | Евфимий Павлов Меринов | Evfimiy Pavlov Merinov | Меринов Евфимий Павлов |
@@ -1838,6 +1839,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Л Немыкина | L Nemykina |  |
 | Лаврентий | Lavrentiy |  |
 | Лаврентий Горбанов | Lavrentiy Gorbanov |  |
+| Лаврентий Даниилов | Lavrentiy Daniilov |  |
 | Лаврентий Даниилович | Lavrentiy Daniilovich |  |
 | Лаврентий Данилов | Lavrentiy Danilov |  |
 | Лаврентий Данилов Шибанов | Lavrentiy Danilov Shibanov | Шибанов Лаврентий Данилов |
@@ -2048,6 +2050,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Мария Николаевна Салтыкова | Mariya Nikolaevna Saltykova | Салтыкова Мария Николаевна |
 | Мария Павловна Клюкина | Mariya Pavlovna Klyukina | Клюкина Мария Павловна |
 | Мария Павловна Масленникова | Mariya Pavlovna Maslennikova | Масленникова Мария Павловна |
+| Мария Родионова | Mariya Rodionova |  |
 | Мария Семеновна Тащаева | Mariya Semenovna Tashchaeva | Тащаева Мария Семеновна |
 | Мария Симеоновна | Mariya Simeonovna |  |
 | Мария Степанова Барышникова | Maria Stepanova Baryshnikova | Барышникова Мария Степанова |
@@ -2646,11 +2649,14 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Пелагия Алексиева Гаринских | Pelagiya Aleksieva Garinskikh | Гаринских Пелагия Алексиева |
 | Пелагия Андреева | Pelagiya Andreeva |  |
 | Пелагия Васильева | Pelagiya Vasileva |  |
+| Пелагия Георгиева | Pelagiya Georgieva |  |
 | Пелагия Дмитриевна | Pelagiya Dmitrievna |  |
 | Пелагия Иванова | Pelagiya Ivanova |  |
 | Пелагия Ларионова | Pelagiya Larionova |  |
 | Пелагия Михаилова | Pelagiya Mikhailova |  |
 | Пелагия Николаевна | Pelagiya Nikolaevna |  |
+| Пелагия Пахомова | Pelagiya Pakhomova |  |
+| Пелагия Пахомова Иванова | Pelagiya Pakhomova Ivanova | Иванова Пелагия Пахомова |
 | Пелагия Стефанова | Pelagiya Stefanova |  |
 | Пелагия Тимофеева | Pelagiya Timofeyeva |  |
 | Пелагия Титова | Pelagiya Titova |  |
@@ -2796,6 +2802,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Раиса Никитична Неустроева | Raisa Nikitichna Neustroeva | Неустроева Раиса Никитична |
 | Родион Васильев Щекалев | Rodion Vasilyev Shchekalev | Щекалев Родион Васильев |
 | Родион Димитриев | Rodion Dimitriev |  |
+| Родион Димитриев Ламонов | Rodion Dimitriev Lamonov | Ламонов Родион Димитриев |
+| Родион Дмитриев Ламонов | Rodion Dmitriev Lamonov | Ламонов Родион Дмитриев |
 | Родион Иванов | Rodion Ivanov |  |
 | Родион Никифоров Зыбин | Rodion Nikiforov Zybin | Зыбин Родион Никифоров |
 | Родион Сергеев | Rodion Sergeyev |  |
@@ -2991,6 +2999,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Стефан Иванов | Stefan Ivanov |  |
 | Стефан Иванович | Stefan Ivanovich |  |
 | Стефан Иванович Глинских | Stefan Ivanovich Glinskikh | Глинских Стефан Иванович |
+| Стефан Лаврентьев | Stefan Lavrentyev |  |
 | Стефан Максимов | Stefan Maksimov |  |
 | Стефан Мартириевич Ждановских | Stefan Martirievich Zhdanovskikh | Ждановских Стефан Мартириевич |
 | Стефан Степанович Барышников | Stefan Stepanovich | Барышников Стефан Степанович |

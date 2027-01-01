@@ -5996,6 +5996,23 @@
 2 PAGE 1906, жен. № 16, кадр 852
 1 SOUR @S5013@
 2 PAGE 1908, жен. № 20, л. 268 об.–269, кадр 279
+1 NAME Евфимий Максимов /Ламонов/
+2 TYPE aka
+2 GIVN Евфимий Максимов
+2 SURN Ламонов
+2 ROMN Evfimiy Maksimov /Lamonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Evfimiy Maksimov
+3 SURN Lamonov
+2 SOUR @S9162@
+3 PAGE Богородское, Преображенская церковь, 1912, брак № 35, 16 сентября, кадр 294, ст. ст.
+1 NOTE В браке № 35 1912 года поручитель по жениху в двух экземплярах записан Ломоновым и Ламоновым. Графы подписей пусты. В 1916 году у записи о дочери Антонине возможно расписался сам Ефим. Чтение подписи спорное.
+1 SOUR @S213222689@
+2 PAGE Л. 87, кадр 89, брак № 35
+1 SOUR @S212227154@
+2 PAGE Жен. № 179, кадр 54, последняя строка справа
+1 SOUR @S9162@
+2 PAGE Богородское, Преображенская церковь, 1912, брак № 35, 16 сентября, кадр 294, ст. ст.
 0 @I174@ INDI
 1 NAME Антонина Ефимовна /Ломанова/
 2 TYPE maiden
@@ -6020,6 +6037,11 @@
 2 DATE 18 JUN 1916
 2 SOUR @S212227154@
 2 SOUR @S203782242310@
+1 NOTE Восприемники Димитрий Тимофеев Романов и крестьянка из села Юрьевского. Отчество и фамилия крёстной читаются как Васильева Борисова, имя требует сверки.
+1 SOUR @S212227154@
+2 PAGE Жен. № 179, кадр 54
+1 SOUR @S203782242310@
+2 PAGE Жен. № 179, кадр 310
 0 @F85@ FAM
 1 HUSB @I173@
 1 WIFE @H13@
@@ -22706,6 +22728,20 @@
 3 PAGE Л. 985 об.–986, кадр 994, двор № 21
 1 _NAME_EVIDENCE HYPOTHESIS
 1 NOTE Чтение имени Родион предварительное.
+1 ASSO @I9208@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9158@
+2 SOUR @S5273@
+1 ASSO @I9209@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9158@
+2 SOUR @S9159@
+2 SOUR @S9160@
+2 SOUR @S5273@
 0 @I5817@ INDI
 1 NAME Пелагия
 2 GIVN Пелагия
@@ -22727,6 +22763,12 @@
 2 SOUR @S5273@
 3 PAGE Л. 985 об.–986, кадр 994, двор № 21
 1 NOTE Второй компонент имени не разобран.
+1 ASSO @I9210@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9159@
+2 SOUR @S5273@
 0 @I5818@ INDI
 1 NAME Иван Васильев
 2 GIVN Иван Васильев
@@ -103959,6 +104001,12 @@
 2 _HYPOTHESIS IDENTITY
 2 SOUR @S9128@
 2 SOUR @S5010@
+1 ASSO @I9205@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9158@
+2 SOUR @S9128@
 0 @I9143@ INDI
 1 NAME Пелагея Егорова
 2 GIVN Пелагея Егорова
@@ -103971,6 +104019,12 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S9128@
 1 FAMS @F9044@
+1 ASSO @I9206@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9158@
+2 SOUR @S9128@
 0 @I9144@ INDI
 1 NAME Зинаида Лаврентьева
 2 GIVN Зинаида Лаврентьева
@@ -106319,4 +106373,290 @@
 1 PUBL ГАКО, Ф-33, оп. 4, д. 250, кадры 871 и 891. Поимённая выписка проекта.
 1 NOTE https://archive.admoblkaluga.ru/gako/object/37392277
 1 NOTE https://github.com/PipeKnight/family-tree/blob/440d1dbb/research/lukyanovo-metrical-book/1867.ru.md
+0 @I9205@ INDI
+1 NAME Лаврентий Даниилов
+2 GIVN Лаврентий Даниилов
+2 ROMN Lavrentiy Daniilov
+3 TYPE Cyrillic transliteration
+3 GIVN Lavrentiy Daniilov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9157@
+1 SOUR @S9158@
+1 ASSO @I9142@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9158@
+2 SOUR @S9128@
+1 FAMS @F9067@
+0 @I9206@ INDI
+1 NAME Пелагия Георгиева
+2 GIVN Пелагия Георгиева
+2 ROMN Pelagiya Georgieva
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Georgieva
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9157@
+1 SOUR @S9158@
+1 ASSO @I9143@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9158@
+2 SOUR @S9128@
+1 FAMS @F9067@
+0 @I9207@ INDI
+1 NAME Стефан Лаврентьев
+2 GIVN Стефан Лаврентьев
+2 ROMN Stefan Lavrentyev
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan Lavrentyev
+2 SOUR @S9157@
+3 PAGE Москва, Никола на Ямах, 1884, муж. № 101, 18 и 23 декабря, кадр 297, ст. ст.
+2 NOTE Отчество составлено по прямо названному отцу.
+1 NAME Стефан
+2 TYPE aka
+2 GIVN Стефан
+2 ROMN Stefan
+3 TYPE Cyrillic transliteration
+3 GIVN Stefan
+2 SOUR @S9157@
+3 PAGE Москва, Никола на Ямах, 1884, муж. № 101, 18 и 23 декабря, кадр 297, ст. ст.
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S9157@
+2 PAGE Москва, Никола на Ямах, 1884, муж. № 101, 18 и 23 декабря, кадр 297, ст. ст.
+1 SOUR @S9158@
+2 PAGE Москва, Ивановский сорок, л. 657, 1884, муж. № 101, 18 и 23 декабря, кадр 662, ст. ст.
+1 FAMC @F9067@
+1 BIRT
+2 DATE 30 DEC 1884
+2 SOUR @S9157@
+3 PAGE Москва, Никола на Ямах, 1884, муж. № 101, 18 и 23 декабря, кадр 297, ст. ст.
+2 SOUR @S9158@
+3 PAGE Москва, Ивановский сорок, л. 657, 1884, муж. № 101, 18 и 23 декабря, кадр 662, ст. ст.
+1 CHR
+2 DATE 4 JAN 1885
+2 PLAC Никольская церковь на Ямах, Москва, Московская губерния
+2 SOUR @S9157@
+3 PAGE Москва, Никола на Ямах, 1884, муж. № 101, 18 и 23 декабря, кадр 297, ст. ст.
+2 SOUR @S9158@
+3 PAGE Москва, Ивановский сорок, л. 657, 1884, муж. № 101, 18 и 23 декабря, кадр 662, ст. ст.
+1 NOTE Родители из записи о крещении. Отец из Лукьянова. Восприемник отставной рядовой Родион Димитриев Ламонов.
+0 @I9208@ INDI
+1 NAME Родион Димитриев /Ламонов/
+2 GIVN Родион Димитриев
+2 SURN Ламонов
+2 ROMN Rodion Dimitriev /Lamonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Rodion Dimitriev
+3 SURN Lamonov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9157@
+1 SOUR @S9158@
+1 ASSO @I5816@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9158@
+2 SOUR @S5273@
+1 ASSO @I9209@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9158@
+2 SOUR @S9159@
+2 SOUR @S9160@
+0 @I9209@ INDI
+1 NAME Родион Дмитриев /Ламонов/
+2 GIVN Родион Дмитриев
+2 SURN Ламонов
+2 ROMN Rodion Dmitriev /Lamonov/
+3 TYPE Cyrillic transliteration
+3 GIVN Rodion Dmitriev
+3 SURN Lamonov
+1 SEX M
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9159@
+1 SOUR @S9160@
+1 ASSO @I9208@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9158@
+2 SOUR @S9159@
+2 SOUR @S9160@
+1 ASSO @I5816@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9158@
+2 SOUR @S9159@
+2 SOUR @S9160@
+2 SOUR @S5273@
+1 FAMS @F9068@
+0 @I9210@ INDI
+1 NAME Пелагия Пахомова
+2 GIVN Пелагия Пахомова
+2 ROMN Pelagiya Pakhomova
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Pakhomova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9159@
+1 ASSO @I5817@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9157@
+2 SOUR @S9159@
+2 SOUR @S5273@
+1 ASSO @I9212@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9159@
+2 SOUR @S9161@
+2 SOUR @S5273@
+1 FAMS @F9068@
+0 @I9211@ INDI
+1 NAME Мария Родионова
+2 GIVN Мария Родионова
+2 ROMN Mariya Rodionova
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya Rodionova
+2 SOUR @S9159@
+3 PAGE Москва, Никола в Звонарях, л. 36, 1888, жен. № 73, 14 и 16 февраля, кадр 37, ст. ст.
+2 NOTE Отчество составлено по прямо названному отцу.
+1 NAME Мария
+2 TYPE aka
+2 GIVN Мария
+2 ROMN Mariya
+3 TYPE Cyrillic transliteration
+3 GIVN Mariya
+2 SOUR @S9159@
+3 PAGE Москва, Никола в Звонарях, л. 36, 1888, жен. № 73, 14 и 16 февраля, кадр 37, ст. ст.
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S9159@
+2 PAGE Москва, Никола в Звонарях, л. 36, 1888, жен. № 73, 14 и 16 февраля, кадр 37, ст. ст.
+1 SOUR @S9160@
+2 PAGE Москва, Трёхсвятительская церковь у Красных ворот, л. 62, 1888, жен. № 5, 28 февраля и 1 марта, кадр 72, ст. ст.
+1 FAMC @F9068@
+1 BIRT
+2 DATE 26 FEB 1888
+2 SOUR @S9159@
+3 PAGE Москва, Никола в Звонарях, л. 36, 1888, жен. № 73, 14 и 16 февраля, кадр 37, ст. ст.
+1 CHR
+2 DATE 28 FEB 1888
+2 PLAC Никольская церковь в Звонарях, Москва, Московская губерния
+2 SOUR @S9159@
+3 PAGE Москва, Никола в Звонарях, л. 36, 1888, жен. № 73, 14 и 16 февраля, кадр 37, ст. ст.
+1 DEAT
+2 DATE 11 MAR 1888
+2 SOUR @S9160@
+3 PAGE Москва, Трёхсвятительская церковь у Красных ворот, л. 62, 1888, жен. № 5, 28 февраля и 1 марта, кадр 72, ст. ст.
+1 BURI
+2 DATE 13 MAR 1888
+2 PLAC Лазарево кладбище, Москва, Московская губерния
+1 SOUR @S9160@
+2 PAGE Москва, Трёхсвятительская церковь у Красных ворот, л. 62, 1888, жен. № 5, 28 февраля и 1 марта, кадр 72, ст. ст.
+1 NOTE В книге умерших две недели, ровно 14 дней по датам. Совпадают имя, полное имя отца и чин. В записи рождения есть отметка о свидетельстве на погребение. Место смерти отдельно не указано.
+0 @I9212@ INDI
+1 NAME Пелагия Пахомова /Иванова/
+2 GIVN Пелагия Пахомова
+2 SURN Иванова
+2 ROMN Pelagiya Pakhomova /Ivanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya Pakhomova
+3 SURN Ivanova
+1 SEX F
+1 _PUBLIC Y
+1 _STATUS CONFIRMED
+1 SOUR @S9161@
+2 PAGE Москва, Скорбященская церковь, роспись 1909 года, левый лист напротив л. 142, жен. № 465, кадр 143, ст. ст.
+1 ASSO @I9210@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9159@
+2 SOUR @S9161@
+2 SOUR @S5273@
+1 BIRT
+2 DATE ABT 1844
+2 SOUR @S9161@
+3 PAGE Москва, Скорбященская церковь, роспись 1909 года, левый лист напротив л. 142, жен. № 465, кадр 143, ст. ст.
+2 NOTE В росписи 1909 г. указано 65 лет. Лукьяново обозначает происхождение. Семейное положение по этой строке не установлено.
+0 @F9067@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9205@
+1 WIFE @I9206@
+1 MARR Y
+2 SOUR @S9157@
+3 PAGE Москва, Никола на Ямах, 1884, муж. № 101, 18 и 23 декабря, кадр 297, ст. ст.
+2 SOUR @S9158@
+3 PAGE Москва, Ивановский сорок, л. 657, 1884, муж. № 101, 18 и 23 декабря, кадр 662, ст. ст.
+1 CHIL @I9207@
+2 SOUR @S9157@
+3 PAGE Москва, Никола на Ямах, 1884, муж. № 101, 18 и 23 декабря, кадр 297, ст. ст.
+2 SOUR @S9158@
+3 PAGE Москва, Ивановский сорок, л. 657, 1884, муж. № 101, 18 и 23 декабря, кадр 662, ст. ст.
+1 SOUR @S9157@
+2 PAGE Москва, Никола на Ямах, 1884, муж. № 101, 18 и 23 декабря, кадр 297, ст. ст.
+1 SOUR @S9158@
+2 PAGE Москва, Ивановский сорок, л. 657, 1884, муж. № 101, 18 и 23 декабря, кадр 662, ст. ст.
+0 @F9068@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9209@
+1 WIFE @I9210@
+1 MARR Y
+2 SOUR @S9159@
+3 PAGE Москва, Никола в Звонарях, л. 36, 1888, жен. № 73, 14 и 16 февраля, кадр 37, ст. ст.
+1 CHIL @I9211@
+2 SOUR @S9159@
+3 PAGE Москва, Никола в Звонарях, л. 36, 1888, жен. № 73, 14 и 16 февраля, кадр 37, ст. ст.
+1 SOUR @S9159@
+2 PAGE Москва, Никола в Звонарях, л. 36, 1888, жен. № 73, 14 и 16 февраля, кадр 37, ст. ст.
+0 @S9157@ SOUR
+1 TITL Москва, Никола на Ямах, 1884, муж. № 101, 18 и 23 декабря
+1 PUBL ЦГА Москвы, 203/776/751, кадр 297. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/12bc88fe-9a16-4ad9-a3a5-c506e7035112/297
+1 NOTE Стефан, родители Лаврентий Даниилов из Лукьянова Ильинской волости Боровского уезда и Пелагия Георгиева. Восприемники отставной рядовой Родион Димитриев Ламонов и Татиана Георгиева из сельца Шубина.
+0 @S9158@ SOUR
+1 TITL Москва, Ивановский сорок, л. 657, 1884, муж. № 101, 18 и 23 декабря
+1 PUBL ЦГА Москвы, 203/771/34, кадр 662. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/20fe1c9d-5088-4826-bacb-877146e24357/662
+1 NOTE Второй экземпляр записи о Стефане. Отец бессрочно отпускной рядовой, восприемник отставной. Село Лукьяново указано у отца ребёнка.
+0 @S9159@ SOUR
+1 TITL Москва, Никола в Звонарях, л. 36, 1888, жен. № 73, 14 и 16 февраля
+1 PUBL ЦГА Москвы, 203/776/665, кадр 37. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/9c2e1111-d445-41f1-b628-ca4f7233b3f9/37
+1 NOTE Мария, отец отставной рядовой Родион Дмитриев Ламонов, мать Пелагия Пахомова. Со слов родильницы. Слева помета о свидетельстве на погребение. Рузский уезд относится к № 72.
+0 @S9160@ SOUR
+1 TITL Москва, Трёхсвятительская церковь у Красных ворот, л. 62, 1888, жен. № 5, 28 февраля и 1 марта
+1 PUBL ЦГА Москвы, 203/776/1015, кадр 72. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/af400713-1ec2-4dcf-85c0-c7a43bf750db/72
+1 NOTE Смерть и погребение Марии, дочери отставного рядового Родиона Димитриева Ламонова, двух недель. Лазарево кладбище.
+0 @S9161@ SOUR
+1 TITL Москва, Скорбященская церковь, роспись 1909 года, левый лист напротив л. 142, жен. № 465
+1 PUBL ЦГА Москвы, 203/767/279А, кадр 143. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/baad2e2b-405e-40a4-b3ae-cf5d6671397f/143
+1 NOTE Пелагия Пахомова Иванова из села Лукьянова Ильинской волости Боровского уезда, 65 лет. В этой строке муж не назван.
+0 @S9162@ SOUR
+1 TITL Богородское, Преображенская церковь, 1912, брак № 35, 16 сентября
+1 PUBL ЦГА Москвы, 203/780/4247, кадр 294. Рукопись в Яндекс Поиске по архивам. Даты ст. ст.
+1 NOTE https://ya.ru/archive/catalog/c761191f-378e-4966-834e-35e7f7e63333/294
+1 NOTE Евфимий Максимов Ламонов из села Лукьянова среди поручителей по жениху. В том же событии в 2132/2/26, кадр 89, написано Ломонов.
 0 TRLR
