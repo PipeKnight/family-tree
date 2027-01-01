@@ -1712,7 +1712,9 @@ for (const cw of [390,1280]){
   if(data.page!=="standalone"){
     const path=(data.page==="landing"?"":"../");
     assert.equal(get("tree-mode").getAttribute("href"),path+"tree/#p0");
-    assert.equal(get("list-mode").getAttribute("href"),path+"list/");
+    assert.equal(get("list-mode").getAttribute("href"),path+"list/#"+home);
+    byPerson(grandmother).emit("click");
+    assert.equal(get("list-mode").getAttribute("href"),path+"list/#"+grandmother);
     continue;
   }
   if(data.home){
@@ -1855,8 +1857,10 @@ for (const cw of [390,1280]){
   assert.equal(location.hash,"#"+island);assert.equal(get("scale").textContent,scale);fixed();
   click("fit");assert.notEqual(scale,get("scale").textContent);fixed();
   click("home");assert.equal(location.hash,"#"+home);assert(get("graph-details").hidden);fixed();
-  click("list-mode");assert(get("list-panel").hidden&&get("tree-panel").hidden);assert.deepEqual(active(),[]);
-  click("tree-mode");assert(get("list-panel").hidden&&!get("tree-panel").hidden);fixed();
+  byPerson(grandmother).emit("click");
+  click("list-mode");assert(!get("list-panel").hidden&&get("tree-panel").hidden);assert.deepEqual(active(),[grandmother]);
+  assert.equal(profile.querySelector("h2").textContent,shown(grandmother));
+  click("tree-mode");assert(get("list-panel").hidden&&!get("tree-panel").hidden);assert.equal(location.hash,"#"+grandmother);fixed();
 }
 """
         with tempfile.TemporaryDirectory() as tmp:
