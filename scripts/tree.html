@@ -620,7 +620,7 @@ function appendFamilyHistory(host,p){
   const section=create("section",undefined,"family-history");
   section.append(create("h4","История семьи"));
   for(const paragraph of p.familyHistory.paragraphs)section.append(create("p",paragraph));
-  const source=create("a","Выписки из метрик ГАКО");
+  const source=create("a",p.familyHistory.sourceLabel || "Выписки из метрик ГАКО");
   source.setAttribute("href",p.familyHistory.source);
   section.append(source);
   host.append(section);

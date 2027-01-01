@@ -376,7 +376,14 @@ class RendererTests(unittest.TestCase):
         expected = {"p7": "Степан Барышников стал отчимом", "p182": "Степан Барышников стал отчимом",
                     "p181": "отчимом", "p331": "обвенчались 22 января 1897 года",
                     "p339": "падчерицами", "p343": "уже после смерти Евдокии"}
-        self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected))
+        self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected) | {"p45"})
+        reft = people["p45"]["familyHistory"]
+        self.assertIn("чёрно-белые", reft["paragraphs"][0])
+        self.assertIn("Энергостроитель", reft["sourceLabel"])
+        self.assertTrue(reft["source"].endswith("/53-82.pdf#page=2"))
+        for ref in ("@S8911@", "@S8912@"):
+            without = raw.replace(f"1 SOUR {ref}\n", "")
+            self.assertNotIn("familyHistory", snapshot(without)["people"]["p45"])
         for key, wording in expected.items():
             history = people[key]["familyHistory"]
             self.assertIn(wording, " ".join(history["paragraphs"]))

@@ -158,6 +158,7 @@ LUKYANOVO_DAUGHTER_HISTORY = (
     "Родной отец — Григорий Горшков. Степан Барышников стал отчимом после того, "
     "как 25 апреля 1917 года обвенчался с её матерью Натальей Евдокимовной.",
 )
+REFT_PHOTO_SOURCE = "https://sukharev-y.ru/wp-content/uploads/2014/09/53-82.pdf#page=2"
 REVIEWED_FAMILY_HISTORIES = {
     "@H11@": ("Мария Григорьевна Ломанова", LUKYANOVO_DAUGHTER_HISTORY),
     "@I167@": ("Елизавета Григорьевна Горшкова", LUKYANOVO_DAUGHTER_HISTORY),
@@ -1007,6 +1008,23 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
             tree["people"][key]["familyHistory"] = {
                 "paragraphs": list(history[1]),
                 "source": LUKYANOVO_UNIONS_SOURCE,
+            }
+        # The newspaper identifies the winner by initials. Family testimony
+        # confirms the position and hobby. Require both unrestricted sources.
+        if (ref == "@I41@" and mode != "MASKED" and not node.all("RESN")
+                and names[:1] == ["Валерий Валентинович Масленников"]
+                and {"@S8911@", "@S8912@"} <= {
+                    c.value for c in node.all("SOUR") if c.value in sources and not c.all("RESN")
+                }):
+            tree["people"][key]["familyHistory"] = {
+                "paragraphs": [
+                    "В 1982 году Валерий разделил первое место на конкурсе «Люблю я рефтинскую землю» "
+                    "с Ю. И. Кадниковым. Жюри отметило чёрно-белые снимки Валерия и цветные снимки Кадникова.",
+                    "В газете указан В. В. Масленников. Семья подтвердила, что Валерий работал "
+                    "начальником смены ЦТАИ Рефтинской ГРЭС и увлекался фотографией.",
+                ],
+                "source": REFT_PHOTO_SOURCE,
+                "sourceLabel": "«Энергостроитель», 30 декабря 1982 года, с. 2",
             }
         if death_recorded:
             tree["people"][key]["deathRecorded"] = True
