@@ -2572,11 +2572,13 @@
 1 SOUR @S6844@
 1 FAMC @F7022@
 0 @I87@ INDI
-1 NAME Григорий Федотов
+1 NAME Григорий Федотов /Маслеников/
 2 GIVN Григорий Федотов
-2 ROMN Grigorii Fedotov
+2 SURN Маслеников
+2 ROMN Grigorii Fedotov /Maslenikov/
 3 TYPE Cyrillic transliteration
 3 GIVN Grigorii Fedotov
+3 SURN Maslenikov
 1 SEX M
 1 _STATUS CONFIRMED
 1 SOUR @S32@
@@ -2585,6 +2587,12 @@
 1 FAMC @F46@
 1 SOUR @S57@
 1 FAMC @F79@
+1 ASSO @I8716@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8933@
+2 SOUR @S57@
+2 SOUR @S32@
 0 @F44@ FAM
 1 _STATUS CONFIRMED
 1 SOUR @S32@
@@ -49815,6 +49823,13 @@
 2 SOUR @S6529@
 2 SOUR @S8884@
 3 PAGE PERSONID 2221471, дело П-501
+1 OCCU Кузнец колхоза «Парижская коммуна»
+2 SOUR @S5465@
+3 PAGE Профессия и место работы, дело П-501
+1 RESI
+2 PLAC Новопокровка
+2 SOUR @S5465@
+3 PAGE Место проживания
 1 DEAT
 2 DATE 18 NOV 1937
 2 PLAC Омск, Омская область
@@ -49841,6 +49856,8 @@
 1 EVEN
 2 TYPE Реабилитация президиумом Омского областного суда
 2 DATE 8 DEC 1963
+2 NOTE Основание реабилитации в указателе — отсутствие состава преступления.
+3 SOUR @S5465@
 2 SOUR @S6529@
 2 SOUR @S5465@
 0 @I8092@ INDI
@@ -62998,6 +63015,8 @@
 1 NOTE Для сравнения деревня Плосская в Чингинской волости в 1899 г., Битковской в 1911 г. Сверить список 1931 г.
 1 NOTE https://asp.altaigen.ru/altaimap/selo/ploskoe-vl182/
 1 NOTE https://gisarchive.nso.ru/archives/suzun/documents/471317680
+1 NOTE https://ru.openlist.wiki/index.php?oldid=46763435
+1 NOTE В этой редакции совмещены сведения о Плоской и Тогуре с датой решения 6 июня 1931 г. Две позиции MEMOru (494529 и 3528435) повторяют эти материалы.
 0 @S5434@ SOUR
 1 TITL Матрена Петровна Неустроева. Список репрессированных Томской области
 1 PUBL «Бессмертный барак», карточка № 1375795. В открытом заголовке ФИО и 1885 год. Возможен общий источник со сводной карточкой.
@@ -63373,6 +63392,8 @@
 1 PUBL В разделе «Предположительные родственники» отцом назван Павел Романович, 1874. Ссылка на метрику не приведена.
 1 NOTE https://ru.openlist.wiki/Немыкин_Федор_Павлович_(1902)
 1 NOTE В карточке по Книге памяти Омской области указано дело П-501. Дата смерти 18 ноября 1937 г. относится к Федору Павловичу.
+1 NOTE https://ru.openlist.wiki/index.php?oldid=53676773
+1 NOTE Место работы в Новопокровке и дело П-501 отличают его от однофамильца из Расшеватского.
 0 @S5466@ SOUR
 1 TITL Призначное. Еремий, Казимир и Семен Ивановичи Немыкины
 1 PUBL «Открытый список». Семейный архив, две пользовательские карточки с предупреждением об отсутствии документальной проверки.
@@ -67042,6 +67063,8 @@
 1 NOTE ГААК, ф. 232, оп. 2, д. 9. Списки обследования семей призванных, 1911–1915. Найдено описание.
 1 NOTE https://altarchives.ru/case/799741315
 1 NOTE Проверить охват Плоской и имя Ефима Петровича. Служба и упоминание в деле не установлены.
+1 NOTE https://ru.openlist.wiki/index.php?oldid=46763405
+1 NOTE В графе места смерти стоит «в заключении». Конкретное место в этой редакции не названо.
 0 @S6223@ SOUR
 1 TITL ГАНО, ф. Р-47, оп. 3, д. 1603. Неустроев Терентий Петрович
 1 PUBL Запсибкрайисполком. Заголовок именного дела, 1936 г., 17 л. Село, дата рождения и семья не названы.
@@ -67087,10 +67110,14 @@
 1 TITL Неустроев Сергей Ефимович (1921). «Открытый список»
 1 PUBL Именная сводка по данным УВД Томской области. Дата решения 6 июня 1931 г. Населённый пункт и родители не названы.
 1 NOTE https://ru.openlist.wiki/Неустроев_Сергей_Ефимович_%281921%29
+1 NOTE https://ru.openlist.wiki/index.php?oldid=49641657
+1 NOTE В этой редакции указаны год рождения Сергея и дата решения 6 июня 1931 г., но нет ни села, ни имён родителей.
 0 @S6226@ SOUR
 1 TITL Неустроева Анфея Ефимовна (1923). «Открытый список»
 1 PUBL Именная сводка по данным УВД Томской области. Вариант «Мингалева Анфея Ефимовна». Причина смены фамилии не указана.
 1 NOTE https://ru.openlist.wiki/Неустроева_Анфея_Ефимовна_%281923%29
+1 NOTE https://ru.openlist.wiki/index.php?oldid=49641663
+1 NOTE Вариант Мингалева приведён в графе «Варианты ФИО». Девичья фамилия по этой записи не определяется.
 0 @S6227@ SOUR
 1 TITL «Мемориал», № 1599827. Матрена Петровна Неустроева. Результат поиска в Memsearch
 1 PUBL Доступна выдача по сочетанию имён, лет, слов «брат» и «племянник». Текст карточки проверен отдельно, см. № 1599827 в копии 2021 г.
@@ -76129,6 +76156,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6827@
+1 SOUR @S8936@
 1 FAMS @F7010@
 0 @I7004@ INDI
 1 NAME Пелагия Васильева
@@ -76141,6 +76169,7 @@
 1 _PUBLIC Y
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S6827@
+1 SOUR @S8936@
 1 FAMS @F7010@
 0 @I7005@ INDI
 1 NAME Иоанн Васильевич /Глинских/
@@ -76178,9 +76207,13 @@
 1 WIFE @I7004@
 1 MARR Y
 2 SOUR @S6827@
+2 SOUR @S8936@
+1 CHIL @I8723@
+2 SOUR @S8936@
 1 CHIL @I7005@
 2 SOUR @S6827@
 1 SOUR @S6827@
+1 SOUR @S8936@
 0 @S6828@ SOUR
 1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Надежда Меринова, 1890
 1 PUBL Ф. 6, оп. 8, д. 100, ч. I, л. 42 об.–43, ж. № 64. Цифровой образ.
@@ -82035,6 +82068,8 @@
 1 PUBL УВД Томской области. Михайловский район Алтайского края по указателю. Спецпоселение в Томской области. Семья не названа.
 1 NOTE https://ru.openlist.wiki/Быкова_Евдокия_Минеевна_%281927%29
 1 NOTE В графе «Осуждение» 1930 г. Точная дата выезда и поимённый состав семьи не указаны.
+1 NOTE https://ru.openlist.wiki/index.php?oldid=49368155
+1 NOTE В этой редакции указан 1927 год рождения. Для Евдокии Минеевны из Битков по поздравлению детей получается 1922 или 1923 год.
 0 @I7232@ INDI
 1 NAME Евдокия Минеевна /Быкова/
 2 GIVN Евдокия Минеевна
@@ -97228,6 +97263,11 @@
 1 _PUBLIC_MODE NAMEONLY
 1 SOUR @S7640@
 1 FAMS @F6259@
+1 ASSO @I8720@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8935@
+2 SOUR @S7640@
 0 @I7846@ INDI
 1 NAME Феодор Васильевич /Глинских/
 2 GIVN Феодор Васильевич
@@ -100310,16 +100350,21 @@
 1 BIRT
 2 DATE 1890
 2 PLAC Расшеватское
+2 SOUR @S8932@
 2 SOUR @S8883@
 3 PAGE PERSONID 2376226
 2 NOTE Написание в графе рождения «с. Расшеватского».
+1 OCCU Крестьянин-единоличник
+2 SOUR @S8932@
 1 RESI
 2 PLAC Расшеватское
+2 SOUR @S8932@
 2 SOUR @S8883@
 3 PAGE PERSONID 2376226
 1 EVEN
 2 TYPE Арест
 2 DATE 10 MAR 1932
+2 SOUR @S8932@
 2 SOUR @S8883@
 3 PAGE PERSONID 2376226
 1 NOTE Связь с Битками и отцовство в отношении Людмилы не установлены.
@@ -101686,4 +101731,230 @@
 1 TITL «Огни Рефта», 24.11.1989, № 47 (137), с. 2. Дискуссионный клуб «Альтернатива»
 1 PUBL Скан. В рамке среди участников Ю. Сухарев, председатель профкома электроцеха. О смене Л. Ф. Масленниковой прямо не сказано.
 1 NOTE https://sukharev-y.ru/wp-content/uploads/2014/10/47-89.pdf#page=2
+0 @S8932@ SOUR
+1 TITL «Открытый список». Федор Иванович Немыкин (1890), статья 493815
+1 PUBL Указатель по Книге памяти Ставропольского края. Редакция 52766209. Сведения из той же книги, что на диске «Мемориала», PERSONID 2376226.
+1 NOTE https://ru.openlist.wiki/index.php?oldid=52766209
+1 NOTE Крестьянин-единоличник, в обеих графах «с. Расшеватского». Дата ареста 10 марта 1932 г. Семья не указана.
+0 @I8716@ INDI
+1 NAME Григорий /Масленников/
+2 GIVN Григорий
+2 SURN Масленников
+2 ROMN Grigoriy /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8933@
+1 FAMS @F7060@
+1 ASSO @I87@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8933@
+2 SOUR @S57@
+2 SOUR @S32@
+0 @I8717@ INDI
+1 NAME Пелагия
+2 GIVN Пелагия
+2 ROMN Pelagiya
+3 TYPE Cyrillic transliteration
+3 GIVN Pelagiya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8933@
+1 FAMS @F7060@
+0 @I8718@ INDI
+1 NAME Иосиф Григорьевич /Масленников/
+2 GIVN Иосиф Григорьевич
+2 SURN Масленников
+2 ROMN Iosif Grigoryevich /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Iosif Grigoryevich
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8933@
+1 FAMC @F7060@
+1 BIRT
+2 DATE 18 SEP 1888
+2 NOTE 06.09.1888 по старому стилю.
+2 SOUR @S8933@
+1 CHR
+2 DATE 20 SEP 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 08.09.1888 по старому стилю. Знаменская церковь.
+2 SOUR @S8933@
+1 NOTE В графе родившихся указано имя. Фамилия и отчество приведены по отцу.
+2 SOUR @S8933@
+1 ASSO @I8719@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8933@
+2 SOUR @S8934@
+2 NOTE Совпадают имя, отчество, фамилия, год и местность. В Книге памяти нет дня рождения и родителей. Проверить анкету арестованного.
+0 @F7060@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8716@
+1 WIFE @I8717@
+1 CHIL @I8718@
+2 SOUR @S8933@
+1 SOUR @S8933@
+1 NOTE В записи о рождении мать названа законной женой отца. Дата венчания не указана.
+0 @I8719@ INDI
+1 NAME Иосиф Григорьевич /Масленников/
+2 GIVN Иосиф Григорьевич
+2 SURN Масленников
+2 ROMN Iosif Grigoryevich /Maslennikov/
+3 TYPE Cyrillic transliteration
+3 GIVN Iosif Grigoryevich
+3 SURN Maslennikov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8934@
+1 BIRT
+2 DATE 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 SOUR @S8934@
+3 PAGE В указателе Верхний Тагил в позднем административном делении.
+2 SOUR @S8933@
+3 PAGE Название завода в метрике прихода за 1888 г.
+1 RESI
+2 PLAC Верхний Тагил
+2 SOUR @S8934@
+1 OCCU Занимался охотой и рыболовством
+2 SOUR @S8934@
+1 EVEN
+2 TYPE Арест
+2 DATE 1 JUL 1936
+2 SOUR @S8934@
+1 EVEN
+2 TYPE Приговорён к трём годам ИТЛ
+2 DATE 27 JUL 1936
+2 SOUR @S8934@
+1 ASSO @I8718@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8933@
+2 SOUR @S8934@
+2 NOTE Совпадают имя, отчество, фамилия, год и местность. В Книге памяти нет дня рождения и родителей. Проверить анкету арестованного.
+0 @I8720@ INDI
+1 NAME Василий Петров /Глинских/
+2 GIVN Василий Петров
+2 SURN Глинских
+2 ROMN Vasiliy Petrov /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Petrov
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8935@
+1 FAMS @F7061@
+1 ASSO @I7845@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S8935@
+2 SOUR @S7640@
+0 @I8721@ INDI
+1 NAME Зиновия
+2 GIVN Зиновия
+2 ROMN Zinoviya
+3 TYPE Cyrillic transliteration
+3 GIVN Zinoviya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S8935@
+1 FAMS @F7061@
+0 @I8722@ INDI
+1 NAME Иосиф Васильевич /Глинских/
+2 GIVN Иосиф Васильевич
+2 SURN Глинских
+2 ROMN Iosif Vasilyevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Iosif Vasilyevich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8935@
+1 FAMC @F7061@
+1 BIRT
+2 DATE 14 APR 1888
+2 NOTE 02.04.1888 по старому стилю.
+2 SOUR @S8935@
+1 CHR
+2 DATE 14 APR 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 02.04.1888 по старому стилю. Знаменская церковь.
+2 SOUR @S8935@
+1 NOTE В графе родившихся указано имя. Фамилия и отчество приведены по отцу.
+2 SOUR @S8935@
+0 @F7061@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I8720@
+1 WIFE @I8721@
+1 CHIL @I8722@
+2 SOUR @S8935@
+1 SOUR @S8935@
+1 NOTE В записи о рождении мать названа законной женой отца. Дата венчания не указана.
+0 @S8933@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иосиф, сын Григория Масленникова и Пелагии
+1 PUBL Ф. 6, оп. 7, д. 170, ч. I, л. 330 об.–331, м. № 76. Скан. 6 и 8 сентября 1888 г. по старому стилю.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562502/
+1 NOTE https://metriki.gaso-ural.ru/show/images/562626/
+1 NOTE https://metriki.gaso-ural.ru/show/images/562705/
+1 NOTE Отчество Григория предварительно читается «Феодотов». У Пелагии отчество не установлено. Проверить по венчанию пары.
+0 @S8934@ SOUR
+1 TITL Книга памяти Свердловской области, т. 5. Иосиф Григорьевич Масленников, 1888
+1 PUBL Именной указатель в «Бессмертном бараке», № 2180764. Верхний Тагил. Те же сведения в «Открытом списке», статья 2803265.
+1 NOTE https://bessmertnybarak.com/books/person/2180764/
+1 NOTE https://ru.openlist.wiki/index.php?curid=2803265
+0 @S8935@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Иосиф, сын Василия Петрова Глинских и Зиновии
+1 PUBL Ф. 6, оп. 7, д. 170, ч. I, л. 316 об.–317, м. № 32. Скан. Родился и крещён 2 апреля 1888 г. по старому стилю.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562432/
+1 NOTE https://metriki.gaso-ural.ru/show/images/562701/
+1 NOTE https://metriki.gaso-ural.ru/show/images/562705/
+1 NOTE У Зиновии предположительно «Исидорова». Прочтение требует проверки.
+0 @I8723@ INDI
+1 NAME Григорий Васильевич /Глинских/
+2 GIVN Григорий Васильевич
+2 SURN Глинских
+2 ROMN Grigoriy Vasilevich /Glinskikh/
+3 TYPE Cyrillic transliteration
+3 GIVN Grigoriy Vasilevich
+3 SURN Glinskikh
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 SOUR @S8936@
+1 FAMC @F7010@
+1 BIRT
+2 DATE 5 FEB 1888
+2 NOTE 24.01.1888 по старому стилю.
+2 SOUR @S8936@
+1 CHR
+2 DATE 5 FEB 1888
+2 PLAC Верхне-Тагильский завод, Екатеринбургский уезд, Пермская губерния
+2 NOTE 24.01.1888 по старому стилю. Знаменская церковь.
+2 SOUR @S8936@
+1 NOTE В графе родившихся указано имя. Фамилия и отчество приведены по отцу.
+2 SOUR @S8936@
+0 @S8936@ SOUR
+1 TITL ГАСО. Знаменская церковь Верхне-Тагильского завода. Григорий, сын запасного рядового Василия Васильева Глинских и Пелагии Васильевой
+1 PUBL Ф. 6, оп. 7, д. 170, ч. I, л. 307 об.–308, м. № 11. Скан. Родился и крещён 24 января 1888 г. по старому стилю.
+1 NOTE https://metriki.gaso-ural.ru/show/images/562479/
+1 NOTE https://metriki.gaso-ural.ru/show/images/562389/
+1 NOTE Та же пара у Иоанна в 1890 г., м. № 83. Совпадают приход, имя и отчество каждого родителя, фамилия и воинское положение отца.
+1 NOTE https://metriki.gaso-ural.ru/show/images/2428033/
 0 TRLR

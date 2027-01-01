@@ -906,6 +906,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Алексеевич Замыцкий | Grigoriy Alekseevich Zamytskiy | Замыцкий Григорий Алексеевич |
 | Григорий Андреевич | Grigoriy Andreevich |  |
 | Григорий Антонович Неустроев | Grigoriy Antonovich Neustroev | Неустроев Григорий Антонович |
+| Григорий Васильевич Глинских | Grigoriy Vasilevich Glinskikh | Глинских Григорий Васильевич |
 | Григорий Васильевич Неустроев | Grigoriy Vasilyevich Neustroev | Неустроев Григорий Васильевич |
 | Григорий Вуколович Меринов | Grigoriy Vukolovich Merinov | Меринов Григорий Вуколович |
 | Григорий Георгиев Безсонов | Grigoriy Georgiev Bezsonov | Безсонов Григорий Георгиев |
@@ -919,6 +920,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Иванов | Grigoriy Ivanov |  |
 | Григорий Иларионов | Grigoriy Ilarionov |  |
 | Григорий Климов | Grigoriy Klimov |  |
+| Григорий Масленников | Grigoriy Maslennikov |  |
 | Григорий Матвеев Маслеников | Grigory Matveev Maslenikov | Маслеников Григорий Матвеев |
 | Григорий Митрофанович Глинских | Grigoriy Mitrofanovich Glinskikh | Глинских Григорий Митрофанович |
 | Григорий Михайлов Пирошков | Grigoriy Mikhaylov Piroshkov | Пирошков Григорий Михайлов |
@@ -942,7 +944,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Григорий Степанов Горшков | Grigoriy Stepanov Gorshkov | Горшков Григорий Степанов |
 | Григорий Тимофеевич Бакланов | Grigoriy Timofeevich Baklanov | Бакланов Григорий Тимофеевич |
 | Григорий Трофимович Немыкин | Grigoriy Trofimovich Nemykin | Немыкин Григорий Трофимович |
-| Григорий Федотов | Grigorii Fedotov |  |
+| Григорий Федотов Маслеников | Grigorii Fedotov Maslenikov | Маслеников Григорий Федотов |
 | Григорий Яковлевич Данилов | Grigoriy Yakovlevich Danilov | Данилов Григорий Яковлевич |
 | Гуманья Диановна Неустроева | Gumanya Dianovna Neustroeva | Неустроева Гуманья Диановна |
 | Давыд Ефимов Маслеников | Davyd Efimov Maslenikov | Маслеников Давыд Ефимов |
@@ -1344,6 +1346,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Зинаида Малькова | Zinaida Malkova |  |
 | Зинаида Покровская |  |  |
 | Зинаида Тимофеевна Полякова | Zinaida Timofeevna Polyakova | Полякова Зинаида Тимофеевна |
+| Зиновия | Zinoviya |  |
 | Зиновия Афанасьева | Zinoviya Afanasyeva |  |
 | Зотип Иванов | Zotip Ivanov |  |
 | Зоя Александровна Клюкина | Zoya Aleksandrovna Klyukina | Клюкина Зоя Александровна |
@@ -1610,6 +1613,8 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Иосип Трофимович Глинских | Iosip Trofimovich Glinskikh | Глинских Иосип Трофимович |
 | Иосиф | Iosif |  |
 | Иосиф Артемиев Корюков | Iosif Artemiev Koryukov | Корюков Иосиф Артемиев |
+| Иосиф Васильевич Глинских | Iosif Vasilyevich Glinskikh | Глинских Иосиф Васильевич |
+| Иосиф Григорьевич Масленников | Iosif Grigoryevich Maslennikov | Масленников Иосиф Григорьевич |
 | Иосиф Димитриев Поляков | Iosif Dimitriev Polyakov | Поляков Иосиф Димитриев |
 | Иосиф Евсевиев Поляков | Iosif Evseviev Polyakov | Поляков Иосиф Евсевиев |
 | Иосиф Исаев | Iosif Isaev |  |
