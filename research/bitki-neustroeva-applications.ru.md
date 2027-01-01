@@ -8,7 +8,7 @@
 
 **Первым стоит искать заявление Евдокии о пособии на очередного ребёнка.** В нём полагалось указывать фамилии, имена, отчества и даты рождения всех детей. Второй документ — наградная анкета по форме № 1. Обе пока известны только по порядку оформления. Листы с именами детей в этих делах пока не найдены.
 
-[Как проверить переезд по лицевому счёту и найти справки на Люду](bitki-neustroeva-account.ru.md) · [Картотека решений и приложения за 1967 г.](bitki-gano-1967-decisions.tsv)
+[Где искать заявление, если дело не найдено или в пособии отказано](bitki-benefits-1963.ru.md) · [Как проверить переезд по лицевому счёту и найти справки на Люду](bitki-neustroeva-account.ru.md) · [Картотека решений и приложения за 1967 г.](bitki-gano-1967-decisions.tsv)
 
 ## Где искать список детей в районе
 
@@ -23,7 +23,7 @@
 
 ### Что видно в описи Сузуна
 
-[Путеводитель, ф. 8](https://guides.rusarchives.ru/funds/105/otdel-socialnogo-obespecheniya-suzunskogo-rayispolkoma-novosibirskoy-oblasti-1945-1991) и [опись 1 из 51 дела](bitki-suzun-benefits.tsv) за 1945–1978 гг. не указывают отдельной серии личных дел матерей. В [описи](https://gisarchive.nso.ru/archives/suzun/inventories/470412417) есть отчёты о выплате пособий, в частности [д. 28 за 1962 г.](https://gisarchive.nso.ru/archives/suzun/documents/470863723), [д. 30 за 1964 г.](https://gisarchive.nso.ru/archives/suzun/documents/470863774) и [д. 33 за 1967 г.](https://gisarchive.nso.ru/archives/suzun/documents/470863828). Состав приложений неизвестен. Сначала нужно выяснить место хранения алфавита, протоколов и личных дел. Факт получения пособия Евдокией и сохранность дела пока не установлены.
+[Путеводитель, ф. 8](https://guides.rusarchives.ru/funds/105/otdel-socialnogo-obespecheniya-suzunskogo-rayispolkoma-novosibirskoy-oblasti-1945-1991) и [опись 1 из 51 дела](bitki-suzun-benefits.tsv) за 1945–1978 гг. не указывают отдельной серии личных дел матерей. В [описи](https://gisarchive.nso.ru/archives/suzun/inventories/470412417) есть отчёты о выплате пособий, в частности [д. 28 за 1962 г.](https://gisarchive.nso.ru/archives/suzun/documents/470863723), [д. 29 за 1963 г.](https://gisarchive.nso.ru/archives/suzun/documents/470863759), [д. 30 за 1964 г.](https://gisarchive.nso.ru/archives/suzun/documents/470863774) и [д. 33 за 1967 г.](https://gisarchive.nso.ru/archives/suzun/documents/470863828). Состав приложений неизвестен. Сначала нужно выяснить место хранения алфавита, протоколов и личных дел. Факт получения пособия Евдокией и сохранность дела пока не установлены.
 
 ## Какие решения предшествовали наградам
 
