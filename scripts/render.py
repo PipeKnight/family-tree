@@ -1038,6 +1038,30 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                 "paragraphs": list(history[1]),
                 "source": LUKYANOVO_UNIONS_SOURCE,
             }
+        # These two mentions are tentative even though maternity is established.
+        if (ref == "@I28@" and mode == "NAMEONLY" and not node.all("RESN")
+                and names[:1] == ["Евдокия Минеевна Неустроева"]
+                and {"@S5531@", "@S5526@", "@S7130@", "@S5470@", "@S5954@"} <= {
+                    c.value for c in node.all("SOUR") if c.value in sources and not c.all("RESN")
+                }):
+            tree["people"][key]["familyHistory"] = {
+                "paragraphs": [
+                    "Гипотеза. В 1957 году Евдокию Минеевну Неустроеву из Сузунского района "
+                    "наградили медалью материнства II степени за пятерых детей. В 1959 году у Евдокии "
+                    "из Артамонова было уже шестеро детей. В первом указе село не названо.",
+                    "Гипотеза. Под № 314 в списке «Агрофирмы Битки» указана Евдокия Минеевна Неустроева. "
+                    "Возраст и родственники не приведены. Дата публикации не доказывает, что Евдокия "
+                    "была жива в 2012 году.",
+                ],
+                "source": "https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-852-l-219ob/?tbd=437629",
+                "sourceLabel": "ГАНО, Р-1020, оп. 1, д. 852, л. 219 об., п. 91, 26.12.1957",
+                "additionalSources": [
+                    {"source": "https://archportal.nso.ru/dokumenty-i-fayly/r-1020-op-1-d-1086a-l-32ob/?tbd=400151",
+                     "sourceLabel": "ГАНО, Р-1020, оп. 1, д. 1086а, л. 32 об., 14.08.1959"},
+                    {"source": "https://poisk.ngonb.ru/flip/nso/suzun/novaya_zhizn/2012/051/17/",
+                     "sourceLabel": "«Новая жизнь», 20.12.2012, № 51, с. 17"},
+                ],
+            }
         # Neither the commission nor the shop reports give a family identifier.
         if (ref == "@I40@" and mode == "GRANDPARENT" and not node.all("RESN")
                 and names[:1] == ["Людмила Фёдоровна Масленникова"]
