@@ -1310,7 +1310,10 @@ function navLinks(){
   const treeTarget=mode==="tree"||mode==="ancestors" ? selected || homePerson : (!params().has("q") && !params().has("branch") && Object.hasOwn(people,hashId()) ? hashId() : homePerson);
   el("tree-mode").setAttribute("href",viewURL("tree",treeTarget));
   el("ancestors-mode").setAttribute("href",viewURL("ancestors",selected||homePerson));
-  el("list-mode").setAttribute("href",viewURL("list"));
+  // Opening the list from either board must retain the actual selected person.
+  // The list tab itself still offers a way back to the unfiltered directory.
+  const listTarget=(mode==="tree"||mode==="ancestors")&&Object.hasOwn(people,selected)?selected:"";
+  el("list-mode").setAttribute("href",viewURL("list",listTarget));
   el("relationship-mode").setAttribute("href",viewURL("relationship"));
 }
 for(const name of ["tree","ancestors","list","relationship"]){
