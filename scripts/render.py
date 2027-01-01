@@ -1010,21 +1010,31 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                 "source": LUKYANOVO_UNIONS_SOURCE,
             }
         # The newspaper identifies the winner by initials. Family testimony
-        # confirms the position and hobby. Require both unrestricted sources.
+        # confirms the position and hobby. Require all four unrestricted sources.
         if (ref == "@I41@" and mode != "MASKED" and not node.all("RESN")
                 and names[:1] == ["Валерий Валентинович Масленников"]
-                and {"@S8911@", "@S8912@"} <= {
+                and {"@S8911@", "@S8912@", "@S8916@", "@S8917@"} <= {
                     c.value for c in node.all("SOUR") if c.value in sources and not c.all("RESN")
                 }):
             tree["people"][key]["familyHistory"] = {
                 "paragraphs": [
-                    "В 1982 году Валерий разделил первое место на конкурсе «Люблю я рефтинскую землю» "
+                    "Валерий работал начальником смены ЦТАИ Рефтинской ГРЭС и увлекался фотографией. "
+                    "В январе 1980 года газета сообщила о его первой премии на фотоконкурсе. Среди работ "
+                    "Валерия были «Маленький скрипач», «Наташа», «Опасная ситуация» и серия «Школа».",
+                    "В 1982 году на конкурсе «Люблю я рефтинскую землю» Валерий разделил первое место "
                     "с Ю. И. Кадниковым. Жюри отметило чёрно-белые снимки Валерия и цветные снимки Кадникова.",
-                    "В газете указан В. В. Масленников. Семья подтвердила, что Валерий работал "
-                    "начальником смены ЦТАИ Рефтинской ГРЭС и увлекался фотографией.",
+                    "Вернувшись из командировки, Валерий устроил фотовыставку «Вьетнам сегодня». "
+                    "Её около двух месяцев показывали в зимнем саду Дворца культуры Рефтинского, "
+                    "затем в Асбесте. В феврале 1986 года Валерий рассказал там ребятам, "
+                    "как живут их сверстники во Вьетнаме.",
                 ],
-                "source": REFT_PHOTO_SOURCE,
-                "sourceLabel": "«Энергостроитель», 30 декабря 1982 года, с. 2",
+                "source": "https://sukharev-y.ru/wp-content/uploads/2014/09/№1-80.pdf#page=2",
+                "sourceLabel": "«Энергостроитель», 4 января 1980 года, с. 2",
+                "additionalSources": [
+                    {"source": REFT_PHOTO_SOURCE, "sourceLabel": "30 декабря 1982 года, с. 2"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/10-86.pdf#page=2",
+                     "sourceLabel": "7 марта 1986 года, с. 2"},
+                ],
             }
         if death_recorded:
             tree["people"][key]["deathRecorded"] = True

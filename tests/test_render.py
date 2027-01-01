@@ -378,10 +378,14 @@ class RendererTests(unittest.TestCase):
                     "p339": "падчерицами", "p343": "уже после смерти Евдокии"}
         self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected) | {"p45"})
         reft = people["p45"]["familyHistory"]
-        self.assertIn("чёрно-белые", reft["paragraphs"][0])
         self.assertIn("Энергостроитель", reft["sourceLabel"])
-        self.assertTrue(reft["source"].endswith("/53-82.pdf#page=2"))
-        for ref in ("@S8911@", "@S8912@"):
+        self.assertEqual(len(reft["additionalSources"]), 2)
+        for i, (word, page) in enumerate([("Маленький скрипач", "№1-80"), ("чёрно-белые", "53-82"),
+                                          ("Вьетнам сегодня", "10-86")]):
+            self.assertIn(word, reft["paragraphs"][i])
+            link = [reft, *reft["additionalSources"]][i]
+            self.assertTrue(link["source"].endswith(f"/{page}.pdf#page=2"))
+        for ref in ("@S8912@", "@S8916@"):
             without = raw.replace(f"1 SOUR {ref}\n", "")
             self.assertNotIn("familyHistory", snapshot(without)["people"]["p45"])
         for key, wording in expected.items():

@@ -100,7 +100,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .family-history{margin:.8rem 0;padding:.65rem .75rem;border:1px solid var(--line);border-radius:.5rem;font-size:.86rem;line-height:1.45}
 .family-history h4{font-size:.9rem;margin:0 0 .35rem}
 .family-history p{margin:.35rem 0}
-.family-history a{font-size:.8rem}
+.family-history a{display:block;font-size:.8rem}
 .military{margin:.85rem 0 0;padding-top:.7rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
 .military summary{font-size:.95rem;font-weight:720;cursor:pointer}
 .military ol{list-style:none;padding:0;margin:.65rem 0 .25rem .25rem;font-size:.86rem;line-height:1.45}
@@ -620,9 +620,11 @@ function appendFamilyHistory(host,p){
   const section=create("section",undefined,"family-history");
   section.append(create("h4","История семьи"));
   for(const paragraph of p.familyHistory.paragraphs)section.append(create("p",paragraph));
-  const source=create("a",p.familyHistory.sourceLabel || "Выписки из метрик ГАКО");
-  source.setAttribute("href",p.familyHistory.source);
-  section.append(source);
+  for(const item of [p.familyHistory,...(p.familyHistory.additionalSources || [])]){
+    const source=create("a",item.sourceLabel || "Выписки из метрик ГАКО");
+    source.setAttribute("href",item.source);
+    section.append(source);
+  }
   host.append(section);
 }
 function fullProfile(id) {
