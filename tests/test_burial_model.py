@@ -50,10 +50,18 @@ class BurialModelTests(unittest.TestCase):
                 "date": burial, "place": "Калитниковое кладбище, Москва, Московская губерния",
             })
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | lobkovo.keys() | {
+            "p4203",
             "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
             "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996", "p3009",
             "p936", "p1185", "p1333", "p1334", "p1365", "p1639", "p1765", "p1805", "p1807", "p1809", "p1811", "p1892",
             "p3247", "p3254", "p3263", "p3268", "p3272", "p3334", "p3390", "p3515", "p3834", "p3845", "p3893", "p3916", "p3931", "p3937", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
+        })
+        # ЦГА Москвы, 203/780/4402, кадр 473, № 177. Указано только место погребения.
+        self.assertEqual(people["p4203"]["name"], "Иоанн")
+        self.assertEqual(people["p4203"]["death"], {"date": "20 SEP 1913", "place": ""})
+        self.assertEqual(people["p4203"]["burial"], {
+            "date": "21 SEP 1913",
+            "place": "приходское кладбище, село Черкизово, Московский уезд, Московская губерния",
         })
         self.assertEqual(people["p1639"]["name"], "Матвей Иванов")
         self.assertEqual(people["p1639"]["death"], {"date": "22 APR 1783", "place": ""})

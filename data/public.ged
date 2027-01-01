@@ -101677,4 +101677,738 @@
 1 PUBL ЦГА Москвы, ф. 2132, оп. 2, д. 197, кадр 130. Рукопись в Яндекс Поиске по архивам.
 1 NOTE https://ya.ru/archive/catalog/b692bd28-e64b-41af-b530-2e486e4bc893/130
 1 NOTE Виктор, сын Егора Степанова Щербакова и Евдокии Ефимовой. Восприемник Илья Степанов Щербаков.
+0 @I9092@ INDI
+1 NAME Василий Егоров /Катанов/
+2 GIVN Василий Егоров
+2 SURN Катанов
+2 ROMN Vasiliy Egorov /Katanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Egorov
+3 SURN Katanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9027@
+1 SOUR @S9073@
+1 SOUR @S9074@
+1 ASSO @I9096@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9073@
+2 SOUR @S9074@
+2 SOUR @S9075@
+0 @I9093@ INDI
+1 NAME Ирина Тимофеева /Егорова/
+2 TYPE maiden
+2 GIVN Ирина Тимофеева
+2 SURN Егорова
+2 ROMN Irina Timofeyeva /Egorova/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Timofeyeva
+3 SURN Egorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9027@
+1 SOUR @S9073@
+1 SOUR @S9074@
+1 ASSO @I9097@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9073@
+2 SOUR @S9074@
+2 SOUR @S213220017@
+1 ASSO @I9100@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9073@
+2 SOUR @S9074@
+2 SOUR @S5311@
+0 @I9094@ INDI
+1 NAME Егор Филиппов
+2 GIVN Егор Филиппов
+2 ROMN Egor Filippov
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Filippov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9028@
+1 SOUR @S9075@
+1 ASSO @I9108@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9075@
+2 SOUR @S9076@
+2 SOUR @S9077@
+0 @I9095@ INDI
+1 NAME Акилина Егорова
+2 GIVN Акилина Егорова
+2 ROMN Akilina Egorova
+3 TYPE Cyrillic transliteration
+3 GIVN Akilina Egorova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9028@
+1 SOUR @S9075@
+0 @I9096@ INDI
+1 NAME Василий
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+1 NAME Василий Егоров
+2 TYPE aka
+2 GIVN Василий Егоров
+2 ROMN Vasiliy Egorov
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Egorov
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9028@
+1 SOUR @S9075@
+2 PAGE 1898, муж. № 38, 10 и 11 апреля ст. ст., кадр 202
+1 ASSO @I9092@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE Одна деревня, имя и отчество. На день брака Василию из № 38 было 18 лет 9 месяцев 19 дней. В рождении нет фамилии. Нужна выпись из брачного обыска.
+2 SOUR @S9073@
+3 PAGE 1917, л. 151, брак № 10, 29 января ст. ст., кадр 152
+2 SOUR @S9074@
+3 PAGE 1917, брак № 10, 29 января ст. ст., кадр 139
+2 SOUR @S9075@
+3 PAGE 1898, муж. № 38, 10 и 11 апреля ст. ст., кадр 202
+1 BIRT
+2 DATE 22 APR 1898
+2 SOUR @S9075@
+3 PAGE 1898, муж. № 38, 10 и 11 апреля ст. ст., кадр 202
+1 CHR
+2 DATE 23 APR 1898
+2 SOUR @S9075@
+3 PAGE 1898, муж. № 38, 10 и 11 апреля ст. ст., кадр 202
+0 @I9097@ INDI
+1 NAME Ирина Тимофеева /Ротанова/
+2 GIVN Ирина Тимофеева
+2 SURN Ротанова
+2 ROMN Irina Timofeyeva /Rotanova/
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Timofeyeva
+3 SURN Rotanova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S213220017@
+1 ASSO @I9093@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9073@
+2 SOUR @S9074@
+2 SOUR @S213220017@
+0 @I9098@ INDI
+1 NAME Тимофей Назаров
+2 GIVN Тимофей Назаров
+2 ROMN Timofey Nazarov
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Nazarov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9029@
+1 SOUR @S5311@
+0 @I9099@ INDI
+1 NAME Евдокия
+2 GIVN Евдокия
+2 ROMN Evdokiya
+3 TYPE Cyrillic transliteration
+3 GIVN Evdokiya
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9029@
+1 SOUR @S5311@
+0 @I9100@ INDI
+1 NAME Ирина
+2 GIVN Ирина
+2 ROMN Irina
+3 TYPE Cyrillic transliteration
+3 GIVN Irina
+1 NAME Ирина Тимофеева
+2 TYPE aka
+2 GIVN Ирина Тимофеева
+2 ROMN Irina Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Timofeyeva
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9029@
+1 SOUR @S5311@
+2 PAGE 1899, жен. № 10, 9 и 10 апреля ст. ст., кадр 142. По выписке проекта.
+1 ASSO @I9093@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 NOTE В Лукьянове в пределах одного года от указанного возраста подходит по имени и отчеству одна девочка. Ей не хватало 70 дней до 18 лет. Чтение Иванов? у отца расходится с фамилией невесты. Сверить второй экземпляр и обыск.
+2 SOUR @S9073@
+3 PAGE 1917, л. 151, брак № 10, 29 января ст. ст., кадр 152
+2 SOUR @S9074@
+3 PAGE 1917, брак № 10, 29 января ст. ст., кадр 139
+2 SOUR @S5311@
+3 PAGE 1899, жен. № 10, 9 и 10 апреля ст. ст., кадр 142. По выписке проекта.
+1 BIRT
+2 DATE 21 APR 1899
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5311@
+3 PAGE 1899, жен. № 10, 9 и 10 апреля ст. ст., кадр 142. По выписке проекта.
+1 CHR
+2 DATE 22 APR 1899
+2 PLAC село Лукьяново, Ильинская волость, Боровский уезд, Калужская губерния
+2 SOUR @S5311@
+3 PAGE 1899, жен. № 10, 9 и 10 апреля ст. ст., кадр 142. По выписке проекта.
+0 @I9101@ INDI
+1 NAME Тимофей Петров /Горячев/
+2 GIVN Тимофей Петров
+2 SURN Горячев
+2 ROMN Timofey Petrov /Goryachev/
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Petrov
+3 SURN Goryachev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9030@
+1 SOUR @S9078@
+1 SOUR @S9079@
+1 SOUR @S9080@
+1 SOUR @S9081@
+1 SOUR @S9082@
+1 SOUR @S9083@
+1 SOUR @S9084@
+1 ASSO @I9107@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S9083@
+2 SOUR @S9084@
+2 SOUR @S9081@
+2 SOUR @S9082@
+0 @I9102@ INDI
+1 NAME Анна Филиппова
+2 GIVN Анна Филиппова
+2 ROMN Anna Filippova
+3 TYPE Cyrillic transliteration
+3 GIVN Anna Filippova
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9030@
+1 SOUR @S9078@
+1 SOUR @S9079@
+1 SOUR @S9081@
+1 SOUR @S9082@
+0 @I9103@ INDI
+1 NAME Василий
+2 GIVN Василий
+2 ROMN Vasiliy
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy
+1 NAME Василий Тимофеев
+2 TYPE aka
+2 GIVN Василий Тимофеев
+2 ROMN Vasiliy Timofeyev
+3 TYPE Cyrillic transliteration
+3 GIVN Vasiliy Timofeyev
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9030@
+1 SOUR @S9078@
+2 PAGE 1908, муж. № 6, 14 и 15 января ст. ст., кадр 211
+1 BIRT
+2 DATE 27 JAN 1908
+2 SOUR @S9078@
+3 PAGE 1908, муж. № 6, 14 и 15 января ст. ст., кадр 211
+1 CHR
+2 DATE 28 JAN 1908
+2 SOUR @S9078@
+3 PAGE 1908, муж. № 6, 14 и 15 января ст. ст., кадр 211
+0 @I9104@ INDI
+1 NAME Иоанн
+2 GIVN Иоанн
+2 ROMN Ioann
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann
+1 NAME Иоанн Тимофеев
+2 TYPE aka
+2 GIVN Иоанн Тимофеев
+2 ROMN Ioann Timofeyev
+3 TYPE Cyrillic transliteration
+3 GIVN Ioann Timofeyev
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9030@
+1 SOUR @S9079@
+2 PAGE 1913, муж. № 123, 9 и 12 июня ст. ст., кадр 301
+1 SOUR @S9080@
+2 PAGE 1913, смерть № 177, 7 и 8 сентября ст. ст., кадр 473
+1 BIRT
+2 DATE 22 JUN 1913
+2 SOUR @S9079@
+3 PAGE 1913, муж. № 123, 9 и 12 июня ст. ст., кадр 301
+1 CHR
+2 DATE 25 JUN 1913
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9079@
+3 PAGE 1913, муж. № 123, 9 и 12 июня ст. ст., кадр 301
+1 DEAT
+2 DATE 20 SEP 1913
+2 CAUS От коклюша
+2 SOUR @S9080@
+3 PAGE 1913, смерть № 177, 7 и 8 сентября ст. ст., кадр 473
+2 NOTE В записи три месяца. От 9 июня до 7 сентября ст. ст. прошло 90 дней. Василий в подписи священника, имя ребёнка Иоанн.
+1 BURI
+2 DATE 21 SEP 1913
+2 PLAC приходское кладбище, село Черкизово, Московский уезд, Московская губерния
+0 @I9105@ INDI
+1 NAME Александра
+2 GIVN Александра
+2 ROMN Aleksandra
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra
+1 NAME Александра Тимофеева
+2 TYPE aka
+2 GIVN Александра Тимофеева
+2 ROMN Aleksandra Timofeyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksandra Timofeyeva
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9030@
+1 SOUR @S9081@
+2 PAGE 1915, жен. № 97, 5 и 6 апреля ст. ст., кадр 47
+1 SOUR @S9082@
+2 PAGE 1915, жен. № 97, 5 и 6 апреля ст. ст., кадр 48
+1 BIRT
+2 DATE 18 APR 1915
+2 SOUR @S9081@
+3 PAGE 1915, жен. № 97, 5 и 6 апреля ст. ст., кадр 47
+2 SOUR @S9082@
+3 PAGE 1915, жен. № 97, 5 и 6 апреля ст. ст., кадр 48
+1 CHR
+2 DATE 19 APR 1915
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9081@
+3 PAGE 1915, жен. № 97, 5 и 6 апреля ст. ст., кадр 47
+2 SOUR @S9082@
+3 PAGE 1915, жен. № 97, 5 и 6 апреля ст. ст., кадр 48
+0 @I9106@ INDI
+1 NAME Алексей Павлов
+2 GIVN Алексей Павлов
+2 ROMN Aleksey Pavlov
+3 TYPE Cyrillic transliteration
+3 GIVN Aleksey Pavlov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9031@
+1 SOUR @S9083@
+1 SOUR @S9084@
+1 SOUR @S9081@
+1 SOUR @S9082@
+0 @I9107@ INDI
+1 NAME Аксиния Петрова /Горячева/
+2 TYPE maiden
+2 GIVN Аксиния Петрова
+2 SURN Горячева
+2 ROMN Aksiniya Petrova /Goryacheva/
+3 TYPE Cyrillic transliteration
+3 GIVN Aksiniya Petrova
+3 SURN Goryacheva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9031@
+1 SOUR @S9083@
+1 SOUR @S9084@
+1 ASSO @I9101@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S9083@
+2 SOUR @S9084@
+2 SOUR @S9081@
+2 SOUR @S9082@
+0 @I9108@ INDI
+1 NAME Егор Филиппов /Катанов/
+2 GIVN Егор Филиппов
+2 SURN Катанов
+2 ROMN Egor Filippov /Katanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Egor Filippov
+3 SURN Katanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9076@
+1 SOUR @S9077@
+1 ASSO @I9094@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9075@
+2 SOUR @S9076@
+2 SOUR @S9077@
+0 @I9109@ INDI
+1 NAME Феодор Тимофеев /Зотов/
+2 GIVN Феодор Тимофеев
+2 SURN Зотов
+2 ROMN Feodor Timofeyev /Zotov/
+3 TYPE Cyrillic transliteration
+3 GIVN Feodor Timofeyev
+3 SURN Zotov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9032@
+1 SOUR @S2037804402406@
+1 SOUR @S9085@
+1 SOUR @S9086@
+1 ASSO @I9112@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S2037804402406@
+2 SOUR @S9086@
+0 @I9110@ INDI
+1 NAME Екатерина Васильева
+2 GIVN Екатерина Васильева
+2 ROMN Ekaterina Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Ekaterina Vasilyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9032@
+1 SOUR @S2037804402406@
+1 SOUR @S9085@
+0 @I9111@ INDI
+1 NAME Николай
+2 GIVN Николай
+2 ROMN Nikolay
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay
+1 NAME Николай Феодоров
+2 TYPE aka
+2 GIVN Николай Феодоров
+2 ROMN Nikolay Feodorov
+3 TYPE Cyrillic transliteration
+3 GIVN Nikolay Feodorov
+2 NOTE Отчество по имени отца в записи о рождении.
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 FAMC @F9032@
+1 SOUR @S9085@
+2 PAGE 1916, муж. № 76, 15 и 24 апреля ст. ст., кадр 53
+1 BIRT
+2 DATE 28 APR 1916
+2 SOUR @S9085@
+3 PAGE 1916, муж. № 76, 15 и 24 апреля ст. ст., кадр 53
+1 CHR
+2 DATE 7 MAY 1916
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9085@
+3 PAGE 1916, муж. № 76, 15 и 24 апреля ст. ст., кадр 53
+0 @I9112@ INDI
+1 NAME Сергей Тимофеев /Зотов/
+2 GIVN Сергей Тимофеев
+2 SURN Зотов
+2 ROMN Sergey Timofeyev /Zotov/
+3 TYPE Cyrillic transliteration
+3 GIVN Sergey Timofeyev
+3 SURN Zotov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9033@
+1 SOUR @S9086@
+1 SOUR @S9073@
+1 SOUR @S9074@
+1 ASSO @I9109@
+2 RELA Possible kinship
+2 _HYPOTHESIS KINSHIP
+2 SOUR @S2037804402406@
+2 SOUR @S9086@
+0 @I9113@ INDI
+1 NAME Евгения Иванова /Толкачева/
+2 TYPE maiden
+2 GIVN Евгения Иванова
+2 SURN Толкачева
+2 ROMN Evgeniya Ivanova /Tolkacheva/
+3 TYPE Cyrillic transliteration
+3 GIVN Evgeniya Ivanova
+3 SURN Tolkacheva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9033@
+1 SOUR @S9086@
+0 @I9114@ INDI
+1 NAME Степан Петров /Котанов/
+2 GIVN Степан Петров
+2 SURN Котанов
+2 ROMN Stepan Petrov /Kotanov/
+3 TYPE Cyrillic transliteration
+3 GIVN Stepan Petrov
+3 SURN Kotanov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9034@
+1 SOUR @S9087@
+1 SOUR @S9088@
+0 @I9115@ INDI
+1 NAME Ирина Васильева
+2 GIVN Ирина Васильева
+2 ROMN Irina Vasilyeva
+3 TYPE Cyrillic transliteration
+3 GIVN Irina Vasilyeva
+1 SEX F
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 FAMS @F9034@
+1 SOUR @S9087@
+1 SOUR @S9088@
+0 @F9027@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9092@
+1 WIFE @I9093@
+1 MARR
+2 DATE 11 FEB 1917
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9073@
+3 PAGE 1917, л. 151, брак № 10, 29 января ст. ст., кадр 152
+2 SOUR @S9074@
+3 PAGE 1917, брак № 10, 29 января ст. ст., кадр 139
+2 NOTE Ильинская церковь. 29.01.1917 ст. ст.
+1 SOUR @S9073@
+2 PAGE 1917, л. 151, брак № 10, 29 января ст. ст., кадр 152
+1 SOUR @S9074@
+2 PAGE 1917, брак № 10, 29 января ст. ст., кадр 139
+1 NOTE Василий из Блозневой Смолинской волости Верейского уезда, первый брак, 18 лет 9 месяцев. Ирина, девица из села Лукьянова Ильинской волости Боровского уезда, 18 лет. По жениху Сергей Тимофеев Зотов и Михаил Иванов Язвин.
+0 @F9028@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9094@
+1 WIFE @I9095@
+1 CHIL @I9096@
+2 SOUR @S9075@
+3 PAGE 1898, муж. № 38, 10 и 11 апреля ст. ст., кадр 202
+1 SOUR @S9075@
+2 PAGE 1898, муж. № 38, 10 и 11 апреля ст. ст., кадр 202
+1 NOTE Егор Филиппов из Блознева и его законная жена Акилина Егорова. Фамилии в записи нет.
+0 @F9029@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9098@
+1 WIFE @I9099@
+1 CHIL @I9100@
+2 SOUR @S5311@
+3 PAGE 1899, жен. № 10, 9 и 10 апреля ст. ст., кадр 142. По выписке проекта.
+1 SOUR @S5311@
+2 PAGE 1899, жен. № 10, 9 и 10 апреля ст. ст., кадр 142. По выписке проекта.
+1 NOTE По выписке о рождении Ирины в Лукьянове. У отца «Тимофей Назаров Иванов?», у матери «Евдокия Иванова?». Обе спорные части сохранены только здесь. Сверить Ф-33/6/1359, жен. № 10.
+0 @F9030@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9101@
+1 WIFE @I9102@
+1 CHIL @I9103@
+2 SOUR @S9078@
+3 PAGE 1908, муж. № 6, 14 и 15 января ст. ст., кадр 211
+1 CHIL @I9104@
+2 SOUR @S9079@
+3 PAGE 1913, муж. № 123, 9 и 12 июня ст. ст., кадр 301
+1 CHIL @I9105@
+2 SOUR @S9081@
+3 PAGE 1915, жен. № 97, 5 и 6 апреля ст. ст., кадр 47
+2 SOUR @S9082@
+3 PAGE 1915, жен. № 97, 5 и 6 апреля ст. ст., кадр 48
+1 SOUR @S9078@
+2 PAGE 1908, муж. № 6, 14 и 15 января ст. ст., кадр 211
+1 SOUR @S9079@
+2 PAGE 1913, муж. № 123, 9 и 12 июня ст. ст., кадр 301
+1 SOUR @S9081@
+2 PAGE 1915, жен. № 97, 5 и 6 апреля ст. ст., кадр 47
+1 SOUR @S9082@
+2 PAGE 1915, жен. № 97, 5 и 6 апреля ст. ст., кадр 48
+1 NOTE Тимофей Петров Горячев из Блознева и законная жена Анна Филиппова. У Иоанна крёстный Илья Степанов Щербаков из Башкардовой. У Александры Алексей Павлов из Бородулина.
+0 @F9031@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9106@
+1 WIFE @I9107@
+1 MARR
+2 DATE 28 FEB 1910
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9083@
+3 PAGE 1910, брак № 36, 15 февраля ст. ст., кадр 154
+2 SOUR @S9084@
+3 PAGE 1910, брак № 36, 15 февраля ст. ст., кадр 448
+2 NOTE Ильинская церковь. 15.02.1910 ст. ст.
+1 SOUR @S9083@
+2 PAGE 1910, брак № 36, 15 февраля ст. ст., кадр 154
+1 SOUR @S9084@
+2 PAGE 1910, брак № 36, 15 февраля ст. ст., кадр 448
+1 NOTE Жених из Бородулина Баскаковской волости Сычёвского уезда. Невеста из Блозневой, Аксиния в одном экземпляре и Ксения в другом. Оба по 21 году, первый брак. Поручитель Тимофей Петров Горячев.
+0 @F9032@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9109@
+1 WIFE @I9110@
+1 MARR
+2 DATE 23 NOV 1913
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S2037804402406@
+3 PAGE 1913, брак № 123, 10 ноября ст. ст., кадр 406
+2 NOTE Ильинская церковь. 10.11.1913 ст. ст.
+1 CHIL @I9111@
+2 SOUR @S9085@
+3 PAGE 1916, муж. № 76, 15 и 24 апреля ст. ст., кадр 53
+1 SOUR @S2037804402406@
+2 PAGE 1913, брак № 123, 10 ноября ст. ст., кадр 406
+1 SOUR @S9085@
+2 PAGE 1916, муж. № 76, 15 и 24 апреля ст. ст., кадр 53
+1 NOTE Жених из села Красного Венёвского уезда, 22 года. Невеста из села Холмец Волоколамского уезда, 17 лет. По жениху Феодор Константинов Ломанов, по невесте Константин Иванов Мельников из Блозневой.
+0 @F9033@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9112@
+1 WIFE @I9113@
+1 MARR
+2 DATE 10 FEB 1918
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9086@
+3 PAGE 1918, л. 152, брак № 33, 28 января ст. ст., кадр 153
+2 NOTE Ильинская церковь. 28.01.1918 ст. ст.
+1 SOUR @S9086@
+2 PAGE 1918, л. 152, брак № 33, 28 января ст. ст., кадр 153
+1 NOTE Жених из села Красного Венёвского уезда. Невеста из Медыни. Оба по 19 лет, первый брак. По жениху Феодор Тимофеев Зотов из того же села.
+0 @F9034@ FAM
+1 _STATUS CONFIRMED
+1 HUSB @I9114@
+1 WIFE @I9115@
+1 MARR
+2 DATE 4 FEB 1917
+2 PLAC село Черкизово, Московский уезд, Московская губерния
+2 SOUR @S9087@
+3 PAGE 1917, брак № 6, 22 января ст. ст., кадр 137
+2 SOUR @S9088@
+3 PAGE 1917, брак № 6, 22 января ст. ст., кадр 150
+2 NOTE Ильинская церковь. 22.01.1917 ст. ст.
+1 SOUR @S9087@
+2 PAGE 1917, брак № 6, 22 января ст. ст., кадр 137
+1 SOUR @S9088@
+2 PAGE 1917, брак № 6, 22 января ст. ст., кадр 150
+1 NOTE Степан из Блозневой, невеста из села Смолинского. Чтение фамилии невесты «Чканикова» требует проверки. Отличать от Ирины Тимофеевой Егоровой из Лукьянова в № 10.
+0 @S9073@ SOUR
+1 TITL ЦГА Москвы. 1917, л. 151, брак № 10, 29 января ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 4921, кадр 152. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/04e71e75-78d4-4777-a753-ac6ae603baa4/152
+1 NOTE Василий Егоров Катанов из Блозневой, 18 лет 9 месяцев, и девица Ирина Тимофеева Егорова из Лукьянова, 18 лет. По жениху Сергей Тимофеев Зотов и Михаил Иванов Язвин.
+0 @S9074@ SOUR
+1 TITL ЦГА Москвы. 1917, брак № 10, 29 января ст. ст.
+1 PUBL ЦГА Москвы, ф. 2132, оп. 2, д. 199, кадр 139. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/19875a8d-b1d2-4ec0-b985-ed9ea267ac6a/139
+1 NOTE Второй экземпляр венчания Катанова и Егоровой. В графах возраста годы и месяцы. В машинной расшифровке у невесты ошибочно месяцы.
+0 @S9075@ SOUR
+1 TITL ЦГА Москвы. 1898, муж. № 38, 10 и 11 апреля ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 2022, кадр 202. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/502c3201-6077-49d9-94e3-ac89633a4f06/202
+1 NOTE Василий, сын Егора Филиппова из Блознева и Акилины Егоровой. Фамилия не названа. Месяц с кадра 200, продолжение на кадре 201.
+1 NOTE https://ya.ru/archive/catalog/502c3201-6077-49d9-94e3-ac89633a4f06/200
+1 NOTE https://ya.ru/archive/catalog/502c3201-6077-49d9-94e3-ac89633a4f06/201
+0 @S9076@ SOUR
+1 TITL ЦГА Москвы. 1882, крещение Николая, 16 и 17 октября ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 777, д. 48, кадр 45. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/38b69f67-5a3a-421a-9c47-05553afd896a/45
+1 NOTE У Николая Юшкова восприемник из Блознева Егор Филиппов Катанов. В графе его волость записана иначе, чем в 1917 году.
+0 @S9077@ SOUR
+1 TITL ЦГА Москвы. 1882, крещение Николая, 16 и 17 октября ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 1306, кадр 156. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/302bfc4d-5fc2-4793-bd05-3a8821870fa4/156
+1 NOTE Второй экземпляр. У восприемника читается Котанов. См. строку Николая, следующая строка относится к Елизавете.
+0 @S9078@ SOUR
+1 TITL ЦГА Москвы. 1908, муж. № 6, 14 и 15 января ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 3799, кадр 211. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/8c99e0d7-e9eb-456b-ac03-670a85470ca2/211
+1 NOTE Василий, сын Тимофея Петрова Горячева и Анны Филипповой. Блознево. Январь с кадра 210.
+1 NOTE https://ya.ru/archive/catalog/8c99e0d7-e9eb-456b-ac03-670a85470ca2/210
+0 @S9079@ SOUR
+1 TITL ЦГА Москвы. 1913, муж. № 123, 9 и 12 июня ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 4402, кадр 301. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/439df4f7-fe9d-4772-8224-606224caf556/301
+1 NOTE Иоанн, сын Тимофея Петрова Горячева и Анны Филипповой. Восприемник Илья Степанов Щербаков из Башкардовой.
+0 @S9080@ SOUR
+1 TITL ЦГА Москвы. 1913, смерть № 177, 7 и 8 сентября ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 4402, кадр 473. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/439df4f7-fe9d-4772-8224-606224caf556/473
+1 NOTE Иоанн, сын Тимофея Петрова Горячева из Блознева. Три месяца, от коклюша. Василий в подписи священника.
+0 @S9081@ SOUR
+1 TITL ЦГА Москвы. 1915, жен. № 97, 5 и 6 апреля ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 4919, кадр 47. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/44484f54-f1b2-4a75-bed9-1465c7f98f44/47
+1 NOTE Александра, дочь Тимофея Горячева и Анны Филипповой. Восприемник Алексей Павлов из Бородулина.
+0 @S9082@ SOUR
+1 TITL ЦГА Москвы. 1915, жен. № 97, 5 и 6 апреля ст. ст.
+1 PUBL ЦГА Москвы, ф. 2132, оп. 2, д. 198, кадр 48. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/f39c779b-1485-4809-94a6-5ef9185c0493/48
+1 NOTE Второй экземпляр. Родители и восприемник те же. Паспортная помета № 2900 от 28 декабря 1914 года.
+0 @S9083@ SOUR
+1 TITL ЦГА Москвы. 1910, брак № 36, 15 февраля ст. ст.
+1 PUBL ЦГА Москвы, ф. 2132, оп. 2, д. 193, кадр 154. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/136509b3-0995-4fd4-bbf2-71ee2de5ee10/154
+1 NOTE Алексей Павлов из Бородулина и Аксиния Петрова Горячева из Блозневой. Поручитель по невесте Тимофей Петров Горячев.
+0 @S9084@ SOUR
+1 TITL ЦГА Москвы. 1910, брак № 36, 15 февраля ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 4009, кадр 448. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/2a6cb2c6-0fd0-48a3-aa59-3db5b7789e92/448
+1 NOTE Второй экземпляр. Невеста Ксения Петрова Горячева. Оба супруга вступают в первый брак в 21 год.
+0 @S9085@ SOUR
+1 TITL ЦГА Москвы. 1916, муж. № 76, 15 и 24 апреля ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 4920, кадр 53. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/4e5622b1-e933-44a2-950d-e8e4b938bcda/53
+1 NOTE Николай, сын Феодора Тимофеева Зотова из села Красного и Екатерины Васильевой.
+0 @S9086@ SOUR
+1 TITL ЦГА Москвы. 1918, л. 152, брак № 33, 28 января ст. ст.
+1 PUBL ЦГА Москвы, ф. 2132, оп. 2, д. 200, кадр 153. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/e66588fb-fa76-4920-a205-c5b2685f8648/153
+1 NOTE Сергей Тимофеев Зотов и Евгения Иванова Толкачева. Поручитель Феодор Тимофеев Зотов из того же села Красного. Номер проверен по ряду 31–34.
+1 NOTE https://ya.ru/archive/catalog/e66588fb-fa76-4920-a205-c5b2685f8648/154
+0 @S9087@ SOUR
+1 TITL ЦГА Москвы. 1917, брак № 6, 22 января ст. ст.
+1 PUBL ЦГА Москвы, ф. 2132, оп. 2, д. 199, кадр 137. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/19875a8d-b1d2-4ec0-b985-ed9ea267ac6a/137
+1 NOTE Степан Петров Котанов из Блозневой и Ирина Васильева из села Смолинского. Другая пара.
+0 @S9088@ SOUR
+1 TITL ЦГА Москвы. 1917, брак № 6, 22 января ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 4921, кадр 150. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/04e71e75-78d4-4777-a753-ac6ae603baa4/150
+1 NOTE Второй экземпляр. Отчество невесты Васильева, жених Степан Петров Котанов.
 0 TRLR
