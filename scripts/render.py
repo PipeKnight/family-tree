@@ -1009,6 +1009,33 @@ def build_data(roots, public=False, bookmarks=None, *, include_ancestors=False):
                 "paragraphs": list(history[1]),
                 "source": LUKYANOVO_UNIONS_SOURCE,
             }
+        # Neither the commission nor the shop reports give a family identifier.
+        if (ref == "@I40@" and mode == "GRANDPARENT" and not node.all("RESN")
+                and names[:1] == ["Людмила Фёдоровна Масленникова"]
+                and {"@S8918@", "@S8919@", "@S8920@", "@S8921@"} <= {
+                    c.value for c in node.all("SOUR") if c.value in sources and not c.all("RESN")
+                }):
+            tree["people"][key]["familyHistory"] = {
+                "paragraphs": [
+                    "Гипотеза. В решении Асбестовского горисполкома от 26 января 1989 года среди членов "
+                    "комиссии участка № 125/293 указана Людмила Федоровна Масленникова, инженер "
+                    "Рефтинской ГРЭС. На этой же станции работал Валерий. Проверить совпадение "
+                    "помогут дата рождения или девичья фамилия инженера.",
+                    "В декабре 1988 года газета упомянула Л. Ф. Масленникову в электроцехе. В июне и сентябре "
+                    "1989 года её назвали председателем цехкома. По инициалам нельзя установить, "
+                    "была ли она тем самым инженером.",
+                ],
+                "source": "https://sukharev-y.ru/wp-content/uploads/2014/10/6-89.pdf#page=2",
+                "sourceLabel": "«Огни Рефта», 10 февраля 1989 года, с. 2",
+                "additionalSources": [
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/51-88.pdf#page=1",
+                     "sourceLabel": "23 декабря 1988 года, с. 1"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/27-89.pdf#page=1",
+                     "sourceLabel": "30 июня 1989 года, с. 1"},
+                    {"source": "https://sukharev-y.ru/wp-content/uploads/2014/10/40-89.pdf#page=1",
+                     "sourceLabel": "29 сентября 1989 года, с. 1"},
+                ],
+            }
         # The newspaper identifies the winner by initials. Family testimony
         # confirms the position and hobby. Require all four unrestricted sources.
         if (ref == "@I41@" and mode != "MASKED" and not node.all("RESN")

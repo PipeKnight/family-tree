@@ -376,7 +376,13 @@ class RendererTests(unittest.TestCase):
         expected = {"p7": "Степан Барышников стал отчимом", "p182": "Степан Барышников стал отчимом",
                     "p181": "отчимом", "p331": "обвенчались 22 января 1897 года",
                     "p339": "падчерицами", "p343": "уже после смерти Евдокии"}
-        self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected) | {"p45"})
+        self.assertEqual({key for key, p in people.items() if "familyHistory" in p}, set(expected) | {"p44", "p45"})
+        engineer = people["p44"]["familyHistory"]
+        self.assertTrue(engineer["paragraphs"][0].startswith("Гипотеза."))
+        self.assertIn("125/293", engineer["paragraphs"][0])
+        self.assertIn("По инициалам нельзя", engineer["paragraphs"][1])
+        self.assertEqual([link["source"].rsplit("/", 1)[1] for link in [engineer, *engineer["additionalSources"]]],
+                         ["6-89.pdf#page=2", "51-88.pdf#page=1", "27-89.pdf#page=1", "40-89.pdf#page=1"])
         reft = people["p45"]["familyHistory"]
         self.assertIn("Энергостроитель", reft["sourceLabel"])
         self.assertEqual(len(reft["additionalSources"]), 2)
@@ -385,9 +391,11 @@ class RendererTests(unittest.TestCase):
             self.assertIn(word, reft["paragraphs"][i])
             link = [reft, *reft["additionalSources"]][i]
             self.assertTrue(link["source"].endswith(f"/{page}.pdf#page=2"))
-        for ref in ("@S8912@", "@S8916@"):
-            without = raw.replace(f"1 SOUR {ref}\n", "")
-            self.assertNotIn("familyHistory", snapshot(without)["people"]["p45"])
+        for ref, lead in (("@S8912@", "@S8918@"), ("@S8916@", "@S8921@")):
+            without = raw.replace(f"1 SOUR {ref}\n", "").replace(f"1 SOUR {lead}\n", "")
+            remaining = snapshot(without)["people"]
+            for key in ("p44", "p45"):
+                self.assertNotIn("familyHistory", remaining[key])
         for key, wording in expected.items():
             history = people[key]["familyHistory"]
             self.assertIn(wording, " ".join(history["paragraphs"]))
