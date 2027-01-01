@@ -99842,6 +99842,22 @@
 1 FAMS @F9010@
 1 SOUR @S9040@
 1 SOUR @S5261@
+1 ASSO @I9116@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9090@
+2 SOUR @S9092@
+2 SOUR @S9094@
+2 SOUR @S9040@
+1 ASSO @I9038@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9041@
+2 SOUR @S9042@
+2 SOUR @S9040@
+2 SOUR @S9090@
+2 SOUR @S9092@
+2 SOUR @S9094@
 0 @I9036@ INDI
 1 NAME Евдокия Алексеева
 2 GIVN Евдокия Алексеева
@@ -99855,6 +99871,15 @@
 1 FAMS @F9010@
 1 SOUR @S9040@
 1 SOUR @S5261@
+1 ASSO @I9039@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9041@
+2 SOUR @S9042@
+2 SOUR @S9040@
+2 SOUR @S9090@
+2 SOUR @S9092@
+2 SOUR @S9094@
 0 @I9037@ INDI
 1 NAME Евдокия Тимофеева
 2 GIVN Евдокия Тимофеева
@@ -99920,6 +99945,28 @@
 1 FAMS @F9011@
 1 SOUR @S9041@
 1 SOUR @S5011@
+1 ASSO @I9116@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9090@
+2 SOUR @S9092@
+2 SOUR @S9094@
+2 SOUR @S9041@
+2 SOUR @S9042@
+1 ASSO @I9117@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9089@
+2 SOUR @S9041@
+1 ASSO @I9035@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9041@
+2 SOUR @S9042@
+2 SOUR @S9040@
+2 SOUR @S9090@
+2 SOUR @S9092@
+2 SOUR @S9094@
 0 @I9039@ INDI
 1 NAME Евдокия Алексеева
 2 GIVN Евдокия Алексеева
@@ -99933,6 +99980,15 @@
 1 FAMS @F9011@
 1 SOUR @S9041@
 1 SOUR @S5011@
+1 ASSO @I9036@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9041@
+2 SOUR @S9042@
+2 SOUR @S9040@
+2 SOUR @S9090@
+2 SOUR @S9092@
+2 SOUR @S9094@
 0 @I9040@ INDI
 1 NAME Параскева Тимофеева
 2 GIVN Параскева Тимофеева
@@ -102411,4 +102467,103 @@
 1 PUBL ЦГА Москвы, ф. 203, оп. 780, д. 4921, кадр 150. Рукопись в Яндекс Поиске по архивам.
 1 NOTE https://ya.ru/archive/catalog/04e71e75-78d4-4777-a753-ac6ae603baa4/150
 1 NOTE Второй экземпляр. Отчество невесты Васильева, жених Степан Петров Котанов.
+0 @I9116@ INDI
+1 NAME Тимофей Лазарев /Егоров/
+2 GIVN Тимофей Лазарев
+2 SURN Егоров
+2 ROMN Timofey Lazarev /Egorov/
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Lazarev
+3 SURN Egorov
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9090@
+1 SOUR @S9091@
+1 SOUR @S9092@
+1 SOUR @S9093@
+1 SOUR @S9094@
+1 SOUR @S9095@
+1 ASSO @I9038@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9090@
+2 SOUR @S9092@
+2 SOUR @S9094@
+2 SOUR @S9041@
+2 SOUR @S9042@
+1 ASSO @I9035@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9090@
+2 SOUR @S9092@
+2 SOUR @S9094@
+2 SOUR @S9040@
+1 ASSO @I9117@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9089@
+2 SOUR @S9090@
+2 SOUR @S9092@
+2 SOUR @S9094@
+0 @I9117@ INDI
+1 NAME Тимофей Лазарев
+2 GIVN Тимофей Лазарев
+2 ROMN Timofey Lazarev
+3 TYPE Cyrillic transliteration
+3 GIVN Timofey Lazarev
+1 SEX M
+1 _STATUS CONFIRMED
+1 _PUBLIC Y
+1 _PUBLIC_MODE NAMEONLY
+1 SOUR @S9089@
+1 ASSO @I9038@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9089@
+2 SOUR @S9041@
+1 ASSO @I9116@
+2 RELA Possible identity match
+2 _HYPOTHESIS IDENTITY
+2 SOUR @S9089@
+2 SOUR @S9090@
+2 SOUR @S9092@
+2 SOUR @S9094@
+0 @S9089@ SOUR
+1 TITL Богородице-Рождественская церковь на Бутырках. 1900, исповедная ведомость, муж. № 212
+1 PUBL ЦГА Москвы, ф. 2124, оп. 1, д. 399, кадр 21. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/a4a609f4-5c57-4019-81a7-9807857c25f3/21
+1 NOTE Боровский уезд, Ильинская волость, село Лукьяново. Тимофей Лазарев. В строке 34 года, в поисковой выдаче 24. Фамилии и семьи нет. Начало ведомости на кадре 3.
+1 NOTE https://ya.ru/archive/catalog/a4a609f4-5c57-4019-81a7-9807857c25f3/3
+0 @S9090@ SOUR
+1 TITL Богородице-Рождественская церковь на Бутырках. 1907, муж. № 175, 10 и 12 июня ст. ст.
+1 PUBL ЦГА Москвы, ф. 2124, оп. 2, д. 12, кадр 104. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/dc2a45c0-7ce1-4b5c-b3bf-0f68fa27c365/104
+1 NOTE Крещение Павла у Акилины Пименовой Глебовой. Восприемники Тимофей Лазарев Егоров из Лукьянова и Агриппина Сергеева Павлова.
+0 @S9091@ SOUR
+1 TITL Богородице-Рождественская церковь на Бутырках. 1907, муж. № 175, 10 и 12 июня ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 782, д. 297, кадр 118. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/ccd01b80-a1a2-4edd-a637-6bc5535063fc/118
+1 NOTE Второй экземпляр той же записи. У восприемника читается Лазарев Егоров.
+0 @S9092@ SOUR
+1 TITL Богородице-Рождественская церковь на Бутырках. 1909, муж. № 243, 30 августа и 6 сентября ст. ст.
+1 PUBL ЦГА Москвы, ф. 2124, оп. 2, д. 14, кадр 142. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/ba746450-54cd-4fac-a37e-5c42246b9063/142
+1 NOTE Крещение Александра у Николая Иванова Кроткова и Евдокии Ивановой. Восприемник Тимофей Лазарев Егоров из Лукьянова.
+0 @S9093@ SOUR
+1 TITL Богородице-Рождественская церковь на Бутырках. 1909, муж. № 243, 30 августа и 6 сентября ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 782, д. 316, кадр 134. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/eed8ddb4-0f9a-4bb4-841b-516553654815/134
+1 NOTE Второй экземпляр записи. Полное имя и село восприемника те же.
+0 @S9094@ SOUR
+1 TITL Богородице-Рождественская церковь на Бутырках. 1910, муж. № 203, 19 и 24 июня ст. ст.
+1 PUBL ЦГА Москвы, ф. 2124, оп. 2, д. 15, кадр 125. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/36106625-4790-431c-95c1-509d8c4fec17/125
+1 NOTE Крещение Сергия у Ивана Ильина Исаичева и Пелагии Георгиевой. Восприемники Тимофей Лазарев Егоров из Лукьянова и Параскева Матвеева Колоскова. Их брак здесь не указан.
+0 @S9095@ SOUR
+1 TITL Богородице-Рождественская церковь на Бутырках. 1910, муж. № 203, 19 и 24 июня ст. ст.
+1 PUBL ЦГА Москвы, ф. 203, оп. 782, д. 324, кадр 121. Рукопись в Яндекс Поиске по архивам.
+1 NOTE https://ya.ru/archive/catalog/064cbe38-7366-47e8-9957-8100df3797c8/121
+1 NOTE Второй экземпляр крещения Сергия. В строке восприемников у Тимофея указаны Калужская губерния, Боровский уезд, Ильинская волость и Лукьяново.
 0 TRLR

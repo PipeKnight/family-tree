@@ -3003,6 +3003,7 @@ Names in this index do not establish relationships. See the tree cards for sourc
 | Тимофей Иванович Пирожков | Timofey Ivanovich Pirozhkov | Пирожков Тимофей Иванович |
 | Тимофей Константинович Ломанов | Timofei Konstantinovich Lomanov | Ломанов Тимофей Константинович |
 | Тимофей Лазарев | Timofey Lazarev |  |
+| Тимофей Лазарев Егоров | Timofey Lazarev Egorov | Егоров Тимофей Лазарев |
 | Тимофей Максимов | Timofey Maksimov |  |
 | Тимофей Назаров | Timofey Nazarov |  |
 | Тимофей Немыкин | Timofey Nemykin |  |
