@@ -47,6 +47,7 @@ h1{font-size:clamp(2rem,4vw,3rem);margin:.2rem 0}.eyebrow{letter-spacing:.1em}he
 main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
 .toolbar{justify-content:space-between;margin-bottom:.75rem}.toolset{gap:.15rem;background:#e6eaec;border-radius:.68rem;padding:.2rem}
 .toolset a{display:flex;align-items:center;border:0;border-radius:.5rem;color:inherit;text-decoration:none;padding:.48rem .7rem;min-height:44px}
+.compact-label{display:none}
 .toolset [aria-current=page]{background:#fff;box-shadow:0 1px 5px #182c3f20;color:#104b48;font-weight:720}
 #finder{margin-bottom:.8rem}#finder .fields{display:grid;grid-template-columns:2fr 1fr;gap:.65rem}
 #finder #results{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));max-height:14rem}
@@ -57,7 +58,16 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .group-scope button{min-height:38px;padding:.35rem .65rem;border:0;border-radius:.5rem;background:transparent;font-size:.84rem;line-height:1.2;text-align:center}
 .group-scope button:hover{background:#f5f6f7}
 .group-scope button[aria-pressed=true]{background:#fff;box-shadow:0 1px 5px #182c3f20;color:#104b48;font-weight:720}
-@media(max-width:680px),(pointer:coarse){.group-scope button{min-height:44px;flex:1 1 auto}}
+@media(pointer:coarse){.group-scope button{min-height:44px}}
+@media(max-width:680px){
+ .toolset,.group-scope{width:100%;flex-wrap:nowrap;gap:.12rem}
+ .toolset a,.group-scope button{flex:1 1 auto;justify-content:center;text-align:center;min-height:44px;padding:.3rem .28rem;white-space:nowrap;overflow-wrap:normal;font-size:clamp(.75rem,2.9vw,.88rem);line-height:1.2}
+ .graph-heading{gap:.45rem 0}
+}
+@media(max-width:450px){
+ .wide-label{display:none}.compact-label{display:inline}
+ .toolset a,.group-scope button{font-size:clamp(.75rem,3.5vw,.9rem)}
+}
 .graph-head h2{font-size:1.13rem;margin:0}.graph-head p{margin:0;font-size:.84rem}.graph-tools button,.graph-tools select{min-height:38px;margin:0;line-height:1.15}
 .graph-tools select{width:auto}.graph-tools button{font-weight:680}.graph-tools .zoom{min-width:40px;text-align:center}
 #stage{height:clamp(27rem,62vh,42rem);overflow:auto;position:relative;overscroll-behavior:contain;border-block:1px solid var(--line);isolation:isolate;background-color:#fdfefe;background-image:radial-gradient(#d8e1e4 .9px,transparent 1px);background-size:20px 20px;cursor:grab}
@@ -77,7 +87,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .identity-hint,.maiden-name{overflow-wrap:anywhere}
 .node .question{font:800 11px/1 system-ui;position:absolute;bottom:-4px;right:-5px;background:#fff2db;color:#7a4316;border:1px solid #d5ab7d;border-radius:50%;padding:3px 4px}
 .graph-foot{padding:.55rem .9rem;display:flex;align-items:center;justify-content:space-between;gap:.35rem 1rem;flex-wrap:wrap}.graph-foot p,.line-key{font-size:.78rem;color:var(--muted);margin:0}.sample{width:24px;border-top:2px solid #448074}.sample.hyp{border-top:2px dashed #9b724e}
-@media(max-width:680px){#stage{height:clamp(26rem,61vh,34rem)}.graph-head{display:block}.graph-tools{margin-top:.55rem}.toolbar button,.graph-tools button,.graph-tools select{min-height:44px}.graph-tools{gap:.3rem}.graph-tools button{padding-inline:.55rem}.graph-tools select{max-width:11rem}.graph-foot{display:block}.line-key{margin-bottom:.2rem}#finder .fields{grid-template-columns:1fr}}
+@media(max-width:680px){#stage{height:clamp(26rem,61vh,34rem)}.graph-head{display:block}.graph-tools{margin-top:.55rem}.toolbar button,.graph-tools button,.graph-tools select{min-height:44px}.graph-tools{gap:.25rem;flex-wrap:nowrap}.graph-tools button{padding-inline:.4rem;font-size:clamp(.8rem,3.4vw,.95rem);white-space:nowrap}.graph-tools .zoom{min-width:36px}.graph-tools #scale,.graph-tools #anc-scale{min-width:2.1rem}.graph-tools select{max-width:11rem}.graph-foot{display:block}.line-key{margin-bottom:.2rem}#finder .fields{grid-template-columns:1fr}}
 .graph-foot .touch-hint{display:none}
 @media(pointer:coarse){.graph-foot .mouse-hint{display:none}.graph-foot .touch-hint{display:block}}
 #stage-shell{position:relative}
@@ -100,7 +110,7 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .family-history{margin:.8rem 0;padding:.65rem .75rem;border:1px solid var(--line);border-radius:.5rem;font-size:.86rem;line-height:1.45}
 .family-history h4{font-size:.9rem;margin:0 0 .35rem}
 .family-history p{margin:.35rem 0}
-.family-history a{font-size:.8rem}
+.family-history a{display:block;font-size:.8rem}
 .military{margin:.85rem 0 0;padding-top:.7rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
 .military summary{font-size:.95rem;font-weight:720;cursor:pointer}
 .military ol{list-style:none;padding:0;margin:.65rem 0 .25rem .25rem;font-size:.86rem;line-height:1.45}
@@ -128,10 +138,13 @@ main{display:block}.toolbar,.graph-tools,.toolset,.line-key{display:flex;align-i
 .tip{fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.tip.confirmed{stroke:#448074}.tip.hypothesis{stroke:#9b724e}
 #scale{font-size:.81rem;min-width:2.6rem;text-align:center;color:#4f6269;font-variant-numeric:tabular-nums}
 @media(max-width:680px){
- #graph-details{top:auto;bottom:.6rem;left:.6rem;right:.6rem;width:auto;max-height:44%;box-shadow:0 -4px 20px #293e4b22}
- .detail-head{float:right;padding:0 0 .3rem .6rem}.detail-head span{display:none}
- #detail-content h3{margin:.12rem 0 .35rem}
- #show-profile{width:auto}
+ #graph-details{top:auto;bottom:.6rem;left:.6rem;right:.6rem;width:auto;max-height:calc(100% - 1.2rem);padding:.9rem;box-shadow:0 -4px 20px #293e4b22;scroll-padding-top:3.75rem}
+ .detail-head{position:sticky;top:-.9rem;z-index:1;margin:-.9rem -.9rem .35rem;padding:.45rem .9rem;background:#fff;border-bottom:1px solid var(--line);border-radius:.9rem .9rem 0 0}
+ #detail-content h3{margin:.12rem 0 .45rem;font-size:1.25rem;line-height:1.3}
+ #detail-content p,#detail-content .kin-link,#detail-content .family-history,#detail-content .military ol,#show-profile{font-size:1rem}
+ #detail-content .kin-group h4,#detail-content .military summary{font-size:1rem}
+ #detail-content .kin-link small,#detail-content .military small,#detail-content .military a,#detail-content .family-history a{font-size:.875rem}
+ #show-profile{width:100%}
 }
 __RELATIONSHIP_CSS__
 __ANCESTORS_CSS__
@@ -142,8 +155,8 @@ __ANCESTORS_CSS__
 <main>
 <div class="toolbar"><div class="toolset" role="group" aria-label="Вид древа">
 <a href="?view=tree" id="tree-mode" aria-current="page">Древо</a>
-<a href="?view=ancestors" id="ancestors-mode">Прямые предки</a>
-<a href="?view=list" id="list-mode">Список и карточки</a>
+<a href="?view=ancestors" id="ancestors-mode" aria-label="Прямые предки"><span class="wide-label">Прямые предки</span><span class="compact-label">Предки</span></a>
+<a href="?view=list" id="list-mode" aria-label="Список и карточки"><span class="wide-label">Список и карточки</span><span class="compact-label">Список</span></a>
 <a href="?view=relationship" id="relationship-mode">Родство</a>
 </div>
 <button type="button" id="search-toggle" aria-expanded="false" aria-controls="finder">Поиск по древу</button></div>
@@ -157,9 +170,9 @@ __ANCESTORS_CSS__
 <section class="panel" id="tree-panel" aria-label="Интерактивная схема древа">
 <div class="graph-head"><div class="graph-heading"><div><h2 id="graph-title" tabindex="-1">Семейные связи</h2><p id="graph-count" class="muted" aria-live="polite"></p></div>
 <div class="group-scope" role="group" aria-label="Состав древа" aria-describedby="graph-count">
-<button id="scope-main" type="button" aria-pressed="true" aria-controls="stage">Основное древо</button>
+<button id="scope-main" type="button" aria-pressed="true" aria-controls="stage" aria-label="Основное древо"><span class="wide-label">Основное древо</span><span class="compact-label">Основное</span></button>
 <button id="scope-surnames" type="button" aria-pressed="false" aria-controls="stage">+ однофамильцы</button>
-<button id="scope-all" type="button" aria-pressed="false" aria-controls="stage">+ все остальные</button>
+<button id="scope-all" type="button" aria-pressed="false" aria-controls="stage" aria-label="+ все остальные"><span class="wide-label">+ все остальные</span><span class="compact-label">+ остальные</span></button>
 </div></div>
 <div class="graph-tools" role="group" aria-label="Настройки схемы">
 <button type="button" id="smaller" class="zoom" aria-label="Уменьшить масштаб">−</button><button type="button" id="larger" class="zoom" aria-label="Увеличить масштаб">+</button>
@@ -625,9 +638,11 @@ function appendFamilyHistory(host,p){
   const section=create("section",undefined,"family-history");
   section.append(create("h4","История семьи"));
   for(const paragraph of p.familyHistory.paragraphs)section.append(create("p",paragraph));
-  const source=create("a","Выписки из метрик ГАКО");
-  source.setAttribute("href",p.familyHistory.source);
-  section.append(source);
+  for(const item of [p.familyHistory,...(p.familyHistory.additionalSources || [])]){
+    const source=create("a",item.sourceLabel || "Выписки из метрик ГАКО");
+    source.setAttribute("href",item.source);
+    section.append(source);
+  }
   host.append(section);
 }
 function fullProfile(id) {

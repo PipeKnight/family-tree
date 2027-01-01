@@ -27,6 +27,11 @@ assert.equal(section.klass,"family-history");
 assert.deepEqual(section.children.map(node=>node.text),[
   "История семьи","Первый брак","Второй брак","Выписки из метрик ГАКО"]);
 assert.equal(section.children[3].href,history.source);
+appendFamilyHistory(host,{familyHistory:{...history,sourceLabel:"Энергостроитель",additionalSources:[{sourceLabel:"Ещё",source:"https://example.com/2"}]}});
+assert.equal(host.children[1].children[3].text,"Энергостроитель");
+assert.equal(host.children[1].children[3].href,history.source);
+assert.equal(host.children[1].children[4].href,"https://example.com/2");
+assert.equal(host.children[1].children[4].text,"Ещё");
 """
         subprocess.run(["node", "-"], input=js.replace("FUNCTIONS", funcs), text=True, check=True)
 

@@ -38,11 +38,11 @@ class BurialModelTests(unittest.TestCase):
         }
         # The Kozlov records give a cemetery, without specifying the place of death.
         lobkovo = {
-            "p4119": ("28 JAN 1914", "29 JAN 1914"),
-            "p4120": ("2 SEP 1913", "5 SEP 1913"),
-            "p4121": ("23 JUL 1910", "24 JUL 1910"),
-            "p4122": ("17 FEB 1899", "19 FEB 1899"),
-            "p4123": ("12 AUG 1900", "14 AUG 1900"),
+            "p4519": ("28 JAN 1914", "29 JAN 1914"),
+            "p4520": ("2 SEP 1913", "5 SEP 1913"),
+            "p4521": ("23 JUL 1910", "24 JUL 1910"),
+            "p4522": ("17 FEB 1899", "19 FEB 1899"),
+            "p4523": ("12 AUG 1900", "14 AUG 1900"),
         }
         for ref, (death, burial) in lobkovo.items():
             self.assertEqual(people[ref]["death"], {"date": death, "place": ""})
@@ -54,8 +54,8 @@ class BurialModelTests(unittest.TestCase):
         self.assertEqual(people["p4436"]["burial"], {
             "date": "26 APR 1903", "place": "Калитниковое кладбище, Москва, Московская губерния",
         })
-        self.assertIn({"id": "p4436", "kind": "IDENTITY"}, people["p4175"]["researchLinks"])
-        self.assertIn({"id": "p4433", "kind": "IDENTITY"}, people["p4174"]["researchLinks"])
+        self.assertIn({"id": "p4436", "kind": "IDENTITY"}, people["p4575"]["researchLinks"])
+        self.assertIn({"id": "p4433", "kind": "IDENTITY"}, people["p4574"]["researchLinks"])
         # Острицы, 1901, жен. № 6. Место смерти Веры в книге отдельно не указано.
         self.assertEqual(people["p4468"]["birth"], {"date": "26 SEP 1900", "place": ""})
         self.assertEqual(people["p4468"]["death"], {"date": "29 JAN 1901", "place": ""})
@@ -65,19 +65,58 @@ class BurialModelTests(unittest.TestCase):
         })
         self.assertEqual(actual, expected | historical_deaths.keys() | omsk.keys() | lobkovo.keys() | {
             "p4468",
-            "p4172", "p4173", "p4430", "p4436", "p4176", "p4180", "p4203", "p4236", "p4238", "p4310", "p4326", "p4328", "p4424",
-            "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
+            "p4572", "p4573", "p4430", "p4436", "p4576", "p4580", "p4603", "p4236", "p4238", "p4310", "p4326", "p4328", "p4424",
+            "p2374", "p2384", "p2394", "p4189", "p4191", "p4206",
+            "p4132", "p4150", "p4152", "p4154", "p4180", "p4182", "p4185",
+            "p4090", "p4098", "p4047", "p2605", "p2633", "p2636", "p2665", "p2809", "p2839",
             "p2867", "p2869", "p2872", "p2883", "p2891", "p2940", "p2947", "p2965", "p2996", "p3009",
             "p936", "p1185", "p1333", "p1334", "p1365", "p1639", "p1765", "p1805", "p1807", "p1809", "p1811", "p1892",
-            "p3247", "p3254", "p3263", "p3268", "p3272", "p3334", "p3390", "p3515", "p3834", "p3845", "p3893", "p3916", "p3931", "p3937", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
+            "p3247", "p3254", "p3263", "p3268", "p3272", "p3334", "p3390", "p3515", "p3834", "p3845", "p3893", "p3916", "p3931", "p3937", "p3940", "p3953", "p3957", "p2019", "p2027", "p2041", "p2195", "p2199", "p2206", "p2214", "p2218", "p2500", "p2507", "p2508", "p2509",
+        })
+        for ref, name, death, burial in (
+            ("p2374", "Александр Дмитриевич Неустроев", "17 JUL 1942",
+             "около деревни Кулотино, Демянский район, Новгородская область"),
+            ("p2384", "Григорий Антонович Неустроев", "3 MAR 1944",
+             "дивизионное кладбище, деревня Красная Горка, Псковский район, Ленинградская область"),
+            ("p2394", "Петр Павлович Неустроев", "23 JUL 1943",
+             "братская могила у шахты, Боково-Антрацитовский район, Ворошиловградская область"),
+            ("p4189", "Максим Нефедович Неустроев", "23 DEC 1943",
+             "балка севернее хутора Стаханова, Запорожская область"),
+            ("p4191", "Николай Макарович Неустроев", "15 DEC 1944",
+             "Дрегейпаланк, Венгрия"),
+            ("p4206", "Иван Иванович Неустроев", "10 MAY 1943",
+             "юго-западнее Красного Бора, Тосненский район, Ленинградская область"),
+            ("p4132", "Иван Иванович Немыкин", "29 MAY 1942", "с. Муром"),
+            ("p4150", "Никифор Фатеевич Немыкин", "1 JAN 1944", "с. Иверское"),
+            ("p4152", "Тимофей Антонович Немыкин", "17 MAR 1944", "Ивангород"),
+            ("p4154", "Михаил Гаврилович Немыкин", "12 SEP 1943", "у хутора Комсомолец"),
+            ("p4180", "Гаврил Степанович Неустроев", "2 FEB 1942",
+             "кладбище деревни Богданово, Дзержинский район, Смоленская область"),
+            ("p4182", "Василий Иванович Неустроев", "20 AUG 1942",
+             "у села Абганерово, Ворошиловский район, Сталинградская область"),
+            ("p4185", "Александр Нефедович Неустроев", "5 MAR 1945",
+             "военное кладбище у усадьбы Амари, Латвийская ССР"),
+            ("p4090", "Павел Григорьевич Немыкин", "23 JAN 1943", "Славута"),
+            ("p4098", "Филипп Павлович Немыкин", "11 MAR 1945", "Гросс-Хартмансдорф"),
+        ):
+            self.assertEqual(people[ref]["name"], name)
+            self.assertEqual(people[ref]["death"], {"date": death, "place": ""})
+            self.assertEqual(people[ref]["burial"], {"date": "", "place": burial})
+        # Both missing-person lists concern the same father. Neither gives a death.
+        self.assertEqual(people["p4062"]["name"], "Федор Петрович Немыкин")
+        self.assertEqual(people["p4062"]["death"], {"date": "", "place": ""})
+        self.assertEqual(people["p4047"]["name"], "Яков Андреевич Немкин")
+        self.assertEqual(people["p4047"]["death"], {"date": "21 DEC 1942", "place": ""})
+        self.assertEqual(people["p4047"]["burial"], {
+            "date": "", "place": "в районе деревни Громово, Великолукский район, Калининская область, РСФСР, СССР",
         })
         # Три церкви Замоскворецкого сорока, часть III. У Александра приписка к рождению расходится с актом.
         for ref, death, burial in (
-            ("p4172", "13 MAR 1893", "15 MAR 1893"),
-            ("p4173", "21 APR 1894", "23 APR 1894"),
+            ("p4572", "13 MAR 1893", "15 MAR 1893"),
+            ("p4573", "21 APR 1894", "23 APR 1894"),
             ("p4430", "24 DEC 1888", "26 DEC 1888"),
-            ("p4176", "5 JUL 1898", "7 JUL 1898"),
-            ("p4180", "2 JUL 1893", "3 JUL 1893"),
+            ("p4576", "5 JUL 1898", "7 JUL 1898"),
+            ("p4580", "2 JUL 1893", "3 JUL 1893"),
         ):
             self.assertEqual(people[ref]["death"], {"date": death, "place": ""})
             self.assertEqual(people[ref]["burial"], {
@@ -131,9 +170,9 @@ class BurialModelTests(unittest.TestCase):
             "date": "20 JUN 1907", "place": "Пятницкое кладбище, Москва, Московская губерния",
         })
         # ЦГА Москвы, 203/780/4402, кадр 473, № 177. Указано только место погребения.
-        self.assertEqual(people["p4203"]["name"], "Иоанн")
-        self.assertEqual(people["p4203"]["death"], {"date": "20 SEP 1913", "place": ""})
-        self.assertEqual(people["p4203"]["burial"], {
+        self.assertEqual(people["p4603"]["name"], "Иоанн")
+        self.assertEqual(people["p4603"]["death"], {"date": "20 SEP 1913", "place": ""})
+        self.assertEqual(people["p4603"]["burial"], {
             "date": "21 SEP 1913",
             "place": "приходское кладбище, село Черкизово, Московский уезд, Московская губерния",
         })
@@ -204,6 +243,8 @@ class BurialModelTests(unittest.TestCase):
             "date": "", "place": "село Парбиг, Бакчарский район, Томская область",
         })
         for ref, place, day in (
+            ("p3953", "западнее хутора Нижне-Потаповка", "21 JAN 1943"),
+            ("p3957", "севернее города Выборга", "2 JUL 1944"),
             ("p2633", "колония Бжесце", "19 AUG 1944"),
             ("p2636", "деревня Паульская", "3 FEB 1945"),
             ("p2809", "западнее села Куцеволовка, Онуфриевский район, Кировоградская область, Украинская ССР, СССР", "7 OCT 1943"),
@@ -350,6 +391,12 @@ class BurialModelTests(unittest.TestCase):
         self.assertEqual(people["p3834"]["death"], {"date": "6 MAR 1943", "place": ""})
         self.assertEqual(people["p3834"]["burial"], {
             "date": "", "place": "город Балаклея, Балаклейский район, Харьковская область, Украинская ССР, СССР",
+        })
+        # ОБД 6526619, row 19. The burial column gives no date.
+        self.assertEqual(people["p3940"]["name"], "Никита Сергеевич Неустроев")
+        self.assertEqual(people["p3940"]["death"], {"date": "24 FEB 1945", "place": ""})
+        self.assertEqual(people["p3940"]["burial"], {
+            "date": "", "place": "мыза Орданга, Латвийская ССР",
         })
         # Two lists give only the initial. The comparison with p3845 is unresolved.
         self.assertEqual(people["p3937"]["name"], "Ф Пирожников")
